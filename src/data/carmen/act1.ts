@@ -292,7 +292,7 @@ export const carmenAct1: Act = {
                   "word": "passants",
                   "lemma": "passer",
                   "pos": "verb",
-                  "meaning": "to pass / to spend time (present participle) (plural)"
+                  "meaning": "passers-by"
                 }
               ]
             }
@@ -1149,7 +1149,7 @@ export const carmenAct1: Act = {
                   "word": "montante",
                   "lemma": "monter",
                   "pos": "verb",
-                  "meaning": "to climb / to mount (present participle) (fem.)"
+                  "meaning": "rising"
                 }
               ]
             },
@@ -1235,7 +1235,7 @@ export const carmenAct1: Act = {
                   "word": "montante",
                   "lemma": "monter",
                   "pos": "verb",
-                  "meaning": "to climb / to mount (present participle) (fem.)"
+                  "meaning": "rising"
                 }
               ]
             },
@@ -1833,7 +1833,7 @@ export const carmenAct1: Act = {
                   "word": "montante",
                   "lemma": "monter",
                   "pos": "verb",
-                  "meaning": "to climb / to mount (present participle) (fem.)"
+                  "meaning": "rising"
                 }
               ]
             },
@@ -2320,7 +2320,7 @@ export const carmenAct1: Act = {
                   "word": "taisons-nous",
                   "lemma": "taire",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative / first-person plural imperative (taisons-nous)"
+                  "meaning": "let's be silent"
                 }
               ]
             },
@@ -3231,7 +3231,7 @@ export const carmenAct1: Act = {
                   "word": "pris",
                   "lemma": "prendre",
                   "pos": "verb",
-                  "meaning": "taken (past participle)"
+                  "meaning": "taken"
                 },
                 {
                   "word": "le",
@@ -3452,7 +3452,7 @@ export const carmenAct1: Act = {
                   "word": "montante",
                   "lemma": "monter",
                   "pos": "verb",
-                  "meaning": "to climb / to mount (present participle) (fem.)"
+                  "meaning": "rising"
                 }
               ]
             },
@@ -3823,7 +3823,7 @@ export const carmenAct1: Act = {
                   "word": "Tombant",
                   "lemma": "tomber",
                   "pos": "verb",
-                  "meaning": "to fall (present participle)"
+                  "meaning": "Falling"
                 },
                 {
                   "word": "tout",
@@ -3884,7 +3884,7 @@ export const carmenAct1: Act = {
                   "word": "montante",
                   "lemma": "monter",
                   "pos": "verb",
-                  "meaning": "to climb / to mount (present participle) (fem.)"
+                  "meaning": "rising"
                 }
               ]
             },
@@ -4065,7 +4065,7 @@ export const carmenAct1: Act = {
                   "word": "venue",
                   "lemma": "venir",
                   "pos": "verb",
-                  "meaning": "come (past participle fem.)"
+                  "meaning": "coming"
                 },
                 {
                   "word": "te",
@@ -4219,7 +4219,7 @@ export const carmenAct1: Act = {
                   "word": "tombant",
                   "lemma": "tomber",
                   "pos": "verb",
-                  "meaning": "to fall (present participle)"
+                  "meaning": "falling"
                 },
                 {
                   "word": "sur",
@@ -4787,7 +4787,7 @@ export const carmenAct1: Act = {
                   "word": "Tombant",
                   "lemma": "tomber",
                   "pos": "verb",
-                  "meaning": "to fall (present participle)"
+                  "meaning": "Falling"
                 },
                 {
                   "word": "tout",
@@ -5007,7 +5007,7 @@ export const carmenAct1: Act = {
                   "word": "Dites-moi",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "second-person plural indicative present / second-person plural imperative (dites-moi)"
+                  "meaning": "Tell me"
                 },
                 {
                   "word": "brigadier",
@@ -5150,7 +5150,7 @@ export const carmenAct1: Act = {
                   "word": "venu",
                   "lemma": "venir",
                   "pos": "verb",
-                  "meaning": "come (past participle masc.)"
+                  "meaning": "came"
                 },
                 {
                   "word": "à",
@@ -5265,7 +5265,7 @@ export const carmenAct1: Act = {
                   "word": "tabacs",
                   "lemma": "tabac",
                   "pos": "noun",
-                  "meaning": "tobacco (plural)"
+                  "meaning": "tobacco"
                 }
               ]
             }
@@ -5635,7 +5635,7 @@ export const carmenAct1: Act = {
                   "word": "cents",
                   "lemma": "cent",
                   "pos": "adjective",
-                  "meaning": "hundred (plural)"
+                  "meaning": "cents"
                 },
                 {
                   "word": "qui",
@@ -6154,13 +6154,13 @@ export const carmenAct1: Act = {
                   "word": "aie",
                   "lemma": "avoir",
                   "pos": "verb",
-                  "meaning": "have (subj./imperative)"
+                  "meaning": "ouch"
                 },
                 {
                   "word": "été",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "been (past participle)"
+                  "meaning": "summer"
                 },
                 {
                   "word": "de",
@@ -6531,13 +6531,13 @@ export const carmenAct1: Act = {
                   "word": "jupes",
                   "lemma": "jupe",
                   "pos": "noun",
-                  "meaning": "skirt (plural)"
+                  "meaning": "skirts"
                 },
                 {
                   "word": "bleues",
                   "lemma": "bleu",
                   "pos": "adjective",
-                  "meaning": "blue (fem.) (plural)"
+                  "meaning": "blue"
                 },
                 {
                   "word": "et",
@@ -6567,7 +6567,7 @@ export const carmenAct1: Act = {
                   "word": "tombant",
                   "lemma": "tomber",
                   "pos": "verb",
-                  "meaning": "to fall (present participle)"
+                  "meaning": "falling"
                 },
                 {
                   "word": "sur",
@@ -6629,7 +6629,7 @@ export const carmenAct1: Act = {
                   "word": "entendu",
                   "lemma": "entendre",
                   "pos": "verb",
-                  "meaning": "heard (past participle)"
+                  "meaning": "heard"
                 },
                 {
                   "word": "ce",
@@ -6959,7 +6959,7 @@ export const carmenAct1: Act = {
                   "word": "fusse",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "were / might be (subjunctive)"
+                  "meaning": "was"
                 },
                 {
                   "word": "d",
@@ -7121,7 +7121,7 @@ export const carmenAct1: Act = {
                   "word": "gagné",
                   "lemma": "gagner",
                   "pos": "verb",
-                  "meaning": "to win / to earn (past participle masc.)"
+                  "meaning": "won"
                 },
                 {
                   "word": "un",
@@ -7499,7 +7499,7 @@ export const carmenAct1: Act = {
                   "word": "voulu",
                   "lemma": "vouloir",
                   "pos": "verb",
-                  "meaning": "wanted (past participle)"
+                  "meaning": "wanted"
                 },
                 {
                   "word": "se",
@@ -7560,7 +7560,7 @@ export const carmenAct1: Act = {
                   "word": "a-t-elle",
                   "lemma": "a",
                   "pos": "verb",
-                  "meaning": "The first letter of the French alphabet, written in the Latin script. (a-t-elle)"
+                  "meaning": "a-t-elle"
                 },
                 {
                   "word": "la",
@@ -7996,7 +7996,7 @@ export const carmenAct1: Act = {
                   "word": "sonné",
                   "lemma": "sonner",
                   "pos": "verb",
-                  "meaning": "to ring / to sound (past participle masc.)"
+                  "meaning": "stunned"
                 },
                 {
                   "word": "nous",
@@ -8171,7 +8171,7 @@ export const carmenAct1: Act = {
                   "word": "Voyez-les",
                   "lemma": "voir",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative (voyez-les)"
+                  "meaning": "See them"
                 },
                 {
                   "word": "regards",
@@ -8215,7 +8215,7 @@ export const carmenAct1: Act = {
                   "word": "Fumant",
                   "lemma": "fumer",
                   "pos": "verb",
-                  "meaning": "to smoke (present participle)"
+                  "meaning": "Smoking"
                 },
                 {
                   "word": "toutes",
@@ -9487,7 +9487,7 @@ export const carmenAct1: Act = {
                   "word": "sois",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "be (subj./imperative)"
+                  "meaning": "be"
                 },
                 {
                   "word": "gentille",
@@ -9511,7 +9511,7 @@ export const carmenAct1: Act = {
                   "word": "réponds-nous",
                   "lemma": "répondre",
                   "pos": "verb",
-                  "meaning": "first/second-person singular present indicative / second-person singular imperative (réponds-nous)"
+                  "meaning": "answer us"
                 }
               ]
             },
@@ -9530,7 +9530,7 @@ export const carmenAct1: Act = {
                   "word": "dis-nous",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "first/second-person singular present indicative / first/second-person singular past historic (dis-nous)"
+                  "meaning": "tell us"
                 },
                 {
                   "word": "quel",
@@ -11019,7 +11019,7 @@ export const carmenAct1: Act = {
                   "word": "sois",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "be (subj./imperative)"
+                  "meaning": "be"
                 },
                 {
                   "word": "gentille",
@@ -11043,7 +11043,7 @@ export const carmenAct1: Act = {
                   "word": "réponds-nous",
                   "lemma": "répondre",
                   "pos": "verb",
-                  "meaning": "first/second-person singular present indicative / second-person singular imperative (réponds-nous)"
+                  "meaning": "answer us"
                 }
               ]
             }
@@ -11556,7 +11556,7 @@ export const carmenAct1: Act = {
                   "word": "façons-là",
                   "lemma": "façon",
                   "pos": "verb",
-                  "meaning": "plural of façon (façons-là)"
+                  "meaning": "ways"
                 },
                 {
                   "word": "Quelle",
@@ -11815,7 +11815,7 @@ export const carmenAct1: Act = {
                   "word": "venue",
                   "lemma": "venir",
                   "pos": "verb",
-                  "meaning": "come (past participle fem.)"
+                  "meaning": "coming"
                 }
               ]
             },
@@ -13026,7 +13026,7 @@ export const carmenAct1: Act = {
                   "word": "donné",
                   "lemma": "donner",
                   "pos": "verb",
-                  "meaning": "to give (past participle masc.)"
+                  "meaning": "given"
                 },
                 {
                   "word": "je",
@@ -13160,7 +13160,7 @@ export const carmenAct1: Act = {
                   "word": "embrassant",
                   "lemma": "embrasser",
                   "pos": "verb",
-                  "meaning": "to embrace / to kiss (present participle)"
+                  "meaning": "kissing"
                 }
               ]
             },
@@ -13191,7 +13191,7 @@ export const carmenAct1: Act = {
                   "word": "a-t-elle",
                   "lemma": "a",
                   "pos": "verb",
-                  "meaning": "The first letter of the French alphabet, written in the Latin script. (a-t-elle)"
+                  "meaning": "a-t-elle"
                 },
                 {
                   "word": "dit",
@@ -13979,7 +13979,7 @@ export const carmenAct1: Act = {
                   "word": "Souvenirs",
                   "lemma": "souvenir",
                   "pos": "verb",
-                  "meaning": "to remember (plural)"
+                  "meaning": "Memories"
                 },
                 {
                   "word": "d",
@@ -13997,7 +13997,7 @@ export const carmenAct1: Act = {
                   "word": "souvenirs",
                   "lemma": "souvenir",
                   "pos": "verb",
-                  "meaning": "to remember (plural)"
+                  "meaning": "memories"
                 },
                 {
                   "word": "du",
@@ -14089,7 +14089,7 @@ export const carmenAct1: Act = {
                   "word": "souvenirs",
                   "lemma": "souvenir",
                   "pos": "verb",
-                  "meaning": "to remember (plural)"
+                  "meaning": "memories"
                 },
                 {
                   "word": "chéris",
@@ -14108,7 +14108,7 @@ export const carmenAct1: Act = {
                   "word": "Souvenirs",
                   "lemma": "souvenir",
                   "pos": "verb",
-                  "meaning": "to remember (plural)"
+                  "meaning": "Memories"
                 },
                 {
                   "word": "d",
@@ -14126,7 +14126,7 @@ export const carmenAct1: Act = {
                   "word": "souvenirs",
                   "lemma": "souvenir",
                   "pos": "verb",
-                  "meaning": "to remember (plural)"
+                  "meaning": "memories"
                 },
                 {
                   "word": "du",
@@ -15959,7 +15959,7 @@ export const carmenAct1: Act = {
                   "word": "pourras-tu",
                   "lemma": "pouvoir",
                   "pos": "verb",
-                  "meaning": "second-person singular future of pouvoir (pourras-tu)"
+                  "meaning": "will you be able to"
                 },
                 {
                   "word": "quitter",
@@ -16181,7 +16181,7 @@ export const carmenAct1: Act = {
                   "word": "grand'peine",
                   "lemma": "grand'peine",
                   "pos": "noun",
-                  "meaning": "grand'peine"
+                  "meaning": "great difficulty"
                 },
                 {
                   "word": "à",
@@ -16490,7 +16490,7 @@ export const carmenAct1: Act = {
                   "word": "sois",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "be (subj./imperative)"
+                  "meaning": "be"
                 },
                 {
                   "word": "pas",
@@ -17462,7 +17462,7 @@ export const carmenAct1: Act = {
                   "word": "entendez-vous",
                   "lemma": "entendre",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative (entendez-vous)"
+                  "meaning": "do you hear"
                 },
                 {
                   "word": "pas",
@@ -17728,7 +17728,7 @@ export const carmenAct1: Act = {
                   "word": "porté",
                   "lemma": "porter",
                   "pos": "verb",
-                  "meaning": "to carry / to wear (past participle masc.)"
+                  "meaning": "carried"
                 },
                 {
                   "word": "les",
@@ -17740,7 +17740,7 @@ export const carmenAct1: Act = {
                   "word": "premiers",
                   "lemma": "premier",
                   "pos": "adjective",
-                  "meaning": "first (masc.) (plural)"
+                  "meaning": "first"
                 },
                 {
                   "word": "coups",
@@ -18238,7 +18238,7 @@ export const carmenAct1: Act = {
                   "word": "pourras",
                   "lemma": "pouvoir",
                   "pos": "verb",
-                  "meaning": "will be able (3rd sg. fut.) (plural)"
+                  "meaning": "will be able to"
                 }
               ]
             },
@@ -18417,7 +18417,7 @@ export const carmenAct1: Act = {
                   "word": "prises",
                   "lemma": "prendre",
                   "pos": "verb",
-                  "meaning": "taken (past part. fem.) (plural)"
+                  "meaning": "taken"
                 },
                 {
                   "word": "aux",
@@ -18678,7 +18678,7 @@ export const carmenAct1: Act = {
                   "word": "Éloignez-moi",
                   "lemma": "éloigner",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative (éloignez-moi)"
+                  "meaning": "Take me away"
                 },
                 {
                   "word": "toutes",
@@ -18696,7 +18696,7 @@ export const carmenAct1: Act = {
                   "word": "femmes-là",
                   "lemma": "femme",
                   "pos": "verb",
-                  "meaning": "plural of femme (femmes-là)"
+                  "meaning": "women there"
                 }
               ]
             }
@@ -18773,7 +18773,7 @@ export const carmenAct1: Act = {
                   "word": "Éloignez-vous",
                   "lemma": "éloigner",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative (éloignez-vous)"
+                  "meaning": "Walk away"
                 },
                 {
                   "word": "et",
@@ -18785,7 +18785,7 @@ export const carmenAct1: Act = {
                   "word": "taisez-vous",
                   "lemma": "se taire",
                   "pos": "verb",
-                  "meaning": "second-person plural imperative of se taire"
+                  "meaning": "shut up"
                 }
               ]
             }
@@ -19167,7 +19167,7 @@ export const carmenAct1: Act = {
                   "word": "Éloignez-vous",
                   "lemma": "éloigner",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative (éloignez-vous)"
+                  "meaning": "Walk away"
                 },
                 {
                   "word": "et",
@@ -19179,7 +19179,7 @@ export const carmenAct1: Act = {
                   "word": "taisez-vous",
                   "lemma": "se taire",
                   "pos": "verb",
-                  "meaning": "second-person plural imperative of se taire"
+                  "meaning": "shut up"
                 }
               ]
             }
@@ -19299,7 +19299,7 @@ export const carmenAct1: Act = {
                   "word": "trouvé",
                   "lemma": "trouver",
                   "pos": "verb",
-                  "meaning": "to find (past participle masc.)"
+                  "meaning": "found"
                 },
                 {
                   "word": "là-dedans",
@@ -19348,7 +19348,7 @@ export const carmenAct1: Act = {
                   "word": "trouvé",
                   "lemma": "trouver",
                   "pos": "verb",
-                  "meaning": "to find (past participle masc.)"
+                  "meaning": "found"
                 },
                 {
                   "word": "trois",
@@ -19360,7 +19360,7 @@ export const carmenAct1: Act = {
                   "word": "cents",
                   "lemma": "cent",
                   "pos": "adjective",
-                  "meaning": "hundred (plural)"
+                  "meaning": "cents"
                 },
                 {
                   "word": "femmes",
@@ -19372,7 +19372,7 @@ export const carmenAct1: Act = {
                   "word": "criant",
                   "lemma": "crier",
                   "pos": "verb",
-                  "meaning": "to shout / to cry out (present participle)"
+                  "meaning": "screaming"
                 },
                 {
                   "word": "hurlant",
@@ -19390,7 +19390,7 @@ export const carmenAct1: Act = {
                   "word": "faisant",
                   "lemma": "faire",
                   "pos": "verb",
-                  "meaning": "doing / making (present participle)"
+                  "meaning": "doing"
                 },
                 {
                   "word": "un",
@@ -19702,7 +19702,7 @@ export const carmenAct1: Act = {
                   "word": "blessée",
                   "lemma": "blesser",
                   "pos": "verb",
-                  "meaning": "to wound / to hurt (past participle fem.)"
+                  "meaning": "injured"
                 },
                 {
                   "word": "j",
@@ -19720,7 +19720,7 @@ export const carmenAct1: Act = {
                   "word": "vu",
                   "lemma": "voir",
                   "pos": "verb",
-                  "meaning": "seen (past participle)"
+                  "meaning": "seen"
                 }
               ]
             }
@@ -19778,7 +19778,7 @@ export const carmenAct1: Act = {
                   "word": "vu",
                   "lemma": "voir",
                   "pos": "verb",
-                  "meaning": "seen (past participle)"
+                  "meaning": "seen"
                 },
                 {
                   "word": "mademoiselle",
@@ -20225,7 +20225,7 @@ export const carmenAct1: Act = {
                   "word": "pu",
                   "lemma": "pouvoir",
                   "pos": "verb",
-                  "meaning": "been able (past participle)"
+                  "meaning": "pu"
                 },
                 {
                   "word": "comprendre",
@@ -20489,7 +20489,7 @@ export const carmenAct1: Act = {
                   "word": "Saint-André",
                   "lemma": "saint",
                   "pos": "verb",
-                  "meaning": "a male saint; masculine of sainte (saint-andré)"
+                  "meaning": "Saint-André"
                 },
                 {
                   "word": "sur",
@@ -20586,7 +20586,7 @@ export const carmenAct1: Act = {
                   "word": "prié",
                   "lemma": "prier",
                   "pos": "verb",
-                  "meaning": "to pray / to beg (past participle masc.)"
+                  "meaning": "prayed"
                 },
                 {
                   "word": "mademoiselle",
@@ -20933,7 +20933,7 @@ export const carmenAct1: Act = {
                   "word": "entendu",
                   "lemma": "entendre",
                   "pos": "verb",
-                  "meaning": "heard (past participle)"
+                  "meaning": "heard"
                 },
                 {
                   "word": "le",
@@ -21126,13 +21126,13 @@ export const carmenAct1: Act = {
                   "word": "entendu",
                   "lemma": "entendre",
                   "pos": "verb",
-                  "meaning": "heard (past participle)"
+                  "meaning": "heard"
                 },
                 {
                   "word": "Avez-vous",
                   "lemma": "avoir",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative of avoir (avez-vous)"
+                  "meaning": "Do you have"
                 },
                 {
                   "word": "quelque-chose",
@@ -21195,7 +21195,7 @@ export const carmenAct1: Act = {
                   "word": "brûle-moi",
                   "lemma": "brûler",
                   "pos": "verb",
-                  "meaning": "first/third-person singular present indicative/subjunctive / second-person singular imperative (brûle-moi)"
+                  "meaning": "burn me"
                 },
                 {
                   "word": "je",
@@ -21532,7 +21532,7 @@ export const carmenAct1: Act = {
                   "word": "disant",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "saying (present participle)"
+                  "meaning": "saying"
                 },
                 {
                   "word": "que",
@@ -21710,7 +21710,7 @@ export const carmenAct1: Act = {
                   "word": "eu",
                   "lemma": "avoir",
                   "pos": "verb",
-                  "meaning": "had (past participle)"
+                  "meaning": "had"
                 },
                 {
                   "word": "des",
@@ -21856,7 +21856,7 @@ export const carmenAct1: Act = {
                   "word": "Trouvez-moi",
                   "lemma": "trouver",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative (trouvez-moi)"
+                  "meaning": "Find me"
                 },
                 {
                   "word": "une",
@@ -21934,7 +21934,7 @@ export const carmenAct1: Act = {
                   "word": "attachez-moi",
                   "lemma": "attacher",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative (attachez-moi)"
+                  "meaning": "tie me up"
                 },
                 {
                   "word": "ces",
@@ -22049,7 +22049,7 @@ export const carmenAct1: Act = {
                   "word": "soyez",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "be (imperative/subj.)"
+                  "meaning": "be"
                 },
                 {
                   "word": "vous",
@@ -22345,7 +22345,7 @@ export const carmenAct1: Act = {
                   "word": "conduirez-vous",
                   "lemma": "conduire",
                   "pos": "verb",
-                  "meaning": "second-person plural future of conduire (conduirez-vous)"
+                  "meaning": "will you drive"
                 }
               ]
             }
@@ -22425,7 +22425,7 @@ export const carmenAct1: Act = {
                   "word": "deviendrai-je",
                   "lemma": "devenir",
                   "pos": "verb",
-                  "meaning": "first-person singular future of devenir (deviendrai-je)"
+                  "meaning": "will I become"
                 },
                 {
                   "word": "Seigneur",
@@ -22443,7 +22443,7 @@ export const carmenAct1: Act = {
                   "word": "ayez",
                   "lemma": "avoir",
                   "pos": "verb",
-                  "meaning": "have (imperative/subj.)"
+                  "meaning": "have"
                 },
                 {
                   "word": "pitié",
@@ -23393,7 +23393,7 @@ export const carmenAct1: Act = {
                   "word": "été",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "been (past participle)"
+                  "meaning": "summer"
                 },
                 {
                   "word": "emmenée",
@@ -23837,7 +23837,7 @@ export const carmenAct1: Act = {
                   "word": "couteaux",
                   "lemma": "couteau",
                   "pos": "noun",
-                  "meaning": "knife (plural)"
+                  "meaning": "knives"
                 },
                 {
                   "word": "ne",
@@ -23969,7 +23969,7 @@ export const carmenAct1: Act = {
                   "word": "ferez-vous",
                   "lemma": "faire",
                   "pos": "verb",
-                  "meaning": "second-person plural future of faire (ferez-vous)"
+                  "meaning": "will you do"
                 },
                 {
                   "word": "rien",
@@ -24703,7 +24703,7 @@ export const carmenAct1: Act = {
                   "word": "gardée",
                   "lemma": "garder",
                   "pos": "verb",
-                  "meaning": "to keep / to guard (past participle fem.)"
+                  "meaning": "guarded"
                 },
                 {
                   "word": "oh",
@@ -24787,7 +24787,7 @@ export const carmenAct1: Act = {
                   "word": "restée",
                   "lemma": "rester",
                   "pos": "verb",
-                  "meaning": "to remain / to stay (past participle fem.)"
+                  "meaning": "remained"
                 },
                 {
                   "word": "assez",
@@ -25451,7 +25451,7 @@ export const carmenAct1: Act = {
                   "word": "mis",
                   "lemma": "mettre",
                   "pos": "verb",
-                  "meaning": "put (past participle masc.)"
+                  "meaning": "put"
                 },
                 {
                   "word": "à",
@@ -26108,7 +26108,7 @@ export const carmenAct1: Act = {
                   "word": "Tais-toi",
                   "lemma": "se taire",
                   "pos": "verb",
-                  "meaning": "second-person singular imperative of se taire"
+                  "meaning": "Shut up"
                 },
                 {
                   "word": "Je",
@@ -26817,7 +26817,7 @@ export const carmenAct1: Act = {
                   "word": "tiendras",
                   "lemma": "tenir",
                   "pos": "verb",
-                  "meaning": "will hold (3rd sg. fut.) (plural)"
+                  "meaning": "will hold"
                 }
               ]
             },

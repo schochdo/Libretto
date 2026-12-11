@@ -82,7 +82,7 @@ export const butterflyAct1: Act = {
                   "word": "giova",
                   "lemma": "giova",
                   "pos": "verb",
-                  "meaning": "giova"
+                  "meaning": "good"
                 }
               ]
             },
@@ -126,13 +126,13 @@ export const butterflyAct1: Act = {
                   "word": "nuovi",
                   "lemma": "nuovo",
                   "pos": "adjective",
-                  "meaning": "masculine plural of nuovo"
+                  "meaning": "new"
                 },
                 {
                   "word": "aspetti",
                   "lemma": "aspetti",
                   "pos": "verb",
-                  "meaning": "aspetti"
+                  "meaning": "wait"
                 },
                 {
                   "word": "ai",
@@ -144,7 +144,7 @@ export const butterflyAct1: Act = {
                   "word": "consueti",
                   "lemma": "consueto",
                   "pos": "adjective",
-                  "meaning": "masculine plural of consueto"
+                  "meaning": "usual"
                 }
               ]
             }
@@ -241,7 +241,7 @@ export const butterflyAct1: Act = {
                   "word": "Anch'esso",
                   "lemma": "anch'esso",
                   "pos": "particle",
-                  "meaning": "contraction of anche + esso, literally “it as well”"
+                  "meaning": "It too"
                 },
                 {
                   "word": "a",
@@ -352,7 +352,7 @@ export const butterflyAct1: Act = {
                   "word": "scorre",
                   "lemma": "scorrere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of scorrere"
+                  "meaning": "it flows"
                 }
               ]
             }
@@ -417,7 +417,7 @@ export const butterflyAct1: Act = {
                   "word": "Scivola",
                   "lemma": "scivolare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "It slides"
                 }
               ]
             }
@@ -454,7 +454,7 @@ export const butterflyAct1: Act = {
                   "word": "frivola",
                   "lemma": "frivola",
                   "pos": "verb",
-                  "meaning": "frivola"
+                  "meaning": "frivolous"
                 }
               ]
             }
@@ -475,7 +475,7 @@ export const butterflyAct1: Act = {
                   "word": "Salda",
                   "lemma": "saldo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of saldo"
+                  "meaning": "Firm"
                 },
                 {
                   "word": "come",
@@ -676,7 +676,7 @@ export const butterflyAct1: Act = {
                   "word": "amorosa",
                   "lemma": "amoroso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of amoroso"
+                  "meaning": "loving"
                 }
               ]
             },
@@ -726,7 +726,7 @@ export const butterflyAct1: Act = {
                   "word": "confusi",
                   "lemma": "confuso",
                   "pos": "adjective",
-                  "meaning": "masculine plural of confuso"
+                  "meaning": "confused"
                 },
                 {
                   "word": "del",
@@ -804,7 +804,7 @@ export const butterflyAct1: Act = {
                   "word": "leggiera",
                   "lemma": "leggiera",
                   "pos": "noun",
-                  "meaning": "alternative form of leggera"
+                  "meaning": "light"
                 }
               ]
             },
@@ -835,7 +835,7 @@ export const butterflyAct1: Act = {
                   "word": "nascente",
                   "lemma": "nascere",
                   "pos": "verb",
-                  "meaning": "present participle of nascere"
+                  "meaning": "nascent"
                 }
               ]
             },
@@ -848,13 +848,13 @@ export const butterflyAct1: Act = {
                   "word": "Esala",
                   "lemma": "esalare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "Exhale"
                 },
                 {
                   "word": "aromi",
                   "lemma": "aroma",
                   "pos": "noun",
-                  "meaning": "plural of aroma"
+                  "meaning": "aromas"
                 }
               ]
             }
@@ -980,7 +980,7 @@ export const butterflyAct1: Act = {
                   "word": "crucci",
                   "lemma": "cruccio",
                   "pos": "noun",
-                  "meaning": "plural of cruccio"
+                  "meaning": "worries"
                 },
                 {
                   "word": "la",
@@ -992,7 +992,7 @@ export const butterflyAct1: Act = {
                   "word": "trama",
                   "lemma": "trama",
                   "pos": "verb",
-                  "meaning": "trama"
+                  "meaning": "plot"
                 }
               ]
             },
@@ -1005,7 +1005,7 @@ export const butterflyAct1: Act = {
                   "word": "smaglia",
                   "lemma": "smagliare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "stretches"
                 },
                 {
                   "word": "il",
@@ -1123,7 +1123,7 @@ export const butterflyAct1: Act = {
                   "word": "Profumo",
                   "lemma": "profumo",
                   "pos": "verb",
-                  "meaning": "profumo"
+                  "meaning": "Perfume"
                 },
                 {
                   "word": "degli",
@@ -1210,7 +1210,7 @@ export const butterflyAct1: Act = {
                   "word": "crucci",
                   "lemma": "cruccio",
                   "pos": "noun",
-                  "meaning": "plural of cruccio"
+                  "meaning": "worries"
                 },
                 {
                   "word": "la",
@@ -1222,7 +1222,7 @@ export const butterflyAct1: Act = {
                   "word": "trama",
                   "lemma": "trama",
                   "pos": "verb",
-                  "meaning": "trama"
+                  "meaning": "plot"
                 }
               ]
             },
@@ -1235,7 +1235,7 @@ export const butterflyAct1: Act = {
                   "word": "smaglia",
                   "lemma": "smagliare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "stretches"
                 },
                 {
                   "word": "il",
@@ -1348,7 +1348,7 @@ export const butterflyAct1: Act = {
                   "word": "giunge",
                   "lemma": "giunge",
                   "pos": "verb",
-                  "meaning": "giunge"
+                  "meaning": "comes"
                 },
                 {
                   "word": "ancor",
@@ -1486,7 +1486,7 @@ export const butterflyAct1: Act = {
                   "word": "verran",
                   "lemma": "verran",
                   "pos": "verb",
-                  "meaning": "apocopic form of verranno"
+                  "meaning": "they will come"
                 }
               ]
             },
@@ -1529,7 +1529,7 @@ export const butterflyAct1: Act = {
                   "word": "parenti",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "relatives"
                 }
               ]
             },
@@ -1566,7 +1566,7 @@ export const butterflyAct1: Act = {
                   "word": "fidanzata",
                   "lemma": "fidanzato",
                   "pos": "verb",
-                  "meaning": "feminine singular of fidanzato"
+                  "meaning": "girlfriend"
                 }
               ]
             },
@@ -1676,7 +1676,7 @@ export const butterflyAct1: Act = {
                   "word": "parenti",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "relatives"
                 }
               ]
             }
@@ -1727,7 +1727,7 @@ export const butterflyAct1: Act = {
                   "word": "zio",
                   "lemma": "zio",
                   "pos": "verb",
-                  "meaning": "zio"
+                  "meaning": "uncle"
                 },
                 {
                   "word": "Bonzo",
@@ -1764,7 +1764,7 @@ export const butterflyAct1: Act = {
                   "word": "degnerà",
                   "lemma": "degnare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of degnare"
+                  "meaning": "will deign"
                 },
                 {
                   "word": "di",
@@ -1801,7 +1801,7 @@ export const butterflyAct1: Act = {
                   "word": "cugini",
                   "lemma": "cugino",
                   "pos": "noun",
-                  "meaning": "plural of cugino"
+                  "meaning": "cousins"
                 },
                 {
                   "word": "e",
@@ -1819,7 +1819,7 @@ export const butterflyAct1: Act = {
                   "word": "cugine",
                   "lemma": "cugina",
                   "pos": "noun",
-                  "meaning": "plural of cugina"
+                  "meaning": "cousins"
                 }
               ]
             },
@@ -1832,13 +1832,13 @@ export const butterflyAct1: Act = {
                   "word": "Mettiam",
                   "lemma": "mettere",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "Let's say"
                 },
                 {
                   "word": "fara",
                   "lemma": "fara",
                   "pos": "noun",
-                  "meaning": "fara"
+                  "meaning": "will do"
                 },
                 {
                   "word": "gli",
@@ -1850,7 +1850,7 @@ export const butterflyAct1: Act = {
                   "word": "ascendenti",
                   "lemma": "ascendente",
                   "pos": "adjective",
-                  "meaning": "plural of ascendente"
+                  "meaning": "ascendants"
                 }
               ]
             },
@@ -1875,7 +1875,7 @@ export const butterflyAct1: Act = {
                   "word": "collaterali",
                   "lemma": "collaterale",
                   "pos": "adjective",
-                  "meaning": "plural of collaterale"
+                  "meaning": "collaterals"
                 },
                 {
                   "word": "un",
@@ -1893,7 +1893,7 @@ export const butterflyAct1: Act = {
                   "word": "dozzine",
                   "lemma": "dozzina",
                   "pos": "noun",
-                  "meaning": "plural of dozzina"
+                  "meaning": "dozens"
                 }
               ]
             },
@@ -1906,7 +1906,7 @@ export const butterflyAct1: Act = {
                   "word": "Quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "How much"
                 },
                 {
                   "word": "alla",
@@ -1931,7 +1931,7 @@ export const butterflyAct1: Act = {
                   "word": "provvederanno",
                   "lemma": "provvedere",
                   "pos": "verb",
-                  "meaning": "third-person plural future of provvedere"
+                  "meaning": "they will provide"
                 },
                 {
                   "word": "assai",
@@ -1974,7 +1974,7 @@ export const butterflyAct1: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "Butterfly",
@@ -2058,7 +2058,7 @@ export const butterflyAct1: Act = {
                   "word": "arrampica",
                   "lemma": "arrampicare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "climb"
                 },
                 {
                   "word": "sbuffa",
@@ -2070,7 +2070,7 @@ export const butterflyAct1: Act = {
                   "word": "inciampica",
                   "lemma": "inciampica",
                   "pos": "noun",
-                  "meaning": "inciampica"
+                  "meaning": "stumbles"
                 }
               ]
             }
@@ -2124,7 +2124,7 @@ export const butterflyAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "quei",
@@ -2136,7 +2136,7 @@ export const butterflyAct1: Act = {
                   "word": "Viottoli",
                   "lemma": "viottolo",
                   "pos": "noun",
-                  "meaning": "plural of viottolo"
+                  "meaning": "Paths"
                 }
               ]
             },
@@ -2161,7 +2161,7 @@ export const butterflyAct1: Act = {
                   "word": "sfiaccato",
                   "lemma": "sfiaccato",
                   "pos": "noun",
-                  "meaning": "sfiaccato"
+                  "meaning": "exhausted"
                 }
               ]
             }
@@ -2354,7 +2354,7 @@ export const butterflyAct1: Act = {
                   "word": "mare",
                   "lemma": "mare",
                   "pos": "verb",
-                  "meaning": "mare"
+                  "meaning": "sea"
                 },
                 {
                   "word": "il",
@@ -2399,7 +2399,7 @@ export const butterflyAct1: Act = {
                   "word": "casetta",
                   "lemma": "casa",
                   "pos": "noun",
-                  "meaning": "diminutive of casa"
+                  "meaning": "little house"
                 },
                 {
                   "word": "che",
@@ -2411,7 +2411,7 @@ export const butterflyAct1: Act = {
                   "word": "obbedisce",
                   "lemma": "obbedire",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "obeys"
                 },
                 {
                   "word": "a",
@@ -2467,7 +2467,7 @@ export const butterflyAct1: Act = {
                   "word": "comperai",
                   "lemma": "comperare",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of comperare"
+                  "meaning": "I bought"
                 },
                 {
                   "word": "per",
@@ -2479,7 +2479,7 @@ export const butterflyAct1: Act = {
                   "word": "novecento-novanta-nove",
                   "lemma": "novecento-novanta-nove",
                   "pos": "noun",
-                  "meaning": "novecento-novanta-nove"
+                  "meaning": "nine hundred-ninety-nine"
                 },
                 {
                   "word": "anni",
@@ -2504,7 +2504,7 @@ export const butterflyAct1: Act = {
                   "word": "facoltà",
                   "lemma": "facoltà",
                   "pos": "noun",
-                  "meaning": "faculty / power, authority, licence/license, permission, right"
+                  "meaning": "faculty"
                 },
                 {
                   "word": "ogni",
@@ -2516,7 +2516,7 @@ export const butterflyAct1: Act = {
                   "word": "mese",
                   "lemma": "mese",
                   "pos": "verb",
-                  "meaning": "mese"
+                  "meaning": "month"
                 },
                 {
                   "word": "di",
@@ -2540,7 +2540,7 @@ export const butterflyAct1: Act = {
                   "word": "patti",
                   "lemma": "patto",
                   "pos": "noun",
-                  "meaning": "plural of patto"
+                  "meaning": "pacts"
                 }
               ]
             },
@@ -2577,7 +2577,7 @@ export const butterflyAct1: Act = {
                   "word": "elastici",
                   "lemma": "elastico",
                   "pos": "noun",
-                  "meaning": "plural of elastico"
+                  "meaning": "elastic"
                 },
                 {
                   "word": "del",
@@ -2595,7 +2595,7 @@ export const butterflyAct1: Act = {
                   "word": "case",
                   "lemma": "casa",
                   "pos": "noun",
-                  "meaning": "plural of casa"
+                  "meaning": "houses"
                 },
                 {
                   "word": "e",
@@ -2607,7 +2607,7 @@ export const butterflyAct1: Act = {
                   "word": "contratti",
                   "lemma": "contratto",
                   "pos": "adjective",
-                  "meaning": "masculine plural of contratto"
+                  "meaning": "contracts"
                 }
               ]
             }
@@ -2644,7 +2644,7 @@ export const butterflyAct1: Act = {
                   "word": "esperto",
                   "lemma": "esperto",
                   "pos": "verb",
-                  "meaning": "esperto"
+                  "meaning": "expert"
                 },
                 {
                   "word": "ne",
@@ -2656,7 +2656,7 @@ export const butterflyAct1: Act = {
                   "word": "profitta",
                   "lemma": "profittare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "profit"
                 }
               ]
             }
@@ -2717,7 +2717,7 @@ export const butterflyAct1: Act = {
                   "word": "facile",
                   "lemma": "facile",
                   "pos": "verb",
-                  "meaning": "facile"
+                  "meaning": "easy"
                 },
                 {
                   "word": "vangelo",
@@ -2756,7 +2756,7 @@ export const butterflyAct1: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "gli",
@@ -2799,7 +2799,7 @@ export const butterflyAct1: Act = {
                   "word": "facile",
                   "lemma": "facile",
                   "pos": "verb",
-                  "meaning": "facile"
+                  "meaning": "easy"
                 },
                 {
                   "word": "vangelo",
@@ -2835,7 +2835,7 @@ export const butterflyAct1: Act = {
                   "word": "vaga",
                   "lemma": "vaga",
                   "pos": "verb",
-                  "meaning": "vaga"
+                  "meaning": "vague"
                 }
               ]
             },
@@ -2860,7 +2860,7 @@ export const butterflyAct1: Act = {
                   "word": "intristisce",
                   "lemma": "intristire",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "saddens"
                 },
                 {
                   "word": "il",
@@ -2903,7 +2903,7 @@ export const butterflyAct1: Act = {
                   "word": "tuffa",
                   "lemma": "tuffare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "dive"
                 },
                 {
                   "word": "la",
@@ -2921,7 +2921,7 @@ export const butterflyAct1: Act = {
                   "word": "racciuffa",
                   "lemma": "racciuffa",
                   "pos": "noun",
-                  "meaning": "racciuffa"
+                  "meaning": "picks up"
                 }
               ]
             },
@@ -3032,7 +3032,7 @@ export const butterflyAct1: Act = {
                   "word": "novecento-novanta-nove",
                   "lemma": "novecento-novanta-nove",
                   "pos": "noun",
-                  "meaning": "novecento-novanta-nove"
+                  "meaning": "nine hundred-ninety-nine"
                 },
                 {
                   "word": "anni",
@@ -3075,7 +3075,7 @@ export const butterflyAct1: Act = {
                   "word": "mese",
                   "lemma": "mese",
                   "pos": "verb",
-                  "meaning": "mese"
+                  "meaning": "month"
                 }
               ]
             }
@@ -3106,7 +3106,7 @@ export const butterflyAct1: Act = {
                   "word": "facile",
                   "lemma": "facile",
                   "pos": "verb",
-                  "meaning": "facile"
+                  "meaning": "easy"
                 },
                 {
                   "word": "vangelo",
@@ -3201,7 +3201,7 @@ export const butterflyAct1: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "la",
@@ -3258,7 +3258,7 @@ export const butterflyAct1: Act = {
                   "word": "freschi",
                   "lemma": "fresco",
                   "pos": "adjective",
-                  "meaning": "masculine plural of fresco"
+                  "meaning": "fresh"
                 }
               ]
             },
@@ -3455,7 +3455,7 @@ export const butterflyAct1: Act = {
                   "word": "allontanadosi",
                   "lemma": "allontanadosi",
                   "pos": "noun",
-                  "meaning": "allontanadosi"
+                  "meaning": "walking away"
                 }
               ]
             },
@@ -3474,7 +3474,7 @@ export const butterflyAct1: Act = {
                   "word": "conducila",
                   "lemma": "condurre",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative (la: her / it)"
+                  "meaning": "lead her"
                 },
                 {
                   "word": "Goro",
@@ -3523,13 +3523,13 @@ export const butterflyAct1: Act = {
                   "word": "scompare",
                   "lemma": "scomparire",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of scomparire"
+                  "meaning": "disappears"
                 },
                 {
                   "word": "discendendo",
                   "lemma": "discendere",
                   "pos": "verb",
-                  "meaning": "gerund of discendere"
+                  "meaning": "descending"
                 },
                 {
                   "word": "il",
@@ -3653,7 +3653,7 @@ export const butterflyAct1: Act = {
                   "word": "Dipende",
                   "lemma": "dipendere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "It depends"
                 },
                 {
                   "word": "dal",
@@ -3720,7 +3720,7 @@ export const butterflyAct1: Act = {
                   "word": "saprei",
                   "lemma": "saprei",
                   "pos": "verb",
-                  "meaning": "saprei"
+                  "meaning": "I would know"
                 }
               ]
             },
@@ -3770,7 +3770,7 @@ export const butterflyAct1: Act = {
                   "word": "ingenue",
                   "lemma": "ingenuo",
                   "pos": "adjective",
-                  "meaning": "feminine plural of ingenuo"
+                  "meaning": "naive"
                 },
                 {
                   "word": "arti",
@@ -3869,7 +3869,7 @@ export const butterflyAct1: Act = {
                   "word": "sembra",
                   "lemma": "sembra",
                   "pos": "verb",
-                  "meaning": "sembra"
+                  "meaning": "it seems"
                 },
                 {
                   "word": "figura",
@@ -3985,7 +3985,7 @@ export const butterflyAct1: Act = {
                   "word": "stacca",
                   "lemma": "staccare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "detach"
                 }
               ]
             },
@@ -4004,13 +4004,13 @@ export const butterflyAct1: Act = {
                   "word": "farfalletta",
                   "lemma": "farfalletta",
                   "pos": "noun",
-                  "meaning": "farfalletta"
+                  "meaning": "butterfly"
                 },
                 {
                   "word": "svolazza",
                   "lemma": "svolazzare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "flutters"
                 },
                 {
                   "word": "e",
@@ -4047,13 +4047,13 @@ export const butterflyAct1: Act = {
                   "word": "grazietta",
                   "lemma": "grazietta",
                   "pos": "noun",
-                  "meaning": "grazietta"
+                  "meaning": "thank you"
                 },
                 {
                   "word": "silenziosa",
                   "lemma": "silenzioso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of silenzioso"
+                  "meaning": "silent"
                 }
               ]
             },
@@ -4078,7 +4078,7 @@ export const butterflyAct1: Act = {
                   "word": "rincorrerla",
                   "lemma": "rincorrerla",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive rincorrere with la"
+                  "meaning": "chase her"
                 },
                 {
                   "word": "furor",
@@ -4096,7 +4096,7 @@ export const butterflyAct1: Act = {
                   "word": "assale",
                   "lemma": "assale",
                   "pos": "verb",
-                  "meaning": "assale"
+                  "meaning": "assails"
                 }
               ]
             },
@@ -4133,7 +4133,7 @@ export const butterflyAct1: Act = {
                   "word": "dovessi",
                   "lemma": "dovere",
                   "pos": "verb",
-                  "meaning": "first/second-person singular imperfect subjunctive of dovere"
+                  "meaning": "I had to"
                 },
                 {
                   "word": "l",
@@ -4145,7 +4145,7 @@ export const butterflyAct1: Act = {
                   "word": "ale",
                   "lemma": "ala",
                   "pos": "noun",
-                  "meaning": "plural of ala: wings"
+                  "meaning": "ale"
                 }
               ]
             }
@@ -4190,7 +4190,7 @@ export const butterflyAct1: Act = {
                   "word": "Consolato",
                   "lemma": "consolare",
                   "pos": "verb",
-                  "meaning": "past participle of consolare"
+                  "meaning": "Consulate"
                 },
                 {
                   "word": "sen",
@@ -4263,7 +4263,7 @@ export const butterflyAct1: Act = {
                   "word": "udii",
                   "lemma": "udire",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of udire"
+                  "meaning": "I heard"
                 },
                 {
                   "word": "parlar",
@@ -4330,7 +4330,7 @@ export const butterflyAct1: Act = {
                   "word": "colpì",
                   "lemma": "colpire",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of colpire"
+                  "meaning": "hit"
                 }
               ]
             },
@@ -4361,7 +4361,7 @@ export const butterflyAct1: Act = {
                   "word": "sincer",
                   "lemma": "sincer",
                   "pos": "noun",
-                  "meaning": "sincer"
+                  "meaning": "sincerely"
                 },
                 {
                   "word": "l",
@@ -4422,19 +4422,19 @@ export const butterflyAct1: Act = {
                   "word": "lievi",
                   "lemma": "lieve",
                   "pos": "adjective",
-                  "meaning": "plural of lieve"
+                  "meaning": "mild"
                 },
                 {
                   "word": "ali",
                   "lemma": "ali",
                   "pos": "verb",
-                  "meaning": "ali"
+                  "meaning": "wings"
                 },
                 {
                   "word": "strappar",
                   "lemma": "strappar",
                   "pos": "verb",
-                  "meaning": "apocopic form of strappare"
+                  "meaning": "tear"
                 }
               ]
             },
@@ -4471,7 +4471,7 @@ export const butterflyAct1: Act = {
                   "word": "credulo",
                   "lemma": "credulo",
                   "pos": "adjective",
-                  "meaning": "credulous, gullible, naive / having religious faith; believing"
+                  "meaning": "credulous, gullible, naive"
                 },
                 {
                   "word": "cuor",
@@ -4514,7 +4514,7 @@ export const butterflyAct1: Act = {
                   "word": "quetatevi",
                   "lemma": "quetare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative (vi: you)"
+                  "meaning": "calm down"
                 },
                 {
                   "word": "si",
@@ -4551,7 +4551,7 @@ export const butterflyAct1: Act = {
                   "word": "età",
                   "lemma": "età",
                   "pos": "noun",
-                  "meaning": "età"
+                  "meaning": "age"
                 },
                 {
                   "word": "è",
@@ -4575,7 +4575,7 @@ export const butterflyAct1: Act = {
                   "word": "umor",
                   "lemma": "umor",
                   "pos": "noun",
-                  "meaning": "apocopic form of umore"
+                  "meaning": "humor"
                 }
               ]
             },
@@ -4642,7 +4642,7 @@ export const butterflyAct1: Act = {
                   "word": "ale",
                   "lemma": "ala",
                   "pos": "noun",
-                  "meaning": "plural of ala: wings"
+                  "meaning": "ale"
                 }
               ]
             },
@@ -4673,7 +4673,7 @@ export const butterflyAct1: Act = {
                   "word": "voli",
                   "lemma": "volo",
                   "pos": "noun",
-                  "meaning": "plural of volo"
+                  "meaning": "flights"
                 },
                 {
                   "word": "dell",
@@ -4735,13 +4735,13 @@ export const butterflyAct1: Act = {
                   "word": "divina",
                   "lemma": "divina",
                   "pos": "verb",
-                  "meaning": "divina"
+                  "meaning": "divine"
                 },
                 {
                   "word": "mite",
                   "lemma": "mite",
                   "pos": "verb",
-                  "meaning": "mite"
+                  "meaning": "mild"
                 },
                 {
                   "word": "vocina",
@@ -4766,7 +4766,7 @@ export const butterflyAct1: Act = {
                   "word": "dovrebbe",
                   "lemma": "dovere",
                   "pos": "verb",
-                  "meaning": "third-person singular conditional of dovere"
+                  "meaning": "it should"
                 },
                 {
                   "word": "dar",
@@ -4778,7 +4778,7 @@ export const butterflyAct1: Act = {
                   "word": "note",
                   "lemma": "nota",
                   "pos": "noun",
-                  "meaning": "plural of nota"
+                  "meaning": "notes"
                 },
                 {
                   "word": "di",
@@ -4811,7 +4811,7 @@ export const butterflyAct1: Act = {
                   "word": "Wisky",
                   "lemma": "Wisky",
                   "pos": "noun",
-                  "meaning": "Wisky"
+                  "meaning": "Whiskey"
                 }
               ]
             }
@@ -4865,7 +4865,7 @@ export const butterflyAct1: Act = {
                   "word": "Bevo",
                   "lemma": "bere",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of bere"
+                  "meaning": "I drink"
                 },
                 {
                   "word": "alla",
@@ -4889,7 +4889,7 @@ export const butterflyAct1: Act = {
                   "word": "lontana",
                   "lemma": "lontano",
                   "pos": "adjective",
-                  "meaning": "feminine singular of lontano"
+                  "meaning": "far away"
                 }
               ]
             }
@@ -4965,7 +4965,7 @@ export const butterflyAct1: Act = {
                   "word": "vere",
                   "lemma": "vero",
                   "pos": "adjective",
-                  "meaning": "feminine plural of vero"
+                  "meaning": "true"
                 },
                 {
                   "word": "nozze",
@@ -5034,7 +5034,7 @@ export const butterflyAct1: Act = {
                   "word": "giunte",
                   "lemma": "giunta",
                   "pos": "noun",
-                  "meaning": "plural of giunta"
+                  "meaning": "arrived"
                 },
                 {
                   "word": "al",
@@ -5083,7 +5083,7 @@ export const butterflyAct1: Act = {
                   "word": "femmmineo",
                   "lemma": "femmmineo",
                   "pos": "noun",
-                  "meaning": "femmmineo"
+                  "meaning": "feminine"
                 },
                 {
                   "word": "sciame",
@@ -5107,13 +5107,13 @@ export const butterflyAct1: Act = {
                   "word": "vento",
                   "lemma": "vento",
                   "pos": "verb",
-                  "meaning": "vento"
+                  "meaning": "wind"
                 },
                 {
                   "word": "infogliame",
                   "lemma": "infogliame",
                   "pos": "noun",
-                  "meaning": "infogliame"
+                  "meaning": "foliage"
                 }
               ]
             },
@@ -5144,7 +5144,7 @@ export const butterflyAct1: Act = {
                   "word": "brusìo",
                   "lemma": "brusìo",
                   "pos": "noun",
-                  "meaning": "brusìo"
+                  "meaning": "buzz"
                 }
               ]
             }
@@ -5165,7 +5165,7 @@ export const butterflyAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "ah",
@@ -5198,7 +5198,7 @@ export const butterflyAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "ah",
@@ -5229,13 +5229,13 @@ export const butterflyAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "How much"
                 },
                 {
                   "word": "cielo",
@@ -5247,7 +5247,7 @@ export const butterflyAct1: Act = {
                   "word": "Quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "How much"
                 },
                 {
                   "word": "mar",
@@ -5266,7 +5266,7 @@ export const butterflyAct1: Act = {
                   "word": "Quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "How much"
                 },
                 {
                   "word": "cielo",
@@ -5278,7 +5278,7 @@ export const butterflyAct1: Act = {
                   "word": "Quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "How much"
                 },
                 {
                   "word": "mar",
@@ -5366,7 +5366,7 @@ export const butterflyAct1: Act = {
                   "word": "tarda",
                   "lemma": "tardo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of tardo"
+                  "meaning": "late"
                 }
               ]
             }
@@ -5475,7 +5475,7 @@ export const butterflyAct1: Act = {
                   "word": "Quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "How much"
                 },
                 {
                   "word": "cielo",
@@ -5487,7 +5487,7 @@ export const butterflyAct1: Act = {
                   "word": "Quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "How much"
                 },
                 {
                   "word": "mar",
@@ -5536,7 +5536,7 @@ export const butterflyAct1: Act = {
                   "word": "gioventù",
                   "lemma": "gioventù",
                   "pos": "noun",
-                  "meaning": "gioventù"
+                  "meaning": "youth"
                 }
               ]
             }
@@ -5573,7 +5573,7 @@ export const butterflyAct1: Act = {
                   "word": "fanciulla",
                   "lemma": "fanciulla",
                   "pos": "verb",
-                  "meaning": "fanciulla"
+                  "meaning": "girl"
                 },
                 {
                   "word": "più",
@@ -5585,7 +5585,7 @@ export const butterflyAct1: Act = {
                   "word": "lieta",
                   "lemma": "lieta",
                   "pos": "verb",
-                  "meaning": "lieta"
+                  "meaning": "happy"
                 },
                 {
                   "word": "del",
@@ -5646,7 +5646,7 @@ export const butterflyAct1: Act = {
                   "word": "venuta",
                   "lemma": "venuto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of venuto"
+                  "meaning": "coming"
                 },
                 {
                   "word": "al",
@@ -5695,7 +5695,7 @@ export const butterflyAct1: Act = {
                   "word": "venni",
                   "lemma": "venni",
                   "pos": "verb",
-                  "meaning": "venni"
+                  "meaning": "I came"
                 },
                 {
                   "word": "alle",
@@ -5707,7 +5707,7 @@ export const butterflyAct1: Act = {
                   "word": "soglie",
                   "lemma": "soglia",
                   "pos": "noun",
-                  "meaning": "plural of soglia"
+                  "meaning": "thresholds"
                 }
               ]
             },
@@ -5732,7 +5732,7 @@ export const butterflyAct1: Act = {
                   "word": "accoglie",
                   "lemma": "accogliere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of accogliere"
+                  "meaning": "welcomes"
                 },
                 {
                   "word": "il",
@@ -5817,7 +5817,7 @@ export const butterflyAct1: Act = {
                   "word": "venuta",
                   "lemma": "venuto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of venuto"
+                  "meaning": "coming"
                 },
                 {
                   "word": "al",
@@ -5891,7 +5891,7 @@ export const butterflyAct1: Act = {
                   "word": "venuta",
                   "lemma": "venuto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of venuto"
+                  "meaning": "coming"
                 },
                 {
                   "word": "al",
@@ -5960,7 +5960,7 @@ export const butterflyAct1: Act = {
                   "word": "Quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "How much"
                 },
                 {
                   "word": "mar",
@@ -5979,7 +5979,7 @@ export const butterflyAct1: Act = {
                   "word": "Quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "How much"
                 },
                 {
                   "word": "cielo",
@@ -6119,7 +6119,7 @@ export const butterflyAct1: Act = {
                   "word": "attira",
                   "lemma": "attirare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "attracts"
                 }
               ]
             },
@@ -6156,7 +6156,7 @@ export const butterflyAct1: Act = {
                   "word": "cose",
                   "lemma": "cose",
                   "pos": "verb",
-                  "meaning": "cose"
+                  "meaning": "things"
                 },
                 {
                   "word": "che",
@@ -6199,7 +6199,7 @@ export const butterflyAct1: Act = {
                   "word": "quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "how much"
                 },
                 {
                   "word": "cielo",
@@ -6223,7 +6223,7 @@ export const butterflyAct1: Act = {
                   "word": "quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "how much"
                 },
                 {
                   "word": "mar",
@@ -6370,7 +6370,7 @@ export const butterflyAct1: Act = {
                   "word": "cose",
                   "lemma": "cose",
                   "pos": "verb",
-                  "meaning": "cose"
+                  "meaning": "things"
                 },
                 {
                   "word": "che",
@@ -6421,7 +6421,7 @@ export const butterflyAct1: Act = {
                   "word": "giunte",
                   "lemma": "giunta",
                   "pos": "noun",
-                  "meaning": "plural of giunta"
+                  "meaning": "arrived"
                 }
               ]
             },
@@ -6585,7 +6585,7 @@ export const butterflyAct1: Act = {
                   "word": "costumata",
                   "lemma": "costumato",
                   "pos": "verb",
-                  "meaning": "feminine singular of costumato"
+                  "meaning": "costumed"
                 },
                 {
                   "word": "più",
@@ -6597,7 +6597,7 @@ export const butterflyAct1: Act = {
                   "word": "penosa",
                   "lemma": "penoso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of penoso"
+                  "meaning": "painful"
                 },
                 {
                   "word": "è",
@@ -6681,7 +6681,7 @@ export const butterflyAct1: Act = {
                   "word": "balli",
                   "lemma": "ballare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "dance"
                 },
                 {
                   "word": "ancor",
@@ -6726,7 +6726,7 @@ export const butterflyAct1: Act = {
                   "word": "gioielli",
                   "lemma": "gioielli",
                   "pos": "verb",
-                  "meaning": "gioielli"
+                  "meaning": "jewelry"
                 }
               ]
             }
@@ -6941,7 +6941,7 @@ export const butterflyAct1: Act = {
                   "word": "prospera",
                   "lemma": "prosperare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "prosperous"
                 },
                 {
                   "word": "un",
@@ -6966,7 +6966,7 @@ export const butterflyAct1: Act = {
                   "word": "Verità",
                   "lemma": "verità",
                   "pos": "noun",
-                  "meaning": "verità"
+                  "meaning": "Truth"
                 }
               ]
             }
@@ -6987,7 +6987,7 @@ export const butterflyAct1: Act = {
                   "word": "Verità",
                   "lemma": "verità",
                   "pos": "noun",
-                  "meaning": "verità"
+                  "meaning": "Truth"
                 }
               ]
             }
@@ -7020,7 +7020,7 @@ export const butterflyAct1: Act = {
                   "word": "confessa",
                   "lemma": "confessare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "confess"
                 },
                 {
                   "word": "mai",
@@ -7044,7 +7044,7 @@ export const butterflyAct1: Act = {
                   "word": "povertà",
                   "lemma": "povertà",
                   "pos": "noun",
-                  "meaning": "povertà"
+                  "meaning": "poverty"
                 }
               ]
             },
@@ -7093,7 +7093,7 @@ export const butterflyAct1: Act = {
                   "word": "sentirlo",
                   "lemma": "sentirlo",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive sentire with lo"
+                  "meaning": "feel it"
                 },
                 {
                   "word": "non",
@@ -7149,7 +7149,7 @@ export const butterflyAct1: Act = {
                   "word": "conobbi",
                   "lemma": "conoscere",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of conoscere"
+                  "meaning": "I met"
                 },
                 {
                   "word": "la",
@@ -7204,7 +7204,7 @@ export const butterflyAct1: Act = {
                   "word": "quercie",
                   "lemma": "quercie",
                   "pos": "noun",
-                  "meaning": "quercie"
+                  "meaning": "oaks"
                 },
                 {
                   "word": "più",
@@ -7216,7 +7216,7 @@ export const butterflyAct1: Act = {
                   "word": "robuste",
                   "lemma": "robusto",
                   "pos": "adjective",
-                  "meaning": "feminine plural of robusto"
+                  "meaning": "robust"
                 }
               ]
             },
@@ -7235,7 +7235,7 @@ export const butterflyAct1: Act = {
                   "word": "abbiam",
                   "lemma": "abbiam",
                   "pos": "verb",
-                  "meaning": "apocopic form of abbiamo"
+                  "meaning": "we have"
                 },
                 {
                   "word": "fatto",
@@ -7253,7 +7253,7 @@ export const butterflyAct1: Act = {
                   "word": "ghescia",
                   "lemma": "ghescia",
                   "pos": "noun",
-                  "meaning": "ghescia"
+                  "meaning": "ghesha"
                 }
               ]
             },
@@ -7272,7 +7272,7 @@ export const butterflyAct1: Act = {
                   "word": "sostentarci",
                   "lemma": "sostentarci",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive sostentare with ci"
+                  "meaning": "support ourselves"
                 },
                 {
                   "word": "alle",
@@ -7290,7 +7290,7 @@ export const butterflyAct1: Act = {
                   "word": "Vero",
                   "lemma": "vero",
                   "pos": "verb",
-                  "meaning": "vero"
+                  "meaning": "True"
                 }
               ]
             }
@@ -7311,7 +7311,7 @@ export const butterflyAct1: Act = {
                   "word": "Vero",
                   "lemma": "vero",
                   "pos": "verb",
-                  "meaning": "vero"
+                  "meaning": "True"
                 }
               ]
             }
@@ -7344,7 +7344,7 @@ export const butterflyAct1: Act = {
                   "word": "nascondo",
                   "lemma": "nascondo",
                   "pos": "verb",
-                  "meaning": "nascondo"
+                  "meaning": "I hide"
                 },
                 {
                   "word": "nè",
@@ -7362,7 +7362,7 @@ export const butterflyAct1: Act = {
                   "word": "adonto",
                   "lemma": "adontare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of adontare"
+                  "meaning": "adonto"
                 }
               ]
             },
@@ -7375,7 +7375,7 @@ export const butterflyAct1: Act = {
                   "word": "Ridete",
                   "lemma": "ridere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Laugh"
                 },
                 {
                   "word": "Perché",
@@ -7394,7 +7394,7 @@ export const butterflyAct1: Act = {
                   "word": "Cose",
                   "lemma": "cose",
                   "pos": "verb",
-                  "meaning": "cose"
+                  "meaning": "Things"
                 },
                 {
                   "word": "del",
@@ -7475,7 +7475,7 @@ export const butterflyAct1: Act = {
                   "word": "infiamma",
                   "lemma": "infiammare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "inflames"
                 }
               ]
             }
@@ -7514,7 +7514,7 @@ export const butterflyAct1: Act = {
                   "word": "sorelle",
                   "lemma": "sorella",
                   "pos": "noun",
-                  "meaning": "plural of sorella"
+                  "meaning": "sisters"
                 }
               ]
             }
@@ -7557,7 +7557,7 @@ export const butterflyAct1: Act = {
                   "word": "mamma",
                   "lemma": "mamma",
                   "pos": "verb",
-                  "meaning": "mamma"
+                  "meaning": "mom"
                 }
               ]
             }
@@ -7621,7 +7621,7 @@ export const butterflyAct1: Act = {
                   "word": "farle",
                   "lemma": "farle",
                   "pos": "verb",
-                  "meaning": "farle"
+                  "meaning": "do them"
                 },
                 {
                   "word": "torto",
@@ -7633,7 +7633,7 @@ export const butterflyAct1: Act = {
                   "word": "povera",
                   "lemma": "povero",
                   "pos": "adjective",
-                  "meaning": "poor (feminine)"
+                  "meaning": "poor"
                 },
                 {
                   "word": "molto",
@@ -7685,7 +7685,7 @@ export const butterflyAct1: Act = {
                   "word": "Quant'anni",
                   "lemma": "quant'anni",
                   "pos": "verb",
-                  "meaning": "quant'anni"
+                  "meaning": "How many years"
                 },
                 {
                   "word": "avete",
@@ -7712,7 +7712,7 @@ export const butterflyAct1: Act = {
                   "word": "Indovinate",
                   "lemma": "indovinare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Guess what"
                 }
               ]
             }
@@ -7752,7 +7752,7 @@ export const butterflyAct1: Act = {
                   "word": "Crescete",
                   "lemma": "crescere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Grow up"
                 }
               ]
             }
@@ -7792,7 +7792,7 @@ export const butterflyAct1: Act = {
                   "word": "Calate",
                   "lemma": "calare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Lower"
                 },
                 {
                   "word": "Quindici",
@@ -7804,13 +7804,13 @@ export const butterflyAct1: Act = {
                   "word": "netti",
                   "lemma": "netto",
                   "pos": "adjective",
-                  "meaning": "masculine plural of netto"
+                  "meaning": "net"
                 },
                 {
                   "word": "netti",
                   "lemma": "netto",
                   "pos": "adjective",
-                  "meaning": "masculine plural of netto"
+                  "meaning": "net"
                 }
               ]
             },
@@ -7835,7 +7835,7 @@ export const butterflyAct1: Act = {
                   "word": "diggià",
                   "lemma": "diggià",
                   "pos": "noun",
-                  "meaning": "diggià"
+                  "meaning": "say it"
                 }
               ]
             }
@@ -7910,7 +7910,7 @@ export const butterflyAct1: Act = {
                   "word": "età",
                   "lemma": "età",
                   "pos": "noun",
-                  "meaning": "età"
+                  "meaning": "age"
                 },
                 {
                   "word": "dei",
@@ -7953,7 +7953,7 @@ export const butterflyAct1: Act = {
                   "word": "confetti",
                   "lemma": "confetto",
                   "pos": "noun",
-                  "meaning": "plural of confetto"
+                  "meaning": "confetti"
                 }
               ]
             }
@@ -8022,7 +8022,7 @@ export const butterflyAct1: Act = {
                   "word": "congiunti",
                   "lemma": "congiunto",
                   "pos": "adjective",
-                  "meaning": "masculine plural of congiunto"
+                  "meaning": "joint"
                 }
               ]
             }
@@ -8126,7 +8126,7 @@ export const butterflyAct1: Act = {
                   "word": "tolta",
                   "lemma": "tolto",
                   "pos": "verb",
-                  "meaning": "feminine singular of tolto"
+                  "meaning": "removed"
                 },
                 {
                   "word": "in",
@@ -8163,7 +8163,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "AMICI",
@@ -8369,7 +8369,7 @@ export const butterflyAct1: Act = {
                   "word": "sognar",
                   "lemma": "sognar",
                   "pos": "noun",
-                  "meaning": "sognar"
+                  "meaning": "dream"
                 },
                 {
                   "word": "di",
@@ -8431,7 +8431,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "AMICI",
@@ -8499,7 +8499,7 @@ export const butterflyAct1: Act = {
                   "word": "verità",
                   "lemma": "verità",
                   "pos": "noun",
-                  "meaning": "verità"
+                  "meaning": "truth"
                 }
               ]
             },
@@ -8512,7 +8512,7 @@ export const butterflyAct1: Act = {
                   "word": "Vale",
                   "lemma": "valere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of valere"
+                  "meaning": "It's worth it"
                 },
                 {
                   "word": "un",
@@ -8612,7 +8612,7 @@ export const butterflyAct1: Act = {
                   "word": "pavonazzo",
                   "lemma": "pavonazzo",
                   "pos": "adjective",
-                  "meaning": "alternative form of paonazzo"
+                  "meaning": "pavonazzo"
                 }
               ]
             },
@@ -8682,7 +8682,7 @@ export const butterflyAct1: Act = {
                   "word": "offrì",
                   "lemma": "offrire",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of offrire"
+                  "meaning": "he offered"
                 },
                 {
                   "word": "pur",
@@ -8694,7 +8694,7 @@ export const butterflyAct1: Act = {
                   "word": "anco",
                   "lemma": "anco",
                   "pos": "adverb",
-                  "meaning": "alternative form of anche"
+                  "meaning": "again"
                 },
                 {
                   "word": "a",
@@ -8733,7 +8733,7 @@ export const butterflyAct1: Act = {
                   "word": "giusto",
                   "lemma": "giusto",
                   "pos": "verb",
-                  "meaning": "giusto"
+                  "meaning": "right"
                 },
                 {
                   "word": "tu",
@@ -8772,7 +8772,7 @@ export const butterflyAct1: Act = {
                   "word": "coso",
                   "lemma": "coso",
                   "pos": "verb",
-                  "meaning": "coso"
+                  "meaning": "thing"
                 },
                 {
                   "word": "da",
@@ -8809,13 +8809,13 @@ export const butterflyAct1: Act = {
                   "word": "zio",
                   "lemma": "zio",
                   "pos": "verb",
-                  "meaning": "zio"
+                  "meaning": "uncle"
                 },
                 {
                   "word": "briaco",
                   "lemma": "briaco",
                   "pos": "adjective",
-                  "meaning": "alternative form of ubriaco (“drunk”)"
+                  "meaning": "drunk"
                 },
                 {
                   "word": "e",
@@ -8840,7 +8840,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "AMICI",
@@ -8883,7 +8883,7 @@ export const butterflyAct1: Act = {
                   "word": "prescelta",
                   "lemma": "prescelto",
                   "pos": "verb",
-                  "meaning": "feminine singular of prescelto"
+                  "meaning": "chosen"
                 },
                 {
                   "word": "fu",
@@ -8932,7 +8932,7 @@ export const butterflyAct1: Act = {
                   "word": "soprappiù",
                   "lemma": "soprappiù",
                   "pos": "noun",
-                  "meaning": "alternative form of sovrappiù"
+                  "meaning": "moreover"
                 }
               ]
             },
@@ -8969,7 +8969,7 @@ export const butterflyAct1: Act = {
                   "word": "disfiorì",
                   "lemma": "disfiorì",
                   "pos": "noun",
-                  "meaning": "disfiorì"
+                  "meaning": "it faded"
                 }
               ]
             },
@@ -8982,13 +8982,13 @@ export const butterflyAct1: Act = {
                   "word": "Divorzier",
                   "lemma": "Divorzier",
                   "pos": "noun",
-                  "meaning": "Divorzier"
+                  "meaning": "Divorce"
                 },
                 {
                   "word": "Spero",
                   "lemma": "spero",
                   "pos": "verb",
-                  "meaning": "spero"
+                  "meaning": "I hope"
                 },
                 {
                   "word": "di",
@@ -9037,7 +9037,7 @@ export const butterflyAct1: Act = {
                   "word": "disfiorì",
                   "lemma": "disfiorì",
                   "pos": "noun",
-                  "meaning": "disfiorì"
+                  "meaning": "it faded"
                 }
               ]
             }
@@ -9070,7 +9070,7 @@ export const butterflyAct1: Act = {
                   "word": "tacete",
                   "lemma": "tacere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "keep quiet"
                 },
                 {
                   "word": "un",
@@ -9171,13 +9171,13 @@ export const butterflyAct1: Act = {
                   "word": "sbirciando",
                   "lemma": "sbirciare",
                   "pos": "verb",
-                  "meaning": "gerund of sbirciare"
+                  "meaning": "peeking"
                 },
                 {
                   "word": "cercando",
                   "lemma": "cercare",
                   "pos": "verb",
-                  "meaning": "verb gerund (-ing)"
+                  "meaning": "looking"
                 },
                 {
                   "word": "di",
@@ -9201,13 +9201,13 @@ export const butterflyAct1: Act = {
                   "word": "scorgere",
                   "lemma": "scorgere",
                   "pos": "verb",
-                  "meaning": "meanings related to perception: / to see ; to catch glimpses of, make out"
+                  "meaning": "to see ; to catch glimpses of, make out"
                 },
                 {
                   "word": "Guardiamo",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "Let's look"
                 },
                 {
                   "word": "un",
@@ -9232,7 +9232,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -9324,7 +9324,7 @@ export const butterflyAct1: Act = {
                   "word": "chermisì",
                   "lemma": "chermisì",
                   "pos": "noun",
-                  "meaning": "chermisì"
+                  "meaning": "chermiyes"
                 }
               ]
             },
@@ -9337,25 +9337,25 @@ export const butterflyAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "hu",
                   "lemma": "hu",
                   "pos": "noun",
-                  "meaning": "hu"
+                  "meaning": "huh"
                 },
                 {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "hu",
                   "lemma": "hu",
                   "pos": "noun",
-                  "meaning": "hu"
+                  "meaning": "huh"
                 }
               ]
             },
@@ -9368,7 +9368,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -9417,7 +9417,7 @@ export const butterflyAct1: Act = {
                   "word": "disfiorì",
                   "lemma": "disfiorì",
                   "pos": "noun",
-                  "meaning": "disfiorì"
+                  "meaning": "it faded"
                 }
               ]
             },
@@ -9436,13 +9436,13 @@ export const butterflyAct1: Act = {
                   "word": "disfiorì",
                   "lemma": "disfiorì",
                   "pos": "noun",
-                  "meaning": "disfiorì"
+                  "meaning": "it faded"
                 },
                 {
                   "word": "Divorzierà",
                   "lemma": "divorziare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of divorziare"
+                  "meaning": "He will get divorced"
                 }
               ]
             },
@@ -9455,25 +9455,25 @@ export const butterflyAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "hu",
                   "lemma": "hu",
                   "pos": "noun",
-                  "meaning": "hu"
+                  "meaning": "huh"
                 },
                 {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "hu",
                   "lemma": "hu",
                   "pos": "noun",
-                  "meaning": "hu"
+                  "meaning": "huh"
                 }
               ]
             },
@@ -9547,7 +9547,7 @@ export const butterflyAct1: Act = {
                   "word": "Vale",
                   "lemma": "valere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of valere"
+                  "meaning": "It's worth it"
                 },
                 {
                   "word": "un",
@@ -9571,7 +9571,7 @@ export const butterflyAct1: Act = {
                   "word": "verità",
                   "lemma": "verità",
                   "pos": "noun",
-                  "meaning": "verità"
+                  "meaning": "truth"
                 }
               ]
             },
@@ -9626,7 +9626,7 @@ export const butterflyAct1: Act = {
                   "word": "sognar",
                   "lemma": "sognar",
                   "pos": "noun",
-                  "meaning": "sognar"
+                  "meaning": "dream"
                 },
                 {
                   "word": "di",
@@ -9717,7 +9717,7 @@ export const butterflyAct1: Act = {
                   "word": "sognar",
                   "lemma": "sognar",
                   "pos": "noun",
-                  "meaning": "sognar"
+                  "meaning": "dream"
                 },
                 {
                   "word": "id",
@@ -9735,7 +9735,7 @@ export const butterflyAct1: Act = {
                   "word": "sognar",
                   "lemma": "sognar",
                   "pos": "noun",
-                  "meaning": "sognar"
+                  "meaning": "dream"
                 },
                 {
                   "word": "di",
@@ -9784,7 +9784,7 @@ export const butterflyAct1: Act = {
                   "word": "Vale",
                   "lemma": "valere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of valere"
+                  "meaning": "It's worth it"
                 },
                 {
                   "word": "un",
@@ -9853,7 +9853,7 @@ export const butterflyAct1: Act = {
                   "word": "offrì",
                   "lemma": "offrire",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of offrire"
+                  "meaning": "he offered"
                 },
                 {
                   "word": "pur",
@@ -9865,7 +9865,7 @@ export const butterflyAct1: Act = {
                   "word": "anco",
                   "lemma": "anco",
                   "pos": "adverb",
-                  "meaning": "alternative form of anche"
+                  "meaning": "again"
                 },
                 {
                   "word": "a",
@@ -9944,7 +9944,7 @@ export const butterflyAct1: Act = {
                   "word": "verità",
                   "lemma": "verità",
                   "pos": "noun",
-                  "meaning": "verità"
+                  "meaning": "truth"
                 },
                 {
                   "word": "Goro",
@@ -9962,7 +9962,7 @@ export const butterflyAct1: Act = {
                   "word": "offrì",
                   "lemma": "offrire",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of offrire"
+                  "meaning": "he offered"
                 },
                 {
                   "word": "pur",
@@ -9974,7 +9974,7 @@ export const butterflyAct1: Act = {
                   "word": "anco",
                   "lemma": "anco",
                   "pos": "adverb",
-                  "meaning": "alternative form of anche"
+                  "meaning": "again"
                 },
                 {
                   "word": "a",
@@ -10035,7 +10035,7 @@ export const butterflyAct1: Act = {
                   "word": "verità",
                   "lemma": "verità",
                   "pos": "noun",
-                  "meaning": "verità"
+                  "meaning": "truth"
                 },
                 {
                   "word": "bello",
@@ -10065,7 +10065,7 @@ export const butterflyAct1: Act = {
                   "word": "verità",
                   "lemma": "verità",
                   "pos": "noun",
-                  "meaning": "verità"
+                  "meaning": "truth"
                 }
               ]
             },
@@ -10078,13 +10078,13 @@ export const butterflyAct1: Act = {
                   "word": "Divorzierà",
                   "lemma": "divorziare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of divorziare"
+                  "meaning": "He will get divorced"
                 },
                 {
                   "word": "Spero",
                   "lemma": "spero",
                   "pos": "verb",
-                  "meaning": "spero"
+                  "meaning": "I hope"
                 },
                 {
                   "word": "di",
@@ -10102,7 +10102,7 @@ export const butterflyAct1: Act = {
                   "word": "Divorzierà",
                   "lemma": "divorziare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of divorziare"
+                  "meaning": "He will get divorced"
                 }
               ]
             },
@@ -10115,7 +10115,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -10164,7 +10164,7 @@ export const butterflyAct1: Act = {
                   "word": "verità",
                   "lemma": "verità",
                   "pos": "noun",
-                  "meaning": "verità"
+                  "meaning": "truth"
                 },
                 {
                   "word": "bello",
@@ -10219,7 +10219,7 @@ export const butterflyAct1: Act = {
                   "word": "verità",
                   "lemma": "verità",
                   "pos": "noun",
-                  "meaning": "verità"
+                  "meaning": "truth"
                 },
                 {
                   "word": "Goro",
@@ -10237,7 +10237,7 @@ export const butterflyAct1: Act = {
                   "word": "offrì",
                   "lemma": "offrire",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of offrire"
+                  "meaning": "he offered"
                 },
                 {
                   "word": "pur",
@@ -10249,7 +10249,7 @@ export const butterflyAct1: Act = {
                   "word": "anco",
                   "lemma": "anco",
                   "pos": "adverb",
-                  "meaning": "alternative form of anche"
+                  "meaning": "again"
                 },
                 {
                   "word": "a",
@@ -10310,7 +10310,7 @@ export const butterflyAct1: Act = {
                   "word": "verità",
                   "lemma": "verità",
                   "pos": "noun",
-                  "meaning": "verità"
+                  "meaning": "truth"
                 },
                 {
                   "word": "bello",
@@ -10340,7 +10340,7 @@ export const butterflyAct1: Act = {
                   "word": "verità",
                   "lemma": "verità",
                   "pos": "noun",
-                  "meaning": "verità"
+                  "meaning": "truth"
                 }
               ]
             },
@@ -10353,13 +10353,13 @@ export const butterflyAct1: Act = {
                   "word": "Divorzierà",
                   "lemma": "divorziare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of divorziare"
+                  "meaning": "He will get divorced"
                 },
                 {
                   "word": "Spero",
                   "lemma": "spero",
                   "pos": "verb",
-                  "meaning": "spero"
+                  "meaning": "I hope"
                 },
                 {
                   "word": "di",
@@ -10377,7 +10377,7 @@ export const butterflyAct1: Act = {
                   "word": "Divorzierà",
                   "lemma": "divorziare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of divorziare"
+                  "meaning": "He will get divorced"
                 }
               ]
             },
@@ -10390,7 +10390,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -10457,7 +10457,7 @@ export const butterflyAct1: Act = {
                   "word": "sognar",
                   "lemma": "sognar",
                   "pos": "noun",
-                  "meaning": "sognar"
+                  "meaning": "dream"
                 },
                 {
                   "word": "di",
@@ -10506,7 +10506,7 @@ export const butterflyAct1: Act = {
                   "word": "Vale",
                   "lemma": "valere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of valere"
+                  "meaning": "It's worth it"
                 },
                 {
                   "word": "un",
@@ -10530,7 +10530,7 @@ export const butterflyAct1: Act = {
                   "word": "verità",
                   "lemma": "verità",
                   "pos": "noun",
-                  "meaning": "verità"
+                  "meaning": "truth"
                 },
                 {
                   "word": "è",
@@ -10591,7 +10591,7 @@ export const butterflyAct1: Act = {
                   "word": "verità",
                   "lemma": "verità",
                   "pos": "noun",
-                  "meaning": "verità"
+                  "meaning": "truth"
                 },
                 {
                   "word": "mi",
@@ -10627,7 +10627,7 @@ export const butterflyAct1: Act = {
                   "word": "verità",
                   "lemma": "verità",
                   "pos": "noun",
-                  "meaning": "verità"
+                  "meaning": "truth"
                 }
               ]
             },
@@ -10640,13 +10640,13 @@ export const butterflyAct1: Act = {
                   "word": "Divorzierà",
                   "lemma": "divorziare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of divorziare"
+                  "meaning": "He will get divorced"
                 },
                 {
                   "word": "Spero",
                   "lemma": "spero",
                   "pos": "verb",
-                  "meaning": "spero"
+                  "meaning": "I hope"
                 },
                 {
                   "word": "di",
@@ -10664,7 +10664,7 @@ export const butterflyAct1: Act = {
                   "word": "Divorzierà",
                   "lemma": "divorziare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of divorziare"
+                  "meaning": "He will get divorced"
                 }
               ]
             },
@@ -10677,13 +10677,13 @@ export const butterflyAct1: Act = {
                   "word": "Divorzierà",
                   "lemma": "divorziare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of divorziare"
+                  "meaning": "He will get divorced"
                 },
                 {
                   "word": "Spero",
                   "lemma": "spero",
                   "pos": "verb",
-                  "meaning": "spero"
+                  "meaning": "I hope"
                 },
                 {
                   "word": "di",
@@ -10701,7 +10701,7 @@ export const butterflyAct1: Act = {
                   "word": "Divorzierà",
                   "lemma": "divorziare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of divorziare"
+                  "meaning": "He will get divorced"
                 }
               ]
             },
@@ -10714,7 +10714,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -10763,7 +10763,7 @@ export const butterflyAct1: Act = {
                   "word": "verità",
                   "lemma": "verità",
                   "pos": "noun",
-                  "meaning": "verità"
+                  "meaning": "truth"
                 },
                 {
                   "word": "bello",
@@ -10806,7 +10806,7 @@ export const butterflyAct1: Act = {
                   "word": "offrì",
                   "lemma": "offrire",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of offrire"
+                  "meaning": "he offered"
                 },
                 {
                   "word": "pur",
@@ -10818,7 +10818,7 @@ export const butterflyAct1: Act = {
                   "word": "anco",
                   "lemma": "anco",
                   "pos": "adverb",
-                  "meaning": "alternative form of anche"
+                  "meaning": "again"
                 },
                 {
                   "word": "a",
@@ -10927,7 +10927,7 @@ export const butterflyAct1: Act = {
                   "word": "disfiorì",
                   "lemma": "disfiorì",
                   "pos": "noun",
-                  "meaning": "disfiorì"
+                  "meaning": "it faded"
                 },
                 {
                   "word": "già",
@@ -10939,13 +10939,13 @@ export const butterflyAct1: Act = {
                   "word": "disfiorì",
                   "lemma": "disfiorì",
                   "pos": "noun",
-                  "meaning": "disfiorì"
+                  "meaning": "it faded"
                 },
                 {
                   "word": "Divorzierà",
                   "lemma": "divorziare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of divorziare"
+                  "meaning": "He will get divorced"
                 }
               ]
             },
@@ -10958,7 +10958,7 @@ export const butterflyAct1: Act = {
                   "word": "Spero",
                   "lemma": "spero",
                   "pos": "verb",
-                  "meaning": "spero"
+                  "meaning": "I hope"
                 },
                 {
                   "word": "di",
@@ -10976,7 +10976,7 @@ export const butterflyAct1: Act = {
                   "word": "Divorzierà",
                   "lemma": "divorziare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of divorziare"
+                  "meaning": "He will get divorced"
                 }
               ]
             }
@@ -11019,7 +11019,7 @@ export const butterflyAct1: Act = {
                   "word": "Guardiamo",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "Let's look"
                 },
                 {
                   "word": "un",
@@ -11037,7 +11037,7 @@ export const butterflyAct1: Act = {
                   "word": "guardiamo",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "let's look"
                 },
                 {
                   "word": "un",
@@ -11204,7 +11204,7 @@ export const butterflyAct1: Act = {
                   "word": "tacete",
                   "lemma": "tacere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "keep quiet"
                 },
                 {
                   "word": "un",
@@ -11305,7 +11305,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -11342,7 +11342,7 @@ export const butterflyAct1: Act = {
                   "word": "offrì",
                   "lemma": "offrire",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of offrire"
+                  "meaning": "he offered"
                 },
                 {
                   "word": "pur",
@@ -11354,7 +11354,7 @@ export const butterflyAct1: Act = {
                   "word": "anco",
                   "lemma": "anco",
                   "pos": "adverb",
-                  "meaning": "alternative form of anche"
+                  "meaning": "again"
                 },
                 {
                   "word": "a",
@@ -11397,7 +11397,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -11489,7 +11489,7 @@ export const butterflyAct1: Act = {
                   "word": "vero",
                   "lemma": "vero",
                   "pos": "verb",
-                  "meaning": "vero"
+                  "meaning": "true"
                 },
                 {
                   "word": "è",
@@ -11581,7 +11581,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -11618,7 +11618,7 @@ export const butterflyAct1: Act = {
                   "word": "offrì",
                   "lemma": "offrire",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of offrire"
+                  "meaning": "he offered"
                 },
                 {
                   "word": "pur",
@@ -11630,7 +11630,7 @@ export const butterflyAct1: Act = {
                   "word": "anco",
                   "lemma": "anco",
                   "pos": "adverb",
-                  "meaning": "alternative form of anche"
+                  "meaning": "again"
                 },
                 {
                   "word": "a",
@@ -11673,7 +11673,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -11771,7 +11771,7 @@ export const butterflyAct1: Act = {
                   "word": "odore",
                   "lemma": "odore",
                   "pos": "verb",
-                  "meaning": "odore"
+                  "meaning": "smell"
                 }
               ]
             }
@@ -11820,7 +11820,7 @@ export const butterflyAct1: Act = {
                   "word": "toccato",
                   "lemma": "toccare",
                   "pos": "verb",
-                  "meaning": "past participle of toccare"
+                  "meaning": "touched"
                 }
               ]
             },
@@ -11851,7 +11851,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -11882,7 +11882,7 @@ export const butterflyAct1: Act = {
                   "word": "risposi",
                   "lemma": "rispondere",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of rispondere / second-person singular present indicative"
+                  "meaning": "I replied"
                 },
                 {
                   "word": "non",
@@ -11931,7 +11931,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -11968,7 +11968,7 @@ export const butterflyAct1: Act = {
                   "word": "risposto",
                   "lemma": "rispondere",
                   "pos": "verb",
-                  "meaning": "past participle of rispondere"
+                  "meaning": "answered"
                 },
                 {
                   "word": "no",
@@ -12017,7 +12017,7 @@ export const butterflyAct1: Act = {
                   "word": "sconvolto",
                   "lemma": "sconvolgere",
                   "pos": "verb",
-                  "meaning": "past participle of sconvolgere"
+                  "meaning": "shocked"
                 }
               ]
             }
@@ -12060,7 +12060,7 @@ export const butterflyAct1: Act = {
                   "word": "sbocciato",
                   "lemma": "sbocciare",
                   "pos": "verb",
-                  "meaning": "past participle of sbocciare"
+                  "meaning": "blossomed"
                 }
               ]
             },
@@ -12091,7 +12091,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -12122,7 +12122,7 @@ export const butterflyAct1: Act = {
                   "word": "risposi",
                   "lemma": "rispondere",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of rispondere / second-person singular present indicative"
+                  "meaning": "I replied"
                 },
                 {
                   "word": "no",
@@ -12159,7 +12159,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -12190,7 +12190,7 @@ export const butterflyAct1: Act = {
                   "word": "direi",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "first-person singular conditional of dire"
+                  "meaning": "I would say"
                 },
                 {
                   "word": "mai",
@@ -12233,7 +12233,7 @@ export const butterflyAct1: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "è",
@@ -12282,7 +12282,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -12350,7 +12350,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -12424,7 +12424,7 @@ export const butterflyAct1: Act = {
                   "word": "fanciulla",
                   "lemma": "fanciulla",
                   "pos": "verb",
-                  "meaning": "fanciulla"
+                  "meaning": "girl"
                 },
                 {
                   "word": "io",
@@ -12504,13 +12504,13 @@ export const butterflyAct1: Act = {
                   "word": "sembran",
                   "lemma": "sembran",
                   "pos": "verb",
-                  "meaning": "apocopic form of sembrano"
+                  "meaning": "they seem"
                 },
                 {
                   "word": "scede",
                   "lemma": "sceda",
                   "pos": "noun",
-                  "meaning": "plural of sceda"
+                  "meaning": "goes down"
                 }
               ]
             },
@@ -12623,7 +12623,7 @@ export const butterflyAct1: Act = {
                   "word": "vero",
                   "lemma": "vero",
                   "pos": "verb",
-                  "meaning": "vero"
+                  "meaning": "true"
                 },
                 {
                   "word": "è",
@@ -12733,7 +12733,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -12905,7 +12905,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -12979,7 +12979,7 @@ export const butterflyAct1: Act = {
                   "word": "direi",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "first-person singular conditional of dire"
+                  "meaning": "I would say"
                 },
                 {
                   "word": "di",
@@ -13016,7 +13016,7 @@ export const butterflyAct1: Act = {
                   "word": "direi",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "first-person singular conditional of dire"
+                  "meaning": "I would say"
                 },
                 {
                   "word": "di",
@@ -13053,7 +13053,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -13084,7 +13084,7 @@ export const butterflyAct1: Act = {
                   "word": "divorzierà",
                   "lemma": "divorziare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of divorziare"
+                  "meaning": "will divorce"
                 },
                 {
                   "word": "e",
@@ -13096,13 +13096,13 @@ export const butterflyAct1: Act = {
                   "word": "divorzierà",
                   "lemma": "divorziare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of divorziare"
+                  "meaning": "will divorce"
                 },
                 {
                   "word": "divorzierà",
                   "lemma": "divorziare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of divorziare"
+                  "meaning": "will divorce"
                 }
               ]
             }
@@ -13160,7 +13160,7 @@ export const butterflyAct1: Act = {
                   "word": "Mamma",
                   "lemma": "mamma",
                   "pos": "verb",
-                  "meaning": "mamma"
+                  "meaning": "Mom"
                 },
                 {
                   "word": "vien",
@@ -13178,7 +13178,7 @@ export const butterflyAct1: Act = {
                   "word": "agli",
                   "lemma": "agli",
                   "pos": "particle",
-                  "meaning": "contraction of a gli; to the, at the"
+                  "meaning": "to"
                 },
                 {
                   "word": "altri",
@@ -13277,7 +13277,7 @@ export const butterflyAct1: Act = {
                   "word": "Al",
                   "lemma": "al",
                   "pos": "particle",
-                  "meaning": "contraction of a + il, literally “to the, at the”"
+                  "meaning": "Al"
                 },
                 {
                   "word": "cenno",
@@ -13313,7 +13313,7 @@ export const butterflyAct1: Act = {
                   "word": "inchinano",
                   "lemma": "inchinare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of inchinare"
+                  "meaning": "they bow"
                 },
                 {
                   "word": "innanzi",
@@ -13399,7 +13399,7 @@ export const butterflyAct1: Act = {
                   "word": "piace",
                   "lemma": "piace",
                   "pos": "verb",
-                  "meaning": "piace"
+                  "meaning": "like it"
                 },
                 {
                   "word": "la",
@@ -13411,7 +13411,7 @@ export const butterflyAct1: Act = {
                   "word": "casetta",
                   "lemma": "casa",
                   "pos": "noun",
-                  "meaning": "diminutive of casa"
+                  "meaning": "little house"
                 }
               ]
             }
@@ -13438,13 +13438,13 @@ export const butterflyAct1: Act = {
                   "word": "F",
                   "lemma": "f",
                   "pos": "particle",
-                  "meaning": "The sixth letter of the Italian alphabet, called effe and written in the Latin script."
+                  "meaning": "F"
                 },
                 {
                   "word": "B",
                   "lemma": "b",
                   "pos": "particle",
-                  "meaning": "The second letter of the Italian alphabet, called bi and written in the Latin script."
+                  "meaning": "B"
                 },
                 {
                   "word": "Pinkerton",
@@ -13501,7 +13501,7 @@ export const butterflyAct1: Act = {
                   "word": "oggetti",
                   "lemma": "oggetto",
                   "pos": "noun",
-                  "meaning": "plural of oggetto"
+                  "meaning": "objects"
                 },
                 {
                   "word": "da",
@@ -13577,7 +13577,7 @@ export const butterflyAct1: Act = {
                   "word": "dispiace",
                   "lemma": "dispiacere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of dispiacere"
+                  "meaning": "sorry"
                 }
               ]
             }
@@ -13622,7 +13622,7 @@ export const butterflyAct1: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "Butterfly",
@@ -13649,7 +13649,7 @@ export const butterflyAct1: Act = {
                   "word": "Fazzoletti",
                   "lemma": "fazzoletto",
                   "pos": "noun",
-                  "meaning": "plural of fazzoletto"
+                  "meaning": "Handkerchiefs"
                 },
                 {
                   "word": "La",
@@ -13661,7 +13661,7 @@ export const butterflyAct1: Act = {
                   "word": "pipa",
                   "lemma": "pipa",
                   "pos": "verb",
-                  "meaning": "pipa"
+                  "meaning": "pipe"
                 },
                 {
                   "word": "Una",
@@ -13781,7 +13781,7 @@ export const butterflyAct1: Act = {
                   "word": "vaso",
                   "lemma": "vaso",
                   "pos": "verb",
-                  "meaning": "vaso"
+                  "meaning": "vase"
                 },
                 {
                   "word": "di",
@@ -13839,7 +13839,7 @@ export const butterflyAct1: Act = {
                   "word": "spiace",
                   "lemma": "spiacere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of spiacere"
+                  "meaning": "sorry"
                 },
                 {
                   "word": "Via",
@@ -13897,7 +13897,7 @@ export const butterflyAct1: Act = {
                   "word": "sacra",
                   "lemma": "sacro",
                   "pos": "adjective",
-                  "meaning": "feminine singular of sacro"
+                  "meaning": "sacred"
                 },
                 {
                   "word": "a",
@@ -14006,7 +14006,7 @@ export const butterflyAct1: Act = {
                   "word": "Perdonate",
                   "lemma": "perdonare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Forgive me"
                 }
               ]
             }
@@ -14094,7 +14094,7 @@ export const butterflyAct1: Act = {
                   "word": "fa",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of fare"
+                  "meaning": "ago"
                 },
                 {
                   "word": "il",
@@ -14200,7 +14200,7 @@ export const butterflyAct1: Act = {
                   "word": "obbedito",
                   "lemma": "obbedire",
                   "pos": "verb",
-                  "meaning": "past participle of obbedire"
+                  "meaning": "obeyed"
                 }
               ]
             },
@@ -14213,19 +14213,19 @@ export const butterflyAct1: Act = {
                   "word": "Si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself, himself, herself, itself, themselves / each other, one another"
+                  "meaning": "oneself, himself, herself, itself, themselves"
                 },
                 {
                   "word": "allontana",
                   "lemma": "allontana",
                   "pos": "verb",
-                  "meaning": "allontana"
+                  "meaning": "move away"
                 },
                 {
                   "word": "rientrando",
                   "lemma": "rientrare",
                   "pos": "verb",
-                  "meaning": "gerund of rientrare"
+                  "meaning": "returning"
                 },
                 {
                   "word": "nella",
@@ -14262,7 +14262,7 @@ export const butterflyAct1: Act = {
                   "word": "Ottokè",
                   "lemma": "Ottokè",
                   "pos": "noun",
-                  "meaning": "Ottokè"
+                  "meaning": "Ottoke"
                 }
               ]
             }
@@ -14289,7 +14289,7 @@ export const butterflyAct1: Act = {
                   "word": "pupazzi",
                   "lemma": "pupazzo",
                   "pos": "noun",
-                  "meaning": "plural of pupazzo"
+                  "meaning": "puppets"
                 }
               ]
             },
@@ -14353,7 +14353,7 @@ export const butterflyAct1: Act = {
                   "word": "avi",
                   "lemma": "avo",
                   "pos": "noun",
-                  "meaning": "plural of avo"
+                  "meaning": "avi"
                 }
               ]
             }
@@ -14372,7 +14372,7 @@ export const butterflyAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "il",
@@ -14424,7 +14424,7 @@ export const butterflyAct1: Act = {
                   "word": "zitti",
                   "lemma": "zitto",
                   "pos": "interjection",
-                  "meaning": "quiet! (plural)"
+                  "meaning": "shut up"
                 }
               ]
             }
@@ -14451,7 +14451,7 @@ export const butterflyAct1: Act = {
                   "word": "concesso",
                   "lemma": "concedere",
                   "pos": "verb",
-                  "meaning": "past participle of concedere"
+                  "meaning": "granted"
                 },
                 {
                   "word": "al",
@@ -14550,7 +14550,7 @@ export const butterflyAct1: Act = {
                   "word": "Uniti",
                   "lemma": "uniti",
                   "pos": "verb",
-                  "meaning": "uniti"
+                  "meaning": "United"
                 },
                 {
                   "word": "America",
@@ -14593,7 +14593,7 @@ export const butterflyAct1: Act = {
                   "word": "damigella",
                   "lemma": "damigella",
                   "pos": "verb",
-                  "meaning": "damigella"
+                  "meaning": "bridesmaid"
                 },
                 {
                   "word": "Butterfly",
@@ -14618,7 +14618,7 @@ export const butterflyAct1: Act = {
                   "word": "quartiere",
                   "lemma": "quartiere",
                   "pos": "verb",
-                  "meaning": "quartiere"
+                  "meaning": "neighborhood"
                 },
                 {
                   "word": "d",
@@ -14655,7 +14655,7 @@ export const butterflyAct1: Act = {
                   "word": "unirsi",
                   "lemma": "unire",
                   "pos": "verb",
-                  "meaning": "reflexive of unire / to unite, herd, get together, join up, join"
+                  "meaning": "reflexive of unire"
                 },
                 {
                   "word": "in",
@@ -14759,7 +14759,7 @@ export const butterflyAct1: Act = {
                   "word": "parenti",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "relatives"
                 }
               ]
             },
@@ -14778,7 +14778,7 @@ export const butterflyAct1: Act = {
                   "word": "testimonî",
                   "lemma": "testimonî",
                   "pos": "noun",
-                  "meaning": "testimonî"
+                  "meaning": "witnesses"
                 },
                 {
                   "word": "all",
@@ -14925,13 +14925,13 @@ export const butterflyAct1: Act = {
                   "word": "F",
                   "lemma": "f",
                   "pos": "particle",
-                  "meaning": "The sixth letter of the Italian alphabet, called effe and written in the Latin script."
+                  "meaning": "F"
                 },
                 {
                   "word": "B",
                   "lemma": "b",
                   "pos": "particle",
-                  "meaning": "The second letter of the Italian alphabet, called bi and written in the Latin script."
+                  "meaning": "B"
                 },
                 {
                   "word": "Pinkerton",
@@ -14958,7 +14958,7 @@ export const butterflyAct1: Act = {
                   "word": "Augurî",
                   "lemma": "Augurî",
                   "pos": "noun",
-                  "meaning": "Augurî"
+                  "meaning": "Best wishes"
                 },
                 {
                   "word": "molti",
@@ -14997,7 +14997,7 @@ export const butterflyAct1: Act = {
                   "word": "ringraziamenti",
                   "lemma": "ringraziamento",
                   "pos": "noun",
-                  "meaning": "plural of ringraziamento"
+                  "meaning": "thanks"
                 }
               ]
             }
@@ -15161,7 +15161,7 @@ export const butterflyAct1: Act = {
                   "word": "proverò",
                   "lemma": "provare",
                   "pos": "verb",
-                  "meaning": "first-person singular future of provare"
+                  "meaning": "I'll try"
                 }
               ]
             }
@@ -15182,7 +15182,7 @@ export const butterflyAct1: Act = {
                   "word": "Giudizio",
                   "lemma": "giudizio",
                   "pos": "noun",
-                  "meaning": "judgment, wisdom, sense / trial, proceedings, judgment, verdict"
+                  "meaning": "judgment, wisdom, sense"
                 }
               ]
             }
@@ -15209,7 +15209,7 @@ export const butterflyAct1: Act = {
                   "word": "eccoci",
                   "lemma": "eccoci",
                   "pos": "verb",
-                  "meaning": "eccoci"
+                  "meaning": "here we are"
                 },
                 {
                   "word": "in",
@@ -15234,7 +15234,7 @@ export const butterflyAct1: Act = {
                   "word": "Sbrighiamoci",
                   "lemma": "sbrigarsi",
                   "pos": "verb",
-                  "meaning": "first-person plural imperative of sbrigarsi"
+                  "meaning": "Let's hurry"
                 },
                 {
                   "word": "al",
@@ -15270,7 +15270,7 @@ export const butterflyAct1: Act = {
                   "word": "onesto",
                   "lemma": "onesto",
                   "pos": "verb",
-                  "meaning": "onesto"
+                  "meaning": "honest"
                 }
               ]
             }
@@ -15316,7 +15316,7 @@ export const butterflyAct1: Act = {
                   "word": "degl'INVITATI",
                   "lemma": "degl'invitati",
                   "pos": "noun",
-                  "meaning": "degl'invitati"
+                  "meaning": "of the GUESTS"
                 }
               ]
             },
@@ -15366,7 +15366,7 @@ export const butterflyAct1: Act = {
                   "word": "Beviamo",
                   "lemma": "bere",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "Let's drink"
                 },
                 {
                   "word": "ai",
@@ -15378,13 +15378,13 @@ export const butterflyAct1: Act = {
                   "word": "novissimi",
                   "lemma": "novissimi",
                   "pos": "noun",
-                  "meaning": "novissimi"
+                  "meaning": "very new"
                 },
                 {
                   "word": "legami",
                   "lemma": "legame",
                   "pos": "noun",
-                  "meaning": "plural of legame"
+                  "meaning": "ties"
                 }
               ]
             }
@@ -15440,7 +15440,7 @@ export const butterflyAct1: Act = {
                   "word": "beviamo",
                   "lemma": "bere",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "let's drink"
                 },
                 {
                   "word": "ai",
@@ -15452,13 +15452,13 @@ export const butterflyAct1: Act = {
                   "word": "novissimi",
                   "lemma": "novissimi",
                   "pos": "noun",
-                  "meaning": "novissimi"
+                  "meaning": "very new"
                 },
                 {
                   "word": "legami",
                   "lemma": "legame",
                   "pos": "noun",
-                  "meaning": "plural of legame"
+                  "meaning": "ties"
                 }
               ]
             }
@@ -15477,13 +15477,13 @@ export const butterflyAct1: Act = {
                   "word": "Beviamo",
                   "lemma": "bere",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "Let's drink"
                 },
                 {
                   "word": "beviamo",
                   "lemma": "bere",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "let's drink"
                 }
               ]
             }
@@ -15535,7 +15535,7 @@ export const butterflyAct1: Act = {
                   "word": "Beviamo",
                   "lemma": "bere",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "Let's drink"
                 },
                 {
                   "word": "ai",
@@ -15547,13 +15547,13 @@ export const butterflyAct1: Act = {
                   "word": "novissimi",
                   "lemma": "novissimi",
                   "pos": "noun",
-                  "meaning": "novissimi"
+                  "meaning": "very new"
                 },
                 {
                   "word": "legami",
                   "lemma": "legame",
                   "pos": "noun",
-                  "meaning": "plural of legame"
+                  "meaning": "ties"
                 }
               ]
             }
@@ -15608,7 +15608,7 @@ export const butterflyAct1: Act = {
                   "word": "Abbominazione",
                   "lemma": "abbominazione",
                   "pos": "noun",
-                  "meaning": "alternative form of abominazione"
+                  "meaning": "Abomination"
                 }
               ],
               "grammarNote": "'Cio-Cio-San! Abomination! You have renounced your ancestors!' The Bonze's terrifying curse breaking the wedding festivities."
@@ -15628,7 +15628,7 @@ export const butterflyAct1: Act = {
                   "word": "Invitati",
                   "lemma": "invitato",
                   "pos": "verb",
-                  "meaning": "masculine plural of invitato"
+                  "meaning": "Invited"
                 }
               ]
             },
@@ -15647,7 +15647,7 @@ export const butterflyAct1: Act = {
                   "word": "zio",
                   "lemma": "zio",
                   "pos": "verb",
-                  "meaning": "zio"
+                  "meaning": "uncle"
                 },
                 {
                   "word": "Bonzo",
@@ -15715,7 +15715,7 @@ export const butterflyAct1: Act = {
                   "word": "leva",
                   "lemma": "leva",
                   "pos": "verb",
-                  "meaning": "leva"
+                  "meaning": "leverage"
                 },
                 {
                   "word": "d",
@@ -15746,13 +15746,13 @@ export const butterflyAct1: Act = {
                   "word": "persone",
                   "lemma": "persona",
                   "pos": "noun",
-                  "meaning": "plural of persona"
+                  "meaning": "people"
                 },
                 {
                   "word": "moleste",
                   "lemma": "molesto",
                   "pos": "adjective",
-                  "meaning": "feminine plural of molesto"
+                  "meaning": "annoying"
                 }
               ]
             }
@@ -15861,7 +15861,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -15925,7 +15925,7 @@ export const butterflyAct1: Act = {
                   "word": "strilla",
                   "lemma": "strillare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "he screams"
                 },
                 {
                   "word": "quel",
@@ -15995,7 +15995,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -16077,7 +16077,7 @@ export const butterflyAct1: Act = {
                   "word": "asciutti",
                   "lemma": "asciutto",
                   "pos": "noun",
-                  "meaning": "plural of asciutto"
+                  "meaning": "dry"
                 }
               ]
             },
@@ -16114,7 +16114,7 @@ export const butterflyAct1: Act = {
                   "word": "frutti",
                   "lemma": "fruttare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "fruits"
                 }
               ]
             },
@@ -16139,7 +16139,7 @@ export const butterflyAct1: Act = {
                   "word": "rinnegato",
                   "lemma": "rinnegare",
                   "pos": "verb",
-                  "meaning": "past participle of rinnegare"
+                  "meaning": "renegade"
                 },
                 {
                   "word": "tutti",
@@ -16158,7 +16158,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -16208,7 +16208,7 @@ export const butterflyAct1: Act = {
                   "word": "Rinnegato",
                   "lemma": "rinnegare",
                   "pos": "verb",
-                  "meaning": "past participle of rinnegare"
+                  "meaning": "Renegade"
                 },
                 {
                   "word": "vi",
@@ -16258,7 +16258,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -16316,7 +16316,7 @@ export const butterflyAct1: Act = {
                   "word": "sarundasico",
                   "lemma": "sarundasico",
                   "pos": "noun",
-                  "meaning": "sarundasico"
+                  "meaning": "sarundasic"
                 }
               ]
             },
@@ -16329,7 +16329,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -16397,7 +16397,7 @@ export const butterflyAct1: Act = {
                   "word": "guasta",
                   "lemma": "guasto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of guasto"
+                  "meaning": "broken"
                 }
               ]
             },
@@ -16422,7 +16422,7 @@ export const butterflyAct1: Act = {
                   "word": "sovrasta",
                   "lemma": "sovrastare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "overwhelms"
                 }
               ]
             }
@@ -16482,7 +16482,7 @@ export const butterflyAct1: Act = {
                   "word": "Venite",
                   "lemma": "venire",
                   "pos": "verb",
-                  "meaning": "come! (plural)"
+                  "meaning": "Come"
                 },
                 {
                   "word": "tutti",
@@ -16519,7 +16519,7 @@ export const butterflyAct1: Act = {
                   "word": "rinnegato",
                   "lemma": "rinnegare",
                   "pos": "verb",
-                  "meaning": "past participle of rinnegare"
+                  "meaning": "renegade"
                 },
                 {
                   "word": "e",
@@ -16550,13 +16550,13 @@ export const butterflyAct1: Act = {
                   "word": "Yakusidè",
                   "lemma": "Yakusidè",
                   "pos": "noun",
-                  "meaning": "Yakusidè"
+                  "meaning": "Yakuside"
                 },
                 {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -16587,7 +16587,7 @@ export const butterflyAct1: Act = {
                   "word": "rinneghiamo",
                   "lemma": "rinnegare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "we deny"
                 }
               ]
             }
@@ -16608,7 +16608,7 @@ export const butterflyAct1: Act = {
                   "word": "Sbarazzate",
                   "lemma": "sbarazzare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Get rid of it"
                 },
                 {
                   "word": "all",
@@ -16620,7 +16620,7 @@ export const butterflyAct1: Act = {
                   "word": "istante",
                   "lemma": "istante",
                   "pos": "verb",
-                  "meaning": "istante"
+                  "meaning": "instant"
                 }
               ]
             },
@@ -16657,7 +16657,7 @@ export const butterflyAct1: Act = {
                   "word": "baccano",
                   "lemma": "baccano",
                   "pos": "verb",
-                  "meaning": "baccano"
+                  "meaning": "din"
                 },
                 {
                   "word": "e",
@@ -16675,7 +16675,7 @@ export const butterflyAct1: Act = {
                   "word": "bonzeria",
                   "lemma": "bonzeria",
                   "pos": "noun",
-                  "meaning": "bonzeria"
+                  "meaning": "bonzery"
                 }
               ]
             },
@@ -16688,7 +16688,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -16726,7 +16726,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -16795,13 +16795,13 @@ export const butterflyAct1: Act = {
                   "word": "YAKUSIDÈ",
                   "lemma": "Yakusidè",
                   "pos": "noun",
-                  "meaning": "Yakusidè"
+                  "meaning": "YAKUSIDE"
                 },
                 {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -16832,7 +16832,7 @@ export const butterflyAct1: Act = {
                   "word": "sarundasico",
                   "lemma": "sarundasico",
                   "pos": "noun",
-                  "meaning": "sarundasico"
+                  "meaning": "sarundasic"
                 }
               ]
             },
@@ -16845,7 +16845,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -16895,13 +16895,13 @@ export const butterflyAct1: Act = {
                   "word": "YAKUSIDÈ",
                   "lemma": "Yakusidè",
                   "pos": "noun",
-                  "meaning": "Yakusidè"
+                  "meaning": "YAKUSIDE"
                 },
                 {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -16932,7 +16932,7 @@ export const butterflyAct1: Act = {
                   "word": "rinneghiamo",
                   "lemma": "rinnegare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "we deny"
                 }
               ]
             },
@@ -16945,7 +16945,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -16995,13 +16995,13 @@ export const butterflyAct1: Act = {
                   "word": "YAKUSIDÈ",
                   "lemma": "Yakusidè",
                   "pos": "noun",
-                  "meaning": "Yakusidè"
+                  "meaning": "YAKUSIDE"
                 },
                 {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -17032,7 +17032,7 @@ export const butterflyAct1: Act = {
                   "word": "rinneghiamo",
                   "lemma": "rinnegare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "we deny"
                 }
               ]
             },
@@ -17045,7 +17045,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -17165,7 +17165,7 @@ export const butterflyAct1: Act = {
                   "word": "ranocchi",
                   "lemma": "ranocchio",
                   "pos": "noun",
-                  "meaning": "plural of ranocchio"
+                  "meaning": "frogs"
                 }
               ]
             },
@@ -17178,7 +17178,7 @@ export const butterflyAct1: Act = {
                   "word": "PARENTI",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "RELATIVES"
                 },
                 {
                   "word": "ed",
@@ -17230,7 +17230,7 @@ export const butterflyAct1: Act = {
                   "word": "Urlano",
                   "lemma": "urlare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of urlare"
+                  "meaning": "They scream"
                 },
                 {
                   "word": "ancor",
@@ -17293,7 +17293,7 @@ export const butterflyAct1: Act = {
                   "word": "Bonzi",
                   "lemma": "bonzo",
                   "pos": "noun",
-                  "meaning": "plural of bonzo"
+                  "meaning": "Bonzi"
                 },
                 {
                   "word": "tutti",
@@ -17330,7 +17330,7 @@ export const butterflyAct1: Act = {
                   "word": "valgono",
                   "lemma": "valere",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of valere"
+                  "meaning": "they are worth it"
                 },
                 {
                   "word": "il",
@@ -17378,7 +17378,7 @@ export const butterflyAct1: Act = {
                   "word": "belli",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful (plural)"
+                  "meaning": "beautiful"
                 }
               ]
             }
@@ -17418,7 +17418,7 @@ export const butterflyAct1: Act = {
                   "word": "piango",
                   "lemma": "piangere",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of piangere"
+                  "meaning": "I cry"
                 },
                 {
                   "word": "più",
@@ -17443,7 +17443,7 @@ export const butterflyAct1: Act = {
                   "word": "quasi",
                   "lemma": "quasi",
                   "pos": "verb",
-                  "meaning": "quasi"
+                  "meaning": "almost"
                 },
                 {
                   "word": "del",
@@ -17473,7 +17473,7 @@ export const butterflyAct1: Act = {
                   "word": "duole",
                   "lemma": "dolere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of dolere"
+                  "meaning": "it hurts"
                 }
               ]
             },
@@ -17529,7 +17529,7 @@ export const butterflyAct1: Act = {
                   "word": "suonan",
                   "lemma": "suonare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of suonare"
+                  "meaning": "they ring"
                 },
                 {
                   "word": "così",
@@ -17635,7 +17635,7 @@ export const butterflyAct1: Act = {
                   "word": "laggiù",
                   "lemma": "laggiù",
                   "pos": "noun",
-                  "meaning": "laggiù"
+                  "meaning": "over there"
                 }
               ]
             },
@@ -17666,7 +17666,7 @@ export const butterflyAct1: Act = {
                   "word": "comstumata",
                   "lemma": "comstumata",
                   "pos": "noun",
-                  "meaning": "comstumata"
+                  "meaning": "custom"
                 }
               ]
             },
@@ -17709,7 +17709,7 @@ export const butterflyAct1: Act = {
                   "word": "maggior",
                   "lemma": "maggior",
                   "pos": "noun",
-                  "meaning": "maggior"
+                  "meaning": "major"
                 },
                 {
                   "word": "rispetto",
@@ -17767,7 +17767,7 @@ export const butterflyAct1: Act = {
                   "word": "Sarundasico",
                   "lemma": "Sarundasico",
                   "pos": "noun",
-                  "meaning": "Sarundasico"
+                  "meaning": "Sarundasic"
                 },
                 {
                   "word": "e",
@@ -17823,7 +17823,7 @@ export const butterflyAct1: Act = {
                   "word": "Sarundasico",
                   "lemma": "Sarundasico",
                   "pos": "noun",
-                  "meaning": "Sarundasico"
+                  "meaning": "Sarundasic"
                 },
                 {
                   "word": "e",
@@ -17862,7 +17862,7 @@ export const butterflyAct1: Act = {
                   "word": "brontolandola",
                   "lemma": "brontolare",
                   "pos": "verb",
-                  "meaning": "gerund of brontolare (la: her / it)"
+                  "meaning": "grumbling her"
                 },
                 {
                   "word": "lassù",
@@ -18026,7 +18026,7 @@ export const butterflyAct1: Act = {
                   "word": "sola",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone (feminine)"
+                  "meaning": "alone"
                 }
               ]
             }
@@ -18047,7 +18047,7 @@ export const butterflyAct1: Act = {
                   "word": "Sola",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone (feminine)"
+                  "meaning": "Alone"
                 },
                 {
                   "word": "e",
@@ -18059,13 +18059,13 @@ export const butterflyAct1: Act = {
                   "word": "rinnegata",
                   "lemma": "rinnegato",
                   "pos": "verb",
-                  "meaning": "feminine singular of rinnegato"
+                  "meaning": "renegade"
                 },
                 {
                   "word": "Rinnegata",
                   "lemma": "rinnegato",
                   "pos": "verb",
-                  "meaning": "feminine singular of rinnegato"
+                  "meaning": "Renegade"
                 }
               ]
             },
@@ -18162,7 +18162,7 @@ export const butterflyAct1: Act = {
                   "word": "soli",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone (plural)"
+                  "meaning": "alone"
                 }
               ]
             },
@@ -18271,7 +18271,7 @@ export const butterflyAct1: Act = {
                   "word": "vesti",
                   "lemma": "veste",
                   "pos": "noun",
-                  "meaning": "plural of veste ; clothes"
+                  "meaning": "dress"
                 }
               ]
             }
@@ -18292,7 +18292,7 @@ export const butterflyAct1: Act = {
                   "word": "Buona",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (feminine)"
+                  "meaning": "Good"
                 },
                 {
                   "word": "notte",
@@ -18329,7 +18329,7 @@ export const butterflyAct1: Act = {
                   "word": "pomposa",
                   "lemma": "pomposo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of pomposo"
+                  "meaning": "pompous"
                 },
                 {
                   "word": "di",
@@ -18341,7 +18341,7 @@ export const butterflyAct1: Act = {
                   "word": "sioglier",
                   "lemma": "sioglier",
                   "pos": "noun",
-                  "meaning": "sioglier"
+                  "meaning": "siglier"
                 },
                 {
                   "word": "mi",
@@ -18353,7 +18353,7 @@ export const butterflyAct1: Act = {
                   "word": "tarda",
                   "lemma": "tardo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of tardo"
+                  "meaning": "late"
                 }
               ]
             },
@@ -18421,13 +18421,13 @@ export const butterflyAct1: Act = {
                   "word": "motti",
                   "lemma": "motto",
                   "pos": "noun",
-                  "meaning": "plural of motto"
+                  "meaning": "mottos"
                 },
                 {
                   "word": "sommessi",
                   "lemma": "sommesso",
                   "pos": "verb",
-                  "meaning": "masculine plural of sommesso"
+                  "meaning": "subdued"
                 },
                 {
                   "word": "sorride",
@@ -18464,13 +18464,13 @@ export const butterflyAct1: Act = {
                   "word": "Celarmi",
                   "lemma": "celarmi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive celare with mi"
+                  "meaning": "Hide me"
                 },
                 {
                   "word": "pottessi",
                   "lemma": "pottessi",
                   "pos": "noun",
-                  "meaning": "pottessi"
+                  "meaning": "I could"
                 },
                 {
                   "word": "ne",
@@ -18494,7 +18494,7 @@ export const butterflyAct1: Act = {
                   "word": "rossor",
                   "lemma": "rossor",
                   "pos": "noun",
-                  "meaning": "rossor"
+                  "meaning": "redness"
                 }
               ]
             }
@@ -18521,7 +18521,7 @@ export const butterflyAct1: Act = {
                   "word": "moti",
                   "lemma": "moto",
                   "pos": "noun",
-                  "meaning": "plural of moto"
+                  "meaning": "motions"
                 },
                 {
                   "word": "di",
@@ -18545,13 +18545,13 @@ export const butterflyAct1: Act = {
                   "word": "nodi",
                   "lemma": "nodi",
                   "pos": "noun",
-                  "meaning": "Knots, nodes; plural of nodo"
+                  "meaning": "knots"
                 },
                 {
                   "word": "allenta",
                   "lemma": "allentare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "loosen"
                 },
                 {
                   "word": "e",
@@ -18563,7 +18563,7 @@ export const butterflyAct1: Act = {
                   "word": "scioglie",
                   "lemma": "sciogliere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of sciogliere"
+                  "meaning": "melts"
                 }
               ]
             },
@@ -18594,7 +18594,7 @@ export const butterflyAct1: Act = {
                   "word": "giocottolo",
                   "lemma": "giocottolo",
                   "pos": "noun",
-                  "meaning": "giocottolo"
+                  "meaning": "toy"
                 },
                 {
                   "word": "è",
@@ -18655,7 +18655,7 @@ export const butterflyAct1: Act = {
                   "word": "dispiega",
                   "lemma": "dispiegare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "unfold"
                 }
               ]
             },
@@ -18728,7 +18728,7 @@ export const butterflyAct1: Act = {
                   "word": "desìo",
                   "lemma": "desìo",
                   "pos": "verb",
-                  "meaning": "desìo"
+                  "meaning": "I desire"
                 }
               ]
             }
@@ -18767,7 +18767,7 @@ export const butterflyAct1: Act = {
                   "word": "irata",
                   "lemma": "irato",
                   "pos": "adjective",
-                  "meaning": "feminine singular of irato"
+                  "meaning": "angry"
                 },
                 {
                   "word": "voce",
@@ -18785,7 +18785,7 @@ export const butterflyAct1: Act = {
                   "word": "maledice",
                   "lemma": "maledire",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of maledire"
+                  "meaning": "he curses"
                 }
               ]
             }
@@ -18810,7 +18810,7 @@ export const butterflyAct1: Act = {
                   "word": "rinnegata",
                   "lemma": "rinnegato",
                   "pos": "verb",
-                  "meaning": "feminine singular of rinnegato"
+                  "meaning": "renegade"
                 }
               ]
             },
@@ -18823,7 +18823,7 @@ export const butterflyAct1: Act = {
                   "word": "Rinnegata",
                   "lemma": "rinnegato",
                   "pos": "verb",
-                  "meaning": "feminine singular of rinnegato"
+                  "meaning": "Renegade"
                 },
                 {
                   "word": "e",
@@ -18874,7 +18874,7 @@ export const butterflyAct1: Act = {
                   "word": "pieni",
                   "lemma": "pieno",
                   "pos": "adjective",
-                  "meaning": "masculine plural of pieno"
+                  "meaning": "full"
                 },
                 {
                   "word": "di",
@@ -18886,7 +18886,7 @@ export const butterflyAct1: Act = {
                   "word": "malìa",
                   "lemma": "malìa",
                   "pos": "verb",
-                  "meaning": "malìa"
+                  "meaning": "enchantment"
                 }
               ]
             },
@@ -18973,7 +18973,7 @@ export const butterflyAct1: Act = {
                   "word": "piace",
                   "lemma": "piace",
                   "pos": "verb",
-                  "meaning": "piace"
+                  "meaning": "like it"
                 },
                 {
                   "word": "la",
@@ -19022,7 +19022,7 @@ export const butterflyAct1: Act = {
                   "word": "candidi",
                   "lemma": "candido",
                   "pos": "adjective",
-                  "meaning": "masculine plural of candido"
+                  "meaning": "candid"
                 },
                 {
                   "word": "veli",
@@ -19049,7 +19049,7 @@ export const butterflyAct1: Act = {
                   "word": "Somiglio",
                   "lemma": "somigliare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of somigliare"
+                  "meaning": "I look alike"
                 },
                 {
                   "word": "la",
@@ -19092,7 +19092,7 @@ export const butterflyAct1: Act = {
                   "word": "piccola",
                   "lemma": "piccolo",
                   "pos": "adjective",
-                  "meaning": "little / small (feminine)"
+                  "meaning": "small"
                 },
                 {
                   "word": "Dea",
@@ -19190,7 +19190,7 @@ export const butterflyAct1: Act = {
                   "word": "affascina",
                   "lemma": "affascinare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "fascinates"
                 },
                 {
                   "word": "i",
@@ -19202,7 +19202,7 @@ export const butterflyAct1: Act = {
                   "word": "cuori",
                   "lemma": "cuore",
                   "pos": "noun",
-                  "meaning": "plural of cuore / hearts"
+                  "meaning": "hearts"
                 }
               ]
             }
@@ -19251,7 +19251,7 @@ export const butterflyAct1: Act = {
                   "word": "avvolge",
                   "lemma": "avvolgere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of avvolgere"
+                  "meaning": "envelops"
                 }
               ]
             },
@@ -19319,7 +19319,7 @@ export const butterflyAct1: Act = {
                   "word": "reca",
                   "lemma": "recare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "brings"
                 }
               ]
             },
@@ -19338,13 +19338,13 @@ export const butterflyAct1: Act = {
                   "word": "alti",
                   "lemma": "alti",
                   "pos": "verb",
-                  "meaning": "alti"
+                  "meaning": "tall"
                 },
                 {
                   "word": "reami",
                   "lemma": "reame",
                   "pos": "noun",
-                  "meaning": "plural of reame"
+                  "meaning": "realms"
                 }
               ]
             }
@@ -19375,7 +19375,7 @@ export const butterflyAct1: Act = {
                   "word": "finor",
                   "lemma": "finor",
                   "pos": "adverb",
-                  "meaning": "apocopic form of finora"
+                  "meaning": "so far"
                 },
                 {
                   "word": "non",
@@ -19509,7 +19509,7 @@ export const butterflyAct1: Act = {
                   "word": "appagan",
                   "lemma": "appagare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of appagare"
+                  "meaning": "satisfying"
                 },
                 {
                   "word": "gli",
@@ -19521,7 +19521,7 @@ export const butterflyAct1: Act = {
                   "word": "ardenti",
                   "lemma": "ardente",
                   "pos": "adjective",
-                  "meaning": "plural of ardente"
+                  "meaning": "burning"
                 },
                 {
                   "word": "desir",
@@ -19676,7 +19676,7 @@ export const butterflyAct1: Act = {
                   "word": "Stolta",
                   "lemma": "stolto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of stolto"
+                  "meaning": "Foolish"
                 },
                 {
                   "word": "paura",
@@ -19706,7 +19706,7 @@ export const butterflyAct1: Act = {
                   "word": "uccide",
                   "lemma": "uccide",
                   "pos": "verb",
-                  "meaning": "uccide"
+                  "meaning": "kills"
                 }
               ]
             },
@@ -19755,13 +19755,13 @@ export const butterflyAct1: Act = {
                   "word": "gioie",
                   "lemma": "gioie",
                   "pos": "verb",
-                  "meaning": "gioie"
+                  "meaning": "joys"
                 },
                 {
                   "word": "celestiali",
                   "lemma": "celestiale",
                   "pos": "adjective",
-                  "meaning": "plural of celestiale"
+                  "meaning": "celestial"
                 }
               ]
             },
@@ -19823,7 +19823,7 @@ export const butterflyAct1: Act = {
                   "word": "ovali",
                   "lemma": "ovale",
                   "pos": "noun",
-                  "meaning": "plural of ovale"
+                  "meaning": "oval"
                 }
               ]
             }
@@ -19931,7 +19931,7 @@ export const butterflyAct1: Act = {
                   "word": "piaceste",
                   "lemma": "piacere",
                   "pos": "verb",
-                  "meaning": "second-person plural past historic / second-person plural imperfect subjunctive"
+                  "meaning": "you liked it"
                 },
                 {
                   "word": "dal",
@@ -19980,7 +19980,7 @@ export const butterflyAct1: Act = {
                   "word": "veduto",
                   "lemma": "veduto",
                   "pos": "verb",
-                  "meaning": "veduto"
+                  "meaning": "seen"
                 }
               ]
             },
@@ -20018,7 +20018,7 @@ export const butterflyAct1: Act = {
                   "word": "Rideste",
                   "lemma": "ridere",
                   "pos": "verb",
-                  "meaning": "second-person plural past historic / second-person plural imperfect subjunctive"
+                  "meaning": "You laughed"
                 },
                 {
                   "word": "con",
@@ -20030,7 +20030,7 @@ export const butterflyAct1: Act = {
                   "word": "modi",
                   "lemma": "modi",
                   "pos": "verb",
-                  "meaning": "modi"
+                  "meaning": "ways"
                 },
                 {
                   "word": "si",
@@ -20042,7 +20042,7 @@ export const butterflyAct1: Act = {
                   "word": "palesi",
                   "lemma": "palesi",
                   "pos": "verb",
-                  "meaning": "palesi"
+                  "meaning": "obvious"
                 }
               ]
             },
@@ -20067,7 +20067,7 @@ export const butterflyAct1: Act = {
                   "word": "corse",
                   "lemma": "corsa",
                   "pos": "noun",
-                  "meaning": "plural of corsa"
+                  "meaning": "ran"
                 },
                 {
                   "word": "che",
@@ -20091,7 +20091,7 @@ export const butterflyAct1: Act = {
                   "word": "intesi",
                   "lemma": "intesi",
                   "pos": "verb",
-                  "meaning": "intesi"
+                  "meaning": "understood"
                 }
               ]
             },
@@ -20116,7 +20116,7 @@ export const butterflyAct1: Act = {
                   "word": "contenta",
                   "lemma": "contento",
                   "pos": "adjective",
-                  "meaning": "feminine singular of contento"
+                  "meaning": "happy"
                 },
                 {
                   "word": "or",
@@ -20134,7 +20134,7 @@ export const butterflyAct1: Act = {
                   "word": "contenta",
                   "lemma": "contento",
                   "pos": "adjective",
-                  "meaning": "feminine singular of contento"
+                  "meaning": "happy"
                 }
               ]
             },
@@ -20147,7 +20147,7 @@ export const butterflyAct1: Act = {
                   "word": "Vogliatemi",
                   "lemma": "vogliatemi",
                   "pos": "verb",
-                  "meaning": "compound of vogliate, the second-person plural imperative form of volere, with mi"
+                  "meaning": "Want me"
                 },
                 {
                   "word": "bene",
@@ -20260,7 +20260,7 @@ export const butterflyAct1: Act = {
                   "word": "Vogliatemi",
                   "lemma": "vogliatemi",
                   "pos": "verb",
-                  "meaning": "compound of vogliate, the second-person plural imperative form of volere, with mi"
+                  "meaning": "Want me"
                 },
                 {
                   "word": "bene",
@@ -20298,7 +20298,7 @@ export const butterflyAct1: Act = {
                   "word": "avvezza",
                   "lemma": "avvezza",
                   "pos": "verb",
-                  "meaning": "avvezza"
+                  "meaning": "accustomed"
                 }
               ]
             },
@@ -20323,7 +20323,7 @@ export const butterflyAct1: Act = {
                   "word": "cose",
                   "lemma": "cose",
                   "pos": "verb",
-                  "meaning": "cose"
+                  "meaning": "things"
                 }
               ]
             },
@@ -20336,7 +20336,7 @@ export const butterflyAct1: Act = {
                   "word": "umili",
                   "lemma": "umile",
                   "pos": "adjective",
-                  "meaning": "plural of umile"
+                  "meaning": "humble"
                 },
                 {
                   "word": "e",
@@ -20348,7 +20348,7 @@ export const butterflyAct1: Act = {
                   "word": "silenziose",
                   "lemma": "silenzioso",
                   "pos": "adjective",
-                  "meaning": "feminine plural of silenzioso"
+                  "meaning": "silent"
                 }
               ]
             },
@@ -20373,7 +20373,7 @@ export const butterflyAct1: Act = {
                   "word": "tenerezza",
                   "lemma": "tenerezza",
                   "pos": "verb",
-                  "meaning": "tenerezza"
+                  "meaning": "tenderness"
                 }
               ]
             },
@@ -20386,7 +20386,7 @@ export const butterflyAct1: Act = {
                   "word": "sfiorante",
                   "lemma": "sfiorare",
                   "pos": "verb",
-                  "meaning": "present participle of sfiorare"
+                  "meaning": "touching"
                 },
                 {
                   "word": "e",
@@ -20404,7 +20404,7 @@ export const butterflyAct1: Act = {
                   "word": "profonda",
                   "lemma": "profonda",
                   "pos": "verb",
-                  "meaning": "profonda"
+                  "meaning": "deep"
                 }
               ]
             },
@@ -20459,7 +20459,7 @@ export const butterflyAct1: Act = {
                   "word": "mare",
                   "lemma": "mare",
                   "pos": "verb",
-                  "meaning": "mare"
+                  "meaning": "sea"
                 }
               ]
             }
@@ -20478,7 +20478,7 @@ export const butterflyAct1: Act = {
                   "word": "Dammi",
                   "lemma": "dammi",
                   "pos": "verb",
-                  "meaning": "dammi"
+                  "meaning": "Give me"
                 },
                 {
                   "word": "ch",
@@ -20569,7 +20569,7 @@ export const butterflyAct1: Act = {
                   "word": "nomata",
                   "lemma": "nomato",
                   "pos": "verb",
-                  "meaning": "feminine singular of nomato"
+                  "meaning": "nomata"
                 },
                 {
                   "word": "tenue",
@@ -20602,7 +20602,7 @@ export const butterflyAct1: Act = {
                   "word": "Dicon",
                   "lemma": "dicon",
                   "pos": "verb",
-                  "meaning": "apocopic form of dicono"
+                  "meaning": "Dicon"
                 },
                 {
                   "word": "che",
@@ -20620,7 +20620,7 @@ export const butterflyAct1: Act = {
                   "word": "mare",
                   "lemma": "mare",
                   "pos": "verb",
-                  "meaning": "mare"
+                  "meaning": "sea"
                 }
               ]
             },
@@ -20712,7 +20712,7 @@ export const butterflyAct1: Act = {
                   "word": "trafitta",
                   "lemma": "trafitto",
                   "pos": "verb",
-                  "meaning": "feminine singular of trafitto"
+                  "meaning": "pierced"
                 }
               ]
             },
@@ -20737,13 +20737,13 @@ export const butterflyAct1: Act = {
                   "word": "travola",
                   "lemma": "travola",
                   "pos": "noun",
-                  "meaning": "travola"
+                  "meaning": "it overwhelms"
                 },
                 {
                   "word": "infitta",
                   "lemma": "infitto",
                   "pos": "verb",
-                  "meaning": "feminine singular of infitto"
+                  "meaning": "thick"
                 }
               ]
             }
@@ -20782,7 +20782,7 @@ export const butterflyAct1: Act = {
                   "word": "vero",
                   "lemma": "vero",
                   "pos": "verb",
-                  "meaning": "vero"
+                  "meaning": "true"
                 },
                 {
                   "word": "c",
@@ -20893,7 +20893,7 @@ export const butterflyAct1: Act = {
                   "word": "ghermita",
                   "lemma": "ghermito",
                   "pos": "verb",
-                  "meaning": "feminine singular of ghermito"
+                  "meaning": "grabbed"
                 }
               ]
             },
@@ -20912,13 +20912,13 @@ export const butterflyAct1: Act = {
                   "word": "serro",
                   "lemma": "serrare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of serrare"
+                  "meaning": "I lock"
                 },
                 {
                   "word": "palpitante",
                   "lemma": "palpitare",
                   "pos": "verb",
-                  "meaning": "present participle of palpitare"
+                  "meaning": "palpitating"
                 }
               ]
             },
@@ -21065,7 +21065,7 @@ export const butterflyAct1: Act = {
                   "word": "paurosa",
                   "lemma": "pauroso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of pauroso"
+                  "meaning": "scary"
                 }
               ]
             },
@@ -21090,7 +21090,7 @@ export const butterflyAct1: Act = {
                   "word": "serena",
                   "lemma": "sereno",
                   "pos": "adjective",
-                  "meaning": "feminine singular of sereno"
+                  "meaning": "serene"
                 }
               ]
             },
@@ -21142,7 +21142,7 @@ export const butterflyAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Dolce",
@@ -21198,7 +21198,7 @@ export const butterflyAct1: Act = {
                   "word": "Quante",
                   "lemma": "quanto",
                   "pos": "particle",
-                  "meaning": "feminine plural of quanto"
+                  "meaning": "How many"
                 },
                 {
                   "word": "stelle",
@@ -21247,7 +21247,7 @@ export const butterflyAct1: Act = {
                   "word": "belle",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful (feminine plural)"
+                  "meaning": "beautiful"
                 }
               ]
             }
@@ -21278,7 +21278,7 @@ export const butterflyAct1: Act = {
                   "word": "serena",
                   "lemma": "sereno",
                   "pos": "adjective",
-                  "meaning": "feminine singular of sereno"
+                  "meaning": "serene"
                 }
               ]
             },
@@ -21291,7 +21291,7 @@ export const butterflyAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "vieni",
@@ -21328,7 +21328,7 @@ export const butterflyAct1: Act = {
                   "word": "serena",
                   "lemma": "sereno",
                   "pos": "adjective",
-                  "meaning": "feminine singular of sereno"
+                  "meaning": "serene"
                 }
               ]
             },
@@ -21390,7 +21390,7 @@ export const butterflyAct1: Act = {
                   "word": "Quante",
                   "lemma": "quanto",
                   "pos": "particle",
-                  "meaning": "feminine plural of quanto"
+                  "meaning": "How many"
                 },
                 {
                   "word": "stelle",
@@ -21470,7 +21470,7 @@ export const butterflyAct1: Act = {
                   "word": "belle",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful (feminine plural)"
+                  "meaning": "beautiful"
                 }
               ]
             }
@@ -21514,7 +21514,7 @@ export const butterflyAct1: Act = {
                   "word": "Trema",
                   "lemma": "tremare",
                   "pos": "verb",
-                  "meaning": "third-person singular present / second-person singular imperative"
+                  "meaning": "Tremble"
                 },
                 {
                   "word": "brilla",
@@ -21643,7 +21643,7 @@ export const butterflyAct1: Act = {
                   "word": "fissi",
                   "lemma": "fisso",
                   "pos": "adjective",
-                  "meaning": "masculine plural of fisso"
+                  "meaning": "fixed"
                 },
                 {
                   "word": "attenti",
@@ -21686,7 +21686,7 @@ export const butterflyAct1: Act = {
                   "word": "riguardar",
                   "lemma": "riguardare",
                   "pos": "verb",
-                  "meaning": "to concern, regard, be about, deal with, speak to / to take care of, look after"
+                  "meaning": "to concern, regard, be about, deal with, speak to"
                 }
               ]
             },
@@ -21705,7 +21705,7 @@ export const butterflyAct1: Act = {
                   "word": "firmamenti",
                   "lemma": "firmamento",
                   "pos": "noun",
-                  "meaning": "plural of firmamento"
+                  "meaning": "firmaments"
                 },
                 {
                   "word": "via",
@@ -21723,7 +21723,7 @@ export const butterflyAct1: Act = {
                   "word": "lidi",
                   "lemma": "lido",
                   "pos": "noun",
-                  "meaning": "plural of lido"
+                  "meaning": "shores"
                 },
                 {
                   "word": "via",
@@ -21741,7 +21741,7 @@ export const butterflyAct1: Act = {
                   "word": "mare",
                   "lemma": "mare",
                   "pos": "verb",
-                  "meaning": "mare"
+                  "meaning": "sea"
                 }
               ]
             }
@@ -21811,13 +21811,13 @@ export const butterflyAct1: Act = {
                   "word": "serro",
                   "lemma": "serrare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of serrare"
+                  "meaning": "I lock"
                 },
                 {
                   "word": "palpitante",
                   "lemma": "palpitare",
                   "pos": "verb",
-                  "meaning": "present participle of palpitare"
+                  "meaning": "palpitating"
                 },
                 {
                   "word": "Sei",
@@ -21842,7 +21842,7 @@ export const butterflyAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "vien",
@@ -21879,7 +21879,7 @@ export const butterflyAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Vieni",
@@ -21928,19 +21928,19 @@ export const butterflyAct1: Act = {
                   "word": "serro",
                   "lemma": "serrare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of serrare"
+                  "meaning": "I lock"
                 },
                 {
                   "word": "palpitante",
                   "lemma": "palpitare",
                   "pos": "verb",
-                  "meaning": "present participle of palpitare"
+                  "meaning": "palpitating"
                 },
                 {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "vien",
@@ -21983,7 +21983,7 @@ export const butterflyAct1: Act = {
                   "word": "fissi",
                   "lemma": "fisso",
                   "pos": "adjective",
-                  "meaning": "masculine plural of fisso"
+                  "meaning": "fixed"
                 },
                 {
                   "word": "attenti",
@@ -22008,7 +22008,7 @@ export const butterflyAct1: Act = {
                   "word": "sguardi",
                   "lemma": "sguardo",
                   "pos": "noun",
-                  "meaning": "plural of sguardo"
+                  "meaning": "looks"
                 },
                 {
                   "word": "ride",
@@ -22039,7 +22039,7 @@ export const butterflyAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Dolce",
@@ -22150,7 +22150,7 @@ export const butterflyAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "vien",
@@ -22162,7 +22162,7 @@ export const butterflyAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "vieni",
@@ -22187,7 +22187,7 @@ export const butterflyAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "vien",
@@ -22199,7 +22199,7 @@ export const butterflyAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "vien",
@@ -22230,7 +22230,7 @@ export const butterflyAct1: Act = {
                   "word": "Salgono",
                   "lemma": "salire",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of salire"
+                  "meaning": "They go up"
                 },
                 {
                   "word": "dal",
@@ -22254,7 +22254,7 @@ export const butterflyAct1: Act = {
                   "word": "casetta",
                   "lemma": "casa",
                   "pos": "noun",
-                  "meaning": "diminutive of casa"
+                  "meaning": "little house"
                 }
               ]
             }

@@ -46,7 +46,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "turbato",
                   "lemma": "turbare",
                   "pos": "verb",
-                  "meaning": "past participle of turbare"
+                  "meaning": "troubled"
                 }
               ]
             }
@@ -65,7 +65,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "En'ho",
                   "lemma": "En'ho",
                   "pos": "noun",
-                  "meaning": "En'ho"
+                  "meaning": "I have (of it)"
                 },
                 {
                   "word": "ben",
@@ -132,7 +132,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "ottenebrò",
                   "lemma": "ottenebrare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of ottenebrare"
+                  "meaning": "it darkened"
                 },
                 {
                   "word": "la",
@@ -188,7 +188,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c2_l4",
               "original": "Di mia prosapia, dalle sue rovine",
-              "literal": "Of my prosapia, from its ruins",
+              "literal": "Of my lineage, from its ruins",
               "tokens": [
                 {
                   "word": "Di",
@@ -224,7 +224,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "rovine",
                   "lemma": "rovina",
                   "pos": "noun",
-                  "meaning": "plural of rovina"
+                  "meaning": "ruins"
                 }
               ]
             },
@@ -255,7 +255,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "baldanzosa",
                   "lemma": "baldanzoso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of baldanzoso"
+                  "meaning": "bold"
                 },
                 {
                   "word": "e",
@@ -280,7 +280,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Sola",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone (feminine)"
+                  "meaning": "Alone"
                 },
                 {
                   "word": "una",
@@ -310,7 +310,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "puote",
                   "lemma": "puote",
                   "pos": "verb",
-                  "meaning": "archaic form of può, third-person singular present indicative of potere"
+                  "meaning": "can"
                 }
               ]
             },
@@ -347,7 +347,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Lucia",
                   "lemma": "Lucia",
                   "pos": "noun",
-                  "meaning": "Lucia (Mimì's baptismal name)"
+                  "meaning": "Lucia"
                 }
               ]
             },
@@ -360,13 +360,13 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Osa",
                   "lemma": "oso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of oso"
+                  "meaning": "Dare"
                 },
                 {
                   "word": "respinger",
                   "lemma": "respingere",
                   "pos": "verb",
-                  "meaning": "to ward off, to push away, to push back, to repel / to ward off, to push away, to push back, to repel"
+                  "meaning": "to ward off, to push away, to push back, to repel"
                 },
                 {
                   "word": "quella",
@@ -384,7 +384,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "suora",
@@ -440,7 +440,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Dolente",
                   "lemma": "dolere",
                   "pos": "verb",
-                  "meaning": "present participle of dolere"
+                  "meaning": "Sore"
                 }
               ]
             },
@@ -465,7 +465,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "geme",
                   "lemma": "gemere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of gemere"
+                  "meaning": "he moans"
                 },
                 {
                   "word": "sull",
@@ -520,13 +520,13 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "talamo",
                   "lemma": "talamo",
                   "pos": "noun",
-                  "meaning": "thalamus / receptacle"
+                  "meaning": "bridal bed / marriage bed"
                 },
                 {
                   "word": "potria",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "could / might (poetic conditional)"
+                  "meaning": "could / might"
                 }
               ]
             },
@@ -557,13 +557,13 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "rispettiam",
                   "lemma": "rispettare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "respect"
                 },
                 {
                   "word": "un",
@@ -594,7 +594,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "trafitto",
                   "lemma": "trafiggere",
                   "pos": "verb",
-                  "meaning": "past participle of trafiggere"
+                  "meaning": "pierced"
                 },
                 {
                   "word": "dal",
@@ -643,7 +643,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c4_l1",
               "original": "Schivo d' amor? Lucia",
-              "literal": "Slave of love? Lucia",
+              "literal": "Averse to love? Lucia",
               "tokens": [
                 {
                   "word": "Schivo",
@@ -667,7 +667,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Lucia",
                   "lemma": "Lucia",
                   "pos": "noun",
-                  "meaning": "Lucia (Mimì's baptismal name)"
+                  "meaning": "Lucia"
                 }
               ]
             },
@@ -692,7 +692,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "avvampa",
                   "lemma": "avvampare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "blazes"
                 }
               ]
             }
@@ -717,7 +717,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "favelli",
                   "lemma": "favellare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "talk"
                 }
               ]
             }
@@ -767,7 +767,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "udite",
                   "lemma": "udire",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "listen"
                 },
                 {
                   "word": "Ella",
@@ -785,7 +785,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "gía",
                   "lemma": "gía",
                   "pos": "noun",
-                  "meaning": "gía"
+                  "meaning": "yes"
                 },
                 {
                   "word": "colà",
@@ -859,13 +859,13 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Giace",
                   "lemma": "giacere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of giacere"
+                  "meaning": "He lies"
                 },
                 {
                   "word": "sepolta",
                   "lemma": "sepolto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of sepolto"
+                  "meaning": "buried"
                 },
                 {
                   "word": "impetuoso",
@@ -914,7 +914,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "avventa",
                   "lemma": "avventare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "rush"
                 }
               ]
             },
@@ -1062,7 +1062,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "vibrò",
                   "lemma": "vibrare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of vibrare"
+                  "meaning": "vibrated"
                 },
                 {
                   "word": "quel",
@@ -1123,7 +1123,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "ricoprì",
                   "lemma": "ricoprire",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of ricoprire"
+                  "meaning": "he covered"
                 },
                 {
                   "word": "d",
@@ -1160,7 +1160,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Lucia",
                   "lemma": "Lucia",
                   "pos": "noun",
-                  "meaning": "Lucia (Mimì's baptismal name)"
+                  "meaning": "Lucia"
                 },
                 {
                   "word": "forse",
@@ -1222,7 +1222,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "rivide",
                   "lemma": "rivedere",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of rivedere"
+                  "meaning": "he saw again"
                 }
               ]
             }
@@ -1353,7 +1353,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "scovristi",
                   "lemma": "scovrire",
                   "pos": "verb",
-                  "meaning": "second-person singular past historic of scovrire"
+                  "meaning": "scouters"
                 },
                 {
                   "word": "il",
@@ -1434,7 +1434,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "parla",
@@ -1527,7 +1527,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "detesti",
                   "lemma": "detestare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "you hate"
                 }
               ]
             }
@@ -1552,7 +1552,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "potrebbe",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "third-person singular conditional of potere"
+                  "meaning": "could"
                 },
                 {
                   "word": "Edgardo",
@@ -1577,7 +1577,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 }
               ]
             }
@@ -1602,7 +1602,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "dicesti",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "second-person singular past historic of dire"
+                  "meaning": "you said"
                 }
               ]
             }
@@ -1621,13 +1621,13 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Cruda",
                   "lemma": "crudo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of crudo"
+                  "meaning": "Raw"
                 },
                 {
                   "word": "funesta",
                   "lemma": "funesto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of funesto"
+                  "meaning": "fatal"
                 },
                 {
                   "word": "smania",
@@ -1664,7 +1664,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "destata",
                   "lemma": "destato",
                   "pos": "verb",
-                  "meaning": "feminine singular of destato"
+                  "meaning": "awakened"
                 },
                 {
                   "word": "in",
@@ -1800,7 +1800,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "solleva",
                   "lemma": "sollevare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "lift"
                 },
                 {
                   "word": "il",
@@ -1825,7 +1825,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Colma",
                   "lemma": "colmo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of colmo"
+                  "meaning": "Fill"
                 },
                 {
                   "word": "di",
@@ -1874,7 +1874,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "nascéa",
                   "lemma": "nascéa",
                   "pos": "noun",
-                  "meaning": "nascéa"
+                  "meaning": "was born"
                 },
                 {
                   "word": "–",
@@ -1948,7 +1948,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "svelarti",
                   "lemma": "svelarti",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive svelare with ti"
+                  "meaning": "reveal yourself"
                 },
                 {
                   "word": "rea",
@@ -1979,7 +1979,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "colpisse",
                   "lemma": "colpire",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect subjunctive of colpire"
+                  "meaning": "hit"
                 },
                 {
                   "word": "un",
@@ -2133,7 +2133,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "imploro",
                   "lemma": "imploro",
                   "pos": "verb",
-                  "meaning": "imploro"
+                  "meaning": "I implore"
                 }
               ]
             },
@@ -2158,7 +2158,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "smentisci",
                   "lemma": "smentire",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "deny it"
                 },
                 {
                   "word": "o",
@@ -2222,7 +2222,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "omai",
                   "lemma": "omai",
                   "pos": "adverb",
-                  "meaning": "contraction of oggimai"
+                  "meaning": "now"
                 },
                 {
                   "word": "certezza",
@@ -2253,7 +2253,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "tú",
                   "lemma": "tú",
                   "pos": "noun",
-                  "meaning": "tú"
+                  "meaning": "you"
                 }
               ]
             }
@@ -2272,7 +2272,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Narrate",
                   "lemma": "narrare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Narrate"
                 }
               ]
             }
@@ -2322,7 +2322,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "vinti",
                   "lemma": "vinto",
                   "pos": "adjective",
-                  "meaning": "masculine plural of vinto"
+                  "meaning": "won"
                 },
                 {
                   "word": "da",
@@ -2390,7 +2390,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "posammo",
                   "lemma": "posare",
                   "pos": "verb",
-                  "meaning": "first-person plural past historic of posare"
+                  "meaning": "we posed"
                 },
                 {
                   "word": "della",
@@ -2427,7 +2427,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "cadente",
                   "lemma": "cadere",
                   "pos": "verb",
-                  "meaning": "present participle of cadere"
+                  "meaning": "falling"
                 }
               ]
             },
@@ -2458,7 +2458,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "trascorre",
                   "lemma": "trascorrere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of trascorrere"
+                  "meaning": "passes"
                 }
               ]
             },
@@ -2495,7 +2495,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "tacente",
                   "lemma": "tacere",
                   "pos": "verb",
-                  "meaning": "present participle of tacere"
+                  "meaning": "silent"
                 }
               ]
             },
@@ -2551,7 +2551,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Ravvissiam",
                   "lemma": "Ravvissiam",
                   "pos": "noun",
-                  "meaning": "Ravvissiam"
+                  "meaning": "Revive"
                 },
                 {
                   "word": "lo",
@@ -2563,7 +2563,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "sconosciuto",
                   "lemma": "sconoscere",
                   "pos": "verb",
-                  "meaning": "past participle of sconoscere"
+                  "meaning": "unknown"
                 },
                 {
                   "word": "–",
@@ -2619,7 +2619,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "involò",
                   "lemma": "involare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of involare"
+                  "meaning": "flew away"
                 },
                 {
                   "word": "dal",
@@ -2674,7 +2674,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "falconiero",
                   "lemma": "falconiero",
                   "pos": "noun",
-                  "meaning": "falconiero"
+                  "meaning": "falconer"
                 }
               ]
             },
@@ -2848,7 +2848,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "no",
@@ -2872,7 +2872,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "sospendi",
                   "lemma": "sospendere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "suspend"
                 }
               ]
             }
@@ -2915,7 +2915,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "favore",
                   "lemma": "favore",
                   "pos": "verb",
-                  "meaning": "favore"
+                  "meaning": "please"
                 }
               ],
               "grammarNote": "'Pity in his favor speaks in vain.' Enrico vows ruthless vengeance against Edgardo."
@@ -2929,7 +2929,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Miti",
                   "lemma": "mite",
                   "pos": "adjective",
-                  "meaning": "plural of mite"
+                  "meaning": "Myths"
                 },
                 {
                   "word": "sensi",
@@ -3034,7 +3034,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Sciagurati",
                   "lemma": "sciagurato",
                   "pos": "adjective",
-                  "meaning": "masculine plural of sciagurato"
+                  "meaning": "Wretches"
                 },
                 {
                   "word": "il",
@@ -3089,7 +3089,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "rugge",
                   "lemma": "rugge",
                   "pos": "noun",
-                  "meaning": "rugge"
+                  "meaning": "roars"
                 }
               ]
             },
@@ -3108,7 +3108,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "empia",
                   "lemma": "empio",
                   "pos": "adjective",
-                  "meaning": "feminine of empio"
+                  "meaning": "wicked"
                 },
                 {
                   "word": "fiamma",
@@ -3157,13 +3157,13 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "sangue",
                   "lemma": "sangue",
                   "pos": "verb",
-                  "meaning": "sangue"
+                  "meaning": "blood"
                 },
                 {
                   "word": "spegnerò",
                   "lemma": "spegnere",
                   "pos": "verb",
-                  "meaning": "first-person singular future of spegnere / first-person singular future of spegnare"
+                  "meaning": "I will turn it off"
                 }
               ]
             }
@@ -3184,7 +3184,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "qual",
@@ -3233,7 +3233,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "circondò",
                   "lemma": "circondare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of circondare"
+                  "meaning": "surrounded"
                 }
               ]
             },
@@ -3314,7 +3314,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "ira",
                   "lemma": "ira",
                   "pos": "verb",
-                  "meaning": "ira"
+                  "meaning": "anger"
                 },
                 {
                   "word": "tua",
@@ -3352,7 +3352,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "qual",
@@ -3364,7 +3364,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "nembo",
                   "lemma": "nembo",
                   "pos": "noun",
-                  "meaning": "large dark rain cloud, nimbus / large group of people or things"
+                  "meaning": "large dark rain cloud, nimbus"
                 },
                 {
                   "word": "di",
@@ -3401,7 +3401,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "circondò",
                   "lemma": "circondare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of circondare"
+                  "meaning": "surrounded"
                 }
               ]
             }
@@ -3460,7 +3460,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "tremar",
                   "lemma": "tremar",
                   "pos": "verb",
-                  "meaning": "apocopic form of tremare"
+                  "meaning": "tremble"
                 },
                 {
                   "word": "non",
@@ -3472,13 +3472,13 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "veggo",
                   "lemma": "veggo",
                   "pos": "verb",
-                  "meaning": "veggo"
+                  "meaning": "I see"
                 },
                 {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "tu",
@@ -3521,7 +3521,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "ardendo",
                   "lemma": "ardere",
                   "pos": "verb",
-                  "meaning": "gerund of ardere"
+                  "meaning": "burning"
                 }
               ]
             },
@@ -3558,7 +3558,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "amata",
                   "lemma": "amato",
                   "pos": "verb",
-                  "meaning": "feminine singular of amato"
+                  "meaning": "beloved"
                 },
                 {
                   "word": "donna",
@@ -3583,7 +3583,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "trafisse",
                   "lemma": "trafiggere",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of trafiggere"
+                  "meaning": "pierced"
                 },
                 {
                   "word": "l",
@@ -3595,13 +3595,13 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "infelice",
                   "lemma": "infelice",
                   "pos": "verb",
-                  "meaning": "infelice"
+                  "meaning": "unhappy"
                 },
                 {
                   "word": "cadde",
                   "lemma": "cadere",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of cadere"
+                  "meaning": "fell"
                 }
               ]
             },
@@ -3638,13 +3638,13 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "rimanea",
                   "lemma": "rimanea",
                   "pos": "noun",
-                  "meaning": "rimanea"
+                  "meaning": "remained"
                 },
                 {
                   "word": "sepolta",
                   "lemma": "sepolto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of sepolto"
+                  "meaning": "buried"
                 }
               ]
             },
@@ -3663,7 +3663,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "appare",
                   "lemma": "appare",
                   "pos": "verb",
-                  "meaning": "appare"
+                  "meaning": "appears"
                 },
                 {
                   "word": "l",
@@ -3738,7 +3738,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Regnava",
                   "lemma": "regnare",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect indicative of regnare"
+                  "meaning": "He reigned"
                 },
                 {
                   "word": "nel",
@@ -3764,7 +3764,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Alta",
                   "lemma": "alto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of alto"
+                  "meaning": "High"
                 },
                 {
                   "word": "la",
@@ -3801,7 +3801,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Colpià",
                   "lemma": "Colpià",
                   "pos": "noun",
-                  "meaning": "Colpià"
+                  "meaning": "Hit it"
                 },
                 {
                   "word": "la",
@@ -3850,7 +3850,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "tetra",
                   "lemma": "tetro",
                   "pos": "adjective",
-                  "meaning": "feminine singular of tetro"
+                  "meaning": "gloomy"
                 },
                 {
                   "word": "luna",
@@ -3998,7 +3998,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "mé",
                   "lemma": "mé",
                   "pos": "noun",
-                  "meaning": "mé"
+                  "meaning": "me"
                 }
               ]
             },
@@ -4066,7 +4066,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "vedèa",
                   "lemma": "vedèa",
                   "pos": "noun",
-                  "meaning": "vedèa"
+                  "meaning": "see"
                 }
               ]
             },
@@ -4116,7 +4116,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Chiamarmi",
                   "lemma": "chiamarmi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive chiamare with mi / Compound of chiamare and mi."
+                  "meaning": "Call me"
                 },
                 {
                   "word": "a",
@@ -4184,13 +4184,13 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "rapida",
                   "lemma": "rapida",
                   "pos": "verb",
-                  "meaning": "rapida"
+                  "meaning": "quick"
                 },
                 {
                   "word": "sgombrò",
                   "lemma": "sgombrare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of sgombrare"
+                  "meaning": "he cleared out"
                 }
               ]
             },
@@ -4233,7 +4233,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "limpida",
                   "lemma": "limpido",
                   "pos": "adjective",
-                  "meaning": "feminine singular of limpido"
+                  "meaning": "clear"
                 }
               ]
             },
@@ -4252,13 +4252,13 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "sangue",
                   "lemma": "sangue",
                   "pos": "verb",
-                  "meaning": "sangue"
+                  "meaning": "blood"
                 },
                 {
                   "word": "rosseggiò",
                   "lemma": "rosseggiare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of rosseggiare"
+                  "meaning": "he blushed"
                 }
               ]
             }
@@ -4313,7 +4313,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "tristi",
                   "lemma": "triste",
                   "pos": "adjective",
-                  "meaning": "plural of triste"
+                  "meaning": "sad"
                 }
               ]
             },
@@ -4344,7 +4344,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "presagi",
                   "lemma": "presagio",
                   "pos": "noun",
-                  "meaning": "plural of presagio"
+                  "meaning": "omens"
                 },
                 {
                   "word": "intendo",
@@ -4363,25 +4363,25 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Lucia",
                   "lemma": "Lucia",
                   "pos": "noun",
-                  "meaning": "Lucia (Mimì's baptismal name)"
+                  "meaning": "Lucia"
                 },
                 {
                   "word": "Lucia",
                   "lemma": "Lucia",
                   "pos": "noun",
-                  "meaning": "Lucia (Mimì's baptismal name)"
+                  "meaning": "Lucia"
                 },
                 {
                   "word": "desisti",
                   "lemma": "desistere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "give up"
                 }
               ]
             },
@@ -4412,7 +4412,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "cosi",
                   "lemma": "cosi",
                   "pos": "verb",
-                  "meaning": "cosi"
+                  "meaning": "like this"
                 },
                 {
                   "word": "tremendo",
@@ -4523,7 +4523,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "rapita",
                   "lemma": "rapito",
                   "pos": "adjective",
-                  "meaning": "feminine singular of rapito"
+                  "meaning": "kidnapped"
                 },
                 {
                   "word": "in",
@@ -4622,7 +4622,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "eterna",
                   "lemma": "eterno",
                   "pos": "adjective",
-                  "meaning": "feminine singular of eterno"
+                  "meaning": "eternal"
                 },
                 {
                   "word": "fê",
@@ -4647,7 +4647,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "affanni",
                   "lemma": "affanno",
                   "pos": "noun",
-                  "meaning": "plural of affanno"
+                  "meaning": "worries"
                 },
                 {
                   "word": "miei",
@@ -4678,7 +4678,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "diviene",
                   "lemma": "divenire",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of divenire"
+                  "meaning": "becomes"
                 },
                 {
                   "word": "il",
@@ -4703,7 +4703,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Parmi",
                   "lemma": "par",
                   "pos": "verb",
-                  "meaning": "apocopic form of pare: third-person singular present indicative of parere (mi: me)"
+                  "meaning": "Parmesan"
                 },
                 {
                   "word": "che",
@@ -4752,7 +4752,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "schiuda",
                   "lemma": "schiudere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "hatch"
                 },
                 {
                   "word": "il",
@@ -4832,7 +4832,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "apprestano",
                   "lemma": "apprestare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of apprestare"
+                  "meaning": "they prepare"
                 },
                 {
                   "word": "per",
@@ -4872,7 +4872,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Lucia",
                   "lemma": "Lucia",
                   "pos": "noun",
-                  "meaning": "Lucia (Mimì's baptismal name)"
+                  "meaning": "Lucia"
                 },
                 {
                   "word": "perdona",
@@ -4909,7 +4909,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "inusitata",
                   "lemma": "inusitato",
                   "pos": "adjective",
-                  "meaning": "feminine singular of inusitato"
+                  "meaning": "unusual"
                 }
               ]
             },
@@ -4928,7 +4928,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "vederti",
                   "lemma": "vederti",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive vedere with ti"
+                  "meaning": "see you"
                 },
                 {
                   "word": "chiede",
@@ -4983,7 +4983,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "trasse",
                   "lemma": "trarre",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of trarre"
+                  "meaning": "he drew"
                 },
                 {
                   "word": "Pria",
@@ -5013,7 +5013,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "biancheggi",
                   "lemma": "biancheggiare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "whitening"
                 }
               ]
             },
@@ -5038,7 +5038,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "novella",
                   "lemma": "novello",
                   "pos": "adjective",
-                  "meaning": "feminine singular of novello"
+                  "meaning": "novel"
                 },
                 {
                   "word": "dalle",
@@ -5050,13 +5050,13 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "patrie",
                   "lemma": "patrio",
                   "pos": "adjective",
-                  "meaning": "feminine plural of patrio"
+                  "meaning": "homelands"
                 },
                 {
                   "word": "sponde",
                   "lemma": "sponda",
                   "pos": "noun",
-                  "meaning": "plural of sponda"
+                  "meaning": "banks"
                 }
               ]
             },
@@ -5125,13 +5125,13 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "franchi",
                   "lemma": "franco",
                   "pos": "adjective",
-                  "meaning": "masculine plural of franco"
+                  "meaning": "francs"
                 },
                 {
                   "word": "lidi",
                   "lemma": "lido",
                   "pos": "noun",
-                  "meaning": "plural of lido"
+                  "meaning": "shores"
                 },
                 {
                   "word": "amici",
@@ -5150,7 +5150,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Sciolgo",
                   "lemma": "sciogliere",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of sciogliere"
+                  "meaning": "I dissolve"
                 },
                 {
                   "word": "le",
@@ -5162,7 +5162,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "vele",
                   "lemma": "vela",
                   "pos": "noun",
-                  "meaning": "plural of vela"
+                  "meaning": "sails"
                 },
                 {
                   "word": "ivi",
@@ -5174,7 +5174,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "trattar",
                   "lemma": "trattare",
                   "pos": "verb",
-                  "meaning": "to treat, to handle, to deal with / to handle, to transact, to negotiate, to discuss"
+                  "meaning": "to treat, to handle, to deal with"
                 },
                 {
                   "word": "m",
@@ -5211,7 +5211,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "sorti",
                   "lemma": "sorte",
                   "pos": "noun",
-                  "meaning": "plural of sorte"
+                  "meaning": "fate"
                 },
                 {
                   "word": "della",
@@ -5273,7 +5273,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Abbandoni",
                   "lemma": "abbandono",
                   "pos": "noun",
-                  "meaning": "plural of abbandono"
+                  "meaning": "Dropouts"
                 },
                 {
                   "word": "così",
@@ -5310,7 +5310,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "lasciarti",
                   "lemma": "lasciarti",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive lasciare with ti"
+                  "meaning": "leave you"
                 }
               ]
             },
@@ -5323,7 +5323,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Asthon",
                   "lemma": "Asthon",
                   "pos": "noun",
-                  "meaning": "Asthon"
+                  "meaning": "Ashton"
                 },
                 {
                   "word": "mi",
@@ -5335,7 +5335,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "vegga",
                   "lemma": "vedere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "see"
                 },
                 {
                   "word": "io",
@@ -5347,13 +5347,13 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "stenderò",
                   "lemma": "stendere",
                   "pos": "verb",
-                  "meaning": "first-person singular future of stendere"
+                  "meaning": "I'll lay it down"
                 },
                 {
                   "word": "placato",
                   "lemma": "placare",
                   "pos": "verb",
-                  "meaning": "past participle of placare"
+                  "meaning": "appeased"
                 }
               ]
             },
@@ -5451,7 +5451,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "chiederò",
                   "lemma": "chiedere",
                   "pos": "verb",
-                  "meaning": "first-person singular future of chiedere"
+                  "meaning": "I'll ask"
                 }
               ]
             }
@@ -5489,7 +5489,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "no",
@@ -5501,7 +5501,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "rimanga",
                   "lemma": "rimanere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "stay"
                 },
                 {
                   "word": "nel",
@@ -5519,7 +5519,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "sepolto",
                   "lemma": "seppellire",
                   "pos": "verb",
-                  "meaning": "past participle of seppellire"
+                  "meaning": "buried"
                 }
               ]
             },
@@ -5532,7 +5532,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Peror",
                   "lemma": "perorare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of perorare"
+                  "meaning": "Peror"
                 },
                 {
                   "word": "l",
@@ -5625,13 +5625,13 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "De",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "alternative form of di"
+                  "meaning": "De"
                 },
                 {
                   "word": "mali",
                   "lemma": "mali",
                   "pos": "noun",
-                  "meaning": "Mali"
+                  "meaning": "evils"
                 },
                 {
                   "word": "miei",
@@ -5680,7 +5680,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "tolse",
                   "lemma": "togliere",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of togliere"
+                  "meaning": "removed"
                 },
                 {
                   "word": "il",
@@ -5828,7 +5828,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "intera",
                   "lemma": "intero",
                   "pos": "adjective",
-                  "meaning": "feminine singular of intero"
+                  "meaning": "whole"
                 },
                 {
                   "word": "il",
@@ -5840,7 +5840,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "sangue",
                   "lemma": "sangue",
                   "pos": "verb",
-                  "meaning": "sangue"
+                  "meaning": "blood"
                 },
                 {
                   "word": "mio",
@@ -5871,7 +5871,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "abborre",
                   "lemma": "abborrire",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of abborrire"
+                  "meaning": "abhors"
                 }
               ]
             },
@@ -5884,7 +5884,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "LUCIA",
                   "lemma": "Lucia",
                   "pos": "noun",
-                  "meaning": "Lucia (Mimì's baptismal name)"
+                  "meaning": "Lucia"
                 }
               ]
             },
@@ -5921,13 +5921,13 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "ira",
                   "lemma": "ira",
                   "pos": "verb",
-                  "meaning": "ira"
+                  "meaning": "anger"
                 },
                 {
                   "word": "estrema",
                   "lemma": "estremo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of estremo"
+                  "meaning": "extreme"
                 }
               ]
             }
@@ -5976,7 +5976,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "scorre",
                   "lemma": "scorrere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of scorrere"
+                  "meaning": "it flows"
                 }
               ]
             },
@@ -5995,7 +5995,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "odì",
                   "lemma": "odì",
                   "pos": "noun",
-                  "meaning": "odì"
+                  "meaning": "hate it"
                 }
               ]
             }
@@ -6051,7 +6051,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "trema",
                   "lemma": "tremare",
                   "pos": "verb",
-                  "meaning": "third-person singular present / second-person singular imperative"
+                  "meaning": "trembles"
                 }
               ]
             },
@@ -6082,7 +6082,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "rinserra",
                   "lemma": "rinserrare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "closes"
                 }
               ],
               "grammarNote": "'Upon the tomb that encloses my betrayed father.' Edgardo recalls his solemn oath of vengeance against the Ashtons."
@@ -6102,7 +6102,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "tradito",
                   "lemma": "tradire",
                   "pos": "verb",
-                  "meaning": "past participle of tradire"
+                  "meaning": "betrayed"
                 },
                 {
                   "word": "genitore",
@@ -6133,13 +6133,13 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "sangue",
                   "lemma": "sangue",
                   "pos": "verb",
-                  "meaning": "sangue"
+                  "meaning": "blood"
                 },
                 {
                   "word": "eterna",
                   "lemma": "eterno",
                   "pos": "adjective",
-                  "meaning": "feminine singular of eterno"
+                  "meaning": "eternal"
                 },
                 {
                   "word": "guerra",
@@ -6164,7 +6164,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "giurài",
                   "lemma": "giurài",
                   "pos": "noun",
-                  "meaning": "giurài"
+                  "meaning": "I will swear"
                 },
                 {
                   "word": "nel",
@@ -6231,7 +6231,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "nacque",
                   "lemma": "nascere",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of nascere"
+                  "meaning": "was born"
                 }
               ]
             },
@@ -6268,13 +6268,13 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "ira",
                   "lemma": "ira",
                   "pos": "verb",
-                  "meaning": "ira"
+                  "meaning": "anger"
                 },
                 {
                   "word": "tacque",
                   "lemma": "tacere",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of tacere"
+                  "meaning": "he was silent"
                 }
               ]
             },
@@ -6342,7 +6342,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "compirlo",
                   "lemma": "compir",
                   "pos": "verb",
-                  "meaning": "apocopic form of compire (lo: him / it)"
+                  "meaning": "complete it"
                 },
                 {
                   "word": "ancor",
@@ -6379,7 +6379,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "placa",
                   "lemma": "placare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "appease"
                 },
                 {
                   "word": "deh",
@@ -6397,7 +6397,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "frena",
                   "lemma": "frenare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "brake"
                 }
               ]
             },
@@ -6416,7 +6416,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "tradirne",
                   "lemma": "tradirne",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive tradire with ne"
+                  "meaning": "betray it"
                 },
                 {
                   "word": "un",
@@ -6508,7 +6508,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "mora",
                   "lemma": "mora",
                   "pos": "noun",
-                  "meaning": "mulberry ; fruit of a plant of the genus Morus / blackberry , and similar fruits such as loganberry; fruit of a plant of the genus Rubus"
+                  "meaning": "mulberry ; fruit of a plant of the genus Morus"
                 },
                 {
                   "word": "di",
@@ -6533,19 +6533,19 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Ceda",
                   "lemma": "cedere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "Give in"
                 },
                 {
                   "word": "ceda",
                   "lemma": "cedere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "give in"
                 },
                 {
                   "word": "ogn",
                   "lemma": "ogne",
                   "pos": "particle",
-                  "meaning": "alternative form of ogni"
+                  "meaning": "every"
                 },
                 {
                   "word": "altro",
@@ -6588,7 +6588,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "infiammi",
                   "lemma": "infiammare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "inflame"
                 },
                 {
                   "word": "il",
@@ -6613,7 +6613,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "il",
@@ -6643,7 +6643,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "piû",
                   "lemma": "piû",
                   "pos": "noun",
-                  "meaning": "piû"
+                  "meaning": "more"
                 },
                 {
                   "word": "santo",
@@ -6662,7 +6662,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "De",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "alternative form of di"
+                  "meaning": "De"
                 },
                 {
                   "word": "tuoi",
@@ -6674,7 +6674,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "voti",
                   "lemma": "votare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "votes"
                 },
                 {
                   "word": "è",
@@ -6735,7 +6735,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "eterna",
                   "lemma": "eterno",
                   "pos": "adjective",
-                  "meaning": "feminine singular of eterno"
+                  "meaning": "eternal"
                 },
                 {
                   "word": "fede",
@@ -6852,7 +6852,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "ara",
                   "lemma": "ara",
                   "pos": "noun",
-                  "meaning": "the base upon which objects were sacrificed to the gods by fire / pyre"
+                  "meaning": "altar"
                 },
                 {
                   "word": "è",
@@ -6907,7 +6907,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "unisco",
                   "lemma": "unire",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of unire"
+                  "meaning": "I merge"
                 },
                 {
                   "word": "il",
@@ -7006,7 +7006,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "voti",
                   "lemma": "votare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "votes"
                 },
                 {
                   "word": "amore",
@@ -7018,7 +7018,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "invoco",
                   "lemma": "invocare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of invocare"
+                  "meaning": "I invoke"
                 }
               ]
             }
@@ -7049,13 +7049,13 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "voti",
                   "lemma": "votare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "votes"
                 },
                 {
                   "word": "invoco",
                   "lemma": "invocare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of invocare"
+                  "meaning": "I invoke"
                 },
                 {
                   "word": "il",
@@ -7086,7 +7086,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Porrà",
                   "lemma": "porre",
                   "pos": "verb",
-                  "meaning": "third-person singular future of porre"
+                  "meaning": "Will ask"
                 },
                 {
                   "word": "fine",
@@ -7172,13 +7172,13 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Separarci",
                   "lemma": "separarci",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive separare with ci"
+                  "meaning": "Separate us"
                 },
                 {
                   "word": "omai",
                   "lemma": "omai",
                   "pos": "adverb",
-                  "meaning": "contraction of oggimai"
+                  "meaning": "now"
                 },
                 {
                   "word": "conviene",
@@ -7227,7 +7227,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "funesta",
                   "lemma": "funesto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of funesto"
+                  "meaning": "fatal"
                 }
               ]
             },
@@ -7350,7 +7350,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "talor",
@@ -7405,7 +7405,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "messaggiero",
                   "lemma": "messaggiero",
                   "pos": "noun",
-                  "meaning": "alternative form of messaggero"
+                  "meaning": "messenger"
                 }
               ]
             },
@@ -7455,13 +7455,13 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "speranza",
                   "lemma": "speranza",
                   "pos": "verb",
-                  "meaning": "speranza"
+                  "meaning": "hope"
                 },
                 {
                   "word": "nudrirò",
                   "lemma": "nudrirò",
                   "pos": "noun",
-                  "meaning": "nudrirò"
+                  "meaning": "I will feed"
                 }
               ]
             }
@@ -7535,7 +7535,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "serberò",
                   "lemma": "serbare",
                   "pos": "verb",
-                  "meaning": "first-person singular future of serbare"
+                  "meaning": "I will keep"
                 }
               ]
             }
@@ -7554,7 +7554,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Veranno",
                   "lemma": "Veranno",
                   "pos": "noun",
-                  "meaning": "Veranno"
+                  "meaning": "They will come"
                 },
                 {
                   "word": "a",
@@ -7609,7 +7609,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "ardenti",
                   "lemma": "ardente",
                   "pos": "adjective",
-                  "meaning": "plural of ardente"
+                  "meaning": "burning"
                 }
               ]
             },
@@ -7671,7 +7671,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "alternative form of di"
+                  "meaning": "de"
                 },
                 {
                   "word": "miei",
@@ -7696,7 +7696,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Pensando",
                   "lemma": "pensare",
                   "pos": "verb",
-                  "meaning": "gerund of pensare"
+                  "meaning": "Thinking"
                 },
                 {
                   "word": "ch",
@@ -7720,7 +7720,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "gemiti",
                   "lemma": "gemito",
                   "pos": "noun",
-                  "meaning": "plural of gemito"
+                  "meaning": "moans"
                 }
               ]
             },
@@ -7770,7 +7770,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Spargi",
                   "lemma": "spargere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "Spread"
                 },
                 {
                   "word": "una",
@@ -7782,13 +7782,13 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "mesta",
                   "lemma": "mesto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of mesto"
+                  "meaning": "sad"
                 },
                 {
                   "word": "lagrima",
                   "lemma": "lagrima",
                   "pos": "noun",
-                  "meaning": "alternative form of lacrima"
+                  "meaning": "tears"
                 }
               ]
             },
@@ -7882,7 +7882,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Rammentati",
                   "lemma": "rammentarsi",
                   "pos": "verb",
-                  "meaning": "second-person singular imperative of rammentarsi"
+                  "meaning": "Remember"
                 }
               ]
             },

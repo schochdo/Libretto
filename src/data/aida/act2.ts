@@ -44,7 +44,7 @@ export const aidaAct2: Act = {
                   "word": "gl'inni",
                   "lemma": "gl'inni",
                   "pos": "noun",
-                  "meaning": "gl'inni"
+                  "meaning": "the hymns"
                 },
                 {
                   "word": "e",
@@ -62,7 +62,7 @@ export const aidaAct2: Act = {
                   "word": "plausi",
                   "lemma": "plauso",
                   "pos": "noun",
-                  "meaning": "plural of plauso"
+                  "meaning": "applause"
                 }
               ]
             },
@@ -155,7 +155,7 @@ export const aidaAct2: Act = {
                   "word": "Fulgente",
                   "lemma": "fulgere",
                   "pos": "verb",
-                  "meaning": "present participle of fulgere"
+                  "meaning": "Shining"
                 },
                 {
                   "word": "al",
@@ -229,7 +229,7 @@ export const aidaAct2: Act = {
                   "word": "Contesti",
                   "lemma": "contestare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "Contexts"
                 },
                 {
                   "word": "al",
@@ -241,7 +241,7 @@ export const aidaAct2: Act = {
                   "word": "lauri",
                   "lemma": "lauro",
                   "pos": "noun",
-                  "meaning": "plural of lauro"
+                  "meaning": "lauri"
                 },
                 {
                   "word": "i",
@@ -266,7 +266,7 @@ export const aidaAct2: Act = {
                   "word": "Suonin",
                   "lemma": "suonare",
                   "pos": "verb",
-                  "meaning": "third-person plural present subjunctive / third-person plural imperative"
+                  "meaning": "Soundin"
                 },
                 {
                   "word": "di",
@@ -290,7 +290,7 @@ export const aidaAct2: Act = {
                   "word": "cantici",
                   "lemma": "cantico",
                   "pos": "noun",
-                  "meaning": "plural of cantico"
+                  "meaning": "songs"
                 }
               ]
             },
@@ -309,7 +309,7 @@ export const aidaAct2: Act = {
                   "word": "cantici",
                   "lemma": "cantico",
                   "pos": "noun",
-                  "meaning": "plural of cantico"
+                  "meaning": "songs"
                 },
                 {
                   "word": "d",
@@ -340,7 +340,7 @@ export const aidaAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Vieni",
@@ -370,7 +370,7 @@ export const aidaAct2: Act = {
                   "word": "inebria",
                   "lemma": "inebriare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "inebriates"
                 }
               ]
             },
@@ -383,7 +383,7 @@ export const aidaAct2: Act = {
                   "word": "Fammi",
                   "lemma": "fammi",
                   "pos": "verb",
-                  "meaning": "compound of fa', the second-person singular imperative form of fare, with mi"
+                  "meaning": "Do me"
                 },
                 {
                   "word": "beato",
@@ -444,7 +444,7 @@ export const aidaAct2: Act = {
                   "word": "barbare",
                   "lemma": "barbaro",
                   "pos": "adjective",
-                  "meaning": "feminine plural of barbaro"
+                  "meaning": "barbaric"
                 }
               ]
             },
@@ -457,7 +457,7 @@ export const aidaAct2: Act = {
                   "word": "Orde",
                   "lemma": "orda",
                   "pos": "noun",
-                  "meaning": "plural of orda"
+                  "meaning": "Hordes"
                 },
                 {
                   "word": "dello",
@@ -469,7 +469,7 @@ export const aidaAct2: Act = {
                   "word": "stranier",
                   "lemma": "straniero",
                   "pos": "adjective",
-                  "meaning": "feminine plural of straniero"
+                  "meaning": "foreigner"
                 }
               ]
             },
@@ -494,7 +494,7 @@ export const aidaAct2: Act = {
                   "word": "sparvero",
                   "lemma": "sparire and sparere",
                   "pos": "verb",
-                  "meaning": "third-person plural past historic of sparire and sparere"
+                  "meaning": "they disappeared"
                 }
               ]
             },
@@ -525,7 +525,7 @@ export const aidaAct2: Act = {
                   "word": "guerrier",
                   "lemma": "guerrier",
                   "pos": "noun",
-                  "meaning": "guerrier"
+                  "meaning": "warrior"
                 }
               ]
             },
@@ -575,7 +575,7 @@ export const aidaAct2: Act = {
                   "word": "Raccogli",
                   "lemma": "raccogliere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "Collect"
                 },
                 {
                   "word": "o",
@@ -606,7 +606,7 @@ export const aidaAct2: Act = {
                   "word": "arrise",
                   "lemma": "arridere",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of arridere"
+                  "meaning": "he smiled"
                 },
                 {
                   "word": "la",
@@ -637,7 +637,7 @@ export const aidaAct2: Act = {
                   "word": "arriderà",
                   "lemma": "arridere",
                   "pos": "verb",
-                  "meaning": "third-person singular future of arridere"
+                  "meaning": "will smile"
                 },
                 {
                   "word": "l",
@@ -668,7 +668,7 @@ export const aidaAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Vieni",
@@ -692,7 +692,7 @@ export const aidaAct2: Act = {
                   "word": "ravvivami",
                   "lemma": "ravvivare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative (mi: me)"
+                  "meaning": "revive me"
                 }
               ]
             },
@@ -785,7 +785,7 @@ export const aidaAct2: Act = {
                   "word": "Contesti",
                   "lemma": "contestare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "Contexts"
                 },
                 {
                   "word": "ai",
@@ -797,7 +797,7 @@ export const aidaAct2: Act = {
                   "word": "lauri",
                   "lemma": "lauro",
                   "pos": "noun",
-                  "meaning": "plural of lauro"
+                  "meaning": "lauri"
                 },
                 {
                   "word": "i",
@@ -822,7 +822,7 @@ export const aidaAct2: Act = {
                   "word": "Suonin",
                   "lemma": "suonare",
                   "pos": "verb",
-                  "meaning": "third-person plural present subjunctive / third-person plural imperative"
+                  "meaning": "Soundin"
                 },
                 {
                   "word": "di",
@@ -846,7 +846,7 @@ export const aidaAct2: Act = {
                   "word": "cantici",
                   "lemma": "cantico",
                   "pos": "noun",
-                  "meaning": "plural of cantico"
+                  "meaning": "songs"
                 }
               ]
             },
@@ -865,7 +865,7 @@ export const aidaAct2: Act = {
                   "word": "cantici",
                   "lemma": "cantico",
                   "pos": "noun",
-                  "meaning": "plural of cantico"
+                  "meaning": "songs"
                 },
                 {
                   "word": "d",
@@ -898,7 +898,7 @@ export const aidaAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "vieni",
@@ -928,7 +928,7 @@ export const aidaAct2: Act = {
                   "word": "inebria",
                   "lemma": "inebriare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "inebriates"
                 }
               ]
             },
@@ -941,7 +941,7 @@ export const aidaAct2: Act = {
                   "word": "Fammi",
                   "lemma": "fammi",
                   "pos": "verb",
-                  "meaning": "compound of fa', the second-person singular imperative form of fare, with mi"
+                  "meaning": "Do me"
                 },
                 {
                   "word": "beato",
@@ -1002,7 +1002,7 @@ export const aidaAct2: Act = {
                   "word": "avanza",
                   "lemma": "avanzare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "advance"
                 }
               ]
             },
@@ -1021,7 +1021,7 @@ export const aidaAct2: Act = {
                   "word": "de'vinti",
                   "lemma": "de'vinti",
                   "pos": "noun",
-                  "meaning": "de'vinti"
+                  "meaning": "of the vanquished"
                 },
                 {
                   "word": "il",
@@ -1057,7 +1057,7 @@ export const aidaAct2: Act = {
                   "word": "sacro",
                   "lemma": "sacro",
                   "pos": "verb",
-                  "meaning": "sacro"
+                  "meaning": "sacred"
                 }
               ]
             }
@@ -1084,7 +1084,7 @@ export const aidaAct2: Act = {
                   "word": "rivederla",
                   "lemma": "rivederla",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive rivedere with la"
+                  "meaning": "see her again"
                 },
                 {
                   "word": "il",
@@ -1170,7 +1170,7 @@ export const aidaAct2: Act = {
                   "word": "squarci",
                   "lemma": "squarciare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "gashes"
                 },
                 {
                   "word": "alfine",
@@ -1219,13 +1219,13 @@ export const aidaAct2: Act = {
                   "word": "a'tuoi",
                   "lemma": "a'tuoi",
                   "pos": "noun",
-                  "meaning": "a'tuoi"
+                  "meaning": "to yours"
                 },
                 {
                   "word": "funesta",
                   "lemma": "funesto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of funesto"
+                  "meaning": "fatal"
                 }
               ]
             },
@@ -1238,7 +1238,7 @@ export const aidaAct2: Act = {
                   "word": "Povera",
                   "lemma": "povero",
                   "pos": "adjective",
-                  "meaning": "poor (feminine)"
+                  "meaning": "Poor"
                 },
                 {
                   "word": "Aida",
@@ -1256,7 +1256,7 @@ export const aidaAct2: Act = {
                   "word": "lutto",
                   "lemma": "lutto",
                   "pos": "verb",
-                  "meaning": "lutto"
+                  "meaning": "mourning"
                 }
               ]
             },
@@ -1305,7 +1305,7 @@ export const aidaAct2: Act = {
                   "word": "divido",
                   "lemma": "dividere",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of dividere"
+                  "meaning": "I divide"
                 }
               ]
             },
@@ -1385,7 +1385,7 @@ export const aidaAct2: Act = {
                   "word": "Vivrai",
                   "lemma": "vivere",
                   "pos": "verb",
-                  "meaning": "second-person singular future of vivere"
+                  "meaning": "You will live"
                 },
                 {
                   "word": "felice",
@@ -1422,7 +1422,7 @@ export const aidaAct2: Act = {
                   "word": "poss'io",
                   "lemma": "poss'io",
                   "pos": "noun",
-                  "meaning": "poss'io"
+                  "meaning": "I can"
                 }
               ]
             },
@@ -1471,7 +1471,7 @@ export const aidaAct2: Act = {
                   "word": "ignota",
                   "lemma": "ignoto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of ignoto"
+                  "meaning": "unknown"
                 }
               ]
             },
@@ -1532,7 +1532,7 @@ export const aidaAct2: Act = {
                   "word": "fratelli",
                   "lemma": "fratello",
                   "pos": "noun",
-                  "meaning": "plural of fratello"
+                  "meaning": "brothers"
                 }
               ]
             }
@@ -1563,7 +1563,7 @@ export const aidaAct2: Act = {
                   "word": "compagnio",
                   "lemma": "compagnio",
                   "pos": "noun",
-                  "meaning": "compagnio"
+                  "meaning": "companion"
                 },
                 {
                   "word": "pure",
@@ -1606,7 +1606,7 @@ export const aidaAct2: Act = {
                   "word": "mali",
                   "lemma": "mali",
                   "pos": "noun",
-                  "meaning": "Mali"
+                  "meaning": "evils"
                 },
                 {
                   "word": "di",
@@ -1624,7 +1624,7 @@ export const aidaAct2: Act = {
                   "word": "Sanerà",
                   "lemma": "sanare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of sanare"
+                  "meaning": "It will heal"
                 },
                 {
                   "word": "il",
@@ -1765,7 +1765,7 @@ export const aidaAct2: Act = {
                   "word": "Gaudio",
                   "lemma": "gaudio",
                   "pos": "noun",
-                  "meaning": "overjoy, ecstasy, especially of spiritual or religious nature / joy, happiness"
+                  "meaning": "overjoy, ecstasy, especially of spiritual or religious nature"
                 },
                 {
                   "word": "tormento",
@@ -1827,7 +1827,7 @@ export const aidaAct2: Act = {
                   "word": "dolori",
                   "lemma": "dolore",
                   "pos": "noun",
-                  "meaning": "plural of dolore"
+                  "meaning": "pains"
                 },
                 {
                   "word": "la",
@@ -1921,7 +1921,7 @@ export const aidaAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "quel",
@@ -1958,7 +1958,7 @@ export const aidaAct2: Act = {
                   "word": "Svelan",
                   "lemma": "svelare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of svelare"
+                  "meaning": "Svelan"
                 },
                 {
                   "word": "l",
@@ -1970,7 +1970,7 @@ export const aidaAct2: Act = {
                   "word": "arcana",
                   "lemma": "arcano",
                   "pos": "adjective",
-                  "meaning": "feminine singular of arcano"
+                  "meaning": "arcane"
                 },
                 {
                   "word": "febbre",
@@ -2007,13 +2007,13 @@ export const aidaAct2: Act = {
                   "word": "interrogarla",
                   "lemma": "interrogarla",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive interrogare with la"
+                  "meaning": "question her"
                 },
                 {
                   "word": "quasi",
                   "lemma": "quasi",
                   "pos": "verb",
-                  "meaning": "quasi"
+                  "meaning": "almost"
                 },
                 {
                   "word": "ho",
@@ -2038,7 +2038,7 @@ export const aidaAct2: Act = {
                   "word": "Divido",
                   "lemma": "dividere",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of dividere"
+                  "meaning": "I divide"
                 },
                 {
                   "word": "l",
@@ -2124,7 +2124,7 @@ export const aidaAct2: Act = {
                   "word": "gentil",
                   "lemma": "gentil",
                   "pos": "adjective",
-                  "meaning": "apocopic form of gentile"
+                  "meaning": "kind"
                 },
                 {
                   "word": "Aida",
@@ -2155,13 +2155,13 @@ export const aidaAct2: Act = {
                   "word": "segreti",
                   "lemma": "segreto",
                   "pos": "noun",
-                  "meaning": "plural of segreto"
+                  "meaning": "secrets"
                 },
                 {
                   "word": "svelami",
                   "lemma": "svelare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative (mi: me)"
+                  "meaning": "reveal to me"
                 }
               ]
             },
@@ -2198,7 +2198,7 @@ export const aidaAct2: Act = {
                   "word": "affida",
                   "lemma": "affida",
                   "pos": "noun",
-                  "meaning": "a tax on grazing land in the Papal States / a document certifying the payment of the above tax"
+                  "meaning": "a tax on grazing land in the Papal States"
                 }
               ]
             },
@@ -2223,7 +2223,7 @@ export const aidaAct2: Act = {
                   "word": "forti",
                   "lemma": "forte",
                   "pos": "adjective",
-                  "meaning": "plural of forte"
+                  "meaning": "strong"
                 },
                 {
                   "word": "che",
@@ -2235,7 +2235,7 @@ export const aidaAct2: Act = {
                   "word": "pugnarono",
                   "lemma": "pugnare",
                   "pos": "verb",
-                  "meaning": "third-person plural past historic of pugnare"
+                  "meaning": "they fought"
                 }
               ]
             },
@@ -2260,7 +2260,7 @@ export const aidaAct2: Act = {
                   "word": "patria",
                   "lemma": "patria",
                   "pos": "verb",
-                  "meaning": "patria"
+                  "meaning": "homeland"
                 },
                 {
                   "word": "a",
@@ -2272,7 +2272,7 @@ export const aidaAct2: Act = {
                   "word": "danno",
                   "lemma": "danno",
                   "pos": "verb",
-                  "meaning": "danno"
+                  "meaning": "damage"
                 }
               ]
             },
@@ -2346,7 +2346,7 @@ export const aidaAct2: Act = {
                   "word": "destò",
                   "lemma": "destare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of destare"
+                  "meaning": "woke up"
                 }
               ]
             }
@@ -2427,7 +2427,7 @@ export const aidaAct2: Act = {
                   "word": "mostrò",
                   "lemma": "mostrare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of mostrare"
+                  "meaning": "he showed"
                 },
                 {
                   "word": "la",
@@ -2495,13 +2495,13 @@ export const aidaAct2: Act = {
                   "word": "Cadde",
                   "lemma": "cadere",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of cadere"
+                  "meaning": "He fell"
                 },
                 {
                   "word": "trafitto",
                   "lemma": "trafiggere",
                   "pos": "verb",
-                  "meaning": "past participle of trafiggere"
+                  "meaning": "pierced"
                 },
                 {
                   "word": "a",
@@ -2544,13 +2544,13 @@ export const aidaAct2: Act = {
                   "word": "dicesti",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "second-person singular past historic of dire"
+                  "meaning": "you said"
                 },
                 {
                   "word": "Misera",
                   "lemma": "misero",
                   "pos": "adjective",
-                  "meaning": "feminine singular of misero"
+                  "meaning": "Miserable"
                 }
               ]
             }
@@ -2581,7 +2581,7 @@ export const aidaAct2: Act = {
                   "word": "da'tuoi",
                   "lemma": "da'tuoi",
                   "pos": "noun",
-                  "meaning": "da'tuoi"
+                  "meaning": "from yours"
                 }
               ]
             },
@@ -2619,7 +2619,7 @@ export const aidaAct2: Act = {
                   "word": "Misera",
                   "lemma": "misero",
                   "pos": "adjective",
-                  "meaning": "feminine singular of misero"
+                  "meaning": "Miserable"
                 }
               ]
             }
@@ -2687,7 +2687,7 @@ export const aidaAct2: Act = {
                   "word": "piangerò",
                   "lemma": "piangere",
                   "pos": "verb",
-                  "meaning": "first-person singular future of piangere"
+                  "meaning": "I will cry"
                 }
               ]
             }
@@ -2730,7 +2730,7 @@ export const aidaAct2: Act = {
                   "word": "vendicata",
                   "lemma": "vendicato",
                   "pos": "verb",
-                  "meaning": "feminine singular of vendicato"
+                  "meaning": "avenged"
                 }
               ]
             }
@@ -2749,7 +2749,7 @@ export const aidaAct2: Act = {
                   "word": "Avversi",
                   "lemma": "avverso",
                   "pos": "adjective",
-                  "meaning": "masculine plural of avverso"
+                  "meaning": "Adverse"
                 },
                 {
                   "word": "sempre",
@@ -2811,7 +2811,7 @@ export const aidaAct2: Act = {
                   "word": "Trema",
                   "lemma": "tremare",
                   "pos": "verb",
-                  "meaning": "third-person singular present / second-person singular imperative"
+                  "meaning": "Tremble"
                 },
                 {
                   "word": "In",
@@ -2835,7 +2835,7 @@ export const aidaAct2: Act = {
                   "word": "lessi",
                   "lemma": "lesso",
                   "pos": "adjective",
-                  "meaning": "masculine plural of lesso"
+                  "meaning": "I read"
                 }
               ]
             },
@@ -2947,7 +2947,7 @@ export const aidaAct2: Act = {
                   "word": "vero",
                   "lemma": "vero",
                   "pos": "verb",
-                  "meaning": "vero"
+                  "meaning": "true"
                 }
               ]
             },
@@ -2960,7 +2960,7 @@ export const aidaAct2: Act = {
                   "word": "Saprò",
                   "lemma": "sapere",
                   "pos": "verb",
-                  "meaning": "first-person singular future of sapere"
+                  "meaning": "I'll know"
                 },
                 {
                   "word": "Fissami",
@@ -3003,7 +3003,7 @@ export const aidaAct2: Act = {
                   "word": "ingannava",
                   "lemma": "ingannare",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect indicative of ingannare"
+                  "meaning": "he was deceiving"
                 },
                 {
                   "word": "Radamès",
@@ -3047,7 +3047,7 @@ export const aidaAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "grazie",
@@ -3108,7 +3108,7 @@ export const aidaAct2: Act = {
                   "word": "speri",
                   "lemma": "sperare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "you hope"
                 }
               ]
             },
@@ -3176,7 +3176,7 @@ export const aidaAct2: Act = {
                   "word": "intendi",
                   "lemma": "intendere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "you mean"
                 },
                 {
                   "word": "tu",
@@ -3225,7 +3225,7 @@ export const aidaAct2: Act = {
                   "word": "Faraoni",
                   "lemma": "faraone",
                   "pos": "noun",
-                  "meaning": "plural of faraone"
+                  "meaning": "Pharaohs"
                 }
               ]
             }
@@ -3315,7 +3315,7 @@ export const aidaAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Che",
@@ -3327,7 +3327,7 @@ export const aidaAct2: Act = {
                   "word": "dissi",
                   "lemma": "dissi",
                   "pos": "verb",
-                  "meaning": "dissi"
+                  "meaning": "I said"
                 },
                 {
                   "word": "mai",
@@ -3351,7 +3351,7 @@ export const aidaAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 }
               ]
             },
@@ -3376,7 +3376,7 @@ export const aidaAct2: Act = {
                   "word": "prenda",
                   "lemma": "prendere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular subjunctive present / third-person singular imperative"
+                  "meaning": "take"
                 },
                 {
                   "word": "del",
@@ -3413,7 +3413,7 @@ export const aidaAct2: Act = {
                   "word": "vero",
                   "lemma": "vero",
                   "pos": "verb",
-                  "meaning": "vero"
+                  "meaning": "true"
                 },
                 {
                   "word": "io",
@@ -3554,7 +3554,7 @@ export const aidaAct2: Act = {
                   "word": "Trema",
                   "lemma": "tremare",
                   "pos": "verb",
-                  "meaning": "third-person singular present / second-person singular imperative"
+                  "meaning": "Tremble"
                 },
                 {
                   "word": "vil",
@@ -3572,7 +3572,7 @@ export const aidaAct2: Act = {
                   "word": "Spezza",
                   "lemma": "spezzare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "Break"
                 },
                 {
                   "word": "il",
@@ -3603,7 +3603,7 @@ export const aidaAct2: Act = {
                   "word": "Segnar",
                   "lemma": "segnar",
                   "pos": "verb",
-                  "meaning": "apocopic form of segnare"
+                  "meaning": "Score"
                 },
                 {
                   "word": "tua",
@@ -3658,7 +3658,7 @@ export const aidaAct2: Act = {
                   "word": "destino",
                   "lemma": "destino",
                   "pos": "verb",
-                  "meaning": "destino"
+                  "meaning": "destiny"
                 },
                 {
                   "word": "arbitra",
@@ -3689,7 +3689,7 @@ export const aidaAct2: Act = {
                   "word": "odio",
                   "lemma": "odio",
                   "pos": "verb",
-                  "meaning": "odio"
+                  "meaning": "I hate"
                 },
                 {
                   "word": "e",
@@ -3713,7 +3713,7 @@ export const aidaAct2: Act = {
                   "word": "furie",
                   "lemma": "furia",
                   "pos": "noun",
-                  "meaning": "plural of furia"
+                  "meaning": "furies"
                 },
                 {
                   "word": "ho",
@@ -3848,7 +3848,7 @@ export const aidaAct2: Act = {
                   "word": "prenda",
                   "lemma": "prendere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular subjunctive present / third-person singular imperative"
+                  "meaning": "take"
                 },
                 {
                   "word": "del",
@@ -3885,7 +3885,7 @@ export const aidaAct2: Act = {
                   "word": "Trema",
                   "lemma": "tremare",
                   "pos": "verb",
-                  "meaning": "third-person singular present / second-person singular imperative"
+                  "meaning": "Tremble"
                 },
                 {
                   "word": "vil",
@@ -3903,7 +3903,7 @@ export const aidaAct2: Act = {
                   "word": "Spezza",
                   "lemma": "spezzare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "Break"
                 },
                 {
                   "word": "il",
@@ -3946,7 +3946,7 @@ export const aidaAct2: Act = {
                   "word": "destino",
                   "lemma": "destino",
                   "pos": "verb",
-                  "meaning": "destino"
+                  "meaning": "destiny"
                 },
                 {
                   "word": "arbitra",
@@ -3977,7 +3977,7 @@ export const aidaAct2: Act = {
                   "word": "odio",
                   "lemma": "odio",
                   "pos": "verb",
-                  "meaning": "odio"
+                  "meaning": "I hate"
                 },
                 {
                   "word": "e",
@@ -4001,7 +4001,7 @@ export const aidaAct2: Act = {
                   "word": "furie",
                   "lemma": "furia",
                   "pos": "noun",
-                  "meaning": "plural of furia"
+                  "meaning": "furies"
                 },
                 {
                   "word": "ho",
@@ -4064,7 +4064,7 @@ export const aidaAct2: Act = {
                   "word": "sacro",
                   "lemma": "sacro",
                   "pos": "verb",
-                  "meaning": "sacro"
+                  "meaning": "sacred"
                 },
                 {
                   "word": "lido",
@@ -4083,7 +4083,7 @@ export const aidaAct2: Act = {
                   "word": "Sien",
                   "lemma": "sien",
                   "pos": "verb",
-                  "meaning": "apocopic form of sieno"
+                  "meaning": "Sien"
                 },
                 {
                   "word": "barriera",
@@ -4107,7 +4107,7 @@ export const aidaAct2: Act = {
                   "word": "petti",
                   "lemma": "petto",
                   "pos": "noun",
-                  "meaning": "plural of petto"
+                  "meaning": "breasts"
                 }
               ]
             },
@@ -4126,7 +4126,7 @@ export const aidaAct2: Act = {
                   "word": "echeggi",
                   "lemma": "echeggiare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "you echo"
                 },
                 {
                   "word": "che",
@@ -4187,7 +4187,7 @@ export const aidaAct2: Act = {
                   "word": "stranier",
                   "lemma": "straniero",
                   "pos": "adjective",
-                  "meaning": "feminine plural of straniero"
+                  "meaning": "foreigner"
                 }
               ]
             }
@@ -4230,7 +4230,7 @@ export const aidaAct2: Act = {
                   "word": "appresta",
                   "lemma": "apprestare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "get ready"
                 }
               ]
             },
@@ -4261,7 +4261,7 @@ export const aidaAct2: Act = {
                   "word": "assisterai",
                   "lemma": "assistere",
                   "pos": "verb",
-                  "meaning": "second-person singular future of assistere"
+                  "meaning": "you will assist"
                 }
               ]
             },
@@ -4280,7 +4280,7 @@ export const aidaAct2: Act = {
                   "word": "prostrata",
                   "lemma": "prostrato",
                   "pos": "verb",
-                  "meaning": "feminine singular of prostrato"
+                  "meaning": "prostrate"
                 },
                 {
                   "word": "nella",
@@ -4292,7 +4292,7 @@ export const aidaAct2: Act = {
                   "word": "povere",
                   "lemma": "povero",
                   "pos": "adjective",
-                  "meaning": "feminine plural of povero"
+                  "meaning": "poor"
                 }
               ]
             },
@@ -4354,7 +4354,7 @@ export const aidaAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "pietà",
@@ -4452,7 +4452,7 @@ export const aidaAct2: Act = {
                   "word": "regna",
                   "lemma": "regnare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "reigns"
                 },
                 {
                   "word": "il",
@@ -4501,7 +4501,7 @@ export const aidaAct2: Act = {
                   "word": "placherò",
                   "lemma": "placare",
                   "pos": "verb",
-                  "meaning": "first-person singular future of placare"
+                  "meaning": "I will appease"
                 }
               ]
             },
@@ -4538,7 +4538,7 @@ export const aidaAct2: Act = {
                   "word": "irrita",
                   "lemma": "irritare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "irritates"
                 }
               ]
             },
@@ -4569,7 +4569,7 @@ export const aidaAct2: Act = {
                   "word": "spegnerò",
                   "lemma": "spegnere",
                   "pos": "verb",
-                  "meaning": "first-person singular future of spegnere / first-person singular future of spegnare"
+                  "meaning": "I will turn it off"
                 }
               ]
             }
@@ -4606,7 +4606,7 @@ export const aidaAct2: Act = {
                   "word": "apprenderai",
                   "lemma": "apprendere",
                   "pos": "verb",
-                  "meaning": "second-person singular future of apprendere"
+                  "meaning": "you will learn"
                 }
               ]
             },
@@ -4668,7 +4668,7 @@ export const aidaAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "pietà",
@@ -4724,7 +4724,7 @@ export const aidaAct2: Act = {
                   "word": "spegnerò",
                   "lemma": "spegnere",
                   "pos": "verb",
-                  "meaning": "first-person singular future of spegnere / first-person singular future of spegnare"
+                  "meaning": "I will turn it off"
                 }
               ]
             },
@@ -4786,7 +4786,7 @@ export const aidaAct2: Act = {
                   "word": "stranier",
                   "lemma": "straniero",
                   "pos": "adjective",
-                  "meaning": "feminine plural of straniero"
+                  "meaning": "foreigner"
                 }
               ]
             }
@@ -4811,7 +4811,7 @@ export const aidaAct2: Act = {
                   "word": "apprenderai",
                   "lemma": "apprendere",
                   "pos": "verb",
-                  "meaning": "second-person singular future of apprendere"
+                  "meaning": "you will learn"
                 }
               ]
             },
@@ -4899,7 +4899,7 @@ export const aidaAct2: Act = {
                   "word": "stranier",
                   "lemma": "straniero",
                   "pos": "adjective",
-                  "meaning": "feminine plural of straniero"
+                  "meaning": "foreigner"
                 }
               ]
             }
@@ -5028,7 +5028,7 @@ export const aidaAct2: Act = {
                   "word": "soffrir",
                   "lemma": "soffrir",
                   "pos": "verb",
-                  "meaning": "apocopic form of soffrire"
+                  "meaning": "suffer"
                 }
               ]
             },
@@ -5137,7 +5137,7 @@ export const aidaAct2: Act = {
                   "word": "sacro",
                   "lemma": "sacro",
                   "pos": "verb",
-                  "meaning": "sacro"
+                  "meaning": "sacred"
                 },
                 {
                   "word": "suol",
@@ -5149,7 +5149,7 @@ export const aidaAct2: Act = {
                   "word": "protegge",
                   "lemma": "proteggere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of proteggere"
+                  "meaning": "protects"
                 }
               ]
             },
@@ -5192,7 +5192,7 @@ export const aidaAct2: Act = {
                   "word": "regge",
                   "lemma": "reggia",
                   "pos": "noun",
-                  "meaning": "plural of reggia"
+                  "meaning": "holds"
                 }
               ]
             },
@@ -5205,19 +5205,19 @@ export const aidaAct2: Act = {
                   "word": "Inni",
                   "lemma": "inni",
                   "pos": "verb",
-                  "meaning": "inni"
+                  "meaning": "Hymns"
                 },
                 {
                   "word": "festosi",
                   "lemma": "festoso",
                   "pos": "adjective",
-                  "meaning": "masculine plural of festoso"
+                  "meaning": "festive"
                 },
                 {
                   "word": "alziam",
                   "lemma": "alzare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "rise"
                 }
               ]
             },
@@ -5292,7 +5292,7 @@ export const aidaAct2: Act = {
                   "word": "intrecci",
                   "lemma": "intreccio",
                   "pos": "noun",
-                  "meaning": "plural of intreccio"
+                  "meaning": "entanglements"
                 },
                 {
                   "word": "il",
@@ -5347,7 +5347,7 @@ export const aidaAct2: Act = {
                   "word": "vincitori",
                   "lemma": "vincitore",
                   "pos": "adjective",
-                  "meaning": "plural of vincitore"
+                  "meaning": "winners"
                 }
               ]
             },
@@ -5360,13 +5360,13 @@ export const aidaAct2: Act = {
                   "word": "Nembo",
                   "lemma": "nembo",
                   "pos": "noun",
-                  "meaning": "large dark rain cloud, nimbus / large group of people or things"
+                  "meaning": "large dark rain cloud, nimbus"
                 },
                 {
                   "word": "gentil",
                   "lemma": "gentil",
                   "pos": "adjective",
-                  "meaning": "apocopic form of gentile"
+                  "meaning": "kind"
                 },
                 {
                   "word": "di",
@@ -5391,7 +5391,7 @@ export const aidaAct2: Act = {
                   "word": "Stenda",
                   "lemma": "stendere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "Spread out"
                 },
                 {
                   "word": "sull",
@@ -5428,19 +5428,19 @@ export const aidaAct2: Act = {
                   "word": "Danziam",
                   "lemma": "danzare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "Dance"
                 },
                 {
                   "word": "fanciulle",
                   "lemma": "fanciulla",
                   "pos": "noun",
-                  "meaning": "plural of fanciulla"
+                  "meaning": "girls"
                 },
                 {
                   "word": "egizie",
                   "lemma": "egizio",
                   "pos": "adjective",
-                  "meaning": "feminine plural of egizio"
+                  "meaning": "Egyptian"
                 }
               ]
             },
@@ -5459,7 +5459,7 @@ export const aidaAct2: Act = {
                   "word": "mistiche",
                   "lemma": "mistico",
                   "pos": "adjective",
-                  "meaning": "feminine plural of mistico"
+                  "meaning": "mystical"
                 },
                 {
                   "word": "carole",
@@ -5515,7 +5515,7 @@ export const aidaAct2: Act = {
                   "word": "Danzano",
                   "lemma": "danzare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of danzare"
+                  "meaning": "They dance"
                 },
                 {
                   "word": "gli",
@@ -5527,7 +5527,7 @@ export const aidaAct2: Act = {
                   "word": "astri",
                   "lemma": "astro",
                   "pos": "noun",
-                  "meaning": "plural of astro"
+                  "meaning": "stars"
                 },
                 {
                   "word": "in",
@@ -5570,7 +5570,7 @@ export const aidaAct2: Act = {
                   "word": "agl'arbitri",
                   "lemma": "agl'arbitri",
                   "pos": "noun",
-                  "meaning": "agl'arbitri"
+                  "meaning": "to the referees"
                 }
               ]
             },
@@ -5583,7 +5583,7 @@ export const aidaAct2: Act = {
                   "word": "Supremi",
                   "lemma": "supremo",
                   "pos": "adjective",
-                  "meaning": "masculine plural of supremo"
+                  "meaning": "Supreme"
                 },
                 {
                   "word": "il",
@@ -5601,7 +5601,7 @@ export const aidaAct2: Act = {
                   "word": "ergete",
                   "lemma": "ergere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "stand"
                 }
               ]
             },
@@ -5632,7 +5632,7 @@ export const aidaAct2: Act = {
                   "word": "rendete",
                   "lemma": "rendere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "yield"
                 }
               ]
             },
@@ -5713,7 +5713,7 @@ export const aidaAct2: Act = {
                   "word": "Danzano",
                   "lemma": "danzare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of danzare"
+                  "meaning": "They dance"
                 },
                 {
                   "word": "gli",
@@ -5725,7 +5725,7 @@ export const aidaAct2: Act = {
                   "word": "astri",
                   "lemma": "astro",
                   "pos": "noun",
-                  "meaning": "plural of astro"
+                  "meaning": "stars"
                 },
                 {
                   "word": "in",
@@ -5750,19 +5750,19 @@ export const aidaAct2: Act = {
                   "word": "Inni",
                   "lemma": "inni",
                   "pos": "verb",
-                  "meaning": "inni"
+                  "meaning": "Hymns"
                 },
                 {
                   "word": "festosi",
                   "lemma": "festoso",
                   "pos": "adjective",
-                  "meaning": "masculine plural of festoso"
+                  "meaning": "festive"
                 },
                 {
                   "word": "alziam",
                   "lemma": "alzare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "rise"
                 },
                 {
                   "word": "al",
@@ -5787,7 +5787,7 @@ export const aidaAct2: Act = {
                   "word": "Alziamo",
                   "lemma": "alzare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "Let's get up"
                 },
                 {
                   "word": "al",
@@ -5838,7 +5838,7 @@ export const aidaAct2: Act = {
                   "word": "rendete",
                   "lemma": "rendere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "yield"
                 }
               ]
             },
@@ -5968,7 +5968,7 @@ export const aidaAct2: Act = {
                   "word": "eroi",
                   "lemma": "eroe",
                   "pos": "noun",
-                  "meaning": "plural of eroe"
+                  "meaning": "heroes"
                 }
               ]
             },
@@ -5987,7 +5987,7 @@ export const aidaAct2: Act = {
                   "word": "lauri",
                   "lemma": "lauro",
                   "pos": "noun",
-                  "meaning": "plural of lauro"
+                  "meaning": "lauri"
                 },
                 {
                   "word": "i",
@@ -6005,7 +6005,7 @@ export const aidaAct2: Act = {
                   "word": "versiam",
                   "lemma": "versare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "versiam"
                 }
               ]
             },
@@ -6030,7 +6030,7 @@ export const aidaAct2: Act = {
                   "word": "guerrier",
                   "lemma": "guerrier",
                   "pos": "noun",
-                  "meaning": "guerrier"
+                  "meaning": "warrior"
                 },
                 {
                   "word": "gloria",
@@ -6094,13 +6094,13 @@ export const aidaAct2: Act = {
                   "word": "arbitri",
                   "lemma": "arbitrio",
                   "pos": "noun",
-                  "meaning": "plural of arbitrio / plural of arbitro"
+                  "meaning": "referees"
                 },
                 {
                   "word": "supremi",
                   "lemma": "supremo",
                   "pos": "adjective",
-                  "meaning": "masculine plural of supremo"
+                  "meaning": "supreme"
                 }
               ]
             },
@@ -6125,7 +6125,7 @@ export const aidaAct2: Act = {
                   "word": "ergete",
                   "lemma": "ergere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "stand"
                 }
               ]
             },
@@ -6156,7 +6156,7 @@ export const aidaAct2: Act = {
                   "word": "rendete",
                   "lemma": "rendere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "yield"
                 }
               ]
             },
@@ -6214,7 +6214,7 @@ export const aidaAct2: Act = {
                   "word": "patria",
                   "lemma": "patria",
                   "pos": "verb",
-                  "meaning": "patria"
+                  "meaning": "homeland"
                 },
                 {
                   "word": "io",
@@ -6293,7 +6293,7 @@ export const aidaAct2: Act = {
                   "word": "porga",
                   "lemma": "porgere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "hand"
                 }
               ]
             },
@@ -6362,7 +6362,7 @@ export const aidaAct2: Act = {
                   "word": "Quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "How much"
                 },
                 {
                   "word": "più",
@@ -6374,7 +6374,7 @@ export const aidaAct2: Act = {
                   "word": "brami",
                   "lemma": "bramare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "you crave"
                 },
                 {
                   "word": "Nulla",
@@ -6398,7 +6398,7 @@ export const aidaAct2: Act = {
                   "word": "negato",
                   "lemma": "negare",
                   "pos": "verb",
-                  "meaning": "past participle of negare"
+                  "meaning": "denied"
                 }
               ]
             },
@@ -6484,7 +6484,7 @@ export const aidaAct2: Act = {
                   "word": "sacri",
                   "lemma": "sacro",
                   "pos": "adjective",
-                  "meaning": "masculine plural of sacro"
+                  "meaning": "sacred"
                 },
                 {
                   "word": "Numi",
@@ -6511,7 +6511,7 @@ export const aidaAct2: Act = {
                   "word": "Concedi",
                   "lemma": "concedere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "Grant"
                 },
                 {
                   "word": "in",
@@ -6553,13 +6553,13 @@ export const aidaAct2: Act = {
                   "word": "sien",
                   "lemma": "sien",
                   "pos": "verb",
-                  "meaning": "apocopic form of sieno"
+                  "meaning": "sien"
                 },
                 {
                   "word": "tratti",
                   "lemma": "tratto",
                   "pos": "adjective",
-                  "meaning": "masculine plural of tratto"
+                  "meaning": "traits"
                 }
               ]
             },
@@ -6578,7 +6578,7 @@ export const aidaAct2: Act = {
                   "word": "prigionier",
                   "lemma": "prigioniero",
                   "pos": "adjective",
-                  "meaning": "feminine plural of prigioniero"
+                  "meaning": "prisoner"
                 }
               ]
             }
@@ -6615,7 +6615,7 @@ export const aidaAct2: Act = {
                   "word": "rendete",
                   "lemma": "rendere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "yield"
                 }
               ]
             },
@@ -6665,7 +6665,7 @@ export const aidaAct2: Act = {
                   "word": "veggo",
                   "lemma": "veggo",
                   "pos": "verb",
-                  "meaning": "veggo"
+                  "meaning": "I see"
                 },
                 {
                   "word": "Egli",
@@ -6766,7 +6766,7 @@ export const aidaAct2: Act = {
                   "word": "prigionier",
                   "lemma": "prigioniero",
                   "pos": "adjective",
-                  "meaning": "feminine plural of prigioniero"
+                  "meaning": "prisoner"
                 }
               ]
             }
@@ -6826,7 +6826,7 @@ export const aidaAct2: Act = {
                   "word": "appressa",
                   "lemma": "appressare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "approaching"
                 }
               ]
             },
@@ -6890,7 +6890,7 @@ export const aidaAct2: Act = {
                   "word": "pugnai",
                   "lemma": "pugnare",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of pugnare"
+                  "meaning": "I fought"
                 }
               ]
             },
@@ -6903,7 +6903,7 @@ export const aidaAct2: Act = {
                   "word": "Vinti",
                   "lemma": "vinto",
                   "pos": "adjective",
-                  "meaning": "masculine plural of vinto"
+                  "meaning": "Won"
                 },
                 {
                   "word": "noi",
@@ -6933,7 +6933,7 @@ export const aidaAct2: Act = {
                   "word": "cercai",
                   "lemma": "cercare",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of cercare"
+                  "meaning": "I searched"
                 }
               ]
             },
@@ -6952,7 +6952,7 @@ export const aidaAct2: Act = {
                   "word": "assisa",
                   "lemma": "assiso",
                   "pos": "verb",
-                  "meaning": "feminine singular of assiso"
+                  "meaning": "seated"
                 },
                 {
                   "word": "ch",
@@ -6970,7 +6970,7 @@ export const aidaAct2: Act = {
                   "word": "vesto",
                   "lemma": "vestire",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of vestire"
+                  "meaning": "I dress"
                 },
                 {
                   "word": "vi",
@@ -6982,7 +6982,7 @@ export const aidaAct2: Act = {
                   "word": "dica",
                   "lemma": "dica",
                   "pos": "verb",
-                  "meaning": "dica"
+                  "meaning": "say"
                 }
               ]
             },
@@ -7031,7 +7031,7 @@ export const aidaAct2: Act = {
                   "word": "patria",
                   "lemma": "patria",
                   "pos": "verb",
-                  "meaning": "patria"
+                  "meaning": "homeland"
                 },
                 {
                   "word": "ho",
@@ -7080,13 +7080,13 @@ export const aidaAct2: Act = {
                   "word": "nostr'armi",
                   "lemma": "nostr'armi",
                   "pos": "noun",
-                  "meaning": "nostr'armi"
+                  "meaning": "our weapons"
                 },
                 {
                   "word": "nemica",
                   "lemma": "nemico",
                   "pos": "adjective",
-                  "meaning": "feminine singular of nemico"
+                  "meaning": "enemy"
                 }
               ]
             },
@@ -7117,7 +7117,7 @@ export const aidaAct2: Act = {
                   "word": "forti",
                   "lemma": "forte",
                   "pos": "adjective",
-                  "meaning": "plural of forte"
+                  "meaning": "strong"
                 },
                 {
                   "word": "l",
@@ -7185,7 +7185,7 @@ export const aidaAct2: Act = {
                   "word": "Giacque",
                   "lemma": "giacere",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of giacere"
+                  "meaning": "He lay"
                 },
                 {
                   "word": "il",
@@ -7215,13 +7215,13 @@ export const aidaAct2: Act = {
                   "word": "colpi",
                   "lemma": "colpo",
                   "pos": "noun",
-                  "meaning": "plural of colpo"
+                  "meaning": "shots"
                 },
                 {
                   "word": "trafitto",
                   "lemma": "trafiggere",
                   "pos": "verb",
-                  "meaning": "past participle of trafiggere"
+                  "meaning": "pierced"
                 }
               ]
             },
@@ -7258,7 +7258,7 @@ export const aidaAct2: Act = {
                   "word": "patria",
                   "lemma": "patria",
                   "pos": "verb",
-                  "meaning": "patria"
+                  "meaning": "homeland"
                 },
                 {
                   "word": "è",
@@ -7270,7 +7270,7 @@ export const aidaAct2: Act = {
                   "word": "delitto",
                   "lemma": "delitto",
                   "pos": "noun",
-                  "meaning": "crime, offence/offense, felony, misdemeanour / murder, homicide"
+                  "meaning": "crime, offence/offense, felony, misdemeanour"
                 }
               ]
             },
@@ -7307,7 +7307,7 @@ export const aidaAct2: Act = {
                   "word": "pronti",
                   "lemma": "pronti",
                   "pos": "verb",
-                  "meaning": "pronti"
+                  "meaning": "ready"
                 },
                 {
                   "word": "a",
@@ -7393,7 +7393,7 @@ export const aidaAct2: Act = {
                   "word": "volgi",
                   "lemma": "volgere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "turn"
                 },
                 {
                   "word": "clemente",
@@ -7430,7 +7430,7 @@ export const aidaAct2: Act = {
                   "word": "percossi",
                   "lemma": "percosso",
                   "pos": "verb",
-                  "meaning": "masculine plural of percosso"
+                  "meaning": "beaten"
                 },
                 {
                   "word": "dal",
@@ -7461,7 +7461,7 @@ export const aidaAct2: Act = {
                   "word": "doman",
                   "lemma": "domare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of domare"
+                  "meaning": "tomorrow"
                 },
                 {
                   "word": "voi",
@@ -7473,7 +7473,7 @@ export const aidaAct2: Act = {
                   "word": "potria",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "could / might (poetic conditional)"
+                  "meaning": "potria"
                 },
                 {
                   "word": "il",
@@ -7491,7 +7491,7 @@ export const aidaAct2: Act = {
                   "word": "colpir",
                   "lemma": "colpir",
                   "pos": "verb",
-                  "meaning": "apocopic form of colpire"
+                  "meaning": "hit"
                 }
               ]
             }
@@ -7614,7 +7614,7 @@ export const aidaAct2: Act = {
                   "word": "percossi",
                   "lemma": "percosso",
                   "pos": "verb",
-                  "meaning": "masculine plural of percosso"
+                  "meaning": "beaten"
                 },
                 {
                   "word": "noi",
@@ -7663,7 +7663,7 @@ export const aidaAct2: Act = {
                   "word": "imploriamo",
                   "lemma": "implorare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "we implore"
                 }
               ]
             },
@@ -7676,7 +7676,7 @@ export const aidaAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "giammai",
@@ -7694,7 +7694,7 @@ export const aidaAct2: Act = {
                   "word": "soffrir",
                   "lemma": "soffrir",
                   "pos": "verb",
-                  "meaning": "apocopic form of soffrire"
+                  "meaning": "suffer"
                 },
                 {
                   "word": "vi",
@@ -7767,7 +7767,7 @@ export const aidaAct2: Act = {
                   "word": "soffrir",
                   "lemma": "soffrir",
                   "pos": "verb",
-                  "meaning": "apocopic form of soffrire"
+                  "meaning": "suffer"
                 }
               ]
             }
@@ -7786,13 +7786,13 @@ export const aidaAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "doman",
                   "lemma": "domare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of domare"
+                  "meaning": "tomorrow"
                 },
                 {
                   "word": "voi",
@@ -7804,7 +7804,7 @@ export const aidaAct2: Act = {
                   "word": "potria",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "could / might (poetic conditional)"
+                  "meaning": "potria"
                 },
                 {
                   "word": "il",
@@ -7822,7 +7822,7 @@ export const aidaAct2: Act = {
                   "word": "colpir",
                   "lemma": "colpir",
                   "pos": "verb",
-                  "meaning": "apocopic form of colpire"
+                  "meaning": "hit"
                 }
               ]
             }
@@ -7841,7 +7841,7 @@ export const aidaAct2: Act = {
                   "word": "Struggi",
                   "lemma": "struggi",
                   "pos": "verb",
-                  "meaning": "struggi"
+                  "meaning": "Struggle"
                 },
                 {
                   "word": "o",
@@ -7865,13 +7865,13 @@ export const aidaAct2: Act = {
                   "word": "ciurme",
                   "lemma": "ciurma",
                   "pos": "noun",
-                  "meaning": "plural of ciurma"
+                  "meaning": "crews"
                 },
                 {
                   "word": "feroci",
                   "lemma": "feroce",
                   "pos": "adjective",
-                  "meaning": "plural of feroce"
+                  "meaning": "ferocious"
                 }
               ]
             },
@@ -7908,13 +7908,13 @@ export const aidaAct2: Act = {
                   "word": "perfide",
                   "lemma": "perfido",
                   "pos": "adjective",
-                  "meaning": "feminine plural of perfido"
+                  "meaning": "perfidious"
                 },
                 {
                   "word": "voci",
                   "lemma": "voci",
                   "pos": "verb",
-                  "meaning": "voci"
+                  "meaning": "voices"
                 }
               ]
             },
@@ -7945,7 +7945,7 @@ export const aidaAct2: Act = {
                   "word": "votati",
                   "lemma": "votato",
                   "pos": "verb",
-                  "meaning": "masculine plural of votato"
+                  "meaning": "voted"
                 },
                 {
                   "word": "alla",
@@ -7988,7 +7988,7 @@ export const aidaAct2: Act = {
                   "word": "compia",
                   "lemma": "compiere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "complete"
                 },
                 {
                   "word": "il",
@@ -8099,7 +8099,7 @@ export const aidaAct2: Act = {
                   "word": "volgi",
                   "lemma": "volgere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "turn"
                 },
                 {
                   "word": "clemente",
@@ -8136,7 +8136,7 @@ export const aidaAct2: Act = {
                   "word": "percossi",
                   "lemma": "percosso",
                   "pos": "verb",
-                  "meaning": "masculine plural of percosso"
+                  "meaning": "beaten"
                 },
                 {
                   "word": "dal",
@@ -8167,7 +8167,7 @@ export const aidaAct2: Act = {
                   "word": "doman",
                   "lemma": "domare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of domare"
+                  "meaning": "tomorrow"
                 },
                 {
                   "word": "voi",
@@ -8179,7 +8179,7 @@ export const aidaAct2: Act = {
                   "word": "potria",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "could / might (poetic conditional)"
+                  "meaning": "potria"
                 },
                 {
                   "word": "il",
@@ -8197,7 +8197,7 @@ export const aidaAct2: Act = {
                   "word": "colpir",
                   "lemma": "colpir",
                   "pos": "verb",
-                  "meaning": "apocopic form of colpire"
+                  "meaning": "hit"
                 }
               ]
             }
@@ -8320,7 +8320,7 @@ export const aidaAct2: Act = {
                   "word": "percossi",
                   "lemma": "percosso",
                   "pos": "verb",
-                  "meaning": "masculine plural of percosso"
+                  "meaning": "beaten"
                 },
                 {
                   "word": "noi",
@@ -8369,7 +8369,7 @@ export const aidaAct2: Act = {
                   "word": "imploriamo",
                   "lemma": "implorare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "we implore"
                 }
               ]
             },
@@ -8382,7 +8382,7 @@ export const aidaAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "giammai",
@@ -8400,7 +8400,7 @@ export const aidaAct2: Act = {
                   "word": "soffrir",
                   "lemma": "soffrir",
                   "pos": "verb",
-                  "meaning": "apocopic form of soffrire"
+                  "meaning": "suffer"
                 },
                 {
                   "word": "vi",
@@ -8473,7 +8473,7 @@ export const aidaAct2: Act = {
                   "word": "soffrir",
                   "lemma": "soffrir",
                   "pos": "verb",
-                  "meaning": "apocopic form of soffrire"
+                  "meaning": "suffer"
                 }
               ]
             }
@@ -8492,13 +8492,13 @@ export const aidaAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "doman",
                   "lemma": "domare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of domare"
+                  "meaning": "tomorrow"
                 },
                 {
                   "word": "voi",
@@ -8510,7 +8510,7 @@ export const aidaAct2: Act = {
                   "word": "potria",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "could / might (poetic conditional)"
+                  "meaning": "potria"
                 },
                 {
                   "word": "il",
@@ -8528,7 +8528,7 @@ export const aidaAct2: Act = {
                   "word": "colpir",
                   "lemma": "colpir",
                   "pos": "verb",
-                  "meaning": "apocopic form of colpire"
+                  "meaning": "hit"
                 }
               ]
             }
@@ -8547,7 +8547,7 @@ export const aidaAct2: Act = {
                   "word": "Struggi",
                   "lemma": "struggi",
                   "pos": "verb",
-                  "meaning": "struggi"
+                  "meaning": "Struggle"
                 },
                 {
                   "word": "o",
@@ -8571,13 +8571,13 @@ export const aidaAct2: Act = {
                   "word": "ciurme",
                   "lemma": "ciurma",
                   "pos": "noun",
-                  "meaning": "plural of ciurma"
+                  "meaning": "crews"
                 },
                 {
                   "word": "feroci",
                   "lemma": "feroce",
                   "pos": "adjective",
-                  "meaning": "plural of feroce"
+                  "meaning": "ferocious"
                 }
               ]
             },
@@ -8614,13 +8614,13 @@ export const aidaAct2: Act = {
                   "word": "perfide",
                   "lemma": "perfido",
                   "pos": "adjective",
-                  "meaning": "feminine plural of perfido"
+                  "meaning": "perfidious"
                 },
                 {
                   "word": "voci",
                   "lemma": "voci",
                   "pos": "verb",
-                  "meaning": "voci"
+                  "meaning": "voices"
                 }
               ]
             },
@@ -8651,7 +8651,7 @@ export const aidaAct2: Act = {
                   "word": "votati",
                   "lemma": "votato",
                   "pos": "verb",
-                  "meaning": "masculine plural of votato"
+                  "meaning": "voted"
                 },
                 {
                   "word": "alla",
@@ -8682,7 +8682,7 @@ export const aidaAct2: Act = {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "alternative form of di"
+                  "meaning": "de"
                 },
                 {
                   "word": "Numi",
@@ -8700,7 +8700,7 @@ export const aidaAct2: Act = {
                   "word": "compia",
                   "lemma": "compiere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "complete"
                 },
                 {
                   "word": "il",
@@ -8842,13 +8842,13 @@ export const aidaAct2: Act = {
                   "word": "sguardi",
                   "lemma": "sguardo",
                   "pos": "noun",
-                  "meaning": "plural of sguardo"
+                  "meaning": "looks"
                 },
                 {
                   "word": "sovr'essa",
                   "lemma": "sovr'essa",
                   "pos": "noun",
-                  "meaning": "sovr'essa"
+                  "meaning": "above it"
                 },
                 {
                   "word": "ha",
@@ -8860,7 +8860,7 @@ export const aidaAct2: Act = {
                   "word": "rivolti",
                   "lemma": "rivolto",
                   "pos": "verb",
-                  "meaning": "masculine plural of rivolto"
+                  "meaning": "turned"
                 }
               ]
             },
@@ -8891,7 +8891,7 @@ export const aidaAct2: Act = {
                   "word": "balenano",
                   "lemma": "balenare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of balenare"
+                  "meaning": "flash"
                 },
                 {
                   "word": "i",
@@ -8903,7 +8903,7 @@ export const aidaAct2: Act = {
                   "word": "volti",
                   "lemma": "volto",
                   "pos": "noun",
-                  "meaning": "plural of volto"
+                  "meaning": "faces"
                 }
               ]
             }
@@ -8934,7 +8934,7 @@ export const aidaAct2: Act = {
                   "word": "fausti",
                   "lemma": "fausto",
                   "pos": "adjective",
-                  "meaning": "masculine plural of fausto"
+                  "meaning": "auspicious"
                 },
                 {
                   "word": "ne",
@@ -8946,7 +8946,7 @@ export const aidaAct2: Act = {
                   "word": "arridon",
                   "lemma": "arridere",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of arridere"
+                  "meaning": "arrive"
                 },
                 {
                   "word": "gli",
@@ -8958,7 +8958,7 @@ export const aidaAct2: Act = {
                   "word": "eventi",
                   "lemma": "evento",
                   "pos": "noun",
-                  "meaning": "plural of evento"
+                  "meaning": "events"
                 }
               ]
             },
@@ -8983,13 +8983,13 @@ export const aidaAct2: Act = {
                   "word": "mostriamci",
                   "lemma": "mostrare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative (ci: us)"
+                  "meaning": "let's show ourselves"
                 },
                 {
                   "word": "clementi",
                   "lemma": "clemente",
                   "pos": "adjective",
-                  "meaning": "plural of clemente"
+                  "meaning": "Clementi"
                 }
               ]
             }
@@ -9032,7 +9032,7 @@ export const aidaAct2: Act = {
                   "word": "imploriamo",
                   "lemma": "implorare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "we implore"
                 }
               ]
             },
@@ -9045,7 +9045,7 @@ export const aidaAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "pietà",
@@ -9076,7 +9076,7 @@ export const aidaAct2: Act = {
                   "word": "Sacerdoti",
                   "lemma": "sacerdote",
                   "pos": "noun",
-                  "meaning": "plural of sacerdote"
+                  "meaning": "Priests"
                 },
                 {
                   "word": "gli",
@@ -9088,13 +9088,13 @@ export const aidaAct2: Act = {
                   "word": "sdegni",
                   "lemma": "sdegno",
                   "pos": "noun",
-                  "meaning": "plural of sdegno"
+                  "meaning": "disdain"
                 },
                 {
                   "word": "placate",
                   "lemma": "placare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "calm down"
                 }
               ]
             },
@@ -9125,7 +9125,7 @@ export const aidaAct2: Act = {
                   "word": "ascoltate",
                   "lemma": "ascoltare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "listen"
                 }
               ]
             }
@@ -9199,7 +9199,7 @@ export const aidaAct2: Act = {
                   "word": "struggi",
                   "lemma": "struggi",
                   "pos": "verb",
-                  "meaning": "struggi"
+                  "meaning": "yearn"
                 },
                 {
                   "word": "queste",
@@ -9211,7 +9211,7 @@ export const aidaAct2: Act = {
                   "word": "ciurme",
                   "lemma": "ciurma",
                   "pos": "noun",
-                  "meaning": "plural of ciurma"
+                  "meaning": "crews"
                 }
               ]
             }
@@ -9248,7 +9248,7 @@ export const aidaAct2: Act = {
                   "word": "percossi",
                   "lemma": "percosso",
                   "pos": "verb",
-                  "meaning": "masculine plural of percosso"
+                  "meaning": "beaten"
                 },
                 {
                   "word": "dal",
@@ -9279,13 +9279,13 @@ export const aidaAct2: Act = {
                   "word": "doman",
                   "lemma": "domare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of domare"
+                  "meaning": "tomorrow"
                 },
                 {
                   "word": "potria",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "could / might (poetic conditional)"
+                  "meaning": "potria"
                 },
                 {
                   "word": "il",
@@ -9303,7 +9303,7 @@ export const aidaAct2: Act = {
                   "word": "colpir",
                   "lemma": "colpir",
                   "pos": "verb",
-                  "meaning": "apocopic form of colpire"
+                  "meaning": "hit"
                 }
               ]
             }
@@ -9397,7 +9397,7 @@ export const aidaAct2: Act = {
                   "word": "rende",
                   "lemma": "rendere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of rendere"
+                  "meaning": "makes"
                 },
                 {
                   "word": "più",
@@ -9409,7 +9409,7 @@ export const aidaAct2: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 }
               ]
             },
@@ -9446,7 +9446,7 @@ export const aidaAct2: Act = {
                   "word": "adorato",
                   "lemma": "adorare",
                   "pos": "verb",
-                  "meaning": "past participle of adorare"
+                  "meaning": "adored"
                 }
               ]
             },
@@ -9477,7 +9477,7 @@ export const aidaAct2: Act = {
                   "word": "ravviva",
                   "lemma": "ravviva",
                   "pos": "verb",
-                  "meaning": "ravviva"
+                  "meaning": "revive"
                 },
                 {
                   "word": "l",
@@ -9514,13 +9514,13 @@ export const aidaAct2: Act = {
                   "word": "sguardi",
                   "lemma": "sguardo",
                   "pos": "noun",
-                  "meaning": "plural of sguardo"
+                  "meaning": "looks"
                 },
                 {
                   "word": "sovr'essa",
                   "lemma": "sovr'essa",
                   "pos": "noun",
-                  "meaning": "sovr'essa"
+                  "meaning": "above it"
                 },
                 {
                   "word": "ha",
@@ -9532,7 +9532,7 @@ export const aidaAct2: Act = {
                   "word": "rivolti",
                   "lemma": "rivolto",
                   "pos": "verb",
-                  "meaning": "masculine plural of rivolto"
+                  "meaning": "turned"
                 }
               ]
             },
@@ -9563,7 +9563,7 @@ export const aidaAct2: Act = {
                   "word": "balenano",
                   "lemma": "balenare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of balenare"
+                  "meaning": "flash"
                 },
                 {
                   "word": "i",
@@ -9575,7 +9575,7 @@ export const aidaAct2: Act = {
                   "word": "volti",
                   "lemma": "volto",
                   "pos": "noun",
-                  "meaning": "plural of volto"
+                  "meaning": "faces"
                 }
               ]
             },
@@ -9600,19 +9600,19 @@ export const aidaAct2: Act = {
                   "word": "sola",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone (feminine)"
+                  "meaning": "alone"
                 },
                 {
                   "word": "avvilita",
                   "lemma": "avvilito",
                   "pos": "verb",
-                  "meaning": "feminine singular of avvilito"
+                  "meaning": "dejected"
                 },
                 {
                   "word": "reietta",
                   "lemma": "reietta",
                   "pos": "noun",
-                  "meaning": "reietta"
+                  "meaning": "outcast"
                 }
               ]
             },
@@ -9643,7 +9643,7 @@ export const aidaAct2: Act = {
                   "word": "rugge",
                   "lemma": "rugge",
                   "pos": "noun",
-                  "meaning": "rugge"
+                  "meaning": "roars"
                 },
                 {
                   "word": "nel",
@@ -9778,7 +9778,7 @@ export const aidaAct2: Act = {
                   "word": "fausti",
                   "lemma": "fausto",
                   "pos": "adjective",
-                  "meaning": "masculine plural of fausto"
+                  "meaning": "auspicious"
                 },
                 {
                   "word": "ne",
@@ -9790,7 +9790,7 @@ export const aidaAct2: Act = {
                   "word": "arridon",
                   "lemma": "arridere",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of arridere"
+                  "meaning": "arrive"
                 },
                 {
                   "word": "gli",
@@ -9802,7 +9802,7 @@ export const aidaAct2: Act = {
                   "word": "eventi",
                   "lemma": "evento",
                   "pos": "noun",
-                  "meaning": "plural of evento"
+                  "meaning": "events"
                 }
               ]
             },
@@ -9827,13 +9827,13 @@ export const aidaAct2: Act = {
                   "word": "mostriamci",
                   "lemma": "mostrare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative (ci: us)"
+                  "meaning": "let's show ourselves"
                 },
                 {
                   "word": "clementi",
                   "lemma": "clemente",
                   "pos": "adjective",
-                  "meaning": "plural of clemente"
+                  "meaning": "Clementi"
                 }
               ]
             },
@@ -9876,7 +9876,7 @@ export const aidaAct2: Act = {
                   "word": "gradita",
                   "lemma": "gradito",
                   "pos": "adjective",
-                  "meaning": "feminine singular of gradito"
+                  "meaning": "welcome"
                 }
               ]
             },
@@ -9944,7 +9944,7 @@ export const aidaAct2: Act = {
                   "word": "imploro",
                   "lemma": "imploro",
                   "pos": "verb",
-                  "meaning": "imploro"
+                  "meaning": "I implore"
                 }
               ]
             },
@@ -9975,7 +9975,7 @@ export const aidaAct2: Act = {
                   "word": "percossi",
                   "lemma": "percosso",
                   "pos": "verb",
-                  "meaning": "masculine plural of percosso"
+                  "meaning": "beaten"
                 }
               ]
             },
@@ -9988,7 +9988,7 @@ export const aidaAct2: Act = {
                   "word": "Doman",
                   "lemma": "domare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of domare"
+                  "meaning": "Tomorrow"
                 },
                 {
                   "word": "voi",
@@ -10000,7 +10000,7 @@ export const aidaAct2: Act = {
                   "word": "potria",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "could / might (poetic conditional)"
+                  "meaning": "potria"
                 },
                 {
                   "word": "il",
@@ -10018,7 +10018,7 @@ export const aidaAct2: Act = {
                   "word": "colpir",
                   "lemma": "colpir",
                   "pos": "verb",
-                  "meaning": "apocopic form of colpire"
+                  "meaning": "hit"
                 }
               ]
             }
@@ -10080,7 +10080,7 @@ export const aidaAct2: Act = {
                   "word": "imploriam",
                   "lemma": "implorare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "we implore"
                 }
               ]
             },
@@ -10117,7 +10117,7 @@ export const aidaAct2: Act = {
                   "word": "invochiamo",
                   "lemma": "invocare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "we invoke"
                 }
               ]
             }
@@ -10136,7 +10136,7 @@ export const aidaAct2: Act = {
                   "word": "Sacerdoti",
                   "lemma": "sacerdote",
                   "pos": "noun",
-                  "meaning": "plural of sacerdote"
+                  "meaning": "Priests"
                 },
                 {
                   "word": "gli",
@@ -10148,13 +10148,13 @@ export const aidaAct2: Act = {
                   "word": "sdegni",
                   "lemma": "sdegno",
                   "pos": "noun",
-                  "meaning": "plural of sdegno"
+                  "meaning": "disdain"
                 },
                 {
                   "word": "placate",
                   "lemma": "placare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "calm down"
                 }
               ]
             },
@@ -10185,13 +10185,13 @@ export const aidaAct2: Act = {
                   "word": "de'vinti",
                   "lemma": "de'vinti",
                   "pos": "noun",
-                  "meaning": "de'vinti"
+                  "meaning": "of the vanquished"
                 },
                 {
                   "word": "ascoltate",
                   "lemma": "ascoltare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "listen"
                 }
               ]
             },
@@ -10229,7 +10229,7 @@ export const aidaAct2: Act = {
                   "word": "compisca",
                   "lemma": "compisca",
                   "pos": "noun",
-                  "meaning": "compisca"
+                  "meaning": "accomplish"
                 },
                 {
                   "word": "dei",
@@ -10266,7 +10266,7 @@ export const aidaAct2: Act = {
                   "word": "Struggi",
                   "lemma": "struggi",
                   "pos": "verb",
-                  "meaning": "struggi"
+                  "meaning": "Struggle"
                 },
                 {
                   "word": "o",
@@ -10290,13 +10290,13 @@ export const aidaAct2: Act = {
                   "word": "ciurme",
                   "lemma": "ciurma",
                   "pos": "noun",
-                  "meaning": "plural of ciurma"
+                  "meaning": "crews"
                 },
                 {
                   "word": "feroci",
                   "lemma": "feroce",
                   "pos": "adjective",
-                  "meaning": "plural of feroce"
+                  "meaning": "ferocious"
                 }
               ]
             },
@@ -10327,7 +10327,7 @@ export const aidaAct2: Act = {
                   "word": "votati",
                   "lemma": "votato",
                   "pos": "verb",
-                  "meaning": "masculine plural of votato"
+                  "meaning": "voted"
                 },
                 {
                   "word": "alla",
@@ -10358,13 +10358,13 @@ export const aidaAct2: Act = {
                   "word": "compisca",
                   "lemma": "compisca",
                   "pos": "noun",
-                  "meaning": "compisca"
+                  "meaning": "accomplish"
                 },
                 {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "alternative form of di"
+                  "meaning": "de"
                 },
                 {
                   "word": "Numi",
@@ -10413,7 +10413,7 @@ export const aidaAct2: Act = {
                   "word": "o",
                   "lemma": "o",
                   "pos": "interjection",
-                  "meaning": "o"
+                  "meaning": "or"
                 },
                 {
                   "word": "Re",
@@ -10609,7 +10609,7 @@ export const aidaAct2: Act = {
                   "word": "o",
                   "lemma": "o",
                   "pos": "interjection",
-                  "meaning": "o"
+                  "meaning": "or"
                 },
                 {
                   "word": "Re",
@@ -10879,7 +10879,7 @@ export const aidaAct2: Act = {
                   "word": "o",
                   "lemma": "o",
                   "pos": "interjection",
-                  "meaning": "o"
+                  "meaning": "or"
                 },
                 {
                   "word": "Re",
@@ -11026,7 +11026,7 @@ export const aidaAct2: Act = {
                   "word": "dischiudi",
                   "lemma": "dischiudere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "disclose"
                 },
                 {
                   "word": "il",
@@ -11155,7 +11155,7 @@ export const aidaAct2: Act = {
                   "word": "sacri",
                   "lemma": "sacro",
                   "pos": "adjective",
-                  "meaning": "masculine plural of sacro"
+                  "meaning": "sacred"
                 },
                 {
                   "word": "Numi",
@@ -11223,7 +11223,7 @@ export const aidaAct2: Act = {
                   "word": "giurasti",
                   "lemma": "giurare",
                   "pos": "verb",
-                  "meaning": "second-person singular past historic of giurare"
+                  "meaning": "you swore"
                 },
                 {
                   "word": "il",
@@ -11260,7 +11260,7 @@ export const aidaAct2: Act = {
                   "word": "Giurai",
                   "lemma": "giurare",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of giurare"
+                  "meaning": "I swore"
                 }
               ]
             }
@@ -11303,13 +11303,13 @@ export const aidaAct2: Act = {
                   "word": "prigionieri",
                   "lemma": "prigioniero",
                   "pos": "noun",
-                  "meaning": "plural of prigioniero"
+                  "meaning": "prisoners"
                 },
                 {
                   "word": "Etiopi",
                   "lemma": "etiope",
                   "pos": "adjective",
-                  "meaning": "plural of etiope"
+                  "meaning": "Ethiopians"
                 }
               ]
             },
@@ -11328,7 +11328,7 @@ export const aidaAct2: Act = {
                   "word": "domando",
                   "lemma": "domare",
                   "pos": "verb",
-                  "meaning": "verb gerund (-ing)"
+                  "meaning": "I ask"
                 },
                 {
                   "word": "e",
@@ -11340,7 +11340,7 @@ export const aidaAct2: Act = {
                   "word": "libertà",
                   "lemma": "libertà",
                   "pos": "noun",
-                  "meaning": "libertà"
+                  "meaning": "freedom"
                 }
               ]
             }
@@ -11396,7 +11396,7 @@ export const aidaAct2: Act = {
                   "word": "nemici",
                   "lemma": "nemico",
                   "pos": "noun",
-                  "meaning": "plural of nemico"
+                  "meaning": "enemies"
                 },
                 {
                   "word": "della",
@@ -11408,7 +11408,7 @@ export const aidaAct2: Act = {
                   "word": "patria",
                   "lemma": "patria",
                   "pos": "verb",
-                  "meaning": "patria"
+                  "meaning": "homeland"
                 }
               ]
             }
@@ -11452,7 +11452,7 @@ export const aidaAct2: Act = {
                   "word": "infelici",
                   "lemma": "infelice",
                   "pos": "adjective",
-                  "meaning": "plural of infelice"
+                  "meaning": "unhappy"
                 }
               ]
             }
@@ -11508,7 +11508,7 @@ export const aidaAct2: Act = {
                   "word": "Giovine",
                   "lemma": "giovine",
                   "pos": "adjective",
-                  "meaning": "alternative form of giovane"
+                  "meaning": "Young"
                 },
                 {
                   "word": "eroe",
@@ -11551,7 +11551,7 @@ export const aidaAct2: Act = {
                   "word": "nemici",
                   "lemma": "nemico",
                   "pos": "noun",
-                  "meaning": "plural of nemico"
+                  "meaning": "enemies"
                 },
                 {
                   "word": "e",
@@ -11563,7 +11563,7 @@ export const aidaAct2: Act = {
                   "word": "prodi",
                   "lemma": "prode",
                   "pos": "noun",
-                  "meaning": "plural of prode"
+                  "meaning": "brave"
                 },
                 {
                   "word": "sono",
@@ -11625,7 +11625,7 @@ export const aidaAct2: Act = {
                   "word": "audaci",
                   "lemma": "audaci",
                   "pos": "verb",
-                  "meaning": "audaci"
+                  "meaning": "bold"
                 },
                 {
                   "word": "dal",
@@ -11650,7 +11650,7 @@ export const aidaAct2: Act = {
                   "word": "Correranno",
                   "lemma": "correre",
                   "pos": "verb",
-                  "meaning": "third-person plural future of correre"
+                  "meaning": "They will run"
                 },
                 {
                   "word": "all",
@@ -11711,7 +11711,7 @@ export const aidaAct2: Act = {
                   "word": "guerrier",
                   "lemma": "guerrier",
                   "pos": "noun",
-                  "meaning": "guerrier"
+                  "meaning": "warrior"
                 },
                 {
                   "word": "non",
@@ -11736,7 +11736,7 @@ export const aidaAct2: Act = {
                   "word": "Speranza",
                   "lemma": "speranza",
                   "pos": "verb",
-                  "meaning": "speranza"
+                  "meaning": "Hope"
                 },
                 {
                   "word": "ai",
@@ -11748,7 +11748,7 @@ export const aidaAct2: Act = {
                   "word": "vinti",
                   "lemma": "vinto",
                   "pos": "adjective",
-                  "meaning": "masculine plural of vinto"
+                  "meaning": "won"
                 }
               ]
             }
@@ -11804,7 +11804,7 @@ export const aidaAct2: Act = {
                   "word": "securtà",
                   "lemma": "securtà",
                   "pos": "noun",
-                  "meaning": "securtà"
+                  "meaning": "security"
                 },
                 {
                   "word": "fra",
@@ -11829,7 +11829,7 @@ export const aidaAct2: Act = {
                   "word": "Resti",
                   "lemma": "resti",
                   "pos": "verb",
-                  "meaning": "resti"
+                  "meaning": "Stay"
                 },
                 {
                   "word": "col",
@@ -11890,7 +11890,7 @@ export const aidaAct2: Act = {
                   "word": "cedo",
                   "lemma": "cedere",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of cedere"
+                  "meaning": "I give in"
                 }
               ]
             },
@@ -11909,7 +11909,7 @@ export const aidaAct2: Act = {
                   "word": "securtà",
                   "lemma": "securtà",
                   "pos": "noun",
-                  "meaning": "securtà"
+                  "meaning": "security"
                 },
                 {
                   "word": "di",
@@ -11964,7 +11964,7 @@ export const aidaAct2: Act = {
                   "word": "vo'darvi",
                   "lemma": "vo'darvi",
                   "pos": "noun",
-                  "meaning": "vo'darvi"
+                  "meaning": "I want to give you"
                 },
                 {
                   "word": "Radamès",
@@ -11982,7 +11982,7 @@ export const aidaAct2: Act = {
                   "word": "patria",
                   "lemma": "patria",
                   "pos": "verb",
-                  "meaning": "patria"
+                  "meaning": "homeland"
                 }
               ]
             },
@@ -12068,7 +12068,7 @@ export const aidaAct2: Act = {
                   "word": "Sovra",
                   "lemma": "sovra",
                   "pos": "verb",
-                  "meaning": "sovra"
+                  "meaning": "Over"
                 },
                 {
                   "word": "l",
@@ -12117,7 +12117,7 @@ export const aidaAct2: Act = {
                   "word": "regnerai",
                   "lemma": "regnare",
                   "pos": "verb",
-                  "meaning": "second-person singular future of regnare"
+                  "meaning": "you will reign"
                 }
               ]
             }
@@ -12173,7 +12173,7 @@ export const aidaAct2: Act = {
                   "word": "rapirmi",
                   "lemma": "rapirmi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive rapire with mi"
+                  "meaning": "kidnap me"
                 },
                 {
                   "word": "l",
@@ -12209,7 +12209,7 @@ export const aidaAct2: Act = {
                   "word": "osa",
                   "lemma": "oso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of oso"
+                  "meaning": "dare"
                 }
               ]
             }
@@ -12278,7 +12278,7 @@ export const aidaAct2: Act = {
                   "word": "sacro",
                   "lemma": "sacro",
                   "pos": "verb",
-                  "meaning": "sacro"
+                  "meaning": "sacred"
                 },
                 {
                   "word": "suol",
@@ -12290,7 +12290,7 @@ export const aidaAct2: Act = {
                   "word": "difende",
                   "lemma": "difendere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of difendere"
+                  "meaning": "defends"
                 }
               ]
             },
@@ -12309,7 +12309,7 @@ export const aidaAct2: Act = {
                   "word": "intrecci",
                   "lemma": "intreccio",
                   "pos": "noun",
-                  "meaning": "plural of intreccio"
+                  "meaning": "entanglements"
                 },
                 {
                   "word": "il",
@@ -12432,7 +12432,7 @@ export const aidaAct2: Act = {
                   "word": "ceppi",
                   "lemma": "ceppo",
                   "pos": "noun",
-                  "meaning": "plural of ceppo"
+                  "meaning": "strains"
                 },
                 {
                   "word": "ha",
@@ -12469,7 +12469,7 @@ export const aidaAct2: Act = {
                   "word": "ridona",
                   "lemma": "ridonare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "laughs"
                 },
                 {
                   "word": "ai",
@@ -12481,7 +12481,7 @@ export const aidaAct2: Act = {
                   "word": "liberi",
                   "lemma": "libero",
                   "pos": "adjective",
-                  "meaning": "masculine plural of libero"
+                  "meaning": "free"
                 }
               ]
             },
@@ -12494,7 +12494,7 @@ export const aidaAct2: Act = {
                   "word": "Solchi",
                   "lemma": "solco",
                   "pos": "noun",
-                  "meaning": "plural of solco"
+                  "meaning": "Furrows"
                 },
                 {
                   "word": "del",
@@ -12531,13 +12531,13 @@ export const aidaAct2: Act = {
                   "word": "Inni",
                   "lemma": "inni",
                   "pos": "verb",
-                  "meaning": "inni"
+                  "meaning": "Hymns"
                 },
                 {
                   "word": "leviamo",
                   "lemma": "levare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "let's get up"
                 },
                 {
                   "word": "ad",
@@ -12574,7 +12574,7 @@ export const aidaAct2: Act = {
                   "word": "sacro",
                   "lemma": "sacro",
                   "pos": "verb",
-                  "meaning": "sacro"
+                  "meaning": "sacred"
                 },
                 {
                   "word": "suol",
@@ -12586,7 +12586,7 @@ export const aidaAct2: Act = {
                   "word": "difende",
                   "lemma": "difendere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of difendere"
+                  "meaning": "defends"
                 }
               ]
             },
@@ -12599,7 +12599,7 @@ export const aidaAct2: Act = {
                   "word": "Preghiam",
                   "lemma": "pregare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "Pray"
                 },
                 {
                   "word": "che",
@@ -12617,13 +12617,13 @@ export const aidaAct2: Act = {
                   "word": "fati",
                   "lemma": "fato",
                   "pos": "noun",
-                  "meaning": "plural of fato"
+                  "meaning": "fates"
                 },
                 {
                   "word": "arridano",
                   "lemma": "arridere",
                   "pos": "verb",
-                  "meaning": "third-person plural present subjunctive / third-person plural imperative"
+                  "meaning": "they arrive"
                 }
               ]
             },
@@ -12636,7 +12636,7 @@ export const aidaAct2: Act = {
                   "word": "Fausti",
                   "lemma": "fausto",
                   "pos": "adjective",
-                  "meaning": "masculine plural of fausto"
+                  "meaning": "Fausti"
                 },
                 {
                   "word": "alla",
@@ -12648,7 +12648,7 @@ export const aidaAct2: Act = {
                   "word": "patria",
                   "lemma": "patria",
                   "pos": "verb",
-                  "meaning": "patria"
+                  "meaning": "homeland"
                 },
                 {
                   "word": "ognor",
@@ -12685,7 +12685,7 @@ export const aidaAct2: Act = {
                   "word": "omai",
                   "lemma": "omai",
                   "pos": "adverb",
-                  "meaning": "contraction of oggimai"
+                  "meaning": "now"
                 },
                 {
                   "word": "più",
@@ -12833,7 +12833,7 @@ export const aidaAct2: Act = {
                   "word": "Davverso",
                   "lemma": "Davverso",
                   "pos": "noun",
-                  "meaning": "Davverso"
+                  "meaning": "Indeed"
                 },
                 {
                   "word": "Nume",
@@ -12882,7 +12882,7 @@ export const aidaAct2: Act = {
                   "word": "discende",
                   "lemma": "discendere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of discendere"
+                  "meaning": "descends"
                 }
               ]
             },
@@ -12895,7 +12895,7 @@ export const aidaAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "no",
@@ -12999,7 +12999,7 @@ export const aidaAct2: Act = {
                   "word": "giublio",
                   "lemma": "giublio",
                   "pos": "noun",
-                  "meaning": "giublio"
+                  "meaning": "jubilation"
                 }
               ]
             },
@@ -13012,7 +13012,7 @@ export const aidaAct2: Act = {
                   "word": "Inebriata",
                   "lemma": "inebriato",
                   "pos": "verb",
-                  "meaning": "feminine singular of inebriato"
+                  "meaning": "Inebriated"
                 },
                 {
                   "word": "io",
@@ -13067,7 +13067,7 @@ export const aidaAct2: Act = {
                   "word": "compiono",
                   "lemma": "compiere",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of compiere or compire"
+                  "meaning": "they accomplish"
                 }
               ]
             },
@@ -13123,7 +13123,7 @@ export const aidaAct2: Act = {
                   "word": "Preghiam",
                   "lemma": "pregare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "Pray"
                 },
                 {
                   "word": "che",
@@ -13141,13 +13141,13 @@ export const aidaAct2: Act = {
                   "word": "fati",
                   "lemma": "fato",
                   "pos": "noun",
-                  "meaning": "plural of fato"
+                  "meaning": "fates"
                 },
                 {
                   "word": "arridano",
                   "lemma": "arridere",
                   "pos": "verb",
-                  "meaning": "third-person plural present subjunctive / third-person plural imperative"
+                  "meaning": "they arrive"
                 }
               ]
             },
@@ -13160,7 +13160,7 @@ export const aidaAct2: Act = {
                   "word": "Fausti",
                   "lemma": "fausto",
                   "pos": "adjective",
-                  "meaning": "masculine plural of fausto"
+                  "meaning": "Fausti"
                 },
                 {
                   "word": "alla",
@@ -13172,7 +13172,7 @@ export const aidaAct2: Act = {
                   "word": "patria",
                   "lemma": "patria",
                   "pos": "verb",
-                  "meaning": "patria"
+                  "meaning": "homeland"
                 },
                 {
                   "word": "ognor",
@@ -13254,7 +13254,7 @@ export const aidaAct2: Act = {
                   "word": "patria",
                   "lemma": "patria",
                   "pos": "verb",
-                  "meaning": "patria"
+                  "meaning": "homeland"
                 }
               ]
             },
@@ -13273,13 +13273,13 @@ export const aidaAct2: Act = {
                   "word": "lieti",
                   "lemma": "lieti",
                   "pos": "verb",
-                  "meaning": "lieti"
+                  "meaning": "happy"
                 },
                 {
                   "word": "eventi",
                   "lemma": "evento",
                   "pos": "noun",
-                  "meaning": "plural of evento"
+                  "meaning": "events"
                 },
                 {
                   "word": "aspetta",
@@ -13378,7 +13378,7 @@ export const aidaAct2: Act = {
                   "word": "inattesa",
                   "lemma": "inatteso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of inatteso"
+                  "meaning": "unexpected"
                 },
                 {
                   "word": "folgore",
@@ -13415,13 +13415,13 @@ export const aidaAct2: Act = {
                   "word": "discende",
                   "lemma": "discendere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of discendere"
+                  "meaning": "descends"
                 },
                 {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 }
               ]
             },
@@ -13434,7 +13434,7 @@ export const aidaAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "no",
@@ -13704,7 +13704,7 @@ export const aidaAct2: Act = {
                   "word": "compiono",
                   "lemma": "compiere",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of compiere or compire"
+                  "meaning": "they accomplish"
                 }
               ]
             },
@@ -13723,7 +13723,7 @@ export const aidaAct2: Act = {
                   "word": "gioie",
                   "lemma": "gioie",
                   "pos": "verb",
-                  "meaning": "gioie"
+                  "meaning": "joys"
                 },
                 {
                   "word": "del",
@@ -13754,7 +13754,7 @@ export const aidaAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "dall",
@@ -13772,7 +13772,7 @@ export const aidaAct2: Act = {
                   "word": "guadio",
                   "lemma": "guadio",
                   "pos": "noun",
-                  "meaning": "guadio"
+                  "meaning": "Ford"
                 }
               ]
             },
@@ -13785,7 +13785,7 @@ export const aidaAct2: Act = {
                   "word": "Inebriata",
                   "lemma": "inebriato",
                   "pos": "verb",
-                  "meaning": "feminine singular of inebriato"
+                  "meaning": "Inebriated"
                 },
                 {
                   "word": "io",
@@ -14087,7 +14087,7 @@ export const aidaAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "qual",
@@ -14105,7 +14105,7 @@ export const aidaAct2: Act = {
                   "word": "omai",
                   "lemma": "omai",
                   "pos": "adverb",
-                  "meaning": "contraction of oggimai"
+                  "meaning": "now"
                 },
                 {
                   "word": "più",

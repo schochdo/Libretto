@@ -54,13 +54,13 @@ export const donPasqualeAct2: Act = {
                   "word": "zio",
                   "lemma": "zio",
                   "pos": "verb",
-                  "meaning": "zio"
+                  "meaning": "uncle"
                 },
                 {
                   "word": "scacciato",
                   "lemma": "scacciare",
                   "pos": "verb",
-                  "meaning": "past participle of scacciare"
+                  "meaning": "chased away"
                 }
               ]
             },
@@ -85,7 +85,7 @@ export const donPasqualeAct2: Act = {
                   "word": "abbandonato",
                   "lemma": "abbandonare",
                   "pos": "verb",
-                  "meaning": "past participle of abbandonare"
+                  "meaning": "abandoned"
                 }
               ]
             },
@@ -104,7 +104,7 @@ export const donPasqualeAct2: Act = {
                   "word": "restava",
                   "lemma": "restare",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect indicative of restare"
+                  "meaning": "remained"
                 },
                 {
                   "word": "un",
@@ -197,7 +197,7 @@ export const donPasqualeAct2: Act = {
                   "word": "danni",
                   "lemma": "danno",
                   "pos": "noun",
-                  "meaning": "plural of danno"
+                  "meaning": "damage"
                 },
                 {
                   "word": "miei",
@@ -357,7 +357,7 @@ export const donPasqualeAct2: Act = {
                   "word": "contrada",
                   "lemma": "contrada",
                   "pos": "noun",
-                  "meaning": "street of houses / a division of the city, approximating a parish or ward, for contention of the Palio"
+                  "meaning": "street of houses"
                 }
               ]
             },
@@ -382,7 +382,7 @@ export const donPasqualeAct2: Act = {
                   "word": "grami",
                   "lemma": "gramo",
                   "pos": "adjective",
-                  "meaning": "masculine plural of gramo"
+                  "meaning": "grams"
                 },
                 {
                   "word": "a",
@@ -419,13 +419,13 @@ export const donPasqualeAct2: Act = {
                   "word": "Cercherò",
                   "lemma": "cercare",
                   "pos": "verb",
-                  "meaning": "first-person singular future of cercare"
+                  "meaning": "I'll look"
                 },
                 {
                   "word": "lontana",
                   "lemma": "lontano",
                   "pos": "adjective",
-                  "meaning": "feminine singular of lontano"
+                  "meaning": "far away"
                 },
                 {
                   "word": "terra",
@@ -457,7 +457,7 @@ export const donPasqualeAct2: Act = {
                   "word": "sconosciuto",
                   "lemma": "sconoscere",
                   "pos": "verb",
-                  "meaning": "past participle of sconoscere"
+                  "meaning": "unknown"
                 }
               ]
             },
@@ -476,7 +476,7 @@ export const donPasqualeAct2: Act = {
                   "word": "vivrò",
                   "lemma": "vivere",
                   "pos": "verb",
-                  "meaning": "first-person singular future of vivere"
+                  "meaning": "I will live"
                 },
                 {
                   "word": "col",
@@ -513,7 +513,7 @@ export const donPasqualeAct2: Act = {
                   "word": "deplorando",
                   "lemma": "deplorare",
                   "pos": "verb",
-                  "meaning": "gerund of deplorare"
+                  "meaning": "deploring"
                 },
                 {
                   "word": "il",
@@ -574,7 +574,7 @@ export const donPasqualeAct2: Act = {
                   "word": "nemica",
                   "lemma": "nemico",
                   "pos": "adjective",
-                  "meaning": "feminine singular of nemico"
+                  "meaning": "enemy"
                 }
               ]
             },
@@ -593,13 +593,13 @@ export const donPasqualeAct2: Act = {
                   "word": "frapposti",
                   "lemma": "frapposto",
                   "pos": "verb",
-                  "meaning": "masculine plural of frapposto"
+                  "meaning": "interposed"
                 },
                 {
                   "word": "monti",
                   "lemma": "monte",
                   "pos": "noun",
-                  "meaning": "plural of monte"
+                  "meaning": "mountains"
                 },
                 {
                   "word": "e",
@@ -630,7 +630,7 @@ export const donPasqualeAct2: Act = {
                   "word": "potranno",
                   "lemma": "potranno",
                   "pos": "verb",
-                  "meaning": "potranno"
+                  "meaning": "they will be able to"
                 },
                 {
                   "word": "dolce",
@@ -741,7 +741,7 @@ export const donPasqualeAct2: Act = {
                   "word": "rivolga",
                   "lemma": "rivolgere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "address"
                 },
                 {
                   "word": "un",
@@ -827,7 +827,7 @@ export const donPasqualeAct2: Act = {
                   "word": "spenga",
                   "lemma": "spegnere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "turn off"
                 },
                 {
                   "word": "in",
@@ -894,7 +894,7 @@ export const donPasqualeAct2: Act = {
                   "word": "infelice",
                   "lemma": "infelice",
                   "pos": "verb",
-                  "meaning": "infelice"
+                  "meaning": "unhappy"
                 }
               ]
             },
@@ -913,13 +913,13 @@ export const donPasqualeAct2: Act = {
                   "word": "spergiura",
                   "lemma": "spergiuro",
                   "pos": "adjective",
-                  "meaning": "feminine singular of spergiuro"
+                  "meaning": "perjures himself"
                 },
                 {
                   "word": "accusi",
                   "lemma": "accusare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "accuse"
                 },
                 {
                   "word": "al",
@@ -1053,7 +1053,7 @@ export const donPasqualeAct2: Act = {
                   "word": "introdotto",
                   "lemma": "introdurre",
                   "pos": "verb",
-                  "meaning": "past participle of introdurre"
+                  "meaning": "introduced"
                 }
               ]
             },
@@ -1121,7 +1121,7 @@ export const donPasqualeAct2: Act = {
                   "word": "ricordatevi",
                   "lemma": "ricordarsi",
                   "pos": "verb",
-                  "meaning": "second-person plural imperative of ricordarsi"
+                  "meaning": "remember"
                 },
                 {
                   "word": "bene",
@@ -1286,7 +1286,7 @@ export const donPasqualeAct2: Act = {
                   "word": "senta",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "listen"
                 },
                 {
                   "word": "la",
@@ -1421,7 +1421,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Eccoli",
                   "lemma": "eccoli",
                   "pos": "verb",
-                  "meaning": "eccoli"
+                  "meaning": "Here they are"
                 }
               ]
             },
@@ -1452,7 +1452,7 @@ export const donPasqualeAct2: Act = {
                   "word": "raccomando",
                   "lemma": "raccomandare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of raccomandare"
+                  "meaning": "I recommend"
                 },
                 {
                   "word": "Imene",
@@ -1519,7 +1519,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Reggo",
                   "lemma": "reggo",
                   "pos": "verb",
-                  "meaning": "reggo"
+                  "meaning": "I'm holding up"
                 },
                 {
                   "word": "appena",
@@ -1538,7 +1538,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Tremo",
                   "lemma": "tremare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of tremare"
+                  "meaning": "I tremble"
                 },
                 {
                   "word": "tutta",
@@ -1569,7 +1569,7 @@ export const donPasqualeAct2: Act = {
                   "word": "inoltrate",
                   "lemma": "inoltrato",
                   "pos": "adjective",
-                  "meaning": "feminine plural of inoltrato"
+                  "meaning": "forward"
                 }
               ]
             },
@@ -1618,7 +1618,7 @@ export const donPasqualeAct2: Act = {
                   "word": "accenna",
                   "lemma": "accennare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "he mentions"
                 },
                 {
                   "word": "a",
@@ -1655,13 +1655,13 @@ export const donPasqualeAct2: Act = {
                   "word": "mettersi",
                   "lemma": "mettersi",
                   "pos": "verb",
-                  "meaning": "to put on, wear / to put oneself, place oneself, set oneself, get, go"
+                  "meaning": "to put on, wear"
                 },
                 {
                   "word": "indisparte",
                   "lemma": "indisparte",
                   "pos": "noun",
-                  "meaning": "indisparte"
+                  "meaning": "indistinct"
                 },
                 {
                   "word": "Don",
@@ -1685,7 +1685,7 @@ export const donPasqualeAct2: Act = {
                   "word": "rincantuccia",
                   "lemma": "rincantucciare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "he cowers"
                 }
               ]
             }
@@ -1704,13 +1704,13 @@ export const donPasqualeAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "fratel",
                   "lemma": "fratel",
                   "pos": "noun",
-                  "meaning": "apocopic form of fratello"
+                  "meaning": "brother"
                 },
                 {
                   "word": "non",
@@ -1753,13 +1753,13 @@ export const donPasqualeAct2: Act = {
                   "word": "temete.Via",
                   "lemma": "temete.via",
                   "pos": "noun",
-                  "meaning": "temete.via"
+                  "meaning": "fear. Go"
                 },
                 {
                   "word": "corragio",
                   "lemma": "corragio",
                   "pos": "noun",
-                  "meaning": "corragio"
+                  "meaning": "courage"
                 },
                 {
                   "word": "v",
@@ -1771,7 +1771,7 @@ export const donPasqualeAct2: Act = {
                   "word": "inoltrate",
                   "lemma": "inoltrato",
                   "pos": "adjective",
-                  "meaning": "feminine plural of inoltrato"
+                  "meaning": "forward"
                 }
               ]
             }
@@ -1815,13 +1815,13 @@ export const donPasqualeAct2: Act = {
                   "word": "Fresca",
                   "lemma": "fresco",
                   "pos": "adjective",
-                  "meaning": "feminine singular of fresco"
+                  "meaning": "Fresh"
                 },
                 {
                   "word": "uscita",
                   "lemma": "uscita",
                   "pos": "verb",
-                  "meaning": "uscita"
+                  "meaning": "exit"
                 },
                 {
                   "word": "di",
@@ -1833,7 +1833,7 @@ export const donPasqualeAct2: Act = {
                   "word": "convento",
                   "lemma": "convento",
                   "pos": "noun",
-                  "meaning": "convent , monastery / assembly, gathering, meeting, sometimes a crowd"
+                  "meaning": "convent , monastery"
                 }
               ]
             },
@@ -1907,7 +1907,7 @@ export const donPasqualeAct2: Act = {
                   "word": "selvatica",
                   "lemma": "selvatico",
                   "pos": "adjective",
-                  "meaning": "feminine singular of selvatico"
+                  "meaning": "wild"
                 }
               ]
             },
@@ -2123,7 +2123,7 @@ export const donPasqualeAct2: Act = {
                   "word": "dichiaro",
                   "lemma": "dichiarare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of dichiarare"
+                  "meaning": "I declare"
                 },
                 {
                   "word": "un",
@@ -2259,7 +2259,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "fratello",
@@ -2321,7 +2321,7 @@ export const donPasqualeAct2: Act = {
                   "word": "sola",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone (feminine)"
+                  "meaning": "alone"
                 },
                 {
                   "word": "mi",
@@ -2370,7 +2370,7 @@ export const donPasqualeAct2: Act = {
                   "word": "sola",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone (feminine)"
+                  "meaning": "alone"
                 },
                 {
                   "word": "non",
@@ -2480,7 +2480,7 @@ export const donPasqualeAct2: Act = {
                   "word": "meschina",
                   "lemma": "meschino",
                   "pos": "adjective",
-                  "meaning": "feminine singular of meschino"
+                  "meaning": "mean"
                 }
               ]
             },
@@ -2505,7 +2505,7 @@ export const donPasqualeAct2: Act = {
                   "word": "fuggiam",
                   "lemma": "fuggiam",
                   "pos": "verb",
-                  "meaning": "apocopic form of fuggiamo"
+                  "meaning": "let's flee"
                 },
                 {
                   "word": "di",
@@ -2567,7 +2567,7 @@ export const donPasqualeAct2: Act = {
                   "word": "chi'io",
                   "lemma": "chi'io",
                   "pos": "noun",
-                  "meaning": "chi'io"
+                  "meaning": "who me"
                 },
                 {
                   "word": "ti",
@@ -2628,7 +2628,7 @@ export const donPasqualeAct2: Act = {
                   "word": "modestina",
                   "lemma": "modestina",
                   "pos": "noun",
-                  "meaning": "modestina"
+                  "meaning": "modesty"
                 }
               ]
             },
@@ -2684,7 +2684,7 @@ export const donPasqualeAct2: Act = {
                   "word": "malandrina",
                   "lemma": "malandrino",
                   "pos": "adjective",
-                  "meaning": "feminine singular of malandrino"
+                  "meaning": "mischievous"
                 }
               ]
             },
@@ -2736,7 +2736,7 @@ export const donPasqualeAct2: Act = {
                   "word": "abbiate",
                   "lemma": "avere",
                   "pos": "verb",
-                  "meaning": "second-person plural present subjunctive / second-person plural imperative"
+                  "meaning": "have"
                 },
                 {
                   "word": "paura",
@@ -2815,7 +2815,7 @@ export const donPasqualeAct2: Act = {
                   "word": "galantuomini",
                   "lemma": "galantuomo",
                   "pos": "noun",
-                  "meaning": "plural of galantuomo"
+                  "meaning": "gentlemen"
                 }
               ]
             }
@@ -2836,7 +2836,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Rispondete",
                   "lemma": "rispondere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Answer"
                 },
                 {
                   "word": "al",
@@ -2924,7 +2924,7 @@ export const donPasqualeAct2: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "mano",
@@ -3074,7 +3074,7 @@ export const donPasqualeAct2: Act = {
                   "word": "incanto",
                   "lemma": "incanto",
                   "pos": "verb",
-                  "meaning": "incanto"
+                  "meaning": "enchantment"
                 },
                 {
                   "word": "ma",
@@ -3210,7 +3210,7 @@ export const donPasqualeAct2: Act = {
                   "word": "interrogate",
                   "lemma": "interrogare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "questioned"
                 }
               ]
             },
@@ -3241,7 +3241,7 @@ export const donPasqualeAct2: Act = {
                   "word": "gusti",
                   "lemma": "gustare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "tastes"
                 },
                 {
                   "word": "v",
@@ -3253,7 +3253,7 @@ export const donPasqualeAct2: Act = {
                   "word": "incontrate",
                   "lemma": "incontrare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "meet"
                 }
               ]
             },
@@ -3293,7 +3293,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Capisco.Andiam",
                   "lemma": "Capisco.andiam",
                   "pos": "noun",
-                  "meaning": "Capisco.andiam"
+                  "meaning": "I understand. Let's go"
                 },
                 {
                   "word": "coraggio",
@@ -3336,7 +3336,7 @@ export const donPasqualeAct2: Act = {
                   "word": "avvantaggio",
                   "lemma": "avvantaggio",
                   "pos": "noun",
-                  "meaning": "alternative form of vantaggio"
+                  "meaning": "advantage"
                 }
               ]
             },
@@ -3392,13 +3392,13 @@ export const donPasqualeAct2: Act = {
                   "word": "Malatesta...cioè",
                   "lemma": "Malatesta...cioè",
                   "pos": "noun",
-                  "meaning": "Malatesta...cioè"
+                  "meaning": "Malatesta... that is"
                 },
                 {
                   "word": "voleva",
                   "lemma": "voleva",
                   "pos": "verb",
-                  "meaning": "voleva"
+                  "meaning": "wanted"
                 },
                 {
                   "word": "dir",
@@ -3450,7 +3450,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Rispondete",
                   "lemma": "rispondere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Answer"
                 }
               ]
             }
@@ -3510,7 +3510,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Volea",
                   "lemma": "Volea",
                   "pos": "noun",
-                  "meaning": "Volea"
+                  "meaning": "Wanted"
                 },
                 {
                   "word": "dir",
@@ -3559,7 +3559,7 @@ export const donPasqualeAct2: Act = {
                   "word": "amerà",
                   "lemma": "amare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of amare"
+                  "meaning": "will love"
                 },
                 {
                   "word": "la",
@@ -3571,7 +3571,7 @@ export const donPasqualeAct2: Act = {
                   "word": "compagnia",
                   "lemma": "compagnia",
                   "pos": "verb",
-                  "meaning": "compagnia"
+                  "meaning": "company"
                 }
               ]
             }
@@ -3590,7 +3590,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Nient",
                   "lemma": "nient",
                   "pos": "pronoun",
-                  "meaning": "apocopic form of niente"
+                  "meaning": "Nothing"
                 },
                 {
                   "word": "affatto",
@@ -3608,7 +3608,7 @@ export const donPasqualeAct2: Act = {
                   "word": "convento",
                   "lemma": "convento",
                   "pos": "noun",
-                  "meaning": "convent , monastery / assembly, gathering, meeting, sometimes a crowd"
+                  "meaning": "convent , monastery"
                 }
               ]
             },
@@ -3756,7 +3756,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Sentimenti",
                   "lemma": "sentimento",
                   "pos": "noun",
-                  "meaning": "plural of sentimento"
+                  "meaning": "Feelings"
                 },
                 {
                   "word": "ch",
@@ -3817,7 +3817,7 @@ export const donPasqualeAct2: Act = {
                   "word": "passarlo",
                   "lemma": "passarlo",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive passare with lo"
+                  "meaning": "pass it"
                 },
                 {
                   "word": "in",
@@ -3860,7 +3860,7 @@ export const donPasqualeAct2: Act = {
                   "word": "ricamar",
                   "lemma": "ricamar",
                   "pos": "verb",
-                  "meaning": "apocopic form of ricamare"
+                  "meaning": "embroider"
                 },
                 {
                   "word": "far",
@@ -3953,13 +3953,13 @@ export const donPasqualeAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "malandrina",
                   "lemma": "malandrino",
                   "pos": "adjective",
-                  "meaning": "feminine singular of malandrino"
+                  "meaning": "mischievous"
                 }
               ]
             }
@@ -3986,7 +3986,7 @@ export const donPasqualeAct2: Act = {
                   "word": "proprio",
                   "lemma": "proprio",
                   "pos": "verb",
-                  "meaning": "proprio"
+                  "meaning": "own"
                 },
                 {
                   "word": "al",
@@ -4075,7 +4075,7 @@ export const donPasqualeAct2: Act = {
                   "word": "rimovete",
                   "lemma": "rimuovere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "remove"
                 },
                 {
                   "word": "quel",
@@ -4114,7 +4114,7 @@ export const donPasqualeAct2: Act = {
                   "word": "oso...in",
                   "lemma": "oso...in",
                   "pos": "noun",
-                  "meaning": "oso...in"
+                  "meaning": "I dare...in"
                 },
                 {
                   "word": "faccia",
@@ -4169,7 +4169,7 @@ export const donPasqualeAct2: Act = {
                   "word": "comando",
                   "lemma": "comare",
                   "pos": "verb",
-                  "meaning": "verb gerund (-ing)"
+                  "meaning": "command"
                 }
               ]
             }
@@ -4190,13 +4190,13 @@ export const donPasqualeAct2: Act = {
                   "word": "Obbedisco",
                   "lemma": "obbedisco",
                   "pos": "verb",
-                  "meaning": "obbedisco"
+                  "meaning": "I obey"
                 },
                 {
                   "word": "fratel",
                   "lemma": "fratel",
                   "pos": "noun",
-                  "meaning": "apocopic form of fratello"
+                  "meaning": "brother"
                 }
               ]
             }
@@ -4330,7 +4330,7 @@ export const donPasqualeAct2: Act = {
                   "word": "ditele",
                   "lemma": "ditele",
                   "pos": "verb",
-                  "meaning": "compound of dite, the second-person plural imperative form of dire, with le"
+                  "meaning": "tell her"
                 },
                 {
                   "word": "se",
@@ -4367,7 +4367,7 @@ export const donPasqualeAct2: Act = {
                   "word": "mancan",
                   "lemma": "mancan",
                   "pos": "verb",
-                  "meaning": "apocopic form of mancano"
+                  "meaning": "missing"
                 },
                 {
                   "word": "le",
@@ -4392,7 +4392,7 @@ export const donPasqualeAct2: Act = {
                   "word": "sudo",
                   "lemma": "sudare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of sudare"
+                  "meaning": "I sweat"
                 },
                 {
                   "word": "agghiaccio",
@@ -4449,7 +4449,7 @@ export const donPasqualeAct2: Act = {
                   "word": "sembra",
                   "lemma": "sembra",
                   "pos": "verb",
-                  "meaning": "sembra"
+                  "meaning": "it seems"
                 },
                 {
                   "word": "ben",
@@ -4461,7 +4461,7 @@ export const donPasqualeAct2: Act = {
                   "word": "disposta",
                   "lemma": "disposto",
                   "pos": "verb",
-                  "meaning": "feminine singular of disposto"
+                  "meaning": "willing"
                 },
                 {
                   "word": "ora",
@@ -4504,13 +4504,13 @@ export const donPasqualeAct2: Act = {
                   "word": "cara,dite",
                   "lemma": "cara,dite",
                   "pos": "noun",
-                  "meaning": "cara,dite"
+                  "meaning": "dear, say"
                 },
                 {
                   "word": "vorreste",
                   "lemma": "volere",
                   "pos": "verb",
-                  "meaning": "second-person plural conditional of volere"
+                  "meaning": "you would like"
                 },
                 {
                   "word": "in",
@@ -4560,7 +4560,7 @@ export const donPasqualeAct2: Act = {
                   "word": "piace",
                   "lemma": "piace",
                   "pos": "verb",
-                  "meaning": "piace"
+                  "meaning": "like it"
                 }
               ]
             }
@@ -4587,7 +4587,7 @@ export const donPasqualeAct2: Act = {
                   "word": "dirlo",
                   "lemma": "dirlo",
                   "pos": "verb",
-                  "meaning": "dirlo"
+                  "meaning": "say it"
                 },
                 {
                   "word": "ho",
@@ -4697,7 +4697,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Consente",
                   "lemma": "consentire",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of consentire"
+                  "meaning": "Allows"
                 },
                 {
                   "word": "è",
@@ -4779,7 +4779,7 @@ export const donPasqualeAct2: Act = {
                   "word": "avvedrai",
                   "lemma": "avvedersi",
                   "pos": "verb",
-                  "meaning": "second-person singular future of avvedersi"
+                  "meaning": "you'll see"
                 },
                 {
                   "word": "fra",
@@ -4869,13 +4869,13 @@ export const donPasqualeAct2: Act = {
                   "word": "casi",
                   "lemma": "caso",
                   "pos": "noun",
-                  "meaning": "plural of caso"
+                  "meaning": "cases"
                 },
                 {
                   "word": "dabili",
                   "lemma": "dabili",
                   "pos": "noun",
-                  "meaning": "dabili"
+                  "meaning": "reliable"
                 }
               ]
             },
@@ -4968,7 +4968,7 @@ export const donPasqualeAct2: Act = {
                   "word": "introduco",
                   "lemma": "introdurre",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of introdurre"
+                  "meaning": "I introduce"
                 }
               ]
             }
@@ -5147,7 +5147,7 @@ export const donPasqualeAct2: Act = {
                   "word": "domiciliata",
                   "lemma": "domiciliato",
                   "pos": "adjective",
-                  "meaning": "feminine singular of domiciliato"
+                  "meaning": "domiciled"
                 },
                 {
                   "word": "etcetera",
@@ -5252,7 +5252,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Corneto",
                   "lemma": "corneto",
                   "pos": "noun",
-                  "meaning": "a village in Ascoli Piceno, Marche, Italy, near Acquasanta Terme / former name of Tarquinia"
+                  "meaning": "a village in Ascoli Piceno, Marche, Italy, near Acquasanta Terme"
                 },
                 {
                   "word": "etcetera",
@@ -5302,7 +5302,7 @@ export const donPasqualeAct2: Act = {
                   "word": "titoli",
                   "lemma": "titolo",
                   "pos": "noun",
-                  "meaning": "plural of titolo"
+                  "meaning": "titles"
                 },
                 {
                   "word": "secondo",
@@ -5358,7 +5358,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Entrambi",
                   "lemma": "entrambi",
                   "pos": "verb",
-                  "meaning": "entrambi"
+                  "meaning": "Both"
                 },
                 {
                   "word": "qui",
@@ -5370,7 +5370,7 @@ export const donPasqualeAct2: Act = {
                   "word": "presenti",
                   "lemma": "presente",
                   "pos": "adjective",
-                  "meaning": "plural of presente"
+                  "meaning": "present"
                 }
               ]
             },
@@ -5383,7 +5383,7 @@ export const donPasqualeAct2: Act = {
                   "word": "volenti",
                   "lemma": "volente",
                   "pos": "adjective",
-                  "meaning": "plural of volente"
+                  "meaning": "willingly"
                 },
                 {
                   "word": "e",
@@ -5395,7 +5395,7 @@ export const donPasqualeAct2: Act = {
                   "word": "consenzienti",
                   "lemma": "consenziente",
                   "pos": "adjective",
-                  "meaning": "plural of consenziente"
+                  "meaning": "consenting"
                 }
               ]
             }
@@ -5414,7 +5414,7 @@ export const donPasqualeAct2: Act = {
                   "word": "enti",
                   "lemma": "ente",
                   "pos": "noun",
-                  "meaning": "plural of ente"
+                  "meaning": "entities"
                 }
               ]
             }
@@ -5470,7 +5470,7 @@ export const donPasqualeAct2: Act = {
                   "word": "stringere",
                   "lemma": "stringere",
                   "pos": "verb",
-                  "meaning": "to clasp, to grasp, to grab tightly, to hold tightly / to close tightly, to squeeze"
+                  "meaning": "to clasp, to grasp, to grab tightly, to hold tightly"
                 },
                 {
                   "word": "si",
@@ -5574,7 +5574,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Scrivete",
                   "lemma": "scrivere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Write"
                 },
                 {
                   "word": "appresso",
@@ -5630,7 +5630,7 @@ export const donPasqualeAct2: Act = {
                   "word": "quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "how much"
                 },
                 {
                   "word": "egli",
@@ -5642,7 +5642,7 @@ export const donPasqualeAct2: Act = {
                   "word": "possiede",
                   "lemma": "possedere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of possedere"
+                  "meaning": "owns"
                 }
               ]
             },
@@ -5661,7 +5661,7 @@ export const donPasqualeAct2: Act = {
                   "word": "mobili",
                   "lemma": "mobile",
                   "pos": "adjective",
-                  "meaning": "plural of mobile"
+                  "meaning": "furniture"
                 },
                 {
                   "word": "ed",
@@ -5673,7 +5673,7 @@ export const donPasqualeAct2: Act = {
                   "word": "immobili",
                   "lemma": "immobile",
                   "pos": "adjective",
-                  "meaning": "plural of immobile"
+                  "meaning": "real estate"
                 }
               ]
             },
@@ -5686,7 +5686,7 @@ export const donPasqualeAct2: Act = {
                   "word": "dona",
                   "lemma": "dona",
                   "pos": "verb",
-                  "meaning": "dona"
+                  "meaning": "donate"
                 },
                 {
                   "word": "tra",
@@ -5716,7 +5716,7 @@ export const donPasqualeAct2: Act = {
                   "word": "cede",
                   "lemma": "cedere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of cedere"
+                  "meaning": "gives in"
                 }
               ]
             },
@@ -5735,7 +5735,7 @@ export const donPasqualeAct2: Act = {
                   "word": "suddetta",
                   "lemma": "suddetto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of suddetto"
+                  "meaning": "aforementioned"
                 },
                 {
                   "word": "etcetera",
@@ -5766,7 +5766,7 @@ export const donPasqualeAct2: Act = {
                   "word": "dilettissima",
                   "lemma": "dilettissima",
                   "pos": "noun",
-                  "meaning": "dilettissima"
+                  "meaning": "very beloved"
                 }
               ]
             },
@@ -5828,7 +5828,7 @@ export const donPasqualeAct2: Act = {
                   "word": "scritto",
                   "lemma": "scrivere",
                   "pos": "verb",
-                  "meaning": "past participle of scrivere"
+                  "meaning": "written"
                 }
               ]
             }
@@ -5853,7 +5853,7 @@ export const donPasqualeAct2: Act = {
                   "word": "intende",
                   "lemma": "intende",
                   "pos": "verb",
-                  "meaning": "intende"
+                  "meaning": "he means"
                 },
                 {
                   "word": "ed",
@@ -5865,7 +5865,7 @@ export const donPasqualeAct2: Act = {
                   "word": "ordina",
                   "lemma": "ordinare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "order"
                 }
               ]
             }
@@ -5915,7 +5915,7 @@ export const donPasqualeAct2: Act = {
                   "word": "riconosciuta",
                   "lemma": "riconosciuto",
                   "pos": "verb",
-                  "meaning": "feminine singular of riconosciuto"
+                  "meaning": "recognized"
                 }
               ]
             }
@@ -5996,7 +5996,7 @@ export const donPasqualeAct2: Act = {
                   "word": "ori",
                   "lemma": "oro",
                   "pos": "noun",
-                  "meaning": "plural of oro"
+                  "meaning": "golds"
                 }
               ]
             }
@@ -6027,7 +6027,7 @@ export const donPasqualeAct2: Act = {
                   "word": "assoluta",
                   "lemma": "assoluto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of assoluto"
+                  "meaning": "absolute"
                 }
               ]
             },
@@ -6070,7 +6070,7 @@ export const donPasqualeAct2: Act = {
                   "word": "singoli",
                   "lemma": "singolo",
                   "pos": "noun",
-                  "meaning": "plural of singolo"
+                  "meaning": "individuals"
                 },
                 {
                   "word": "di",
@@ -6088,7 +6088,7 @@ export const donPasqualeAct2: Act = {
                   "word": "riverita",
                   "lemma": "riverito",
                   "pos": "verb",
-                  "meaning": "feminine singular of riverito"
+                  "meaning": "revered"
                 }
               ]
             }
@@ -6126,7 +6126,7 @@ export const donPasqualeAct2: Act = {
                   "word": "servita",
                   "lemma": "servito",
                   "pos": "verb",
-                  "meaning": "feminine singular of servito"
+                  "meaning": "served"
                 },
                 {
                   "word": "ed",
@@ -6138,7 +6138,7 @@ export const donPasqualeAct2: Act = {
                   "word": "obbedita",
                   "lemma": "obbedito",
                   "pos": "verb",
-                  "meaning": "feminine singular of obbedito"
+                  "meaning": "obeyed"
                 }
               ]
             }
@@ -6194,7 +6194,7 @@ export const donPasqualeAct2: Act = {
                   "word": "fedeltà",
                   "lemma": "fedeltà",
                   "pos": "noun",
-                  "meaning": "loyalty, faithfulness, fidelity, trustworthiness, allegiance / accuracy, exactness"
+                  "meaning": "loyalty, faithfulness, fidelity, trustworthiness, allegiance"
                 }
               ]
             }
@@ -6215,7 +6215,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Rivela",
                   "lemma": "rivelare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "Reveal"
                 },
                 {
                   "word": "il",
@@ -6301,7 +6301,7 @@ export const donPasqualeAct2: Act = {
                   "word": "contratto",
                   "lemma": "contrarre",
                   "pos": "adjective",
-                  "meaning": "past participle of contrarre / contracted, shrunk, tense"
+                  "meaning": "contract"
                 }
               ]
             },
@@ -6320,7 +6320,7 @@ export const donPasqualeAct2: Act = {
                   "word": "firme",
                   "lemma": "firma",
                   "pos": "noun",
-                  "meaning": "plural of firma"
+                  "meaning": "signatures"
                 }
               ]
             }
@@ -6423,7 +6423,7 @@ export const donPasqualeAct2: Act = {
                   "word": "segnar",
                   "lemma": "segnar",
                   "pos": "verb",
-                  "meaning": "apocopic form of segnare"
+                  "meaning": "mark"
                 }
               ]
             }
@@ -6460,7 +6460,7 @@ export const donPasqualeAct2: Act = {
                   "word": "testimoni",
                   "lemma": "testimone",
                   "pos": "noun",
-                  "meaning": "plural of testimone"
+                  "meaning": "witnesses"
                 }
               ]
             },
@@ -6670,7 +6670,7 @@ export const donPasqualeAct2: Act = {
                   "word": "mascalzoni",
                   "lemma": "mascalzone",
                   "pos": "noun",
-                  "meaning": "plural of mascalzone"
+                  "meaning": "scoundrels"
                 }
               ]
             },
@@ -6763,7 +6763,7 @@ export const donPasqualeAct2: Act = {
                   "word": "tremar",
                   "lemma": "tremar",
                   "pos": "verb",
-                  "meaning": "apocopic form of tremare"
+                  "meaning": "tremble"
                 }
               ]
             }
@@ -6831,7 +6831,7 @@ export const donPasqualeAct2: Act = {
                   "word": "rovinar",
                   "lemma": "rovinare",
                   "pos": "verb",
-                  "meaning": "to ruin, to wreck, to spoil, to botch / to collapse, to fall, to hurtle down, to crash down, to tumble"
+                  "meaning": "to ruin, to wreck, to spoil, to botch"
                 }
               ]
             }
@@ -6873,7 +6873,7 @@ export const donPasqualeAct2: Act = {
                   "word": "partir",
                   "lemma": "partir",
                   "pos": "verb",
-                  "meaning": "apocopic form of partire"
+                  "meaning": "leave"
                 },
                 {
                   "word": "signore",
@@ -6904,7 +6904,7 @@ export const donPasqualeAct2: Act = {
                   "word": "dirvi",
                   "lemma": "dirvi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive dire with vi"
+                  "meaning": "tell you"
                 },
                 {
                   "word": "addio",
@@ -6966,7 +6966,7 @@ export const donPasqualeAct2: Act = {
                   "word": "conteso",
                   "lemma": "contendere",
                   "pos": "verb",
-                  "meaning": "past participle of contendere"
+                  "meaning": "disputed"
                 },
                 {
                   "word": "entrar",
@@ -7011,7 +7011,7 @@ export const donPasqualeAct2: Act = {
                   "word": "faccende",
                   "lemma": "faccenda",
                   "pos": "noun",
-                  "meaning": "plural of faccenda"
+                  "meaning": "chores"
                 },
                 {
                   "word": "giunto",
@@ -7098,7 +7098,7 @@ export const donPasqualeAct2: Act = {
                   "word": "mancava",
                   "lemma": "mancare",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect indicative of mancare"
+                  "meaning": "was missing"
                 },
                 {
                   "word": "un",
@@ -7205,7 +7205,7 @@ export const donPasqualeAct2: Act = {
                   "word": "sembra",
                   "lemma": "sembra",
                   "pos": "verb",
-                  "meaning": "sembra"
+                  "meaning": "it seems"
                 },
                 {
                   "word": "di",
@@ -7217,7 +7217,7 @@ export const donPasqualeAct2: Act = {
                   "word": "sognar",
                   "lemma": "sognar",
                   "pos": "noun",
-                  "meaning": "sognar"
+                  "meaning": "dream"
                 }
               ]
             }
@@ -7382,7 +7382,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Figliuol",
                   "lemma": "figliuol",
                   "pos": "noun",
-                  "meaning": "apocopic form of figliuolo"
+                  "meaning": "Son"
                 },
                 {
                   "word": "non",
@@ -7406,7 +7406,7 @@ export const donPasqualeAct2: Act = {
                   "word": "scene",
                   "lemma": "scene",
                   "pos": "verb",
-                  "meaning": "scene"
+                  "meaning": "scenes"
                 }
               ]
             },
@@ -7511,7 +7511,7 @@ export const donPasqualeAct2: Act = {
                   "word": "seguitar",
                   "lemma": "seguitar",
                   "pos": "verb",
-                  "meaning": "apocopic form of seguitare"
+                  "meaning": "follow"
                 }
               ]
             },
@@ -7524,7 +7524,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Seconda",
                   "lemma": "secondo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of secondo"
+                  "meaning": "Second"
                 },
                 {
                   "word": "la",
@@ -7598,7 +7598,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Comincio",
                   "lemma": "cominciare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of cominciare"
+                  "meaning": "I'll begin"
                 },
                 {
                   "word": "ad",
@@ -7610,7 +7610,7 @@ export const donPasqualeAct2: Act = {
                   "word": "impazzare",
                   "lemma": "impazzare",
                   "pos": "verb",
-                  "meaning": "to be manifested in a tumultuous or rowdy way; to go wild; to revel / to curdle or split [auxiliary essere]"
+                  "meaning": "to be manifested in a tumultuous or rowdy way; to go wild; to revel"
                 }
               ]
             }
@@ -7693,13 +7693,13 @@ export const donPasqualeAct2: Act = {
                   "word": "contratto",
                   "lemma": "contrarre",
                   "pos": "adjective",
-                  "meaning": "past participle of contrarre / contracted, shrunk, tense"
+                  "meaning": "contract"
                 },
                 {
                   "word": "adunque",
                   "lemma": "dunque",
                   "pos": "conjunction",
-                  "meaning": "literary form of dunque"
+                  "meaning": "therefore"
                 }
               ]
             },
@@ -7755,7 +7755,7 @@ export const donPasqualeAct2: Act = {
                   "word": "conduce",
                   "lemma": "condurre",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of condurre"
+                  "meaning": "leads"
                 },
                 {
                   "word": "a",
@@ -7919,7 +7919,7 @@ export const donPasqualeAct2: Act = {
                   "word": "cominciar",
                   "lemma": "cominciar",
                   "pos": "verb",
-                  "meaning": "apocopic form of cominciare"
+                  "meaning": "begin"
                 }
               ]
             }
@@ -7940,7 +7940,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Carina",
                   "lemma": "carino",
                   "pos": "adjective",
-                  "meaning": "feminine singular of carino"
+                  "meaning": "Cute"
                 }
               ]
             }
@@ -7986,7 +7986,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Calmate",
                   "lemma": "calmare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Calm down"
                 },
                 {
                   "word": "quel",
@@ -8068,7 +8068,7 @@ export const donPasqualeAct2: Act = {
                   "word": "accordate",
                   "lemma": "accordare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "granted"
                 }
               ]
             }
@@ -8108,13 +8108,13 @@ export const donPasqualeAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 }
               ]
             }
@@ -8178,7 +8178,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Partite",
                   "lemma": "partito",
                   "pos": "adjective",
-                  "meaning": "feminine plural of partito"
+                  "meaning": "Matches"
                 },
                 {
                   "word": "subito",
@@ -8209,7 +8209,7 @@ export const donPasqualeAct2: Act = {
                   "word": "fuor",
                   "lemma": "fuor",
                   "pos": "noun",
-                  "meaning": "fuor"
+                  "meaning": "out"
                 },
                 {
                   "word": "di",
@@ -8248,13 +8248,13 @@ export const donPasqualeAct2: Act = {
                   "word": "Modi",
                   "lemma": "modi",
                   "pos": "verb",
-                  "meaning": "modi"
+                  "meaning": "Ways"
                 },
                 {
                   "word": "villani",
                   "lemma": "villano",
                   "pos": "adjective",
-                  "meaning": "masculine plural of villano"
+                  "meaning": "villains"
                 },
                 {
                   "word": "e",
@@ -8266,7 +8266,7 @@ export const donPasqualeAct2: Act = {
                   "word": "rustici",
                   "lemma": "rustico",
                   "pos": "adjective",
-                  "meaning": "masculine plural of rustico"
+                  "meaning": "rustic"
                 }
               ]
             },
@@ -8310,7 +8310,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Restate",
                   "lemma": "restare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Stay"
                 }
               ]
             },
@@ -8329,13 +8329,13 @@ export const donPasqualeAct2: Act = {
                   "word": "maniere",
                   "lemma": "maniera",
                   "pos": "noun",
-                  "meaning": "plural of maniera / manners"
+                  "meaning": "manners"
                 },
                 {
                   "word": "apprender",
                   "lemma": "apprendere",
                   "pos": "verb",
-                  "meaning": "to learn / to learn, to find out, to come to know, to become aware of"
+                  "meaning": "to learn"
                 },
                 {
                   "word": "vi",
@@ -8507,7 +8507,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Calmatevi",
                   "lemma": "calmarsi",
                   "pos": "verb",
-                  "meaning": "second-person plural imperative of calmarsi"
+                  "meaning": "Calm down"
                 },
                 {
                   "word": "sentire",
@@ -8581,7 +8581,7 @@ export const donPasqualeAct2: Act = {
                   "word": "frenarmi",
                   "lemma": "frenarmi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive frenare with mi"
+                  "meaning": "stop me"
                 },
                 {
                   "word": "più",
@@ -8669,7 +8669,7 @@ export const donPasqualeAct2: Act = {
                   "word": "pesante",
                   "lemma": "pesare",
                   "pos": "verb",
-                  "meaning": "present participle of pesare"
+                  "meaning": "heavy"
                 },
                 {
                   "word": "e",
@@ -8694,7 +8694,7 @@ export const donPasqualeAct2: Act = {
                   "word": "condur",
                   "lemma": "condur",
                   "pos": "noun",
-                  "meaning": "condur"
+                  "meaning": "conduct"
                 },
                 {
                   "word": "non",
@@ -8842,7 +8842,7 @@ export const donPasqualeAct2: Act = {
                   "word": "scusatemi",
                   "lemma": "scusatemi",
                   "pos": "verb",
-                  "meaning": "compound of scusate, the second-person plural imperative form of scusare, with mi"
+                  "meaning": "sorry"
                 }
               ]
             },
@@ -9055,7 +9055,7 @@ export const donPasqualeAct2: Act = {
                   "word": "supplico",
                   "lemma": "supplicare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of supplicare"
+                  "meaning": "I beg"
                 }
               ]
             },
@@ -9148,7 +9148,7 @@ export const donPasqualeAct2: Act = {
                   "word": "sola",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone (feminine)"
+                  "meaning": "alone"
                 }
               ]
             },
@@ -9167,7 +9167,7 @@ export const donPasqualeAct2: Act = {
                   "word": "obbedir",
                   "lemma": "obbedir",
                   "pos": "verb",
-                  "meaning": "apocopic form of obbedire"
+                  "meaning": "obey"
                 },
                 {
                   "word": "qui",
@@ -9198,7 +9198,7 @@ export const donPasqualeAct2: Act = {
                   "word": "sola",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone (feminine)"
+                  "meaning": "alone"
                 },
                 {
                   "word": "ho",
@@ -9389,7 +9389,7 @@ export const donPasqualeAct2: Act = {
                   "word": "replicha",
                   "lemma": "replicha",
                   "pos": "noun",
-                  "meaning": "replicha"
+                  "meaning": "he replies"
                 }
               ]
             }
@@ -9544,7 +9544,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Provato",
                   "lemma": "provare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "Tried it"
                 },
                 {
                   "word": "ho",
@@ -9562,7 +9562,7 @@ export const donPasqualeAct2: Act = {
                   "word": "prenderti",
                   "lemma": "prenderti",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive prendere with ti"
+                  "meaning": "take you"
                 }
               ]
             },
@@ -9600,7 +9600,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Saprò",
                   "lemma": "sapere",
                   "pos": "verb",
-                  "meaning": "first-person singular future of sapere"
+                  "meaning": "I'll know"
                 },
                 {
                   "word": "se",
@@ -9624,7 +9624,7 @@ export const donPasqualeAct2: Act = {
                   "word": "stuzzichi",
                   "lemma": "stuzzicare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "you tease"
                 }
               ]
             },
@@ -9680,7 +9680,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Cose",
                   "lemma": "cose",
                   "pos": "verb",
-                  "meaning": "cose"
+                  "meaning": "Things"
                 },
                 {
                   "word": "stato",
@@ -9705,7 +9705,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Schiaffi",
                   "lemma": "schiaffo",
                   "pos": "noun",
-                  "meaning": "plural of schiaffo"
+                  "meaning": "Slaps"
                 },
                 {
                   "word": "Brava",
@@ -9797,7 +9797,7 @@ export const donPasqualeAct2: Act = {
                   "word": "cos'avviene",
                   "lemma": "cos'avviene",
                   "pos": "noun",
-                  "meaning": "cos'avviene"
+                  "meaning": "what happens"
                 }
               ]
             },
@@ -9871,7 +9871,7 @@ export const donPasqualeAct2: Act = {
                   "word": "tremar",
                   "lemma": "tremar",
                   "pos": "verb",
-                  "meaning": "apocopic form of tremare"
+                  "meaning": "tremble"
                 }
               ]
             }
@@ -9908,7 +9908,7 @@ export const donPasqualeAct2: Act = {
                   "word": "impietrato",
                   "lemma": "impietrato",
                   "pos": "noun",
-                  "meaning": "impietrato"
+                  "meaning": "stoned"
                 }
               ]
             },
@@ -9921,7 +9921,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Sembra",
                   "lemma": "sembra",
                   "pos": "verb",
-                  "meaning": "sembra"
+                  "meaning": "It seems"
                 },
                 {
                   "word": "un",
@@ -9976,7 +9976,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Vegli",
                   "lemma": "veglio",
                   "pos": "noun",
-                  "meaning": "plural of veglio"
+                  "meaning": "Watch over"
                 },
                 {
                   "word": "o",
@@ -10031,7 +10031,7 @@ export const donPasqualeAct2: Act = {
                   "word": "sangue",
                   "lemma": "sangue",
                   "pos": "verb",
-                  "meaning": "sangue"
+                  "meaning": "blood"
                 },
                 {
                   "word": "nelle",
@@ -10043,7 +10043,7 @@ export const donPasqualeAct2: Act = {
                   "word": "vene",
                   "lemma": "vena",
                   "pos": "noun",
-                  "meaning": "plural of vena"
+                  "meaning": "veins"
                 }
               ]
             }
@@ -10154,7 +10154,7 @@ export const donPasqualeAct2: Act = {
                   "word": "manco",
                   "lemma": "manco",
                   "pos": "adjective",
-                  "meaning": "faulty, imperfect, maimed, missing something / left"
+                  "meaning": "missing"
                 },
                 {
                   "word": "male",
@@ -10224,7 +10224,7 @@ export const donPasqualeAct2: Act = {
                   "word": "manco",
                   "lemma": "manco",
                   "pos": "adjective",
-                  "meaning": "faulty, imperfect, maimed, missing something / left"
+                  "meaning": "missing"
                 },
                 {
                   "word": "male",
@@ -10281,7 +10281,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Riunita",
                   "lemma": "riunito",
                   "pos": "verb",
-                  "meaning": "feminine singular of riunito"
+                  "meaning": "Reunited"
                 },
                 {
                   "word": "immantinente",
@@ -10406,7 +10406,7 @@ export const donPasqualeAct2: Act = {
                   "word": "imbroglio",
                   "lemma": "imbroglio",
                   "pos": "noun",
-                  "meaning": "tangle, entanglement, muddle, scrape / cheat, swindle, trick, diddle, fraud"
+                  "meaning": "tangle, entanglement, muddle, scrape"
                 }
               ]
             }
@@ -10427,7 +10427,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "ah",
@@ -10557,13 +10557,13 @@ export const donPasqualeAct2: Act = {
                   "word": "quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "how much"
                 },
                 {
                   "word": "sembrami",
                   "lemma": "sembrare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative (mi: me)"
+                  "meaning": "it seems to me"
                 }
               ]
             },
@@ -10681,7 +10681,7 @@ export const donPasqualeAct2: Act = {
                   "word": "ordini",
                   "lemma": "ordine",
                   "pos": "noun",
-                  "meaning": "plural of ordine"
+                  "meaning": "orders"
                 }
               ]
             },
@@ -10706,7 +10706,7 @@ export const donPasqualeAct2: Act = {
                   "word": "dispongo",
                   "lemma": "disporre",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of disporre"
+                  "meaning": "I have"
                 },
                 {
                   "word": "a",
@@ -10743,7 +10743,7 @@ export const donPasqualeAct2: Act = {
                   "word": "novella",
                   "lemma": "novello",
                   "pos": "adjective",
-                  "meaning": "feminine singular of novello"
+                  "meaning": "novel"
                 }
               ]
             },
@@ -10756,7 +10756,7 @@ export const donPasqualeAct2: Act = {
                   "word": "pensate",
                   "lemma": "pensata",
                   "pos": "noun",
-                  "meaning": "plural of pensata"
+                  "meaning": "think"
                 },
                 {
                   "word": "a",
@@ -10768,7 +10768,7 @@ export const donPasqualeAct2: Act = {
                   "word": "provvedermi",
                   "lemma": "provvedermi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive provvedere with mi"
+                  "meaning": "provide for me"
                 }
               ]
             },
@@ -10793,7 +10793,7 @@ export const donPasqualeAct2: Act = {
                   "word": "fresca",
                   "lemma": "fresco",
                   "pos": "adjective",
-                  "meaning": "feminine singular of fresco"
+                  "meaning": "fresh"
                 },
                 {
                   "word": "e",
@@ -10805,7 +10805,7 @@ export const donPasqualeAct2: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 }
               ]
             },
@@ -10830,7 +10830,7 @@ export const donPasqualeAct2: Act = {
                   "word": "farci",
                   "lemma": "farci",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive fare with ci / to simulate; to act; to pretend"
+                  "meaning": "do it"
                 },
                 {
                   "word": "onor",
@@ -10933,7 +10933,7 @@ export const donPasqualeAct2: Act = {
                   "word": "legni",
                   "lemma": "legno",
                   "pos": "noun",
-                  "meaning": "plural of legno"
+                  "meaning": "woods"
                 },
                 {
                   "word": "un",
@@ -10976,7 +10976,7 @@ export const donPasqualeAct2: Act = {
                   "word": "scuderia",
                   "lemma": "scuderia",
                   "pos": "noun",
-                  "meaning": "stable / an organization for the breeding and training of racehorses"
+                  "meaning": "stable"
                 }
               ]
             },
@@ -10989,7 +10989,7 @@ export const donPasqualeAct2: Act = {
                   "word": "quant",
                   "lemma": "quant",
                   "pos": "noun",
-                  "meaning": "quant"
+                  "meaning": "quantity"
                 },
                 {
                   "word": "ai",
@@ -11001,7 +11001,7 @@ export const donPasqualeAct2: Act = {
                   "word": "cavalli",
                   "lemma": "cavallo",
                   "pos": "noun",
-                  "meaning": "plural of cavallo"
+                  "meaning": "horses"
                 },
                 {
                   "word": "poi",
@@ -11199,7 +11199,7 @@ export const donPasqualeAct2: Act = {
                   "word": "disposta",
                   "lemma": "disposto",
                   "pos": "verb",
-                  "meaning": "feminine singular of disposto"
+                  "meaning": "willing"
                 }
               ]
             }
@@ -11255,7 +11255,7 @@ export const donPasqualeAct2: Act = {
                   "word": "rifar",
                   "lemma": "rifar",
                   "pos": "verb",
-                  "meaning": "apocopic form of rifare"
+                  "meaning": "redo"
                 },
                 {
                   "word": "di",
@@ -11286,7 +11286,7 @@ export const donPasqualeAct2: Act = {
                   "word": "anticaglie",
                   "lemma": "anticaglia",
                   "pos": "noun",
-                  "meaning": "plural of anticaglia"
+                  "meaning": "antiques"
                 },
                 {
                   "word": "i",
@@ -11298,7 +11298,7 @@ export const donPasqualeAct2: Act = {
                   "word": "mobili",
                   "lemma": "mobile",
                   "pos": "adjective",
-                  "meaning": "plural of mobile"
+                  "meaning": "furniture"
                 }
               ]
             },
@@ -11317,13 +11317,13 @@ export const donPasqualeAct2: Act = {
                   "word": "debbon",
                   "lemma": "debbono",
                   "pos": "verb",
-                  "meaning": "alternative form of devono, third-person plural present indicative of dovere"
+                  "meaning": "debbon"
                 },
                 {
                   "word": "rinnovar",
                   "lemma": "rinnovare",
                   "pos": "verb",
-                  "meaning": "rinnovare"
+                  "meaning": "renew"
                 }
               ]
             },
@@ -11348,13 +11348,13 @@ export const donPasqualeAct2: Act = {
                   "word": "mill'altre",
                   "lemma": "mill'altre",
                   "pos": "noun",
-                  "meaning": "mill'altre"
+                  "meaning": "a thousand others"
                 },
                 {
                   "word": "cose",
                   "lemma": "cose",
                   "pos": "verb",
-                  "meaning": "cose"
+                  "meaning": "things"
                 }
               ]
             },
@@ -11367,13 +11367,13 @@ export const donPasqualeAct2: Act = {
                   "word": "urgenti",
                   "lemma": "urgente",
                   "pos": "adjective",
-                  "meaning": "plural of urgente"
+                  "meaning": "urgent"
                 },
                 {
                   "word": "imperiose",
                   "lemma": "imperioso",
                   "pos": "adjective",
-                  "meaning": "feminine plural of imperioso"
+                  "meaning": "imperious"
                 }
               ]
             },
@@ -11489,7 +11489,7 @@ export const donPasqualeAct2: Act = {
                   "word": "senti?...Meglio",
                   "lemma": "senti?...meglio",
                   "pos": "noun",
-                  "meaning": "senti?...meglio"
+                  "meaning": "do you hear?...Better"
                 }
               ]
             },
@@ -11632,7 +11632,7 @@ export const donPasqualeAct2: Act = {
                   "word": "cose",
                   "lemma": "cose",
                   "pos": "verb",
-                  "meaning": "cose"
+                  "meaning": "things"
                 },
                 {
                   "word": "in",
@@ -11669,7 +11669,7 @@ export const donPasqualeAct2: Act = {
                   "word": "facciam",
                   "lemma": "facciam",
                   "pos": "noun",
-                  "meaning": "facciam"
+                  "meaning": "let's do it"
                 },
                 {
                   "word": "burlar",
@@ -11694,7 +11694,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Comincia",
                   "lemma": "cominciare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "Get started"
                 },
                 {
                   "word": "a",
@@ -11752,7 +11752,7 @@ export const donPasqualeAct2: Act = {
                   "word": "quasi",
                   "lemma": "quasi",
                   "pos": "verb",
-                  "meaning": "quasi"
+                  "meaning": "almost"
                 },
                 {
                   "word": "per",
@@ -11808,7 +11808,7 @@ export const donPasqualeAct2: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "Voi",
@@ -11839,7 +11839,7 @@ export const donPasqualeAct2: Act = {
                   "word": "dirla",
                   "lemma": "dirla",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive dire with la"
+                  "meaning": "say it"
                 },
                 {
                   "word": "qui",
@@ -12004,13 +12004,13 @@ export const donPasqualeAct2: Act = {
                   "word": "ov'io",
                   "lemma": "ov'io",
                   "pos": "noun",
-                  "meaning": "ov'io"
+                  "meaning": "where I"
                 },
                 {
                   "word": "comando",
                   "lemma": "comare",
                   "pos": "verb",
-                  "meaning": "verb gerund (-ing)"
+                  "meaning": "command"
                 }
               ]
             }
@@ -12064,7 +12064,7 @@ export const donPasqualeAct2: Act = {
                   "word": "mando",
                   "lemma": "mandare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of mandare"
+                  "meaning": "I send"
                 }
               ]
             }
@@ -12172,7 +12172,7 @@ export const donPasqualeAct2: Act = {
                   "word": "vero",
                   "lemma": "vero",
                   "pos": "verb",
-                  "meaning": "vero"
+                  "meaning": "true"
                 },
                 {
                   "word": "v",
@@ -12190,7 +12190,7 @@ export const donPasqualeAct2: Act = {
                   "word": "sposata",
                   "lemma": "sposato",
                   "pos": "verb",
-                  "meaning": "feminine singular of sposato"
+                  "meaning": "married"
                 }
               ]
             }
@@ -12252,7 +12252,7 @@ export const donPasqualeAct2: Act = {
                   "word": "sola",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone (feminine)"
+                  "meaning": "alone"
                 },
                 {
                   "word": "siete",
@@ -12264,7 +12264,7 @@ export const donPasqualeAct2: Act = {
                   "word": "pazza",
                   "lemma": "pazzo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of pazzo"
+                  "meaning": "crazy"
                 }
               ]
             },
@@ -12409,13 +12409,13 @@ export const donPasqualeAct2: Act = {
                   "word": "rimettere",
                   "lemma": "rimettere",
                   "pos": "verb",
-                  "meaning": "to remit, hand, deliver, submit, refer, entrust / to put again, put back, replace"
+                  "meaning": "to remit, hand, deliver, submit, refer, entrust"
                 },
                 {
                   "word": "saprò",
                   "lemma": "sapere",
                   "pos": "verb",
-                  "meaning": "first-person singular future of sapere"
+                  "meaning": "I'll know"
                 }
               ]
             }
@@ -12440,13 +12440,13 @@ export const donPasqualeAct2: Act = {
                   "word": "tradito",
                   "lemma": "tradire",
                   "pos": "verb",
-                  "meaning": "past participle of tradire"
+                  "meaning": "betrayed"
                 },
                 {
                   "word": "beffeggiato",
                   "lemma": "beffeggiare",
                   "pos": "verb",
-                  "meaning": "past participle of beffeggiare"
+                  "meaning": "mocked"
                 }
               ]
             },
@@ -12465,7 +12465,7 @@ export const donPasqualeAct2: Act = {
                   "word": "furie",
                   "lemma": "furia",
                   "pos": "noun",
-                  "meaning": "plural of furia"
+                  "meaning": "furies"
                 },
                 {
                   "word": "ho",
@@ -12545,7 +12545,7 @@ export const donPasqualeAct2: Act = {
                   "word": "sopportar",
                   "lemma": "sopportare",
                   "pos": "verb",
-                  "meaning": "to bear, sustain, carry, take, withstand / to suffer, undergo, bear, endure, put up with, tolerate, stand"
+                  "meaning": "to bear, sustain, carry, take, withstand"
                 }
               ]
             }
@@ -12578,7 +12578,7 @@ export const donPasqualeAct2: Act = {
                   "word": "avvedi",
                   "lemma": "avvedersi",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "come on"
                 },
                 {
                   "word": "core",
@@ -12590,7 +12590,7 @@ export const donPasqualeAct2: Act = {
                   "word": "ingrato",
                   "lemma": "ingrato",
                   "pos": "adjective",
-                  "meaning": "ungrateful, ingrate / thankless, unrewarding, unpleasant, difficult"
+                  "meaning": "ungrateful, ingrate"
                 }
               ]
             },
@@ -12796,7 +12796,7 @@ export const donPasqualeAct2: Act = {
                   "word": "sincerato",
                   "lemma": "sincerare",
                   "pos": "verb",
-                  "meaning": "past participle of sincerare"
+                  "meaning": "sincere"
                 }
               ]
             },
@@ -12990,7 +12990,7 @@ export const donPasqualeAct2: Act = {
                   "word": "riscaldato",
                   "lemma": "riscaldare",
                   "pos": "verb",
-                  "meaning": "past participle of riscaldare"
+                  "meaning": "heated"
                 }
               ]
             },
@@ -13058,7 +13058,7 @@ export const donPasqualeAct2: Act = {
                   "word": "sdegnato",
                   "lemma": "sdegnare",
                   "pos": "verb",
-                  "meaning": "past participle of sdegnare"
+                  "meaning": "indignant"
                 }
               ]
             },
@@ -13163,7 +13163,7 @@ export const donPasqualeAct2: Act = {
                   "word": "vegga",
                   "lemma": "vedere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "see"
                 },
                 {
                   "word": "amoreggiar",
@@ -13214,7 +13214,7 @@ export const donPasqualeAct2: Act = {
                   "word": "disposta",
                   "lemma": "disposto",
                   "pos": "verb",
-                  "meaning": "feminine singular of disposto"
+                  "meaning": "willing"
                 }
               ]
             },
@@ -13233,7 +13233,7 @@ export const donPasqualeAct2: Act = {
                   "word": "anticaglie",
                   "lemma": "anticaglia",
                   "pos": "noun",
-                  "meaning": "plural of anticaglia"
+                  "meaning": "antiques"
                 },
                 {
                   "word": "i",
@@ -13245,7 +13245,7 @@ export const donPasqualeAct2: Act = {
                   "word": "mobili",
                   "lemma": "mobile",
                   "pos": "adjective",
-                  "meaning": "plural of mobile"
+                  "meaning": "furniture"
                 }
               ]
             },
@@ -13264,7 +13264,7 @@ export const donPasqualeAct2: Act = {
                   "word": "pranzo",
                   "lemma": "pranzo",
                   "pos": "verb",
-                  "meaning": "pranzo"
+                  "meaning": "lunch"
                 },
                 {
                   "word": "per",
@@ -13338,7 +13338,7 @@ export const donPasqualeAct2: Act = {
                   "word": "pranzo",
                   "lemma": "pranzo",
                   "pos": "verb",
-                  "meaning": "pranzo"
+                  "meaning": "lunch"
                 }
               ]
             }
@@ -13384,13 +13384,13 @@ export const donPasqualeAct2: Act = {
                   "word": "tradito",
                   "lemma": "tradire",
                   "pos": "verb",
-                  "meaning": "past participle of tradire"
+                  "meaning": "betrayed"
                 },
                 {
                   "word": "beffeggiato",
                   "lemma": "beffeggiare",
                   "pos": "verb",
-                  "meaning": "past participle of beffeggiare"
+                  "meaning": "mocked"
                 }
               ]
             },
@@ -13409,7 +13409,7 @@ export const donPasqualeAct2: Act = {
                   "word": "furie",
                   "lemma": "furia",
                   "pos": "noun",
-                  "meaning": "plural of furia"
+                  "meaning": "furies"
                 },
                 {
                   "word": "ho",
@@ -13495,7 +13495,7 @@ export const donPasqualeAct2: Act = {
                   "word": "soffocar",
                   "lemma": "soffocare",
                   "pos": "verb",
-                  "meaning": "to suffocate, stifle, choke, smother / to choke back, choke down, suppress, silence, hush up, cover up, scotch"
+                  "meaning": "to suffocate, stifle, choke, smother"
                 }
               ]
             }

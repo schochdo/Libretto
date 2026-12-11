@@ -1073,7 +1073,7 @@ export const carmenAct3: Act = {
                   "word": "mis",
                   "lemma": "mettre",
                   "pos": "verb",
-                  "meaning": "put (past participle masc.)"
+                  "meaning": "put"
                 },
                 {
                   "word": "un",
@@ -1267,7 +1267,7 @@ export const carmenAct3: Act = {
                   "word": "pu",
                   "lemma": "pouvoir",
                   "pos": "verb",
-                  "meaning": "been able (past participle)"
+                  "meaning": "pu"
                 },
                 {
                   "word": "se",
@@ -1327,7 +1327,7 @@ export const carmenAct3: Act = {
                   "word": "pu",
                   "lemma": "pouvoir",
                   "pos": "verb",
-                  "meaning": "been able (past participle)"
+                  "meaning": "pu"
                 },
                 {
                   "word": "être",
@@ -1833,7 +1833,7 @@ export const carmenAct3: Act = {
                   "word": "parlé",
                   "lemma": "parler",
                   "pos": "verb",
-                  "meaning": "to speak / to talk (past participle masc.)"
+                  "meaning": "spoken"
                 },
                 {
                   "word": "trop",
@@ -2438,7 +2438,7 @@ export const carmenAct3: Act = {
                   "word": "penses-tu",
                   "lemma": "penser",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative/subjunctive of penser (penses-tu)"
+                  "meaning": "do you think"
                 }
               ]
             }
@@ -3188,7 +3188,7 @@ export const carmenAct3: Act = {
                   "word": "laissé",
                   "lemma": "laisser",
                   "pos": "verb",
-                  "meaning": "to leave / to let (past participle masc.)"
+                  "meaning": "left"
                 },
                 {
                   "word": "leur",
@@ -3424,7 +3424,7 @@ export const carmenAct3: Act = {
                   "word": "tuerais",
                   "lemma": "tuer",
                   "pos": "verb",
-                  "meaning": "shall kill (fut.) (plural)"
+                  "meaning": "would kill"
                 },
                 {
                   "word": "peut-être",
@@ -3479,7 +3479,7 @@ export const carmenAct3: Act = {
                   "word": "vu",
                   "lemma": "voir",
                   "pos": "verb",
-                  "meaning": "seen (past participle)"
+                  "meaning": "seen"
                 },
                 {
                   "word": "plusieurs",
@@ -3884,7 +3884,7 @@ export const carmenAct3: Act = {
                   "word": "donnez-nous",
                   "lemma": "donner",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative (donnez-nous)"
+                  "meaning": "give us"
                 },
                 {
                   "word": "des",
@@ -4663,7 +4663,7 @@ export const carmenAct3: Act = {
                   "word": "croirai-je",
                   "lemma": "croire",
                   "pos": "verb",
-                  "meaning": "first-person singular future of croire (croirai-je)"
+                  "meaning": "will I believe"
                 },
                 {
                   "word": "mes",
@@ -4804,7 +4804,7 @@ export const carmenAct3: Act = {
                   "word": "donnez-nous",
                   "lemma": "donner",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative (donnez-nous)"
+                  "meaning": "give us"
                 },
                 {
                   "word": "des",
@@ -5037,7 +5037,7 @@ export const carmenAct3: Act = {
                   "word": "lu",
                   "lemma": "lire",
                   "pos": "verb",
-                  "meaning": "read (past participle)"
+                  "meaning": "read"
                 },
                 {
                   "word": "moi",
@@ -5831,7 +5831,7 @@ export const carmenAct3: Act = {
                   "word": "donnez-nous",
                   "lemma": "donner",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative (donnez-nous)"
+                  "meaning": "give us"
                 },
                 {
                   "word": "des",
@@ -6072,7 +6072,7 @@ export const carmenAct3: Act = {
                   "word": "trouvé",
                   "lemma": "trouver",
                   "pos": "verb",
-                  "meaning": "to find (past participle masc.)"
+                  "meaning": "found"
                 },
                 {
                   "word": "son",
@@ -6223,7 +6223,7 @@ export const carmenAct3: Act = {
                   "word": "Savez-vous",
                   "lemma": "savoir",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative of savoir (savez-vous)"
+                  "meaning": "Do you know"
                 },
                 {
                   "word": "les",
@@ -6493,7 +6493,7 @@ export const carmenAct3: Act = {
                   "word": "ayez",
                   "lemma": "avoir",
                   "pos": "verb",
-                  "meaning": "have (imperative/subj.)"
+                  "meaning": "have"
                 },
                 {
                   "word": "pas",
@@ -7265,7 +7265,7 @@ export const carmenAct3: Act = {
                   "word": "ayez",
                   "lemma": "avoir",
                   "pos": "verb",
-                  "meaning": "have (imperative/subj.)"
+                  "meaning": "have"
                 },
                 {
                   "word": "pas",
@@ -8026,7 +8026,7 @@ export const carmenAct3: Act = {
                   "word": "Laissez-les",
                   "lemma": "laisser",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative (laissez-les)"
+                  "meaning": "Leave them"
                 },
                 {
                   "word": "passer",
@@ -8388,7 +8388,7 @@ export const carmenAct3: Act = {
                   "word": "ah",
                   "lemma": "ah",
                   "pos": "interjection",
-                  "meaning": "ah"
+                  "meaning": "oh"
                 },
                 {
                   "word": "laissez-nous",
@@ -8738,7 +8738,7 @@ export const carmenAct3: Act = {
                   "word": "ah",
                   "lemma": "ah",
                   "pos": "interjection",
-                  "meaning": "ah"
+                  "meaning": "oh"
                 },
                 {
                   "word": "laissez-nous",
@@ -9286,7 +9286,7 @@ export const carmenAct3: Act = {
                   "word": "venue",
                   "lemma": "venir",
                   "pos": "verb",
-                  "meaning": "come (past participle fem.)"
+                  "meaning": "coming"
                 },
                 {
                   "word": "ici",
@@ -9551,7 +9551,7 @@ export const carmenAct3: Act = {
                   "word": "sauvages",
                   "lemma": "sauvage",
                   "pos": "adjective",
-                  "meaning": "wild / savage (plural)"
+                  "meaning": "wild"
                 },
                 {
                   "word": "que",
@@ -10091,7 +10091,7 @@ export const carmenAct3: Act = {
                   "word": "payé",
                   "lemma": "payer",
                   "pos": "verb",
-                  "meaning": "to pay (past participle masc.)"
+                  "meaning": "paid"
                 },
                 {
                   "word": "mais",
@@ -10127,7 +10127,7 @@ export const carmenAct3: Act = {
                   "word": "arrivée",
                   "lemma": "arriver",
                   "pos": "verb",
-                  "meaning": "to arrive (past participle fem.)"
+                  "meaning": "arrival"
                 },
                 {
                   "word": "si",
@@ -10223,7 +10223,7 @@ export const carmenAct3: Act = {
                   "word": "pris",
                   "lemma": "prendre",
                   "pos": "verb",
-                  "meaning": "taken (past participle)"
+                  "meaning": "taken"
                 },
                 {
                   "word": "à",
@@ -11428,7 +11428,7 @@ export const carmenAct3: Act = {
                   "word": "cents",
                   "lemma": "cent",
                   "pos": "adjective",
-                  "meaning": "hundred (plural)"
+                  "meaning": "cents"
                 },
                 {
                   "word": "pas",
@@ -11857,7 +11857,7 @@ export const carmenAct3: Act = {
                   "word": "eu",
                   "lemma": "avoir",
                   "pos": "verb",
-                  "meaning": "had (past participle)"
+                  "meaning": "had"
                 },
                 {
                   "word": "le",
@@ -11938,7 +11938,7 @@ export const carmenAct3: Act = {
                   "word": "êtes-vous",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative of être (êtes-vous)"
+                  "meaning": "are you"
                 },
                 {
                   "word": "répondez",
@@ -12129,7 +12129,7 @@ export const carmenAct3: Act = {
                   "word": "Soyez",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "be (imperative/subj.)"
+                  "meaning": "Be"
                 },
                 {
                   "word": "le",
@@ -12825,7 +12825,7 @@ export const carmenAct3: Act = {
                   "word": "mois",
                   "lemma": "moi",
                   "pos": "pronoun",
-                  "meaning": "me (disjunctive / tonic pronoun) (plural)"
+                  "meaning": "month"
                 }
               ]
             }
@@ -12967,7 +12967,7 @@ export const carmenAct3: Act = {
                   "word": "Savez-vous",
                   "lemma": "savoir",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative of savoir (savez-vous)"
+                  "meaning": "Do you know"
                 },
                 {
                   "word": "bien",
@@ -13114,7 +13114,7 @@ export const carmenAct3: Act = {
                   "word": "Comprenez-vous",
                   "lemma": "comprendre",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative (comprenez-vous)"
+                  "meaning": "Do you understand"
                 }
               ]
             }
@@ -13640,7 +13640,7 @@ export const carmenAct3: Act = {
                   "word": "Mettez-vous",
                   "lemma": "mettre",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative (mettez-vous)"
+                  "meaning": "Put yourself"
                 },
                 {
                   "word": "en",
@@ -15377,7 +15377,7 @@ export const carmenAct3: Act = {
                   "word": "tiens-toi",
                   "lemma": "tiens",
                   "pos": "verb",
-                  "meaning": "used to show uncertainty; like, you know / used to show surprise (tiens-toi)"
+                  "meaning": "used to show uncertainty; like, you know"
                 },
                 {
                   "word": "tranquille",
@@ -15531,7 +15531,7 @@ export const carmenAct3: Act = {
                   "word": "las",
                   "lemma": "la",
                   "pos": "interjection",
-                  "meaning": "la (sung syllable) (plural)"
+                  "meaning": "weary"
                 },
                 {
                   "word": "de",
@@ -15993,7 +15993,7 @@ export const carmenAct3: Act = {
                   "word": "priant",
                   "lemma": "prier",
                   "pos": "verb",
-                  "meaning": "to pray / to beg (present participle)"
+                  "meaning": "praying"
                 }
               ]
             },
@@ -16428,7 +16428,7 @@ export const carmenAct3: Act = {
                   "word": "puisses",
                   "lemma": "pouvoir",
                   "pos": "verb",
-                  "meaning": "may be able (subj.) (plural)"
+                  "meaning": "may"
                 },
                 {
                   "word": "courir",
@@ -16497,7 +16497,7 @@ export const carmenAct3: Act = {
                   "word": "Dût-il",
                   "lemma": "devoir",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect subjunctive of devoir (dût-il)"
+                  "meaning": "Should he"
                 },
                 {
                   "word": "m",
@@ -16971,7 +16971,7 @@ export const carmenAct3: Act = {
                   "word": "Dût-il",
                   "lemma": "devoir",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect subjunctive of devoir (dût-il)"
+                  "meaning": "Should he"
                 },
                 {
                   "word": "m",
@@ -17137,7 +17137,7 @@ export const carmenAct3: Act = {
                   "word": "Écoute-moi",
                   "lemma": "écoute",
                   "pos": "verb",
-                  "meaning": "the act of listening / listening in, especially short for écoutes téléphoniques (écoute-moi)"
+                  "meaning": "the act of listening"
                 },
                 {
                   "word": "je",
@@ -17610,7 +17610,7 @@ export const carmenAct3: Act = {
                   "word": "Laissez-moi",
                   "lemma": "laisser",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative (laissez-moi)"
+                  "meaning": "Leave me"
                 },
                 {
                   "word": "car",
@@ -17899,7 +17899,7 @@ export const carmenAct3: Act = {
                   "word": "Sois",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "be (subj./imperative)"
+                  "meaning": "Be"
                 },
                 {
                   "word": "contente",

@@ -46,7 +46,7 @@ export const rigolettoAct2: Act = {
                   "word": "rapita",
                   "lemma": "rapito",
                   "pos": "adjective",
-                  "meaning": "feminine singular of rapito"
+                  "meaning": "kidnapped"
                 }
               ],
               "grammarNote": "'She was stolen from me!' The Duke expresses personal outrage at finding Gilda's residence empty."
@@ -90,7 +90,7 @@ export const rigolettoAct2: Act = {
                   "word": "brevi",
                   "lemma": "breve",
                   "pos": "adjective",
-                  "meaning": "plural of breve"
+                  "meaning": "short"
                 }
               ]
             },
@@ -103,7 +103,7 @@ export const rigolettoAct2: Act = {
                   "word": "Istanti",
                   "lemma": "istante",
                   "pos": "noun",
-                  "meaning": "plural of istante"
+                  "meaning": "Instants"
                 },
                 {
                   "word": "prima",
@@ -139,7 +139,7 @@ export const rigolettoAct2: Act = {
                   "word": "interno",
                   "lemma": "interno",
                   "pos": "adjective",
-                  "meaning": "inside, indoor; internal, interior, inner / domestic, home, inland"
+                  "meaning": "inside, indoor; internal, interior, inner"
                 }
               ]
             },
@@ -182,7 +182,7 @@ export const rigolettoAct2: Act = {
                   "word": "spingesse",
                   "lemma": "spingere",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect subjunctive of spingere"
+                  "meaning": "pushed"
                 }
               ]
             },
@@ -195,7 +195,7 @@ export const rigolettoAct2: Act = {
                   "word": "Schiuso",
                   "lemma": "schiudere",
                   "pos": "verb",
-                  "meaning": "past participle of schiudere"
+                  "meaning": "Hatched"
                 },
                 {
                   "word": "era",
@@ -231,13 +231,13 @@ export const rigolettoAct2: Act = {
                   "word": "magion",
                   "lemma": "magion",
                   "pos": "noun",
-                  "meaning": "magion"
+                  "meaning": "mansion"
                 },
                 {
                   "word": "deserta",
                   "lemma": "deserto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of deserto"
+                  "meaning": "deserted"
                 }
               ]
             },
@@ -280,7 +280,7 @@ export const rigolettoAct2: Act = {
                   "word": "angiol",
                   "lemma": "angiola",
                   "pos": "noun",
-                  "meaning": "plural of angiola"
+                  "meaning": "angel"
                 },
                 {
                   "word": "caro",
@@ -372,13 +372,13 @@ export const rigolettoAct2: Act = {
                   "word": "costanti",
                   "lemma": "costante",
                   "pos": "adjective",
-                  "meaning": "plural of costante"
+                  "meaning": "constants"
                 },
                 {
                   "word": "affetti",
                   "lemma": "affetto",
                   "pos": "adjective",
-                  "meaning": "masculine plural of affetto"
+                  "meaning": "affections"
                 }
               ]
             },
@@ -403,7 +403,7 @@ export const rigolettoAct2: Act = {
                   "word": "pura",
                   "lemma": "puro",
                   "pos": "adjective",
-                  "meaning": "feminine singular of puro"
+                  "meaning": "pure"
                 },
                 {
                   "word": "al",
@@ -421,7 +421,7 @@ export const rigolettoAct2: Act = {
                   "word": "modesto",
                   "lemma": "modesto",
                   "pos": "adjective",
-                  "meaning": "modest, unpretentious, plain, unassuming, reserved, humble / small, slight, scant"
+                  "meaning": "modest, unpretentious, plain, unassuming, reserved, humble"
                 },
                 {
                   "word": "sguardo",
@@ -440,13 +440,13 @@ export const rigolettoAct2: Act = {
                   "word": "Quasi",
                   "lemma": "quasi",
                   "pos": "verb",
-                  "meaning": "quasi"
+                  "meaning": "Almost"
                 },
                 {
                   "word": "spinto",
                   "lemma": "spingere",
                   "pos": "verb",
-                  "meaning": "past participle of spingere"
+                  "meaning": "pushed"
                 },
                 {
                   "word": "a",
@@ -507,7 +507,7 @@ export const rigolettoAct2: Act = {
                   "word": "rapita",
                   "lemma": "rapito",
                   "pos": "adjective",
-                  "meaning": "feminine singular of rapito"
+                  "meaning": "kidnapped"
                 }
               ],
               "grammarNote": "'She was stolen from me!' The Duke expresses personal outrage at finding Gilda's residence empty."
@@ -539,7 +539,7 @@ export const rigolettoAct2: Act = {
                   "word": "ardiva",
                   "lemma": "ardire",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect indicative of ardire"
+                  "meaning": "he dared"
                 },
                 {
                   "word": "ma",
@@ -612,7 +612,7 @@ export const rigolettoAct2: Act = {
                   "word": "diletta",
                   "lemma": "diletta",
                   "pos": "verb",
-                  "meaning": "diletta"
+                  "meaning": "beloved"
                 }
               ]
             },
@@ -625,7 +625,7 @@ export const rigolettoAct2: Act = {
                   "word": "Parmi",
                   "lemma": "par",
                   "pos": "verb",
-                  "meaning": "apocopic form of pare: third-person singular present indicative of parere (mi: me)"
+                  "meaning": "Parmesan"
                 },
                 {
                   "word": "veder",
@@ -643,7 +643,7 @@ export const rigolettoAct2: Act = {
                   "word": "lagrime",
                   "lemma": "lagrima",
                   "pos": "noun",
-                  "meaning": "plural of lagrima"
+                  "meaning": "tears"
                 }
               ],
               "grammarNote": "'I seem to see the tears.' 'Parmi' is an poetic contraction for 'mi pare' (it seems to me). 'Ciglio' (eyelash/brow) is used poetically for eye."
@@ -657,7 +657,7 @@ export const rigolettoAct2: Act = {
                   "word": "Scorrenti",
                   "lemma": "scorrente",
                   "pos": "adjective",
-                  "meaning": "plural of scorrente"
+                  "meaning": "Flowing"
                 },
                 {
                   "word": "da",
@@ -836,13 +836,13 @@ export const rigolettoAct2: Act = {
                   "word": "potea",
                   "lemma": "potea",
                   "pos": "noun",
-                  "meaning": "potea"
+                  "meaning": "could"
                 },
                 {
                   "word": "soccorrerti",
                   "lemma": "soccorrerti",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive soccorrere with ti"
+                  "meaning": "help you"
                 }
               ]
             },
@@ -861,13 +861,13 @@ export const rigolettoAct2: Act = {
                   "word": "fanciulla",
                   "lemma": "fanciulla",
                   "pos": "verb",
-                  "meaning": "fanciulla"
+                  "meaning": "girl"
                 },
                 {
                   "word": "amata",
                   "lemma": "amato",
                   "pos": "verb",
-                  "meaning": "feminine singular of amato"
+                  "meaning": "beloved"
                 }
               ]
             },
@@ -892,7 +892,7 @@ export const rigolettoAct2: Act = {
                   "word": "vorria",
                   "lemma": "volere",
                   "pos": "verb",
-                  "meaning": "would wish / would like (poetic conditional)"
+                  "meaning": "vorria"
                 },
                 {
                   "word": "coll",
@@ -917,7 +917,7 @@ export const rigolettoAct2: Act = {
                   "word": "Farti",
                   "lemma": "farti",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive fare with ti"
+                  "meaning": "Make you"
                 },
                 {
                   "word": "quaggiù",
@@ -929,7 +929,7 @@ export const rigolettoAct2: Act = {
                   "word": "beata",
                   "lemma": "beato",
                   "pos": "adjective",
-                  "meaning": "feminine singular of beato"
+                  "meaning": "blessed"
                 }
               ]
             },
@@ -972,7 +972,7 @@ export const rigolettoAct2: Act = {
                   "word": "angeli",
                   "lemma": "angeli",
                   "pos": "verb",
-                  "meaning": "angeli"
+                  "meaning": "angels"
                 }
               ]
             },
@@ -1003,7 +1003,7 @@ export const rigolettoAct2: Act = {
                   "word": "invidiò",
                   "lemma": "invidiare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of invidiare"
+                  "meaning": "he envied"
                 }
               ]
             }
@@ -1091,7 +1091,7 @@ export const rigolettoAct2: Act = {
                   "word": "rapita",
                   "lemma": "rapito",
                   "pos": "adjective",
-                  "meaning": "feminine singular of rapito"
+                  "meaning": "kidnapped"
                 },
                 {
                   "word": "a",
@@ -1192,13 +1192,13 @@ export const rigolettoAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "dite",
@@ -1235,19 +1235,19 @@ export const rigolettoAct2: Act = {
                   "word": "Scorrendo",
                   "lemma": "scorrere",
                   "pos": "verb",
-                  "meaning": "gerund of scorrere"
+                  "meaning": "Scrolling"
                 },
                 {
                   "word": "uniti",
                   "lemma": "uniti",
                   "pos": "verb",
-                  "meaning": "uniti"
+                  "meaning": "united"
                 },
                 {
                   "word": "remota",
                   "lemma": "remoto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of remoto"
+                  "meaning": "remote"
                 },
                 {
                   "word": "via",
@@ -1266,7 +1266,7 @@ export const rigolettoAct2: Act = {
                   "word": "Brev'ora",
                   "lemma": "Brev'ora",
                   "pos": "noun",
-                  "meaning": "Brev'ora"
+                  "meaning": "Short hour"
                 },
                 {
                   "word": "dopo",
@@ -1352,7 +1352,7 @@ export const rigolettoAct2: Act = {
                   "word": "Rara",
                   "lemma": "rara",
                   "pos": "verb",
-                  "meaning": "rara"
+                  "meaning": "Rare"
                 },
                 {
                   "word": "beltà",
@@ -1376,7 +1376,7 @@ export const rigolettoAct2: Act = {
                   "word": "scopri",
                   "lemma": "scoprire",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "discover"
                 }
               ]
             },
@@ -1432,7 +1432,7 @@ export const rigolettoAct2: Act = {
                   "word": "vista",
                   "lemma": "vista",
                   "pos": "verb",
-                  "meaning": "vista"
+                  "meaning": "view"
                 },
                 {
                   "word": "appena",
@@ -1450,7 +1450,7 @@ export const rigolettoAct2: Act = {
                   "word": "dileguò",
                   "lemma": "dileguare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of dileguare"
+                  "meaning": "disappeared"
                 }
               ]
             },
@@ -1475,7 +1475,7 @@ export const rigolettoAct2: Act = {
                   "word": "rapirla",
                   "lemma": "rapirla",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive rapire with la"
+                  "meaning": "kidnap her"
                 },
                 {
                   "word": "s",
@@ -1487,7 +1487,7 @@ export const rigolettoAct2: Act = {
                   "word": "avea",
                   "lemma": "avea",
                   "pos": "verb",
-                  "meaning": "alternative form of aveva"
+                  "meaning": "had"
                 },
                 {
                   "word": "il",
@@ -1542,7 +1542,7 @@ export const rigolettoAct2: Act = {
                   "word": "spuntò",
                   "lemma": "spuntare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of spuntare"
+                  "meaning": "dawned"
                 }
               ]
             },
@@ -1604,7 +1604,7 @@ export const rigolettoAct2: Act = {
                   "word": "volessimo",
                   "lemma": "volere",
                   "pos": "verb",
-                  "meaning": "first-person plural imperfect subjunctive of volere"
+                  "meaning": "we wanted"
                 },
                 {
                   "word": "stolto",
@@ -1616,7 +1616,7 @@ export const rigolettoAct2: Act = {
                   "word": "credé",
                   "lemma": "credere",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of credere"
+                  "meaning": "he believed"
                 }
               ]
             },
@@ -1635,13 +1635,13 @@ export const rigolettoAct2: Act = {
                   "word": "scala",
                   "lemma": "scala",
                   "pos": "verb",
-                  "meaning": "scala"
+                  "meaning": "scale"
                 },
                 {
                   "word": "quindi",
                   "lemma": "quindi",
                   "pos": "verb",
-                  "meaning": "quindi"
+                  "meaning": "so"
                 },
                 {
                   "word": "all",
@@ -1659,7 +1659,7 @@ export const rigolettoAct2: Act = {
                   "word": "messa",
                   "lemma": "messa",
                   "pos": "verb",
-                  "meaning": "messa"
+                  "meaning": "mass"
                 }
               ]
             },
@@ -1672,7 +1672,7 @@ export const rigolettoAct2: Act = {
                   "word": "Bendato",
                   "lemma": "bendare",
                   "pos": "verb",
-                  "meaning": "past participle of bendare"
+                  "meaning": "Blindfolded"
                 },
                 {
                   "word": "ei",
@@ -1696,7 +1696,7 @@ export const rigolettoAct2: Act = {
                   "word": "tené",
                   "lemma": "tené",
                   "pos": "noun",
-                  "meaning": "tené"
+                  "meaning": "held"
                 }
               ]
             },
@@ -1709,7 +1709,7 @@ export const rigolettoAct2: Act = {
                   "word": "Salimmo",
                   "lemma": "salire",
                   "pos": "verb",
-                  "meaning": "first-person plural past historic of salire"
+                  "meaning": "We went up"
                 },
                 {
                   "word": "e",
@@ -1721,7 +1721,7 @@ export const rigolettoAct2: Act = {
                   "word": "rapidi",
                   "lemma": "rapido",
                   "pos": "adjective",
-                  "meaning": "masculine plural of rapido"
+                  "meaning": "quick"
                 },
                 {
                   "word": "la",
@@ -1758,13 +1758,13 @@ export const rigolettoAct2: Act = {
                   "word": "riusciva",
                   "lemma": "riuscire",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect indicative of riuscire"
+                  "meaning": "he succeeded"
                 },
                 {
                   "word": "quindi",
                   "lemma": "quindi",
                   "pos": "verb",
-                  "meaning": "quindi"
+                  "meaning": "so"
                 },
                 {
                   "word": "asportar",
@@ -1783,7 +1783,7 @@ export const rigolettoAct2: Act = {
                   "word": "Quand'ei",
                   "lemma": "Quand'ei",
                   "pos": "noun",
-                  "meaning": "Quand'ei"
+                  "meaning": "When he"
                 },
                 {
                   "word": "s",
@@ -1795,7 +1795,7 @@ export const rigolettoAct2: Act = {
                   "word": "accorse",
                   "lemma": "accorrere",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of accorrere"
+                  "meaning": "he ran"
                 },
                 {
                   "word": "della",
@@ -1820,7 +1820,7 @@ export const rigolettoAct2: Act = {
                   "word": "Restò",
                   "lemma": "restare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of restare"
+                  "meaning": "He stayed"
                 },
                 {
                   "word": "scornato",
@@ -1871,7 +1871,7 @@ export const rigolettoAct2: Act = {
                   "word": "dessa",
                   "lemma": "desso",
                   "pos": "pronoun",
-                  "meaning": "feminine singular of desso"
+                  "meaning": "dessa"
                 },
                 {
                   "word": "la",
@@ -1889,7 +1889,7 @@ export const rigolettoAct2: Act = {
                   "word": "diletta",
                   "lemma": "diletta",
                   "pos": "verb",
-                  "meaning": "diletta"
+                  "meaning": "beloved"
                 }
               ]
             },
@@ -1920,7 +1920,7 @@ export const rigolettoAct2: Act = {
                   "word": "trovasi",
                   "lemma": "trovasi",
                   "pos": "verb",
-                  "meaning": "compound of trova, the second-person singular imperative form of trovare, with si"
+                  "meaning": "found"
                 },
                 {
                   "word": "la",
@@ -1975,7 +1975,7 @@ export const rigolettoAct2: Act = {
                   "word": "addotta",
                   "lemma": "addotto",
                   "pos": "verb",
-                  "meaning": "feminine singular of addotto"
+                  "meaning": "adduced"
                 },
                 {
                   "word": "or",
@@ -2008,7 +2008,7 @@ export const rigolettoAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "tutto",
@@ -2044,7 +2044,7 @@ export const rigolettoAct2: Act = {
                   "word": "rapì",
                   "lemma": "rapire",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of rapire"
+                  "meaning": "kidnapped"
                 }
               ]
             },
@@ -2089,7 +2089,7 @@ export const rigolettoAct2: Act = {
                   "word": "Volar",
                   "lemma": "volar",
                   "pos": "verb",
-                  "meaning": "apocopic form of volare"
+                  "meaning": "Flying"
                 },
                 {
                   "word": "io",
@@ -2101,7 +2101,7 @@ export const rigolettoAct2: Act = {
                   "word": "deggio",
                   "lemma": "deggio",
                   "pos": "verb",
-                  "meaning": "alternative form of devo, first-person singular present indicative of dovere"
+                  "meaning": "I deggio"
                 },
                 {
                   "word": "a",
@@ -2144,7 +2144,7 @@ export const rigolettoAct2: Act = {
                   "word": "darei",
                   "lemma": "darei",
                   "pos": "verb",
-                  "meaning": "darei"
+                  "meaning": "I would give"
                 }
               ]
             },
@@ -2188,13 +2188,13 @@ export const rigolettoAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "sappia",
                   "lemma": "sapere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "know"
                 },
                 {
                   "word": "alfin",
@@ -2231,7 +2231,7 @@ export const rigolettoAct2: Act = {
                   "word": "Conosca",
                   "lemma": "conoscere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "Know"
                 },
                 {
                   "word": "alfin",
@@ -2262,7 +2262,7 @@ export const rigolettoAct2: Act = {
                   "word": "Apprenda",
                   "lemma": "apprendere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "Learn"
                 },
                 {
                   "word": "ch",
@@ -2274,7 +2274,7 @@ export const rigolettoAct2: Act = {
                   "word": "anco",
                   "lemma": "anco",
                   "pos": "adverb",
-                  "meaning": "alternative form of anche"
+                  "meaning": "again"
                 },
                 {
                   "word": "in",
@@ -2311,7 +2311,7 @@ export const rigolettoAct2: Act = {
                   "word": "schiavi",
                   "lemma": "schiavo",
                   "pos": "adjective",
-                  "meaning": "masculine plural of schiavo"
+                  "meaning": "slaves"
                 },
                 {
                   "word": "Amor",
@@ -2368,7 +2368,7 @@ export const rigolettoAct2: Act = {
                   "word": "agita",
                   "lemma": "agito",
                   "pos": "verb",
-                  "meaning": "feminine singular of agito"
+                  "meaning": "shake"
                 }
               ]
             },
@@ -2387,7 +2387,7 @@ export const rigolettoAct2: Act = {
                   "word": "cangiò",
                   "lemma": "cangiare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of cangiare"
+                  "meaning": "changed"
                 },
                 {
                   "word": "d",
@@ -2399,7 +2399,7 @@ export const rigolettoAct2: Act = {
                   "word": "umor",
                   "lemma": "umor",
                   "pos": "noun",
-                  "meaning": "apocopic form of umore"
+                  "meaning": "humor"
                 }
               ]
             }
@@ -2704,7 +2704,7 @@ export const rigolettoAct2: Act = {
                   "word": "usato",
                   "lemma": "usare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "used"
                 }
               ]
             },
@@ -2723,7 +2723,7 @@ export const rigolettoAct2: Act = {
                   "word": "noioso",
                   "lemma": "noioso",
                   "pos": "verb",
-                  "meaning": "noioso"
+                  "meaning": "boring"
                 },
                 {
                   "word": "voi",
@@ -2754,7 +2754,7 @@ export const rigolettoAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "ah",
@@ -2842,13 +2842,13 @@ export const rigolettoAct2: Act = {
                   "word": "avran",
                   "lemma": "avran",
                   "pos": "noun",
-                  "meaning": "avran"
+                  "meaning": "they will have"
                 },
                 {
                   "word": "nascosta",
                   "lemma": "nascosto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of nascosto"
+                  "meaning": "hidden"
                 }
               ]
             }
@@ -2867,7 +2867,7 @@ export const rigolettoAct2: Act = {
                   "word": "Guardate",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "look! (plural)"
+                  "meaning": "Look"
                 },
                 {
                   "word": "com'è",
@@ -2953,7 +2953,7 @@ export const rigolettoAct2: Act = {
                   "word": "Guardate",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "look! (plural)"
+                  "meaning": "Look"
                 },
                 {
                   "word": "com'è",
@@ -3029,7 +3029,7 @@ export const rigolettoAct2: Act = {
                   "word": "nuocesse",
                   "lemma": "nuocere",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect subjunctive of nuocere"
+                  "meaning": "harm"
                 }
               ]
             },
@@ -3116,7 +3116,7 @@ export const rigolettoAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "fu",
@@ -3171,7 +3171,7 @@ export const rigolettoAct2: Act = {
                   "word": "dormito",
                   "lemma": "dormire",
                   "pos": "verb",
-                  "meaning": "past participle of dormire"
+                  "meaning": "slept"
                 },
                 {
                   "word": "sempre",
@@ -3198,7 +3198,7 @@ export const rigolettoAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "voi",
@@ -3210,7 +3210,7 @@ export const rigolettoAct2: Act = {
                   "word": "dormiste",
                   "lemma": "dormire",
                   "pos": "verb",
-                  "meaning": "second-person plural past historic / second-person plural imperfect subjunctive"
+                  "meaning": "you slept"
                 },
                 {
                   "word": "Avrò",
@@ -3314,7 +3314,7 @@ export const rigolettoAct2: Act = {
                   "word": "osserva",
                   "lemma": "osservare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "observe"
                 }
               ]
             }
@@ -3384,7 +3384,7 @@ export const rigolettoAct2: Act = {
                   "word": "tuttor",
                   "lemma": "tuttor",
                   "pos": "noun",
-                  "meaning": "tuttor"
+                  "meaning": "still"
                 }
               ]
             }
@@ -3602,13 +3602,13 @@ export const rigolettoAct2: Act = {
                   "word": "paggi",
                   "lemma": "paggio",
                   "pos": "noun",
-                  "meaning": "plural of paggio"
+                  "meaning": "pages"
                 },
                 {
                   "word": "senz'armi",
                   "lemma": "senz'armi",
                   "pos": "noun",
-                  "meaning": "senz'armi"
+                  "meaning": "without weapons"
                 }
               ]
             }
@@ -3709,7 +3709,7 @@ export const rigolettoAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Ella",
@@ -3801,7 +3801,7 @@ export const rigolettoAct2: Act = {
                   "word": "giovin",
                   "lemma": "giovin",
                   "pos": "noun",
-                  "meaning": "giovin"
+                  "meaning": "young"
                 },
                 {
                   "word": "che",
@@ -3813,7 +3813,7 @@ export const rigolettoAct2: Act = {
                   "word": "stanotte",
                   "lemma": "stanotte",
                   "pos": "verb",
-                  "meaning": "stanotte"
+                  "meaning": "tonight"
                 }
               ]
             },
@@ -3844,7 +3844,7 @@ export const rigolettoAct2: Act = {
                   "word": "rapiste",
                   "lemma": "rapire",
                   "pos": "verb",
-                  "meaning": "second-person plural past historic / second-person plural imperfect subjunctive"
+                  "meaning": "kidnappers"
                 }
               ]
             },
@@ -3869,7 +3869,7 @@ export const rigolettoAct2: Act = {
                   "word": "saprò",
                   "lemma": "sapere",
                   "pos": "verb",
-                  "meaning": "first-person singular future of sapere"
+                  "meaning": "I'll know"
                 },
                 {
                   "word": "riprender",
@@ -3930,7 +3930,7 @@ export const rigolettoAct2: Act = {
                   "word": "perdesti",
                   "lemma": "perdere",
                   "pos": "verb",
-                  "meaning": "second-person singular past historic of perdere"
+                  "meaning": "you lost"
                 },
                 {
                   "word": "la",
@@ -3942,7 +3942,7 @@ export const rigolettoAct2: Act = {
                   "word": "ricerca",
                   "lemma": "ricerca",
                   "pos": "verb",
-                  "meaning": "ricerca"
+                  "meaning": "research"
                 }
               ]
             },
@@ -4111,7 +4111,7 @@ export const rigolettoAct2: Act = {
                   "word": "ridete",
                   "lemma": "ridere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "laugh"
                 }
               ]
             },
@@ -4148,7 +4148,7 @@ export const rigolettoAct2: Act = {
                   "word": "vogl'io",
                   "lemma": "vogl'io",
                   "pos": "noun",
-                  "meaning": "vogl'io"
+                  "meaning": "I want it"
                 },
                 {
                   "word": "la",
@@ -4160,7 +4160,7 @@ export const rigolettoAct2: Act = {
                   "word": "renderete",
                   "lemma": "rendere",
                   "pos": "verb",
-                  "meaning": "second-person plural future of rendere"
+                  "meaning": "you will return"
                 }
               ]
             },
@@ -4173,7 +4173,7 @@ export const rigolettoAct2: Act = {
                   "word": "Cortigiani",
                   "lemma": "cortigiano",
                   "pos": "adjective",
-                  "meaning": "masculine plural of cortigiano"
+                  "meaning": "Courtiers"
                 },
                 {
                   "word": "vil",
@@ -4185,13 +4185,13 @@ export const rigolettoAct2: Act = {
                   "word": "razza",
                   "lemma": "razza",
                   "pos": "verb",
-                  "meaning": "razza"
+                  "meaning": "race"
                 },
                 {
                   "word": "dannata",
                   "lemma": "dannato",
                   "pos": "adjective",
-                  "meaning": "feminine singular of dannato"
+                  "meaning": "damned"
                 }
               ],
               "grammarNote": "'Courtiers, vile damned race.' Rigoletto's furious baritone tirade accusing the nobles of kidnapping his daughter."
@@ -4223,7 +4223,7 @@ export const rigolettoAct2: Act = {
                   "word": "vendeste",
                   "lemma": "vendere",
                   "pos": "verb",
-                  "meaning": "second-person plural past historic / second-person plural imperfect subjunctive"
+                  "meaning": "you sold"
                 },
                 {
                   "word": "il",
@@ -4290,7 +4290,7 @@ export const rigolettoAct2: Act = {
                   "word": "sconviene",
                   "lemma": "sconvenire",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of sconvenire"
+                  "meaning": "inappropriate"
                 }
               ]
             },
@@ -4352,7 +4352,7 @@ export const rigolettoAct2: Act = {
                   "word": "rendete",
                   "lemma": "rendere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "yield"
                 },
                 {
                   "word": "o",
@@ -4376,7 +4376,7 @@ export const rigolettoAct2: Act = {
                   "word": "disarmata",
                   "lemma": "disarmato",
                   "pos": "adjective",
-                  "meaning": "feminine singular of disarmato"
+                  "meaning": "disarmed"
                 }
               ]
             },
@@ -4419,7 +4419,7 @@ export const rigolettoAct2: Act = {
                   "word": "cruenta",
                   "lemma": "cruento",
                   "pos": "adjective",
-                  "meaning": "feminine singular of cruento"
+                  "meaning": "bloody"
                 }
               ]
             },
@@ -4468,7 +4468,7 @@ export const rigolettoAct2: Act = {
                   "word": "paventa",
                   "lemma": "paventare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "it scares"
                 }
               ]
             },
@@ -4493,13 +4493,13 @@ export const rigolettoAct2: Act = {
                   "word": "figli",
                   "lemma": "figlio",
                   "pos": "noun",
-                  "meaning": "plural of figlio"
+                  "meaning": "children"
                 },
                 {
                   "word": "difende",
                   "lemma": "difendere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of difendere"
+                  "meaning": "defends"
                 },
                 {
                   "word": "l",
@@ -4536,7 +4536,7 @@ export const rigolettoAct2: Act = {
                   "word": "assassini",
                   "lemma": "assassino",
                   "pos": "adjective",
-                  "meaning": "masculine plural of assassino"
+                  "meaning": "murderers"
                 },
                 {
                   "word": "m",
@@ -4548,7 +4548,7 @@ export const rigolettoAct2: Act = {
                   "word": "aprite",
                   "lemma": "aprire",
                   "pos": "verb",
-                  "meaning": "open! (plural)"
+                  "meaning": "open"
                 }
               ]
             },
@@ -4561,7 +4561,7 @@ export const rigolettoAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "voi",
@@ -4597,7 +4597,7 @@ export const rigolettoAct2: Act = {
                   "word": "venite",
                   "lemma": "venire",
                   "pos": "verb",
-                  "meaning": "come! (plural)"
+                  "meaning": "come"
                 }
               ]
             },
@@ -4635,7 +4635,7 @@ export const rigolettoAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Ebben",
@@ -4647,7 +4647,7 @@ export const rigolettoAct2: Act = {
                   "word": "piango",
                   "lemma": "piangere",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of piangere"
+                  "meaning": "I cry"
                 },
                 {
                   "word": "Marullo",
@@ -4702,7 +4702,7 @@ export const rigolettoAct2: Act = {
                   "word": "gentil",
                   "lemma": "gentil",
                   "pos": "adjective",
-                  "meaning": "apocopic form of gentile"
+                  "meaning": "kind"
                 },
                 {
                   "word": "come",
@@ -4763,7 +4763,7 @@ export const rigolettoAct2: Act = {
                   "word": "nascosta",
                   "lemma": "nascosto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of nascosto"
+                  "meaning": "hidden"
                 }
               ]
             },
@@ -4800,7 +4800,7 @@ export const rigolettoAct2: Act = {
                   "word": "vero",
                   "lemma": "vero",
                   "pos": "verb",
-                  "meaning": "vero"
+                  "meaning": "true"
                 },
                 {
                   "word": "Tu",
@@ -4837,7 +4837,7 @@ export const rigolettoAct2: Act = {
                   "word": "signori",
                   "lemma": "signori",
                   "pos": "verb",
-                  "meaning": "signori"
+                  "meaning": "gentlemen"
                 },
                 {
                   "word": "perdono",
@@ -4849,7 +4849,7 @@ export const rigolettoAct2: Act = {
                   "word": "pietate",
                   "lemma": "pietate",
                   "pos": "noun",
-                  "meaning": "alternative form of pietà"
+                  "meaning": "have mercy"
                 }
               ]
             },
@@ -4886,7 +4886,7 @@ export const rigolettoAct2: Act = {
                   "word": "ridate",
                   "lemma": "ridare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "laugh"
                 }
               ]
             },
@@ -4997,7 +4997,7 @@ export const rigolettoAct2: Act = {
                   "word": "Signori",
                   "lemma": "signori",
                   "pos": "verb",
-                  "meaning": "signori"
+                  "meaning": "Gentlemen"
                 },
                 {
                   "word": "perdono",
@@ -5022,7 +5022,7 @@ export const rigolettoAct2: Act = {
                   "word": "Ridate",
                   "lemma": "ridare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Laugh"
                 },
                 {
                   "word": "a",
@@ -5126,7 +5126,7 @@ export const rigolettoAct2: Act = {
                   "word": "Signori",
                   "lemma": "signori",
                   "pos": "verb",
-                  "meaning": "signori"
+                  "meaning": "Gentlemen"
                 },
                 {
                   "word": "pietà",
@@ -5212,7 +5212,7 @@ export const rigolettoAct2: Act = {
                   "word": "Signori",
                   "lemma": "signori",
                   "pos": "verb",
-                  "meaning": "signori"
+                  "meaning": "Gentlemen"
                 },
                 {
                   "word": "in",
@@ -5298,7 +5298,7 @@ export const rigolettoAct2: Act = {
                   "word": "Angelo",
                   "lemma": "angelo",
                   "pos": "verb",
-                  "meaning": "angelo"
+                  "meaning": "Angel"
                 },
                 {
                   "word": "mio",
@@ -5341,7 +5341,7 @@ export const rigolettoAct2: Act = {
                   "word": "vero",
                   "lemma": "vero",
                   "pos": "verb",
-                  "meaning": "vero"
+                  "meaning": "true"
                 }
               ]
             },
@@ -5372,7 +5372,7 @@ export const rigolettoAct2: Act = {
                   "word": "piansi",
                   "lemma": "piangere",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of piangere"
+                  "meaning": "I cried"
                 },
                 {
                   "word": "or",
@@ -5440,7 +5440,7 @@ export const rigolettoAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "l",
@@ -5638,7 +5638,7 @@ export const rigolettoAct2: Act = {
                   "word": "osasse",
                   "lemma": "osare",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect subjunctive of osare"
+                  "meaning": "he dared"
                 }
               ]
             },
@@ -5738,7 +5738,7 @@ export const rigolettoAct2: Act = {
                   "word": "fanciulli",
                   "lemma": "fanciullo",
                   "pos": "noun",
-                  "meaning": "plural of fanciullo"
+                  "meaning": "children"
                 },
                 {
                   "word": "e",
@@ -5756,7 +5756,7 @@ export const rigolettoAct2: Act = {
                   "word": "dementi",
                   "lemma": "demente",
                   "pos": "noun",
-                  "meaning": "plural of demente"
+                  "meaning": "demented"
                 }
               ]
             },
@@ -5775,7 +5775,7 @@ export const rigolettoAct2: Act = {
                   "word": "giova",
                   "lemma": "giova",
                   "pos": "verb",
-                  "meaning": "giova"
+                  "meaning": "good"
                 },
                 {
                   "word": "il",
@@ -5800,7 +5800,7 @@ export const rigolettoAct2: Act = {
                   "word": "Partiam",
                   "lemma": "partiam",
                   "pos": "noun",
-                  "meaning": "partiam"
+                  "meaning": "Let's leave"
                 },
                 {
                   "word": "pur",
@@ -5836,7 +5836,7 @@ export const rigolettoAct2: Act = {
                   "word": "tenti",
                   "lemma": "tentare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "try"
                 }
               ]
             },
@@ -5855,7 +5855,7 @@ export const rigolettoAct2: Act = {
                   "word": "lasciamo",
                   "lemma": "lasciare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "let's leave"
                 },
                 {
                   "word": "d",
@@ -5867,7 +5867,7 @@ export const rigolettoAct2: Act = {
                   "word": "osservar",
                   "lemma": "osservare",
                   "pos": "verb",
-                  "meaning": "to observe, watch, study, examine / to observe, remark, point out, object, notice"
+                  "meaning": "to observe, watch, study, examine"
                 }
               ]
             }
@@ -5898,7 +5898,7 @@ export const rigolettoAct2: Act = {
                   "word": "soli",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone (plural)"
+                  "meaning": "alone"
                 }
               ]
             }
@@ -5923,7 +5923,7 @@ export const rigolettoAct2: Act = {
                   "word": "dammi",
                   "lemma": "dammi",
                   "pos": "verb",
-                  "meaning": "dammi"
+                  "meaning": "give me"
                 },
                 {
                   "word": "coraggio",
@@ -5954,7 +5954,7 @@ export const rigolettoAct2: Act = {
                   "word": "feste",
                   "lemma": "feste",
                   "pos": "verb",
-                  "meaning": "feste"
+                  "meaning": "parties"
                 },
                 {
                   "word": "al",
@@ -5986,7 +5986,7 @@ export const rigolettoAct2: Act = {
                   "word": "pregava",
                   "lemma": "pregare",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect indicative of pregare"
+                  "meaning": "he prayed"
                 },
                 {
                   "word": "Iddio",
@@ -6029,7 +6029,7 @@ export const rigolettoAct2: Act = {
                   "word": "giovine",
                   "lemma": "giovine",
                   "pos": "adjective",
-                  "meaning": "alternative form of giovane"
+                  "meaning": "young"
                 }
               ]
             },
@@ -6042,7 +6042,7 @@ export const rigolettoAct2: Act = {
                   "word": "Offriasi",
                   "lemma": "offrire",
                   "pos": "verb",
-                  "meaning": "second-person plural present subjunctive of offrire (si: oneself / him / her)"
+                  "meaning": "Offer yourself"
                 },
                 {
                   "word": "al",
@@ -6085,7 +6085,7 @@ export const rigolettoAct2: Act = {
                   "word": "labbri",
                   "lemma": "labbro",
                   "pos": "noun",
-                  "meaning": "plural of labbro"
+                  "meaning": "lips"
                 },
                 {
                   "word": "nostri",
@@ -6097,7 +6097,7 @@ export const rigolettoAct2: Act = {
                   "word": "tacquero",
                   "lemma": "tacere",
                   "pos": "verb",
-                  "meaning": "third-person plural past historic of tacere"
+                  "meaning": "they were silent"
                 }
               ]
             },
@@ -6134,7 +6134,7 @@ export const rigolettoAct2: Act = {
                   "word": "parlò",
                   "lemma": "parlare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of parlare"
+                  "meaning": "spoke"
                 }
               ]
             },
@@ -6165,7 +6165,7 @@ export const rigolettoAct2: Act = {
                   "word": "tenebre",
                   "lemma": "tenebra",
                   "pos": "noun",
-                  "meaning": "plural of tenebra / darkness"
+                  "meaning": "darkness"
                 }
               ]
             },
@@ -6184,7 +6184,7 @@ export const rigolettoAct2: Act = {
                   "word": "ieri",
                   "lemma": "ieri",
                   "pos": "verb",
-                  "meaning": "ieri"
+                  "meaning": "yesterday"
                 },
                 {
                   "word": "a",
@@ -6202,7 +6202,7 @@ export const rigolettoAct2: Act = {
                   "word": "giungeva",
                   "lemma": "giungere",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect indicative of giungere"
+                  "meaning": "was coming"
                 }
               ]
             },
@@ -6258,7 +6258,7 @@ export const rigolettoAct2: Act = {
                   "word": "diceva",
                   "lemma": "diceva",
                   "pos": "verb",
-                  "meaning": "diceva"
+                  "meaning": "he said"
                 }
               ]
             },
@@ -6314,7 +6314,7 @@ export const rigolettoAct2: Act = {
                   "word": "protestò",
                   "lemma": "protestare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of protestare"
+                  "meaning": "he protested"
                 }
               ]
             },
@@ -6327,7 +6327,7 @@ export const rigolettoAct2: Act = {
                   "word": "Partì",
                   "lemma": "partire",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of partire"
+                  "meaning": "He left"
                 },
                 {
                   "word": "il",
@@ -6351,7 +6351,7 @@ export const rigolettoAct2: Act = {
                   "word": "aprivasi",
                   "lemma": "aprire",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect indicative of aprire (si: oneself / him / her)"
+                  "meaning": "it opened"
                 }
               ]
             },
@@ -6382,7 +6382,7 @@ export const rigolettoAct2: Act = {
                   "word": "gradita",
                   "lemma": "gradito",
                   "pos": "adjective",
-                  "meaning": "feminine singular of gradito"
+                  "meaning": "welcome"
                 }
               ]
             },
@@ -6401,13 +6401,13 @@ export const rigolettoAct2: Act = {
                   "word": "improvvisi",
                   "lemma": "improvvisare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "sudden"
                 },
                 {
                   "word": "apparvero",
                   "lemma": "apparire",
                   "pos": "verb",
-                  "meaning": "third-person plural past historic of apparire"
+                  "meaning": "they appeared"
                 }
               ]
             },
@@ -6444,7 +6444,7 @@ export const rigolettoAct2: Act = {
                   "word": "rapita",
                   "lemma": "rapito",
                   "pos": "adjective",
-                  "meaning": "feminine singular of rapito"
+                  "meaning": "kidnapped"
                 }
               ]
             },
@@ -6487,7 +6487,7 @@ export const rigolettoAct2: Act = {
                   "word": "addussero",
                   "lemma": "addurre",
                   "pos": "verb",
-                  "meaning": "third-person plural past historic of addurre"
+                  "meaning": "they alleged"
                 }
               ]
             },
@@ -6537,7 +6537,7 @@ export const rigolettoAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Solo",
@@ -6592,7 +6592,7 @@ export const rigolettoAct2: Act = {
                   "word": "chiedeva",
                   "lemma": "chiedere",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect indicative of chiedere"
+                  "meaning": "he asked"
                 },
                 {
                   "word": "o",
@@ -6629,13 +6629,13 @@ export const rigolettoAct2: Act = {
                   "word": "potesse",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect subjunctive of potere"
+                  "meaning": "could"
                 },
                 {
                   "word": "ascendere",
                   "lemma": "ascendere",
                   "pos": "verb",
-                  "meaning": "ascendere"
+                  "meaning": "ascend"
                 }
               ]
             },
@@ -6648,7 +6648,7 @@ export const rigolettoAct2: Act = {
                   "word": "Quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "How much"
                 },
                 {
                   "word": "caduto",
@@ -6660,7 +6660,7 @@ export const rigolettoAct2: Act = {
                   "word": "er'io",
                   "lemma": "er'io",
                   "pos": "noun",
-                  "meaning": "er'io"
+                  "meaning": "it was me"
                 }
               ]
             },
@@ -6673,7 +6673,7 @@ export const rigolettoAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "presso",
@@ -6753,7 +6753,7 @@ export const rigolettoAct2: Act = {
                   "word": "scompare",
                   "lemma": "scomparire",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of scomparire"
+                  "meaning": "disappears"
                 }
               ]
             },
@@ -6784,7 +6784,7 @@ export const rigolettoAct2: Act = {
                   "word": "rovesciò",
                   "lemma": "rovesciare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of rovesciare"
+                  "meaning": "he overturned"
                 }
               ]
             },
@@ -6797,7 +6797,7 @@ export const rigolettoAct2: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "piangi",
@@ -6809,13 +6809,13 @@ export const rigolettoAct2: Act = {
                   "word": "fanciulla",
                   "lemma": "fanciulla",
                   "pos": "verb",
-                  "meaning": "fanciulla"
+                  "meaning": "girl"
                 },
                 {
                   "word": "scorrer",
                   "lemma": "scorrere",
                   "pos": "verb",
-                  "meaning": "to run, to flow, to stream, to glide, to slide / to pass, to fly, to roll by"
+                  "meaning": "to run, to flow, to stream, to glide, to slide"
                 }
               ]
             },
@@ -6907,7 +6907,7 @@ export const rigolettoAct2: Act = {
                   "word": "angiol",
                   "lemma": "angiola",
                   "pos": "noun",
-                  "meaning": "plural of angiola"
+                  "meaning": "angel"
                 }
               ]
             },
@@ -6963,7 +6963,7 @@ export const rigolettoAct2: Act = {
                   "word": "quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "how much"
                 },
                 {
                   "word": "a",
@@ -7006,7 +7006,7 @@ export const rigolettoAct2: Act = {
                   "word": "potremo",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "first-person plural future of potere"
+                  "meaning": "we can"
                 },
                 {
                   "word": "quest",
@@ -7024,7 +7024,7 @@ export const rigolettoAct2: Act = {
                   "word": "funesta",
                   "lemma": "funesto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of funesto"
+                  "meaning": "fatal"
                 }
               ]
             }
@@ -7119,7 +7119,7 @@ export const rigolettoAct2: Act = {
                   "word": "Schiudete",
                   "lemma": "schiudere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Hatch"
                 },
                 {
                   "word": "ire",
@@ -7149,7 +7149,7 @@ export const rigolettoAct2: Act = {
                   "word": "dee",
                   "lemma": "dea",
                   "pos": "noun",
-                  "meaning": "plural of dea"
+                  "meaning": "dee"
                 }
               ]
             }
@@ -7170,7 +7170,7 @@ export const rigolettoAct2: Act = {
                   "word": "Poiché",
                   "lemma": "poiché",
                   "pos": "noun",
-                  "meaning": "poiché"
+                  "meaning": "Because"
                 },
                 {
                   "word": "fosti",
@@ -7182,7 +7182,7 @@ export const rigolettoAct2: Act = {
                   "word": "invano",
                   "lemma": "invano",
                   "pos": "verb",
-                  "meaning": "invano"
+                  "meaning": "in vain"
                 },
                 {
                   "word": "da",
@@ -7200,7 +7200,7 @@ export const rigolettoAct2: Act = {
                   "word": "maledetto",
                   "lemma": "maledetto",
                   "pos": "verb",
-                  "meaning": "maledetto"
+                  "meaning": "damn"
                 }
               ]
             },
@@ -7243,13 +7243,13 @@ export const rigolettoAct2: Act = {
                   "word": "ferro",
                   "lemma": "ferro",
                   "pos": "verb",
-                  "meaning": "ferro"
+                  "meaning": "iron"
                 },
                 {
                   "word": "colpiva",
                   "lemma": "colpire",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect indicative of colpire"
+                  "meaning": "hit"
                 },
                 {
                   "word": "il",
@@ -7292,7 +7292,7 @@ export const rigolettoAct2: Act = {
                   "word": "anco",
                   "lemma": "anco",
                   "pos": "adverb",
-                  "meaning": "alternative form of anche"
+                  "meaning": "again"
                 },
                 {
                   "word": "o",
@@ -7310,7 +7310,7 @@ export const rigolettoAct2: Act = {
                   "word": "vivrai",
                   "lemma": "vivere",
                   "pos": "verb",
-                  "meaning": "second-person singular future of vivere"
+                  "meaning": "you will live"
                 }
               ]
             }
@@ -7392,7 +7392,7 @@ export const rigolettoAct2: Act = {
                   "word": "tremenda",
                   "lemma": "tremendo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of tremendo"
+                  "meaning": "terrible"
                 },
                 {
                   "word": "vendetta",
@@ -7461,7 +7461,7 @@ export const rigolettoAct2: Act = {
                   "word": "punirti",
                   "lemma": "punirti",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive punire with ti"
+                  "meaning": "punish you"
                 },
                 {
                   "word": "già",
@@ -7491,7 +7491,7 @@ export const rigolettoAct2: Act = {
                   "word": "affretta",
                   "lemma": "affretta",
                   "pos": "verb",
-                  "meaning": "affretta"
+                  "meaning": "hurry up"
                 }
               ]
             },
@@ -7528,7 +7528,7 @@ export const rigolettoAct2: Act = {
                   "word": "tuonerà",
                   "lemma": "tuonare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of tuonare"
+                  "meaning": "will thunder"
                 }
               ]
             },
@@ -7553,7 +7553,7 @@ export const rigolettoAct2: Act = {
                   "word": "scagliato",
                   "lemma": "scagliare",
                   "pos": "verb",
-                  "meaning": "past participle of scagliare"
+                  "meaning": "hurled"
                 },
                 {
                   "word": "da",
@@ -7682,7 +7682,7 @@ export const rigolettoAct2: Act = {
                   "word": "vegg'io",
                   "lemma": "vegg'io",
                   "pos": "noun",
-                  "meaning": "vegg'io"
+                  "meaning": "I'll see"
                 }
               ]
             },
@@ -7695,7 +7695,7 @@ export const rigolettoAct2: Act = {
                   "word": "Perdonate",
                   "lemma": "perdonare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Forgive me"
                 },
                 {
                   "word": "a",
@@ -7775,13 +7775,13 @@ export const rigolettoAct2: Act = {
                   "word": "Perdonate",
                   "lemma": "perdonare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Forgive me"
                 },
                 {
                   "word": "perdonate",
                   "lemma": "perdonare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "forgive me"
                 }
               ]
             }
@@ -7843,7 +7843,7 @@ export const rigolettoAct2: Act = {
                   "word": "tradiva",
                   "lemma": "tradire",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect indicative of tradire"
+                  "meaning": "he was cheating"
                 },
                 {
                   "word": "pur",
@@ -7898,7 +7898,7 @@ export const rigolettoAct2: Act = {
                   "word": "ingrato",
                   "lemma": "ingrato",
                   "pos": "adjective",
-                  "meaning": "ungrateful, ingrate / thankless, unrewarding, unpleasant, difficult"
+                  "meaning": "ungrateful, ingrate"
                 },
                 {
                   "word": "ti",

@@ -47,7 +47,7 @@ export const laTraviataAct3: Act = {
                   "word": "Comandate",
                   "lemma": "comandare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Command"
                 }
               ]
             }
@@ -68,7 +68,7 @@ export const laTraviataAct3: Act = {
                   "word": "Dormivi",
                   "lemma": "dormire",
                   "pos": "verb",
-                  "meaning": "second-person singular imperfect indicative of dormire"
+                  "meaning": "You were asleep"
                 },
                 {
                   "word": "poveretta",
@@ -99,7 +99,7 @@ export const laTraviataAct3: Act = {
                   "word": "perdonate",
                   "lemma": "perdonare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "forgive me"
                 }
               ]
             }
@@ -118,7 +118,7 @@ export const laTraviataAct3: Act = {
                   "word": "Dammi",
                   "lemma": "dammi",
                   "pos": "verb",
-                  "meaning": "dammi"
+                  "meaning": "Give me"
                 },
                 {
                   "word": "d",
@@ -142,7 +142,7 @@ export const laTraviataAct3: Act = {
                   "word": "sorso",
                   "lemma": "sorso",
                   "pos": "verb",
-                  "meaning": "sorso"
+                  "meaning": "sip"
                 }
               ]
             },
@@ -155,7 +155,7 @@ export const laTraviataAct3: Act = {
                   "word": "Osserva",
                   "lemma": "osservare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "Observe"
                 },
                 {
                   "word": "è",
@@ -167,7 +167,7 @@ export const laTraviataAct3: Act = {
                   "word": "pieno",
                   "lemma": "pieno",
                   "pos": "verb",
-                  "meaning": "pieno"
+                  "meaning": "full"
                 },
                 {
                   "word": "il",
@@ -206,7 +206,7 @@ export const laTraviataAct3: Act = {
                   "word": "sett'ore",
                   "lemma": "sett'ore",
                   "pos": "noun",
-                  "meaning": "sett'ore"
+                  "meaning": "seven hours"
                 }
               ]
             }
@@ -231,7 +231,7 @@ export const laTraviataAct3: Act = {
                   "word": "accesso",
                   "lemma": "accesso",
                   "pos": "verb",
-                  "meaning": "accesso"
+                  "meaning": "access"
                 },
                 {
                   "word": "a",
@@ -331,7 +331,7 @@ export const laTraviataAct3: Act = {
                   "word": "vero",
                   "lemma": "vero",
                   "pos": "verb",
-                  "meaning": "vero"
+                  "meaning": "true"
                 },
                 {
                   "word": "amico",
@@ -374,7 +374,7 @@ export const laTraviataAct3: Act = {
                   "word": "aita",
                   "lemma": "aitare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "help"
                 }
               ]
             }
@@ -416,7 +416,7 @@ export const laTraviataAct3: Act = {
                   "word": "pensaste",
                   "lemma": "pensare",
                   "pos": "verb",
-                  "meaning": "second-person plural past historic / second-person plural imperfect subjunctive"
+                  "meaning": "you thought"
                 },
                 {
                   "word": "a",
@@ -498,7 +498,7 @@ export const laTraviataAct3: Act = {
                   "word": "Soffre",
                   "lemma": "soffrire",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of soffrire"
+                  "meaning": "He suffers"
                 },
                 {
                   "word": "il",
@@ -565,7 +565,7 @@ export const laTraviataAct3: Act = {
                   "word": "confortò",
                   "lemma": "confortare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of confortare"
+                  "meaning": "comforted"
                 },
                 {
                   "word": "iersera",
@@ -602,7 +602,7 @@ export const laTraviataAct3: Act = {
                   "word": "Religione",
                   "lemma": "religione",
                   "pos": "verb",
-                  "meaning": "religione"
+                  "meaning": "Religion"
                 },
                 {
                   "word": "è",
@@ -626,7 +626,7 @@ export const laTraviataAct3: Act = {
                   "word": "sofferenti",
                   "lemma": "sofferente",
                   "pos": "adjective",
-                  "meaning": "plural of sofferente"
+                  "meaning": "suffering"
                 }
               ]
             }
@@ -694,7 +694,7 @@ export const laTraviataAct3: Act = {
                   "word": "sonno",
                   "lemma": "sonno",
                   "pos": "noun",
-                  "meaning": "the state of being asleep; sleep, slumber / the need or desire for sleep; sleepiness"
+                  "meaning": "the state of being asleep; sleep, slumber"
                 }
               ]
             }
@@ -719,7 +719,7 @@ export const laTraviataAct3: Act = {
                   "word": "adunque",
                   "lemma": "dunque",
                   "pos": "conjunction",
-                  "meaning": "literary form of dunque"
+                  "meaning": "therefore"
                 },
                 {
                   "word": "la",
@@ -756,7 +756,7 @@ export const laTraviataAct3: Act = {
                   "word": "lontana",
                   "lemma": "lontano",
                   "pos": "adjective",
-                  "meaning": "feminine singular of lontano"
+                  "meaning": "far away"
                 }
               ]
             }
@@ -793,7 +793,7 @@ export const laTraviataAct3: Act = {
                   "word": "pietosa",
                   "lemma": "pietoso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of pietoso"
+                  "meaning": "pitiful"
                 }
               ]
             },
@@ -824,7 +824,7 @@ export const laTraviataAct3: Act = {
                   "word": "concessa",
                   "lemma": "concesso",
                   "pos": "verb",
-                  "meaning": "feminine singular of concesso"
+                  "meaning": "granted"
                 }
               ]
             }
@@ -894,7 +894,7 @@ export const laTraviataAct3: Act = {
                   "word": "scordate",
                   "lemma": "scordare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "forget it"
                 }
               ]
             }
@@ -970,7 +970,7 @@ export const laTraviataAct3: Act = {
                   "word": "accorda",
                   "lemma": "accordare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "agree"
                 },
                 {
                   "word": "che",
@@ -988,7 +988,7 @@ export const laTraviataAct3: Act = {
                   "word": "ore",
                   "lemma": "ora",
                   "pos": "noun",
-                  "meaning": "plural of ora"
+                  "meaning": "hours"
                 }
               ]
             }
@@ -1104,7 +1104,7 @@ export const laTraviataAct3: Act = {
                   "word": "impazza",
                   "lemma": "impazzare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "goes crazy"
                 },
                 {
                   "word": "è",
@@ -1135,7 +1135,7 @@ export const laTraviataAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "nel",
@@ -1159,7 +1159,7 @@ export const laTraviataAct3: Act = {
                   "word": "sallo",
                   "lemma": "sallo",
                   "pos": "verb",
-                  "meaning": "alternative form of sappilo (“know it(!)”)"
+                  "meaning": "hello"
                 },
                 {
                   "word": "il",
@@ -1190,13 +1190,13 @@ export const laTraviataAct3: Act = {
                   "word": "infelici",
                   "lemma": "infelice",
                   "pos": "adjective",
-                  "meaning": "plural of infelice"
+                  "meaning": "unhappy"
                 },
                 {
                   "word": "soffron",
                   "lemma": "soffrire",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of soffrire"
+                  "meaning": "they suffer"
                 },
                 {
                   "word": "Quale",
@@ -1208,7 +1208,7 @@ export const laTraviataAct3: Act = {
                   "word": "somma",
                   "lemma": "somma",
                   "pos": "verb",
-                  "meaning": "somma"
+                  "meaning": "sum"
                 }
               ]
             },
@@ -1245,7 +1245,7 @@ export const laTraviataAct3: Act = {
                   "word": "stipo",
                   "lemma": "stipare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of stipare"
+                  "meaning": "cabinet"
                 }
               ]
             }
@@ -1272,7 +1272,7 @@ export const laTraviataAct3: Act = {
                   "word": "luigi",
                   "lemma": "luigi",
                   "pos": "verb",
-                  "meaning": "luigi"
+                  "meaning": "louis"
                 }
               ]
             }
@@ -1305,7 +1305,7 @@ export const laTraviataAct3: Act = {
                   "word": "reca",
                   "lemma": "recare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "brings"
                 },
                 {
                   "word": "ai",
@@ -1317,7 +1317,7 @@ export const laTraviataAct3: Act = {
                   "word": "poveri",
                   "lemma": "povero",
                   "pos": "adjective",
-                  "meaning": "masculine plural of povero"
+                  "meaning": "poor"
                 },
                 {
                   "word": "tu",
@@ -1354,7 +1354,7 @@ export const laTraviataAct3: Act = {
                   "word": "rimanvi",
                   "lemma": "rimanere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of rimanere (vi: you)"
+                  "meaning": "you stayed"
                 },
                 {
                   "word": "allora",
@@ -1478,13 +1478,13 @@ export const laTraviataAct3: Act = {
                   "word": "occorrà",
                   "lemma": "occorrà",
                   "pos": "noun",
-                  "meaning": "occorrà"
+                  "meaning": "it will be necessary"
                 },
                 {
                   "word": "sollecita",
                   "lemma": "sollecito",
                   "pos": "adjective",
-                  "meaning": "feminine singular of sollecito"
+                  "meaning": "urges"
                 },
                 {
                   "word": "se",
@@ -1582,7 +1582,7 @@ export const laTraviataAct3: Act = {
                   "word": "barone",
                   "lemma": "barone",
                   "pos": "verb",
-                  "meaning": "barone"
+                  "meaning": "baron"
                 },
                 {
                   "word": "fu",
@@ -1594,7 +1594,7 @@ export const laTraviataAct3: Act = {
                   "word": "ferito",
                   "lemma": "ferire",
                   "pos": "verb",
-                  "meaning": "past participle of ferire"
+                  "meaning": "injured"
                 }
               ]
             },
@@ -1613,7 +1613,7 @@ export const laTraviataAct3: Act = {
                   "word": "migliora",
                   "lemma": "migliorare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "improves"
                 },
                 {
                   "word": "Alfredo",
@@ -1644,7 +1644,7 @@ export const laTraviataAct3: Act = {
                   "word": "stranio",
                   "lemma": "straniare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of straniare"
+                  "meaning": "strange"
                 },
                 {
                   "word": "suolo",
@@ -1668,7 +1668,7 @@ export const laTraviataAct3: Act = {
                   "word": "sacrifizio",
                   "lemma": "sacrifizio",
                   "pos": "noun",
-                  "meaning": "alternative form of sacrificio"
+                  "meaning": "sacrifice"
                 }
               ]
             },
@@ -1705,7 +1705,7 @@ export const laTraviataAct3: Act = {
                   "word": "svelato",
                   "lemma": "svelare",
                   "pos": "verb",
-                  "meaning": "past participle of svelare"
+                  "meaning": "revealed"
                 }
               ]
             },
@@ -1736,7 +1736,7 @@ export const laTraviataAct3: Act = {
                   "word": "tornerà",
                   "lemma": "tornare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of tornare"
+                  "meaning": "will return"
                 },
                 {
                   "word": "pel",
@@ -1779,19 +1779,19 @@ export const laTraviataAct3: Act = {
                   "word": "verrò",
                   "lemma": "verrò",
                   "pos": "noun",
-                  "meaning": "verrò"
+                  "meaning": "I'll come"
                 },
                 {
                   "word": "Curatevi",
                   "lemma": "curarsi",
                   "pos": "verb",
-                  "meaning": "second-person plural imperative of curarsi"
+                  "meaning": "Take care of yourself"
                 },
                 {
                   "word": "meritate",
                   "lemma": "meritare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "you deserve"
                 }
               ]
             },
@@ -1867,13 +1867,13 @@ export const laTraviataAct3: Act = {
                   "word": "Attendo",
                   "lemma": "attendere",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of attendere"
+                  "meaning": "I wait"
                 },
                 {
                   "word": "attendo",
                   "lemma": "attendere",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of attendere"
+                  "meaning": "I wait"
                 },
                 {
                   "word": "né",
@@ -1897,7 +1897,7 @@ export const laTraviataAct3: Act = {
                   "word": "giungon",
                   "lemma": "giungon",
                   "pos": "verb",
-                  "meaning": "apocopic form of giungono"
+                  "meaning": "come"
                 },
                 {
                   "word": "mai",
@@ -1934,7 +1934,7 @@ export const laTraviataAct3: Act = {
                   "word": "mutata",
                   "lemma": "mutato",
                   "pos": "verb",
-                  "meaning": "feminine singular of mutato"
+                  "meaning": "mutated"
                 }
               ]
             },
@@ -1989,7 +1989,7 @@ export const laTraviataAct3: Act = {
                   "word": "esorta",
                   "lemma": "esortare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "exhorts"
                 }
               ]
             },
@@ -2002,7 +2002,7 @@ export const laTraviataAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "con",
@@ -2032,7 +2032,7 @@ export const laTraviataAct3: Act = {
                   "word": "speranza",
                   "lemma": "speranza",
                   "pos": "verb",
-                  "meaning": "speranza"
+                  "meaning": "hope"
                 },
                 {
                   "word": "è",
@@ -2044,7 +2044,7 @@ export const laTraviataAct3: Act = {
                   "word": "morta",
                   "lemma": "morire",
                   "pos": "adjective",
-                  "meaning": "dead (feminine)"
+                  "meaning": "dead"
                 }
               ]
             },
@@ -2069,13 +2069,13 @@ export const laTraviataAct3: Act = {
                   "word": "passato",
                   "lemma": "passare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "past"
                 },
                 {
                   "word": "bei",
                   "lemma": "bei",
                   "pos": "verb",
-                  "meaning": "bei"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "sogni",
@@ -2087,7 +2087,7 @@ export const laTraviataAct3: Act = {
                   "word": "ridenti",
                   "lemma": "ridente",
                   "pos": "adjective",
-                  "meaning": "plural of ridente"
+                  "meaning": "laughing"
                 }
               ],
               "grammarNote": "Violetta bidding eternal farewell to the smiling dreams and illusions of youth."
@@ -2137,7 +2137,7 @@ export const laTraviataAct3: Act = {
                   "word": "pallenti",
                   "lemma": "pallenti",
                   "pos": "noun",
-                  "meaning": "pallenti"
+                  "meaning": "balls"
                 }
               ]
             },
@@ -2229,7 +2229,7 @@ export const laTraviataAct3: Act = {
                   "word": "stanca",
                   "lemma": "stanca",
                   "pos": "verb",
-                  "meaning": "stanca"
+                  "meaning": "tired"
                 }
               ]
             },
@@ -2242,7 +2242,7 @@ export const laTraviataAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "della",
@@ -2254,7 +2254,7 @@ export const laTraviataAct3: Act = {
                   "word": "traviata",
                   "lemma": "traviato",
                   "pos": "verb",
-                  "meaning": "feminine singular of traviato"
+                  "meaning": "astray"
                 },
                 {
                   "word": "sorridi",
@@ -2315,7 +2315,7 @@ export const laTraviataAct3: Act = {
                   "word": "accoglila",
                   "lemma": "accoglila",
                   "pos": "verb",
-                  "meaning": "compound of accogli, the second-person singular imperative form of accogliere, with la"
+                  "meaning": "welcome her"
                 },
                 {
                   "word": "o",
@@ -2352,7 +2352,7 @@ export const laTraviataAct3: Act = {
                   "word": "finì",
                   "lemma": "finire",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of finire"
+                  "meaning": "it ended"
                 }
               ]
             },
@@ -2371,7 +2371,7 @@ export const laTraviataAct3: Act = {
                   "word": "gioie",
                   "lemma": "gioie",
                   "pos": "verb",
-                  "meaning": "gioie"
+                  "meaning": "joys"
                 },
                 {
                   "word": "i",
@@ -2383,7 +2383,7 @@ export const laTraviataAct3: Act = {
                   "word": "dolori",
                   "lemma": "dolore",
                   "pos": "noun",
-                  "meaning": "plural of dolore"
+                  "meaning": "pains"
                 },
                 {
                   "word": "tra",
@@ -2401,7 +2401,7 @@ export const laTraviataAct3: Act = {
                   "word": "avran",
                   "lemma": "avran",
                   "pos": "noun",
-                  "meaning": "avran"
+                  "meaning": "they will have"
                 },
                 {
                   "word": "fine",
@@ -2438,7 +2438,7 @@ export const laTraviataAct3: Act = {
                   "word": "mortali",
                   "lemma": "mortale",
                   "pos": "noun",
-                  "meaning": "plural of mortale"
+                  "meaning": "deadly"
                 },
                 {
                   "word": "di",
@@ -2481,7 +2481,7 @@ export const laTraviataAct3: Act = {
                   "word": "lagrima",
                   "lemma": "lagrima",
                   "pos": "noun",
-                  "meaning": "alternative form of lacrima"
+                  "meaning": "tears"
                 },
                 {
                   "word": "o",
@@ -2560,7 +2560,7 @@ export const laTraviataAct3: Act = {
                   "word": "copra",
                   "lemma": "coprire",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "cover"
                 },
                 {
                   "word": "quest",
@@ -2585,7 +2585,7 @@ export const laTraviataAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "della",
@@ -2597,7 +2597,7 @@ export const laTraviataAct3: Act = {
                   "word": "traviata",
                   "lemma": "traviato",
                   "pos": "verb",
-                  "meaning": "feminine singular of traviato"
+                  "meaning": "astray"
                 },
                 {
                   "word": "sorridi",
@@ -2658,7 +2658,7 @@ export const laTraviataAct3: Act = {
                   "word": "accoglila",
                   "lemma": "accoglila",
                   "pos": "verb",
-                  "meaning": "compound of accogli, the second-person singular imperative form of accogliere, with la"
+                  "meaning": "welcome her"
                 },
                 {
                   "word": "o",
@@ -2695,7 +2695,7 @@ export const laTraviataAct3: Act = {
                   "word": "finì",
                   "lemma": "finire",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of finire"
+                  "meaning": "it ended"
                 }
               ]
             }
@@ -2716,7 +2716,7 @@ export const laTraviataAct3: Act = {
                   "word": "Largo",
                   "lemma": "largo",
                   "pos": "verb",
-                  "meaning": "largo"
+                  "meaning": "Wide"
                 },
                 {
                   "word": "al",
@@ -2784,7 +2784,7 @@ export const laTraviataAct3: Act = {
                   "word": "pampini",
                   "lemma": "pampino",
                   "pos": "noun",
-                  "meaning": "plural of pampino"
+                  "meaning": "vine leaves"
                 }
               ]
             },
@@ -2822,7 +2822,7 @@ export const laTraviataAct3: Act = {
                   "word": "Largo",
                   "lemma": "largo",
                   "pos": "verb",
-                  "meaning": "largo"
+                  "meaning": "Wide"
                 },
                 {
                   "word": "al",
@@ -2934,13 +2934,13 @@ export const laTraviataAct3: Act = {
                   "word": "Parigini",
                   "lemma": "parigino",
                   "pos": "noun",
-                  "meaning": "plural of parigino"
+                  "meaning": "Parisians"
                 },
                 {
                   "word": "date",
                   "lemma": "dare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "dates"
                 },
                 {
                   "word": "passo",
@@ -3139,7 +3139,7 @@ export const laTraviataAct3: Act = {
                   "word": "garzoni",
                   "lemma": "garzone",
                   "pos": "noun",
-                  "meaning": "plural of garzone"
+                  "meaning": "journeymen"
                 }
               ]
             },
@@ -3158,7 +3158,7 @@ export const laTraviataAct3: Act = {
                   "word": "plauditelo",
                   "lemma": "plaudere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative (telo: telo)"
+                  "meaning": "applaud him"
                 }
               ]
             },
@@ -3177,7 +3177,7 @@ export const laTraviataAct3: Act = {
                   "word": "canti",
                   "lemma": "canti",
                   "pos": "verb",
-                  "meaning": "canti"
+                  "meaning": "you sing"
                 },
                 {
                   "word": "e",
@@ -3189,7 +3189,7 @@ export const laTraviataAct3: Act = {
                   "word": "suoni",
                   "lemma": "suono",
                   "pos": "noun",
-                  "meaning": "plural of suono"
+                  "meaning": "sounds"
                 }
               ]
             },
@@ -3202,13 +3202,13 @@ export const laTraviataAct3: Act = {
                   "word": "Parigini",
                   "lemma": "parigino",
                   "pos": "noun",
-                  "meaning": "plural of parigino"
+                  "meaning": "Parisians"
                 },
                 {
                   "word": "date",
                   "lemma": "dare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "dates"
                 },
                 {
                   "word": "passo",
@@ -3314,7 +3314,7 @@ export const laTraviataAct3: Act = {
                   "word": "accade",
                   "lemma": "accado",
                   "pos": "adjective",
-                  "meaning": "feminine plural of accado"
+                  "meaning": "it happens"
                 }
               ]
             }
@@ -3351,7 +3351,7 @@ export const laTraviataAct3: Act = {
                   "word": "vero",
                   "lemma": "vero",
                   "pos": "verb",
-                  "meaning": "vero"
+                  "meaning": "true"
                 }
               ]
             },
@@ -3438,7 +3438,7 @@ export const laTraviataAct3: Act = {
                   "word": "promettete",
                   "lemma": "promettere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "promise"
                 }
               ]
             }
@@ -3506,7 +3506,7 @@ export const laTraviataAct3: Act = {
                   "word": "volli",
                   "lemma": "volli",
                   "pos": "verb",
-                  "meaning": "volli"
+                  "meaning": "I wanted"
                 }
               ]
             },
@@ -3531,7 +3531,7 @@ export const laTraviataAct3: Act = {
                   "word": "improvvisa",
                   "lemma": "improvvisare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "sudden"
                 }
               ]
             }
@@ -3562,7 +3562,7 @@ export const laTraviataAct3: Act = {
                   "word": "dicesti",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "second-person singular past historic of dire"
+                  "meaning": "you said"
                 }
               ]
             }
@@ -3618,7 +3618,7 @@ export const laTraviataAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "tu",
@@ -3636,7 +3636,7 @@ export const laTraviataAct3: Act = {
                   "word": "vedesti",
                   "lemma": "vedere",
                   "pos": "verb",
-                  "meaning": "second-person singular past historic of vedere"
+                  "meaning": "you saw"
                 },
                 {
                   "word": "ei",
@@ -3660,7 +3660,7 @@ export const laTraviataAct3: Act = {
                   "word": "affretta",
                   "lemma": "affretta",
                   "pos": "verb",
-                  "meaning": "affretta"
+                  "meaning": "hurry up"
                 }
               ]
             }
@@ -3828,7 +3828,7 @@ export const laTraviataAct3: Act = {
                   "word": "reso",
                   "lemma": "rendere",
                   "pos": "verb",
-                  "meaning": "past participle of rendere"
+                  "meaning": "returned"
                 },
                 {
                   "word": "mi",
@@ -3901,7 +3901,7 @@ export const laTraviataAct3: Act = {
                   "word": "impara",
                   "lemma": "imparare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "learn"
                 }
               ]
             },
@@ -3963,7 +3963,7 @@ export const laTraviataAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "s",
@@ -3975,7 +3975,7 @@ export const laTraviataAct3: Act = {
                   "word": "anco",
                   "lemma": "anco",
                   "pos": "adverb",
-                  "meaning": "alternative form of anche"
+                  "meaning": "again"
                 },
                 {
                   "word": "in",
@@ -4005,7 +4005,7 @@ export const laTraviataAct3: Act = {
                   "word": "ritrovata",
                   "lemma": "ritrovato",
                   "pos": "verb",
-                  "meaning": "feminine singular of ritrovato"
+                  "meaning": "found"
                 }
               ]
             },
@@ -4073,7 +4073,7 @@ export const laTraviataAct3: Act = {
                   "word": "Scorda",
                   "lemma": "scordare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "Forget"
                 },
                 {
                   "word": "l",
@@ -4097,7 +4097,7 @@ export const laTraviataAct3: Act = {
                   "word": "adorata",
                   "lemma": "adorato",
                   "pos": "verb",
-                  "meaning": "feminine singular of adorato"
+                  "meaning": "adored"
                 }
               ]
             },
@@ -4140,7 +4140,7 @@ export const laTraviataAct3: Act = {
                   "word": "genitor",
                   "lemma": "genitor",
                   "pos": "verb",
-                  "meaning": "apocopic form of genitore"
+                  "meaning": "parent"
                 }
               ]
             }
@@ -4276,7 +4276,7 @@ export const laTraviataAct3: Act = {
                   "word": "Null'uomo",
                   "lemma": "Null'uomo",
                   "pos": "noun",
-                  "meaning": "Null'uomo"
+                  "meaning": "No man"
                 },
                 {
                   "word": "o",
@@ -4294,7 +4294,7 @@ export const laTraviataAct3: Act = {
                   "word": "angelo",
                   "lemma": "angelo",
                   "pos": "verb",
-                  "meaning": "angelo"
+                  "meaning": "angel"
                 },
                 {
                   "word": "mio",
@@ -4325,7 +4325,7 @@ export const laTraviataAct3: Act = {
                   "word": "staccarti",
                   "lemma": "staccarti",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive staccare with ti"
+                  "meaning": "detach yourself"
                 },
                 {
                   "word": "potrà",
@@ -4368,7 +4368,7 @@ export const laTraviataAct3: Act = {
                   "word": "cara/o",
                   "lemma": "cara/o",
                   "pos": "noun",
-                  "meaning": "cara/o"
+                  "meaning": "dear"
                 },
                 {
                   "word": "noi",
@@ -4380,7 +4380,7 @@ export const laTraviataAct3: Act = {
                   "word": "lasceremo",
                   "lemma": "lasceremo",
                   "pos": "verb",
-                  "meaning": "lasceremo"
+                  "meaning": "we will leave"
                 }
               ]
             },
@@ -4405,13 +4405,13 @@ export const laTraviataAct3: Act = {
                   "word": "uniti",
                   "lemma": "uniti",
                   "pos": "verb",
-                  "meaning": "uniti"
+                  "meaning": "united"
                 },
                 {
                   "word": "trascorreremo",
                   "lemma": "trascorrere",
                   "pos": "verb",
-                  "meaning": "first-person plural future of trascorrere"
+                  "meaning": "we will spend"
                 }
               ]
             },
@@ -4424,19 +4424,19 @@ export const laTraviataAct3: Act = {
                   "word": "De",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "alternative form of di"
+                  "meaning": "De"
                 },
                 {
                   "word": "corsi",
                   "lemma": "corso",
                   "pos": "verb",
-                  "meaning": "masculine plural of corso"
+                  "meaning": "courses"
                 },
                 {
                   "word": "affanni",
                   "lemma": "affanno",
                   "pos": "noun",
-                  "meaning": "plural of affanno"
+                  "meaning": "worries"
                 },
                 {
                   "word": "compenso",
@@ -4467,7 +4467,7 @@ export const laTraviataAct3: Act = {
                   "word": "mia/tua",
                   "lemma": "mia/tua",
                   "pos": "noun",
-                  "meaning": "mia/tua"
+                  "meaning": "mine/your"
                 },
                 {
                   "word": "salute",
@@ -4479,7 +4479,7 @@ export const laTraviataAct3: Act = {
                   "word": "rifiorirà",
                   "lemma": "rifiorire",
                   "pos": "verb",
-                  "meaning": "third-person singular future of rifiorire"
+                  "meaning": "it will flourish again"
                 }
               ]
             },
@@ -4559,7 +4559,7 @@ export const laTraviataAct3: Act = {
                   "word": "arriderà",
                   "lemma": "arridere",
                   "pos": "verb",
-                  "meaning": "third-person singular future of arridere"
+                  "meaning": "will smile"
                 }
               ]
             }
@@ -4578,7 +4578,7 @@ export const laTraviataAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "non",
@@ -4652,7 +4652,7 @@ export const laTraviataAct3: Act = {
                   "word": "ritorno",
                   "lemma": "ritorno",
                   "pos": "verb",
-                  "meaning": "ritorno"
+                  "meaning": "return"
                 },
                 {
                   "word": "grazie",
@@ -4664,7 +4664,7 @@ export const laTraviataAct3: Act = {
                   "word": "rendiamo",
                   "lemma": "rendere",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "let's give"
                 }
               ]
             }
@@ -4691,7 +4691,7 @@ export const laTraviataAct3: Act = {
                   "word": "impallidisci",
                   "lemma": "impallidire",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "you turn pale"
                 }
               ]
             }
@@ -4741,7 +4741,7 @@ export const laTraviataAct3: Act = {
                   "word": "improvvisa",
                   "lemma": "improvvisare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "sudden"
                 },
                 {
                   "word": "non",
@@ -4924,7 +4924,7 @@ export const laTraviataAct3: Act = {
                   "word": "sorrido",
                   "lemma": "sorridere",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of sorridere"
+                  "meaning": "I smile"
                 }
               ]
             }
@@ -4951,7 +4951,7 @@ export const laTraviataAct3: Act = {
                   "word": "cruda",
                   "lemma": "crudo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of crudo"
+                  "meaning": "raw"
                 },
                 {
                   "word": "sorte",
@@ -4996,7 +4996,7 @@ export const laTraviataAct3: Act = {
                   "word": "dammi",
                   "lemma": "dammi",
                   "pos": "verb",
-                  "meaning": "dammi"
+                  "meaning": "give me"
                 },
                 {
                   "word": "a",
@@ -5033,7 +5033,7 @@ export const laTraviataAct3: Act = {
                   "word": "Attendi",
                   "lemma": "attendere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "Please wait"
                 }
               ]
             }
@@ -5174,7 +5174,7 @@ export const laTraviataAct3: Act = {
                   "word": "Digli",
                   "lemma": "digli",
                   "pos": "verb",
-                  "meaning": "compound of di, the second-person singular imperative form of dire, with gli"
+                  "meaning": "Tell him"
                 },
                 {
                   "word": "che",
@@ -5205,7 +5205,7 @@ export const laTraviataAct3: Act = {
                   "word": "ritornato",
                   "lemma": "ritornare",
                   "pos": "verb",
-                  "meaning": "past participle of ritornare"
+                  "meaning": "returned"
                 },
                 {
                   "word": "all",
@@ -5236,7 +5236,7 @@ export const laTraviataAct3: Act = {
                   "word": "Digli",
                   "lemma": "digli",
                   "pos": "verb",
-                  "meaning": "compound of di, the second-person singular imperative form of dire, with gli"
+                  "meaning": "Tell him"
                 },
                 {
                   "word": "che",
@@ -5260,7 +5260,7 @@ export const laTraviataAct3: Act = {
                   "word": "vogl'io",
                   "lemma": "vogl'io",
                   "pos": "noun",
-                  "meaning": "vogl'io"
+                  "meaning": "I want it"
                 }
               ]
             },
@@ -5323,7 +5323,7 @@ export const laTraviataAct3: Act = {
                   "word": "tornando",
                   "lemma": "tornare",
                   "pos": "verb",
-                  "meaning": "gerund of tornare"
+                  "meaning": "returning"
                 },
                 {
                   "word": "non",
@@ -5347,7 +5347,7 @@ export const laTraviataAct3: Act = {
                   "word": "salvato",
                   "lemma": "salvare",
                   "pos": "verb",
-                  "meaning": "past participle of salvare"
+                  "meaning": "saved"
                 }
               ]
             },
@@ -5366,7 +5366,7 @@ export const laTraviataAct3: Act = {
                   "word": "niuno",
                   "lemma": "niuno",
                   "pos": "verb",
-                  "meaning": "niuno"
+                  "meaning": "none"
                 },
                 {
                   "word": "in",
@@ -5384,7 +5384,7 @@ export const laTraviataAct3: Act = {
                   "word": "salvarmi",
                   "lemma": "salvarmi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive salvare with mi"
+                  "meaning": "save me"
                 },
                 {
                   "word": "è",
@@ -5459,7 +5459,7 @@ export const laTraviataAct3: Act = {
                   "word": "penato",
                   "lemma": "penare",
                   "pos": "verb",
-                  "meaning": "past participle of penare"
+                  "meaning": "penite"
                 },
                 {
                   "word": "ho",
@@ -5558,7 +5558,7 @@ export const laTraviataAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "dunque",
@@ -5595,7 +5595,7 @@ export const laTraviataAct3: Act = {
                   "word": "cruda",
                   "lemma": "crudo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of crudo"
+                  "meaning": "raw"
                 },
                 {
                   "word": "mia",
@@ -5607,7 +5607,7 @@ export const laTraviataAct3: Act = {
                   "word": "speranza",
                   "lemma": "speranza",
                   "pos": "verb",
-                  "meaning": "speranza"
+                  "meaning": "hope"
                 }
               ]
             },
@@ -5620,7 +5620,7 @@ export const laTraviataAct3: Act = {
                   "word": "Invano",
                   "lemma": "invano",
                   "pos": "verb",
-                  "meaning": "invano"
+                  "meaning": "In vain"
                 },
                 {
                   "word": "di",
@@ -5645,7 +5645,7 @@ export const laTraviataAct3: Act = {
                   "word": "Armato",
                   "lemma": "armare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "Armed"
                 },
                 {
                   "word": "avrò",
@@ -5719,7 +5719,7 @@ export const laTraviataAct3: Act = {
                   "word": "Serbato",
                   "lemma": "serbare",
                   "pos": "verb",
-                  "meaning": "past participle of serbare"
+                  "meaning": "Reserved"
                 },
                 {
                   "word": "al",
@@ -5850,7 +5850,7 @@ export const laTraviataAct3: Act = {
                   "word": "lagrime",
                   "lemma": "lagrima",
                   "pos": "noun",
-                  "meaning": "plural of lagrima"
+                  "meaning": "tears"
                 }
               ]
             },
@@ -5869,7 +5869,7 @@ export const laTraviataAct3: Act = {
                   "word": "degg'io",
                   "lemma": "degg'io",
                   "pos": "noun",
-                  "meaning": "degg'io"
+                  "meaning": "I say"
                 }
               ]
             },
@@ -5912,7 +5912,7 @@ export const laTraviataAct3: Act = {
                   "word": "credilo",
                   "lemma": "credilo",
                   "pos": "verb",
-                  "meaning": "compound of credi, the second-person singular imperative form of credere, with lo"
+                  "meaning": "believe it"
                 }
               ]
             },
@@ -5968,7 +5968,7 @@ export const laTraviataAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "tutto",
@@ -5986,7 +5986,7 @@ export const laTraviataAct3: Act = {
                   "word": "speranza",
                   "lemma": "speranza",
                   "pos": "verb",
-                  "meaning": "speranza"
+                  "meaning": "hope"
                 }
               ]
             },
@@ -6054,7 +6054,7 @@ export const laTraviataAct3: Act = {
                   "word": "calmati",
                   "lemma": "calmato",
                   "pos": "verb",
-                  "meaning": "masculine plural of calmato"
+                  "meaning": "calm down"
                 }
               ]
             },
@@ -6073,7 +6073,7 @@ export const laTraviataAct3: Act = {
                   "word": "uccide",
                   "lemma": "uccide",
                   "pos": "verb",
-                  "meaning": "uccide"
+                  "meaning": "kills"
                 },
                 {
                   "word": "il",
@@ -6112,7 +6112,7 @@ export const laTraviataAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Violetta",
@@ -6199,7 +6199,7 @@ export const laTraviataAct3: Act = {
                   "word": "scordaste",
                   "lemma": "scordare",
                   "pos": "verb",
-                  "meaning": "second-person plural past historic / second-person plural imperfect subjunctive"
+                  "meaning": "you forgot"
                 }
               ]
             }
@@ -6230,7 +6230,7 @@ export const laTraviataAct3: Act = {
                   "word": "adempio",
                   "lemma": "adempiere",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of adempiere"
+                  "meaning": "I fulfill"
                 }
               ]
             },
@@ -6249,7 +6249,7 @@ export const laTraviataAct3: Act = {
                   "word": "stringervi",
                   "lemma": "stringervi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive stringere with vi"
+                  "meaning": "hold you"
                 },
                 {
                   "word": "qual",
@@ -6298,7 +6298,7 @@ export const laTraviataAct3: Act = {
                   "word": "generosa",
                   "lemma": "generoso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of generoso"
+                  "meaning": "generous"
                 }
               ]
             }
@@ -6317,7 +6317,7 @@ export const laTraviataAct3: Act = {
                   "word": "Ahimé",
                   "lemma": "Ahimé",
                   "pos": "noun",
-                  "meaning": "Ahimé"
+                  "meaning": "Alas"
                 },
                 {
                   "word": "tardi",
@@ -6329,7 +6329,7 @@ export const laTraviataAct3: Act = {
                   "word": "giungeste",
                   "lemma": "giungere",
                   "pos": "verb",
-                  "meaning": "second-person plural past historic / second-person plural imperfect subjunctive"
+                  "meaning": "you arrived"
                 }
               ]
             },
@@ -6354,7 +6354,7 @@ export const laTraviataAct3: Act = {
                   "word": "ven",
                   "lemma": "vena",
                   "pos": "noun",
-                  "meaning": "plural of vena"
+                  "meaning": "Fri"
                 },
                 {
                   "word": "sono",
@@ -6409,7 +6409,7 @@ export const laTraviataAct3: Act = {
                   "word": "spiro",
                   "lemma": "spirare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of spirare"
+                  "meaning": "spiro"
                 }
               ]
             },
@@ -6590,7 +6590,7 @@ export const laTraviataAct3: Act = {
                   "word": "lacerarmi",
                   "lemma": "lacerarmi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive lacerare with mi"
+                  "meaning": "tear me apart"
                 }
               ]
             },
@@ -6609,7 +6609,7 @@ export const laTraviataAct3: Act = {
                   "word": "rimorso",
                   "lemma": "rimorso",
                   "pos": "verb",
-                  "meaning": "rimorso"
+                  "meaning": "remorse"
                 },
                 {
                   "word": "l",
@@ -6633,7 +6633,7 @@ export const laTraviataAct3: Act = {
                   "word": "divora",
                   "lemma": "divora",
                   "pos": "verb",
-                  "meaning": "divora"
+                  "meaning": "devours"
                 }
               ]
             },
@@ -6646,7 +6646,7 @@ export const laTraviataAct3: Act = {
                   "word": "Quasi",
                   "lemma": "quasi",
                   "pos": "verb",
-                  "meaning": "quasi"
+                  "meaning": "Almost"
                 },
                 {
                   "word": "fulmin",
@@ -6664,7 +6664,7 @@ export const laTraviataAct3: Act = {
                   "word": "atterra",
                   "lemma": "atterrare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "lands"
                 },
                 {
                   "word": "ogni",
@@ -6720,7 +6720,7 @@ export const laTraviataAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "tutto",
@@ -6817,7 +6817,7 @@ export const laTraviataAct3: Act = {
                   "word": "appressa",
                   "lemma": "appressare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "approaching"
                 },
                 {
                   "word": "ascolta",
@@ -6885,7 +6885,7 @@ export const laTraviataAct3: Act = {
                   "word": "De",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "alternative form of di"
+                  "meaning": "De"
                 },
                 {
                   "word": "miei",
@@ -6897,7 +6897,7 @@ export const laTraviataAct3: Act = {
                   "word": "passati",
                   "lemma": "passato",
                   "pos": "verb",
-                  "meaning": "masculine plural of passato"
+                  "meaning": "past"
                 },
                 {
                   "word": "giorni",
@@ -6996,13 +6996,13 @@ export const laTraviataAct3: Act = {
                   "word": "pudica",
                   "lemma": "pudico",
                   "pos": "adjective",
-                  "meaning": "feminine singular of pudico"
+                  "meaning": "modest"
                 },
                 {
                   "word": "vergine",
                   "lemma": "vergine",
                   "pos": "verb",
-                  "meaning": "vergine"
+                  "meaning": "virgin"
                 }
               ]
             },
@@ -7064,7 +7064,7 @@ export const laTraviataAct3: Act = {
                   "word": "donasse",
                   "lemma": "donare",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect subjunctive of donare"
+                  "meaning": "would donate"
                 },
                 {
                   "word": "il",
@@ -7132,7 +7132,7 @@ export const laTraviataAct3: Act = {
                   "word": "porgi",
                   "lemma": "porgere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "offer"
                 },
                 {
                   "word": "questa",
@@ -7157,7 +7157,7 @@ export const laTraviataAct3: Act = {
                   "word": "Dille",
                   "lemma": "dille",
                   "pos": "verb",
-                  "meaning": "compound of di', the second-person singular imperative form of dire, with le"
+                  "meaning": "Tell her"
                 },
                 {
                   "word": "che",
@@ -7169,13 +7169,13 @@ export const laTraviataAct3: Act = {
                   "word": "dono",
                   "lemma": "dono",
                   "pos": "verb",
-                  "meaning": "dono"
+                  "meaning": "gift"
                 },
                 {
                   "word": "ell'è",
                   "lemma": "ell'è",
                   "pos": "noun",
-                  "meaning": "ell'è"
+                  "meaning": "she is"
                 }
               ]
             },
@@ -7224,7 +7224,7 @@ export const laTraviataAct3: Act = {
                   "word": "angeli",
                   "lemma": "angeli",
                   "pos": "verb",
-                  "meaning": "angeli"
+                  "meaning": "angels"
                 }
               ]
             },
@@ -7294,7 +7294,7 @@ export const laTraviataAct3: Act = {
                   "word": "morrai",
                   "lemma": "morire",
                   "pos": "verb",
-                  "meaning": "second-person singular future of morire"
+                  "meaning": "you will die"
                 },
                 {
                   "word": "non",
@@ -7306,7 +7306,7 @@ export const laTraviataAct3: Act = {
                   "word": "dirmelo",
                   "lemma": "dirmelo",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive dire with me  and lo"
+                  "meaning": "tell me"
                 }
               ]
             },
@@ -7399,7 +7399,7 @@ export const laTraviataAct3: Act = {
                   "word": "trasse",
                   "lemma": "trarre",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of trarre"
+                  "meaning": "he drew"
                 },
                 {
                   "word": "Iddio",
@@ -7442,7 +7442,7 @@ export const laTraviataAct3: Act = {
                   "word": "dividerti",
                   "lemma": "dividerti",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive dividere with ti"
+                  "meaning": "divide you"
                 }
               ]
             },
@@ -7492,7 +7492,7 @@ export const laTraviataAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "vivi",
@@ -7541,7 +7541,7 @@ export const laTraviataAct3: Act = {
                   "word": "accoglierà",
                   "lemma": "accogliere",
                   "pos": "verb",
-                  "meaning": "third-person singular future of accogliere"
+                  "meaning": "will welcome"
                 },
                 {
                   "word": "con",
@@ -7628,7 +7628,7 @@ export const laTraviataAct3: Act = {
                   "word": "Perdonami",
                   "lemma": "perdonarmi",
                   "pos": "verb",
-                  "meaning": "second-person singular imperative of perdonarmi"
+                  "meaning": "Forgive me"
                 },
                 {
                   "word": "lo",
@@ -7653,7 +7653,7 @@ export const laTraviataAct3: Act = {
                   "word": "Recato",
                   "lemma": "recare",
                   "pos": "verb",
-                  "meaning": "past participle of recare"
+                  "meaning": "Received"
                 },
                 {
                   "word": "al",
@@ -7739,7 +7739,7 @@ export const laTraviataAct3: Act = {
                   "word": "piangerò",
                   "lemma": "piangere",
                   "pos": "verb",
-                  "meaning": "first-person singular future of piangere"
+                  "meaning": "I will cry"
                 },
                 {
                   "word": "per",
@@ -7776,7 +7776,7 @@ export const laTraviataAct3: Act = {
                   "word": "beati",
                   "lemma": "beato",
                   "pos": "adjective",
-                  "meaning": "masculine plural of beato"
+                  "meaning": "blessed"
                 },
                 {
                   "word": "spiriti",
@@ -7884,7 +7884,7 @@ export const laTraviataAct3: Act = {
                   "word": "Cessarono",
                   "lemma": "cessare",
                   "pos": "verb",
-                  "meaning": "third-person plural past historic of cessare"
+                  "meaning": "They stopped"
                 }
               ]
             },
@@ -7903,7 +7903,7 @@ export const laTraviataAct3: Act = {
                   "word": "spasmi",
                   "lemma": "spasmo",
                   "pos": "noun",
-                  "meaning": "plural of spasmo"
+                  "meaning": "spasms"
                 },
                 {
                   "word": "del",
@@ -7940,7 +7940,7 @@ export const laTraviataAct3: Act = {
                   "word": "rinasce",
                   "lemma": "rinasce",
                   "pos": "verb",
-                  "meaning": "rinasce"
+                  "meaning": "is reborn"
                 },
                 {
                   "word": "m",
@@ -7952,7 +7952,7 @@ export const laTraviataAct3: Act = {
                   "word": "agita",
                   "lemma": "agito",
                   "pos": "verb",
-                  "meaning": "feminine singular of agito"
+                  "meaning": "shake"
                 }
               ]
             },
@@ -7984,7 +7984,7 @@ export const laTraviataAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "io",
@@ -7996,7 +7996,7 @@ export const laTraviataAct3: Act = {
                   "word": "ritorno",
                   "lemma": "ritorno",
                   "pos": "verb",
-                  "meaning": "ritorno"
+                  "meaning": "return"
                 },
                 {
                   "word": "a",
@@ -8110,7 +8110,7 @@ export const laTraviataAct3: Act = {
                   "word": "soccorrasi",
                   "lemma": "soccorrere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative (si: oneself / him / her)"
+                  "meaning": "help yourself"
                 }
               ]
             }
@@ -8135,7 +8135,7 @@ export const laTraviataAct3: Act = {
                   "word": "spenta",
                   "lemma": "spento",
                   "pos": "verb",
-                  "meaning": "feminine singular of spento"
+                  "meaning": "turned off"
                 }
               ]
             }

@@ -50,7 +50,7 @@ export const normaAct1: Act = {
                   "word": "Druidi",
                   "lemma": "druida",
                   "pos": "noun",
-                  "meaning": "masculine plural of druida / plural of druido"
+                  "meaning": "Druids"
                 }
               ]
             },
@@ -75,7 +75,7 @@ export const normaAct1: Act = {
                   "word": "spar",
                   "lemma": "sparere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of sparere"
+                  "meaning": "spar"
                 },
                 {
                   "word": "ne",
@@ -155,7 +155,7 @@ export const normaAct1: Act = {
                   "word": "sveli",
                   "lemma": "svelare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "reveal"
                 }
               ]
             },
@@ -180,7 +180,7 @@ export const normaAct1: Act = {
                   "word": "primier",
                   "lemma": "primiero",
                   "pos": "adjective",
-                  "meaning": "feminine plural of primiero"
+                  "meaning": "primer"
                 },
                 {
                   "word": "sorriso",
@@ -242,7 +242,7 @@ export const normaAct1: Act = {
                   "word": "annunzi",
                   "lemma": "annunzio",
                   "pos": "noun",
-                  "meaning": "plural of annunzio"
+                  "meaning": "announce"
                 },
                 {
                   "word": "il",
@@ -298,7 +298,7 @@ export const normaAct1: Act = {
                   "word": "sacro",
                   "lemma": "sacro",
                   "pos": "verb",
-                  "meaning": "sacro"
+                  "meaning": "sacred"
                 },
                 {
                   "word": "vischio",
@@ -459,7 +459,7 @@ export const normaAct1: Act = {
                   "word": "profetica",
                   "lemma": "profetico",
                   "pos": "adjective",
-                  "meaning": "feminine singular of profetico"
+                  "meaning": "prophetic"
                 }
               ]
             },
@@ -472,7 +472,7 @@ export const normaAct1: Act = {
                   "word": "Terribil",
                   "lemma": "terribil",
                   "pos": "noun",
-                  "meaning": "terribil"
+                  "meaning": "Terrible"
                 },
                 {
                   "word": "Dio",
@@ -490,7 +490,7 @@ export const normaAct1: Act = {
                   "word": "informa",
                   "lemma": "informare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "inform"
                 }
               ]
             },
@@ -527,7 +527,7 @@ export const normaAct1: Act = {
                   "word": "inspira",
                   "lemma": "inspirare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "inhale"
                 }
               ]
             },
@@ -546,7 +546,7 @@ export const normaAct1: Act = {
                   "word": "odio",
                   "lemma": "odio",
                   "pos": "verb",
-                  "meaning": "odio"
+                  "meaning": "I hate"
                 },
                 {
                   "word": "ai",
@@ -558,7 +558,7 @@ export const normaAct1: Act = {
                   "word": "Romani",
                   "lemma": "romano",
                   "pos": "noun",
-                  "meaning": "plural of Romano"
+                  "meaning": "Romans"
                 },
                 {
                   "word": "e",
@@ -576,7 +576,7 @@ export const normaAct1: Act = {
                   "word": "ira",
                   "lemma": "ira",
                   "pos": "verb",
-                  "meaning": "ira"
+                  "meaning": "anger"
                 }
               ]
             },
@@ -607,7 +607,7 @@ export const normaAct1: Act = {
                   "word": "infrangano",
                   "lemma": "infrangere",
                   "pos": "verb",
-                  "meaning": "third-person plural present subjunctive / third-person plural imperative"
+                  "meaning": "they break"
                 }
               ]
             },
@@ -669,7 +669,7 @@ export const normaAct1: Act = {
                   "word": "Parlerà",
                   "lemma": "parlare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of parlare"
+                  "meaning": "He will speak"
                 },
                 {
                   "word": "terribile",
@@ -700,13 +700,13 @@ export const normaAct1: Act = {
                   "word": "quercie",
                   "lemma": "quercie",
                   "pos": "noun",
-                  "meaning": "quercie"
+                  "meaning": "oaks"
                 },
                 {
                   "word": "antiche",
                   "lemma": "antico",
                   "pos": "adjective",
-                  "meaning": "feminine plural of antico"
+                  "meaning": "ancient"
                 }
               ]
             },
@@ -719,7 +719,7 @@ export const normaAct1: Act = {
                   "word": "Sgombre",
                   "lemma": "sgombro",
                   "pos": "adjective",
-                  "meaning": "feminine plural of sgombro"
+                  "meaning": "Mackerel"
                 },
                 {
                   "word": "farà",
@@ -737,7 +737,7 @@ export const normaAct1: Act = {
                   "word": "Gallie",
                   "lemma": "Gallie",
                   "pos": "noun",
-                  "meaning": "Gallie"
+                  "meaning": "Gaul"
                 }
               ]
             },
@@ -756,13 +756,13 @@ export const normaAct1: Act = {
                   "word": "aquile",
                   "lemma": "aquila",
                   "pos": "noun",
-                  "meaning": "plural of aquila"
+                  "meaning": "eagles"
                 },
                 {
                   "word": "nemiche",
                   "lemma": "nemico",
                   "pos": "adjective",
-                  "meaning": "feminine plural of nemico"
+                  "meaning": "enemies"
                 }
               ]
             },
@@ -818,7 +818,7 @@ export const normaAct1: Act = {
                   "word": "Pari",
                   "lemma": "pari",
                   "pos": "verb",
-                  "meaning": "pari"
+                  "meaning": "Even"
                 },
                 {
                   "word": "al",
@@ -873,7 +873,7 @@ export const normaAct1: Act = {
                   "word": "Cesari",
                   "lemma": "Cesari",
                   "pos": "noun",
-                  "meaning": "Cesari"
+                  "meaning": "Caesars"
                 }
               ]
             },
@@ -892,7 +892,7 @@ export const normaAct1: Act = {
                   "word": "echeggerà",
                   "lemma": "echeggiare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of echeggiare"
+                  "meaning": "will echo"
                 }
               ]
             }
@@ -925,7 +925,7 @@ export const normaAct1: Act = {
                   "word": "affretta",
                   "lemma": "affretta",
                   "pos": "verb",
-                  "meaning": "affretta"
+                  "meaning": "hurry up"
                 },
                 {
                   "word": "sorgere",
@@ -993,7 +993,7 @@ export const normaAct1: Act = {
                   "word": "affretta",
                   "lemma": "affretta",
                   "pos": "verb",
-                  "meaning": "affretta"
+                  "meaning": "hurry up"
                 }
               ]
             }
@@ -1021,7 +1021,7 @@ export const normaAct1: Act = {
                   "word": "Svanir",
                   "lemma": "svanir",
                   "pos": "noun",
-                  "meaning": "svanir"
+                  "meaning": "Vanish"
                 },
                 {
                   "word": "le",
@@ -1033,7 +1033,7 @@ export const normaAct1: Act = {
                   "word": "voci",
                   "lemma": "voci",
                   "pos": "verb",
-                  "meaning": "voci"
+                  "meaning": "voices"
                 }
               ]
             },
@@ -1058,7 +1058,7 @@ export const normaAct1: Act = {
                   "word": "orrenda",
                   "lemma": "orrendo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of orrendo"
+                  "meaning": "horrendous"
                 },
                 {
                   "word": "selva",
@@ -1182,7 +1182,7 @@ export const normaAct1: Act = {
                   "word": "Profferisti",
                   "lemma": "profferire",
                   "pos": "verb",
-                  "meaning": "second-person singular past historic of profferire"
+                  "meaning": "Profferists"
                 },
                 {
                   "word": "un",
@@ -1231,7 +1231,7 @@ export const normaAct1: Act = {
                   "word": "agghiaccia",
                   "lemma": "agghiaccia",
                   "pos": "verb",
-                  "meaning": "agghiaccia"
+                  "meaning": "it's chilling"
                 }
               ]
             }
@@ -1312,7 +1312,7 @@ export const normaAct1: Act = {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "alternative form of di"
+                  "meaning": "de"
                 },
                 {
                   "word": "tuoi",
@@ -1324,7 +1324,7 @@ export const normaAct1: Act = {
                   "word": "figli",
                   "lemma": "figlio",
                   "pos": "noun",
-                  "meaning": "plural of figlio"
+                  "meaning": "children"
                 }
               ]
             }
@@ -1404,7 +1404,7 @@ export const normaAct1: Act = {
                   "word": "mertar",
                   "lemma": "mertare",
                   "pos": "verb",
-                  "meaning": "alternative form of meritare"
+                  "meaning": "mertar"
                 },
                 {
                   "word": "non",
@@ -1416,7 +1416,7 @@ export const normaAct1: Act = {
                   "word": "senta",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "listen"
                 }
               ]
             },
@@ -1459,7 +1459,7 @@ export const normaAct1: Act = {
                   "word": "spenta",
                   "lemma": "spento",
                   "pos": "verb",
-                  "meaning": "feminine singular of spento"
+                  "meaning": "turned off"
                 }
               ]
             },
@@ -1521,7 +1521,7 @@ export const normaAct1: Act = {
                   "word": "spense",
                   "lemma": "spegnere",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of spegnere"
+                  "meaning": "turned off"
                 }
               ]
             },
@@ -1595,7 +1595,7 @@ export const normaAct1: Act = {
                   "word": "veggo",
                   "lemma": "veggo",
                   "pos": "verb",
-                  "meaning": "veggo"
+                  "meaning": "I see"
                 },
                 {
                   "word": "l",
@@ -1687,7 +1687,7 @@ export const normaAct1: Act = {
                   "word": "ameristi",
                   "lemma": "ameristi",
                   "pos": "noun",
-                  "meaning": "ameristi"
+                  "meaning": "amerists"
                 },
                 {
                   "word": "tu",
@@ -1799,7 +1799,7 @@ export const normaAct1: Act = {
                   "word": "innocenza",
                   "lemma": "innocenza",
                   "pos": "noun",
-                  "meaning": "innocence, specifically / absence of responsibility for a crime"
+                  "meaning": "innocence, specifically"
                 },
                 {
                   "word": "e",
@@ -1910,7 +1910,7 @@ export const normaAct1: Act = {
                   "word": "sangue",
                   "lemma": "sangue",
                   "pos": "verb",
-                  "meaning": "sangue"
+                  "meaning": "blood"
                 }
               ]
             },
@@ -1935,7 +1935,7 @@ export const normaAct1: Act = {
                   "word": "appare",
                   "lemma": "appare",
                   "pos": "verb",
-                  "meaning": "appare"
+                  "meaning": "appears"
                 }
               ]
             },
@@ -1984,7 +1984,7 @@ export const normaAct1: Act = {
                   "word": "turbato",
                   "lemma": "turbare",
                   "pos": "verb",
-                  "meaning": "past participle of turbare"
+                  "meaning": "troubled"
                 }
               ]
             }
@@ -2052,7 +2052,7 @@ export const normaAct1: Act = {
                   "word": "pari",
                   "lemma": "pari",
                   "pos": "verb",
-                  "meaning": "pari"
+                  "meaning": "even"
                 }
               ]
             }
@@ -2120,7 +2120,7 @@ export const normaAct1: Act = {
                   "word": "ira",
                   "lemma": "ira",
                   "pos": "verb",
-                  "meaning": "ira"
+                  "meaning": "anger"
                 }
               ]
             },
@@ -2139,7 +2139,7 @@ export const normaAct1: Act = {
                   "word": "temi",
                   "lemma": "tema",
                   "pos": "noun",
-                  "meaning": "plural of tema"
+                  "meaning": "themes"
                 },
                 {
                   "word": "tu",
@@ -2182,7 +2182,7 @@ export const normaAct1: Act = {
                   "word": "orrenda",
                   "lemma": "orrendo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of orrendo"
+                  "meaning": "horrendous"
                 },
                 {
                   "word": "me",
@@ -2200,7 +2200,7 @@ export const normaAct1: Act = {
                   "word": "presenta",
                   "lemma": "presenta",
                   "pos": "verb",
-                  "meaning": "presenta"
+                  "meaning": "presents"
                 }
               ]
             },
@@ -2225,7 +2225,7 @@ export const normaAct1: Act = {
                   "word": "rimorso",
                   "lemma": "rimorso",
                   "pos": "verb",
-                  "meaning": "rimorso"
+                  "meaning": "remorse"
                 },
                 {
                   "word": "estremo",
@@ -2269,7 +2269,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Narra",
@@ -2314,7 +2314,7 @@ export const normaAct1: Act = {
                   "word": "tremo",
                   "lemma": "tremare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of tremare"
+                  "meaning": "I tremble"
                 }
               ]
             },
@@ -2408,13 +2408,13 @@ export const normaAct1: Act = {
                   "word": "bende",
                   "lemma": "benda",
                   "pos": "noun",
-                  "meaning": "plural of benda"
+                  "meaning": "bandages"
                 },
                 {
                   "word": "candide",
                   "lemma": "candido",
                   "pos": "adjective",
-                  "meaning": "feminine plural of candido"
+                  "meaning": "candid"
                 }
               ]
             },
@@ -2427,7 +2427,7 @@ export const normaAct1: Act = {
                   "word": "Sparsa",
                   "lemma": "sparso",
                   "pos": "verb",
-                  "meaning": "feminine singular of sparso"
+                  "meaning": "Scattered"
                 },
                 {
                   "word": "di",
@@ -2464,7 +2464,7 @@ export const normaAct1: Act = {
                   "word": "Udia",
                   "lemma": "Udia",
                   "pos": "noun",
-                  "meaning": "Udia"
+                  "meaning": "Hear"
                 },
                 {
                   "word": "d",
@@ -2488,7 +2488,7 @@ export const normaAct1: Act = {
                   "word": "cantici",
                   "lemma": "cantico",
                   "pos": "noun",
-                  "meaning": "plural of cantico"
+                  "meaning": "songs"
                 }
               ]
             },
@@ -2501,7 +2501,7 @@ export const normaAct1: Act = {
                   "word": "Vedea",
                   "lemma": "vedea",
                   "pos": "verb",
-                  "meaning": "Contraction of vedeva"
+                  "meaning": "See"
                 },
                 {
                   "word": "fumar",
@@ -2513,7 +2513,7 @@ export const normaAct1: Act = {
                   "word": "gl'incensi",
                   "lemma": "gl'incensi",
                   "pos": "noun",
-                  "meaning": "gl'incensi"
+                  "meaning": "the incense"
                 }
               ]
             },
@@ -2532,7 +2532,7 @@ export const normaAct1: Act = {
                   "word": "rapiti",
                   "lemma": "rapito",
                   "pos": "noun",
-                  "meaning": "plural of rapito"
+                  "meaning": "kidnapped"
                 },
                 {
                   "word": "i",
@@ -2563,7 +2563,7 @@ export const normaAct1: Act = {
                   "word": "voluttade",
                   "lemma": "voluttade",
                   "pos": "noun",
-                  "meaning": "voluttade"
+                  "meaning": "voluptuousness"
                 },
                 {
                   "word": "e",
@@ -2631,7 +2631,7 @@ export const normaAct1: Act = {
                   "word": "locarsi",
                   "lemma": "locare",
                   "pos": "verb",
-                  "meaning": "to rent, to let, to hire / to place, to put (si: oneself / him / her)"
+                  "meaning": "to rent, to let, to hire"
                 },
                 {
                   "word": "un",
@@ -2711,7 +2711,7 @@ export const normaAct1: Act = {
                   "word": "ingombra",
                   "lemma": "ingombrare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "cluttered"
                 }
               ]
             },
@@ -2736,7 +2736,7 @@ export const normaAct1: Act = {
                   "word": "ara",
                   "lemma": "ara",
                   "pos": "noun",
-                  "meaning": "the base upon which objects were sacrificed to the gods by fire / pyre"
+                  "meaning": "the base upon which objects were sacrificed to the gods by fire"
                 },
                 {
                   "word": "il",
@@ -2878,13 +2878,13 @@ export const normaAct1: Act = {
                   "word": "adorata",
                   "lemma": "adorato",
                   "pos": "verb",
-                  "meaning": "feminine singular of adorato"
+                  "meaning": "adored"
                 },
                 {
                   "word": "vergine",
                   "lemma": "vergine",
                   "pos": "verb",
-                  "meaning": "vergine"
+                  "meaning": "virgin"
                 }
               ]
             },
@@ -2952,7 +2952,7 @@ export const normaAct1: Act = {
                   "word": "lunge",
                   "lemma": "lunge",
                   "pos": "adverb",
-                  "meaning": "alternative form of lungi"
+                  "meaning": "long"
                 },
                 {
                   "word": "un",
@@ -2983,13 +2983,13 @@ export const normaAct1: Act = {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "alternative form of di"
+                  "meaning": "de"
                 },
                 {
                   "word": "figli",
                   "lemma": "figlio",
                   "pos": "noun",
-                  "meaning": "plural of figlio"
+                  "meaning": "children"
                 },
                 {
                   "word": "al",
@@ -3045,7 +3045,7 @@ export const normaAct1: Act = {
                   "word": "Echeggia",
                   "lemma": "echeggiare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "It echoes"
                 },
                 {
                   "word": "in",
@@ -3125,7 +3125,7 @@ export const normaAct1: Act = {
                   "word": "traditor",
                   "lemma": "traditor",
                   "pos": "noun",
-                  "meaning": "apocopic form of traditore"
+                  "meaning": "traitor"
                 }
               ]
             }
@@ -3162,7 +3162,7 @@ export const normaAct1: Act = {
                   "word": "riti",
                   "lemma": "rito",
                   "pos": "noun",
-                  "meaning": "plural of rito"
+                  "meaning": "rites"
                 },
                 {
                   "word": "a",
@@ -3262,7 +3262,7 @@ export const normaAct1: Act = {
                   "word": "Druidi",
                   "lemma": "druida",
                   "pos": "noun",
-                  "meaning": "masculine plural of druida / plural of druido"
+                  "meaning": "Druids"
                 }
               ]
             },
@@ -3281,7 +3281,7 @@ export const normaAct1: Act = {
                   "word": "profani",
                   "lemma": "profanare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "profane"
                 },
                 {
                   "word": "altrove",
@@ -3381,7 +3381,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "m",
@@ -3412,7 +3412,7 @@ export const normaAct1: Act = {
                   "word": "Barbari",
                   "lemma": "bárbaro",
                   "pos": "adjective",
-                  "meaning": "masculine plural of bárbaro"
+                  "meaning": "Barbarians"
                 }
               ]
             }
@@ -3431,7 +3431,7 @@ export const normaAct1: Act = {
                   "word": "Fuggiam",
                   "lemma": "fuggiam",
                   "pos": "verb",
-                  "meaning": "apocopic form of fuggiamo"
+                  "meaning": "Fugitive"
                 }
               ]
             }
@@ -3462,7 +3462,7 @@ export const normaAct1: Act = {
                   "word": "proverrò",
                   "lemma": "provenire",
                   "pos": "verb",
-                  "meaning": "first-person singular future of provenire"
+                  "meaning": "I'll try"
                 }
               ]
             }
@@ -3487,7 +3487,7 @@ export const normaAct1: Act = {
                   "word": "Fuggiam",
                   "lemma": "fuggiam",
                   "pos": "verb",
-                  "meaning": "apocopic form of fuggiamo"
+                  "meaning": "Fugitive"
                 }
               ]
             },
@@ -3537,13 +3537,13 @@ export const normaAct1: Act = {
                   "word": "Traman",
                   "lemma": "tramare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of tramare"
+                  "meaning": "Traman"
                 },
                 {
                   "word": "congiure",
                   "lemma": "congiura",
                   "pos": "noun",
-                  "meaning": "plural of congiura"
+                  "meaning": "conspiracies"
                 },
                 {
                   "word": "i",
@@ -3555,7 +3555,7 @@ export const normaAct1: Act = {
                   "word": "barbari",
                   "lemma": "bárbaro",
                   "pos": "adjective",
-                  "meaning": "masculine plural of bárbaro"
+                  "meaning": "barbarians"
                 }
               ]
             },
@@ -3586,7 +3586,7 @@ export const normaAct1: Act = {
                   "word": "preverrò",
                   "lemma": "prevenire",
                   "pos": "verb",
-                  "meaning": "first-person singular future of prevenire"
+                  "meaning": "I will prevent"
                 }
               ]
             }
@@ -3605,7 +3605,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Vieni",
@@ -3617,7 +3617,7 @@ export const normaAct1: Act = {
                   "word": "fuggiam",
                   "lemma": "fuggiam",
                   "pos": "verb",
-                  "meaning": "apocopic form of fuggiamo"
+                  "meaning": "let's flee"
                 }
               ]
             },
@@ -3630,7 +3630,7 @@ export const normaAct1: Act = {
                   "word": "Sorprendere",
                   "lemma": "sorprendere",
                   "pos": "verb",
-                  "meaning": "to surprise, to catch unaware / to surprise, to astonish, to amaze"
+                  "meaning": "to surprise, to catch unaware"
                 },
                 {
                   "word": "alcun",
@@ -3675,7 +3675,7 @@ export const normaAct1: Act = {
                   "word": "profani",
                   "lemma": "profanare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "profane"
                 },
                 {
                   "word": "altrove",
@@ -3706,7 +3706,7 @@ export const normaAct1: Act = {
                   "word": "protegge",
                   "lemma": "proteggere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of proteggere"
+                  "meaning": "protects"
                 },
                 {
                   "word": "me",
@@ -3718,7 +3718,7 @@ export const normaAct1: Act = {
                   "word": "difende",
                   "lemma": "difendere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of difendere"
+                  "meaning": "defends"
                 }
               ]
             },
@@ -3743,7 +3743,7 @@ export const normaAct1: Act = {
                   "word": "maggior",
                   "lemma": "maggior",
                   "pos": "noun",
-                  "meaning": "maggior"
+                  "meaning": "major"
                 },
                 {
                   "word": "di",
@@ -3804,7 +3804,7 @@ export const normaAct1: Act = {
                   "word": "adoro",
                   "lemma": "adorare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of adorare"
+                  "meaning": "I love it"
                 }
               ]
             },
@@ -3847,7 +3847,7 @@ export const normaAct1: Act = {
                   "word": "infiammò",
                   "lemma": "infiammare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of infiammare"
+                  "meaning": "inflamed"
                 }
               ]
             },
@@ -3896,7 +3896,7 @@ export const normaAct1: Act = {
                   "word": "contende",
                   "lemma": "contendere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of contendere"
+                  "meaning": "contends"
                 }
               ]
             },
@@ -3915,7 +3915,7 @@ export const normaAct1: Act = {
                   "word": "virgine",
                   "lemma": "virgine",
                   "pos": "adjective",
-                  "meaning": "alternative form of vergine"
+                  "meaning": "virgin"
                 },
                 {
                   "word": "celeste",
@@ -3934,7 +3934,7 @@ export const normaAct1: Act = {
                   "word": "Arderò",
                   "lemma": "ardere",
                   "pos": "verb",
-                  "meaning": "first-person singular future of ardere"
+                  "meaning": "I will burn"
                 },
                 {
                   "word": "le",
@@ -3946,13 +3946,13 @@ export const normaAct1: Act = {
                   "word": "rie",
                   "lemma": "rio",
                   "pos": "adjective",
-                  "meaning": "feminine plural of rio"
+                  "meaning": "rie"
                 },
                 {
                   "word": "foreste",
                   "lemma": "foreste",
                   "pos": "verb",
-                  "meaning": "foreste"
+                  "meaning": "forests"
                 }
               ]
             },
@@ -3983,7 +3983,7 @@ export const normaAct1: Act = {
                   "word": "abbatterò",
                   "lemma": "abbattere",
                   "pos": "verb",
-                  "meaning": "first-person singular future of abbattere"
+                  "meaning": "I will break down"
                 }
               ]
             }
@@ -4058,7 +4058,7 @@ export const normaAct1: Act = {
                   "word": "Fuggiam",
                   "lemma": "fuggiam",
                   "pos": "verb",
-                  "meaning": "apocopic form of fuggiamo"
+                  "meaning": "Fugitive"
                 }
               ]
             }
@@ -4109,7 +4109,7 @@ export const normaAct1: Act = {
                   "word": "Druidi",
                   "lemma": "druida",
                   "pos": "noun",
-                  "meaning": "masculine plural of druida / plural of druido"
+                  "meaning": "Druids"
                 }
               ]
             },
@@ -4128,7 +4128,7 @@ export const normaAct1: Act = {
                   "word": "profani",
                   "lemma": "profanare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "profane"
                 },
                 {
                   "word": "altrove",
@@ -4174,13 +4174,13 @@ export const normaAct1: Act = {
                   "word": "Traman",
                   "lemma": "tramare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of tramare"
+                  "meaning": "Traman"
                 },
                 {
                   "word": "conguire",
                   "lemma": "conguire",
                   "pos": "noun",
-                  "meaning": "conguire"
+                  "meaning": "achieve"
                 },
                 {
                   "word": "i",
@@ -4192,7 +4192,7 @@ export const normaAct1: Act = {
                   "word": "barbari",
                   "lemma": "bárbaro",
                   "pos": "adjective",
-                  "meaning": "masculine plural of bárbaro"
+                  "meaning": "barbarians"
                 }
               ]
             },
@@ -4223,7 +4223,7 @@ export const normaAct1: Act = {
                   "word": "preverrò",
                   "lemma": "prevenire",
                   "pos": "verb",
-                  "meaning": "first-person singular future of prevenire"
+                  "meaning": "I will prevent"
                 }
               ]
             }
@@ -4269,7 +4269,7 @@ export const normaAct1: Act = {
                   "word": "cinge",
                   "lemma": "cingere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of cingere"
+                  "meaning": "girdles"
                 },
                 {
                   "word": "la",
@@ -4312,13 +4312,13 @@ export const normaAct1: Act = {
                   "word": "misteri",
                   "lemma": "mistero",
                   "pos": "noun",
-                  "meaning": "plural of mistero"
+                  "meaning": "mysteries"
                 },
                 {
                   "word": "sacrata",
                   "lemma": "sacrata",
                   "pos": "noun",
-                  "meaning": "sacrata"
+                  "meaning": "sacred"
                 }
               ]
             },
@@ -4380,7 +4380,7 @@ export const normaAct1: Act = {
                   "word": "aurea",
                   "lemma": "aureo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of aureo"
+                  "meaning": "golden"
                 },
                 {
                   "word": "falce",
@@ -4392,7 +4392,7 @@ export const normaAct1: Act = {
                   "word": "diffonde",
                   "lemma": "diffondere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of diffondere"
+                  "meaning": "spreads"
                 },
                 {
                   "word": "splendor",
@@ -4460,7 +4460,7 @@ export const normaAct1: Act = {
                   "word": "Sbigottita",
                   "lemma": "sbigottito",
                   "pos": "verb",
-                  "meaning": "feminine singular of sbigottito"
+                  "meaning": "Shocked"
                 },
                 {
                   "word": "si",
@@ -4521,7 +4521,7 @@ export const normaAct1: Act = {
                   "word": "campi",
                   "lemma": "campo",
                   "pos": "noun",
-                  "meaning": "plural of campo"
+                  "meaning": "fields"
                 },
                 {
                   "word": "del",
@@ -4598,19 +4598,19 @@ export const normaAct1: Act = {
                   "word": "Sediziose",
                   "lemma": "sedizioso",
                   "pos": "adjective",
-                  "meaning": "feminine plural of sedizioso"
+                  "meaning": "Seditious"
                 },
                 {
                   "word": "voci",
                   "lemma": "voci",
                   "pos": "verb",
-                  "meaning": "voci"
+                  "meaning": "voices"
                 },
                 {
                   "word": "voci",
                   "lemma": "voci",
                   "pos": "verb",
-                  "meaning": "voci"
+                  "meaning": "voices"
                 },
                 {
                   "word": "di",
@@ -4647,13 +4647,13 @@ export const normaAct1: Act = {
                   "word": "alzarsi",
                   "lemma": "alzare",
                   "pos": "verb",
-                  "meaning": "reflexive of alzare / to stand up, rise to one's feet, get up, raise oneself, fly up, take off"
+                  "meaning": "reflexive of alzare"
                 },
                 {
                   "word": "attenta",
                   "lemma": "attento",
                   "pos": "adjective",
-                  "meaning": "feminine singular of attento"
+                  "meaning": "careful"
                 }
               ]
             },
@@ -4678,7 +4678,7 @@ export const normaAct1: Act = {
                   "word": "ara",
                   "lemma": "ara",
                   "pos": "noun",
-                  "meaning": "the base upon which objects were sacrificed to the gods by fire / pyre"
+                  "meaning": "the base upon which objects were sacrificed to the gods by fire"
                 },
                 {
                   "word": "del",
@@ -4721,7 +4721,7 @@ export const normaAct1: Act = {
                   "word": "presume",
                   "lemma": "presumere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of presumere"
+                  "meaning": "presumes"
                 }
               ]
             },
@@ -4740,7 +4740,7 @@ export const normaAct1: Act = {
                   "word": "responsi",
                   "lemma": "responso",
                   "pos": "noun",
-                  "meaning": "plural of responso"
+                  "meaning": "responses"
                 },
                 {
                   "word": "alla",
@@ -4832,7 +4832,7 @@ export const normaAct1: Act = {
                   "word": "dipende",
                   "lemma": "dipendere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "it depends"
                 },
                 {
                   "word": "no",
@@ -4850,7 +4850,7 @@ export const normaAct1: Act = {
                   "word": "dipende",
                   "lemma": "dipendere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "it depends"
                 }
               ]
             },
@@ -4918,7 +4918,7 @@ export const normaAct1: Act = {
                   "word": "oppressi",
                   "lemma": "opprimere",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of opprimere"
+                  "meaning": "oppressed"
                 }
               ]
             },
@@ -4937,7 +4937,7 @@ export const normaAct1: Act = {
                   "word": "vorrai",
                   "lemma": "volere",
                   "pos": "verb",
-                  "meaning": "second-person singular future of volere"
+                  "meaning": "you will"
                 },
                 {
                   "word": "tu",
@@ -4956,7 +4956,7 @@ export const normaAct1: Act = {
                   "word": "Contaminate",
                   "lemma": "contaminare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Contaminated"
                 },
                 {
                   "word": "assai",
@@ -4993,13 +4993,13 @@ export const normaAct1: Act = {
                   "word": "patrie",
                   "lemma": "patrio",
                   "pos": "adjective",
-                  "meaning": "feminine plural of patrio"
+                  "meaning": "homelands"
                 },
                 {
                   "word": "selve",
                   "lemma": "selva",
                   "pos": "noun",
-                  "meaning": "plural of selva"
+                  "meaning": "woods"
                 }
               ]
             },
@@ -5024,13 +5024,13 @@ export const normaAct1: Act = {
                   "word": "templi",
                   "lemma": "tempio",
                   "pos": "noun",
-                  "meaning": "plural of tempio"
+                  "meaning": "temples"
                 },
                 {
                   "word": "aviti",
                   "lemma": "avito",
                   "pos": "adjective",
-                  "meaning": "masculine plural of avito"
+                  "meaning": "aviti"
                 }
               ]
             },
@@ -5049,13 +5049,13 @@ export const normaAct1: Act = {
                   "word": "aquile",
                   "lemma": "aquila",
                   "pos": "noun",
-                  "meaning": "plural of aquila"
+                  "meaning": "eagles"
                 },
                 {
                   "word": "latine",
                   "lemma": "latino",
                   "pos": "adjective",
-                  "meaning": "feminine plural of latino"
+                  "meaning": "Latin"
                 }
               ]
             },
@@ -5068,7 +5068,7 @@ export const normaAct1: Act = {
                   "word": "Omai",
                   "lemma": "omai",
                   "pos": "adverb",
-                  "meaning": "contraction of oggimai"
+                  "meaning": "Now"
                 },
                 {
                   "word": "di",
@@ -5086,7 +5086,7 @@ export const normaAct1: Act = {
                   "word": "oziosa",
                   "lemma": "ozioso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of ozioso"
+                  "meaning": "idle"
                 }
               ]
             },
@@ -5148,7 +5148,7 @@ export const normaAct1: Act = {
                   "word": "brandisca",
                   "lemma": "brandire",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "brandish"
                 },
                 {
                   "word": "una",
@@ -5185,13 +5185,13 @@ export const normaAct1: Act = {
                   "word": "infranta",
                   "lemma": "infranto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of infranto"
+                  "meaning": "broken"
                 },
                 {
                   "word": "cada",
                   "lemma": "cadere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "fall"
                 }
               ]
             },
@@ -5204,7 +5204,7 @@ export const normaAct1: Act = {
                   "word": "Infranta",
                   "lemma": "infranto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of infranto"
+                  "meaning": "Shattered"
                 },
                 {
                   "word": "sì",
@@ -5240,7 +5240,7 @@ export const normaAct1: Act = {
                   "word": "snudarla",
                   "lemma": "snudare",
                   "pos": "verb",
-                  "meaning": "to unsheathe or draw / to strip naked, to lay bare (la: her / it)"
+                  "meaning": "to unsheathe or draw"
                 }
               ]
             },
@@ -5265,7 +5265,7 @@ export const normaAct1: Act = {
                   "word": "pretende",
                   "lemma": "pretendere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of pretendere"
+                  "meaning": "claims"
                 }
               ]
             },
@@ -5333,7 +5333,7 @@ export const normaAct1: Act = {
                   "word": "maturi",
                   "lemma": "maturare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "mature"
                 }
               ]
             },
@@ -5358,7 +5358,7 @@ export const normaAct1: Act = {
                   "word": "scuri",
                   "lemma": "scure",
                   "pos": "noun",
-                  "meaning": "plural of scure"
+                  "meaning": "dark"
                 }
               ]
             },
@@ -5389,7 +5389,7 @@ export const normaAct1: Act = {
                   "word": "romani",
                   "lemma": "romano",
                   "pos": "noun",
-                  "meaning": "plural of Romano"
+                  "meaning": "Romans"
                 },
                 {
                   "word": "ancor",
@@ -5407,7 +5407,7 @@ export const normaAct1: Act = {
                   "word": "forti",
                   "lemma": "forte",
                   "pos": "adjective",
-                  "meaning": "plural of forte"
+                  "meaning": "strong"
                 }
               ]
             }
@@ -5444,7 +5444,7 @@ export const normaAct1: Act = {
                   "word": "annunzia",
                   "lemma": "annunziare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "announces"
                 },
                 {
                   "word": "il",
@@ -5481,7 +5481,7 @@ export const normaAct1: Act = {
                   "word": "sorti",
                   "lemma": "sorte",
                   "pos": "noun",
-                  "meaning": "plural of sorte"
+                  "meaning": "fate"
                 }
               ]
             }
@@ -5514,7 +5514,7 @@ export const normaAct1: Act = {
                   "word": "volumi",
                   "lemma": "volume",
                   "pos": "noun",
-                  "meaning": "plural of volume"
+                  "meaning": "volumes"
                 },
                 {
                   "word": "arcani",
@@ -5526,7 +5526,7 @@ export const normaAct1: Act = {
                   "word": "leggo",
                   "lemma": "leggere",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of leggere"
+                  "meaning": "I read"
                 },
                 {
                   "word": "del",
@@ -5557,7 +5557,7 @@ export const normaAct1: Act = {
                   "word": "pagine",
                   "lemma": "pagina",
                   "pos": "noun",
-                  "meaning": "plural of pagina"
+                  "meaning": "pages"
                 },
                 {
                   "word": "di",
@@ -5588,7 +5588,7 @@ export const normaAct1: Act = {
                   "word": "superba",
                   "lemma": "superbo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of superbo"
+                  "meaning": "superb"
                 },
                 {
                   "word": "Roma",
@@ -5606,7 +5606,7 @@ export const normaAct1: Act = {
                   "word": "scritto",
                   "lemma": "scrivere",
                   "pos": "verb",
-                  "meaning": "past participle of scrivere"
+                  "meaning": "written"
                 },
                 {
                   "word": "il",
@@ -5649,7 +5649,7 @@ export const normaAct1: Act = {
                   "word": "morrà",
                   "lemma": "morire",
                   "pos": "verb",
-                  "meaning": "third-person singular future of morire"
+                  "meaning": "he will die"
                 }
               ]
             },
@@ -5693,7 +5693,7 @@ export const normaAct1: Act = {
                   "word": "Morrà",
                   "lemma": "morire",
                   "pos": "verb",
-                  "meaning": "third-person singular future of morire"
+                  "meaning": "He will die"
                 },
                 {
                   "word": "pei",
@@ -5705,7 +5705,7 @@ export const normaAct1: Act = {
                   "word": "vizi",
                   "lemma": "vizio",
                   "pos": "noun",
-                  "meaning": "plural of vizio"
+                  "meaning": "vices"
                 },
                 {
                   "word": "suoi",
@@ -5730,13 +5730,13 @@ export const normaAct1: Act = {
                   "word": "consunta",
                   "lemma": "consunto",
                   "pos": "verb",
-                  "meaning": "feminine singular of consunto"
+                  "meaning": "worn"
                 },
                 {
                   "word": "morrà",
                   "lemma": "morire",
                   "pos": "verb",
-                  "meaning": "third-person singular future of morire"
+                  "meaning": "he will die"
                 }
               ]
             },
@@ -5761,7 +5761,7 @@ export const normaAct1: Act = {
                   "word": "aspettate",
                   "lemma": "aspettare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "wait"
                 },
                 {
                   "word": "l",
@@ -5798,7 +5798,7 @@ export const normaAct1: Act = {
                   "word": "compia",
                   "lemma": "compiere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "complete"
                 },
                 {
                   "word": "il",
@@ -5866,7 +5866,7 @@ export const normaAct1: Act = {
                   "word": "sacro",
                   "lemma": "sacro",
                   "pos": "verb",
-                  "meaning": "sacro"
+                  "meaning": "sacred"
                 },
                 {
                   "word": "vischio",
@@ -5884,7 +5884,7 @@ export const normaAct1: Act = {
                   "word": "mieto",
                   "lemma": "mietere",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of mietere"
+                  "meaning": "I reap"
                 }
               ]
             },
@@ -5897,7 +5897,7 @@ export const normaAct1: Act = {
                   "word": "Casta",
                   "lemma": "casta",
                   "pos": "verb",
-                  "meaning": "casta"
+                  "meaning": "Caste"
                 },
                 {
                   "word": "Diva",
@@ -5915,7 +5915,7 @@ export const normaAct1: Act = {
                   "word": "inargenti",
                   "lemma": "inargentare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "silver"
                 }
               ],
               "grammarNote": "'Chaste goddess, who silvers these sacred ancient plants, turn to us your beautiful unclouded countenance.' Norma's immortal prayer to the moon goddess of the Druids."
@@ -5935,19 +5935,19 @@ export const normaAct1: Act = {
                   "word": "sacre",
                   "lemma": "sacro",
                   "pos": "adjective",
-                  "meaning": "feminine plural of sacro"
+                  "meaning": "sacred"
                 },
                 {
                   "word": "antiche",
                   "lemma": "antico",
                   "pos": "adjective",
-                  "meaning": "feminine plural of antico"
+                  "meaning": "ancient"
                 },
                 {
                   "word": "piante",
                   "lemma": "pianta",
                   "pos": "noun",
-                  "meaning": "plural of pianta"
+                  "meaning": "plants"
                 }
               ]
             },
@@ -5972,7 +5972,7 @@ export const normaAct1: Act = {
                   "word": "volgi",
                   "lemma": "volgere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "turn"
                 },
                 {
                   "word": "il",
@@ -6046,7 +6046,7 @@ export const normaAct1: Act = {
                   "word": "Casta",
                   "lemma": "casta",
                   "pos": "verb",
-                  "meaning": "casta"
+                  "meaning": "Caste"
                 },
                 {
                   "word": "Diva",
@@ -6064,7 +6064,7 @@ export const normaAct1: Act = {
                   "word": "inargenti",
                   "lemma": "inargentare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "silver"
                 }
               ],
               "grammarNote": "'Chaste goddess, who silvers these sacred ancient plants, turn to us your beautiful unclouded countenance.' Norma's immortal prayer to the moon goddess of the Druids."
@@ -6084,19 +6084,19 @@ export const normaAct1: Act = {
                   "word": "sacre",
                   "lemma": "sacro",
                   "pos": "adjective",
-                  "meaning": "feminine plural of sacro"
+                  "meaning": "sacred"
                 },
                 {
                   "word": "antiche",
                   "lemma": "antico",
                   "pos": "adjective",
-                  "meaning": "feminine plural of antico"
+                  "meaning": "ancient"
                 },
                 {
                   "word": "piante",
                   "lemma": "pianta",
                   "pos": "noun",
-                  "meaning": "plural of pianta"
+                  "meaning": "plants"
                 }
               ]
             },
@@ -6121,7 +6121,7 @@ export const normaAct1: Act = {
                   "word": "volgi",
                   "lemma": "volgere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "turn"
                 },
                 {
                   "word": "il",
@@ -6232,19 +6232,19 @@ export const normaAct1: Act = {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "alternative form of di"
+                  "meaning": "de"
                 },
                 {
                   "word": "cori",
                   "lemma": "coro",
                   "pos": "noun",
-                  "meaning": "plural of coro"
+                  "meaning": "choirs"
                 },
                 {
                   "word": "ardenti",
                   "lemma": "ardente",
                   "pos": "adjective",
-                  "meaning": "plural of ardente"
+                  "meaning": "burning"
                 }
               ]
             },
@@ -6294,7 +6294,7 @@ export const normaAct1: Act = {
                   "word": "Spargi",
                   "lemma": "spargere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "Spread"
                 },
                 {
                   "word": "in",
@@ -6386,7 +6386,7 @@ export const normaAct1: Act = {
                   "word": "spargi",
                   "lemma": "spargere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "spread"
                 },
                 {
                   "word": "in",
@@ -6516,7 +6516,7 @@ export const normaAct1: Act = {
                   "word": "sacro",
                   "lemma": "sacro",
                   "pos": "verb",
-                  "meaning": "sacro"
+                  "meaning": "sacred"
                 },
                 {
                   "word": "bosco",
@@ -6541,7 +6541,7 @@ export const normaAct1: Act = {
                   "word": "disgombro",
                   "lemma": "disgombro",
                   "pos": "noun",
-                  "meaning": "disgombro"
+                  "meaning": "clearing"
                 },
                 {
                   "word": "dai",
@@ -6553,7 +6553,7 @@ export const normaAct1: Act = {
                   "word": "profani",
                   "lemma": "profanare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "profane"
                 }
               ]
             },
@@ -6609,7 +6609,7 @@ export const normaAct1: Act = {
                   "word": "Chiegga",
                   "lemma": "Chiegga",
                   "pos": "noun",
-                  "meaning": "Chiegga"
+                  "meaning": "Ask"
                 },
                 {
                   "word": "il",
@@ -6621,7 +6621,7 @@ export const normaAct1: Act = {
                   "word": "sangue",
                   "lemma": "sangue",
                   "pos": "verb",
-                  "meaning": "sangue"
+                  "meaning": "blood"
                 },
                 {
                   "word": "dei",
@@ -6633,7 +6633,7 @@ export const normaAct1: Act = {
                   "word": "Romani",
                   "lemma": "romano",
                   "pos": "noun",
-                  "meaning": "plural of Romano"
+                  "meaning": "Romans"
                 }
               ]
             },
@@ -6689,7 +6689,7 @@ export const normaAct1: Act = {
                   "word": "tuonerà",
                   "lemma": "tuonare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of tuonare"
+                  "meaning": "will thunder"
                 }
               ]
             }
@@ -6708,7 +6708,7 @@ export const normaAct1: Act = {
                   "word": "Tuoni",
                   "lemma": "tuono",
                   "pos": "noun",
-                  "meaning": "plural of tuono"
+                  "meaning": "Thunder"
                 }
               ]
             },
@@ -6770,7 +6770,7 @@ export const normaAct1: Act = {
                   "word": "isfugga",
                   "lemma": "isfugga",
                   "pos": "noun",
-                  "meaning": "isfugga"
+                  "meaning": "escape"
                 },
                 {
                   "word": "al",
@@ -6782,7 +6782,7 @@ export const normaAct1: Act = {
                   "word": "giusto",
                   "lemma": "giusto",
                   "pos": "verb",
-                  "meaning": "giusto"
+                  "meaning": "right"
                 },
                 {
                   "word": "scempio",
@@ -6807,7 +6807,7 @@ export const normaAct1: Act = {
                   "word": "primier",
                   "lemma": "primiero",
                   "pos": "adjective",
-                  "meaning": "feminine plural of primiero"
+                  "meaning": "primer"
                 },
                 {
                   "word": "da",
@@ -6825,7 +6825,7 @@ export const normaAct1: Act = {
                   "word": "percosso",
                   "lemma": "percuotere",
                   "pos": "verb",
-                  "meaning": "past participle of percuotere"
+                  "meaning": "beaten"
                 }
               ]
             },
@@ -6850,7 +6850,7 @@ export const normaAct1: Act = {
                   "word": "cadrà",
                   "lemma": "cadere",
                   "pos": "verb",
-                  "meaning": "third-person singular future of cadere"
+                  "meaning": "will fall"
                 }
               ]
             }
@@ -6869,7 +6869,7 @@ export const normaAct1: Act = {
                   "word": "Cadrà",
                   "lemma": "cadere",
                   "pos": "verb",
-                  "meaning": "third-person singular future of cadere"
+                  "meaning": "It will fall"
                 }
               ]
             },
@@ -6882,7 +6882,7 @@ export const normaAct1: Act = {
                   "word": "Punirlo",
                   "lemma": "punirlo",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive punire with lo"
+                  "meaning": "Punish him"
                 },
                 {
                   "word": "io",
@@ -6913,7 +6913,7 @@ export const normaAct1: Act = {
                   "word": "punirlo",
                   "lemma": "punirlo",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive punire with lo"
+                  "meaning": "punish him"
                 },
                 {
                   "word": "il",
@@ -6950,7 +6950,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "bello",
@@ -7043,7 +7043,7 @@ export const normaAct1: Act = {
                   "word": "intiero",
                   "lemma": "intiero",
                   "pos": "adjective",
-                  "meaning": "alternative form of intero"
+                  "meaning": "entire"
                 }
               ]
             },
@@ -7056,7 +7056,7 @@ export const normaAct1: Act = {
                   "word": "Difesa",
                   "lemma": "difeso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of difeso"
+                  "meaning": "Defense"
                 },
                 {
                   "word": "a",
@@ -7087,7 +7087,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "bello",
@@ -7199,7 +7199,7 @@ export const normaAct1: Act = {
                   "word": "patria",
                   "lemma": "patria",
                   "pos": "verb",
-                  "meaning": "patria"
+                  "meaning": "homeland"
                 },
                 {
                   "word": "e",
@@ -7334,7 +7334,7 @@ export const normaAct1: Act = {
                   "word": "affretta",
                   "lemma": "affretta",
                   "pos": "verb",
-                  "meaning": "affretta"
+                  "meaning": "hurry up"
                 }
               ]
             },
@@ -7365,7 +7365,7 @@ export const normaAct1: Act = {
                   "word": "condannò",
                   "lemma": "condannare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of condannare"
+                  "meaning": "condemned"
                 }
               ]
             }
@@ -7384,13 +7384,13 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "riedi",
                   "lemma": "redire",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "come back"
                 },
                 {
                   "word": "ancora",
@@ -7408,7 +7408,7 @@ export const normaAct1: Act = {
                   "word": "eri",
                   "lemma": "eri",
                   "pos": "verb",
-                  "meaning": "eri"
+                  "meaning": "you were"
                 },
                 {
                   "word": "allora",
@@ -7451,7 +7451,7 @@ export const normaAct1: Act = {
                   "word": "diedi",
                   "lemma": "dare",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of dare"
+                  "meaning": "I said"
                 },
                 {
                   "word": "allora",
@@ -7476,7 +7476,7 @@ export const normaAct1: Act = {
                   "word": "eri",
                   "lemma": "eri",
                   "pos": "verb",
-                  "meaning": "eri"
+                  "meaning": "you were"
                 },
                 {
                   "word": "allor",
@@ -7494,7 +7494,7 @@ export const normaAct1: Act = {
                   "word": "riedi",
                   "lemma": "redire",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "come back"
                 },
                 {
                   "word": "a",
@@ -7576,7 +7576,7 @@ export const normaAct1: Act = {
                   "word": "affretta",
                   "lemma": "affretta",
                   "pos": "verb",
-                  "meaning": "affretta"
+                  "meaning": "hurry up"
                 }
               ]
             },
@@ -7607,7 +7607,7 @@ export const normaAct1: Act = {
                   "word": "condannò",
                   "lemma": "condannare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of condannare"
+                  "meaning": "condemned"
                 }
               ]
             }
@@ -7637,7 +7637,7 @@ export const normaAct1: Act = {
                   "word": "Sgombra",
                   "lemma": "sgombra",
                   "pos": "verb",
-                  "meaning": "sgombra"
+                  "meaning": "Clear"
                 },
                 {
                   "word": "è",
@@ -7655,7 +7655,7 @@ export const normaAct1: Act = {
                   "word": "sacra",
                   "lemma": "sacro",
                   "pos": "adjective",
-                  "meaning": "feminine singular of sacro"
+                  "meaning": "sacred"
                 },
                 {
                   "word": "selva",
@@ -7699,7 +7699,7 @@ export const normaAct1: Act = {
                   "word": "Sospirar",
                   "lemma": "sospirar",
                   "pos": "verb",
-                  "meaning": "apocopic form of sospirare"
+                  "meaning": "Sigh"
                 },
                 {
                   "word": "non",
@@ -7711,7 +7711,7 @@ export const normaAct1: Act = {
                   "word": "vista",
                   "lemma": "vista",
                   "pos": "verb",
-                  "meaning": "vista"
+                  "meaning": "view"
                 },
                 {
                   "word": "alfin",
@@ -7723,7 +7723,7 @@ export const normaAct1: Act = {
                   "word": "poss'io",
                   "lemma": "poss'io",
                   "pos": "noun",
-                  "meaning": "poss'io"
+                  "meaning": "I can"
                 }
               ]
             },
@@ -7766,7 +7766,7 @@ export const normaAct1: Act = {
                   "word": "offerse",
                   "lemma": "offrire",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of offrire"
+                  "meaning": "offers"
                 }
               ]
             },
@@ -7834,7 +7834,7 @@ export const normaAct1: Act = {
                   "word": "rende",
                   "lemma": "rendere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of rendere"
+                  "meaning": "makes"
                 },
                 {
                   "word": "rubella",
@@ -7896,13 +7896,13 @@ export const normaAct1: Act = {
                   "word": "ultima",
                   "lemma": "ultima",
                   "pos": "verb",
-                  "meaning": "ultima"
+                  "meaning": "last"
                 },
                 {
                   "word": "almen",
                   "lemma": "almen",
                   "pos": "adverb",
-                  "meaning": "apocopic form of almeno"
+                  "meaning": "at least"
                 }
               ]
             },
@@ -7958,7 +7958,7 @@ export const normaAct1: Act = {
                   "word": "trascina",
                   "lemma": "trascinare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "drag"
                 }
               ]
             },
@@ -8026,7 +8026,7 @@ export const normaAct1: Act = {
                   "word": "pasce",
                   "lemma": "pascere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of pascere"
+                  "meaning": "grazes"
                 }
               ]
             },
@@ -8106,7 +8106,7 @@ export const normaAct1: Act = {
                   "word": "ripete",
                   "lemma": "ripetere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of ripetere"
+                  "meaning": "he repeats"
                 },
                 {
                   "word": "il",
@@ -8137,7 +8137,7 @@ export const normaAct1: Act = {
                   "word": "Proteggimi",
                   "lemma": "proteggimi",
                   "pos": "verb",
-                  "meaning": "compound of proteggi, the second-person singular imperative form of proteggere, with mi"
+                  "meaning": "Protect me"
                 },
                 {
                   "word": "o",
@@ -8162,7 +8162,7 @@ export const normaAct1: Act = {
                   "word": "Perduta",
                   "lemma": "perduto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of perduto"
+                  "meaning": "Lost"
                 },
                 {
                   "word": "io",
@@ -8199,7 +8199,7 @@ export const normaAct1: Act = {
                   "word": "abbi",
                   "lemma": "abbi",
                   "pos": "noun",
-                  "meaning": "have (imperative)"
+                  "meaning": "have"
                 },
                 {
                   "word": "pietà",
@@ -8218,7 +8218,7 @@ export const normaAct1: Act = {
                   "word": "Perduta",
                   "lemma": "perduto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of perduto"
+                  "meaning": "Lost"
                 },
                 {
                   "word": "io",
@@ -8361,7 +8361,7 @@ export const normaAct1: Act = {
                   "word": "veggo",
                   "lemma": "veggo",
                   "pos": "verb",
-                  "meaning": "veggo"
+                  "meaning": "I see"
                 }
               ]
             },
@@ -8374,7 +8374,7 @@ export const normaAct1: Act = {
                   "word": "Piangevi",
                   "lemma": "piangere",
                   "pos": "verb",
-                  "meaning": "second-person singular imperfect indicative of piangere"
+                  "meaning": "You were crying"
                 },
                 {
                   "word": "tu",
@@ -8399,7 +8399,7 @@ export const normaAct1: Act = {
                   "word": "Pregava",
                   "lemma": "pregare",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect indicative of pregare"
+                  "meaning": "He prayed"
                 }
               ]
             },
@@ -8412,7 +8412,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "T",
@@ -8424,7 +8424,7 @@ export const normaAct1: Act = {
                   "word": "allontana",
                   "lemma": "allontana",
                   "pos": "verb",
-                  "meaning": "allontana"
+                  "meaning": "move away"
                 },
                 {
                   "word": "pregar",
@@ -8479,7 +8479,7 @@ export const normaAct1: Act = {
                   "word": "preghi",
                   "lemma": "pregare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "you pray"
                 }
               ]
             },
@@ -8572,7 +8572,7 @@ export const normaAct1: Act = {
                   "word": "diletta",
                   "lemma": "diletta",
                   "pos": "verb",
-                  "meaning": "diletta"
+                  "meaning": "beloved"
                 }
               ]
             },
@@ -8695,7 +8695,7 @@ export const normaAct1: Act = {
                   "word": "oda",
                   "lemma": "udire",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "listen"
                 }
               ]
             }
@@ -8726,7 +8726,7 @@ export const normaAct1: Act = {
                   "word": "fuggirmi",
                   "lemma": "fuggir",
                   "pos": "verb",
-                  "meaning": "apocopic form of fuggire (mi: me)"
+                  "meaning": "escape me"
                 }
               ]
             },
@@ -8801,7 +8801,7 @@ export const normaAct1: Act = {
                   "word": "segua",
                   "lemma": "seguire",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "follow"
                 }
               ]
             }
@@ -8838,13 +8838,13 @@ export const normaAct1: Act = {
                   "word": "sacri",
                   "lemma": "sacro",
                   "pos": "adjective",
-                  "meaning": "masculine plural of sacro"
+                  "meaning": "sacred"
                 },
                 {
                   "word": "altari",
                   "lemma": "altare",
                   "pos": "noun",
-                  "meaning": "plural of altare"
+                  "meaning": "altars"
                 }
               ]
             },
@@ -8863,13 +8863,13 @@ export const normaAct1: Act = {
                   "word": "sposar",
                   "lemma": "sposare",
                   "pos": "verb",
-                  "meaning": "to cause  to get married, to give a spouse to, to marry / to embrace, to espouse, to join"
+                  "meaning": "to cause  to get married, to give a spouse to, to marry"
                 },
                 {
                   "word": "giurai",
                   "lemma": "giurare",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of giurare"
+                  "meaning": "I swore"
                 }
               ]
             }
@@ -8894,7 +8894,7 @@ export const normaAct1: Act = {
                   "word": "altari",
                   "lemma": "altare",
                   "pos": "noun",
-                  "meaning": "plural of altare"
+                  "meaning": "altars"
                 }
               ]
             },
@@ -8956,7 +8956,7 @@ export const normaAct1: Act = {
                   "word": "obbliai",
                   "lemma": "obbliare",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of obbliare"
+                  "meaning": "I forgot"
                 }
               ]
             }
@@ -8999,7 +8999,7 @@ export const normaAct1: Act = {
                   "word": "spietato",
                   "lemma": "spietato",
                   "pos": "adjective",
-                  "meaning": "merciless, ruthless, pitiless, cruel / fierce, bitter, relentless"
+                  "meaning": "merciless, ruthless, pitiless, cruel"
                 }
               ]
             },
@@ -9012,7 +9012,7 @@ export const normaAct1: Act = {
                   "word": "Offri",
                   "lemma": "offrire",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "Offer"
                 },
                 {
                   "word": "in",
@@ -9024,7 +9024,7 @@ export const normaAct1: Act = {
                   "word": "dono",
                   "lemma": "dono",
                   "pos": "verb",
-                  "meaning": "dono"
+                  "meaning": "gift"
                 },
                 {
                   "word": "il",
@@ -9036,7 +9036,7 @@ export const normaAct1: Act = {
                   "word": "sangue",
                   "lemma": "sangue",
                   "pos": "verb",
-                  "meaning": "sangue"
+                  "meaning": "blood"
                 },
                 {
                   "word": "mio",
@@ -9085,7 +9085,7 @@ export const normaAct1: Act = {
                   "word": "versato",
                   "lemma": "versare",
                   "pos": "verb",
-                  "meaning": "past participle of versare"
+                  "meaning": "paid"
                 }
               ]
             },
@@ -9104,7 +9104,7 @@ export const normaAct1: Act = {
                   "word": "lasciarti",
                   "lemma": "lasciarti",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive lasciare with ti"
+                  "meaning": "leave you"
                 },
                 {
                   "word": "non",
@@ -9116,7 +9116,7 @@ export const normaAct1: Act = {
                   "word": "poss'io",
                   "lemma": "poss'io",
                   "pos": "noun",
-                  "meaning": "poss'io"
+                  "meaning": "I can"
                 }
               ]
             },
@@ -9252,7 +9252,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Non",
@@ -9301,7 +9301,7 @@ export const normaAct1: Act = {
                   "word": "Perch'io",
                   "lemma": "Perch'io",
                   "pos": "noun",
-                  "meaning": "Perch'io"
+                  "meaning": "Because me"
                 },
                 {
                   "word": "mai",
@@ -9313,7 +9313,7 @@ export const normaAct1: Act = {
                   "word": "rinunzi",
                   "lemma": "rinunziare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "you give up"
                 },
                 {
                   "word": "a",
@@ -9393,7 +9393,7 @@ export const normaAct1: Act = {
                   "word": "Quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "How much"
                 },
                 {
                   "word": "costi",
@@ -9417,7 +9417,7 @@ export const normaAct1: Act = {
                   "word": "dolente",
                   "lemma": "dolere",
                   "pos": "verb",
-                  "meaning": "present participle of dolere"
+                  "meaning": "sore"
                 }
               ]
             },
@@ -9448,7 +9448,7 @@ export const normaAct1: Act = {
                   "word": "oltraggiai",
                   "lemma": "oltraggiare",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of oltraggiare"
+                  "meaning": "I outraged"
                 }
               ]
             },
@@ -9461,7 +9461,7 @@ export const normaAct1: Act = {
                   "word": "Lieta",
                   "lemma": "lieta",
                   "pos": "verb",
-                  "meaning": "lieta"
+                  "meaning": "Happy"
                 },
                 {
                   "word": "andava",
@@ -9590,7 +9590,7 @@ export const normaAct1: Act = {
                   "word": "vedeva",
                   "lemma": "vedeva",
                   "pos": "verb",
-                  "meaning": "vedeva"
+                  "meaning": "he saw"
                 },
                 {
                   "word": "in",
@@ -9633,7 +9633,7 @@ export const normaAct1: Act = {
                   "word": "spergiura",
                   "lemma": "spergiuro",
                   "pos": "adjective",
-                  "meaning": "feminine singular of spergiuro"
+                  "meaning": "perjures himself"
                 },
                 {
                   "word": "e",
@@ -9676,7 +9676,7 @@ export const normaAct1: Act = {
                   "word": "ricopre",
                   "lemma": "ricoprire",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of ricoprire"
+                  "meaning": "covers"
                 },
                 {
                   "word": "un",
@@ -9737,7 +9737,7 @@ export const normaAct1: Act = {
                   "word": "migliori",
                   "lemma": "migliore",
                   "pos": "adjective",
-                  "meaning": "plural of migliore"
+                  "meaning": "better"
                 }
               ]
             },
@@ -9756,7 +9756,7 @@ export const normaAct1: Act = {
                   "word": "offro",
                   "lemma": "offrire",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of offrire"
+                  "meaning": "I offer"
                 },
                 {
                   "word": "in",
@@ -9774,7 +9774,7 @@ export const normaAct1: Act = {
                   "word": "ov'io",
                   "lemma": "ov'io",
                   "pos": "noun",
-                  "meaning": "ov'io"
+                  "meaning": "where I"
                 },
                 {
                   "word": "mi",
@@ -9786,7 +9786,7 @@ export const normaAct1: Act = {
                   "word": "reco",
                   "lemma": "recare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of recare"
+                  "meaning": "reco"
                 }
               ]
             }
@@ -9807,7 +9807,7 @@ export const normaAct1: Act = {
                   "word": "Parti",
                   "lemma": "parte",
                   "pos": "noun",
-                  "meaning": "plural of parte"
+                  "meaning": "Leave"
                 },
                 {
                   "word": "forse",
@@ -9838,13 +9838,13 @@ export const normaAct1: Act = {
                   "word": "nuovi",
                   "lemma": "nuovo",
                   "pos": "adjective",
-                  "meaning": "masculine plural of nuovo"
+                  "meaning": "new"
                 },
                 {
                   "word": "albori",
                   "lemma": "albore",
                   "pos": "noun",
-                  "meaning": "plural of albore"
+                  "meaning": "dawns"
                 }
               ]
             }
@@ -9863,7 +9863,7 @@ export const normaAct1: Act = {
                   "word": "Parti",
                   "lemma": "parte",
                   "pos": "noun",
-                  "meaning": "plural of parte"
+                  "meaning": "Leave"
                 },
                 {
                   "word": "Ed",
@@ -9919,7 +9919,7 @@ export const normaAct1: Act = {
                   "word": "De",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "alternative form of di"
+                  "meaning": "De"
                 },
                 {
                   "word": "tuoi",
@@ -9931,7 +9931,7 @@ export const normaAct1: Act = {
                   "word": "riti",
                   "lemma": "rito",
                   "pos": "noun",
-                  "meaning": "plural of rito"
+                  "meaning": "rites"
                 },
                 {
                   "word": "è",
@@ -9980,7 +9980,7 @@ export const normaAct1: Act = {
                   "word": "cedi",
                   "lemma": "cedere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "give in"
                 },
                 {
                   "word": "ah",
@@ -9992,7 +9992,7 @@ export const normaAct1: Act = {
                   "word": "cedi",
                   "lemma": "cedere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "give in"
                 },
                 {
                   "word": "a",
@@ -10025,7 +10025,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Non",
@@ -10037,13 +10037,13 @@ export const normaAct1: Act = {
                   "word": "dirlo",
                   "lemma": "dirlo",
                   "pos": "verb",
-                  "meaning": "dirlo"
+                  "meaning": "say it"
                 },
                 {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Non",
@@ -10055,7 +10055,7 @@ export const normaAct1: Act = {
                   "word": "dirlo",
                   "lemma": "dirlo",
                   "pos": "verb",
-                  "meaning": "dirlo"
+                  "meaning": "say it"
                 }
               ]
             }
@@ -10123,7 +10123,7 @@ export const normaAct1: Act = {
                   "word": "ascoltato",
                   "lemma": "ascoltare",
                   "pos": "verb",
-                  "meaning": "past participle of ascoltare"
+                  "meaning": "listened"
                 },
                 {
                   "word": "io",
@@ -10197,7 +10197,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Deh",
@@ -10209,7 +10209,7 @@ export const normaAct1: Act = {
                   "word": "cedi",
                   "lemma": "cedere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "give in"
                 },
                 {
                   "word": "deh",
@@ -10221,7 +10221,7 @@ export const normaAct1: Act = {
                   "word": "cedi",
                   "lemma": "cedere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "give in"
                 },
                 {
                   "word": "a",
@@ -10252,7 +10252,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Non",
@@ -10283,7 +10283,7 @@ export const normaAct1: Act = {
                   "word": "proteggi",
                   "lemma": "proteggere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "protect"
                 },
                 {
                   "word": "o",
@@ -10295,7 +10295,7 @@ export const normaAct1: Act = {
                   "word": "giusto",
                   "lemma": "giusto",
                   "pos": "verb",
-                  "meaning": "giusto"
+                  "meaning": "right"
                 },
                 {
                   "word": "ciel",
@@ -10322,7 +10322,7 @@ export const normaAct1: Act = {
                   "word": "Abbandonarmi",
                   "lemma": "abbandonarmi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive abbandonare with mi"
+                  "meaning": "Abandon me"
                 },
                 {
                   "word": "così",
@@ -10334,7 +10334,7 @@ export const normaAct1: Act = {
                   "word": "potresti",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "second-person singular conditional of potere"
+                  "meaning": "you could"
                 }
               ]
             },
@@ -10347,7 +10347,7 @@ export const normaAct1: Act = {
                   "word": "Abbandonarmi",
                   "lemma": "abbandonarmi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive abbandonare with mi"
+                  "meaning": "Abandon me"
                 },
                 {
                   "word": "così",
@@ -10477,13 +10477,13 @@ export const normaAct1: Act = {
                   "word": "Inebbriam",
                   "lemma": "Inebbriam",
                   "pos": "noun",
-                  "meaning": "Inebbriam"
+                  "meaning": "Inebriam"
                 },
                 {
                   "word": "nostr'alme",
                   "lemma": "nostr'alme",
                   "pos": "noun",
-                  "meaning": "nostr'alme"
+                  "meaning": "our souls"
                 },
                 {
                   "word": "a",
@@ -10538,7 +10538,7 @@ export const normaAct1: Act = {
                   "word": "invita",
                   "lemma": "invitare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "invite"
                 }
               ]
             },
@@ -10600,13 +10600,13 @@ export const normaAct1: Act = {
                   "word": "promette",
                   "lemma": "promettere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of promettere"
+                  "meaning": "promises"
                 },
                 {
                   "word": "eterno",
                   "lemma": "eterno",
                   "pos": "verb",
-                  "meaning": "eterno"
+                  "meaning": "eternal"
                 },
                 {
                   "word": "ben",
@@ -10625,7 +10625,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Dà",
@@ -10655,7 +10655,7 @@ export const normaAct1: Act = {
                   "word": "accenti",
                   "lemma": "accento",
                   "pos": "noun",
-                  "meaning": "plural of accento"
+                  "meaning": "accents"
                 }
               ]
             },
@@ -10686,7 +10686,7 @@ export const normaAct1: Act = {
                   "word": "stringi",
                   "lemma": "stringere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "tighten"
                 },
                 {
                   "word": "al",
@@ -10778,7 +10778,7 @@ export const normaAct1: Act = {
                   "word": "istesso",
                   "lemma": "istesso",
                   "pos": "particle",
-                  "meaning": "alternative form of stesso"
+                  "meaning": "same"
                 }
               ]
             },
@@ -10846,7 +10846,7 @@ export const normaAct1: Act = {
                   "word": "ara",
                   "lemma": "ara",
                   "pos": "noun",
-                  "meaning": "the base upon which objects were sacrificed to the gods by fire / pyre"
+                  "meaning": "the base upon which objects were sacrificed to the gods by fire"
                 },
                 {
                   "word": "il",
@@ -10858,7 +10858,7 @@ export const normaAct1: Act = {
                   "word": "veggo",
                   "lemma": "veggo",
                   "pos": "verb",
-                  "meaning": "veggo"
+                  "meaning": "I see"
                 },
                 {
                   "word": "impresso",
@@ -10883,7 +10883,7 @@ export const normaAct1: Act = {
                   "word": "trionfa",
                   "lemma": "trionfare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "triumphs"
                 },
                 {
                   "word": "del",
@@ -10938,7 +10938,7 @@ export const normaAct1: Act = {
                   "word": "ottien",
                   "lemma": "ottenere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of ottenere"
+                  "meaning": "get"
                 }
               ]
             },
@@ -10963,7 +10963,7 @@ export const normaAct1: Act = {
                   "word": "togli",
                   "lemma": "togliere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "remove"
                 },
                 {
                   "word": "al",
@@ -10981,7 +10981,7 @@ export const normaAct1: Act = {
                   "word": "incanto",
                   "lemma": "incanto",
                   "pos": "verb",
-                  "meaning": "incanto"
+                  "meaning": "enchantment"
                 }
               ]
             },
@@ -11018,7 +11018,7 @@ export const normaAct1: Act = {
                   "word": "almen",
                   "lemma": "almen",
                   "pos": "adverb",
-                  "meaning": "apocopic form of almeno"
+                  "meaning": "at least"
                 }
               ]
             }
@@ -11037,7 +11037,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Vieni",
@@ -11087,7 +11087,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Deh",
@@ -11142,7 +11142,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Mai",
@@ -11185,7 +11185,7 @@ export const normaAct1: Act = {
                   "word": "lasciarmi",
                   "lemma": "lasciarmi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive lasciare with mi"
+                  "meaning": "leave me"
                 }
               ]
             }
@@ -11204,7 +11204,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Per",
@@ -11259,7 +11259,7 @@ export const normaAct1: Act = {
                   "word": "scordarmi",
                   "lemma": "scordarmi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive scordare with mi"
+                  "meaning": "forget me"
                 }
               ]
             }
@@ -11278,7 +11278,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Per",
@@ -11340,7 +11340,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Mi",
@@ -11352,7 +11352,7 @@ export const normaAct1: Act = {
                   "word": "risparmi",
                   "lemma": "risparmio",
                   "pos": "noun",
-                  "meaning": "plural of risparmio"
+                  "meaning": "savings"
                 },
                 {
                   "word": "tua",
@@ -11377,7 +11377,7 @@ export const normaAct1: Act = {
                   "word": "Maggior",
                   "lemma": "maggior",
                   "pos": "noun",
-                  "meaning": "maggior"
+                  "meaning": "Major"
                 },
                 {
                   "word": "cordoglio",
@@ -11420,7 +11420,7 @@ export const normaAct1: Act = {
                   "word": "lasciarmi",
                   "lemma": "lasciarmi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive lasciare with mi"
+                  "meaning": "leave me"
                 }
               ]
             }
@@ -11445,7 +11445,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 }
               ]
             },
@@ -11458,7 +11458,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Non",
@@ -11476,7 +11476,7 @@ export const normaAct1: Act = {
                   "word": "Seguirti",
                   "lemma": "seguirti",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive seguire with ti"
+                  "meaning": "Follow you"
                 },
                 {
                   "word": "voglio",
@@ -11525,7 +11525,7 @@ export const normaAct1: Act = {
                   "word": "istessa",
                   "lemma": "istesso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of istesso"
+                  "meaning": "same"
                 }
               ]
             },
@@ -11663,7 +11663,7 @@ export const normaAct1: Act = {
                   "word": "rammenta",
                   "lemma": "rammentare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "remember"
                 }
               ]
             }
@@ -11682,7 +11682,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Mi",
@@ -11694,7 +11694,7 @@ export const normaAct1: Act = {
                   "word": "rammento",
                   "lemma": "rammento",
                   "pos": "verb",
-                  "meaning": "rammento"
+                  "meaning": "I remember"
                 }
               ]
             },
@@ -11731,7 +11731,7 @@ export const normaAct1: Act = {
                   "word": "spergiura",
                   "lemma": "spergiuro",
                   "pos": "adjective",
-                  "meaning": "feminine singular of spergiuro"
+                  "meaning": "perjures himself"
                 }
               ]
             },
@@ -11813,7 +11813,7 @@ export const normaAct1: Act = {
                   "word": "rassicura",
                   "lemma": "rassicurare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "reassures"
                 }
               ]
             },
@@ -11850,13 +11850,13 @@ export const normaAct1: Act = {
                   "word": "sfidar",
                   "lemma": "sfidar",
                   "pos": "verb",
-                  "meaning": "apocopic form of sfidare"
+                  "meaning": "challenge"
                 },
                 {
                   "word": "saprò",
                   "lemma": "sapere",
                   "pos": "verb",
-                  "meaning": "first-person singular future of sapere"
+                  "meaning": "I'll know"
                 }
               ]
             }
@@ -11884,7 +11884,7 @@ export const normaAct1: Act = {
                   "word": "Vanne",
                   "lemma": "vanne",
                   "pos": "verb",
-                  "meaning": "compound of va', the second-person singular imperative form of andare, with ne"
+                  "meaning": "Go"
                 },
                 {
                   "word": "e",
@@ -11908,7 +11908,7 @@ export const normaAct1: Act = {
                   "word": "entrambi",
                   "lemma": "entrambi",
                   "pos": "verb",
-                  "meaning": "entrambi"
+                  "meaning": "both"
                 }
               ]
             },
@@ -11933,7 +11933,7 @@ export const normaAct1: Act = {
                   "word": "usato",
                   "lemma": "usare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "used"
                 }
               ]
             },
@@ -11952,7 +11952,7 @@ export const normaAct1: Act = {
                   "word": "tremo",
                   "lemma": "tremare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of tremare"
+                  "meaning": "I tremble"
                 },
                 {
                   "word": "d",
@@ -11964,7 +11964,7 @@ export const normaAct1: Act = {
                   "word": "abbracciarli",
                   "lemma": "abbracciarli",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive abbracciare with li"
+                  "meaning": "hug them"
                 }
               ]
             }
@@ -12001,7 +12001,7 @@ export const normaAct1: Act = {
                   "word": "turba",
                   "lemma": "turba",
                   "pos": "verb",
-                  "meaning": "turba"
+                  "meaning": "trouble"
                 },
                 {
                   "word": "strano",
@@ -12038,7 +12038,7 @@ export const normaAct1: Act = {
                   "word": "figli",
                   "lemma": "figlio",
                   "pos": "noun",
-                  "meaning": "plural of figlio"
+                  "meaning": "children"
                 },
                 {
                   "word": "tuoi",
@@ -12050,7 +12050,7 @@ export const normaAct1: Act = {
                   "word": "rigetti",
                   "lemma": "rigettare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "rejections"
                 }
               ]
             }
@@ -12081,13 +12081,13 @@ export const normaAct1: Act = {
                   "word": "Diversi",
                   "lemma": "diverso",
                   "pos": "adjective",
-                  "meaning": "feminine plural of diverso"
+                  "meaning": "Different"
                 },
                 {
                   "word": "affetti",
                   "lemma": "affetto",
                   "pos": "adjective",
-                  "meaning": "masculine plural of affetto"
+                  "meaning": "affections"
                 }
               ]
             },
@@ -12100,7 +12100,7 @@ export const normaAct1: Act = {
                   "word": "Strazian",
                   "lemma": "straziare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of straziare"
+                  "meaning": "Strazian"
                 },
                 {
                   "word": "quest",
@@ -12155,7 +12155,7 @@ export const normaAct1: Act = {
                   "word": "odio",
                   "lemma": "odio",
                   "pos": "verb",
-                  "meaning": "odio"
+                  "meaning": "I hate"
                 },
                 {
                   "word": "i",
@@ -12167,7 +12167,7 @@ export const normaAct1: Act = {
                   "word": "figli",
                   "lemma": "figlio",
                   "pos": "noun",
-                  "meaning": "plural of figlio"
+                  "meaning": "children"
                 },
                 {
                   "word": "miei",
@@ -12186,7 +12186,7 @@ export const normaAct1: Act = {
                   "word": "Soffro",
                   "lemma": "soffrire",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of soffrire"
+                  "meaning": "I suffer"
                 },
                 {
                   "word": "in",
@@ -12198,7 +12198,7 @@ export const normaAct1: Act = {
                   "word": "vederli",
                   "lemma": "vederli",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive vedere with li"
+                  "meaning": "see them"
                 }
               ]
             },
@@ -12217,7 +12217,7 @@ export const normaAct1: Act = {
                   "word": "soffro",
                   "lemma": "soffrire",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of soffrire"
+                  "meaning": "I suffer"
                 },
                 {
                   "word": "s",
@@ -12247,7 +12247,7 @@ export const normaAct1: Act = {
                   "word": "veggo",
                   "lemma": "veggo",
                   "pos": "verb",
-                  "meaning": "veggo"
+                  "meaning": "I see"
                 }
               ]
             },
@@ -12266,7 +12266,7 @@ export const normaAct1: Act = {
                   "word": "provato",
                   "lemma": "provare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "tried"
                 },
                 {
                   "word": "mai",
@@ -12458,7 +12458,7 @@ export const normaAct1: Act = {
                   "word": "Immaginar",
                   "lemma": "immaginare",
                   "pos": "verb",
-                  "meaning": "to imagine, picture, fancy, conceive / to suppose, presume, guess, think"
+                  "meaning": "to imagine, picture, fancy, conceive"
                 },
                 {
                   "word": "non",
@@ -12470,7 +12470,7 @@ export const normaAct1: Act = {
                   "word": "puossi",
                   "lemma": "puossi",
                   "pos": "noun",
-                  "meaning": "puossi"
+                  "meaning": "you can"
                 },
                 {
                   "word": "o",
@@ -12501,7 +12501,7 @@ export const normaAct1: Act = {
                   "word": "Richiamato",
                   "lemma": "richiamare",
                   "pos": "verb",
-                  "meaning": "past participle of richiamare"
+                  "meaning": "Called back"
                 },
                 {
                   "word": "al",
@@ -12587,7 +12587,7 @@ export const normaAct1: Act = {
                   "word": "tace",
                   "lemma": "tacere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of tacere"
+                  "meaning": "is silent"
                 },
                 {
                   "word": "il",
@@ -12643,7 +12643,7 @@ export const normaAct1: Act = {
                   "word": "tentasse",
                   "lemma": "tentare",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect subjunctive of tentare"
+                  "meaning": "would try"
                 }
               ]
             },
@@ -12668,7 +12668,7 @@ export const normaAct1: Act = {
                   "word": "lasciarmi",
                   "lemma": "lasciarmi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive lasciare with mi"
+                  "meaning": "leave me"
                 }
               ]
             },
@@ -12687,13 +12687,13 @@ export const normaAct1: Act = {
                   "word": "obbliar",
                   "lemma": "obbliare",
                   "pos": "verb",
-                  "meaning": "alternative form of obliare"
+                  "meaning": "obliar"
                 },
                 {
                   "word": "potesse",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect subjunctive of potere"
+                  "meaning": "could"
                 }
               ]
             },
@@ -12718,7 +12718,7 @@ export const normaAct1: Act = {
                   "word": "figli",
                   "lemma": "figlio",
                   "pos": "noun",
-                  "meaning": "plural of figlio"
+                  "meaning": "children"
                 }
               ]
             }
@@ -12788,7 +12788,7 @@ export const normaAct1: Act = {
                   "word": "oso",
                   "lemma": "oso",
                   "pos": "verb",
-                  "meaning": "oso"
+                  "meaning": "I dare"
                 }
               ]
             },
@@ -12881,7 +12881,7 @@ export const normaAct1: Act = {
                   "word": "avanza",
                   "lemma": "avanzare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "advance"
                 },
                 {
                   "word": "Va",
@@ -12979,7 +12979,7 @@ export const normaAct1: Act = {
                   "word": "inoltra",
                   "lemma": "inoltrare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "forward"
                 },
                 {
                   "word": "o",
@@ -13003,7 +13003,7 @@ export const normaAct1: Act = {
                   "word": "inoltra",
                   "lemma": "inoltrare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "forward"
                 }
               ]
             },
@@ -13028,7 +13028,7 @@ export const normaAct1: Act = {
                   "word": "tremi",
                   "lemma": "tremare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "you tremble"
                 }
               ]
             },
@@ -13041,7 +13041,7 @@ export const normaAct1: Act = {
                   "word": "Udii",
                   "lemma": "udire",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of udire"
+                  "meaning": "I heard"
                 },
                 {
                   "word": "che",
@@ -13084,7 +13084,7 @@ export const normaAct1: Act = {
                   "word": "Palesar",
                   "lemma": "palesare",
                   "pos": "verb",
-                  "meaning": "to manifest, to express, tò make something public / to reveal, to disclose"
+                  "meaning": "to manifest, to express, tò make something public"
                 },
                 {
                   "word": "tu",
@@ -13096,7 +13096,7 @@ export const normaAct1: Act = {
                   "word": "voglia",
                   "lemma": "voglia",
                   "pos": "verb",
-                  "meaning": "voglia"
+                  "meaning": "desire"
                 }
               ]
             }
@@ -13198,7 +13198,7 @@ export const normaAct1: Act = {
                   "word": "splende",
                   "lemma": "splendere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of splendere"
+                  "meaning": "shines"
                 },
                 {
                   "word": "negli",
@@ -13229,7 +13229,7 @@ export const normaAct1: Act = {
                   "word": "Dammi",
                   "lemma": "dammi",
                   "pos": "verb",
-                  "meaning": "dammi"
+                  "meaning": "Give me"
                 },
                 {
                   "word": "coraggio",
@@ -13248,7 +13248,7 @@ export const normaAct1: Act = {
                   "word": "Ond'io",
                   "lemma": "Ond'io",
                   "pos": "noun",
-                  "meaning": "Ond'io"
+                  "meaning": "So I"
                 },
                 {
                   "word": "senza",
@@ -13285,7 +13285,7 @@ export const normaAct1: Act = {
                   "word": "palesi",
                   "lemma": "palesi",
                   "pos": "verb",
-                  "meaning": "palesi"
+                  "meaning": "obvious"
                 },
                 {
                   "word": "il",
@@ -13324,7 +13324,7 @@ export const normaAct1: Act = {
                   "word": "abbraccia",
                   "lemma": "abbracciare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "hug"
                 },
                 {
                   "word": "e",
@@ -13361,7 +13361,7 @@ export const normaAct1: Act = {
                   "word": "afflige",
                   "lemma": "afflige",
                   "pos": "noun",
-                  "meaning": "afflige"
+                  "meaning": "afflicts"
                 }
               ]
             }
@@ -13413,19 +13413,19 @@ export const normaAct1: Act = {
                   "word": "Lunga",
                   "lemma": "lungo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of lungo"
+                  "meaning": "Long"
                 },
                 {
                   "word": "stagion",
                   "lemma": "stagion",
                   "pos": "noun",
-                  "meaning": "stagion"
+                  "meaning": "season"
                 },
                 {
                   "word": "pugnai",
                   "lemma": "pugnare",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of pugnare"
+                  "meaning": "I fought"
                 },
                 {
                   "word": "per",
@@ -13437,7 +13437,7 @@ export const normaAct1: Act = {
                   "word": "soffocarlo",
                   "lemma": "soffocarlo",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive soffocare with lo"
+                  "meaning": "suffocate him"
                 }
               ]
             },
@@ -13474,7 +13474,7 @@ export const normaAct1: Act = {
                   "word": "vinse",
                   "lemma": "vincere",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of vincere"
+                  "meaning": "won"
                 }
               ]
             },
@@ -13493,7 +13493,7 @@ export const normaAct1: Act = {
                   "word": "rimorso",
                   "lemma": "rimorso",
                   "pos": "verb",
-                  "meaning": "rimorso"
+                  "meaning": "remorse"
                 }
               ]
             },
@@ -13506,7 +13506,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Tu",
@@ -13648,7 +13648,7 @@ export const normaAct1: Act = {
                   "word": "legata",
                   "lemma": "legato",
                   "pos": "adjective",
-                  "meaning": "feminine singular of legato"
+                  "meaning": "tied"
                 }
               ]
             },
@@ -13661,7 +13661,7 @@ export const normaAct1: Act = {
                   "word": "Abbandonar",
                   "lemma": "abbandonar",
                   "pos": "verb",
-                  "meaning": "apocopic form of abbandonare"
+                  "meaning": "Give up"
                 },
                 {
                   "word": "la",
@@ -13673,7 +13673,7 @@ export const normaAct1: Act = {
                   "word": "patria",
                   "lemma": "patria",
                   "pos": "verb",
-                  "meaning": "patria"
+                  "meaning": "homeland"
                 }
               ]
             }
@@ -13698,7 +13698,7 @@ export const normaAct1: Act = {
                   "word": "Sventurata",
                   "lemma": "sventurato",
                   "pos": "adjective",
-                  "meaning": "feminine singular of sventurato"
+                  "meaning": "Unlucky"
                 }
               ]
             },
@@ -13723,7 +13723,7 @@ export const normaAct1: Act = {
                   "word": "primier",
                   "lemma": "primiero",
                   "pos": "adjective",
-                  "meaning": "feminine plural of primiero"
+                  "meaning": "primer"
                 },
                 {
                   "word": "mattino",
@@ -13748,7 +13748,7 @@ export const normaAct1: Act = {
                   "word": "turbato",
                   "lemma": "turbare",
                   "pos": "verb",
-                  "meaning": "past participle of turbare"
+                  "meaning": "troubled"
                 },
                 {
                   "word": "è",
@@ -13810,7 +13810,7 @@ export const normaAct1: Act = {
                   "word": "Nacque",
                   "lemma": "nascere",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of nascere"
+                  "meaning": "He was born"
                 },
                 {
                   "word": "tal",
@@ -13914,7 +13914,7 @@ export const normaAct1: Act = {
                   "word": "sacra",
                   "lemma": "sacro",
                   "pos": "adjective",
-                  "meaning": "feminine singular of sacro"
+                  "meaning": "sacred"
                 },
                 {
                   "word": "selva",
@@ -13951,19 +13951,19 @@ export const normaAct1: Act = {
                   "word": "ara",
                   "lemma": "ara",
                   "pos": "noun",
-                  "meaning": "the base upon which objects were sacrificed to the gods by fire / pyre"
+                  "meaning": "the base upon which objects were sacrificed to the gods by fire"
                 },
                 {
                   "word": "ov'io",
                   "lemma": "ov'io",
                   "pos": "noun",
-                  "meaning": "ov'io"
+                  "meaning": "where I"
                 },
                 {
                   "word": "pregava",
                   "lemma": "pregare",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect indicative of pregare"
+                  "meaning": "he prayed"
                 },
                 {
                   "word": "il",
@@ -13988,7 +13988,7 @@ export const normaAct1: Act = {
                   "word": "Tremai",
                   "lemma": "tremare",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of tremare"
+                  "meaning": "I trembled"
                 },
                 {
                   "word": "Sul",
@@ -14025,7 +14025,7 @@ export const normaAct1: Act = {
                   "word": "arrestò",
                   "lemma": "arrestare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of arrestare"
+                  "meaning": "arrested"
                 },
                 {
                   "word": "la",
@@ -14062,7 +14062,7 @@ export const normaAct1: Act = {
                   "word": "assorta",
                   "lemma": "assorto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of assorto"
+                  "meaning": "absorbed"
                 }
               ]
             },
@@ -14124,13 +14124,13 @@ export const normaAct1: Act = {
                   "word": "mirar",
                   "lemma": "mirar",
                   "pos": "verb",
-                  "meaning": "apocopic form of mirare"
+                  "meaning": "look"
                 },
                 {
                   "word": "credetti",
                   "lemma": "credetti",
                   "pos": "verb",
-                  "meaning": "credetti"
+                  "meaning": "I believed"
                 }
               ]
             },
@@ -14223,7 +14223,7 @@ export const normaAct1: Act = {
                   "word": "rapita",
                   "lemma": "rapito",
                   "pos": "adjective",
-                  "meaning": "feminine singular of rapito"
+                  "meaning": "kidnapped"
                 }
               ]
             },
@@ -14248,7 +14248,7 @@ export const normaAct1: Act = {
                   "word": "mirarlo",
                   "lemma": "mirar",
                   "pos": "verb",
-                  "meaning": "apocopic form of mirare (lo: him / it)"
+                  "meaning": "look at it"
                 },
                 {
                   "word": "in",
@@ -14353,13 +14353,13 @@ export const normaAct1: Act = {
                   "word": "Sola",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone (feminine)"
+                  "meaning": "Alone"
                 },
                 {
                   "word": "furtiva",
                   "lemma": "furtivo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of furtivo"
+                  "meaning": "furtive"
                 },
                 {
                   "word": "al",
@@ -14397,7 +14397,7 @@ export const normaAct1: Act = {
                   "word": "aspettai",
                   "lemma": "aspettare",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of aspettare"
+                  "meaning": "I waited"
                 },
                 {
                   "word": "sovente",
@@ -14440,7 +14440,7 @@ export const normaAct1: Act = {
                   "word": "fervida",
                   "lemma": "fervido",
                   "pos": "adjective",
-                  "meaning": "feminine singular of fervido"
+                  "meaning": "fervent"
                 }
               ]
             },
@@ -14453,7 +14453,7 @@ export const normaAct1: Act = {
                   "word": "Crebbe",
                   "lemma": "crescere",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of crescere"
+                  "meaning": "He grew up"
                 },
                 {
                   "word": "la",
@@ -14502,7 +14502,7 @@ export const normaAct1: Act = {
                   "word": "arsì",
                   "lemma": "arsì",
                   "pos": "noun",
-                  "meaning": "arsì"
+                  "meaning": "arsi"
                 },
                 {
                   "word": "così",
@@ -14545,7 +14545,7 @@ export const normaAct1: Act = {
                   "word": "concedi",
                   "lemma": "concedere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "grant"
                 }
               ]
             },
@@ -14582,7 +14582,7 @@ export const normaAct1: Act = {
                   "word": "prostri",
                   "lemma": "prostrare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "prostrate"
                 },
                 {
                   "word": "ai",
@@ -14668,7 +14668,7 @@ export const normaAct1: Act = {
                   "word": "spiri",
                   "lemma": "spirare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "spiri"
                 }
               ]
             }
@@ -14705,7 +14705,7 @@ export const normaAct1: Act = {
                   "word": "sedotta",
                   "lemma": "sedotto",
                   "pos": "verb",
-                  "meaning": "feminine singular of sedotto"
+                  "meaning": "seduced"
                 }
               ]
             }
@@ -14785,7 +14785,7 @@ export const normaAct1: Act = {
                   "word": "anella",
                   "lemma": "anellare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "ring"
                 }
               ]
             },
@@ -14798,13 +14798,13 @@ export const normaAct1: Act = {
                   "word": "Dammi",
                   "lemma": "dammi",
                   "pos": "verb",
-                  "meaning": "dammi"
+                  "meaning": "Give me"
                 },
                 {
                   "word": "dammi",
                   "lemma": "dammi",
                   "pos": "verb",
-                  "meaning": "dammi"
+                  "meaning": "give me"
                 },
                 {
                   "word": "poter",
@@ -14847,7 +14847,7 @@ export const normaAct1: Act = {
                   "word": "accenti",
                   "lemma": "accento",
                   "pos": "noun",
-                  "meaning": "plural of accento"
+                  "meaning": "accents"
                 }
               ]
             },
@@ -14891,7 +14891,7 @@ export const normaAct1: Act = {
                   "word": "trovava",
                   "lemma": "trovare",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect indicative of trovare"
+                  "meaning": "found"
                 },
                 {
                   "word": "del",
@@ -15039,7 +15039,7 @@ export const normaAct1: Act = {
                   "word": "Vedea",
                   "lemma": "vedea",
                   "pos": "verb",
-                  "meaning": "Contraction of vedeva"
+                  "meaning": "See"
                 },
                 {
                   "word": "più",
@@ -15088,7 +15088,7 @@ export const normaAct1: Act = {
                   "word": "incanto",
                   "lemma": "incanto",
                   "pos": "verb",
-                  "meaning": "incanto"
+                  "meaning": "enchantment"
                 },
                 {
                   "word": "suo",
@@ -15143,7 +15143,7 @@ export const normaAct1: Act = {
                   "word": "perduta",
                   "lemma": "perduto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of perduto"
+                  "meaning": "lost"
                 },
                 {
                   "word": "e",
@@ -15180,13 +15180,13 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Tergi",
                   "lemma": "tergere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "Wipe"
                 },
                 {
                   "word": "il",
@@ -15309,7 +15309,7 @@ export const normaAct1: Act = {
                   "word": "reggi",
                   "lemma": "reggere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "hold up"
                 },
                 {
                   "word": "e",
@@ -15340,13 +15340,13 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Tergi",
                   "lemma": "tergere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "Wipe"
                 },
                 {
                   "word": "il",
@@ -15383,7 +15383,7 @@ export const normaAct1: Act = {
                   "word": "rassicura",
                   "lemma": "rassicurare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "reassures"
                 },
                 {
                   "word": "o",
@@ -15395,7 +15395,7 @@ export const normaAct1: Act = {
                   "word": "sgrida",
                   "lemma": "sgridare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "he scolds"
                 }
               ]
             },
@@ -15482,13 +15482,13 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Tergi",
                   "lemma": "tergere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "Wipe"
                 },
                 {
                   "word": "il",
@@ -15531,7 +15531,7 @@ export const normaAct1: Act = {
                   "word": "eterno",
                   "lemma": "eterno",
                   "pos": "verb",
-                  "meaning": "eterno"
+                  "meaning": "eternal"
                 },
                 {
                   "word": "nodo",
@@ -15550,7 +15550,7 @@ export const normaAct1: Act = {
                   "word": "Eterno",
                   "lemma": "eterno",
                   "pos": "verb",
-                  "meaning": "eterno"
+                  "meaning": "Eternal"
                 },
                 {
                   "word": "nodo",
@@ -15568,7 +15568,7 @@ export const normaAct1: Act = {
                   "word": "ara",
                   "lemma": "ara",
                   "pos": "noun",
-                  "meaning": "the base upon which objects were sacrificed to the gods by fire / pyre"
+                  "meaning": "the base upon which objects were sacrificed to the gods by fire"
                 }
               ]
             }
@@ -15587,7 +15587,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Ripeti",
@@ -15630,13 +15630,13 @@ export const normaAct1: Act = {
                   "word": "lusinghieri",
                   "lemma": "lusinghiero",
                   "pos": "adjective",
-                  "meaning": "masculine plural of lusinghiero"
+                  "meaning": "flattering"
                 },
                 {
                   "word": "accenti",
                   "lemma": "accento",
                   "pos": "noun",
-                  "meaning": "plural of accento"
+                  "meaning": "accents"
                 }
               ]
             }
@@ -15655,7 +15655,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Sì",
@@ -15685,7 +15685,7 @@ export const normaAct1: Act = {
                   "word": "abbracciami",
                   "lemma": "abbracciami",
                   "pos": "verb",
-                  "meaning": "compound of abbraccia, the second-person singular imperative form of abbracciare, with mi"
+                  "meaning": "hug me"
                 }
               ]
             },
@@ -15716,7 +15716,7 @@ export const normaAct1: Act = {
                   "word": "compiango",
                   "lemma": "compiangere",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of compiangere"
+                  "meaning": "I mourn"
                 }
               ]
             },
@@ -15735,7 +15735,7 @@ export const normaAct1: Act = {
                   "word": "voti",
                   "lemma": "votare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "votes"
                 },
                 {
                   "word": "tuoi",
@@ -15778,7 +15778,7 @@ export const normaAct1: Act = {
                   "word": "legami",
                   "lemma": "legame",
                   "pos": "noun",
-                  "meaning": "plural of legame"
+                  "meaning": "ties"
                 },
                 {
                   "word": "io",
@@ -15790,7 +15790,7 @@ export const normaAct1: Act = {
                   "word": "frango",
                   "lemma": "fràngere",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of fràngere"
+                  "meaning": "frango"
                 }
               ]
             },
@@ -15821,7 +15821,7 @@ export const normaAct1: Act = {
                   "word": "unita",
                   "lemma": "unito",
                   "pos": "verb",
-                  "meaning": "feminine singular of unito"
+                  "meaning": "united"
                 }
               ]
             },
@@ -15834,7 +15834,7 @@ export const normaAct1: Act = {
                   "word": "Vivrai",
                   "lemma": "vivere",
                   "pos": "verb",
-                  "meaning": "second-person singular future of vivere"
+                  "meaning": "You will live"
                 },
                 {
                   "word": "felice",
@@ -15890,7 +15890,7 @@ export const normaAct1: Act = {
                   "word": "Ripetimi",
                   "lemma": "ripetere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative (mi: me)"
+                  "meaning": "Tell me again"
                 },
                 {
                   "word": "si",
@@ -15902,13 +15902,13 @@ export const normaAct1: Act = {
                   "word": "lusinghieri",
                   "lemma": "lusinghiero",
                   "pos": "adjective",
-                  "meaning": "masculine plural of lusinghiero"
+                  "meaning": "flattering"
                 },
                 {
                   "word": "accenti",
                   "lemma": "accento",
                   "pos": "noun",
-                  "meaning": "plural of accento"
+                  "meaning": "accents"
                 }
               ]
             },
@@ -15951,7 +15951,7 @@ export const normaAct1: Act = {
                   "word": "acquetano",
                   "lemma": "acquetare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of acquetare"
+                  "meaning": "aquatane"
                 }
               ]
             },
@@ -15982,7 +15982,7 @@ export const normaAct1: Act = {
                   "word": "tormenti",
                   "lemma": "tormentare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "torments"
                 }
               ]
             },
@@ -16001,7 +16001,7 @@ export const normaAct1: Act = {
                   "word": "rendi",
                   "lemma": "rendere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "make"
                 },
                 {
                   "word": "a",
@@ -16142,7 +16142,7 @@ export const normaAct1: Act = {
                   "word": "noma",
                   "lemma": "nomare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "name"
                 }
               ]
             }
@@ -16216,7 +16216,7 @@ export const normaAct1: Act = {
                   "word": "patria",
                   "lemma": "patria",
                   "pos": "verb",
-                  "meaning": "patria"
+                  "meaning": "homeland"
                 }
               ]
             }
@@ -16253,7 +16253,7 @@ export const normaAct1: Act = {
                   "word": "Prosegui",
                   "lemma": "proseguire",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "Continue"
                 }
               ]
             }
@@ -16337,7 +16337,7 @@ export const normaAct1: Act = {
                   "word": "ira",
                   "lemma": "ira",
                   "pos": "verb",
-                  "meaning": "ira"
+                  "meaning": "anger"
                 }
               ]
             }
@@ -16368,7 +16368,7 @@ export const normaAct1: Act = {
                   "word": "dicesti",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "second-person singular past historic of dire"
+                  "meaning": "you said"
                 }
               ]
             },
@@ -16393,7 +16393,7 @@ export const normaAct1: Act = {
                   "word": "compresi",
                   "lemma": "compreso",
                   "pos": "verb",
-                  "meaning": "masculine plural of compreso"
+                  "meaning": "included"
                 }
               ]
             }
@@ -16412,7 +16412,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Sì",
@@ -16439,7 +16439,7 @@ export const normaAct1: Act = {
                   "word": "Misera",
                   "lemma": "misero",
                   "pos": "adjective",
-                  "meaning": "feminine singular of misero"
+                  "meaning": "Miserable"
                 },
                 {
                   "word": "te",
@@ -16457,7 +16457,7 @@ export const normaAct1: Act = {
                   "word": "festi",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "second-person singular past historic of fare"
+                  "meaning": "celebrate"
                 }
               ]
             }
@@ -16499,7 +16499,7 @@ export const normaAct1: Act = {
                   "word": "Tremi",
                   "lemma": "tremare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "Tremble"
                 },
                 {
                   "word": "tu",
@@ -16560,7 +16560,7 @@ export const normaAct1: Act = {
                   "word": "tremi",
                   "lemma": "tremare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "you tremble"
                 }
               ]
             },
@@ -16610,7 +16610,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "non",
@@ -16622,7 +16622,7 @@ export const normaAct1: Act = {
                   "word": "tremar",
                   "lemma": "tremar",
                   "pos": "verb",
-                  "meaning": "apocopic form of tremare"
+                  "meaning": "tremble"
                 },
                 {
                   "word": "per",
@@ -16709,7 +16709,7 @@ export const normaAct1: Act = {
                   "word": "Trema",
                   "lemma": "tremare",
                   "pos": "verb",
-                  "meaning": "third-person singular present / second-person singular imperative"
+                  "meaning": "Tremble"
                 },
                 {
                   "word": "per",
@@ -16746,7 +16746,7 @@ export const normaAct1: Act = {
                   "word": "figli",
                   "lemma": "figlio",
                   "pos": "noun",
-                  "meaning": "plural of figlio"
+                  "meaning": "children"
                 },
                 {
                   "word": "tuoi",
@@ -16765,7 +16765,7 @@ export const normaAct1: Act = {
                   "word": "Trema",
                   "lemma": "tremare",
                   "pos": "verb",
-                  "meaning": "third-person singular present / second-person singular imperative"
+                  "meaning": "Tremble"
                 },
                 {
                   "word": "per",
@@ -16816,7 +16816,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Deh",
@@ -16853,7 +16853,7 @@ export const normaAct1: Act = {
                   "word": "arrestri",
                   "lemma": "arrestri",
                   "pos": "noun",
-                  "meaning": "arrestri"
+                  "meaning": "arrest you"
                 },
                 {
                   "word": "Ohimè",
@@ -17013,7 +17013,7 @@ export const normaAct1: Act = {
                   "word": "danno",
                   "lemma": "danno",
                   "pos": "verb",
-                  "meaning": "danno"
+                  "meaning": "damage"
                 }
               ]
             },
@@ -17038,13 +17038,13 @@ export const normaAct1: Act = {
                   "word": "eterne",
                   "lemma": "eterno",
                   "pos": "adjective",
-                  "meaning": "feminine plural of eterno"
+                  "meaning": "eternal"
                 },
                 {
                   "word": "lagrime",
                   "lemma": "lagrima",
                   "pos": "noun",
-                  "meaning": "plural of lagrima"
+                  "meaning": "tears"
                 }
               ]
             },
@@ -17081,7 +17081,7 @@ export const normaAct1: Act = {
                   "word": "dischiuse",
                   "lemma": "dischiuso",
                   "pos": "verb",
-                  "meaning": "feminine plural of dischiuso"
+                  "meaning": "disclosed"
                 }
               ]
             },
@@ -17118,7 +17118,7 @@ export const normaAct1: Act = {
                   "word": "deluse",
                   "lemma": "deluso",
                   "pos": "adjective",
-                  "meaning": "feminine plural of deluso"
+                  "meaning": "disappointed"
                 }
               ]
             },
@@ -17161,7 +17161,7 @@ export const normaAct1: Act = {
                   "word": "tradì",
                   "lemma": "tradire",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of tradire"
+                  "meaning": "betrayed"
                 }
               ]
             }
@@ -17186,7 +17186,7 @@ export const normaAct1: Act = {
                   "word": "De",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "alternative form of di"
+                  "meaning": "De"
                 },
                 {
                   "word": "tuoi",
@@ -17198,7 +17198,7 @@ export const normaAct1: Act = {
                   "word": "rimproveri",
                   "lemma": "rimprovero",
                   "pos": "noun",
-                  "meaning": "plural of rimprovero"
+                  "meaning": "reproaches"
                 }
               ]
             },
@@ -17260,13 +17260,13 @@ export const normaAct1: Act = {
                   "word": "afflitta",
                   "lemma": "afflitto",
                   "pos": "verb",
-                  "meaning": "feminine singular of afflitto"
+                  "meaning": "afflicted"
                 },
                 {
                   "word": "vergine",
                   "lemma": "vergine",
                   "pos": "verb",
-                  "meaning": "vergine"
+                  "meaning": "virgin"
                 }
               ]
             },
@@ -17285,13 +17285,13 @@ export const normaAct1: Act = {
                   "word": "respirar",
                   "lemma": "respirar",
                   "pos": "verb",
-                  "meaning": "apocopic form of respirare"
+                  "meaning": "breathe"
                 },
                 {
                   "word": "concesso",
                   "lemma": "concedere",
                   "pos": "verb",
-                  "meaning": "past participle of concedere"
+                  "meaning": "granted"
                 }
               ]
             }
@@ -17328,7 +17328,7 @@ export const normaAct1: Act = {
                   "word": "orrible",
                   "lemma": "orrible",
                   "pos": "noun",
-                  "meaning": "orrible"
+                  "meaning": "horrible"
                 }
               ]
             },
@@ -17341,7 +17341,7 @@ export const normaAct1: Act = {
                   "word": "Trema",
                   "lemma": "tremare",
                   "pos": "verb",
-                  "meaning": "third-person singular present / second-person singular imperative"
+                  "meaning": "Tremble"
                 },
                 {
                   "word": "il",
@@ -17384,7 +17384,7 @@ export const normaAct1: Act = {
                   "word": "Trema",
                   "lemma": "tremare",
                   "pos": "verb",
-                  "meaning": "third-person singular present / second-person singular imperative"
+                  "meaning": "Tremble"
                 },
                 {
                   "word": "d",
@@ -17408,7 +17408,7 @@ export const normaAct1: Act = {
                   "word": "vero",
                   "lemma": "vero",
                   "pos": "verb",
-                  "meaning": "vero"
+                  "meaning": "true"
                 }
               ]
             },
@@ -17427,7 +17427,7 @@ export const normaAct1: Act = {
                   "word": "comprendo",
                   "lemma": "comprendere",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of comprendere"
+                  "meaning": "I understand"
                 },
                 {
                   "word": "o",
@@ -17439,7 +17439,7 @@ export const normaAct1: Act = {
                   "word": "misera",
                   "lemma": "misero",
                   "pos": "adjective",
-                  "meaning": "feminine singular of misero"
+                  "meaning": "miserable"
                 }
               ]
             },
@@ -17532,7 +17532,7 @@ export const normaAct1: Act = {
                   "word": "ingannò",
                   "lemma": "ingannare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of ingannare"
+                  "meaning": "he deceived"
                 },
                 {
                   "word": "così",
@@ -17557,7 +17557,7 @@ export const normaAct1: Act = {
                   "word": "Copra",
                   "lemma": "coprire",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "Cover"
                 },
                 {
                   "word": "a",
@@ -17594,13 +17594,13 @@ export const normaAct1: Act = {
                   "word": "Copra",
                   "lemma": "coprire",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "Cover"
                 },
                 {
                   "word": "nostr'onte",
                   "lemma": "nostr'onte",
                   "pos": "noun",
-                  "meaning": "nostr'onte"
+                  "meaning": "our honor"
                 },
                 {
                   "word": "un",
@@ -17643,7 +17643,7 @@ export const normaAct1: Act = {
                   "word": "tant'osi",
                   "lemma": "tant'osi",
                   "pos": "noun",
-                  "meaning": "tant'osi"
+                  "meaning": "so dare you"
                 }
               ]
             }
@@ -17662,7 +17662,7 @@ export const normaAct1: Act = {
                   "word": "Giudichi",
                   "lemma": "giudicare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "Judge"
                 },
                 {
                   "word": "solo",
@@ -17717,7 +17717,7 @@ export const normaAct1: Act = {
                   "word": "fallì",
                   "lemma": "fallire",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of fallire"
+                  "meaning": "failed"
                 }
               ]
             }
@@ -17763,7 +17763,7 @@ export const normaAct1: Act = {
                   "word": "basti",
                   "lemma": "bastare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "enough"
                 }
               ]
             }
@@ -17782,7 +17782,7 @@ export const normaAct1: Act = {
                   "word": "Fermati",
                   "lemma": "fermarsi",
                   "pos": "verb",
-                  "meaning": "second-person singular imperative of fermarsi"
+                  "meaning": "Stop"
                 }
               ]
             }
@@ -17836,7 +17836,7 @@ export const normaAct1: Act = {
                   "word": "scostati",
                   "lemma": "scostato",
                   "pos": "verb",
-                  "meaning": "masculine plural of scostato"
+                  "meaning": "move away"
                 }
               ]
             },
@@ -17910,7 +17910,7 @@ export const normaAct1: Act = {
                   "word": "obblio",
                   "lemma": "obblio",
                   "pos": "noun",
-                  "meaning": "alternative form of oblio"
+                  "meaning": "oblivion"
                 }
               ]
             }
@@ -17941,7 +17941,7 @@ export const normaAct1: Act = {
                   "word": "scostati",
                   "lemma": "scostato",
                   "pos": "verb",
-                  "meaning": "masculine plural of scostato"
+                  "meaning": "move away"
                 }
               ]
             }
@@ -18012,7 +18012,7 @@ export const normaAct1: Act = {
                   "word": "traditor",
                   "lemma": "traditor",
                   "pos": "noun",
-                  "meaning": "apocopic form of traditore"
+                  "meaning": "traitor"
                 }
               ]
             }
@@ -18043,13 +18043,13 @@ export const normaAct1: Act = {
                   "word": "destino",
                   "lemma": "destino",
                   "pos": "verb",
-                  "meaning": "destino"
+                  "meaning": "destiny"
                 },
                 {
                   "word": "amarti",
                   "lemma": "amarti",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive amare with ti"
+                  "meaning": "love you"
                 }
               ]
             },
@@ -18062,7 +18062,7 @@ export const normaAct1: Act = {
                   "word": "Destino",
                   "lemma": "destino",
                   "pos": "verb",
-                  "meaning": "destino"
+                  "meaning": "Destiny"
                 },
                 {
                   "word": "costei",
@@ -18107,7 +18107,7 @@ export const normaAct1: Act = {
                   "word": "compi",
                   "lemma": "compiere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "complete"
                 }
               ]
             },
@@ -18126,7 +18126,7 @@ export const normaAct1: Act = {
                   "word": "compi",
                   "lemma": "compiere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "complete"
                 },
                 {
                   "word": "e",
@@ -18138,7 +18138,7 @@ export const normaAct1: Act = {
                   "word": "parti",
                   "lemma": "parte",
                   "pos": "noun",
-                  "meaning": "plural of parte"
+                  "meaning": "parts"
                 }
               ]
             },
@@ -18151,7 +18151,7 @@ export const normaAct1: Act = {
                   "word": "Seguilo",
                   "lemma": "seguilo",
                   "pos": "verb",
-                  "meaning": "compound of segui, the second-person singular imperative form of seguire, with lo"
+                  "meaning": "Follow him"
                 }
               ]
             }
@@ -18172,7 +18172,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "No",
@@ -18209,7 +18209,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "pria",
@@ -18242,7 +18242,7 @@ export const normaAct1: Act = {
                   "word": "Vanne",
                   "lemma": "vanne",
                   "pos": "verb",
-                  "meaning": "compound of va', the second-person singular imperative form of andare, with ne"
+                  "meaning": "Go"
                 },
                 {
                   "word": "sì",
@@ -18279,19 +18279,19 @@ export const normaAct1: Act = {
                   "word": "Figli",
                   "lemma": "figlio",
                   "pos": "noun",
-                  "meaning": "plural of figlio"
+                  "meaning": "Children"
                 },
                 {
                   "word": "obblia",
                   "lemma": "obbliare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "forget"
                 },
                 {
                   "word": "promesse",
                   "lemma": "promessa",
                   "pos": "noun",
-                  "meaning": "plural of promessa"
+                  "meaning": "promises"
                 },
                 {
                   "word": "onore",
@@ -18310,7 +18310,7 @@ export const normaAct1: Act = {
                   "word": "Maledetto",
                   "lemma": "maledetto",
                   "pos": "verb",
-                  "meaning": "maledetto"
+                  "meaning": "Cursed"
                 },
                 {
                   "word": "dal",
@@ -18347,7 +18347,7 @@ export const normaAct1: Act = {
                   "word": "godrai",
                   "lemma": "godere",
                   "pos": "verb",
-                  "meaning": "second-person singular future of godere"
+                  "meaning": "you will enjoy"
                 },
                 {
                   "word": "d",
@@ -18390,7 +18390,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 }
               ]
             }
@@ -18409,7 +18409,7 @@ export const normaAct1: Act = {
                   "word": "Fremi",
                   "lemma": "fremere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "Tremble"
                 },
                 {
                   "word": "pure",
@@ -18433,7 +18433,7 @@ export const normaAct1: Act = {
                   "word": "eterna",
                   "lemma": "eterno",
                   "pos": "adjective",
-                  "meaning": "feminine singular of eterno"
+                  "meaning": "eternal"
                 }
               ]
             },
@@ -18458,7 +18458,7 @@ export const normaAct1: Act = {
                   "word": "imprechi",
                   "lemma": "imprecare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "you curse"
                 },
                 {
                   "word": "il",
@@ -18544,7 +18544,7 @@ export const normaAct1: Act = {
                   "word": "Seguiranno",
                   "lemma": "seguire",
                   "pos": "verb",
-                  "meaning": "third-person plural future of seguire"
+                  "meaning": "They will follow"
                 },
                 {
                   "word": "mie",
@@ -18556,13 +18556,13 @@ export const normaAct1: Act = {
                   "word": "furie",
                   "lemma": "furia",
                   "pos": "noun",
-                  "meaning": "plural of furia"
+                  "meaning": "furies"
                 },
                 {
                   "word": "ardenti",
                   "lemma": "ardente",
                   "pos": "adjective",
-                  "meaning": "plural of ardente"
+                  "meaning": "burning"
                 }
               ]
             },
@@ -18618,7 +18618,7 @@ export const normaAct1: Act = {
                   "word": "Ruggirà",
                   "lemma": "ruggire",
                   "pos": "verb",
-                  "meaning": "third-person singular future of ruggire"
+                  "meaning": "He will roar"
                 },
                 {
                   "word": "intorno",
@@ -18657,7 +18657,7 @@ export const normaAct1: Act = {
                   "word": "Fremi",
                   "lemma": "fremere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "Tremble"
                 },
                 {
                   "word": "pure",
@@ -18681,7 +18681,7 @@ export const normaAct1: Act = {
                   "word": "eterna",
                   "lemma": "eterno",
                   "pos": "adjective",
-                  "meaning": "feminine singular of eterno"
+                  "meaning": "eternal"
                 }
               ]
             },
@@ -18706,7 +18706,7 @@ export const normaAct1: Act = {
                   "word": "imprechi",
                   "lemma": "imprecare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "you curse"
                 },
                 {
                   "word": "il",
@@ -18761,7 +18761,7 @@ export const normaAct1: Act = {
                   "word": "governa",
                   "lemma": "governare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "governs"
                 }
               ]
             },
@@ -18804,7 +18804,7 @@ export const normaAct1: Act = {
                   "word": "maggiore",
                   "lemma": "maggiore",
                   "pos": "verb",
-                  "meaning": "maggiore"
+                  "meaning": "major"
                 }
               ]
             }
@@ -18825,7 +18825,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Non",
@@ -18947,13 +18947,13 @@ export const normaAct1: Act = {
                   "word": "mali",
                   "lemma": "mali",
                   "pos": "noun",
-                  "meaning": "Mali"
+                  "meaning": "evils"
                 },
                 {
                   "word": "inventi",
                   "lemma": "inventare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "invent"
                 }
               ]
             },
@@ -18966,7 +18966,7 @@ export const normaAct1: Act = {
                   "word": "De",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "alternative form of di"
+                  "meaning": "De"
                 },
                 {
                   "word": "miei",
@@ -18978,7 +18978,7 @@ export const normaAct1: Act = {
                   "word": "mali",
                   "lemma": "mali",
                   "pos": "noun",
-                  "meaning": "Mali"
+                  "meaning": "evils"
                 },
                 {
                   "word": "ah",
@@ -18996,7 +18996,7 @@ export const normaAct1: Act = {
                   "word": "cocenti",
                   "lemma": "cocente",
                   "pos": "adjective",
-                  "meaning": "plural of cocente"
+                  "meaning": "scorching"
                 }
               ]
             },
@@ -19009,7 +19009,7 @@ export const normaAct1: Act = {
                   "word": "Maledetto",
                   "lemma": "maledetto",
                   "pos": "verb",
-                  "meaning": "maledetto"
+                  "meaning": "Cursed"
                 },
                 {
                   "word": "io",
@@ -19070,7 +19070,7 @@ export const normaAct1: Act = {
                   "word": "offerse",
                   "lemma": "offrire",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of offrire"
+                  "meaning": "offers"
                 },
                 {
                   "word": "a",
@@ -19095,7 +19095,7 @@ export const normaAct1: Act = {
                   "word": "Maledetto",
                   "lemma": "maledetto",
                   "pos": "verb",
-                  "meaning": "maledetto"
+                  "meaning": "Cursed"
                 },
                 {
                   "word": "io",
@@ -19138,7 +19138,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Non",
@@ -19230,7 +19230,7 @@ export const normaAct1: Act = {
                   "word": "Parti",
                   "lemma": "parte",
                   "pos": "noun",
-                  "meaning": "plural of parte"
+                  "meaning": "Leave"
                 }
               ]
             }
@@ -19249,7 +19249,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "sian",
@@ -19261,7 +19261,7 @@ export const normaAct1: Act = {
                   "word": "frapposti",
                   "lemma": "frapposto",
                   "pos": "verb",
-                  "meaning": "masculine plural of frapposto"
+                  "meaning": "interposed"
                 },
                 {
                   "word": "e",
@@ -19273,7 +19273,7 @@ export const normaAct1: Act = {
                   "word": "mari",
                   "lemma": "mare",
                   "pos": "noun",
-                  "meaning": "plural of mare / plural of maro"
+                  "meaning": "seas"
                 },
                 {
                   "word": "e",
@@ -19285,7 +19285,7 @@ export const normaAct1: Act = {
                   "word": "monti",
                   "lemma": "monte",
                   "pos": "noun",
-                  "meaning": "plural of monte"
+                  "meaning": "mountains"
                 }
               ]
             },
@@ -19366,7 +19366,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Non",
@@ -19458,7 +19458,7 @@ export const normaAct1: Act = {
                   "word": "Fremi",
                   "lemma": "fremere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "Tremble"
                 },
                 {
                   "word": "pure",
@@ -19532,7 +19532,7 @@ export const normaAct1: Act = {
                   "word": "Seguiranno",
                   "lemma": "seguire",
                   "pos": "verb",
-                  "meaning": "third-person plural future of seguire"
+                  "meaning": "They will follow"
                 },
                 {
                   "word": "mie",
@@ -19544,13 +19544,13 @@ export const normaAct1: Act = {
                   "word": "furie",
                   "lemma": "furia",
                   "pos": "noun",
-                  "meaning": "plural of furia"
+                  "meaning": "furies"
                 },
                 {
                   "word": "ardenti",
                   "lemma": "ardente",
                   "pos": "adjective",
-                  "meaning": "plural of ardente"
+                  "meaning": "burning"
                 }
               ]
             }
@@ -19599,13 +19599,13 @@ export const normaAct1: Act = {
                   "word": "mali",
                   "lemma": "mali",
                   "pos": "noun",
-                  "meaning": "Mali"
+                  "meaning": "evils"
                 },
                 {
                   "word": "inventi",
                   "lemma": "inventare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "invent"
                 }
               ]
             },
@@ -19618,7 +19618,7 @@ export const normaAct1: Act = {
                   "word": "De",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "alternative form of di"
+                  "meaning": "De"
                 },
                 {
                   "word": "miei",
@@ -19630,7 +19630,7 @@ export const normaAct1: Act = {
                   "word": "mali",
                   "lemma": "mali",
                   "pos": "noun",
-                  "meaning": "Mali"
+                  "meaning": "evils"
                 },
                 {
                   "word": "ah",
@@ -19648,7 +19648,7 @@ export const normaAct1: Act = {
                   "word": "cocenti",
                   "lemma": "cocente",
                   "pos": "adjective",
-                  "meaning": "plural of cocente"
+                  "meaning": "scorching"
                 }
               ]
             }
@@ -19667,13 +19667,13 @@ export const normaAct1: Act = {
                   "word": "Soffocar",
                   "lemma": "soffocare",
                   "pos": "verb",
-                  "meaning": "to suffocate, stifle, choke, smother / to choke back, choke down, suppress, silence, hush up, cover up, scotch"
+                  "meaning": "to suffocate, stifle, choke, smother"
                 },
                 {
                   "word": "saprò",
                   "lemma": "sapere",
                   "pos": "verb",
-                  "meaning": "first-person singular future of sapere"
+                  "meaning": "I'll know"
                 },
                 {
                   "word": "i",
@@ -19716,7 +19716,7 @@ export const normaAct1: Act = {
                   "word": "tormenti",
                   "lemma": "tormentare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "torments"
                 }
               ]
             },
@@ -19729,7 +19729,7 @@ export const normaAct1: Act = {
                   "word": "Morirò",
                   "lemma": "morire",
                   "pos": "verb",
-                  "meaning": "first-person singular future of morire"
+                  "meaning": "I will die"
                 },
                 {
                   "word": "perchè",
@@ -19741,7 +19741,7 @@ export const normaAct1: Act = {
                   "word": "ritorno",
                   "lemma": "ritorno",
                   "pos": "verb",
-                  "meaning": "ritorno"
+                  "meaning": "return"
                 }
               ]
             },
@@ -19778,7 +19778,7 @@ export const normaAct1: Act = {
                   "word": "figli",
                   "lemma": "figlio",
                   "pos": "noun",
-                  "meaning": "plural of figlio"
+                  "meaning": "children"
                 },
                 {
                   "word": "a",
@@ -19809,7 +19809,7 @@ export const normaAct1: Act = {
                   "word": "Maledetto",
                   "lemma": "maledetto",
                   "pos": "verb",
-                  "meaning": "maledetto"
+                  "meaning": "Cursed"
                 },
                 {
                   "word": "dal",
@@ -19846,7 +19846,7 @@ export const normaAct1: Act = {
                   "word": "godrai",
                   "lemma": "godere",
                   "pos": "verb",
-                  "meaning": "second-person singular future of godere"
+                  "meaning": "you will enjoy"
                 },
                 {
                   "word": "d",
@@ -19921,13 +19921,13 @@ export const normaAct1: Act = {
                   "word": "mali",
                   "lemma": "mali",
                   "pos": "noun",
-                  "meaning": "Mali"
+                  "meaning": "evils"
                 },
                 {
                   "word": "inventi",
                   "lemma": "inventare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "invent"
                 }
               ]
             },
@@ -19940,7 +19940,7 @@ export const normaAct1: Act = {
                   "word": "De",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "alternative form of di"
+                  "meaning": "De"
                 },
                 {
                   "word": "miei",
@@ -19952,7 +19952,7 @@ export const normaAct1: Act = {
                   "word": "mali",
                   "lemma": "mali",
                   "pos": "noun",
-                  "meaning": "Mali"
+                  "meaning": "evils"
                 },
                 {
                   "word": "ah",
@@ -19970,7 +19970,7 @@ export const normaAct1: Act = {
                   "word": "cocenti",
                   "lemma": "cocente",
                   "pos": "adjective",
-                  "meaning": "plural of cocente"
+                  "meaning": "scorching"
                 }
               ]
             }
@@ -20009,7 +20009,7 @@ export const normaAct1: Act = {
                   "word": "ara",
                   "lemma": "ara",
                   "pos": "noun",
-                  "meaning": "the base upon which objects were sacrificed to the gods by fire / pyre"
+                  "meaning": "the base upon which objects were sacrificed to the gods by fire"
                 }
               ]
             },
@@ -20059,7 +20059,7 @@ export const normaAct1: Act = {
                   "word": "tuonò",
                   "lemma": "tuonare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of tuonare"
+                  "meaning": "he thundered"
                 },
                 {
                   "word": "la",
@@ -20096,7 +20096,7 @@ export const normaAct1: Act = {
                   "word": "sacro",
                   "lemma": "sacro",
                   "pos": "verb",
-                  "meaning": "sacro"
+                  "meaning": "sacred"
                 },
                 {
                   "word": "altar",
@@ -20121,7 +20121,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Suon",
@@ -20152,7 +20152,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "va",
@@ -20182,13 +20182,13 @@ export const normaAct1: Act = {
                   "word": "pronta",
                   "lemma": "pronta",
                   "pos": "verb",
-                  "meaning": "pronta"
+                  "meaning": "ready"
                 },
                 {
                   "word": "ell'è",
                   "lemma": "ell'è",
                   "pos": "noun",
-                  "meaning": "ell'è"
+                  "meaning": "she is"
                 }
               ]
             }
@@ -20207,7 +20207,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Suon",
@@ -20237,7 +20237,7 @@ export const normaAct1: Act = {
                   "word": "intima",
                   "lemma": "intimo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of intimo"
+                  "meaning": "intimate"
                 },
                 {
                   "word": "a",
@@ -20286,13 +20286,13 @@ export const normaAct1: Act = {
                   "word": "pronta",
                   "lemma": "pronta",
                   "pos": "verb",
-                  "meaning": "pronta"
+                  "meaning": "ready"
                 },
                 {
                   "word": "ell'è",
                   "lemma": "ell'è",
                   "pos": "noun",
-                  "meaning": "ell'è"
+                  "meaning": "she is"
                 }
               ]
             },
@@ -20305,7 +20305,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "fuggi",
@@ -20330,7 +20330,7 @@ export const normaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Qual",
@@ -20404,7 +20404,7 @@ export const normaAct1: Act = {
                   "word": "cadrà",
                   "lemma": "cadere",
                   "pos": "verb",
-                  "meaning": "third-person singular future of cadere"
+                  "meaning": "will fall"
                 },
                 {
                   "word": "il",
@@ -20453,7 +20453,7 @@ export const normaAct1: Act = {
                   "word": "respinge",
                   "lemma": "respingere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of respingere"
+                  "meaning": "rejects"
                 },
                 {
                   "word": "d",
@@ -20495,7 +20495,7 @@ export const normaAct1: Act = {
                   "word": "accenna",
                   "lemma": "accennare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "he mentions"
                 },
                 {
                   "word": "di",
@@ -20525,7 +20525,7 @@ export const normaAct1: Act = {
                   "word": "allontana",
                   "lemma": "allontana",
                   "pos": "verb",
-                  "meaning": "allontana"
+                  "meaning": "move away"
                 },
                 {
                   "word": "furente",

@@ -34,7 +34,7 @@ export const trovatoreAct1: Act = {
                   "word": "erta",
                   "lemma": "erto",
                   "pos": "verb",
-                  "meaning": "feminine singular of erto"
+                  "meaning": "steep"
                 },
                 {
                   "word": "all",
@@ -46,7 +46,7 @@ export const trovatoreAct1: Act = {
                   "word": "erta",
                   "lemma": "erto",
                   "pos": "verb",
-                  "meaning": "feminine singular of erto"
+                  "meaning": "steep"
                 },
                 {
                   "word": "Il",
@@ -96,13 +96,13 @@ export const trovatoreAct1: Act = {
                   "word": "attender",
                   "lemma": "attendere",
                   "pos": "verb",
-                  "meaning": "to wait for, to await / to pay attention, to listen carefully"
+                  "meaning": "to wait for, to await"
                 },
                 {
                   "word": "vigilando",
                   "lemma": "vigilare",
                   "pos": "verb",
-                  "meaning": "gerund of vigilare"
+                  "meaning": "keeping watch"
                 },
                 {
                   "word": "ed",
@@ -145,7 +145,7 @@ export const trovatoreAct1: Act = {
                   "word": "veroni",
                   "lemma": "verone",
                   "pos": "noun",
-                  "meaning": "plural of verone"
+                  "meaning": "veroni"
                 }
               ]
             },
@@ -176,7 +176,7 @@ export const trovatoreAct1: Act = {
                   "word": "intere",
                   "lemma": "intero",
                   "pos": "adjective",
-                  "meaning": "feminine plural of intero"
+                  "meaning": "whole"
                 }
               ]
             },
@@ -201,7 +201,7 @@ export const trovatoreAct1: Act = {
                   "word": "notti",
                   "lemma": "notte",
                   "pos": "noun",
-                  "meaning": "plural of notte"
+                  "meaning": "nights"
                 }
               ]
             }
@@ -232,7 +232,7 @@ export const trovatoreAct1: Act = {
                   "word": "fiere",
                   "lemma": "fiero",
                   "pos": "adjective",
-                  "meaning": "feminine plural of fiero"
+                  "meaning": "fairs"
                 }
               ]
             },
@@ -245,7 +245,7 @@ export const trovatoreAct1: Act = {
                   "word": "Serpi",
                   "lemma": "serpe",
                   "pos": "noun",
-                  "meaning": "plural of serpe"
+                  "meaning": "Snakes"
                 },
                 {
                   "word": "gli",
@@ -257,7 +257,7 @@ export const trovatoreAct1: Act = {
                   "word": "avventa",
                   "lemma": "avventare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "rush"
                 },
                 {
                   "word": "in",
@@ -294,7 +294,7 @@ export const trovatoreAct1: Act = {
                   "word": "Trovator",
                   "lemma": "trovator",
                   "pos": "noun",
-                  "meaning": "apocopic form of trovatore"
+                  "meaning": "Troubadour"
                 },
                 {
                   "word": "che",
@@ -312,7 +312,7 @@ export const trovatoreAct1: Act = {
                   "word": "giardini",
                   "lemma": "giardino",
                   "pos": "noun",
-                  "meaning": "plural of giardino"
+                  "meaning": "gardens"
                 },
                 {
                   "word": "move",
@@ -392,7 +392,7 @@ export const trovatoreAct1: Act = {
                   "word": "teme",
                   "lemma": "temere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of temere"
+                  "meaning": "fears"
                 }
               ]
             }
@@ -417,7 +417,7 @@ export const trovatoreAct1: Act = {
                   "word": "gravi",
                   "lemma": "grave",
                   "pos": "adjective",
-                  "meaning": "plural of grave"
+                  "meaning": "serious"
                 }
               ]
             },
@@ -430,7 +430,7 @@ export const trovatoreAct1: Act = {
                   "word": "Palpebre",
                   "lemma": "palpebra",
                   "pos": "noun",
-                  "meaning": "plural of palpebra"
+                  "meaning": "Eyelids"
                 },
                 {
                   "word": "il",
@@ -442,7 +442,7 @@ export const trovatoreAct1: Act = {
                   "word": "sonno",
                   "lemma": "sonno",
                   "pos": "noun",
-                  "meaning": "the state of being asleep; sleep, slumber / the need or desire for sleep; sleepiness"
+                  "meaning": "the state of being asleep; sleep, slumber"
                 },
                 {
                   "word": "a",
@@ -567,7 +567,7 @@ export const trovatoreAct1: Act = {
                   "word": "venite",
                   "lemma": "venire",
                   "pos": "verb",
-                  "meaning": "come! (plural)"
+                  "meaning": "come"
                 },
                 {
                   "word": "intorno",
@@ -633,13 +633,13 @@ export const trovatoreAct1: Act = {
                   "word": "Udite",
                   "lemma": "udire",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Listen"
                 },
                 {
                   "word": "udite",
                   "lemma": "udire",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "listen"
                 }
               ]
             }
@@ -670,13 +670,13 @@ export const trovatoreAct1: Act = {
                   "word": "figli",
                   "lemma": "figlio",
                   "pos": "noun",
-                  "meaning": "plural of figlio"
+                  "meaning": "children"
                 },
                 {
                   "word": "vivea",
                   "lemma": "vivea",
                   "pos": "noun",
-                  "meaning": "vivea"
+                  "meaning": "he lived"
                 },
                 {
                   "word": "padre",
@@ -776,7 +776,7 @@ export const trovatoreAct1: Act = {
                   "word": "Dormia",
                   "lemma": "Dormia",
                   "pos": "noun",
-                  "meaning": "Dormia"
+                  "meaning": "Sleep"
                 },
                 {
                   "word": "presso",
@@ -825,7 +825,7 @@ export const trovatoreAct1: Act = {
                   "word": "aurora",
                   "lemma": "aurora",
                   "pos": "verb",
-                  "meaning": "aurora"
+                  "meaning": "dawn"
                 },
                 {
                   "word": "un",
@@ -862,7 +862,7 @@ export const trovatoreAct1: Act = {
                   "word": "dischiude",
                   "lemma": "dischiudere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of dischiudere"
+                  "meaning": "discloses"
                 },
                 {
                   "word": "i",
@@ -985,19 +985,19 @@ export const trovatoreAct1: Act = {
                   "word": "Abbietta",
                   "lemma": "abbietto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of abbietto"
+                  "meaning": "Abject"
                 },
                 {
                   "word": "zingara",
                   "lemma": "zingaro",
                   "pos": "adjective",
-                  "meaning": "feminine singular of zingaro"
+                  "meaning": "gypsy"
                 },
                 {
                   "word": "fosca",
                   "lemma": "fosco",
                   "pos": "adjective",
-                  "meaning": "feminine singular of fosco"
+                  "meaning": "dark"
                 },
                 {
                   "word": "vegliarda",
@@ -1016,7 +1016,7 @@ export const trovatoreAct1: Act = {
                   "word": "Cingeva",
                   "lemma": "cingere",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect indicative of cingere"
+                  "meaning": "He belted"
                 },
                 {
                   "word": "i",
@@ -1028,7 +1028,7 @@ export const trovatoreAct1: Act = {
                   "word": "simboli",
                   "lemma": "simbolo",
                   "pos": "noun",
-                  "meaning": "plural of simbolo"
+                  "meaning": "symbols"
                 },
                 {
                   "word": "di",
@@ -1114,7 +1114,7 @@ export const trovatoreAct1: Act = {
                   "word": "affiggeva",
                   "lemma": "affiggere",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect indicative of affiggere"
+                  "meaning": "he posted"
                 },
                 {
                   "word": "torvo",
@@ -1151,7 +1151,7 @@ export const trovatoreAct1: Act = {
                   "word": "compresa",
                   "lemma": "compreso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of compreso"
+                  "meaning": "included"
                 },
                 {
                   "word": "è",
@@ -1212,7 +1212,7 @@ export const trovatoreAct1: Act = {
                   "word": "scioglie",
                   "lemma": "sciogliere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of sciogliere"
+                  "meaning": "melts"
                 }
               ]
             },
@@ -1316,7 +1316,7 @@ export const trovatoreAct1: Act = {
                   "word": "soglie",
                   "lemma": "soglia",
                   "pos": "noun",
-                  "meaning": "plural of soglia"
+                  "meaning": "thresholds"
                 }
               ]
             },
@@ -1347,7 +1347,7 @@ export const trovatoreAct1: Act = {
                   "word": "urli",
                   "lemma": "urlo",
                   "pos": "noun",
-                  "meaning": "plural of urlo"
+                  "meaning": "you scream"
                 },
                 {
                   "word": "e",
@@ -1359,7 +1359,7 @@ export const trovatoreAct1: Act = {
                   "word": "percosse",
                   "lemma": "percossa",
                   "pos": "noun",
-                  "meaning": "plural of percossa"
+                  "meaning": "beatings"
                 }
               ]
             },
@@ -1384,7 +1384,7 @@ export const trovatoreAct1: Act = {
                   "word": "discacciano",
                   "lemma": "discacciare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of discacciare"
+                  "meaning": "they chase away"
                 },
                 {
                   "word": "ch",
@@ -1396,13 +1396,13 @@ export const trovatoreAct1: Act = {
                   "word": "entrarvi",
                   "lemma": "entrarvi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive entrare with vi"
+                  "meaning": "enter it"
                 },
                 {
                   "word": "osò",
                   "lemma": "osare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of osare"
+                  "meaning": "he dared"
                 }
               ]
             }
@@ -1421,7 +1421,7 @@ export const trovatoreAct1: Act = {
                   "word": "Giusto",
                   "lemma": "giusto",
                   "pos": "verb",
-                  "meaning": "giusto"
+                  "meaning": "Right"
                 },
                 {
                   "word": "quei",
@@ -1433,7 +1433,7 @@ export const trovatoreAct1: Act = {
                   "word": "petti",
                   "lemma": "petto",
                   "pos": "noun",
-                  "meaning": "plural of petto"
+                  "meaning": "breasts"
                 },
                 {
                   "word": "sdegno",
@@ -1445,7 +1445,7 @@ export const trovatoreAct1: Act = {
                   "word": "commosse",
                   "lemma": "commosso",
                   "pos": "verb",
-                  "meaning": "feminine plural of commosso"
+                  "meaning": "moved"
                 }
               ]
             },
@@ -1464,7 +1464,7 @@ export const trovatoreAct1: Act = {
                   "word": "insana",
                   "lemma": "insano",
                   "pos": "adjective",
-                  "meaning": "feminine singular of insano"
+                  "meaning": "insane"
                 },
                 {
                   "word": "vecchia",
@@ -1482,7 +1482,7 @@ export const trovatoreAct1: Act = {
                   "word": "provocò",
                   "lemma": "provocare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of provocare"
+                  "meaning": "he provoked"
                 }
               ]
             }
@@ -1503,7 +1503,7 @@ export const trovatoreAct1: Act = {
                   "word": "Asserì",
                   "lemma": "asserire",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of asserire"
+                  "meaning": "He asserted"
                 },
                 {
                   "word": "che",
@@ -1515,7 +1515,7 @@ export const trovatoreAct1: Act = {
                   "word": "tirar",
                   "lemma": "tirar",
                   "pos": "verb",
-                  "meaning": "apocopic form of tirare"
+                  "meaning": "pull"
                 },
                 {
                   "word": "del",
@@ -1527,7 +1527,7 @@ export const trovatoreAct1: Act = {
                   "word": "fanciullino",
                   "lemma": "fanciullo",
                   "pos": "noun",
-                  "meaning": "diminutive of fanciullo"
+                  "meaning": "little boy"
                 }
               ]
             },
@@ -1552,7 +1552,7 @@ export const trovatoreAct1: Act = {
                   "word": "volea",
                   "lemma": "volea",
                   "pos": "noun",
-                  "meaning": "volea"
+                  "meaning": "wanted"
                 }
               ]
             },
@@ -1565,13 +1565,13 @@ export const trovatoreAct1: Act = {
                   "word": "Bugiarda",
                   "lemma": "bugiardo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of bugiardo"
+                  "meaning": "Liar"
                 },
                 {
                   "word": "Lenta",
                   "lemma": "lento",
                   "pos": "adjective",
-                  "meaning": "feminine singular of lento"
+                  "meaning": "Slow"
                 },
                 {
                   "word": "febbre",
@@ -1614,7 +1614,7 @@ export const trovatoreAct1: Act = {
                   "word": "struggea",
                   "lemma": "struggea",
                   "pos": "noun",
-                  "meaning": "struggea"
+                  "meaning": "pined"
                 }
               ]
             },
@@ -1627,7 +1627,7 @@ export const trovatoreAct1: Act = {
                   "word": "Coverto",
                   "lemma": "coverto",
                   "pos": "adjective",
-                  "meaning": "alternative form of coperto"
+                  "meaning": "Covered"
                 },
                 {
                   "word": "di",
@@ -1651,7 +1651,7 @@ export const trovatoreAct1: Act = {
                   "word": "affranto",
                   "lemma": "affrangere",
                   "pos": "verb",
-                  "meaning": "past participle of affrangere"
+                  "meaning": "heartbroken"
                 }
               ]
             },
@@ -1670,7 +1670,7 @@ export const trovatoreAct1: Act = {
                   "word": "tremava",
                   "lemma": "tremare",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect indicative of tremare"
+                  "meaning": "he was trembling"
                 },
                 {
                   "word": "la",
@@ -1707,7 +1707,7 @@ export const trovatoreAct1: Act = {
                   "word": "traeva",
                   "lemma": "trarre",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect indicative of trarre"
+                  "meaning": "drew"
                 },
                 {
                   "word": "in",
@@ -1738,7 +1738,7 @@ export const trovatoreAct1: Act = {
                   "word": "Ammaliato",
                   "lemma": "ammaliare",
                   "pos": "verb",
-                  "meaning": "past participle of ammaliare"
+                  "meaning": "Enchanted"
                 },
                 {
                   "word": "egli",
@@ -1769,13 +1769,13 @@ export const trovatoreAct1: Act = {
                   "word": "fatucchiera",
                   "lemma": "fatucchiera",
                   "pos": "noun",
-                  "meaning": "fatucchiera"
+                  "meaning": "witch"
                 },
                 {
                   "word": "perseguitata",
                   "lemma": "perseguitato",
                   "pos": "verb",
-                  "meaning": "feminine singular of perseguitato"
+                  "meaning": "persecuted"
                 }
               ]
             },
@@ -1794,7 +1794,7 @@ export const trovatoreAct1: Act = {
                   "word": "presa",
                   "lemma": "preso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of preso"
+                  "meaning": "taken"
                 },
                 {
                   "word": "e",
@@ -1824,7 +1824,7 @@ export const trovatoreAct1: Act = {
                   "word": "condannata",
                   "lemma": "condannare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "condemned"
                 }
               ]
             },
@@ -1843,7 +1843,7 @@ export const trovatoreAct1: Act = {
                   "word": "rimaneva",
                   "lemma": "rimanere",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect indicative of rimanere"
+                  "meaning": "remained"
                 },
                 {
                   "word": "la",
@@ -1855,7 +1855,7 @@ export const trovatoreAct1: Act = {
                   "word": "maledetta",
                   "lemma": "maledetta",
                   "pos": "verb",
-                  "meaning": "maledetta"
+                  "meaning": "damn"
                 }
               ]
             },
@@ -1905,7 +1905,7 @@ export const trovatoreAct1: Act = {
                   "word": "Compì",
                   "lemma": "compire",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of compire / third-person singular past historic of compiere"
+                  "meaning": "Completed"
                 },
                 {
                   "word": "quest",
@@ -1917,7 +1917,7 @@ export const trovatoreAct1: Act = {
                   "word": "empia",
                   "lemma": "empio",
                   "pos": "adjective",
-                  "meaning": "feminine of empio"
+                  "meaning": "wicked"
                 },
                 {
                   "word": "nefando",
@@ -1942,7 +1942,7 @@ export const trovatoreAct1: Act = {
                   "word": "Sparve",
                   "lemma": "sparire and sparere",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of sparire and sparere"
+                  "meaning": "He disappeared"
                 },
                 {
                   "word": "il",
@@ -1972,7 +1972,7 @@ export const trovatoreAct1: Act = {
                   "word": "rinvenne",
                   "lemma": "rinvenire",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of rinvenire"
+                  "meaning": "he came to"
                 }
               ]
             },
@@ -1991,7 +1991,7 @@ export const trovatoreAct1: Act = {
                   "word": "spenta",
                   "lemma": "spento",
                   "pos": "verb",
-                  "meaning": "feminine singular of spento"
+                  "meaning": "turned off"
                 },
                 {
                   "word": "brace",
@@ -2015,7 +2015,7 @@ export const trovatoreAct1: Act = {
                   "word": "istesso",
                   "lemma": "istesso",
                   "pos": "particle",
-                  "meaning": "alternative form of stesso"
+                  "meaning": "same"
                 }
               ]
             },
@@ -2120,7 +2120,7 @@ export const trovatoreAct1: Act = {
                   "word": "Bruciato",
                   "lemma": "bruciare",
                   "pos": "verb",
-                  "meaning": "past participle of bruciare"
+                  "meaning": "Burnt"
                 },
                 {
                   "word": "a",
@@ -2163,13 +2163,13 @@ export const trovatoreAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "scellerata",
                   "lemma": "scellerato",
                   "pos": "adjective",
-                  "meaning": "feminine singular of scellerato"
+                  "meaning": "wicked"
                 },
                 {
                   "word": "oh",
@@ -2218,13 +2218,13 @@ export const trovatoreAct1: Act = {
                   "word": "investe",
                   "lemma": "investire",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of investire"
+                  "meaning": "invests"
                 },
                 {
                   "word": "odio",
                   "lemma": "odio",
                   "pos": "verb",
-                  "meaning": "odio"
+                  "meaning": "I hate"
                 },
                 {
                   "word": "ed",
@@ -2286,7 +2286,7 @@ export const trovatoreAct1: Act = {
                   "word": "Brevi",
                   "lemma": "breve",
                   "pos": "adjective",
-                  "meaning": "plural of breve"
+                  "meaning": "Short"
                 },
                 {
                   "word": "e",
@@ -2298,7 +2298,7 @@ export const trovatoreAct1: Act = {
                   "word": "tristi",
                   "lemma": "triste",
                   "pos": "adjective",
-                  "meaning": "plural of triste"
+                  "meaning": "sad"
                 },
                 {
                   "word": "giorni",
@@ -2310,7 +2310,7 @@ export const trovatoreAct1: Act = {
                   "word": "visse",
                   "lemma": "vivere",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of vivere"
+                  "meaning": "lived"
                 }
               ]
             },
@@ -2366,7 +2366,7 @@ export const trovatoreAct1: Act = {
                   "word": "diceva",
                   "lemma": "diceva",
                   "pos": "verb",
-                  "meaning": "diceva"
+                  "meaning": "he said"
                 },
                 {
                   "word": "che",
@@ -2446,7 +2446,7 @@ export const trovatoreAct1: Act = {
                   "word": "Bramò",
                   "lemma": "bramare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of bramare"
+                  "meaning": "Bramo"
                 },
                 {
                   "word": "che",
@@ -2488,7 +2488,7 @@ export const trovatoreAct1: Act = {
                   "word": "giurasse",
                   "lemma": "giurare",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect subjunctive of giurare"
+                  "meaning": "he swore"
                 }
               ]
             },
@@ -2513,7 +2513,7 @@ export const trovatoreAct1: Act = {
                   "word": "cessar",
                   "lemma": "cessar",
                   "pos": "verb",
-                  "meaning": "apocopic form of cessare"
+                  "meaning": "cease"
                 },
                 {
                   "word": "le",
@@ -2525,7 +2525,7 @@ export const trovatoreAct1: Act = {
                   "word": "indagini",
                   "lemma": "indagine",
                   "pos": "noun",
-                  "meaning": "plural of indagine"
+                  "meaning": "investigations"
                 },
                 {
                   "word": "ah",
@@ -2537,13 +2537,13 @@ export const trovatoreAct1: Act = {
                   "word": "fûr",
                   "lemma": "fûr",
                   "pos": "noun",
-                  "meaning": "fûr"
+                  "meaning": "fur"
                 },
                 {
                   "word": "vane",
                   "lemma": "vano",
                   "pos": "adjective",
-                  "meaning": "feminine plural of vano"
+                  "meaning": "vain"
                 }
               ]
             }
@@ -2680,7 +2680,7 @@ export const trovatoreAct1: Act = {
                   "word": "Rintracciarla",
                   "lemma": "rintracciarla",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive rintracciare with la"
+                  "meaning": "Track her down"
                 },
                 {
                   "word": "un",
@@ -2717,13 +2717,13 @@ export const trovatoreAct1: Act = {
                   "word": "ravvisarla",
                   "lemma": "ravvisarla",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive ravvisare with la"
+                  "meaning": "recognize it"
                 },
                 {
                   "word": "potresti",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "second-person singular conditional of potere"
+                  "meaning": "you could"
                 }
               ]
             }
@@ -2742,7 +2742,7 @@ export const trovatoreAct1: Act = {
                   "word": "Calcolando",
                   "lemma": "calcolare",
                   "pos": "verb",
-                  "meaning": "gerund of calcolare"
+                  "meaning": "Calculating"
                 },
                 {
                   "word": "gli",
@@ -2760,7 +2760,7 @@ export const trovatoreAct1: Act = {
                   "word": "trascorsi",
                   "lemma": "trascorso",
                   "pos": "noun",
-                  "meaning": "plural of trascorso"
+                  "meaning": "passed"
                 },
                 {
                   "word": "lo",
@@ -2840,7 +2840,7 @@ export const trovatoreAct1: Act = {
                   "word": "spedirla",
                   "lemma": "spedirla",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive spedire with la"
+                  "meaning": "send it"
                 }
               ]
             }
@@ -2889,7 +2889,7 @@ export const trovatoreAct1: Act = {
                   "word": "dimori",
                   "lemma": "dimorare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "dwellings"
                 }
               ]
             },
@@ -2932,7 +2932,7 @@ export const trovatoreAct1: Act = {
                   "word": "perduta",
                   "lemma": "perduto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of perduto"
+                  "meaning": "lost"
                 }
               ]
             },
@@ -2951,7 +2951,7 @@ export const trovatoreAct1: Act = {
                   "word": "empia",
                   "lemma": "empio",
                   "pos": "adjective",
-                  "meaning": "feminine of empio"
+                  "meaning": "wicked"
                 },
                 {
                   "word": "strega",
@@ -3012,13 +3012,13 @@ export const trovatoreAct1: Act = {
                   "word": "varie",
                   "lemma": "vario",
                   "pos": "adjective",
-                  "meaning": "feminine plural of vario"
+                  "meaning": "various"
                 },
                 {
                   "word": "forme",
                   "lemma": "forma",
                   "pos": "noun",
-                  "meaning": "plural of forma"
+                  "meaning": "shapes"
                 },
                 {
                   "word": "altrui",
@@ -3036,7 +3036,7 @@ export const trovatoreAct1: Act = {
                   "word": "mostri",
                   "lemma": "mostro",
                   "pos": "noun",
-                  "meaning": "plural of mostro"
+                  "meaning": "monsters"
                 }
               ]
             }
@@ -3063,7 +3063,7 @@ export const trovatoreAct1: Act = {
                   "word": "vero",
                   "lemma": "vero",
                   "pos": "verb",
-                  "meaning": "vero"
+                  "meaning": "true"
                 }
               ]
             }
@@ -3094,7 +3094,7 @@ export const trovatoreAct1: Act = {
                   "word": "orlo",
                   "lemma": "orlo",
                   "pos": "noun",
-                  "meaning": "border, edge, margin, brink, verge; the milled edge of a coin / hem, hemline, welt, cuff"
+                  "meaning": "border, edge, margin, brink, verge; the milled edge of a coin"
                 },
                 {
                   "word": "dei",
@@ -3167,7 +3167,7 @@ export const trovatoreAct1: Act = {
                   "word": "strige",
                   "lemma": "strige",
                   "pos": "noun",
-                  "meaning": "strige"
+                  "meaning": "striga"
                 },
                 {
                   "word": "talora",
@@ -3185,7 +3185,7 @@ export const trovatoreAct1: Act = {
                   "word": "muta",
                   "lemma": "muta",
                   "pos": "verb",
-                  "meaning": "muta"
+                  "meaning": "mute"
                 }
               ]
             }
@@ -3216,7 +3216,7 @@ export const trovatoreAct1: Act = {
                   "word": "tal'altra",
                   "lemma": "tal'altra",
                   "pos": "noun",
-                  "meaning": "tal'altra"
+                  "meaning": "some other"
                 },
                 {
                   "word": "più",
@@ -3265,7 +3265,7 @@ export const trovatoreAct1: Act = {
                   "word": "fuggente",
                   "lemma": "fuggire",
                   "pos": "verb",
-                  "meaning": "present participle of fuggire"
+                  "meaning": "fleeting"
                 },
                 {
                   "word": "al",
@@ -3310,7 +3310,7 @@ export const trovatoreAct1: Act = {
                   "word": "Morì",
                   "lemma": "morì",
                   "pos": "noun",
-                  "meaning": "morì"
+                  "meaning": "He died"
                 },
                 {
                   "word": "di",
@@ -3365,7 +3365,7 @@ export const trovatoreAct1: Act = {
                   "word": "avea",
                   "lemma": "avea",
                   "pos": "verb",
-                  "meaning": "alternative form of aveva"
+                  "meaning": "had"
                 },
                 {
                   "word": "della",
@@ -3377,7 +3377,7 @@ export const trovatoreAct1: Act = {
                   "word": "zingara",
                   "lemma": "zingaro",
                   "pos": "adjective",
-                  "meaning": "feminine singular of zingaro"
+                  "meaning": "gypsy"
                 },
                 {
                   "word": "percossa",
@@ -3469,7 +3469,7 @@ export const trovatoreAct1: Act = {
                   "word": "alta",
                   "lemma": "alto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of alto"
+                  "meaning": "high"
                 },
                 {
                   "word": "quiete",
@@ -3487,13 +3487,13 @@ export const trovatoreAct1: Act = {
                   "word": "tacita",
                   "lemma": "tacito",
                   "pos": "adjective",
-                  "meaning": "feminine singular of tacito"
+                  "meaning": "silent"
                 },
                 {
                   "word": "stanza",
                   "lemma": "stanza",
                   "pos": "verb",
-                  "meaning": "stanza"
+                  "meaning": "room"
                 }
               ]
             },
@@ -3530,13 +3530,13 @@ export const trovatoreAct1: Act = {
                   "word": "guardava",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect indicative of guardare"
+                  "meaning": "looked"
                 },
                 {
                   "word": "guardava",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect indicative of guardare"
+                  "meaning": "looked"
                 }
               ]
             },
@@ -3561,7 +3561,7 @@ export const trovatoreAct1: Act = {
                   "word": "attristando",
                   "lemma": "attristare",
                   "pos": "verb",
-                  "meaning": "gerund of attristare"
+                  "meaning": "saddening"
                 },
                 {
                   "word": "d",
@@ -3616,7 +3616,7 @@ export const trovatoreAct1: Act = {
                   "word": "suonava",
                   "lemma": "suonare",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect indicative of suonare"
+                  "meaning": "sounded"
                 }
               ]
             }
@@ -3637,7 +3637,7 @@ export const trovatoreAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "sia",
@@ -3649,7 +3649,7 @@ export const trovatoreAct1: Act = {
                   "word": "maledetta",
                   "lemma": "maledetta",
                   "pos": "verb",
-                  "meaning": "maledetta"
+                  "meaning": "damn"
                 },
                 {
                   "word": "la",
@@ -3713,7 +3713,7 @@ export const trovatoreAct1: Act = {
                   "word": "arresti",
                   "lemma": "arresto",
                   "pos": "noun",
-                  "meaning": "plural of arresto"
+                  "meaning": "arrests"
                 },
                 {
                   "word": "l",
@@ -3737,7 +3737,7 @@ export const trovatoreAct1: Act = {
                   "word": "tarda",
                   "lemma": "tardo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of tardo"
+                  "meaning": "late"
                 },
                 {
                   "word": "vieni",
@@ -3793,7 +3793,7 @@ export const trovatoreAct1: Act = {
                   "word": "Chiese",
                   "lemma": "chiesa",
                   "pos": "noun",
-                  "meaning": "plural of chiesa"
+                  "meaning": "He asked"
                 },
                 {
                   "word": "l",
@@ -3805,7 +3805,7 @@ export const trovatoreAct1: Act = {
                   "word": "udisti",
                   "lemma": "udire",
                   "pos": "verb",
-                  "meaning": "second-person singular past historic of udire"
+                  "meaning": "you heard"
                 }
               ]
             }
@@ -3880,7 +3880,7 @@ export const trovatoreAct1: Act = {
                   "word": "Perigliosa",
                   "lemma": "periglioso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of periglioso"
+                  "meaning": "Dangerous"
                 },
                 {
                   "word": "fiamma",
@@ -3905,7 +3905,7 @@ export const trovatoreAct1: Act = {
                   "word": "nutri",
                   "lemma": "nutrire",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "nourish"
                 },
                 {
                   "word": "Oh",
@@ -3942,7 +3942,7 @@ export const trovatoreAct1: Act = {
                   "word": "primiera",
                   "lemma": "primiero",
                   "pos": "adjective",
-                  "meaning": "feminine singular of primiero"
+                  "meaning": "prime"
                 },
                 {
                   "word": "favilla",
@@ -3979,7 +3979,7 @@ export const trovatoreAct1: Act = {
                   "word": "apprese",
                   "lemma": "apprendere",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of apprendere"
+                  "meaning": "learned"
                 }
               ]
             }
@@ -4004,7 +4004,7 @@ export const trovatoreAct1: Act = {
                   "word": "tornei",
                   "lemma": "torneo",
                   "pos": "noun",
-                  "meaning": "plural of torneo"
+                  "meaning": "tournaments"
                 },
                 {
                   "word": "V",
@@ -4041,7 +4041,7 @@ export const trovatoreAct1: Act = {
                   "word": "vesti",
                   "lemma": "veste",
                   "pos": "noun",
-                  "meaning": "plural of veste ; clothes"
+                  "meaning": "dress"
                 },
                 {
                   "word": "ed",
@@ -4121,13 +4121,13 @@ export const trovatoreAct1: Act = {
                   "word": "Sconosciuto",
                   "lemma": "sconoscere",
                   "pos": "verb",
-                  "meaning": "past participle of sconoscere"
+                  "meaning": "Unknown"
                 },
                 {
                   "word": "guerrier",
                   "lemma": "guerrier",
                   "pos": "noun",
-                  "meaning": "guerrier"
+                  "meaning": "warrior"
                 },
                 {
                   "word": "che",
@@ -4164,7 +4164,7 @@ export const trovatoreAct1: Act = {
                   "word": "onori",
                   "lemma": "onorare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "honors"
                 },
                 {
                   "word": "ottenne",
@@ -4194,7 +4194,7 @@ export const trovatoreAct1: Act = {
                   "word": "crine",
                   "lemma": "crine",
                   "pos": "noun",
-                  "meaning": "any hair from the mane or tail of a horse or other similar animal / any hair from the mane or tail of a horse or other similar animal"
+                  "meaning": "any hair from the mane or tail of a horse or other similar animal"
                 }
               ]
             },
@@ -4225,7 +4225,7 @@ export const trovatoreAct1: Act = {
                   "word": "posi",
                   "lemma": "porre",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of porre"
+                  "meaning": "you pose"
                 },
                 {
                   "word": "Civil",
@@ -4256,7 +4256,7 @@ export const trovatoreAct1: Act = {
                   "word": "Arse",
                   "lemma": "arso",
                   "pos": "adjective",
-                  "meaning": "feminine plural of arso"
+                  "meaning": "Ars"
                 },
                 {
                   "word": "Nol",
@@ -4292,7 +4292,7 @@ export const trovatoreAct1: Act = {
                   "word": "aurato",
                   "lemma": "aurato",
                   "pos": "noun",
-                  "meaning": "aurato"
+                  "meaning": "aurated"
                 }
               ]
             },
@@ -4311,7 +4311,7 @@ export const trovatoreAct1: Act = {
                   "word": "fuggente",
                   "lemma": "fuggire",
                   "pos": "verb",
-                  "meaning": "present participle of fuggire"
+                  "meaning": "fleeting"
                 },
                 {
                   "word": "imago",
@@ -4348,13 +4348,13 @@ export const trovatoreAct1: Act = {
                   "word": "Lunga",
                   "lemma": "lungo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of lungo"
+                  "meaning": "Long"
                 },
                 {
                   "word": "stagion",
                   "lemma": "stagion",
                   "pos": "noun",
-                  "meaning": "stagion"
+                  "meaning": "season"
                 },
                 {
                   "word": "ma",
@@ -4441,7 +4441,7 @@ export const trovatoreAct1: Act = {
                   "word": "placida",
                   "lemma": "placido",
                   "pos": "adjective",
-                  "meaning": "feminine singular of placido"
+                  "meaning": "placid"
                 }
               ],
               "grammarNote": "'The calm night was silent, and clear in the serene sky the lovely moon shone forth.' Leonora confides to Ines her love for the mysterious Troubadour."
@@ -4461,7 +4461,7 @@ export const trovatoreAct1: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "in",
@@ -4529,7 +4529,7 @@ export const trovatoreAct1: Act = {
                   "word": "Mostrava",
                   "lemma": "mostrare",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect indicative of mostrare"
+                  "meaning": "It showed"
                 },
                 {
                   "word": "lieto",
@@ -4547,7 +4547,7 @@ export const trovatoreAct1: Act = {
                   "word": "pieno",
                   "lemma": "pieno",
                   "pos": "verb",
-                  "meaning": "pieno"
+                  "meaning": "full"
                 }
               ]
             },
@@ -4640,7 +4640,7 @@ export const trovatoreAct1: Act = {
                   "word": "udiro",
                   "lemma": "udiro",
                   "pos": "noun",
-                  "meaning": "udiro"
+                  "meaning": "I will hear"
                 },
                 {
                   "word": "e",
@@ -4652,7 +4652,7 @@ export const trovatoreAct1: Act = {
                   "word": "flebili",
                   "lemma": "flebile",
                   "pos": "adjective",
-                  "meaning": "plural of flebile"
+                  "meaning": "feeble"
                 }
               ]
             },
@@ -4671,7 +4671,7 @@ export const trovatoreAct1: Act = {
                   "word": "accordi",
                   "lemma": "accordo",
                   "pos": "noun",
-                  "meaning": "plural of accordo"
+                  "meaning": "agreements"
                 },
                 {
                   "word": "d",
@@ -4714,7 +4714,7 @@ export const trovatoreAct1: Act = {
                   "word": "melanconici",
                   "lemma": "melanconico",
                   "pos": "adjective",
-                  "meaning": "masculine plural of melanconico"
+                  "meaning": "melancholic"
                 }
               ]
             },
@@ -4733,13 +4733,13 @@ export const trovatoreAct1: Act = {
                   "word": "Trovator",
                   "lemma": "trovator",
                   "pos": "noun",
-                  "meaning": "apocopic form of trovatore"
+                  "meaning": "Troubadour"
                 },
                 {
                   "word": "cantò",
                   "lemma": "cantare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of cantare"
+                  "meaning": "he sang"
                 }
               ]
             },
@@ -4844,7 +4844,7 @@ export const trovatoreAct1: Act = {
                   "word": "ripeteasi",
                   "lemma": "ripeteasi",
                   "pos": "noun",
-                  "meaning": "ripeteasi"
+                  "meaning": "repeat yourself"
                 }
               ]
             },
@@ -4894,7 +4894,7 @@ export const trovatoreAct1: Act = {
                   "word": "Corsi",
                   "lemma": "corso",
                   "pos": "verb",
-                  "meaning": "masculine plural of corso"
+                  "meaning": "Courses"
                 },
                 {
                   "word": "al",
@@ -4912,7 +4912,7 @@ export const trovatoreAct1: Act = {
                   "word": "sollecita",
                   "lemma": "sollecito",
                   "pos": "adjective",
-                  "meaning": "feminine singular of sollecito"
+                  "meaning": "urges"
                 }
               ]
             },
@@ -4949,7 +4949,7 @@ export const trovatoreAct1: Act = {
                   "word": "desso",
                   "lemma": "desso",
                   "pos": "pronoun",
-                  "meaning": "alternative form of esso"
+                  "meaning": "now"
                 }
               ]
             },
@@ -4968,7 +4968,7 @@ export const trovatoreAct1: Act = {
                   "word": "provai",
                   "lemma": "provare",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of provare"
+                  "meaning": "I tried"
                 },
                 {
                   "word": "che",
@@ -4986,7 +4986,7 @@ export const trovatoreAct1: Act = {
                   "word": "angeli",
                   "lemma": "angeli",
                   "pos": "verb",
-                  "meaning": "angeli"
+                  "meaning": "angels"
                 }
               ]
             },
@@ -5011,13 +5011,13 @@ export const trovatoreAct1: Act = {
                   "word": "provar",
                   "lemma": "provar",
                   "pos": "noun",
-                  "meaning": "provar"
+                  "meaning": "try"
                 },
                 {
                   "word": "concesso",
                   "lemma": "concedere",
                   "pos": "verb",
-                  "meaning": "past participle of concedere"
+                  "meaning": "granted"
                 }
               ]
             },
@@ -5091,7 +5091,7 @@ export const trovatoreAct1: Act = {
                   "word": "sembrò",
                   "lemma": "sembrare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of sembrare"
+                  "meaning": "it seemed"
                 }
               ]
             }
@@ -5110,13 +5110,13 @@ export const trovatoreAct1: Act = {
                   "word": "Quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "How much"
                 },
                 {
                   "word": "narrasti",
                   "lemma": "narrare",
                   "pos": "verb",
-                  "meaning": "second-person singular past historic of narrare"
+                  "meaning": "you narrated"
                 },
                 {
                   "word": "di",
@@ -5153,7 +5153,7 @@ export const trovatoreAct1: Act = {
                   "word": "piena",
                   "lemma": "piena",
                   "pos": "verb",
-                  "meaning": "piena"
+                  "meaning": "full"
                 },
                 {
                   "word": "l",
@@ -5196,7 +5196,7 @@ export const trovatoreAct1: Act = {
                   "word": "Invano",
                   "lemma": "invano",
                   "pos": "verb",
-                  "meaning": "invano"
+                  "meaning": "In vain"
                 }
               ]
             }
@@ -5227,7 +5227,7 @@ export const trovatoreAct1: Act = {
                   "word": "triste",
                   "lemma": "triste",
                   "pos": "verb",
-                  "meaning": "triste"
+                  "meaning": "sad"
                 },
                 {
                   "word": "presentimento",
@@ -5289,7 +5289,7 @@ export const trovatoreAct1: Act = {
                   "word": "Tenta",
                   "lemma": "tenta",
                   "pos": "verb",
-                  "meaning": "tenta"
+                  "meaning": "Try"
                 },
                 {
                   "word": "obliarlo",
@@ -5332,7 +5332,7 @@ export const trovatoreAct1: Act = {
                   "word": "basti",
                   "lemma": "bastare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "enough"
                 }
               ]
             }
@@ -5351,7 +5351,7 @@ export const trovatoreAct1: Act = {
                   "word": "Cedi",
                   "lemma": "cedere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "Give in"
                 },
                 {
                   "word": "al",
@@ -5388,7 +5388,7 @@ export const trovatoreAct1: Act = {
                   "word": "Cedi",
                   "lemma": "cedere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "Give in"
                 }
               ]
             }
@@ -5413,7 +5413,7 @@ export const trovatoreAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "tu",
@@ -5425,7 +5425,7 @@ export const trovatoreAct1: Act = {
                   "word": "parlasti",
                   "lemma": "parlare",
                   "pos": "verb",
-                  "meaning": "second-person singular past historic of parlare"
+                  "meaning": "you spoke"
                 }
               ]
             },
@@ -5586,7 +5586,7 @@ export const trovatoreAct1: Act = {
                   "word": "sola",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone (feminine)"
+                  "meaning": "alone"
                 }
               ]
             },
@@ -5617,7 +5617,7 @@ export const trovatoreAct1: Act = {
                   "word": "inebriò",
                   "lemma": "inebriare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of inebriare"
+                  "meaning": "inebriated"
                 },
                 {
                   "word": "Il",
@@ -5635,13 +5635,13 @@ export const trovatoreAct1: Act = {
                   "word": "destino",
                   "lemma": "destino",
                   "pos": "verb",
-                  "meaning": "destino"
+                  "meaning": "destiny"
                 },
                 {
                   "word": "compiersi",
                   "lemma": "compiere",
                   "pos": "verb",
-                  "meaning": "reflexive of compiere / to end, to terminate, to turn out, to be realized"
+                  "meaning": "reflexive of compiere"
                 }
               ]
             },
@@ -5715,7 +5715,7 @@ export const trovatoreAct1: Act = {
                   "word": "vivrò",
                   "lemma": "vivere",
                   "pos": "verb",
-                  "meaning": "first-person singular future of vivere"
+                  "meaning": "I will live"
                 },
                 {
                   "word": "per",
@@ -5758,7 +5758,7 @@ export const trovatoreAct1: Act = {
                   "word": "morirò",
                   "lemma": "morire",
                   "pos": "verb",
-                  "meaning": "first-person singular future of morire"
+                  "meaning": "I will die"
                 }
               ]
             }
@@ -5785,7 +5785,7 @@ export const trovatoreAct1: Act = {
                   "word": "debba",
                   "lemma": "debba",
                   "pos": "verb",
-                  "meaning": "debba"
+                  "meaning": "must"
                 },
                 {
                   "word": "mai",
@@ -5828,7 +5828,7 @@ export const trovatoreAct1: Act = {
                   "word": "giomo",
                   "lemma": "giomo",
                   "pos": "noun",
-                  "meaning": "giomo"
+                  "meaning": "day"
                 },
                 {
                   "word": "amò",
@@ -5864,7 +5864,7 @@ export const trovatoreAct1: Act = {
                   "word": "Tace",
                   "lemma": "tacere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of tacere"
+                  "meaning": "He's silent"
                 },
                 {
                   "word": "la",
@@ -5882,7 +5882,7 @@ export const trovatoreAct1: Act = {
                   "word": "immersa",
                   "lemma": "immerso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of immerso"
+                  "meaning": "immersed"
                 }
               ]
             },
@@ -5901,7 +5901,7 @@ export const trovatoreAct1: Act = {
                   "word": "sonno",
                   "lemma": "sonno",
                   "pos": "noun",
-                  "meaning": "the state of being asleep; sleep, slumber / the need or desire for sleep; sleepiness"
+                  "meaning": "the state of being asleep; sleep, slumber"
                 },
                 {
                   "word": "è",
@@ -6018,7 +6018,7 @@ export const trovatoreAct1: Act = {
                   "word": "mel",
                   "lemma": "mela",
                   "pos": "noun",
-                  "meaning": "plural of mela"
+                  "meaning": "mel"
                 },
                 {
                   "word": "dice",
@@ -6055,7 +6055,7 @@ export const trovatoreAct1: Act = {
                   "word": "tremolante",
                   "lemma": "tremolare",
                   "pos": "verb",
-                  "meaning": "present participle of tremolare"
+                  "meaning": "trembling"
                 },
                 {
                   "word": "un",
@@ -6086,7 +6086,7 @@ export const trovatoreAct1: Act = {
                   "word": "notturna",
                   "lemma": "notturno",
                   "pos": "adjective",
-                  "meaning": "feminine singular of notturno"
+                  "meaning": "nocturnal"
                 },
                 {
                   "word": "lampa",
@@ -6105,7 +6105,7 @@ export const trovatoreAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "l",
@@ -6117,7 +6117,7 @@ export const trovatoreAct1: Act = {
                   "word": "amorosa",
                   "lemma": "amoroso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of amoroso"
+                  "meaning": "loving"
                 },
                 {
                   "word": "fiamma",
@@ -6185,7 +6185,7 @@ export const trovatoreAct1: Act = {
                   "word": "vegga",
                   "lemma": "vedere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "see"
                 },
                 {
                   "word": "è",
@@ -6234,7 +6234,7 @@ export const trovatoreAct1: Act = {
                   "word": "intenda",
                   "lemma": "intenda",
                   "pos": "verb",
-                  "meaning": "intenda"
+                  "meaning": "mean"
                 }
               ]
             },
@@ -6309,7 +6309,7 @@ export const trovatoreAct1: Act = {
                   "word": "Trovator",
                   "lemma": "trovator",
                   "pos": "noun",
-                  "meaning": "apocopic form of trovatore"
+                  "meaning": "Troubadour"
                 },
                 {
                   "word": "Io",
@@ -6380,7 +6380,7 @@ export const trovatoreAct1: Act = {
                   "word": "destino",
                   "lemma": "destino",
                   "pos": "verb",
-                  "meaning": "destino"
+                  "meaning": "destiny"
                 },
                 {
                   "word": "in",
@@ -6411,13 +6411,13 @@ export const trovatoreAct1: Act = {
                   "word": "sola",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone (feminine)"
+                  "meaning": "alone"
                 },
                 {
                   "word": "spese",
                   "lemma": "spese",
                   "pos": "verb",
-                  "meaning": "spese"
+                  "meaning": "expenses"
                 },
                 {
                   "word": "un",
@@ -6448,7 +6448,7 @@ export const trovatoreAct1: Act = {
                   "word": "Trovator",
                   "lemma": "trovator",
                   "pos": "noun",
-                  "meaning": "apocopic form of trovatore"
+                  "meaning": "Troubadour"
                 }
               ]
             },
@@ -6491,7 +6491,7 @@ export const trovatoreAct1: Act = {
                   "word": "possiede",
                   "lemma": "possedere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of possedere"
+                  "meaning": "owns"
                 }
               ]
             },
@@ -6516,7 +6516,7 @@ export const trovatoreAct1: Act = {
                   "word": "casta",
                   "lemma": "casta",
                   "pos": "verb",
-                  "meaning": "casta"
+                  "meaning": "caste"
                 },
                 {
                   "word": "fede",
@@ -6559,7 +6559,7 @@ export const trovatoreAct1: Act = {
                   "word": "maggior",
                   "lemma": "maggior",
                   "pos": "noun",
-                  "meaning": "maggior"
+                  "meaning": "major"
                 }
               ]
             },
@@ -6578,7 +6578,7 @@ export const trovatoreAct1: Act = {
                   "word": "Trovator",
                   "lemma": "trovator",
                   "pos": "noun",
-                  "meaning": "apocopic form of trovatore"
+                  "meaning": "Troubadour"
                 }
               ]
             }
@@ -6605,7 +6605,7 @@ export const trovatoreAct1: Act = {
                   "word": "detti",
                   "lemma": "detto",
                   "pos": "verb",
-                  "meaning": "masculine plural of detto"
+                  "meaning": "sayings"
                 },
                 {
                   "word": "Oh",
@@ -6755,7 +6755,7 @@ export const trovatoreAct1: Act = {
                   "word": "usato",
                   "lemma": "usare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "used"
                 }
               ]
             },
@@ -6774,7 +6774,7 @@ export const trovatoreAct1: Act = {
                   "word": "tarda",
                   "lemma": "tardo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of tardo"
+                  "meaning": "late"
                 },
                 {
                   "word": "l",
@@ -6804,13 +6804,13 @@ export const trovatoreAct1: Act = {
                   "word": "contai",
                   "lemma": "contare",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of contare"
+                  "meaning": "I counted"
                 },
                 {
                   "word": "gl'istanti",
                   "lemma": "gl'istanti",
                   "pos": "noun",
-                  "meaning": "gl'istanti"
+                  "meaning": "the moments"
                 }
               ]
             },
@@ -6829,7 +6829,7 @@ export const trovatoreAct1: Act = {
                   "word": "palpiti",
                   "lemma": "palpitare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "throbs"
                 },
                 {
                   "word": "del",
@@ -6947,7 +6947,7 @@ export const trovatoreAct1: Act = {
                   "word": "Infida",
                   "lemma": "infido",
                   "pos": "adjective",
-                  "meaning": "feminine singular of infido"
+                  "meaning": "Untrustworthy"
                 }
               ]
             }
@@ -6989,7 +6989,7 @@ export const trovatoreAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "dalle",
@@ -7001,7 +7001,7 @@ export const trovatoreAct1: Act = {
                   "word": "tenebre",
                   "lemma": "tenebra",
                   "pos": "noun",
-                  "meaning": "plural of tenebra / darkness"
+                  "meaning": "darkness"
                 }
               ]
             },
@@ -7026,7 +7026,7 @@ export const trovatoreAct1: Act = {
                   "word": "errore",
                   "lemma": "errore",
                   "pos": "noun",
-                  "meaning": "mistake, error, slip, howler, blunder, goof / wandering;  moral deviation"
+                  "meaning": "mistake, error, slip, howler, blunder, goof"
                 },
                 {
                   "word": "io",
@@ -7063,13 +7063,13 @@ export const trovatoreAct1: Act = {
                   "word": "credei",
                   "lemma": "credere",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of credere"
+                  "meaning": "I believed"
                 },
                 {
                   "word": "rivolgere",
                   "lemma": "rivolgere",
                   "pos": "verb",
-                  "meaning": "to turn again / to turn around, to turn many times , or to turn here and there"
+                  "meaning": "to turn again"
                 }
               ]
             },
@@ -7186,7 +7186,7 @@ export const trovatoreAct1: Act = {
                   "word": "desìa",
                   "lemma": "desìa",
                   "pos": "noun",
-                  "meaning": "desìa"
+                  "meaning": "desia"
                 }
               ]
             },
@@ -7266,7 +7266,7 @@ export const trovatoreAct1: Act = {
                   "word": "eterno",
                   "lemma": "eterno",
                   "pos": "verb",
-                  "meaning": "eterno"
+                  "meaning": "eternal"
                 },
                 {
                   "word": "amor",
@@ -7297,7 +7297,7 @@ export const trovatoreAct1: Act = {
                   "word": "osi",
                   "lemma": "oso",
                   "pos": "adjective",
-                  "meaning": "masculine plural of oso"
+                  "meaning": "you dare"
                 }
               ]
             }
@@ -7318,7 +7318,7 @@ export const trovatoreAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "più",
@@ -7355,7 +7355,7 @@ export const trovatoreAct1: Act = {
                   "word": "Avvampo",
                   "lemma": "avvampare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of avvampare"
+                  "meaning": "I blaze"
                 },
                 {
                   "word": "di",
@@ -7448,7 +7448,7 @@ export const trovatoreAct1: Act = {
                   "word": "Palesa",
                   "lemma": "palesare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "Palesa"
                 },
                 {
                   "word": "il",
@@ -7514,7 +7514,7 @@ export const trovatoreAct1: Act = {
                   "word": "Ravvisami",
                   "lemma": "ravvisare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative (mi: me)"
+                  "meaning": "Recognize me"
                 },
                 {
                   "word": "Manrico",
@@ -7626,19 +7626,19 @@ export const trovatoreAct1: Act = {
                   "word": "Proscritto",
                   "lemma": "proscrivere",
                   "pos": "verb",
-                  "meaning": "past participle of proscrivere"
+                  "meaning": "Proscribed"
                 },
                 {
                   "word": "ardisci",
                   "lemma": "ardire",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "dare"
                 },
                 {
                   "word": "volgerti",
                   "lemma": "volgerti",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive volgere with ti"
+                  "meaning": "turn around"
                 }
               ]
             },
@@ -7663,7 +7663,7 @@ export const trovatoreAct1: Act = {
                   "word": "regie",
                   "lemma": "regia",
                   "pos": "noun",
-                  "meaning": "plural of regia"
+                  "meaning": "regie"
                 },
                 {
                   "word": "porte",
@@ -7718,7 +7718,7 @@ export const trovatoreAct1: Act = {
                   "word": "guardie",
                   "lemma": "guardie",
                   "pos": "verb",
-                  "meaning": "guardie"
+                  "meaning": "guards"
                 }
               ]
             },
@@ -7731,7 +7731,7 @@ export const trovatoreAct1: Act = {
                   "word": "Appella",
                   "lemma": "appellare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "Appeal"
                 },
                 {
                   "word": "ed",
@@ -7768,7 +7768,7 @@ export const trovatoreAct1: Act = {
                   "word": "ferro",
                   "lemma": "ferro",
                   "pos": "verb",
-                  "meaning": "ferro"
+                  "meaning": "iron"
                 },
                 {
                   "word": "del",
@@ -7830,7 +7830,7 @@ export const trovatoreAct1: Act = {
                   "word": "istante",
                   "lemma": "istante",
                   "pos": "verb",
-                  "meaning": "istante"
+                  "meaning": "instant"
                 }
               ]
             },
@@ -7985,7 +7985,7 @@ export const trovatoreAct1: Act = {
                   "word": "sveni",
                   "lemma": "svenare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "faint"
                 }
               ]
             }
@@ -8022,7 +8022,7 @@ export const trovatoreAct1: Act = {
                   "word": "arresta",
                   "lemma": "arrestare",
                   "pos": "verb",
-                  "meaning": "third-person singular present / second-person singular imperative"
+                  "meaning": "arrest"
                 }
               ]
             }
@@ -8147,7 +8147,7 @@ export const trovatoreAct1: Act = {
                   "word": "puote",
                   "lemma": "puote",
                   "pos": "verb",
-                  "meaning": "archaic form of può, third-person singular present indicative of potere"
+                  "meaning": "can"
                 },
                 {
                   "word": "M",
@@ -8211,7 +8211,7 @@ export const trovatoreAct1: Act = {
                   "word": "sprezzato",
                   "lemma": "sprezzare",
                   "pos": "verb",
-                  "meaning": "past participle of sprezzare"
+                  "meaning": "despised"
                 }
               ],
               "grammarNote": "'Inflamed with scorned jealous love, the fire in my breast can only be quenched in your blood!' The Count challenges Manrico to combat."
@@ -8280,7 +8280,7 @@ export const trovatoreAct1: Act = {
                   "word": "sangue",
                   "lemma": "sangue",
                   "pos": "verb",
-                  "meaning": "sangue"
+                  "meaning": "blood"
                 },
                 {
                   "word": "o",
@@ -8336,7 +8336,7 @@ export const trovatoreAct1: Act = {
                   "word": "Dirgli",
                   "lemma": "dirgli",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive dire with gli"
+                  "meaning": "Tell him"
                 },
                 {
                   "word": "o",
@@ -8372,7 +8372,7 @@ export const trovatoreAct1: Act = {
                   "word": "ardisti",
                   "lemma": "ardire",
                   "pos": "verb",
-                  "meaning": "second-person singular past historic of ardire"
+                  "meaning": "ardists"
                 }
               ]
             },
@@ -8434,7 +8434,7 @@ export const trovatoreAct1: Act = {
                   "word": "proferisti",
                   "lemma": "proferire",
                   "pos": "verb",
-                  "meaning": "second-person singular past historic of proferire"
+                  "meaning": "you uttered"
                 }
               ]
             },
@@ -8471,7 +8471,7 @@ export const trovatoreAct1: Act = {
                   "word": "condannò",
                   "lemma": "condannare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of condannare"
+                  "meaning": "condemned"
                 }
               ]
             }
@@ -8496,13 +8496,13 @@ export const trovatoreAct1: Act = {
                   "word": "istante",
                   "lemma": "istante",
                   "pos": "verb",
-                  "meaning": "istante"
+                  "meaning": "instant"
                 },
                 {
                   "word": "almen",
                   "lemma": "almen",
                   "pos": "adverb",
-                  "meaning": "apocopic form of almeno"
+                  "meaning": "at least"
                 },
                 {
                   "word": "dia",
@@ -8514,7 +8514,7 @@ export const trovatoreAct1: Act = {
                   "word": "loco",
                   "lemma": "loco",
                   "pos": "verb",
-                  "meaning": "loco"
+                  "meaning": "site"
                 }
               ]
             },
@@ -8644,7 +8644,7 @@ export const trovatoreAct1: Act = {
                   "word": "Piombi",
                   "lemma": "piombare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "Leads"
                 },
                 {
                   "word": "ah",
@@ -8656,7 +8656,7 @@ export const trovatoreAct1: Act = {
                   "word": "piombi",
                   "lemma": "piombare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "leads"
                 },
                 {
                   "word": "il",
@@ -8711,7 +8711,7 @@ export const trovatoreAct1: Act = {
                   "word": "oltraggiò",
                   "lemma": "oltraggiare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of oltraggiare"
+                  "meaning": "he outraged"
                 }
               ]
             },
@@ -8736,7 +8736,7 @@ export const trovatoreAct1: Act = {
                   "word": "ferro",
                   "lemma": "ferro",
                   "pos": "verb",
-                  "meaning": "ferro"
+                  "meaning": "iron"
                 },
                 {
                   "word": "in",
@@ -8836,7 +8836,7 @@ export const trovatoreAct1: Act = {
                   "word": "vana",
                   "lemma": "vana",
                   "pos": "verb",
-                  "meaning": "vana"
+                  "meaning": "vain"
                 },
                 {
                   "word": "è",
@@ -8854,7 +8854,7 @@ export const trovatoreAct1: Act = {
                   "word": "ira",
                   "lemma": "ira",
                   "pos": "verb",
-                  "meaning": "ira"
+                  "meaning": "anger"
                 }
               ]
             },
@@ -8873,7 +8873,7 @@ export const trovatoreAct1: Act = {
                   "word": "cadrà",
                   "lemma": "cadere",
                   "pos": "verb",
-                  "meaning": "third-person singular future of cadere"
+                  "meaning": "will fall"
                 },
                 {
                   "word": "da",
@@ -8891,7 +8891,7 @@ export const trovatoreAct1: Act = {
                   "word": "trafitto",
                   "lemma": "trafiggere",
                   "pos": "verb",
-                  "meaning": "past participle of trafiggere"
+                  "meaning": "pierced"
                 }
               ]
             },
@@ -8934,7 +8934,7 @@ export const trovatoreAct1: Act = {
                   "word": "ispira",
                   "lemma": "ispira",
                   "pos": "verb",
-                  "meaning": "ispira"
+                  "meaning": "inspire"
                 }
               ]
             },
@@ -8965,7 +8965,7 @@ export const trovatoreAct1: Act = {
                   "word": "reso",
                   "lemma": "rendere",
                   "pos": "verb",
-                  "meaning": "past participle of rendere"
+                  "meaning": "returned"
                 },
                 {
                   "word": "invitto",
@@ -9014,7 +9014,7 @@ export const trovatoreAct1: Act = {
                   "word": "compita",
                   "lemma": "compito",
                   "pos": "adjective",
-                  "meaning": "feminine singular of compito"
+                  "meaning": "completed"
                 }
               ]
             },
@@ -9039,7 +9039,7 @@ export const trovatoreAct1: Act = {
                   "word": "ormai",
                   "lemma": "ormai",
                   "pos": "adverb",
-                  "meaning": "by now, by this time, now, at this point, by then / already, yet"
+                  "meaning": "by now, by this time, now, at this point, by then"
                 },
                 {
                   "word": "per",
@@ -9057,7 +9057,7 @@ export const trovatoreAct1: Act = {
                   "word": "suonò",
                   "lemma": "suonare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of suonare"
+                  "meaning": "rang"
                 }
               ]
             },
@@ -9125,7 +9125,7 @@ export const trovatoreAct1: Act = {
                   "word": "destino",
                   "lemma": "destino",
                   "pos": "verb",
-                  "meaning": "destino"
+                  "meaning": "destiny"
                 },
                 {
                   "word": "a",
@@ -9143,7 +9143,7 @@ export const trovatoreAct1: Act = {
                   "word": "serbò",
                   "lemma": "serbare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of serbare"
+                  "meaning": "he kept"
                 }
               ]
             },
@@ -9156,7 +9156,7 @@ export const trovatoreAct1: Act = {
                   "word": "I",
                   "lemma": "i",
                   "pos": "particle",
-                  "meaning": "The ninth letter of the Italian alphabet, called i and written in the Latin script."
+                  "meaning": "I"
                 },
                 {
                   "word": "due",
@@ -9168,7 +9168,7 @@ export const trovatoreAct1: Act = {
                   "word": "rivali",
                   "lemma": "rivale",
                   "pos": "noun",
-                  "meaning": "plural of rivale"
+                  "meaning": "rivals"
                 },
                 {
                   "word": "si",
@@ -9180,7 +9180,7 @@ export const trovatoreAct1: Act = {
                   "word": "allontanano",
                   "lemma": "allontanano",
                   "pos": "verb",
-                  "meaning": "allontanano"
+                  "meaning": "they move away"
                 },
                 {
                   "word": "con",
@@ -9198,13 +9198,13 @@ export const trovatoreAct1: Act = {
                   "word": "spade",
                   "lemma": "spada",
                   "pos": "noun",
-                  "meaning": "plural of spada"
+                  "meaning": "swords"
                 },
                 {
                   "word": "sguainate",
                   "lemma": "sguainare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "unsheathed"
                 },
                 {
                   "word": "Leonora",
@@ -9222,7 +9222,7 @@ export const trovatoreAct1: Act = {
                   "word": "priva",
                   "lemma": "privo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of privo"
+                  "meaning": "private"
                 },
                 {
                   "word": "di",
@@ -9234,7 +9234,7 @@ export const trovatoreAct1: Act = {
                   "word": "sentimenti",
                   "lemma": "sentimento",
                   "pos": "noun",
-                  "meaning": "plural of sentimento"
+                  "meaning": "feelings"
                 }
               ]
             }

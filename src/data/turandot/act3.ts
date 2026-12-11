@@ -69,7 +69,7 @@ export const turandotAct3: Act = {
                   "word": "dorma",
                   "lemma": "dormire",
                   "pos": "verb",
-                  "meaning": "let sleep / shall sleep (subjunctive)"
+                  "meaning": "sleep"
                 },
                 {
                   "word": "in",
@@ -106,7 +106,7 @@ export const turandotAct3: Act = {
                   "word": "dorma",
                   "lemma": "dormire",
                   "pos": "verb",
-                  "meaning": "inflection of dormire / first/second/third-person singular present subjunctive"
+                  "meaning": "sleep"
                 },
                 {
                   "word": "Nessun",
@@ -118,7 +118,7 @@ export const turandotAct3: Act = {
                   "word": "dorma",
                   "lemma": "dormire",
                   "pos": "verb",
-                  "meaning": "inflection of dormire / first/second/third-person singular present subjunctive"
+                  "meaning": "sleep"
                 }
               ],
               "grammarNote": "'None shall sleep! None shall sleep! You too, o Princess, in your cold room watch the stars that tremble with love and hope!' Calaf's glorious aria anticipating his dawn victory."
@@ -285,7 +285,7 @@ export const turandotAct3: Act = {
                   "word": "dorma",
                   "lemma": "dormire",
                   "pos": "verb",
-                  "meaning": "inflection of dormire / first/second/third-person singular present subjunctive"
+                  "meaning": "sleep"
                 },
                 {
                   "word": "Nessun",
@@ -297,7 +297,7 @@ export const turandotAct3: Act = {
                   "word": "dorma",
                   "lemma": "dormire",
                   "pos": "verb",
-                  "meaning": "inflection of dormire / first/second/third-person singular present subjunctive"
+                  "meaning": "sleep"
                 }
               ],
               "grammarNote": "'None shall sleep! None shall sleep! You too, o Princess, in your cold room watch the stars that tremble with love and hope!' Calaf's glorious aria anticipating his dawn victory."
@@ -354,13 +354,13 @@ export const turandotAct3: Act = {
                   "word": "fredda",
                   "lemma": "freddo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of freddo"
+                  "meaning": "cold"
                 },
                 {
                   "word": "stanza",
                   "lemma": "stanza",
                   "pos": "verb",
-                  "meaning": "stanza"
+                  "meaning": "room"
                 },
                 {
                   "word": "guardi",
@@ -397,7 +397,7 @@ export const turandotAct3: Act = {
                   "word": "tremano",
                   "lemma": "tremare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of tremare"
+                  "meaning": "they tremble"
                 },
                 {
                   "word": "d",
@@ -427,7 +427,7 @@ export const turandotAct3: Act = {
                   "word": "speranza",
                   "lemma": "speranza",
                   "pos": "verb",
-                  "meaning": "speranza"
+                  "meaning": "hope"
                 }
               ]
             },
@@ -599,7 +599,7 @@ export const turandotAct3: Act = {
                   "word": "splenderà",
                   "lemma": "splendere",
                   "pos": "verb",
-                  "meaning": "third-person singular future of splendere"
+                  "meaning": "it will shine"
                 }
               ]
             },
@@ -636,7 +636,7 @@ export const turandotAct3: Act = {
                   "word": "scioglierà",
                   "lemma": "sciogliere",
                   "pos": "verb",
-                  "meaning": "third-person singular future of sciogliere"
+                  "meaning": "will dissolve"
                 }
               ]
             },
@@ -747,7 +747,7 @@ export const turandotAct3: Act = {
                   "word": "dovrem",
                   "lemma": "dovrem",
                   "pos": "verb",
-                  "meaning": "apocopic form of dovremo"
+                  "meaning": "we should"
                 },
                 {
                   "word": "ahimè",
@@ -784,7 +784,7 @@ export const turandotAct3: Act = {
                   "word": "Dilegua",
                   "lemma": "dileguare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "Disappear"
                 },
                 {
                   "word": "o",
@@ -802,7 +802,7 @@ export const turandotAct3: Act = {
                   "word": "Tramontate",
                   "lemma": "tramontare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Set"
                 },
                 {
                   "word": "stelle",
@@ -833,13 +833,13 @@ export const turandotAct3: Act = {
                   "word": "vincerò",
                   "lemma": "vincere",
                   "pos": "verb",
-                  "meaning": "first-person singular future of vincere"
+                  "meaning": "I will win"
                 },
                 {
                   "word": "Vincerò",
                   "lemma": "vincere",
                   "pos": "verb",
-                  "meaning": "first-person singular future of vincere"
+                  "meaning": "I will win"
                 }
               ]
             }
@@ -888,7 +888,7 @@ export const turandotAct3: Act = {
                   "word": "abbassa",
                   "lemma": "abbassa",
                   "pos": "verb",
-                  "meaning": "abbassa"
+                  "meaning": "lower"
                 },
                 {
                   "word": "gli",
@@ -968,7 +968,7 @@ export const turandotAct3: Act = {
                   "word": "Uddisti",
                   "lemma": "Uddisti",
                   "pos": "noun",
-                  "meaning": "Uddisti"
+                  "meaning": "Uddists"
                 },
                 {
                   "word": "il",
@@ -998,7 +998,7 @@ export const turandotAct3: Act = {
                   "word": "vie",
                   "lemma": "vie",
                   "pos": "verb",
-                  "meaning": "vie"
+                  "meaning": "ways"
                 },
                 {
                   "word": "di",
@@ -1010,7 +1010,7 @@ export const turandotAct3: Act = {
                   "word": "Pekino",
                   "lemma": "Pekino",
                   "pos": "noun",
-                  "meaning": "Pekino"
+                  "meaning": "Beijing"
                 }
               ]
             },
@@ -1041,7 +1041,7 @@ export const turandotAct3: Act = {
                   "word": "batte",
                   "lemma": "batte",
                   "pos": "verb",
-                  "meaning": "batte"
+                  "meaning": "beats"
                 },
                 {
                   "word": "la",
@@ -1065,7 +1065,7 @@ export const turandotAct3: Act = {
                   "word": "grida",
                   "lemma": "grida",
                   "pos": "verb",
-                  "meaning": "grida"
+                  "meaning": "he shouts"
                 }
               ]
             },
@@ -1134,7 +1134,7 @@ export const turandotAct3: Act = {
                   "word": "sangue",
                   "lemma": "sangue",
                   "pos": "verb",
-                  "meaning": "sangue"
+                  "meaning": "blood"
                 }
               ]
             }
@@ -1282,7 +1282,7 @@ export const turandotAct3: Act = {
                   "word": "belle",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful (feminine plural)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "son",
@@ -1294,7 +1294,7 @@ export const turandotAct3: Act = {
                   "word": "belle",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful (feminine plural)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "fra",
@@ -1306,7 +1306,7 @@ export const turandotAct3: Act = {
                   "word": "luccenti",
                   "lemma": "luccenti",
                   "pos": "noun",
-                  "meaning": "luccenti"
+                  "meaning": "shiny"
                 },
                 {
                   "word": "veli",
@@ -1331,13 +1331,13 @@ export const turandotAct3: Act = {
                   "word": "Corpi",
                   "lemma": "corpo",
                   "pos": "noun",
-                  "meaning": "plural of corpo"
+                  "meaning": "Bodies"
                 },
                 {
                   "word": "flessuosi",
                   "lemma": "flessuoso",
                   "pos": "adjective",
-                  "meaning": "masculine plural of flessuoso"
+                  "meaning": "supple"
                 }
               ]
             }
@@ -1362,7 +1362,7 @@ export const turandotAct3: Act = {
                   "word": "ebbrezze",
                   "lemma": "ebbrezza",
                   "pos": "noun",
-                  "meaning": "plural of ebbrezza"
+                  "meaning": "intoxications"
                 },
                 {
                   "word": "e",
@@ -1374,7 +1374,7 @@ export const turandotAct3: Act = {
                   "word": "promesse",
                   "lemma": "promessa",
                   "pos": "noun",
-                  "meaning": "plural of promessa"
+                  "meaning": "promises"
                 },
                 {
                   "word": "d",
@@ -1386,13 +1386,13 @@ export const turandotAct3: Act = {
                   "word": "amplessi",
                   "lemma": "amplesso",
                   "pos": "noun",
-                  "meaning": "plural of amplesso"
+                  "meaning": "embraces"
                 },
                 {
                   "word": "prodigiosi",
                   "lemma": "prodigioso",
                   "pos": "adjective",
-                  "meaning": "masculine plural of prodigioso"
+                  "meaning": "prodigious"
                 }
               ]
             }
@@ -1448,7 +1448,7 @@ export const turandotAct3: Act = {
                   "word": "Ricchezze",
                   "lemma": "ricchezza",
                   "pos": "noun",
-                  "meaning": "plural of ricchezza"
+                  "meaning": "Riches"
                 },
                 {
                   "word": "Tutti",
@@ -1491,7 +1491,7 @@ export const turandotAct3: Act = {
                   "word": "Rompon",
                   "lemma": "rompon",
                   "pos": "verb",
-                  "meaning": "apocopic form of rompono"
+                  "meaning": "Rompon"
                 },
                 {
                   "word": "la",
@@ -1521,13 +1521,13 @@ export const turandotAct3: Act = {
                   "word": "fulgide",
                   "lemma": "fulgido",
                   "pos": "adjective",
-                  "meaning": "feminine plural of fulgido"
+                  "meaning": "shining"
                 },
                 {
                   "word": "gemme",
                   "lemma": "gemma",
                   "pos": "noun",
-                  "meaning": "plural of gemma"
+                  "meaning": "gems"
                 }
               ]
             },
@@ -1540,25 +1540,25 @@ export const turandotAct3: Act = {
                   "word": "Fuochi",
                   "lemma": "fuoco",
                   "pos": "noun",
-                  "meaning": "plural of fuoco"
+                  "meaning": "Fires"
                 },
                 {
                   "word": "azzurri",
                   "lemma": "azzurri",
                   "pos": "verb",
-                  "meaning": "azzurri"
+                  "meaning": "blue"
                 },
                 {
                   "word": "Verdi",
                   "lemma": "verde",
                   "pos": "adjective",
-                  "meaning": "plural of verde"
+                  "meaning": "Greens"
                 },
                 {
                   "word": "splendori",
                   "lemma": "splendore",
                   "pos": "noun",
-                  "meaning": "plural of splendore"
+                  "meaning": "splendors"
                 }
               ]
             },
@@ -1571,13 +1571,13 @@ export const turandotAct3: Act = {
                   "word": "Pallidi",
                   "lemma": "pallido",
                   "pos": "adjective",
-                  "meaning": "masculine plural of pallido"
+                  "meaning": "Pale"
                 },
                 {
                   "word": "giacinti",
                   "lemma": "giacinto",
                   "pos": "noun",
-                  "meaning": "plural of giacinto"
+                  "meaning": "hyacinths"
                 },
                 {
                   "word": "Le",
@@ -1589,13 +1589,13 @@ export const turandotAct3: Act = {
                   "word": "vampe",
                   "lemma": "vampa",
                   "pos": "noun",
-                  "meaning": "plural of vampa"
+                  "meaning": "blazes"
                 },
                 {
                   "word": "rosse",
                   "lemma": "rosse",
                   "pos": "verb",
-                  "meaning": "rosse"
+                  "meaning": "red"
                 },
                 {
                   "word": "dei",
@@ -1607,7 +1607,7 @@ export const turandotAct3: Act = {
                   "word": "rubini",
                   "lemma": "rubino",
                   "pos": "noun",
-                  "meaning": "plural of rubino"
+                  "meaning": "rubies"
                 }
               ]
             },
@@ -1626,7 +1626,7 @@ export const turandotAct3: Act = {
                   "word": "gocciole",
                   "lemma": "gocciola",
                   "pos": "noun",
-                  "meaning": "plural of gocciola"
+                  "meaning": "drips"
                 },
                 {
                   "word": "d",
@@ -1638,7 +1638,7 @@ export const turandotAct3: Act = {
                   "word": "astri",
                   "lemma": "astro",
                   "pos": "noun",
-                  "meaning": "plural of astro"
+                  "meaning": "stars"
                 }
               ]
             },
@@ -1694,7 +1694,7 @@ export const turandotAct3: Act = {
                   "word": "Nessuna",
                   "lemma": "nessuno",
                   "pos": "particle",
-                  "meaning": "feminine singular of nessuno"
+                  "meaning": "None"
                 },
                 {
                   "word": "ricchezza",
@@ -1824,13 +1824,13 @@ export const turandotAct3: Act = {
                   "word": "imperi",
                   "lemma": "impero and imperio",
                   "pos": "noun",
-                  "meaning": "plural of impero and imperio"
+                  "meaning": "empires"
                 },
                 {
                   "word": "favolosi",
                   "lemma": "favoloso",
                   "pos": "adjective",
-                  "meaning": "masculine plural of favoloso"
+                  "meaning": "fabulous"
                 }
               ]
             }
@@ -1941,7 +1941,7 @@ export const turandotAct3: Act = {
                   "word": "salviam",
                   "lemma": "salviam",
                   "pos": "verb",
-                  "meaning": "apocopic form of salviamo"
+                  "meaning": "save us"
                 }
               ]
             }
@@ -1984,7 +1984,7 @@ export const turandotAct3: Act = {
                   "word": "dissolvi",
                   "lemma": "dissolvere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "dissolve"
                 }
               ]
             }
@@ -2106,13 +2106,13 @@ export const turandotAct3: Act = {
                   "word": "orrendi",
                   "lemma": "orrendo",
                   "pos": "adjective",
-                  "meaning": "masculine plural of orrendo"
+                  "meaning": "horrendous"
                 },
                 {
                   "word": "martiri",
                   "lemma": "martire",
                   "pos": "noun",
-                  "meaning": "plural of martire"
+                  "meaning": "martyrs"
                 },
                 {
                   "word": "la",
@@ -2130,7 +2130,7 @@ export const turandotAct3: Act = {
                   "word": "inventi",
                   "lemma": "inventare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "invent"
                 }
               ]
             },
@@ -2155,7 +2155,7 @@ export const turandotAct3: Act = {
                   "word": "rimani",
                   "lemma": "rimanere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "stay"
                 },
                 {
                   "word": "e",
@@ -2179,7 +2179,7 @@ export const turandotAct3: Act = {
                   "word": "sveli",
                   "lemma": "svelare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "reveal"
                 },
                 {
                   "word": "il",
@@ -2203,7 +2203,7 @@ export const turandotAct3: Act = {
                   "word": "perduti",
                   "lemma": "perduto",
                   "pos": "adjective",
-                  "meaning": "masculine plural of perduto"
+                  "meaning": "lost"
                 }
               ]
             },
@@ -2284,7 +2284,7 @@ export const turandotAct3: Act = {
                   "word": "ferri",
                   "lemma": "ferro",
                   "pos": "noun",
-                  "meaning": "plural of ferro / fetters"
+                  "meaning": "irons"
                 },
                 {
                   "word": "aguzzi",
@@ -2302,13 +2302,13 @@ export const turandotAct3: Act = {
                   "word": "irte",
                   "lemma": "irto",
                   "pos": "adjective",
-                  "meaning": "feminine plural of irto"
+                  "meaning": "bristling"
                 },
                 {
                   "word": "ruote",
                   "lemma": "ruota",
                   "pos": "noun",
-                  "meaning": "plural of ruota"
+                  "meaning": "wheels"
                 }
               ]
             },
@@ -2345,7 +2345,7 @@ export const turandotAct3: Act = {
                   "word": "tenaglie",
                   "lemma": "tenaglia",
                   "pos": "noun",
-                  "meaning": "plural of tenaglia / pincers, pliers, tongs"
+                  "meaning": "tongs"
                 }
               ]
             },
@@ -2376,7 +2376,7 @@ export const turandotAct3: Act = {
                   "word": "sorso",
                   "lemma": "sorso",
                   "pos": "verb",
-                  "meaning": "sorso"
+                  "meaning": "sip"
                 },
                 {
                   "word": "a",
@@ -2388,7 +2388,7 @@ export const turandotAct3: Act = {
                   "word": "sorso",
                   "lemma": "sorso",
                   "pos": "verb",
-                  "meaning": "sorso"
+                  "meaning": "sip"
                 }
               ]
             },
@@ -2407,7 +2407,7 @@ export const turandotAct3: Act = {
                   "word": "farci",
                   "lemma": "farci",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive fare with ci / to simulate; to act; to pretend"
+                  "meaning": "do it"
                 },
                 {
                   "word": "morire",
@@ -2432,19 +2432,19 @@ export const turandotAct3: Act = {
                   "word": "Inutili",
                   "lemma": "inutile",
                   "pos": "adjective",
-                  "meaning": "plural of inutile"
+                  "meaning": "Useless"
                 },
                 {
                   "word": "preghiere",
                   "lemma": "preghiere",
                   "pos": "verb",
-                  "meaning": "preghiere"
+                  "meaning": "prayers"
                 },
                 {
                   "word": "Inutili",
                   "lemma": "inutile",
                   "pos": "adjective",
-                  "meaning": "plural of inutile"
+                  "meaning": "Useless"
                 },
                 {
                   "word": "minacce",
@@ -2463,7 +2463,7 @@ export const turandotAct3: Act = {
                   "word": "Crollasse",
                   "lemma": "crollare",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect subjunctive of crollare"
+                  "meaning": "Collapsed"
                 },
                 {
                   "word": "il",
@@ -2555,7 +2555,7 @@ export const turandotAct3: Act = {
                   "word": "Morrai",
                   "lemma": "morire",
                   "pos": "verb",
-                  "meaning": "second-person singular future of morire"
+                  "meaning": "You will die"
                 },
                 {
                   "word": "prima",
@@ -2585,7 +2585,7 @@ export const turandotAct3: Act = {
                   "word": "maledetto",
                   "lemma": "maledetto",
                   "pos": "verb",
-                  "meaning": "maledetto"
+                  "meaning": "damn"
                 }
               ]
             },
@@ -2598,7 +2598,7 @@ export const turandotAct3: Act = {
                   "word": "Morrai",
                   "lemma": "morire",
                   "pos": "verb",
-                  "meaning": "second-person singular future of morire"
+                  "meaning": "You will die"
                 },
                 {
                   "word": "prima",
@@ -2628,7 +2628,7 @@ export const turandotAct3: Act = {
                   "word": "spietato",
                   "lemma": "spietato",
                   "pos": "adjective",
-                  "meaning": "merciless, ruthless, pitiless, cruel / fierce, bitter, relentless"
+                  "meaning": "merciless, ruthless, pitiless, cruel"
                 },
                 {
                   "word": "crudele",
@@ -2782,7 +2782,7 @@ export const turandotAct3: Act = {
                   "word": "Ignorano",
                   "lemma": "ignorare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of ignorare"
+                  "meaning": "They ignore"
                 },
                 {
                   "word": "il",
@@ -2846,7 +2846,7 @@ export const turandotAct3: Act = {
                   "word": "parlavano",
                   "lemma": "parlare",
                   "pos": "verb",
-                  "meaning": "third-person plural imperfect indicative of parlare"
+                  "meaning": "they talked"
                 },
                 {
                   "word": "con",
@@ -2877,7 +2877,7 @@ export const turandotAct3: Act = {
                   "word": "Lasciateli",
                   "lemma": "lasciateli",
                   "pos": "verb",
-                  "meaning": "compound of lasciate, the second-person plural imperative form of lasciare, with li"
+                  "meaning": "Leave them"
                 }
               ]
             }
@@ -2896,7 +2896,7 @@ export const turandotAct3: Act = {
                   "word": "Conoscono",
                   "lemma": "conoscere",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of conoscere"
+                  "meaning": "They know"
                 },
                 {
                   "word": "il",
@@ -2939,7 +2939,7 @@ export const turandotAct3: Act = {
                   "word": "colti",
                   "lemma": "colto",
                   "pos": "adjective",
-                  "meaning": "masculine plural of colto"
+                  "meaning": "cultured"
                 }
               ]
             }
@@ -2964,7 +2964,7 @@ export const turandotAct3: Act = {
                   "word": "erravano",
                   "lemma": "errare",
                   "pos": "verb",
-                  "meaning": "third-person plural imperfect indicative of errare"
+                  "meaning": "they were wrong"
                 },
                 {
                   "word": "là",
@@ -3032,7 +3032,7 @@ export const turandotAct3: Act = {
                   "word": "divina",
                   "lemma": "divina",
                   "pos": "verb",
-                  "meaning": "divina"
+                  "meaning": "divine"
                 },
                 {
                   "word": "Il",
@@ -3093,13 +3093,13 @@ export const turandotAct3: Act = {
                   "word": "bocche",
                   "lemma": "bocca",
                   "pos": "noun",
-                  "meaning": "plural of bocca"
+                  "meaning": "mouths"
                 },
                 {
                   "word": "silenti",
                   "lemma": "silente",
                   "pos": "adjective",
-                  "meaning": "plural of silente"
+                  "meaning": "silent"
                 }
               ]
             },
@@ -3124,7 +3124,7 @@ export const turandotAct3: Act = {
                   "word": "ferri",
                   "lemma": "ferro",
                   "pos": "noun",
-                  "meaning": "plural of ferro / fetters"
+                  "meaning": "irons"
                 },
                 {
                   "word": "per",
@@ -3136,7 +3136,7 @@ export const turandotAct3: Act = {
                   "word": "schiodar",
                   "lemma": "schiodar",
                   "pos": "verb",
-                  "meaning": "apocopic form of schiodare"
+                  "meaning": "take off"
                 },
                 {
                   "word": "quei",
@@ -3160,7 +3160,7 @@ export const turandotAct3: Act = {
                   "word": "uncini",
                   "lemma": "uncinare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "hooks"
                 }
               ]
             },
@@ -3185,7 +3185,7 @@ export const turandotAct3: Act = {
                   "word": "strappar",
                   "lemma": "strappar",
                   "pos": "verb",
-                  "meaning": "apocopic form of strappare"
+                  "meaning": "tear"
                 },
                 {
                   "word": "quel",
@@ -3338,7 +3338,7 @@ export const turandotAct3: Act = {
                   "word": "conoscono",
                   "lemma": "conoscere",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of conoscere"
+                  "meaning": "they know"
                 }
               ]
             }
@@ -3473,7 +3473,7 @@ export const turandotAct3: Act = {
                   "word": "sola",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone (feminine)"
+                  "meaning": "alone"
                 },
                 {
                   "word": "so",
@@ -3516,7 +3516,7 @@ export const turandotAct3: Act = {
                   "word": "salva",
                   "lemma": "salva",
                   "pos": "noun",
-                  "meaning": "discharge of an unloaded gun, often for celebratory purposes; volley, salvo / loud collective manifestation of approval or disapproval; salvo, volley, storm"
+                  "meaning": "discharge of an unloaded gun, often for celebratory purposes; volley, salvo"
                 },
                 {
                   "word": "l",
@@ -3534,7 +3534,7 @@ export const turandotAct3: Act = {
                   "word": "svanì",
                   "lemma": "svanire",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of svanire"
+                  "meaning": "vanished"
                 }
               ]
             }
@@ -3645,7 +3645,7 @@ export const turandotAct3: Act = {
                   "word": "suprema",
                   "lemma": "supremo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of supremo"
+                  "meaning": "supreme"
                 },
                 {
                   "word": "delizia",
@@ -3657,7 +3657,7 @@ export const turandotAct3: Act = {
                   "word": "tenerlo",
                   "lemma": "tenerlo",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive tenere with lo"
+                  "meaning": "keep it"
                 },
                 {
                   "word": "segreto",
@@ -3682,7 +3682,7 @@ export const turandotAct3: Act = {
                   "word": "possederlo",
                   "lemma": "possederlo",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive possedere with lo"
+                  "meaning": "own it"
                 },
                 {
                   "word": "io",
@@ -3694,7 +3694,7 @@ export const turandotAct3: Act = {
                   "word": "sola",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone (feminine)"
+                  "meaning": "alone"
                 }
               ]
             }
@@ -3719,7 +3719,7 @@ export const turandotAct3: Act = {
                   "word": "legata",
                   "lemma": "legato",
                   "pos": "adjective",
-                  "meaning": "feminine singular of legato"
+                  "meaning": "tied"
                 },
                 {
                   "word": "Sia",
@@ -3731,7 +3731,7 @@ export const turandotAct3: Act = {
                   "word": "straziata",
                   "lemma": "straziato",
                   "pos": "verb",
-                  "meaning": "feminine singular of straziato"
+                  "meaning": "heartbroken"
                 }
               ]
             },
@@ -3781,7 +3781,7 @@ export const turandotAct3: Act = {
                   "word": "Sconterete",
                   "lemma": "scontare",
                   "pos": "verb",
-                  "meaning": "second-person plural future of scontare"
+                  "meaning": "You will pay"
                 },
                 {
                   "word": "le",
@@ -3799,7 +3799,7 @@ export const turandotAct3: Act = {
                   "word": "lagrime",
                   "lemma": "lagrima",
                   "pos": "noun",
-                  "meaning": "plural of lagrima"
+                  "meaning": "tears"
                 }
               ]
             },
@@ -3812,7 +3812,7 @@ export const turandotAct3: Act = {
                   "word": "Sconterete",
                   "lemma": "scontare",
                   "pos": "verb",
-                  "meaning": "second-person plural future of scontare"
+                  "meaning": "You will pay"
                 },
                 {
                   "word": "i",
@@ -3830,7 +3830,7 @@ export const turandotAct3: Act = {
                   "word": "tormenti",
                   "lemma": "tormentare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "torments"
                 }
               ]
             }
@@ -3849,7 +3849,7 @@ export const turandotAct3: Act = {
                   "word": "Tenetelo",
                   "lemma": "tenetelo",
                   "pos": "verb",
-                  "meaning": "compound of tenete, the second-person plural imperative form of tenere, with lo"
+                  "meaning": "Keep it"
                 }
               ]
             }
@@ -3880,7 +3880,7 @@ export const turandotAct3: Act = {
                   "word": "parlerò",
                   "lemma": "parlare",
                   "pos": "verb",
-                  "meaning": "first-person singular future of parlare"
+                  "meaning": "I'll talk"
                 }
               ]
             }
@@ -4011,7 +4011,7 @@ export const turandotAct3: Act = {
                   "word": "obbedir",
                   "lemma": "obbedir",
                   "pos": "verb",
-                  "meaning": "apocopic form of obbedire"
+                  "meaning": "obey"
                 },
                 {
                   "word": "non",
@@ -4029,7 +4029,7 @@ export const turandotAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 }
               ]
             }
@@ -4054,7 +4054,7 @@ export const turandotAct3: Act = {
                   "word": "gridi",
                   "lemma": "gridi",
                   "pos": "verb",
-                  "meaning": "gridi"
+                  "meaning": "you shout"
                 }
               ]
             }
@@ -4073,7 +4073,7 @@ export const turandotAct3: Act = {
                   "word": "Lasciatela",
                   "lemma": "lasciatela",
                   "pos": "verb",
-                  "meaning": "compound of lasciate, the second-person plural imperative form of lasciare, with la"
+                  "meaning": "Leave her"
                 }
               ]
             }
@@ -4128,7 +4128,7 @@ export const turandotAct3: Act = {
                   "word": "fan",
                   "lemma": "fan",
                   "pos": "noun",
-                  "meaning": "fan"
+                  "meaning": "fans"
                 },
                 {
                   "word": "male",
@@ -4178,7 +4178,7 @@ export const turandotAct3: Act = {
                   "word": "Stringete",
                   "lemma": "stringere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Tighten"
                 },
                 {
                   "word": "ma",
@@ -4190,7 +4190,7 @@ export const turandotAct3: Act = {
                   "word": "chiudetemi",
                   "lemma": "chiudere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative (mi: me)"
+                  "meaning": "close me"
                 },
                 {
                   "word": "la",
@@ -4239,7 +4239,7 @@ export const turandotAct3: Act = {
                   "word": "senta",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "listen"
                 },
                 {
                   "word": "Non",
@@ -4251,7 +4251,7 @@ export const turandotAct3: Act = {
                   "word": "resisto",
                   "lemma": "resistere",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of resistere"
+                  "meaning": "I resist"
                 },
                 {
                   "word": "più",
@@ -4319,7 +4319,7 @@ export const turandotAct3: Act = {
                   "word": "lasciata",
                   "lemma": "lasciare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "left"
                 },
                 {
                   "word": "Parla",
@@ -4350,7 +4350,7 @@ export const turandotAct3: Act = {
                   "word": "morrò",
                   "lemma": "morirò",
                   "pos": "verb",
-                  "meaning": "literary form of morirò"
+                  "meaning": "I will die"
                 }
               ]
             }
@@ -4375,7 +4375,7 @@ export const turandotAct3: Act = {
                   "word": "pose",
                   "lemma": "posa",
                   "pos": "noun",
-                  "meaning": "plural of posa"
+                  "meaning": "poses"
                 },
                 {
                   "word": "tanta",
@@ -4542,7 +4542,7 @@ export const turandotAct3: Act = {
                   "word": "strazi",
                   "lemma": "straziare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "torments"
                 },
                 {
                   "word": "son",
@@ -4554,7 +4554,7 @@ export const turandotAct3: Act = {
                   "word": "dolcezze",
                   "lemma": "dolcezze",
                   "pos": "verb",
-                  "meaning": "dolcezze"
+                  "meaning": "sweets"
                 },
                 {
                   "word": "per",
@@ -4597,7 +4597,7 @@ export const turandotAct3: Act = {
                   "word": "dono",
                   "lemma": "dono",
                   "pos": "verb",
-                  "meaning": "dono"
+                  "meaning": "gift"
                 },
                 {
                   "word": "al",
@@ -4634,7 +4634,7 @@ export const turandotAct3: Act = {
                   "word": "tacendo",
                   "lemma": "tacere",
                   "pos": "verb",
-                  "meaning": "gerund of tacere"
+                  "meaning": "keeping silent"
                 },
                 {
                   "word": "io",
@@ -4725,7 +4725,7 @@ export const turandotAct3: Act = {
                   "word": "perdo",
                   "lemma": "perdere",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of perdere"
+                  "meaning": "I lose"
                 },
                 {
                   "word": "tutto",
@@ -4762,7 +4762,7 @@ export const turandotAct3: Act = {
                   "word": "speranza",
                   "lemma": "speranza",
                   "pos": "verb",
-                  "meaning": "speranza"
+                  "meaning": "hope"
                 }
               ]
             },
@@ -4775,13 +4775,13 @@ export const turandotAct3: Act = {
                   "word": "Legatemi",
                   "lemma": "legatemi",
                   "pos": "verb",
-                  "meaning": "legatemi"
+                  "meaning": "Tie me up"
                 },
                 {
                   "word": "Straziatemi",
                   "lemma": "straziare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative/subjunctive / second-person plural imperative (mi: me)"
+                  "meaning": "Torment me"
                 }
               ]
             },
@@ -4794,7 +4794,7 @@ export const turandotAct3: Act = {
                   "word": "Tormenti",
                   "lemma": "tormentare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "Torments"
                 },
                 {
                   "word": "e",
@@ -4806,13 +4806,13 @@ export const turandotAct3: Act = {
                   "word": "spasimi",
                   "lemma": "spasimare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "spasms"
                 },
                 {
                   "word": "date",
                   "lemma": "dare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "dates"
                 },
                 {
                   "word": "a",
@@ -4855,7 +4855,7 @@ export const turandotAct3: Act = {
                   "word": "suprema",
                   "lemma": "supremo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of supremo"
+                  "meaning": "supreme"
                 },
                 {
                   "word": "del",
@@ -4892,7 +4892,7 @@ export const turandotAct3: Act = {
                   "word": "Strappatele",
                   "lemma": "strappare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative (tele: tele)"
+                  "meaning": "Tear them off"
                 },
                 {
                   "word": "il",
@@ -4923,7 +4923,7 @@ export const turandotAct3: Act = {
                   "word": "Chiamate",
                   "lemma": "chiamare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Calls"
                 },
                 {
                   "word": "Pu-Tin-Pao",
@@ -4954,13 +4954,13 @@ export const turandotAct3: Act = {
                   "word": "Maledetto",
                   "lemma": "maledetto",
                   "pos": "verb",
-                  "meaning": "maledetto"
+                  "meaning": "Cursed"
                 },
                 {
                   "word": "Maledetto",
                   "lemma": "maledetto",
                   "pos": "verb",
-                  "meaning": "maledetto"
+                  "meaning": "Cursed"
                 }
               ]
             }
@@ -5034,7 +5034,7 @@ export const turandotAct3: Act = {
                   "word": "messa",
                   "lemma": "messa",
                   "pos": "verb",
-                  "meaning": "messa"
+                  "meaning": "mass"
                 },
                 {
                   "word": "alla",
@@ -5046,7 +5046,7 @@ export const turandotAct3: Act = {
                   "word": "tortura",
                   "lemma": "tortura",
                   "pos": "verb",
-                  "meaning": "tortura"
+                  "meaning": "torture"
                 }
               ]
             }
@@ -5071,7 +5071,7 @@ export const turandotAct3: Act = {
                   "word": "tortura",
                   "lemma": "tortura",
                   "pos": "verb",
-                  "meaning": "tortura"
+                  "meaning": "torture"
                 },
                 {
                   "word": "Sì",
@@ -5114,7 +5114,7 @@ export const turandotAct3: Act = {
                   "word": "tortura",
                   "lemma": "tortura",
                   "pos": "verb",
-                  "meaning": "tortura"
+                  "meaning": "torture"
                 }
               ]
             }
@@ -5145,7 +5145,7 @@ export const turandotAct3: Act = {
                   "word": "resisto",
                   "lemma": "resistere",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of resistere"
+                  "meaning": "I resist"
                 },
                 {
                   "word": "Ho",
@@ -5182,7 +5182,7 @@ export const turandotAct3: Act = {
                   "word": "Lasciatemi",
                   "lemma": "lasciatemi",
                   "pos": "verb",
-                  "meaning": "compound of lasciate, the second-person plural imperative form of lasciare, with mi"
+                  "meaning": "Leave me"
                 },
                 {
                   "word": "passare",
@@ -5244,7 +5244,7 @@ export const turandotAct3: Act = {
                   "word": "ascoltami",
                   "lemma": "ascoltami",
                   "pos": "verb",
-                  "meaning": "compound of ascolta, the second-person singular imperative form of ascoltare, with mi"
+                  "meaning": "listen to me"
                 }
               ]
             },
@@ -5331,7 +5331,7 @@ export const turandotAct3: Act = {
                   "word": "amerai",
                   "lemma": "amare",
                   "pos": "verb",
-                  "meaning": "second-person singular future of amare"
+                  "meaning": "you will love"
                 },
                 {
                   "word": "anche",
@@ -5374,7 +5374,7 @@ export const turandotAct3: Act = {
                   "word": "aurora",
                   "lemma": "aurora",
                   "pos": "verb",
-                  "meaning": "aurora"
+                  "meaning": "dawn"
                 },
                 {
                   "word": "io",
@@ -5392,7 +5392,7 @@ export const turandotAct3: Act = {
                   "word": "stanca",
                   "lemma": "stanca",
                   "pos": "verb",
-                  "meaning": "stanca"
+                  "meaning": "tired"
                 },
                 {
                   "word": "gli",
@@ -5503,7 +5503,7 @@ export const turandotAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Parla",
@@ -5558,7 +5558,7 @@ export const turandotAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Tu",
@@ -5576,7 +5576,7 @@ export const turandotAct3: Act = {
                   "word": "morta",
                   "lemma": "morire",
                   "pos": "adjective",
-                  "meaning": "dead (feminine)"
+                  "meaning": "dead"
                 },
                 {
                   "word": "o",
@@ -5594,7 +5594,7 @@ export const turandotAct3: Act = {
                   "word": "piccola",
                   "lemma": "piccolo",
                   "pos": "adjective",
-                  "meaning": "little / small (feminine)"
+                  "meaning": "small"
                 },
                 {
                   "word": "Liù",
@@ -5625,7 +5625,7 @@ export const turandotAct3: Act = {
                   "word": "Sorgi",
                   "lemma": "sorgere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "Arise"
                 }
               ]
             },
@@ -5748,7 +5748,7 @@ export const turandotAct3: Act = {
                   "word": "colomba",
                   "lemma": "colomba",
                   "pos": "noun",
-                  "meaning": "dove / a traditional Italian Easter cake baked in the shape of a dove"
+                  "meaning": "dove"
                 }
               ]
             }
@@ -5785,7 +5785,7 @@ export const turandotAct3: Act = {
                   "word": "morta",
                   "lemma": "morire",
                   "pos": "adjective",
-                  "meaning": "dead (feminine)"
+                  "meaning": "dead"
                 }
               ]
             }
@@ -5804,13 +5804,13 @@ export const turandotAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Delitto",
                   "lemma": "delitto",
                   "pos": "noun",
-                  "meaning": "crime, offence/offense, felony, misdemeanour / murder, homicide"
+                  "meaning": "crime, offence/offense, felony, misdemeanour"
                 },
                 {
                   "word": "orrendo",
@@ -5828,7 +5828,7 @@ export const turandotAct3: Act = {
                   "word": "espieremo",
                   "lemma": "espiare",
                   "pos": "verb",
-                  "meaning": "first-person plural future of espiare"
+                  "meaning": "we will atone"
                 },
                 {
                   "word": "tutti",
@@ -5859,7 +5859,7 @@ export const turandotAct3: Act = {
                   "word": "offesa",
                   "lemma": "offesa",
                   "pos": "verb",
-                  "meaning": "offesa"
+                  "meaning": "offended"
                 },
                 {
                   "word": "si",
@@ -5871,7 +5871,7 @@ export const turandotAct3: Act = {
                   "word": "vendicherà",
                   "lemma": "vendicare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of vendicare"
+                  "meaning": "he will avenge"
                 }
               ]
             }
@@ -5896,7 +5896,7 @@ export const turandotAct3: Act = {
                   "word": "dolente",
                   "lemma": "dolere",
                   "pos": "verb",
-                  "meaning": "present participle of dolere"
+                  "meaning": "sore"
                 },
                 {
                   "word": "non",
@@ -5908,7 +5908,7 @@ export const turandotAct3: Act = {
                   "word": "farci",
                   "lemma": "farci",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive fare with ci / to simulate; to act; to pretend"
+                  "meaning": "do it"
                 },
                 {
                   "word": "del",
@@ -5939,7 +5939,7 @@ export const turandotAct3: Act = {
                   "word": "sdegnosa",
                   "lemma": "sdegnoso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of sdegnoso"
+                  "meaning": "disdainful"
                 },
                 {
                   "word": "perdona",
@@ -6001,13 +6001,13 @@ export const turandotAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "camminiamo",
                   "lemma": "camminare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "let's walk"
                 },
                 {
                   "word": "insieme",
@@ -6148,7 +6148,7 @@ export const turandotAct3: Act = {
                   "word": "seguirò",
                   "lemma": "seguire",
                   "pos": "verb",
-                  "meaning": "first-person singular future of seguire"
+                  "meaning": "I will follow"
                 },
                 {
                   "word": "per",
@@ -6332,7 +6332,7 @@ export const turandotAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "per",
@@ -6418,13 +6418,13 @@ export const turandotAct3: Act = {
                   "word": "fanciulla",
                   "lemma": "fanciulla",
                   "pos": "verb",
-                  "meaning": "fanciulla"
+                  "meaning": "girl"
                 },
                 {
                   "word": "spenta",
                   "lemma": "spento",
                   "pos": "verb",
-                  "meaning": "feminine singular of spento"
+                  "meaning": "turned off"
                 },
                 {
                   "word": "pesa",
@@ -6566,7 +6566,7 @@ export const turandotAct3: Act = {
                   "word": "Oblia",
                   "lemma": "oblia",
                   "pos": "noun",
-                  "meaning": "alternative form of oblio"
+                  "meaning": "Forget"
                 },
                 {
                   "word": "Liù",
@@ -6674,7 +6674,7 @@ export const turandotAct3: Act = {
                   "word": "scendi",
                   "lemma": "scendere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "come down"
                 },
                 {
                   "word": "giù",
@@ -6705,13 +6705,13 @@ export const turandotAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "solleva",
                   "lemma": "sollevare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "lift"
                 },
                 {
                   "word": "quel",
@@ -6767,7 +6767,7 @@ export const turandotAct3: Act = {
                   "word": "sangue",
                   "lemma": "sangue",
                   "pos": "verb",
-                  "meaning": "sangue"
+                  "meaning": "blood"
                 },
                 {
                   "word": "che",
@@ -6785,7 +6785,7 @@ export const turandotAct3: Act = {
                   "word": "sparso",
                   "lemma": "spargere",
                   "pos": "verb",
-                  "meaning": "past participle of spargere"
+                  "meaning": "scattered"
                 },
                 {
                   "word": "per",
@@ -6828,7 +6828,7 @@ export const turandotAct3: Act = {
                   "word": "osi",
                   "lemma": "oso",
                   "pos": "adjective",
-                  "meaning": "masculine plural of oso"
+                  "meaning": "you dare"
                 },
                 {
                   "word": "straniero",
@@ -6846,7 +6846,7 @@ export const turandotAct3: Act = {
                   "word": "umana",
                   "lemma": "umano",
                   "pos": "adjective",
-                  "meaning": "feminine singular of umano"
+                  "meaning": "human"
                 },
                 {
                   "word": "non",
@@ -6901,7 +6901,7 @@ export const turandotAct3: Act = {
                   "word": "libera",
                   "lemma": "libero",
                   "pos": "adjective",
-                  "meaning": "feminine singular of libero"
+                  "meaning": "free"
                 },
                 {
                   "word": "e",
@@ -6913,7 +6913,7 @@ export const turandotAct3: Act = {
                   "word": "pura",
                   "lemma": "puro",
                   "pos": "adjective",
-                  "meaning": "feminine singular of puro"
+                  "meaning": "pure"
                 }
               ]
             },
@@ -6932,7 +6932,7 @@ export const turandotAct3: Act = {
                   "word": "stringi",
                   "lemma": "stringere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "tighten"
                 },
                 {
                   "word": "il",
@@ -7102,13 +7102,13 @@ export const turandotAct3: Act = {
                   "word": "brucianti",
                   "lemma": "bruciante",
                   "pos": "verb",
-                  "meaning": "plural of bruciante"
+                  "meaning": "burning"
                 },
                 {
                   "word": "stringerò",
                   "lemma": "stringere",
                   "pos": "verb",
-                  "meaning": "first-person singular future of stringere"
+                  "meaning": "I will tighten"
                 }
               ]
             },
@@ -7127,7 +7127,7 @@ export const turandotAct3: Act = {
                   "word": "lembi",
                   "lemma": "lembo",
                   "pos": "noun",
-                  "meaning": "plural of lembo"
+                  "meaning": "flaps"
                 },
                 {
                   "word": "d",
@@ -7194,13 +7194,13 @@ export const turandotAct3: Act = {
                   "word": "fremente",
                   "lemma": "fremere",
                   "pos": "verb",
-                  "meaning": "present participle of fremere"
+                  "meaning": "quivering"
                 },
                 {
                   "word": "premerò",
                   "lemma": "premere",
                   "pos": "verb",
-                  "meaning": "first-person singular future of premere"
+                  "meaning": "I'll press"
                 },
                 {
                   "word": "su",
@@ -7262,13 +7262,13 @@ export const turandotAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "sentirti",
                   "lemma": "sentirti",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive sentire with ti"
+                  "meaning": "feel you"
                 },
                 {
                   "word": "viva",
@@ -7465,13 +7465,13 @@ export const turandotAct3: Act = {
                   "word": "rinnoverà",
                   "lemma": "rinnovare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of rinnovare"
+                  "meaning": "will renew"
                 },
                 {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "no",
@@ -7539,7 +7539,7 @@ export const turandotAct3: Act = {
                   "word": "toccar",
                   "lemma": "toccar",
                   "pos": "verb",
-                  "meaning": "apocopic form of toccare"
+                  "meaning": "touch"
                 },
                 {
                   "word": "straniero",
@@ -7686,7 +7686,7 @@ export const turandotAct3: Act = {
                   "word": "Perduta",
                   "lemma": "perduto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of perduto"
+                  "meaning": "Lost"
                 }
               ]
             }
@@ -7735,7 +7735,7 @@ export const turandotAct3: Act = {
                   "word": "mattutino",
                   "lemma": "mattutino",
                   "pos": "verb",
-                  "meaning": "mattutino"
+                  "meaning": "morning"
                 }
               ]
             },
@@ -7785,7 +7785,7 @@ export const turandotAct3: Act = {
                   "word": "seni",
                   "lemma": "seno",
                   "pos": "noun",
-                  "meaning": "plural of seno"
+                  "meaning": "breasts"
                 },
                 {
                   "word": "tuoi",
@@ -7822,7 +7822,7 @@ export const turandotAct3: Act = {
                   "word": "treman",
                   "lemma": "treman",
                   "pos": "verb",
-                  "meaning": "apocopic form of tremano"
+                  "meaning": "tremble"
                 },
                 {
                   "word": "sul",
@@ -7957,7 +7957,7 @@ export const turandotAct3: Act = {
                   "word": "vincesti",
                   "lemma": "vincere",
                   "pos": "verb",
-                  "meaning": "second-person singular past historic of vincere"
+                  "meaning": "you won"
                 }
               ]
             }
@@ -8019,7 +8019,7 @@ export const turandotAct3: Act = {
                   "word": "tramonta",
                   "lemma": "tramontare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "sets"
                 }
               ]
             }
@@ -8386,7 +8386,7 @@ export const turandotAct3: Act = {
                   "word": "incomincia",
                   "lemma": "incominciare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "begins"
                 }
               ]
             }
@@ -8460,7 +8460,7 @@ export const turandotAct3: Act = {
                   "word": "risplende",
                   "lemma": "risplendere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of risplendere"
+                  "meaning": "shines"
                 }
               ]
             },
@@ -8479,7 +8479,7 @@ export const turandotAct3: Act = {
                   "word": "incanto",
                   "lemma": "incanto",
                   "pos": "verb",
-                  "meaning": "incanto"
+                  "meaning": "enchantment"
                 },
                 {
                   "word": "del",
@@ -8559,7 +8559,7 @@ export const turandotAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Del",
@@ -8645,7 +8645,7 @@ export const turandotAct3: Act = {
                   "word": "sentito",
                   "lemma": "sentito",
                   "pos": "verb",
-                  "meaning": "sentito"
+                  "meaning": "heard"
                 },
                 {
                   "word": "il",
@@ -8768,7 +8768,7 @@ export const turandotAct3: Act = {
                   "word": "spregiati",
                   "lemma": "spregiato",
                   "pos": "adjective",
-                  "meaning": "masculine plural of spregiato"
+                  "meaning": "despised"
                 },
                 {
                   "word": "Ma",
@@ -8786,7 +8786,7 @@ export const turandotAct3: Act = {
                   "word": "temuto",
                   "lemma": "temere",
                   "pos": "verb",
-                  "meaning": "past participle of temere"
+                  "meaning": "feared"
                 },
                 {
                   "word": "te",
@@ -8853,7 +8853,7 @@ export const turandotAct3: Act = {
                   "word": "eroi",
                   "lemma": "eroe",
                   "pos": "noun",
-                  "meaning": "plural of eroe"
+                  "meaning": "heroes"
                 }
               ]
             },
@@ -8902,7 +8902,7 @@ export const turandotAct3: Act = {
                   "word": "superba",
                   "lemma": "superbo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of superbo"
+                  "meaning": "superb"
                 },
                 {
                   "word": "certezza",
@@ -9007,7 +9007,7 @@ export const turandotAct3: Act = {
                   "word": "Tormentata",
                   "lemma": "tormentato",
                   "pos": "verb",
-                  "meaning": "feminine singular of tormentato"
+                  "meaning": "Tormented"
                 },
                 {
                   "word": "e",
@@ -9037,13 +9037,13 @@ export const turandotAct3: Act = {
                   "word": "terrori",
                   "lemma": "terrore",
                   "pos": "noun",
-                  "meaning": "plural of terrore"
+                  "meaning": "terrors"
                 },
                 {
                   "word": "uguali",
                   "lemma": "uguale",
                   "pos": "adjective",
-                  "meaning": "plural of uguale"
+                  "meaning": "equal"
                 }
               ]
             },
@@ -9056,7 +9056,7 @@ export const turandotAct3: Act = {
                   "word": "vincerti",
                   "lemma": "vincerti",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive vincere with ti"
+                  "meaning": "win you"
                 },
                 {
                   "word": "o",
@@ -9105,7 +9105,7 @@ export const turandotAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Vinta",
@@ -9135,7 +9135,7 @@ export const turandotAct3: Act = {
                   "word": "alta",
                   "lemma": "alto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of alto"
+                  "meaning": "high"
                 },
                 {
                   "word": "prova",
@@ -9252,7 +9252,7 @@ export const turandotAct3: Act = {
                   "word": "chiedevi",
                   "lemma": "chiedere",
                   "pos": "verb",
-                  "meaning": "second-person singular imperfect indicative of chiedere"
+                  "meaning": "you asked"
                 },
                 {
                   "word": "Ora",
@@ -9320,7 +9320,7 @@ export const turandotAct3: Act = {
                   "word": "Parti",
                   "lemma": "parte",
                   "pos": "noun",
-                  "meaning": "plural of parte"
+                  "meaning": "Leave"
                 },
                 {
                   "word": "straniero",
@@ -9436,7 +9436,7 @@ export const turandotAct3: Act = {
                   "word": "tremi",
                   "lemma": "tremare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "you tremble"
                 },
                 {
                   "word": "se",
@@ -9454,7 +9454,7 @@ export const turandotAct3: Act = {
                   "word": "sfioro",
                   "lemma": "sfiorare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of sfiorare"
+                  "meaning": "I touch"
                 }
               ]
             },
@@ -9479,7 +9479,7 @@ export const turandotAct3: Act = {
                   "word": "sbianchi",
                   "lemma": "sbiancare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "you whiten"
                 },
                 {
                   "word": "se",
@@ -9509,7 +9509,7 @@ export const turandotAct3: Act = {
                   "word": "perdermi",
                   "lemma": "perdermi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive perdere with mi"
+                  "meaning": "get lost"
                 },
                 {
                   "word": "se",
@@ -9570,7 +9570,7 @@ export const turandotAct3: Act = {
                   "word": "insiem",
                   "lemma": "insiem",
                   "pos": "noun",
-                  "meaning": "insiem"
+                  "meaning": "together"
                 },
                 {
                   "word": "ti",
@@ -9582,7 +9582,7 @@ export const turandotAct3: Act = {
                   "word": "dono",
                   "lemma": "dono",
                   "pos": "verb",
-                  "meaning": "dono"
+                  "meaning": "gift"
                 }
               ]
             },
@@ -9766,7 +9766,7 @@ export const turandotAct3: Act = {
                   "word": "Squillan",
                   "lemma": "squillan",
                   "pos": "verb",
-                  "meaning": "apocopic form of squillano"
+                  "meaning": "Squillan"
                 },
                 {
                   "word": "le",
@@ -9778,7 +9778,7 @@ export const turandotAct3: Act = {
                   "word": "trombe",
                   "lemma": "tromba",
                   "pos": "noun",
-                  "meaning": "plural of tromba"
+                  "meaning": "trumpets"
                 }
               ]
             }
@@ -9950,7 +9950,7 @@ export const turandotAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Calaf",
@@ -10293,7 +10293,7 @@ export const turandotAct3: Act = {
                   "word": "felicità",
                   "lemma": "felicità",
                   "pos": "noun",
-                  "meaning": "felicità"
+                  "meaning": "happiness"
                 }
               ]
             },

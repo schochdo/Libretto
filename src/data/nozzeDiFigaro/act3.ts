@@ -137,7 +137,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "confusa",
                   "lemma": "confuso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of confuso"
+                  "meaning": "confused"
                 },
                 {
                   "word": "un",
@@ -161,7 +161,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "salta",
                   "lemma": "saltare",
                   "pos": "verb",
-                  "meaning": "third-person singular present / second-person singular imperative"
+                  "meaning": "jump"
                 }
               ]
             },
@@ -192,7 +192,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "giardino...un",
                   "lemma": "giardino...un",
                   "pos": "noun",
-                  "meaning": "giardino...un"
+                  "meaning": "garden...a"
                 },
                 {
                   "word": "altro",
@@ -241,7 +241,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "desso",
                   "lemma": "desso",
                   "pos": "pronoun",
-                  "meaning": "alternative form of esso"
+                  "meaning": "now"
                 }
               ]
             },
@@ -278,7 +278,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Potrebbe",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "third-person singular conditional of potere"
+                  "meaning": "It could"
                 },
                 {
                   "word": "forse",
@@ -303,7 +303,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "alternative form of di"
+                  "meaning": "de"
                 },
                 {
                   "word": "miei",
@@ -315,19 +315,19 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "vassalli...a",
                   "lemma": "vassalli...a",
                   "pos": "noun",
-                  "meaning": "vassalli...a"
+                  "meaning": "vassals...a"
                 },
                 {
                   "word": "simil",
                   "lemma": "simil",
                   "pos": "noun",
-                  "meaning": "simil"
+                  "meaning": "similar"
                 },
                 {
                   "word": "razza",
                   "lemma": "razza",
                   "pos": "verb",
-                  "meaning": "razza"
+                  "meaning": "race"
                 }
               ]
             },
@@ -389,7 +389,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "che",
@@ -419,7 +419,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "offende",
                   "lemma": "offendere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of offendere"
+                  "meaning": "offends"
                 }
               ]
             },
@@ -438,7 +438,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "rispetta",
                   "lemma": "rispettare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "respect"
                 },
                 {
                   "word": "troppo",
@@ -548,7 +548,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "errore",
                   "lemma": "errore",
                   "pos": "noun",
-                  "meaning": "mistake, error, slip, howler, blunder, goof / wandering;  moral deviation"
+                  "meaning": "mistake, error, slip, howler, blunder, goof"
                 }
               ]
             }
@@ -594,7 +594,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "digli",
                   "lemma": "digli",
                   "pos": "verb",
-                  "meaning": "compound of di, the second-person singular imperative form of dire, with gli"
+                  "meaning": "tell him"
                 }
               ]
             },
@@ -619,7 +619,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "attenda",
                   "lemma": "attendere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "wait"
                 },
                 {
                   "word": "in",
@@ -653,7 +653,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Saprò",
                   "lemma": "sapere",
                   "pos": "verb",
-                  "meaning": "first-person singular future of sapere"
+                  "meaning": "I'll know"
                 },
                 {
                   "word": "se",
@@ -733,7 +733,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "mandato",
                   "lemma": "mandato",
                   "pos": "noun",
-                  "meaning": "mandate, charge, commission, task / warrant, order, writ, summons"
+                  "meaning": "mandate, charge, commission, task"
                 },
                 {
                   "word": "Basilio",
@@ -864,7 +864,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "andarci",
                   "lemma": "andarci",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive andare with ci"
+                  "meaning": "go there"
                 },
                 {
                   "word": "io",
@@ -876,7 +876,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "medesma",
                   "lemma": "medesmo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of medesmo"
+                  "meaning": "same"
                 }
               ]
             }
@@ -914,13 +914,13 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "dovrebbe",
                   "lemma": "dovere",
                   "pos": "verb",
-                  "meaning": "third-person singular conditional of dovere"
+                  "meaning": "it should"
                 },
                 {
                   "word": "ritornar",
                   "lemma": "ritornar",
                   "pos": "verb",
-                  "meaning": "apocopic form of ritornare"
+                  "meaning": "return"
                 }
               ]
             }
@@ -957,7 +957,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "oso",
                   "lemma": "oso",
                   "pos": "verb",
-                  "meaning": "oso"
+                  "meaning": "I dare"
                 }
               ]
             }
@@ -1081,7 +1081,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "tradito",
                   "lemma": "tradire",
                   "pos": "verb",
-                  "meaning": "past participle of tradire"
+                  "meaning": "betrayed"
                 }
               ]
             },
@@ -1161,7 +1161,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "sposar",
                   "lemma": "sposare",
                   "pos": "verb",
-                  "meaning": "to cause  to get married, to give a spouse to, to marry / to embrace, to espouse, to join"
+                  "meaning": "to cause  to get married, to give a spouse to, to marry"
                 },
                 {
                   "word": "la",
@@ -1223,7 +1223,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "bramate",
                   "lemma": "bramare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "crave"
                 }
               ]
             }
@@ -1365,13 +1365,13 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "soliti",
                   "lemma": "solito",
                   "pos": "adjective",
-                  "meaning": "masculine plural of solito"
+                  "meaning": "usual"
                 },
                 {
                   "word": "vapori",
                   "lemma": "vapore",
                   "pos": "noun",
-                  "meaning": "plural of vapore"
+                  "meaning": "vapors"
                 }
               ]
             },
@@ -1420,7 +1420,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "odori",
                   "lemma": "odore",
                   "pos": "noun",
-                  "meaning": "plural of odore / herbs"
+                  "meaning": "odors"
                 }
               ]
             }
@@ -1470,7 +1470,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "riporto",
                   "lemma": "riporgere",
                   "pos": "verb",
-                  "meaning": "past participle of riporgere"
+                  "meaning": "carryover"
                 }
               ]
             }
@@ -1489,7 +1489,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "no",
@@ -1514,7 +1514,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Ritenerlo",
                   "lemma": "ritenerlo",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive ritenere with lo"
+                  "meaning": "Consider it"
                 },
                 {
                   "word": "per",
@@ -1582,7 +1582,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "mali",
                   "lemma": "mali",
                   "pos": "noun",
-                  "meaning": "Mali"
+                  "meaning": "evils"
                 }
               ]
             },
@@ -1607,7 +1607,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "triviali",
                   "lemma": "triviale",
                   "pos": "adjective",
-                  "meaning": "plural of triviale"
+                  "meaning": "trivial"
                 }
               ]
             }
@@ -1693,7 +1693,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "ottenerlo",
                   "lemma": "ottenerlo",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive ottenere with lo"
+                  "meaning": "get it"
                 }
               ]
             }
@@ -1712,7 +1712,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Pagando",
                   "lemma": "pagare",
                   "pos": "verb",
-                  "meaning": "gerund of pagare"
+                  "meaning": "Paying"
                 },
                 {
                   "word": "Marcellina",
@@ -1761,7 +1761,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "prometteste",
                   "lemma": "promettere",
                   "pos": "verb",
-                  "meaning": "second-person plural past historic / second-person plural imperfect subjunctive"
+                  "meaning": "you promised"
                 }
               ]
             }
@@ -1798,7 +1798,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "promisi",
                   "lemma": "promisi",
                   "pos": "verb",
-                  "meaning": "promisi"
+                  "meaning": "I promised"
                 },
                 {
                   "word": "quando",
@@ -1823,7 +1823,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Credea",
                   "lemma": "Credea",
                   "pos": "noun",
-                  "meaning": "Credea"
+                  "meaning": "He believed"
                 },
                 {
                   "word": "d",
@@ -1835,7 +1835,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "averlo",
                   "lemma": "averlo",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive avere with lo"
+                  "meaning": "have it"
                 },
                 {
                   "word": "inteso",
@@ -1891,7 +1891,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "intendermi",
                   "lemma": "intendermi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive intendere with mi"
+                  "meaning": "understand me"
                 },
                 {
                   "word": "voi",
@@ -2181,7 +2181,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "piace",
                   "lemma": "piace",
                   "pos": "verb",
-                  "meaning": "piace"
+                  "meaning": "like it"
                 },
                 {
                   "word": "a",
@@ -2199,7 +2199,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "verrò",
                   "lemma": "verrò",
                   "pos": "noun",
-                  "meaning": "verrò"
+                  "meaning": "I'll come"
                 }
               ]
             }
@@ -2236,7 +2236,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "mancherai",
                   "lemma": "mancare",
                   "pos": "verb",
-                  "meaning": "second-person singular future of mancare"
+                  "meaning": "you will be missed"
                 }
               ]
             }
@@ -2323,7 +2323,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "pieno",
                   "lemma": "pieno",
                   "pos": "verb",
-                  "meaning": "pieno"
+                  "meaning": "full"
                 },
                 {
                   "word": "di",
@@ -2366,7 +2366,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Scusatemi",
                   "lemma": "scusatemi",
                   "pos": "verb",
-                  "meaning": "compound of scusate, the second-person plural imperative form of scusare, with mi"
+                  "meaning": "Excuse me"
                 },
                 {
                   "word": "se",
@@ -2403,7 +2403,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "intendete",
                   "lemma": "intendere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "you mean"
                 },
                 {
                   "word": "amor",
@@ -2471,7 +2471,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "austera",
                   "lemma": "austero",
                   "pos": "adjective",
-                  "meaning": "feminine singular of austero"
+                  "meaning": "austere"
                 }
               ]
             }
@@ -2588,7 +2588,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "parlò",
                   "lemma": "parlare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of parlare"
+                  "meaning": "spoke"
                 }
               ]
             }
@@ -2632,7 +2632,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "abbiam",
                   "lemma": "abbiam",
                   "pos": "verb",
-                  "meaning": "apocopic form of abbiamo"
+                  "meaning": "we have"
                 },
                 {
                   "word": "noi",
@@ -2681,7 +2681,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "vero",
                   "lemma": "vero",
                   "pos": "verb",
-                  "meaning": "vero"
+                  "meaning": "true"
                 },
                 {
                   "word": "è",
@@ -2693,7 +2693,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "vero",
                   "lemma": "vero",
                   "pos": "verb",
-                  "meaning": "vero"
+                  "meaning": "true"
                 }
               ]
             },
@@ -2718,7 +2718,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "prometti",
                   "lemma": "promettere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "promise"
                 },
                 {
                   "word": "poi",
@@ -2749,7 +2749,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "manchi",
                   "lemma": "manco",
                   "pos": "adjective",
-                  "meaning": "masculine plural of manco"
+                  "meaning": "miss you"
                 },
                 {
                   "word": "oh",
@@ -2798,7 +2798,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "attenderà",
                   "lemma": "attendere",
                   "pos": "verb",
-                  "meaning": "third-person singular future of attendere"
+                  "meaning": "will wait"
                 },
                 {
                   "word": "il",
@@ -2847,7 +2847,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "pretesto",
                   "lemma": "pretesto",
                   "pos": "verb",
-                  "meaning": "pretesto"
+                  "meaning": "pretext"
                 }
               ]
             },
@@ -2915,7 +2915,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Carissima",
                   "lemma": "carissimo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of carissimo"
+                  "meaning": "Dearest"
                 }
               ]
             }
@@ -2994,7 +2994,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Forbitevi",
                   "lemma": "forbito",
                   "pos": "verb",
-                  "meaning": "feminine plural of forbito (vi: you)"
+                  "meaning": "Sober yourselves"
                 },
                 {
                   "word": "la",
@@ -3101,7 +3101,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "avvocato",
                   "lemma": "avvocato",
                   "pos": "noun",
-                  "meaning": "lawyer, counsel, solicitor, barrister / advocate, defender, intercessor"
+                  "meaning": "lawyer, counsel, solicitor, barrister"
                 }
               ]
             },
@@ -3159,7 +3159,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Cos'è",
                   "lemma": "cos'è",
                   "pos": "noun",
-                  "meaning": "cos'è"
+                  "meaning": "What is it"
                 },
                 {
                   "word": "nato",
@@ -3274,7 +3274,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Perfidi",
                   "lemma": "perfido",
                   "pos": "adjective",
-                  "meaning": "masculine plural of perfido"
+                  "meaning": "Wicked"
                 },
                 {
                   "word": "Io",
@@ -3317,7 +3317,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "punirvi",
                   "lemma": "punirvi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive punire with vi"
+                  "meaning": "punish you"
                 },
                 {
                   "word": "A",
@@ -3384,7 +3384,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "pagasse",
                   "lemma": "pagare",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect subjunctive of pagare"
+                  "meaning": "would pay"
                 }
               ]
             },
@@ -3409,7 +3409,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "pretendente",
                   "lemma": "pretendere",
                   "pos": "verb",
-                  "meaning": "present participle of pretendere"
+                  "meaning": "pretender"
                 }
               ]
             },
@@ -3422,7 +3422,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Pagarla",
                   "lemma": "pagarla",
                   "pos": "verb",
-                  "meaning": "to pay / Used other than figuratively or idiomatically: compound of the infinitive pagare with la."
+                  "meaning": "Pay it"
                 },
                 {
                   "word": "In",
@@ -3513,7 +3513,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "ricusa",
                   "lemma": "ricusare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "he refuses"
                 }
               ]
             },
@@ -3569,7 +3569,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Coltivando",
                   "lemma": "coltivare",
                   "pos": "verb",
-                  "meaning": "gerund of coltivare"
+                  "meaning": "Cultivating"
                 },
                 {
                   "word": "l",
@@ -3625,7 +3625,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "giova",
                   "lemma": "giova",
                   "pos": "verb",
-                  "meaning": "giova"
+                  "meaning": "good"
                 },
                 {
                   "word": "a",
@@ -3680,7 +3680,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Vedrò",
                   "lemma": "vedrò",
                   "pos": "noun",
-                  "meaning": "vedrò"
+                  "meaning": "I'll see"
                 },
                 {
                   "word": "mentre",
@@ -3810,7 +3810,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Vedrò",
                   "lemma": "vedrò",
                   "pos": "noun",
-                  "meaning": "vedrò"
+                  "meaning": "I'll see"
                 },
                 {
                   "word": "per",
@@ -3847,7 +3847,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "unita",
                   "lemma": "unito",
                   "pos": "verb",
-                  "meaning": "feminine singular of unito"
+                  "meaning": "united"
                 },
                 {
                   "word": "a",
@@ -3902,7 +3902,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "destò",
                   "lemma": "destare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of destare"
+                  "meaning": "woke up"
                 },
                 {
                   "word": "un",
@@ -3970,7 +3970,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "no",
@@ -3982,7 +3982,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "lasciarti",
                   "lemma": "lasciarti",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive lasciare with ti"
+                  "meaning": "leave you"
                 },
                 {
                   "word": "in",
@@ -4050,7 +4050,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "nascesti",
                   "lemma": "nascere",
                   "pos": "verb",
-                  "meaning": "second-person singular past historic of nascere"
+                  "meaning": "you were born"
                 },
                 {
                   "word": "audace",
@@ -4180,13 +4180,13 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "speranza",
                   "lemma": "speranza",
                   "pos": "verb",
-                  "meaning": "speranza"
+                  "meaning": "hope"
                 },
                 {
                   "word": "sola",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone (feminine)"
+                  "meaning": "alone"
                 }
               ]
             },
@@ -4205,7 +4205,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "vendette",
                   "lemma": "vendetta",
                   "pos": "noun",
-                  "meaning": "plural of vendetta"
+                  "meaning": "he sold"
                 },
                 {
                   "word": "mie",
@@ -4236,7 +4236,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "consola",
                   "lemma": "consolare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "console"
                 }
               ]
             },
@@ -4255,7 +4255,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "giubilar",
                   "lemma": "giubilare",
                   "pos": "verb",
-                  "meaning": "to rejoice / to send off, to retire  after long service; to pension"
+                  "meaning": "to rejoice"
                 },
                 {
                   "word": "mi",
@@ -4302,7 +4302,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "decisa",
                   "lemma": "deciso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of deciso"
+                  "meaning": "determined"
                 },
                 {
                   "word": "la",
@@ -4333,7 +4333,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "pagarla",
                   "lemma": "pagarla",
                   "pos": "verb",
-                  "meaning": "to pay / Used other than figuratively or idiomatically: compound of the infinitive pagare with la."
+                  "meaning": "pay it"
                 },
                 {
                   "word": "o",
@@ -4345,7 +4345,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "sposarla",
                   "lemma": "sposarla",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive sposare with la"
+                  "meaning": "marry her"
                 },
                 {
                   "word": "ora",
@@ -4357,7 +4357,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "ammutite",
                   "lemma": "ammutire",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "silenced"
                 }
               ]
             }
@@ -4481,7 +4481,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "adoro",
                   "lemma": "adorare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of adorare"
+                  "meaning": "I love it"
                 }
               ]
             }
@@ -4568,7 +4568,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "pagar",
                   "lemma": "pagar",
                   "pos": "verb",
-                  "meaning": "apocopic form of pagare"
+                  "meaning": "pay"
                 },
                 {
                   "word": "o",
@@ -4580,7 +4580,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "sposar",
                   "lemma": "sposare",
                   "pos": "verb",
-                  "meaning": "to cause  to get married, to give a spouse to, to marry / to embrace, to espouse, to join"
+                  "meaning": "to cause  to get married, to give a spouse to, to marry"
                 },
                 {
                   "word": "bravo",
@@ -4660,7 +4660,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "superba",
                   "lemma": "superbo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of superbo"
+                  "meaning": "superb"
                 },
                 {
                   "word": "sentenza",
@@ -4697,7 +4697,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "superba",
                   "lemma": "superbo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of superbo"
+                  "meaning": "superb"
                 }
               ]
             }
@@ -4728,7 +4728,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "vendicati",
                   "lemma": "vendicato",
                   "pos": "verb",
-                  "meaning": "masculine plural of vendicato"
+                  "meaning": "take revenge"
                 }
               ]
             }
@@ -4815,7 +4815,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "pagarla",
                   "lemma": "pagarla",
                   "pos": "verb",
-                  "meaning": "to pay / Used other than figuratively or idiomatically: compound of the infinitive pagare with la."
+                  "meaning": "pay it"
                 },
                 {
                   "word": "o",
@@ -4827,7 +4827,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "sposarla",
                   "lemma": "sposarla",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive sposare with la"
+                  "meaning": "marry her"
                 },
                 {
                   "word": "Lei",
@@ -4851,7 +4851,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "prestati",
                   "lemma": "prestato",
                   "pos": "verb",
-                  "meaning": "masculine plural of prestato"
+                  "meaning": "lent"
                 }
               ]
             },
@@ -4876,13 +4876,13 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "pezzi",
                   "lemma": "pezzi",
                   "pos": "verb",
-                  "meaning": "pezzi"
+                  "meaning": "pieces"
                 },
                 {
                   "word": "duri",
                   "lemma": "duro",
                   "pos": "adjective",
-                  "meaning": "masculine plural of duro"
+                  "meaning": "hard"
                 }
               ]
             }
@@ -4944,7 +4944,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "alternative form of di"
+                  "meaning": "de"
                 },
                 {
                   "word": "miei",
@@ -4956,13 +4956,13 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "nobili",
                   "lemma": "nobile",
                   "pos": "adjective",
-                  "meaning": "plural of nobile"
+                  "meaning": "nobles"
                 },
                 {
                   "word": "parenti",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "relatives"
                 }
               ]
             }
@@ -5030,7 +5030,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "cercarli",
                   "lemma": "cercarli",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive cercare with li"
+                  "meaning": "look for them"
                 }
               ]
             },
@@ -5067,7 +5067,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "spero",
                   "lemma": "spero",
                   "pos": "verb",
-                  "meaning": "spero"
+                  "meaning": "I hope"
                 },
                 {
                   "word": "di",
@@ -5079,7 +5079,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "trovarli",
                   "lemma": "trovarli",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive trovare with li"
+                  "meaning": "find them"
                 }
               ]
             }
@@ -5104,7 +5104,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "bambin",
                   "lemma": "bambina",
                   "pos": "noun",
-                  "meaning": "plural of bambina"
+                  "meaning": "child"
                 },
                 {
                   "word": "trovato",
@@ -5153,7 +5153,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "rubato",
                   "lemma": "rubare",
                   "pos": "verb",
-                  "meaning": "past participle of rubare"
+                  "meaning": "stolen"
                 }
               ]
             }
@@ -5278,7 +5278,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "gemme",
                   "lemma": "gemma",
                   "pos": "noun",
-                  "meaning": "plural of gemma"
+                  "meaning": "gems"
                 },
                 {
                   "word": "e",
@@ -5296,7 +5296,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "ricamati",
                   "lemma": "ricamato",
                   "pos": "adjective",
-                  "meaning": "masculine plural of ricamato"
+                  "meaning": "embroidered"
                 },
                 {
                   "word": "panni",
@@ -5333,7 +5333,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "teneri",
                   "lemma": "tenero",
                   "pos": "adjective",
-                  "meaning": "masculine plural of tenero"
+                  "meaning": "tender"
                 },
                 {
                   "word": "anni",
@@ -5358,13 +5358,13 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "ritrovaro",
                   "lemma": "ritrovaro",
                   "pos": "noun",
-                  "meaning": "ritrovaro"
+                  "meaning": "I will find myself again"
                 },
                 {
                   "word": "addosso",
                   "lemma": "addosso",
                   "pos": "verb",
-                  "meaning": "addosso"
+                  "meaning": "on"
                 },
                 {
                   "word": "i",
@@ -5376,7 +5376,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "masnadieri",
                   "lemma": "masnadiere",
                   "pos": "noun",
-                  "meaning": "plural of masnadiere / plural of masnadiero"
+                  "meaning": "robbers"
                 }
               ]
             },
@@ -5395,13 +5395,13 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "gl'indizi",
                   "lemma": "gl'indizi",
                   "pos": "noun",
-                  "meaning": "gl'indizi"
+                  "meaning": "the clues"
                 },
                 {
                   "word": "veri",
                   "lemma": "vero",
                   "pos": "adjective",
-                  "meaning": "masculine plural of vero"
+                  "meaning": "true"
                 }
               ]
             },
@@ -5524,7 +5524,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "impressa",
                   "lemma": "impresso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of impresso"
+                  "meaning": "imprinted"
                 },
                 {
                   "word": "al",
@@ -5579,7 +5579,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "chi'l",
                   "lemma": "chi'l",
                   "pos": "noun",
-                  "meaning": "chi'l"
+                  "meaning": "who'l"
                 },
                 {
                   "word": "disse",
@@ -6025,7 +6025,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Riconosci",
                   "lemma": "riconoscere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative of riconoscere"
+                  "meaning": "Recognize"
                 },
                 {
                   "word": "in",
@@ -6321,7 +6321,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "seguir",
                   "lemma": "seguire",
                   "pos": "verb",
-                  "meaning": "seguire"
+                  "meaning": "follow"
                 }
               ]
             }
@@ -6401,7 +6401,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "partir",
                   "lemma": "partir",
                   "pos": "verb",
-                  "meaning": "apocopic form of partire"
+                  "meaning": "leave"
                 }
               ]
             },
@@ -6464,13 +6464,13 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Parenti",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "Relatives"
                 },
                 {
                   "word": "amati",
                   "lemma": "amati",
                   "pos": "verb",
-                  "meaning": "compound of ama, the second-person singular imperative form of amare, with ti"
+                  "meaning": "beloved"
                 }
               ]
             }
@@ -6491,7 +6491,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Alto,alto",
                   "lemma": "Alto,alto",
                   "pos": "noun",
-                  "meaning": "Alto,alto"
+                  "meaning": "Tall, tall"
                 },
                 {
                   "word": "signor",
@@ -6522,7 +6522,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "doppie",
                   "lemma": "doppio",
                   "pos": "adjective",
-                  "meaning": "feminine plural of doppio"
+                  "meaning": "double"
                 },
                 {
                   "word": "son",
@@ -6559,7 +6559,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "pagar",
                   "lemma": "pagar",
                   "pos": "verb",
-                  "meaning": "apocopic form of pagare"
+                  "meaning": "pay"
                 },
                 {
                   "word": "vengo",
@@ -6602,7 +6602,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "porlo",
                   "lemma": "porlo",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive porre with lo"
+                  "meaning": "ask it"
                 },
                 {
                   "word": "in",
@@ -6614,7 +6614,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "libertà",
                   "lemma": "libertà",
                   "pos": "noun",
-                  "meaning": "libertà"
+                  "meaning": "freedom"
                 }
               ]
             },
@@ -6670,7 +6670,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "sappiam",
                   "lemma": "sapere",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative of sapere / first-person plural present subjunctive"
+                  "meaning": "we know"
                 },
                 {
                   "word": "com'è",
@@ -6701,7 +6701,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "osservate",
                   "lemma": "osservare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "observe"
                 },
                 {
                   "word": "un",
@@ -6781,7 +6781,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "giusti",
                   "lemma": "giusto",
                   "pos": "adjective",
-                  "meaning": "masculine plural of giusto"
+                  "meaning": "right"
                 },
                 {
                   "word": "Dei",
@@ -6851,7 +6851,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "arresta",
                   "lemma": "arrestare",
                   "pos": "verb",
-                  "meaning": "third-person singular present / second-person singular imperative"
+                  "meaning": "arrest"
                 }
               ]
             },
@@ -7047,7 +7047,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "smanio",
                   "lemma": "smaniare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of smaniare"
+                  "meaning": "I'm eager"
                 },
                 {
                   "word": "dal",
@@ -7078,7 +7078,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "destino",
                   "lemma": "destino",
                   "pos": "verb",
-                  "meaning": "destino"
+                  "meaning": "destiny"
                 },
                 {
                   "word": "a",
@@ -7121,7 +7121,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Freme",
                   "lemma": "freme",
                   "pos": "verb",
-                  "meaning": "freme"
+                  "meaning": "Tremble"
                 },
                 {
                   "word": "e",
@@ -7164,7 +7164,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "destino",
                   "lemma": "destino",
                   "pos": "verb",
-                  "meaning": "destino"
+                  "meaning": "destiny"
                 },
                 {
                   "word": "gliela",
@@ -7201,7 +7201,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "smanio",
                   "lemma": "smaniare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of smaniare"
+                  "meaning": "I'm eager"
                 },
                 {
                   "word": "dal",
@@ -7287,7 +7287,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "calmate",
                   "lemma": "calmare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "calm down"
                 }
               ]
             },
@@ -7337,7 +7337,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "abbracciate",
                   "lemma": "abbracciare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative/subjunctive / second-person plural imperative"
+                  "meaning": "hug"
                 }
               ]
             },
@@ -8213,7 +8213,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "rimoti",
                   "lemma": "rimare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of rimare (ti: thee / you)"
+                  "meaning": "remote"
                 },
                 {
                   "word": "egli",
@@ -8342,7 +8342,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "doppie",
                   "lemma": "doppio",
                   "pos": "adjective",
-                  "meaning": "feminine plural of doppio"
+                  "meaning": "double"
                 },
                 {
                   "word": "saranno",
@@ -8404,7 +8404,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "danar",
                   "lemma": "danaro",
                   "pos": "noun",
-                  "meaning": "alternative form of denaro (“money”)"
+                  "meaning": "money"
                 },
                 {
                   "word": "che",
@@ -8545,13 +8545,13 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Bravi",
                   "lemma": "bravo",
                   "pos": "adjective",
-                  "meaning": "masculine plural of bravo"
+                  "meaning": "Well done"
                 },
                 {
                   "word": "gittate",
                   "lemma": "gittata",
                   "pos": "noun",
-                  "meaning": "plural of gittata"
+                  "meaning": "throw"
                 },
                 {
                   "word": "pur",
@@ -8600,7 +8600,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Voliamo",
                   "lemma": "volare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "Let's fly"
                 },
                 {
                   "word": "ad",
@@ -8661,7 +8661,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "zio",
                   "lemma": "zio",
                   "pos": "verb",
-                  "meaning": "zio"
+                  "meaning": "uncle"
                 }
               ]
             },
@@ -8704,7 +8704,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "contenta",
                   "lemma": "contento",
                   "pos": "adjective",
-                  "meaning": "feminine singular of contento"
+                  "meaning": "happy"
                 }
               ]
             },
@@ -8804,7 +8804,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "schiatti",
                   "lemma": "schiattare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "damn"
                 },
                 {
                   "word": "il",
@@ -8834,7 +8834,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "gusto",
                   "lemma": "gusto",
                   "pos": "verb",
-                  "meaning": "gusto"
+                  "meaning": "taste"
                 },
                 {
                   "word": "mio",
@@ -8925,7 +8925,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "ritroverai",
                   "lemma": "ritrovare",
                   "pos": "verb",
-                  "meaning": "second-person singular future of ritrovare"
+                  "meaning": "you will find again"
                 }
               ]
             },
@@ -8950,13 +8950,13 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "belle",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful (feminine plural)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "ragazze",
                   "lemma": "ragazze",
                   "pos": "verb",
-                  "meaning": "ragazze"
+                  "meaning": "girls"
                 },
                 {
                   "word": "del",
@@ -9042,7 +9042,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "se",
@@ -9189,7 +9189,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "maraviglia",
                   "lemma": "maraviglia",
                   "pos": "noun",
-                  "meaning": "alternative form of meraviglia"
+                  "meaning": "marvel"
                 },
                 {
                   "word": "e",
@@ -9269,7 +9269,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "vestirti",
                   "lemma": "vestirti",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive vestire with ti"
+                  "meaning": "get dressed"
                 },
                 {
                   "word": "come",
@@ -9300,13 +9300,13 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "insiem",
                   "lemma": "insiem",
                   "pos": "noun",
-                  "meaning": "insiem"
+                  "meaning": "together"
                 },
                 {
                   "word": "andrem",
                   "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "first-person plural future of andare"
+                  "meaning": "andrem"
                 },
                 {
                   "word": "poi",
@@ -9337,7 +9337,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "alternative form of di"
+                  "meaning": "de"
                 },
                 {
                   "word": "fiori",
@@ -9355,7 +9355,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "madamina",
                   "lemma": "madamina",
                   "pos": "noun",
-                  "meaning": "madamina"
+                  "meaning": "madam"
                 }
               ]
             },
@@ -9368,7 +9368,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "fidati",
                   "lemma": "fidato",
                   "pos": "verb",
-                  "meaning": "masculine plural of fidato"
+                  "meaning": "trust me"
                 },
                 {
                   "word": "oh",
@@ -9452,7 +9452,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "ansiosa",
                   "lemma": "ansioso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of ansioso"
+                  "meaning": "anxious"
                 }
               ]
             },
@@ -9502,7 +9502,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "accolse",
                   "lemma": "accogliere",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of accogliere"
+                  "meaning": "he welcomed"
                 },
                 {
                   "word": "la",
@@ -9655,7 +9655,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Cangiando",
                   "lemma": "cangiare",
                   "pos": "verb",
-                  "meaning": "gerund of cangiare"
+                  "meaning": "Changing"
                 },
                 {
                   "word": "i",
@@ -9832,7 +9832,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "ridotta",
                   "lemma": "ridotta",
                   "pos": "noun",
-                  "meaning": "fort, redoubt / set of gears to give a low range; an extra gear for more torque and less speed"
+                  "meaning": "fort, redoubt"
                 }
               ]
             },
@@ -9881,7 +9881,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "avermi",
                   "lemma": "avermi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive avere with mi"
+                  "meaning": "have me"
                 }
               ]
             },
@@ -9955,7 +9955,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "sdegni",
                   "lemma": "sdegno",
                   "pos": "noun",
-                  "meaning": "plural of sdegno"
+                  "meaning": "disdain"
                 }
               ]
             },
@@ -9974,19 +9974,19 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "amata",
                   "lemma": "amato",
                   "pos": "verb",
-                  "meaning": "feminine singular of amato"
+                  "meaning": "beloved"
                 },
                 {
                   "word": "indi",
                   "lemma": "indio",
                   "pos": "adjective",
-                  "meaning": "masculine plural of indio"
+                  "meaning": "then"
                 },
                 {
                   "word": "offesa",
                   "lemma": "offesa",
                   "pos": "verb",
-                  "meaning": "offesa"
+                  "meaning": "offended"
                 },
                 {
                   "word": "e",
@@ -10004,7 +10004,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "tradita",
                   "lemma": "tradito",
                   "pos": "verb",
-                  "meaning": "feminine singular of tradito"
+                  "meaning": "betrayed"
                 }
               ]
             },
@@ -10017,7 +10017,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "fammi",
                   "lemma": "fammi",
                   "pos": "verb",
-                  "meaning": "compound of fa', the second-person singular imperative form of fare, with mi"
+                  "meaning": "do me"
                 },
                 {
                   "word": "or",
@@ -10059,7 +10059,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "aita",
                   "lemma": "aitare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "help"
                 }
               ]
             },
@@ -10090,7 +10090,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "bei",
                   "lemma": "bei",
                   "pos": "verb",
-                  "meaning": "bei"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "momenti",
@@ -10153,7 +10153,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "andaro",
                   "lemma": "andaro",
                   "pos": "noun",
-                  "meaning": "andaro"
+                  "meaning": "I'll go"
                 },
                 {
                   "word": "i",
@@ -10165,7 +10165,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "giuramenti",
                   "lemma": "giuramento",
                   "pos": "noun",
-                  "meaning": "plural of giuramento"
+                  "meaning": "oaths"
                 }
               ]
             },
@@ -10196,7 +10196,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "menzogner",
                   "lemma": "menzognero",
                   "pos": "adjective",
-                  "meaning": "feminine plural of menzognero"
+                  "meaning": "liar"
                 }
               ]
             },
@@ -10233,7 +10233,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "pianti",
                   "lemma": "pianto",
                   "pos": "noun",
-                  "meaning": "plural of pianto"
+                  "meaning": "cry"
                 },
                 {
                   "word": "e",
@@ -10288,7 +10288,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "cangiò",
                   "lemma": "cangiare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of cangiare"
+                  "meaning": "changed"
                 }
               ]
             },
@@ -10362,7 +10362,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "trapassò",
                   "lemma": "trapassare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of trapassare"
+                  "meaning": "passed away"
                 }
               ]
             },
@@ -10375,7 +10375,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Se",
@@ -10387,7 +10387,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "almen",
                   "lemma": "almen",
                   "pos": "adverb",
-                  "meaning": "apocopic form of almeno"
+                  "meaning": "at least"
                 },
                 {
                   "word": "la",
@@ -10430,7 +10430,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "amando",
                   "lemma": "amare",
                   "pos": "verb",
-                  "meaning": "gerund of amare"
+                  "meaning": "loving"
                 },
                 {
                   "word": "ognor",
@@ -10455,7 +10455,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "portasse",
                   "lemma": "portare",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect subjunctive of portare"
+                  "meaning": "brought"
                 },
                 {
                   "word": "una",
@@ -10467,7 +10467,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "speranza",
                   "lemma": "speranza",
                   "pos": "verb",
-                  "meaning": "speranza"
+                  "meaning": "hope"
                 }
               ]
             },
@@ -10486,7 +10486,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "cangiar",
                   "lemma": "cangiar",
                   "pos": "verb",
-                  "meaning": "apocopic form of cangiare"
+                  "meaning": "change"
                 },
                 {
                   "word": "l",
@@ -10498,7 +10498,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "ingrato",
                   "lemma": "ingrato",
                   "pos": "adjective",
-                  "meaning": "ungrateful, ingrate / thankless, unrewarding, unpleasant, difficult"
+                  "meaning": "ungrateful, ingrate"
                 },
                 {
                   "word": "cor",
@@ -10737,7 +10737,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "dovria",
                   "lemma": "dovere",
                   "pos": "verb",
-                  "meaning": "should / ought to (poetic conditional)"
+                  "meaning": "should"
                 }
               ]
             }
@@ -10756,7 +10756,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Scusate",
                   "lemma": "scusare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Sorry"
                 },
                 {
                   "word": "oggi",
@@ -10811,7 +10811,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "vestissi",
                   "lemma": "vestire",
                   "pos": "verb",
-                  "meaning": "first/second-person singular imperfect subjunctive of vestire"
+                  "meaning": "I dressed"
                 },
                 {
                   "word": "da",
@@ -10860,13 +10860,13 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "gl'altri",
                   "lemma": "gl'altri",
                   "pos": "noun",
-                  "meaning": "gl'altri"
+                  "meaning": "the others"
                 },
                 {
                   "word": "abiti",
                   "lemma": "abiti",
                   "pos": "verb",
-                  "meaning": "abiti"
+                  "meaning": "clothes"
                 },
                 {
                   "word": "suoi",
@@ -10891,7 +10891,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Perfidi",
                   "lemma": "perfido",
                   "pos": "adjective",
-                  "meaning": "masculine plural of perfido"
+                  "meaning": "Wicked"
                 }
               ]
             }
@@ -10976,7 +10976,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "narri",
                   "lemma": "narrare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "narrate"
                 },
                 {
                   "word": "e",
@@ -11044,7 +11044,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "leggeva",
                   "lemma": "leggere",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect indicative of leggere"
+                  "meaning": "he read"
                 },
                 {
                   "word": "in",
@@ -11142,7 +11142,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "porremo",
                   "lemma": "porre",
                   "pos": "verb",
-                  "meaning": "first-person plural future of porre"
+                  "meaning": "we will ask"
                 },
                 {
                   "word": "in",
@@ -11210,7 +11210,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "proponesti",
                   "lemma": "proporre",
                   "pos": "verb",
-                  "meaning": "second-person singular past historic of proporre"
+                  "meaning": "you proposed"
                 }
               ]
             }
@@ -11254,7 +11254,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Fissiamgli",
                   "lemma": "fissare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative (gli: to him)"
+                  "meaning": "Let's stare at him"
                 },
                 {
                   "word": "un",
@@ -11266,13 +11266,13 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "loco",
                   "lemma": "loco",
                   "pos": "verb",
-                  "meaning": "loco"
+                  "meaning": "site"
                 },
                 {
                   "word": "Scrivi",
                   "lemma": "scrivere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "Write"
                 }
               ]
             }
@@ -11303,7 +11303,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "scriva",
                   "lemma": "scrivere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "write"
                 },
                 {
                   "word": "ma",
@@ -11340,7 +11340,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "scrivi",
                   "lemma": "scrivere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "write"
                 },
                 {
                   "word": "dico",
@@ -11759,7 +11759,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "capirà",
                   "lemma": "capire",
                   "pos": "verb",
-                  "meaning": "third-person singular future of capire"
+                  "meaning": "he will understand"
                 }
               ]
             }
@@ -11796,7 +11796,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "capirà",
                   "lemma": "capire",
                   "pos": "verb",
-                  "meaning": "third-person singular future of capire"
+                  "meaning": "he will understand"
                 }
               ]
             }
@@ -11815,7 +11815,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Piegato",
                   "lemma": "piegare",
                   "pos": "verb",
-                  "meaning": "past participle of piegare"
+                  "meaning": "Folded"
                 },
                 {
                   "word": "è",
@@ -11857,7 +11857,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "sigilla",
                   "lemma": "sigillare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "seal"
                 }
               ]
             }
@@ -11909,7 +11909,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Servirà",
                   "lemma": "servire",
                   "pos": "verb",
-                  "meaning": "third-person singular future of servire"
+                  "meaning": "It will help"
                 },
                 {
                   "word": "di",
@@ -11927,7 +11927,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Attendi...scrivi",
                   "lemma": "Attendi...scrivi",
                   "pos": "noun",
-                  "meaning": "Attendi...scrivi"
+                  "meaning": "Wait...write"
                 }
               ]
             },
@@ -12072,7 +12072,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "nascondi",
                   "lemma": "nascondere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "hide"
                 },
                 {
                   "word": "io",
@@ -12126,7 +12126,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Ricevete",
                   "lemma": "ricevere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Receive"
                 },
                 {
                   "word": "oh",
@@ -12138,7 +12138,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "padroncina",
                   "lemma": "padroncina",
                   "pos": "noun",
-                  "meaning": "padroncina"
+                  "meaning": "mistress"
                 }
               ]
             },
@@ -12194,13 +12194,13 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "abbiam",
                   "lemma": "abbiam",
                   "pos": "verb",
-                  "meaning": "apocopic form of abbiamo"
+                  "meaning": "we have"
                 },
                 {
                   "word": "colti",
                   "lemma": "colto",
                   "pos": "adjective",
-                  "meaning": "masculine plural of colto"
+                  "meaning": "cultured"
                 },
                 {
                   "word": "stamattina",
@@ -12225,7 +12225,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "mostrarvi",
                   "lemma": "mostrarvi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive mostrare with vi"
+                  "meaning": "show you"
                 },
                 {
                   "word": "il",
@@ -12299,7 +12299,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "poverine",
                   "lemma": "poverina",
                   "pos": "noun",
-                  "meaning": "plural of poverina"
+                  "meaning": "poor things"
                 }
               ]
             },
@@ -12336,7 +12336,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "rechiamo",
                   "lemma": "recare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "let's go"
                 }
               ]
             },
@@ -12361,7 +12361,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "diamo",
                   "lemma": "dare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "come on"
                 },
                 {
                   "word": "di",
@@ -12430,7 +12430,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "ragazze",
                   "lemma": "ragazze",
                   "pos": "verb",
-                  "meaning": "ragazze"
+                  "meaning": "girls"
                 },
                 {
                   "word": "del",
@@ -12442,7 +12442,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "loco",
                   "lemma": "loco",
                   "pos": "verb",
-                  "meaning": "loco"
+                  "meaning": "site"
                 }
               ]
             },
@@ -12528,7 +12528,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "chiedon",
                   "lemma": "chiedere",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of chiedere"
+                  "meaning": "they ask"
                 },
                 {
                   "word": "perdon",
@@ -12577,7 +12577,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "brave",
                   "lemma": "bravo",
                   "pos": "adjective",
-                  "meaning": "feminine plural of bravo"
+                  "meaning": "good"
                 },
                 {
                   "word": "vi",
@@ -12620,7 +12620,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "vezzose",
                   "lemma": "vezzoso",
                   "pos": "adjective",
-                  "meaning": "feminine plural of vezzoso"
+                  "meaning": "charming"
                 }
               ]
             }
@@ -12657,7 +12657,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "narratemi",
                   "lemma": "narrare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative (mi: me)"
+                  "meaning": "tell me"
                 }
               ]
             },
@@ -12682,7 +12682,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "fanciulla",
                   "lemma": "fanciulla",
                   "pos": "verb",
-                  "meaning": "fanciulla"
+                  "meaning": "girl"
                 }
               ]
             },
@@ -12725,7 +12725,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "modesta",
                   "lemma": "modesto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of modesto"
+                  "meaning": "modest"
                 }
               ]
             }
@@ -12744,7 +12744,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Ell'è",
                   "lemma": "ell'è",
                   "pos": "noun",
-                  "meaning": "ell'è"
+                  "meaning": "She is"
                 },
                 {
                   "word": "mia",
@@ -12799,7 +12799,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "venuta",
                   "lemma": "venuto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of venuto"
+                  "meaning": "coming"
                 },
                 {
                   "word": "ier",
@@ -12830,7 +12830,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Onoriamo",
                   "lemma": "onorare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "We honor"
                 },
                 {
                   "word": "la",
@@ -12842,7 +12842,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "forestiera",
@@ -12861,7 +12861,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "venite",
                   "lemma": "venire",
                   "pos": "verb",
-                  "meaning": "come! (plural)"
+                  "meaning": "come"
                 },
                 {
                   "word": "qui",
@@ -12873,7 +12873,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "datemi",
                   "lemma": "datemi",
                   "pos": "verb",
-                  "meaning": "compound of date, the second-person plural imperative form of dare, with mi"
+                  "meaning": "give me"
                 },
                 {
                   "word": "i",
@@ -12910,7 +12910,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "arrossì",
                   "lemma": "arrossire",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of arrossire"
+                  "meaning": "he blushed"
                 },
                 {
                   "word": "Susanna",
@@ -12959,7 +12959,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "somigli",
                   "lemma": "somigliare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "you look alike"
                 },
                 {
                   "word": "ad",
@@ -13032,7 +13032,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Cospettaccio",
                   "lemma": "Cospettaccio",
                   "pos": "noun",
-                  "meaning": "Cospettaccio"
+                  "meaning": "Cospect"
                 },
                 {
                   "word": "È",
@@ -13056,7 +13056,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "uffiziale",
                   "lemma": "uffiziale",
                   "pos": "noun",
-                  "meaning": "uffiziale"
+                  "meaning": "official"
                 }
               ]
             }
@@ -13181,7 +13181,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "irritata",
                   "lemma": "irritato",
                   "pos": "adjective",
-                  "meaning": "feminine singular of irritato"
+                  "meaning": "irritated"
                 },
                 {
                   "word": "e",
@@ -13193,7 +13193,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "sorpresa",
                   "lemma": "sorpreso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of sorpreso"
+                  "meaning": "surprise"
                 },
                 {
                   "word": "al",
@@ -13242,7 +13242,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "stamane",
                   "lemma": "stamane",
                   "pos": "adverb",
-                  "meaning": "alternative form of stamani"
+                  "meaning": "this morning"
                 }
               ]
             }
@@ -13261,7 +13261,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Stamane",
                   "lemma": "stamane",
                   "pos": "adverb",
-                  "meaning": "alternative form of stamani"
+                  "meaning": "This morning"
                 }
               ]
             },
@@ -13286,7 +13286,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "odierna",
                   "lemma": "odierno",
                   "pos": "adjective",
-                  "meaning": "feminine singular of odierno"
+                  "meaning": "today"
                 },
                 {
                   "word": "festa",
@@ -13305,7 +13305,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "volevam",
                   "lemma": "volevam",
                   "pos": "noun",
-                  "meaning": "volevam"
+                  "meaning": "we wanted"
                 },
                 {
                   "word": "travestirlo",
@@ -13403,7 +13403,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "partiste",
                   "lemma": "partire",
                   "pos": "verb",
-                  "meaning": "second-person plural past historic / second-person plural imperfect subjunctive"
+                  "meaning": "you left"
                 }
               ]
             }
@@ -13443,7 +13443,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Saprò",
                   "lemma": "sapere",
                   "pos": "verb",
-                  "meaning": "first-person singular future of sapere"
+                  "meaning": "I'll know"
                 },
                 {
                   "word": "punire",
@@ -13474,7 +13474,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "ubbidienza",
                   "lemma": "ubbidienza",
                   "pos": "noun",
-                  "meaning": "alternative form of obbedienza"
+                  "meaning": "obedience"
                 }
               ]
             }
@@ -13567,7 +13567,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "abbracciate",
                   "lemma": "abbracciare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative/subjunctive / second-person plural imperative"
+                  "meaning": "hug"
                 },
                 {
                   "word": "e",
@@ -13585,7 +13585,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "baciate",
                   "lemma": "baciare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative/subjunctive / second-person plural imperative"
+                  "meaning": "kiss"
                 }
               ]
             },
@@ -13635,7 +13635,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "darò",
                   "lemma": "dare",
                   "pos": "verb",
-                  "meaning": "first-person singular future of dare"
+                  "meaning": "I will give"
                 },
                 {
                   "word": "quel",
@@ -13653,7 +13653,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "brami",
                   "lemma": "bramare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "you crave"
                 }
               ]
             }
@@ -13678,7 +13678,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "dissi",
                   "lemma": "dissi",
                   "pos": "verb",
-                  "meaning": "dissi"
+                  "meaning": "I said"
                 },
                 {
                   "word": "questo",
@@ -13722,7 +13722,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "datemi",
                   "lemma": "datemi",
                   "pos": "verb",
-                  "meaning": "compound of date, the second-person plural imperative form of dare, with mi"
+                  "meaning": "give me"
                 },
                 {
                   "word": "padrone",
@@ -13778,13 +13778,13 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "amerò",
                   "lemma": "amare",
                   "pos": "verb",
-                  "meaning": "first-person singular future of amare"
+                  "meaning": "I will love"
                 },
                 {
                   "word": "com'amo",
                   "lemma": "com'amo",
                   "pos": "noun",
-                  "meaning": "com'amo"
+                  "meaning": "how I love"
                 },
                 {
                   "word": "il",
@@ -13802,7 +13802,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "gattino",
                   "lemma": "gatto",
                   "pos": "noun",
-                  "meaning": "diminutive of gatto / kitten"
+                  "meaning": "kitten"
                 }
               ]
             }
@@ -13995,7 +13995,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "rivolga",
                   "lemma": "rivolgere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "address"
                 },
                 {
                   "word": "tutto",
@@ -14007,7 +14007,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "how much"
                 },
                 {
                   "word": "a",
@@ -14065,7 +14065,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "trattenete",
                   "lemma": "trattenere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "hold back"
                 }
               ]
             },
@@ -14090,7 +14090,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "ragazze",
                   "lemma": "ragazze",
                   "pos": "verb",
-                  "meaning": "ragazze"
+                  "meaning": "girls"
                 }
               ]
             },
@@ -14109,7 +14109,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "feste",
                   "lemma": "feste",
                   "pos": "verb",
-                  "meaning": "feste"
+                  "meaning": "parties"
                 },
                 {
                   "word": "addio",
@@ -14121,7 +14121,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "danza",
                   "lemma": "danza",
                   "pos": "verb",
-                  "meaning": "danza"
+                  "meaning": "dance"
                 }
               ]
             }
@@ -14153,7 +14153,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "vorresti",
                   "lemma": "volere",
                   "pos": "verb",
-                  "meaning": "second-person singular conditional of volere"
+                  "meaning": "you would like"
                 }
               ]
             },
@@ -14178,13 +14178,13 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "pié",
                   "lemma": "pié",
                   "pos": "noun",
-                  "meaning": "pié"
+                  "meaning": "foot"
                 },
                 {
                   "word": "stravolto",
                   "lemma": "stravolgere",
                   "pos": "verb",
-                  "meaning": "past participle of stravolgere"
+                  "meaning": "upset"
                 }
               ]
             }
@@ -14252,13 +14252,13 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "belle",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful (feminine plural)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "fanciulle",
                   "lemma": "fanciulla",
                   "pos": "noun",
-                  "meaning": "plural of fanciulla"
+                  "meaning": "girls"
                 }
               ]
             }
@@ -14291,7 +14291,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "caverà",
                   "lemma": "cavare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of cavare"
+                  "meaning": "he'll be fine"
                 },
                 {
                   "word": "dall",
@@ -14369,7 +14369,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "buona",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (feminine)"
+                  "meaning": "good"
                 },
                 {
                   "word": "sorte",
@@ -14394,7 +14394,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "vasi",
                   "lemma": "vaso",
                   "pos": "noun",
-                  "meaning": "plural of vaso"
+                  "meaning": "vases"
                 },
                 {
                   "word": "eran",
@@ -14603,7 +14603,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "viaggio",
                   "lemma": "viaggio",
                   "pos": "noun",
-                  "meaning": "journey, trip, tour, voyage / travels, travel, travelling/traveling"
+                  "meaning": "journey, trip, tour, voyage"
                 }
               ]
             },
@@ -14616,7 +14616,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Venite",
                   "lemma": "venire",
                   "pos": "verb",
-                  "meaning": "come! (plural)"
+                  "meaning": "Come"
                 },
                 {
                   "word": "oh",
@@ -14628,13 +14628,13 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "belle",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful (feminine plural)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "giovani",
                   "lemma": "giovane",
                   "pos": "adjective",
-                  "meaning": "plural of giovane"
+                  "meaning": "young people"
                 }
               ]
             }
@@ -14714,7 +14714,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "rimasta",
                   "lemma": "rimasto",
                   "pos": "verb",
-                  "meaning": "feminine singular of rimasto"
+                  "meaning": "remained"
                 }
               ]
             }
@@ -14752,7 +14752,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "razza",
                   "lemma": "razza",
                   "pos": "verb",
-                  "meaning": "razza"
+                  "meaning": "race"
                 },
                 {
                   "word": "di",
@@ -14764,7 +14764,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "domande",
                   "lemma": "domanda",
                   "pos": "noun",
-                  "meaning": "plural of domanda"
+                  "meaning": "questions"
                 }
               ]
             }
@@ -14813,7 +14813,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "motti",
                   "lemma": "motto",
                   "pos": "noun",
-                  "meaning": "plural of motto"
+                  "meaning": "mottos"
                 },
                 {
                   "word": "ei",
@@ -14837,7 +14837,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "intende",
                   "lemma": "intende",
                   "pos": "verb",
-                  "meaning": "intende"
+                  "meaning": "he means"
                 }
               ]
             },
@@ -14868,7 +14868,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "pretende",
                   "lemma": "pretendere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of pretendere"
+                  "meaning": "claims"
                 }
               ]
             },
@@ -15076,13 +15076,13 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "saltò",
                   "lemma": "saltare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of saltare"
+                  "meaning": "he jumped"
                 },
                 {
                   "word": "stamane",
                   "lemma": "stamane",
                   "pos": "adverb",
-                  "meaning": "alternative form of stamani"
+                  "meaning": "this morning"
                 },
                 {
                   "word": "sui",
@@ -15094,7 +15094,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "garofani",
                   "lemma": "garofano",
                   "pos": "noun",
-                  "meaning": "plural of garofano"
+                  "meaning": "carnations"
                 }
               ]
             }
@@ -15192,7 +15192,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "anch'esso",
                   "lemma": "anch'esso",
                   "pos": "particle",
-                  "meaning": "contraction of anche + esso, literally “it as well”"
+                  "meaning": "too"
                 }
               ]
             },
@@ -15242,7 +15242,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Anch'esso",
                   "lemma": "anch'esso",
                   "pos": "particle",
-                  "meaning": "contraction of anche + esso, literally “it as well”"
+                  "meaning": "It too"
                 }
               ]
             }
@@ -15292,7 +15292,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "impugno",
                   "lemma": "impugnare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of impugnare"
+                  "meaning": "appeal"
                 },
                 {
                   "word": "mai",
@@ -15386,7 +15386,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "posti",
                   "lemma": "posti",
                   "pos": "verb",
-                  "meaning": "posti"
+                  "meaning": "places"
                 },
                 {
                   "word": "oh",
@@ -15398,7 +15398,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "belle",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful (feminine plural)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "ai",
@@ -15416,7 +15416,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "posti",
                   "lemma": "posti",
                   "pos": "verb",
-                  "meaning": "posti"
+                  "meaning": "places"
                 }
               ]
             },
@@ -15435,7 +15435,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "dammi",
                   "lemma": "dammi",
                   "pos": "verb",
-                  "meaning": "dammi"
+                  "meaning": "give me"
                 },
                 {
                   "word": "il",
@@ -15487,7 +15487,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Temerari",
                   "lemma": "temerario",
                   "pos": "adjective",
-                  "meaning": "masculine plural of temerario"
+                  "meaning": "Daredevils"
                 }
               ]
             }
@@ -15524,7 +15524,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "ghiaccio",
                   "lemma": "ghiaccio",
                   "pos": "verb",
-                  "meaning": "ghiaccio"
+                  "meaning": "ice"
                 }
               ]
             }
@@ -15624,7 +15624,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "riceverle",
                   "lemma": "riceverle",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive ricevere with le"
+                  "meaning": "receive them"
                 },
                 {
                   "word": "dobbiam",
@@ -15679,7 +15679,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "protetta",
                   "lemma": "protetto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of protetto"
+                  "meaning": "protected"
                 }
               ]
             },
@@ -15692,7 +15692,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Seggiamo",
                   "lemma": "sedere",
                   "pos": "verb",
-                  "meaning": "obsolete form of sediamo / obsolete form of sediamo"
+                  "meaning": "Let's sit"
                 }
               ]
             }
@@ -15711,7 +15711,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Seggiamo",
                   "lemma": "sedere",
                   "pos": "verb",
-                  "meaning": "obsolete form of sediamo / obsolete form of sediamo"
+                  "meaning": "Let's sit"
                 },
                 {
                   "word": "e",
@@ -15723,7 +15723,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "meditiam",
                   "lemma": "meditare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "meditate"
                 },
                 {
                   "word": "vendetta",
@@ -15765,7 +15765,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "costanti",
                   "lemma": "costante",
                   "pos": "adjective",
-                  "meaning": "plural of costante"
+                  "meaning": "constants"
                 }
               ]
             },
@@ -15778,7 +15778,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "seguaci",
                   "lemma": "seguace",
                   "pos": "noun",
-                  "meaning": "plural of seguace"
+                  "meaning": "followers"
                 },
                 {
                   "word": "d",
@@ -15809,7 +15809,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "lodate",
                   "lemma": "lodare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "praise"
                 }
               ]
             },
@@ -15865,7 +15865,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "cedendo",
                   "lemma": "cedere",
                   "pos": "verb",
-                  "meaning": "gerund of cedere"
+                  "meaning": "giving in"
                 }
               ]
             },
@@ -15884,7 +15884,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "oltraggia",
                   "lemma": "oltraggia",
                   "pos": "verb",
-                  "meaning": "oltraggia"
+                  "meaning": "outrages"
                 },
                 {
                   "word": "che",
@@ -15896,7 +15896,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "offende",
                   "lemma": "offendere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of offendere"
+                  "meaning": "offends"
                 }
               ]
             },
@@ -15915,7 +15915,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "caste",
                   "lemma": "casto",
                   "pos": "adjective",
-                  "meaning": "feminine plural of casto"
+                  "meaning": "castes"
                 },
                 {
                   "word": "vi",
@@ -15927,7 +15927,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "rende",
                   "lemma": "rendere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of rendere"
+                  "meaning": "makes"
                 }
               ]
             },
@@ -15977,7 +15977,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "lodiamo",
                   "lemma": "lodare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "we praise"
                 }
               ]
             },
@@ -16041,7 +16041,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "solita",
                   "lemma": "solito",
                   "pos": "adjective",
-                  "meaning": "feminine singular of solito"
+                  "meaning": "usual"
                 },
                 {
                   "word": "usanza",
@@ -16072,7 +16072,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "ficcan",
                   "lemma": "ficcare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of ficcare"
+                  "meaning": "nosy"
                 },
                 {
                   "word": "gli",
@@ -16084,7 +16084,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "aghi",
                   "lemma": "ago",
                   "pos": "noun",
-                  "meaning": "plural of ago"
+                  "meaning": "needles"
                 },
                 {
                   "word": "in",
@@ -16102,7 +16102,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "loco",
                   "lemma": "loco",
                   "pos": "verb",
-                  "meaning": "loco"
+                  "meaning": "site"
                 }
               ]
             },
@@ -16115,7 +16115,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "ah",
@@ -16247,7 +16247,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "sigillato",
                   "lemma": "sigillare",
                   "pos": "verb",
-                  "meaning": "past participle of sigillare"
+                  "meaning": "sealed"
                 },
                 {
                   "word": "d",
@@ -16278,7 +16278,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "ond'ei",
                   "lemma": "ond'ei",
                   "pos": "noun",
-                  "meaning": "ond'ei"
+                  "meaning": "whence he"
                 },
                 {
                   "word": "si",
@@ -16290,7 +16290,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "punse",
                   "lemma": "pungere",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of pungere"
+                  "meaning": "stung"
                 },
                 {
                   "word": "il",
@@ -16427,7 +16427,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "disposto",
                   "lemma": "disporre",
                   "pos": "verb",
-                  "meaning": "past participle of disporre"
+                  "meaning": "willing"
                 },
                 {
                   "word": "l",
@@ -16470,7 +16470,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "ricca",
                   "lemma": "ricco",
                   "pos": "adjective",
-                  "meaning": "feminine singular of ricco / lean"
+                  "meaning": "rich"
                 },
                 {
                   "word": "pompa",
@@ -16513,7 +16513,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "magnifica",
                   "lemma": "magnificare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "magnificent"
                 },
                 {
                   "word": "la",
@@ -16525,7 +16525,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "feste",
                   "lemma": "feste",
                   "pos": "verb",
-                  "meaning": "feste"
+                  "meaning": "parties"
                 },
                 {
                   "word": "e",
@@ -16537,7 +16537,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "canti",
                   "lemma": "canti",
                   "pos": "verb",
-                  "meaning": "canti"
+                  "meaning": "you sing"
                 },
                 {
                   "word": "e",
@@ -16549,7 +16549,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "fuochi",
                   "lemma": "fuoco",
                   "pos": "noun",
-                  "meaning": "plural of fuoco"
+                  "meaning": "fires"
                 }
               ]
             },
@@ -16623,7 +16623,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "com'io",
                   "lemma": "com'io",
                   "pos": "noun",
-                  "meaning": "com'io"
+                  "meaning": "like me"
                 },
                 {
                   "word": "tratto",
@@ -16690,7 +16690,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "costanti",
                   "lemma": "costante",
                   "pos": "adjective",
-                  "meaning": "plural of costante"
+                  "meaning": "constants"
                 }
               ]
             },
@@ -16703,7 +16703,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "seguaci",
                   "lemma": "seguace",
                   "pos": "noun",
-                  "meaning": "plural of seguace"
+                  "meaning": "followers"
                 },
                 {
                   "word": "d",
@@ -16734,7 +16734,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "lodate",
                   "lemma": "lodare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "praise"
                 }
               ]
             },
@@ -16790,7 +16790,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "cedendo",
                   "lemma": "cedere",
                   "pos": "verb",
-                  "meaning": "gerund of cedere"
+                  "meaning": "giving in"
                 }
               ]
             },
@@ -16809,7 +16809,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "oltraggia",
                   "lemma": "oltraggia",
                   "pos": "verb",
-                  "meaning": "oltraggia"
+                  "meaning": "outrages"
                 },
                 {
                   "word": "che",
@@ -16821,7 +16821,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "offende",
                   "lemma": "offendere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of offendere"
+                  "meaning": "offends"
                 }
               ]
             },
@@ -16840,7 +16840,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "caste",
                   "lemma": "casto",
                   "pos": "adjective",
-                  "meaning": "feminine plural of casto"
+                  "meaning": "castes"
                 },
                 {
                   "word": "vi",
@@ -16852,7 +16852,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "rende",
                   "lemma": "rendere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of rendere"
+                  "meaning": "makes"
                 }
               ]
             },
@@ -16896,7 +16896,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "lodiamo",
                   "lemma": "lodare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "we praise"
                 }
               ]
             },
@@ -16940,7 +16940,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "partono",
                   "lemma": "partire",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of partire"
+                  "meaning": "they leave"
                 }
               ]
             }

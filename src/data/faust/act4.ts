@@ -64,7 +64,7 @@ export const faustAct4: Act = {
                   "word": "riais",
                   "lemma": "rire",
                   "pos": "verb",
-                  "meaning": "first/second-person singular imperfect indicative of rire"
+                  "meaning": "laughed"
                 },
                 {
                   "word": "avec",
@@ -140,7 +140,7 @@ export const faustAct4: Act = {
                   "word": "enfuit",
                   "lemma": "enfuir",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / third-person singular past historic"
+                  "meaning": "ran away"
                 },
                 {
                   "word": "et",
@@ -314,7 +314,7 @@ export const faustAct4: Act = {
                   "word": "péchés",
                   "lemma": "péché",
                   "pos": "verb",
-                  "meaning": "masculine plural of péché"
+                  "meaning": "sins"
                 },
                 {
                   "word": "des",
@@ -564,7 +564,7 @@ export const faustAct4: Act = {
                   "word": "entraîna",
                   "lemma": "entraîner",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of entraîner"
+                  "meaning": "led"
                 },
                 {
                   "word": "mon",
@@ -657,7 +657,7 @@ export const faustAct4: Act = {
                   "word": "peut-il",
                   "lemma": "pouvoir",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of pouvoir (peut-il)"
+                  "meaning": "can he"
                 },
                 {
                   "word": "être",
@@ -763,7 +763,7 @@ export const faustAct4: Act = {
                   "word": "pleurs",
                   "lemma": "pleur",
                   "pos": "noun",
-                  "meaning": "plural of pleur"
+                  "meaning": "crying"
                 }
               ]
             }
@@ -812,7 +812,7 @@ export const faustAct4: Act = {
                   "word": "maudissez",
                   "lemma": "maudire",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "curse"
                 },
                 {
                   "word": "pas",
@@ -940,7 +940,7 @@ export const faustAct4: Act = {
                   "word": "vengerai",
                   "lemma": "venger",
                   "pos": "verb",
-                  "meaning": "first-person singular future of venger"
+                  "meaning": "will avenge"
                 },
                 {
                   "word": "de",
@@ -1059,7 +1059,7 @@ export const faustAct4: Act = {
                   "word": "nomme",
                   "lemma": "nommer",
                   "pos": "verb",
-                  "meaning": "first/third-person singular present indicative/subjunctive / second-person singular imperative"
+                  "meaning": "name"
                 }
               ]
             },
@@ -1096,7 +1096,7 @@ export const faustAct4: Act = {
                   "word": "trahit",
                   "lemma": "trahir",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / third-person singular past historic"
+                  "meaning": "betrays"
                 }
               ]
             }
@@ -1237,7 +1237,7 @@ export const faustAct4: Act = {
                   "word": "accable",
                   "lemma": "accabler",
                   "pos": "verb",
-                  "meaning": "first/third-person singular present indicative/subjunctive / second-person singular imperative"
+                  "meaning": "overwhelm"
                 },
                 {
                   "word": "Marguerite",
@@ -1366,7 +1366,7 @@ export const faustAct4: Act = {
                   "word": "suivait",
                   "lemma": "suivre",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect indicative of suivre"
+                  "meaning": "followed"
                 },
                 {
                   "word": "le",
@@ -1409,7 +1409,7 @@ export const faustAct4: Act = {
                   "word": "chagrins",
                   "lemma": "chagrin",
                   "pos": "noun",
-                  "meaning": "plural of chagrin"
+                  "meaning": "sorrows"
                 },
                 {
                   "word": "en",
@@ -1439,7 +1439,7 @@ export const faustAct4: Act = {
                   "word": "afflige",
                   "lemma": "affliger",
                   "pos": "verb",
-                  "meaning": "first/third-person singular present indicative/subjunctive / second-person singular imperative"
+                  "meaning": "afflicts"
                 }
               ]
             },
@@ -1525,7 +1525,7 @@ export const faustAct4: Act = {
                   "word": "taisez-vous",
                   "lemma": "se taire",
                   "pos": "verb",
-                  "meaning": "second-person plural imperative of se taire"
+                  "meaning": "shut up"
                 }
               ]
             }
@@ -1750,7 +1750,7 @@ export const faustAct4: Act = {
                   "word": "Soyez",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "be (imperative/subj.)"
+                  "meaning": "Be"
                 },
                 {
                   "word": "béni",
@@ -1829,7 +1829,7 @@ export const faustAct4: Act = {
                   "word": "cruelle",
                   "lemma": "cruel",
                   "pos": "adjective",
-                  "meaning": "feminine singular of cruel"
+                  "meaning": "cruel"
                 },
                 {
                   "word": "me",
@@ -1872,7 +1872,7 @@ export const faustAct4: Act = {
                   "word": "fermé",
                   "lemma": "fermer",
                   "pos": "verb",
-                  "meaning": "to close / to shut (past participle masc.)"
+                  "meaning": "closed"
                 },
                 {
                   "word": "pour",
@@ -2014,7 +2014,7 @@ export const faustAct4: Act = {
                   "word": "daignez",
                   "lemma": "daigner",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "deign"
                 },
                 {
                   "word": "permettre",
@@ -2137,7 +2137,7 @@ export const faustAct4: Act = {
                   "word": "Frappez-la",
                   "lemma": "frapper",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative (frappez-la)"
+                  "meaning": "Hit her"
                 },
                 {
                   "word": "d",
@@ -2162,7 +2162,7 @@ export const faustAct4: Act = {
                   "word": "Esprits",
                   "lemma": "esprit",
                   "pos": "noun",
-                  "meaning": "plural of esprit"
+                  "meaning": "Spirits"
                 },
                 {
                   "word": "du",
@@ -2180,7 +2180,7 @@ export const faustAct4: Act = {
                   "word": "accourez",
                   "lemma": "accourir",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "run up"
                 },
                 {
                   "word": "tous",
@@ -2211,7 +2211,7 @@ export const faustAct4: Act = {
                   "word": "DÉMONS",
                   "lemma": "démon",
                   "pos": "noun",
-                  "meaning": "plural of démon"
+                  "meaning": "DEMONS"
                 }
               ]
             },
@@ -2280,7 +2280,7 @@ export const faustAct4: Act = {
                   "word": "DÉMONS",
                   "lemma": "démon",
                   "pos": "noun",
-                  "meaning": "plural of démon"
+                  "meaning": "DEMONS"
                 }
               ]
             },
@@ -2318,7 +2318,7 @@ export const faustAct4: Act = {
                   "word": "chancelle",
                   "lemma": "chanceler",
                   "pos": "verb",
-                  "meaning": "first/third-person singular present indicative/subjunctive / second-person singular imperative"
+                  "meaning": "staggers"
                 },
                 {
                   "word": "Je",
@@ -2564,7 +2564,7 @@ export const faustAct4: Act = {
                   "word": "dirai-je",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "first-person singular future of dire (dirai-je)"
+                  "meaning": "I will say"
                 },
                 {
                   "word": "alors",
@@ -2601,7 +2601,7 @@ export const faustAct4: Act = {
                   "word": "trouverai'je",
                   "lemma": "trouverai'je",
                   "pos": "noun",
-                  "meaning": "trouverai'je"
+                  "meaning": "will I find"
                 },
                 {
                   "word": "un",
@@ -2729,7 +2729,7 @@ export const faustAct4: Act = {
                   "word": "oppresse",
                   "lemma": "oppresser",
                   "pos": "verb",
-                  "meaning": "first/third-person singular present indicative/subjunctive / second-person singular imperative"
+                  "meaning": "oppresses"
                 }
               ]
             },
@@ -2847,7 +2847,7 @@ export const faustAct4: Act = {
                   "word": "pleins",
                   "lemma": "plein",
                   "pos": "adjective",
-                  "meaning": "masculine plural of plein"
+                  "meaning": "full"
                 },
                 {
                   "word": "d",
@@ -2964,7 +2964,7 @@ export const faustAct4: Act = {
                   "word": "accueillez",
                   "lemma": "accueillir",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "welcome"
                 },
                 {
                   "word": "la",
@@ -3057,7 +3057,7 @@ export const faustAct4: Act = {
                   "word": "Descende",
                   "lemma": "descendre",
                   "pos": "verb",
-                  "meaning": "first/third-person singular present subjunctive of descendre"
+                  "meaning": "Go down"
                 },
                 {
                   "word": "sur",
@@ -3069,7 +3069,7 @@ export const faustAct4: Act = {
                   "word": "eux",
                   "lemma": "ils",
                   "pos": "pronoun",
-                  "meaning": "disjunctive form of ils; them"
+                  "meaning": "them"
                 }
               ]
             }
@@ -3101,13 +3101,13 @@ export const faustAct4: Act = {
                   "word": "Sois",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "be (subj./imperative)"
+                  "meaning": "Be"
                 },
                 {
                   "word": "maudite",
                   "lemma": "maudit",
                   "pos": "adjective",
-                  "meaning": "feminine singular of maudit"
+                  "meaning": "cursed"
                 }
               ]
             }
@@ -3186,7 +3186,7 @@ export const faustAct4: Act = {
                   "word": "Ecoutez",
                   "lemma": "Ecoutez",
                   "pos": "noun",
-                  "meaning": "Ecoutez"
+                  "meaning": "Listen"
                 },
                 {
                   "word": "les",
@@ -3223,7 +3223,7 @@ export const faustAct4: Act = {
                   "word": "Sauvez-là",
                   "lemma": "sauver",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative (sauvez-là)"
+                  "meaning": "Save her"
                 },
                 {
                   "word": "Siebel",
@@ -3279,7 +3279,7 @@ export const faustAct4: Act = {
                   "word": "Déposons",
                   "lemma": "déposer",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative / first-person plural imperative"
+                  "meaning": "Let's drop off"
                 },
                 {
                   "word": "les",
@@ -3291,7 +3291,7 @@ export const faustAct4: Act = {
                   "word": "armes",
                   "lemma": "armer",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative/subjunctive of armer"
+                  "meaning": "weapons"
                 }
               ]
             },
@@ -3316,7 +3316,7 @@ export const faustAct4: Act = {
                   "word": "foyers",
                   "lemma": "foyer",
                   "pos": "noun",
-                  "meaning": "plural of foyer"
+                  "meaning": "homes"
                 },
                 {
                   "word": "enfin",
@@ -3340,7 +3340,7 @@ export const faustAct4: Act = {
                   "word": "revenus",
                   "lemma": "revenu",
                   "pos": "verb",
-                  "meaning": "masculine plural of revenu"
+                  "meaning": "income"
                 }
               ]
             },
@@ -3359,7 +3359,7 @@ export const faustAct4: Act = {
                   "word": "mères",
                   "lemma": "mère",
                   "pos": "noun",
-                  "meaning": "plural of mère"
+                  "meaning": "mothers"
                 },
                 {
                   "word": "en",
@@ -3371,7 +3371,7 @@ export const faustAct4: Act = {
                   "word": "larmes",
                   "lemma": "larme",
                   "pos": "noun",
-                  "meaning": "plural of larme"
+                  "meaning": "tears"
                 }
               ]
             },
@@ -3390,7 +3390,7 @@ export const faustAct4: Act = {
                   "word": "mères",
                   "lemma": "mère",
                   "pos": "noun",
-                  "meaning": "plural of mère"
+                  "meaning": "mothers"
                 },
                 {
                   "word": "et",
@@ -3408,7 +3408,7 @@ export const faustAct4: Act = {
                   "word": "sœurs",
                   "lemma": "sœur",
                   "pos": "noun",
-                  "meaning": "plural of sœur"
+                  "meaning": "sisters"
                 },
                 {
                   "word": "ne",
@@ -3426,7 +3426,7 @@ export const faustAct4: Act = {
                   "word": "attendront",
                   "lemma": "attendre",
                   "pos": "verb",
-                  "meaning": "third-person plural future of attendre"
+                  "meaning": "will wait"
                 },
                 {
                   "word": "plus",
@@ -3635,7 +3635,7 @@ export const faustAct4: Act = {
                   "word": "croi",
                   "lemma": "croi",
                   "pos": "noun",
-                  "meaning": "croi"
+                  "meaning": "believe"
                 }
               ]
             }
@@ -3660,7 +3660,7 @@ export const faustAct4: Act = {
                   "word": "priant",
                   "lemma": "prier",
                   "pos": "verb",
-                  "meaning": "to pray / to beg (present participle)"
+                  "meaning": "praying"
                 },
                 {
                   "word": "Dieu",
@@ -3721,7 +3721,7 @@ export const faustAct4: Act = {
                   "word": "préter",
                   "lemma": "préter",
                   "pos": "noun",
-                  "meaning": "préter"
+                  "meaning": "lend"
                 },
                 {
                   "word": "une",
@@ -3739,7 +3739,7 @@ export const faustAct4: Act = {
                   "word": "attentive",
                   "lemma": "attentif",
                   "pos": "adjective",
-                  "meaning": "feminine singular of attentif"
+                  "meaning": "attentive"
                 }
               ]
             },
@@ -3844,7 +3844,7 @@ export const faustAct4: Act = {
                   "word": "familles",
                   "lemma": "famille",
                   "pos": "noun",
-                  "meaning": "plural of famille"
+                  "meaning": "families"
                 }
               ]
             },
@@ -3887,7 +3887,7 @@ export const faustAct4: Act = {
                   "word": "frémissent",
                   "lemma": "frémir",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative/subjunctive / third-person plural imperfect subjunctive"
+                  "meaning": "quiver"
                 },
                 {
                   "word": "tout",
@@ -3918,7 +3918,7 @@ export const faustAct4: Act = {
                   "word": "vieillards",
                   "lemma": "vieillard",
                   "pos": "noun",
-                  "meaning": "plural of vieillard"
+                  "meaning": "old men"
                 },
                 {
                   "word": "aux",
@@ -4154,7 +4154,7 @@ export const faustAct4: Act = {
                   "word": "detourne",
                   "lemma": "detourne",
                   "pos": "noun",
-                  "meaning": "detourne"
+                  "meaning": "turns away"
                 },
                 {
                   "word": "la",
@@ -4191,7 +4191,7 @@ export const faustAct4: Act = {
                   "word": "fuit",
                   "lemma": "fuir",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / third-person singular past historic"
+                  "meaning": "flees"
                 },
                 {
                   "word": "le",
@@ -4215,7 +4215,7 @@ export const faustAct4: Act = {
                   "word": "explique-toi",
                   "lemma": "expliquer",
                   "pos": "verb",
-                  "meaning": "first/third-person singular present indicative/subjunctive / second-person singular imperative (explique-toi)"
+                  "meaning": "explain yourself"
                 }
               ]
             }
@@ -4320,7 +4320,7 @@ export const faustAct4: Act = {
                   "word": "Sois",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "be (subj./imperative)"
+                  "meaning": "Be"
                 },
                 {
                   "word": "clement",
@@ -4378,7 +4378,7 @@ export const faustAct4: Act = {
                   "word": "Pardonne-lui",
                   "lemma": "pardonner",
                   "pos": "verb",
-                  "meaning": "first/third-person singular present indicative/subjunctive / second-person singular imperative (pardonne-lui)"
+                  "meaning": "Forgive him"
                 }
               ]
             },
@@ -4452,7 +4452,7 @@ export const faustAct4: Act = {
                   "word": "attendez-vous",
                   "lemma": "attendre",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative (attendez-vous)"
+                  "meaning": "are you waiting"
                 },
                 {
                   "word": "encore",
@@ -4508,7 +4508,7 @@ export const faustAct4: Act = {
                   "word": "Tais-toi",
                   "lemma": "se taire",
                   "pos": "verb",
-                  "meaning": "second-person singular imperative of se taire"
+                  "meaning": "Shut up"
                 },
                 {
                   "word": "maudit",
@@ -4654,7 +4654,7 @@ export const faustAct4: Act = {
                   "word": "quittée",
                   "lemma": "quitter",
                   "pos": "verb",
-                  "meaning": "to leave / to quit (past participle fem.)"
+                  "meaning": "left"
                 }
               ]
             },
@@ -4703,7 +4703,7 @@ export const faustAct4: Act = {
                   "word": "fêtée",
                   "lemma": "fêté",
                   "pos": "verb",
-                  "meaning": "feminine singular of fêté"
+                  "meaning": "celebrated"
                 }
               ]
             },
@@ -4722,7 +4722,7 @@ export const faustAct4: Act = {
                   "word": "sabbat",
                   "lemma": "sabbat",
                   "pos": "noun",
-                  "meaning": "Sabbath, biblical seventh day / witches' Sabbath, meeting of witches at midnight"
+                  "meaning": "Sabbath, biblical seventh day"
                 },
                 {
                   "word": "nous",
@@ -4808,7 +4808,7 @@ export const faustAct4: Act = {
                   "word": "vains",
                   "lemma": "vain",
                   "pos": "adjective",
-                  "meaning": "masculine plural of vain"
+                  "meaning": "vain"
                 },
                 {
                   "word": "et",
@@ -4844,7 +4844,7 @@ export const faustAct4: Act = {
                   "word": "emporte",
                   "lemma": "emporter",
                   "pos": "verb",
-                  "meaning": "first/third-person singular present indicative/subjunctive / second-person singular imperative"
+                  "meaning": "take away"
                 }
               ]
             },
@@ -5041,7 +5041,7 @@ export const faustAct4: Act = {
                   "word": "tais-toi",
                   "lemma": "se taire",
                   "pos": "verb",
-                  "meaning": "second-person singular imperative of se taire"
+                  "meaning": "shut up"
                 }
               ]
             }
@@ -5698,7 +5698,7 @@ export const faustAct4: Act = {
                   "word": "dois-je",
                   "lemma": "devoir",
                   "pos": "verb",
-                  "meaning": "first/second-person singular present indicative of devoir (dois-je)"
+                  "meaning": "should I"
                 },
                 {
                   "word": "demander",
@@ -5908,7 +5908,7 @@ export const faustAct4: Act = {
                   "word": "repentiras",
                   "lemma": "repentir",
                   "pos": "verb",
-                  "meaning": "second-person singular future of repentir"
+                  "meaning": "will repent"
                 }
               ]
             }
@@ -5945,7 +5945,7 @@ export const faustAct4: Act = {
                   "word": "défends-toi",
                   "lemma": "défendre",
                   "pos": "verb",
-                  "meaning": "first/second-person singular present indicative / second-person singular imperative (défends-toi)"
+                  "meaning": "defend yourself"
                 }
               ]
             }
@@ -5966,7 +5966,7 @@ export const faustAct4: Act = {
                   "word": "Serrez-vous",
                   "lemma": "serrer",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative (serrez-vous)"
+                  "meaning": "Tighten up"
                 },
                 {
                   "word": "contre",
@@ -5997,7 +5997,7 @@ export const faustAct4: Act = {
                   "word": "poussez",
                   "lemma": "pousser",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "push"
                 },
                 {
                   "word": "seulement",
@@ -6033,7 +6033,7 @@ export const faustAct4: Act = {
                   "word": "pare",
                   "lemma": "parer",
                   "pos": "verb",
-                  "meaning": "first/third-person singular present indicative/subjunctive / second-person singular imperative"
+                  "meaning": "pare"
                 }
               ]
             }
@@ -6090,7 +6090,7 @@ export const faustAct4: Act = {
                   "word": "sableAu",
                   "lemma": "sableau",
                   "pos": "noun",
-                  "meaning": "sableau"
+                  "meaning": "sand"
                 },
                 {
                   "word": "large",
@@ -6160,13 +6160,13 @@ export const faustAct4: Act = {
                   "word": "plaintes",
                   "lemma": "plainte",
                   "pos": "noun",
-                  "meaning": "plural of plainte"
+                  "meaning": "complaints"
                 },
                 {
                   "word": "faites-moi",
                   "lemma": "faire",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative (faites-moi)"
+                  "meaning": "make me"
                 },
                 {
                   "word": "grace",
@@ -6197,7 +6197,7 @@ export const faustAct4: Act = {
                   "word": "vu",
                   "lemma": "voir",
                   "pos": "verb",
-                  "meaning": "seen (past participle)"
+                  "meaning": "seen"
                 },
                 {
                   "word": "morbleu",
@@ -6474,7 +6474,7 @@ export const faustAct4: Act = {
                   "word": "Cherché",
                   "lemma": "chercher",
                   "pos": "verb",
-                  "meaning": "to search / to look for (past participle masc.)"
+                  "meaning": "Searched"
                 },
                 {
                   "word": "querelle",
@@ -6599,7 +6599,7 @@ export const faustAct4: Act = {
                   "word": "cruelle",
                   "lemma": "cruel",
                   "pos": "adjective",
-                  "meaning": "feminine singular of cruel"
+                  "meaning": "cruel"
                 },
                 {
                   "word": "ô",
@@ -6686,7 +6686,7 @@ export const faustAct4: Act = {
                   "word": "soyez",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "be (imperative/subj.)"
+                  "meaning": "be"
                 },
                 {
                   "word": "clément",
@@ -6730,7 +6730,7 @@ export const faustAct4: Act = {
                   "word": "frappé",
                   "lemma": "frapper",
                   "pos": "verb",
-                  "meaning": "to strike / to knock (past participle masc.)"
+                  "meaning": "hit"
                 },
                 {
                   "word": "par",
@@ -6769,7 +6769,7 @@ export const faustAct4: Act = {
                   "word": "Écoute-moi",
                   "lemma": "écoute",
                   "pos": "verb",
-                  "meaning": "the act of listening / listening in, especially short for écoutes téléphoniques (écoute-moi)"
+                  "meaning": "the act of listening"
                 },
                 {
                   "word": "bien",
@@ -6842,7 +6842,7 @@ export const faustAct4: Act = {
                   "word": "dite",
                   "lemma": "dit",
                   "pos": "verb",
-                  "meaning": "feminine singular of dit"
+                  "meaning": "said"
                 }
               ]
             },
@@ -6916,7 +6916,7 @@ export const faustAct4: Act = {
                   "word": "obéit",
                   "lemma": "obéir",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / third-person singular past historic"
+                  "meaning": "obeys"
                 },
                 {
                   "word": "aux",
@@ -6928,7 +6928,7 @@ export const faustAct4: Act = {
                   "word": "volontés",
                   "lemma": "volonté",
                   "pos": "noun",
-                  "meaning": "plural of volonté"
+                  "meaning": "wishes"
                 },
                 {
                   "word": "d",
@@ -7014,7 +7014,7 @@ export const faustAct4: Act = {
                   "word": "blanches",
                   "lemma": "blanc",
                   "pos": "adjective",
-                  "meaning": "feminine plural of blanc"
+                  "meaning": "white"
                 },
                 {
                   "word": "mains",
@@ -7032,7 +7032,7 @@ export const faustAct4: Act = {
                   "word": "traveilleront",
                   "lemma": "traveilleront",
                   "pos": "noun",
-                  "meaning": "traveilleront"
+                  "meaning": "will work"
                 },
                 {
                   "word": "plus",
@@ -7112,7 +7112,7 @@ export const faustAct4: Act = {
                   "word": "devoirs",
                   "lemma": "devoir",
                   "pos": "noun",
-                  "meaning": "plural of devoir / homework"
+                  "meaning": "homework"
                 },
                 {
                   "word": "et",
@@ -7136,7 +7136,7 @@ export const faustAct4: Act = {
                   "word": "vertus",
                   "lemma": "vertu",
                   "pos": "noun",
-                  "meaning": "plural of vertu"
+                  "meaning": "virtues"
                 }
               ]
             },
@@ -7149,7 +7149,7 @@ export const faustAct4: Act = {
                   "word": "Oses-tu",
                   "lemma": "oser",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative/subjunctive of oser (oses-tu)"
+                  "meaning": "Do you dare"
                 },
                 {
                   "word": "bien",
@@ -7174,7 +7174,7 @@ export const faustAct4: Act = {
                   "word": "Oses-tu",
                   "lemma": "oser",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative/subjunctive of oser (oses-tu)"
+                  "meaning": "Do you dare"
                 },
                 {
                   "word": "misérable",
@@ -7254,7 +7254,7 @@ export const faustAct4: Act = {
                   "word": "accable",
                   "lemma": "accabler",
                   "pos": "verb",
-                  "meaning": "first/third-person singular present indicative/subjunctive / second-person singular imperative"
+                  "meaning": "overwhelm"
                 }
               ]
             },
@@ -7279,7 +7279,7 @@ export const faustAct4: Act = {
                   "word": "suit",
                   "lemma": "suivre",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of suivre"
+                  "meaning": "follows"
                 },
                 {
                   "word": "tes",
@@ -7384,13 +7384,13 @@ export const faustAct4: Act = {
                   "word": "Sois",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "be (subj./imperative)"
+                  "meaning": "Be"
                 },
                 {
                   "word": "maudite",
                   "lemma": "maudit",
                   "pos": "adjective",
-                  "meaning": "feminine singular of maudit"
+                  "meaning": "cursed"
                 },
                 {
                   "word": "ici-bas",
@@ -7495,7 +7495,7 @@ export const faustAct4: Act = {
                   "word": "suprème",
                   "lemma": "suprème",
                   "pos": "noun",
-                  "meaning": "suprème"
+                  "meaning": "supreme"
                 }
               ]
             },
@@ -7527,7 +7527,7 @@ export const faustAct4: Act = {
                   "word": "helas",
                   "lemma": "helas",
                   "pos": "noun",
-                  "meaning": "helas"
+                  "meaning": "alas"
                 },
                 {
                   "word": "à",
@@ -7628,13 +7628,13 @@ export const faustAct4: Act = {
                   "word": "Sois",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "be (subj./imperative)"
+                  "meaning": "Be"
                 },
                 {
                   "word": "maudite",
                   "lemma": "maudit",
                   "pos": "adjective",
-                  "meaning": "feminine singular of maudit"
+                  "meaning": "cursed"
                 }
               ]
             },

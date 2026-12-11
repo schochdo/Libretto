@@ -28,7 +28,7 @@ export const toscaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Finalmente",
@@ -78,13 +78,13 @@ export const toscaAct1: Act = {
                   "word": "Vedea",
                   "lemma": "vedea",
                   "pos": "verb",
-                  "meaning": "Contraction of vedeva"
+                  "meaning": "See"
                 },
                 {
                   "word": "ceffi",
                   "lemma": "ceffo",
                   "pos": "noun",
-                  "meaning": "plural of ceffo"
+                  "meaning": "guys"
                 },
                 {
                   "word": "di",
@@ -96,7 +96,7 @@ export const toscaAct1: Act = {
                   "word": "birro",
                   "lemma": "birro",
                   "pos": "noun",
-                  "meaning": "birro"
+                  "meaning": "beer"
                 },
                 {
                   "word": "in",
@@ -256,7 +256,7 @@ export const toscaAct1: Act = {
                   "word": "Cappella",
                   "lemma": "cappella",
                   "pos": "noun",
-                  "meaning": "chapel / choir and accompanying musicians assigned to a church"
+                  "meaning": "chapel"
                 }
               ]
             }
@@ -298,7 +298,7 @@ export const toscaAct1: Act = {
                   "word": "lava",
                   "lemma": "lava",
                   "pos": "noun",
-                  "meaning": "lava"
+                  "meaning": "wash"
                 },
                 {
                   "word": "Ogni",
@@ -390,7 +390,7 @@ export const toscaAct1: Act = {
                   "word": "pittore",
                   "lemma": "pittore",
                   "pos": "verb",
-                  "meaning": "pittore"
+                  "meaning": "painter"
                 },
                 {
                   "word": "Tò",
@@ -421,7 +421,7 @@ export const toscaAct1: Act = {
                   "word": "giurato",
                   "lemma": "giurare",
                   "pos": "verb",
-                  "meaning": "past participle of giurare"
+                  "meaning": "sworn"
                 }
               ]
             },
@@ -446,7 +446,7 @@ export const toscaAct1: Act = {
                   "word": "ritornato",
                   "lemma": "ritornare",
                   "pos": "verb",
-                  "meaning": "past participle of ritornare"
+                  "meaning": "returned"
                 }
               ]
             },
@@ -620,7 +620,7 @@ export const toscaAct1: Act = {
                   "word": "Fiat",
                   "lemma": "fieri",
                   "pos": "verb",
-                  "meaning": "let it be done (subjunctive)"
+                  "meaning": "Fiat"
                 },
                 {
                   "word": "mihi",
@@ -769,7 +769,7 @@ export const toscaAct1: Act = {
                   "word": "Recito",
                   "lemma": "recitare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of recitare"
+                  "meaning": "I act"
                 },
                 {
                   "word": "l",
@@ -812,7 +812,7 @@ export const toscaAct1: Act = {
                   "word": "impalcato",
                   "lemma": "impalcare",
                   "pos": "verb",
-                  "meaning": "past participle of impalcare"
+                  "meaning": "scaffolded"
                 },
                 {
                   "word": "e",
@@ -824,7 +824,7 @@ export const toscaAct1: Act = {
                   "word": "scopre",
                   "lemma": "scopre",
                   "pos": "verb",
-                  "meaning": "scopre"
+                  "meaning": "discovers"
                 },
                 {
                   "word": "il",
@@ -854,7 +854,7 @@ export const toscaAct1: Act = {
                   "word": "Maria",
                   "lemma": "maria",
                   "pos": "verb",
-                  "meaning": "maria"
+                  "meaning": "Mary"
                 },
                 {
                   "word": "Maddalena",
@@ -884,7 +884,7 @@ export const toscaAct1: Act = {
                   "word": "azzurri",
                   "lemma": "azzurri",
                   "pos": "verb",
-                  "meaning": "azzurri"
+                  "meaning": "blue"
                 },
                 {
                   "word": "con",
@@ -926,7 +926,7 @@ export const toscaAct1: Act = {
                   "word": "dorati",
                   "lemma": "dorato",
                   "pos": "verb",
-                  "meaning": "masculine plural of dorato"
+                  "meaning": "golden"
                 },
                 {
                   "word": "Il",
@@ -938,7 +938,7 @@ export const toscaAct1: Act = {
                   "word": "pittore",
                   "lemma": "pittore",
                   "pos": "verb",
-                  "meaning": "pittore"
+                  "meaning": "painter"
                 },
                 {
                   "word": "vi",
@@ -974,7 +974,7 @@ export const toscaAct1: Act = {
                   "word": "osservando",
                   "lemma": "osservare",
                   "pos": "verb",
-                  "meaning": "verb gerund (-ing)"
+                  "meaning": "observing"
                 }
               ]
             },
@@ -999,7 +999,7 @@ export const toscaAct1: Act = {
                   "word": "volgendosi",
                   "lemma": "volgendosi",
                   "pos": "verb",
-                  "meaning": "volgendosi"
+                  "meaning": "turning"
                 },
                 {
                   "word": "verso",
@@ -1029,7 +1029,7 @@ export const toscaAct1: Act = {
                   "word": "dirigergli",
                   "lemma": "dirigergli",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive dirigere with gli"
+                  "meaning": "direct him"
                 },
                 {
                   "word": "la",
@@ -1101,7 +1101,7 @@ export const toscaAct1: Act = {
                   "word": "meraviglia",
                   "lemma": "meraviglia",
                   "pos": "noun",
-                  "meaning": "wonder, astonishment, amazement, surprise; feeling of wonder / wonder, marvel, astonishment; a wonderful thing"
+                  "meaning": "wonder, astonishment, amazement, surprise; feeling of wonder"
                 }
               ]
             },
@@ -1114,13 +1114,13 @@ export const toscaAct1: Act = {
                   "word": "Sante",
                   "lemma": "santo",
                   "pos": "adjective",
-                  "meaning": "feminine plural of santo"
+                  "meaning": "Saints"
                 },
                 {
                   "word": "ampolle",
                   "lemma": "ampolla",
                   "pos": "noun",
-                  "meaning": "plural of ampolla"
+                  "meaning": "ampoules"
                 },
                 {
                   "word": "Il",
@@ -1198,7 +1198,7 @@ export const toscaAct1: Act = {
                   "word": "ignota",
                   "lemma": "ignoto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of ignoto"
+                  "meaning": "unknown"
                 }
               ]
             },
@@ -1229,7 +1229,7 @@ export const toscaAct1: Act = {
                   "word": "passati",
                   "lemma": "passato",
                   "pos": "verb",
-                  "meaning": "masculine plural of passato"
+                  "meaning": "past"
                 },
                 {
                   "word": "a",
@@ -1253,7 +1253,7 @@ export const toscaAct1: Act = {
                   "word": "venìa",
                   "lemma": "venìa",
                   "pos": "noun",
-                  "meaning": "venìa"
+                  "meaning": "came"
                 }
               ]
             },
@@ -1272,7 +1272,7 @@ export const toscaAct1: Act = {
                   "word": "devota",
                   "lemma": "devoto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of devoto"
+                  "meaning": "devoted"
                 },
                 {
                   "word": "e",
@@ -1311,7 +1311,7 @@ export const toscaAct1: Act = {
                   "word": "vero",
                   "lemma": "vero",
                   "pos": "verb",
-                  "meaning": "vero"
+                  "meaning": "true"
                 },
                 {
                   "word": "E",
@@ -1329,7 +1329,7 @@ export const toscaAct1: Act = {
                   "word": "ell'era",
                   "lemma": "ell'era",
                   "pos": "noun",
-                  "meaning": "ell'era"
+                  "meaning": "she was"
                 }
               ]
             },
@@ -1342,7 +1342,7 @@ export const toscaAct1: Act = {
                   "word": "infervorata",
                   "lemma": "infervorato",
                   "pos": "verb",
-                  "meaning": "feminine singular of infervorato"
+                  "meaning": "fervent"
                 },
                 {
                   "word": "nella",
@@ -1391,7 +1391,7 @@ export const toscaAct1: Act = {
                   "word": "pinsi",
                   "lemma": "pingere",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of pingere"
+                  "meaning": "pinsi"
                 },
                 {
                   "word": "non",
@@ -1475,7 +1475,7 @@ export const toscaAct1: Act = {
                   "word": "Dammi",
                   "lemma": "dammi",
                   "pos": "verb",
-                  "meaning": "dammi"
+                  "meaning": "Give me"
                 },
                 {
                   "word": "i",
@@ -1487,7 +1487,7 @@ export const toscaAct1: Act = {
                   "word": "colori",
                   "lemma": "colori",
                   "pos": "verb",
-                  "meaning": "colori"
+                  "meaning": "colors"
                 }
               ]
             },
@@ -1512,7 +1512,7 @@ export const toscaAct1: Act = {
                   "word": "eseguisce",
                   "lemma": "eseguire",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of eseguire"
+                  "meaning": "executes"
                 },
                 {
                   "word": "Cavaradossi",
@@ -1536,7 +1536,7 @@ export const toscaAct1: Act = {
                   "word": "rapidità",
                   "lemma": "rapidità",
                   "pos": "noun",
-                  "meaning": "rapidità"
+                  "meaning": "speed"
                 },
                 {
                   "word": "e",
@@ -1554,7 +1554,7 @@ export const toscaAct1: Act = {
                   "word": "sofferma",
                   "lemma": "soffermare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "pause"
                 },
                 {
                   "word": "spesso",
@@ -1572,7 +1572,7 @@ export const toscaAct1: Act = {
                   "word": "riguardare",
                   "lemma": "riguardare",
                   "pos": "verb",
-                  "meaning": "to concern, regard, be about, deal with, speak to / to take care of, look after"
+                  "meaning": "to concern, regard, be about, deal with, speak to"
                 },
                 {
                   "word": "il",
@@ -1584,7 +1584,7 @@ export const toscaAct1: Act = {
                   "word": "proprio",
                   "lemma": "proprio",
                   "pos": "verb",
-                  "meaning": "proprio"
+                  "meaning": "own"
                 },
                 {
                   "word": "lavoro",
@@ -1626,7 +1626,7 @@ export const toscaAct1: Act = {
                   "word": "portando",
                   "lemma": "portare",
                   "pos": "verb",
-                  "meaning": "verb gerund (-ing)"
+                  "meaning": "bringing"
                 },
                 {
                   "word": "una",
@@ -1686,7 +1686,7 @@ export const toscaAct1: Act = {
                   "word": "pennelli",
                   "lemma": "pennello",
                   "pos": "noun",
-                  "meaning": "plural of pennello"
+                  "meaning": "brushes"
                 }
               ]
             },
@@ -1729,7 +1729,7 @@ export const toscaAct1: Act = {
                   "word": "ristà",
                   "lemma": "ristare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of ristare"
+                  "meaning": "ristà"
                 },
                 {
                   "word": "di",
@@ -1747,7 +1747,7 @@ export const toscaAct1: Act = {
                   "word": "leva",
                   "lemma": "leva",
                   "pos": "verb",
-                  "meaning": "leva"
+                  "meaning": "leverage"
                 },
                 {
                   "word": "di",
@@ -1777,7 +1777,7 @@ export const toscaAct1: Act = {
                   "word": "contenente",
                   "lemma": "contenere",
                   "pos": "verb",
-                  "meaning": "present participle of contenere"
+                  "meaning": "containing"
                 },
                 {
                   "word": "una",
@@ -1856,7 +1856,7 @@ export const toscaAct1: Act = {
                   "word": "Recondita",
                   "lemma": "recondito",
                   "pos": "adjective",
-                  "meaning": "feminine singular of recondito"
+                  "meaning": "Recondite"
                 },
                 {
                   "word": "armonia",
@@ -1888,7 +1888,7 @@ export const toscaAct1: Act = {
                   "word": "diverse",
                   "lemma": "diverso",
                   "pos": "adjective",
-                  "meaning": "feminine plural of diverso"
+                  "meaning": "different"
                 }
               ]
             },
@@ -2044,7 +2044,7 @@ export const toscaAct1: Act = {
                   "word": "ignota",
                   "lemma": "ignoto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of ignoto"
+                  "meaning": "unknown"
                 }
               ]
             },
@@ -2075,7 +2075,7 @@ export const toscaAct1: Act = {
                   "word": "bionde",
                   "lemma": "bionda",
                   "pos": "noun",
-                  "meaning": "plural of bionda"
+                  "meaning": "blondes"
                 }
               ]
             },
@@ -2276,7 +2276,7 @@ export const toscaAct1: Act = {
                   "word": "diverse",
                   "lemma": "diverso",
                   "pos": "adjective",
-                  "meaning": "feminine plural of diverso"
+                  "meaning": "different"
                 },
                 {
                   "word": "bellezze",
@@ -2288,7 +2288,7 @@ export const toscaAct1: Act = {
                   "word": "insiem",
                   "lemma": "insiem",
                   "pos": "noun",
-                  "meaning": "insiem"
+                  "meaning": "together"
                 },
                 {
                   "word": "confonde",
@@ -2319,7 +2319,7 @@ export const toscaAct1: Act = {
                   "word": "ritrar",
                   "lemma": "ritrar",
                   "pos": "verb",
-                  "meaning": "apocopic form of ritrarre"
+                  "meaning": "retract"
                 },
                 {
                   "word": "costei",
@@ -2401,13 +2401,13 @@ export const toscaAct1: Act = {
                   "word": "diverse",
                   "lemma": "diverso",
                   "pos": "adjective",
-                  "meaning": "feminine plural of diverso"
+                  "meaning": "different"
                 },
                 {
                   "word": "gonne",
                   "lemma": "gonna",
                   "pos": "noun",
-                  "meaning": "plural of gonna"
+                  "meaning": "skirts"
                 }
               ]
             },
@@ -2444,7 +2444,7 @@ export const toscaAct1: Act = {
                   "word": "Madonne",
                   "lemma": "madonna",
                   "pos": "noun",
-                  "meaning": "plural of madonna"
+                  "meaning": "Madonnas"
                 }
               ]
             },
@@ -2457,13 +2457,13 @@ export const toscaAct1: Act = {
                   "word": "mandan",
                   "lemma": "mandan",
                   "pos": "verb",
-                  "meaning": "apocopic form of mandano"
+                  "meaning": "mandan"
                 },
                 {
                   "word": "tanfo",
                   "lemma": "tanfo",
                   "pos": "verb",
-                  "meaning": "tanfo"
+                  "meaning": "stench"
                 },
                 {
                   "word": "d",
@@ -2561,7 +2561,7 @@ export const toscaAct1: Act = {
                   "word": "cani",
                   "lemma": "cane",
                   "pos": "noun",
-                  "meaning": "plural of cane"
+                  "meaning": "dogs"
                 },
                 {
                   "word": "di",
@@ -2573,7 +2573,7 @@ export const toscaAct1: Act = {
                   "word": "volterriani",
                   "lemma": "volterriano",
                   "pos": "adjective",
-                  "meaning": "masculine plural of volterriano"
+                  "meaning": "Voltarians"
                 }
               ]
             },
@@ -2586,7 +2586,7 @@ export const toscaAct1: Act = {
                   "word": "nemici",
                   "lemma": "nemico",
                   "pos": "noun",
-                  "meaning": "plural of nemico"
+                  "meaning": "enemies"
                 },
                 {
                   "word": "del",
@@ -2604,7 +2604,7 @@ export const toscaAct1: Act = {
                   "word": "governo",
                   "lemma": "governo",
                   "pos": "verb",
-                  "meaning": "governo"
+                  "meaning": "government"
                 }
               ]
             },
@@ -2727,7 +2727,7 @@ export const toscaAct1: Act = {
                   "word": "impenitenti",
                   "lemma": "impenitente",
                   "pos": "adjective",
-                  "meaning": "plural of impenitente"
+                  "meaning": "unrepentant"
                 },
                 {
                   "word": "tutti",
@@ -2752,7 +2752,7 @@ export const toscaAct1: Act = {
                   "word": "Facciam",
                   "lemma": "facciam",
                   "pos": "noun",
-                  "meaning": "facciam"
+                  "meaning": "Let's do it"
                 },
                 {
                   "word": "piuttosto",
@@ -2795,7 +2795,7 @@ export const toscaAct1: Act = {
                   "word": "eseguisce",
                   "lemma": "eseguire",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of eseguire"
+                  "meaning": "executes"
                 }
               ]
             },
@@ -2872,7 +2872,7 @@ export const toscaAct1: Act = {
                   "word": "piacere",
                   "lemma": "piacere",
                   "pos": "verb",
-                  "meaning": "piacere"
+                  "meaning": "pleasure"
                 }
               ]
             }
@@ -2893,7 +2893,7 @@ export const toscaAct1: Act = {
                   "word": "Pieno",
                   "lemma": "pieno",
                   "pos": "verb",
-                  "meaning": "pieno"
+                  "meaning": "Full"
                 },
                 {
                   "word": "è",
@@ -2982,7 +2982,7 @@ export const toscaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Mi",
@@ -2994,7 +2994,7 @@ export const toscaAct1: Act = {
                   "word": "rincresce",
                   "lemma": "rincrescere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of rincrescere"
+                  "meaning": "I'm sorry"
                 }
               ]
             },
@@ -3025,7 +3025,7 @@ export const toscaAct1: Act = {
                   "word": "trattenere",
                   "lemma": "trattenere",
                   "pos": "verb",
-                  "meaning": "to hold  ; to restrain; to harness, especially to stop from running away / to confine  , especially to hold in police custody"
+                  "meaning": "to hold  ; to restrain; to harness, especially to stop from running away"
                 },
                 {
                   "word": "un",
@@ -3115,7 +3115,7 @@ export const toscaAct1: Act = {
                   "word": "ponendolo",
                   "lemma": "ponendolo",
                   "pos": "verb",
-                  "meaning": "compound of ponendo, the gerund of porre, with lo"
+                  "meaning": "placing it"
                 },
                 {
                   "word": "un",
@@ -3152,7 +3152,7 @@ export const toscaAct1: Act = {
                   "word": "fiuta",
                   "lemma": "fiutàre",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "sniff"
                 },
                 {
                   "word": "due",
@@ -3189,19 +3189,19 @@ export const toscaAct1: Act = {
                   "word": "Badi",
                   "lemma": "badare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "Mind you"
                 },
                 {
                   "word": "quand'esce",
                   "lemma": "quand'esce",
                   "pos": "noun",
-                  "meaning": "quand'esce"
+                  "meaning": "when he goes out"
                 },
                 {
                   "word": "chiuda",
                   "lemma": "chiudere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "close"
                 }
               ]
             }
@@ -3254,13 +3254,13 @@ export const toscaAct1: Act = {
                   "word": "s",
                   "lemma": "s",
                   "pos": "particle",
-                  "meaning": "The seventeenth letter of the Italian alphabet, called esse and written in the Latin script."
+                  "meaning": "s"
                 },
                 {
                   "word": "allontana",
                   "lemma": "allontana",
                   "pos": "verb",
-                  "meaning": "allontana"
+                  "meaning": "move away"
                 },
                 {
                   "word": "per",
@@ -3297,7 +3297,7 @@ export const toscaAct1: Act = {
                   "word": "volgendo",
                   "lemma": "volgere",
                   "pos": "verb",
-                  "meaning": "gerund of volgere"
+                  "meaning": "turning"
                 },
                 {
                   "word": "le",
@@ -3321,13 +3321,13 @@ export const toscaAct1: Act = {
                   "word": "Cappella",
                   "lemma": "cappella",
                   "pos": "noun",
-                  "meaning": "chapel / choir and accompanying musicians assigned to a church"
+                  "meaning": "chapel"
                 },
                 {
                   "word": "lavora",
                   "lemma": "lavora",
                   "pos": "verb",
-                  "meaning": "lavora"
+                  "meaning": "work"
                 },
                 {
                   "word": "Angelotti",
@@ -3339,13 +3339,13 @@ export const toscaAct1: Act = {
                   "word": "credendo",
                   "lemma": "credere",
                   "pos": "verb",
-                  "meaning": "gerund of credere"
+                  "meaning": "believing"
                 },
                 {
                   "word": "deserta",
                   "lemma": "deserto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of deserto"
+                  "meaning": "deserted"
                 },
                 {
                   "word": "la",
@@ -3363,7 +3363,7 @@ export const toscaAct1: Act = {
                   "word": "appare",
                   "lemma": "appare",
                   "pos": "verb",
-                  "meaning": "appare"
+                  "meaning": "appears"
                 },
                 {
                   "word": "dietro",
@@ -3393,7 +3393,7 @@ export const toscaAct1: Act = {
                   "word": "introduce",
                   "lemma": "introdurre",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of introdurre"
+                  "meaning": "introduces"
                 },
                 {
                   "word": "la",
@@ -3536,7 +3536,7 @@ export const toscaAct1: Act = {
                   "word": "riconosce",
                   "lemma": "riconoscere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of riconoscere"
+                  "meaning": "recognizes"
                 },
                 {
                   "word": "Angelotti",
@@ -3554,7 +3554,7 @@ export const toscaAct1: Act = {
                   "word": "rimane",
                   "lemma": "rimanere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of rimanere"
+                  "meaning": "remains"
                 },
                 {
                   "word": "attonito",
@@ -3572,7 +3572,7 @@ export const toscaAct1: Act = {
                   "word": "impalcato",
                   "lemma": "impalcare",
                   "pos": "verb",
-                  "meaning": "past participle of impalcare"
+                  "meaning": "scaffolded"
                 }
               ]
             },
@@ -3597,7 +3597,7 @@ export const toscaAct1: Act = {
                   "word": "avvicina",
                   "lemma": "avvicina",
                   "pos": "verb",
-                  "meaning": "avvicina"
+                  "meaning": "come closer"
                 },
                 {
                   "word": "di",
@@ -3652,7 +3652,7 @@ export const toscaAct1: Act = {
                   "word": "ravvisate",
                   "lemma": "ravvisare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "recognise"
                 }
               ]
             },
@@ -3701,7 +3701,7 @@ export const toscaAct1: Act = {
                   "word": "mutato",
                   "lemma": "mutare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "changed"
                 }
               ]
             }
@@ -3753,7 +3753,7 @@ export const toscaAct1: Act = {
                   "word": "spenta",
                   "lemma": "spento",
                   "pos": "verb",
-                  "meaning": "feminine singular of spento"
+                  "meaning": "turned off"
                 },
                 {
                   "word": "repubblica",
@@ -3765,7 +3765,7 @@ export const toscaAct1: Act = {
                   "word": "romana",
                   "lemma": "romano",
                   "pos": "adjective",
-                  "meaning": "feminine singular of romano"
+                  "meaning": "Roman"
                 }
               ]
             }
@@ -3786,7 +3786,7 @@ export const toscaAct1: Act = {
                   "word": "Fuggii",
                   "lemma": "fuggire",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of fuggire"
+                  "meaning": "I fled"
                 },
                 {
                   "word": "pur",
@@ -3810,7 +3810,7 @@ export const toscaAct1: Act = {
                   "word": "Castel",
                   "lemma": "castel",
                   "pos": "noun",
-                  "meaning": "apocopic form of castello"
+                  "meaning": "Castle"
                 },
                 {
                   "word": "Sant'Angelo",
@@ -3837,7 +3837,7 @@ export const toscaAct1: Act = {
                   "word": "Disponete",
                   "lemma": "disporre",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Arrange"
                 },
                 {
                   "word": "di",
@@ -3889,7 +3889,7 @@ export const toscaAct1: Act = {
                   "word": "Celatevi",
                   "lemma": "celarsi",
                   "pos": "verb",
-                  "meaning": "second-person plural imperative of celarsi"
+                  "meaning": "Hide"
                 }
               ]
             },
@@ -3945,7 +3945,7 @@ export const toscaAct1: Act = {
                   "word": "istante",
                   "lemma": "istante",
                   "pos": "verb",
-                  "meaning": "istante"
+                  "meaning": "instant"
                 },
                 {
                   "word": "e",
@@ -4042,7 +4042,7 @@ export const toscaAct1: Act = {
                   "word": "forze",
                   "lemma": "forza",
                   "pos": "noun",
-                  "meaning": "plural of forza"
+                  "meaning": "forces"
                 }
               ]
             },
@@ -4067,7 +4067,7 @@ export const toscaAct1: Act = {
                   "word": "reggo",
                   "lemma": "reggo",
                   "pos": "verb",
-                  "meaning": "reggo"
+                  "meaning": "I can handle it"
                 }
               ]
             }
@@ -4118,7 +4118,7 @@ export const toscaAct1: Act = {
                   "word": "cibo",
                   "lemma": "cibo",
                   "pos": "verb",
-                  "meaning": "cibo"
+                  "meaning": "food"
                 },
                 {
                   "word": "e",
@@ -4324,7 +4324,7 @@ export const toscaAct1: Act = {
                   "word": "parlavi",
                   "lemma": "parlare",
                   "pos": "verb",
-                  "meaning": "second-person singular imperfect indicative of parlare"
+                  "meaning": "you spoke"
                 }
               ]
             }
@@ -4380,13 +4380,13 @@ export const toscaAct1: Act = {
                   "word": "bisbigliavi",
                   "lemma": "bisbigliare",
                   "pos": "verb",
-                  "meaning": "second-person singular imperfect indicative of bisbigliare"
+                  "meaning": "you whispered"
                 },
                 {
                   "word": "Ov'è",
                   "lemma": "ov'è",
                   "pos": "noun",
-                  "meaning": "ov'è"
+                  "meaning": "Where is it"
                 }
               ]
             }
@@ -4510,7 +4510,7 @@ export const toscaAct1: Act = {
                   "word": "vesti",
                   "lemma": "veste",
                   "pos": "noun",
-                  "meaning": "plural of veste ; clothes"
+                  "meaning": "dress"
                 }
               ]
             }
@@ -4554,7 +4554,7 @@ export const toscaAct1: Act = {
                   "word": "neghi",
                   "lemma": "neghi",
                   "pos": "verb",
-                  "meaning": "neghi"
+                  "meaning": "you deny"
                 }
               ]
             }
@@ -4581,7 +4581,7 @@ export const toscaAct1: Act = {
                   "word": "nego",
                   "lemma": "nego",
                   "pos": "noun",
-                  "meaning": "alternative form of niego (“denial, refusal”)"
+                  "meaning": "I deny"
                 },
                 {
                   "word": "e",
@@ -4700,7 +4700,7 @@ export const toscaAct1: Act = {
                   "word": "preghi",
                   "lemma": "pregare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "you pray"
                 },
                 {
                   "word": "che",
@@ -4718,7 +4718,7 @@ export const toscaAct1: Act = {
                   "word": "infiori",
                   "lemma": "infiorare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "inflowers"
                 }
               ]
             },
@@ -4731,13 +4731,13 @@ export const toscaAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself, himself, herself, itself, themselves / each other, one another"
+                  "meaning": "oneself, himself, herself, itself, themselves"
                 },
                 {
                   "word": "avvicina",
                   "lemma": "avvicina",
                   "pos": "verb",
-                  "meaning": "avvicina"
+                  "meaning": "come closer"
                 },
                 {
                   "word": "lentamente",
@@ -4761,7 +4761,7 @@ export const toscaAct1: Act = {
                   "word": "dispone",
                   "lemma": "disporre",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of disporre"
+                  "meaning": "has"
                 },
                 {
                   "word": "con",
@@ -4845,7 +4845,7 @@ export const toscaAct1: Act = {
                   "word": "inginocchia",
                   "lemma": "inginocchiarsi",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "kneel"
                 },
                 {
                   "word": "e",
@@ -4869,7 +4869,7 @@ export const toscaAct1: Act = {
                   "word": "molta",
                   "lemma": "molto",
                   "pos": "particle",
-                  "meaning": "feminine singular of molto"
+                  "meaning": "a lot"
                 },
                 {
                   "word": "devozione",
@@ -4881,7 +4881,7 @@ export const toscaAct1: Act = {
                   "word": "segnandosi",
                   "lemma": "segnandosi",
                   "pos": "verb",
-                  "meaning": "compound of segnando, the gerund of segnare, with si"
+                  "meaning": "signing up"
                 },
                 {
                   "word": "poi",
@@ -4899,7 +4899,7 @@ export const toscaAct1: Act = {
                   "word": "alza",
                   "lemma": "alza",
                   "pos": "verb",
-                  "meaning": "alza"
+                  "meaning": "raise"
                 }
               ]
             },
@@ -4991,7 +4991,7 @@ export const toscaAct1: Act = {
                   "word": "stammi",
                   "lemma": "stammi",
                   "pos": "verb",
-                  "meaning": "combined form of sta'  and mi  me”)"
+                  "meaning": "stay with me"
                 },
                 {
                   "word": "a",
@@ -5009,7 +5009,7 @@ export const toscaAct1: Act = {
                   "word": "stasera",
                   "lemma": "stasera",
                   "pos": "verb",
-                  "meaning": "stasera"
+                  "meaning": "tonight"
                 },
                 {
                   "word": "canto",
@@ -5064,7 +5064,7 @@ export const toscaAct1: Act = {
                   "word": "aspetti",
                   "lemma": "aspetti",
                   "pos": "verb",
-                  "meaning": "aspetti"
+                  "meaning": "wait"
                 }
               ]
             },
@@ -5138,13 +5138,13 @@ export const toscaAct1: Act = {
                   "word": "soli",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone (plural)"
+                  "meaning": "alone"
                 },
                 {
                   "word": "soletti",
                   "lemma": "soletto",
                   "pos": "adjective",
-                  "meaning": "masculine plural of soletto"
+                  "meaning": "insoles"
                 }
               ]
             }
@@ -5165,7 +5165,7 @@ export const toscaAct1: Act = {
                   "word": "Stasera",
                   "lemma": "stasera",
                   "pos": "verb",
-                  "meaning": "stasera"
+                  "meaning": "Tonight"
                 }
               ]
             }
@@ -5198,7 +5198,7 @@ export const toscaAct1: Act = {
                   "word": "piena",
                   "lemma": "piena",
                   "pos": "verb",
-                  "meaning": "piena"
+                  "meaning": "full"
                 }
               ]
             },
@@ -5229,7 +5229,7 @@ export const toscaAct1: Act = {
                   "word": "effluvio",
                   "lemma": "effluvio",
                   "pos": "verb",
-                  "meaning": "effluvio"
+                  "meaning": "effluvium"
                 },
                 {
                   "word": "floreal",
@@ -5248,7 +5248,7 @@ export const toscaAct1: Act = {
                   "word": "inebria",
                   "lemma": "inebriare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "inebriates"
                 },
                 {
                   "word": "il",
@@ -5320,7 +5320,7 @@ export const toscaAct1: Act = {
                   "word": "Tornalo",
                   "lemma": "tornare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative (lo: him / it)"
+                  "meaning": "Bring it back"
                 },
                 {
                   "word": "a",
@@ -5427,7 +5427,7 @@ export const toscaAct1: Act = {
                   "word": "casetta",
                   "lemma": "casa",
                   "pos": "noun",
-                  "meaning": "diminutive of casa"
+                  "meaning": "little house"
                 }
               ],
               "grammarNote": "'Do you not sigh for our quiet little cottage that awaits us in the woods?' Tosca's tender lyrical invitation urging Mario to leave behind city politics."
@@ -5453,7 +5453,7 @@ export const toscaAct1: Act = {
                   "word": "ascosa",
                   "lemma": "ascoso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of ascoso"
+                  "meaning": "hid"
                 },
                 {
                   "word": "nel",
@@ -5508,7 +5508,7 @@ export const toscaAct1: Act = {
                   "word": "sacro",
                   "lemma": "sacro",
                   "pos": "verb",
-                  "meaning": "sacro"
+                  "meaning": "sacred"
                 },
                 {
                   "word": "ignoto",
@@ -5545,7 +5545,7 @@ export const toscaAct1: Act = {
                   "word": "pien",
                   "lemma": "pien",
                   "pos": "adjective",
-                  "meaning": "apocopic form of pieno"
+                  "meaning": "full"
                 },
                 {
                   "word": "d",
@@ -5631,7 +5631,7 @@ export const toscaAct1: Act = {
                   "word": "silenziose",
                   "lemma": "silenzioso",
                   "pos": "adjective",
-                  "meaning": "feminine plural of silenzioso"
+                  "meaning": "silent"
                 }
               ]
             },
@@ -5644,7 +5644,7 @@ export const toscaAct1: Act = {
                   "word": "stellate",
                   "lemma": "stellato",
                   "pos": "adjective",
-                  "meaning": "feminine plural of stellato"
+                  "meaning": "starry"
                 },
                 {
                   "word": "ombre",
@@ -5675,7 +5675,7 @@ export const toscaAct1: Act = {
                   "word": "voci",
                   "lemma": "voci",
                   "pos": "verb",
-                  "meaning": "voci"
+                  "meaning": "voices"
                 },
                 {
                   "word": "delle",
@@ -5687,7 +5687,7 @@ export const toscaAct1: Act = {
                   "word": "cose",
                   "lemma": "cose",
                   "pos": "verb",
-                  "meaning": "cose"
+                  "meaning": "things"
                 }
               ]
             },
@@ -5706,7 +5706,7 @@ export const toscaAct1: Act = {
                   "word": "boschi",
                   "lemma": "bosco",
                   "pos": "noun",
-                  "meaning": "plural of bosco"
+                  "meaning": "woods"
                 },
                 {
                   "word": "e",
@@ -5724,7 +5724,7 @@ export const toscaAct1: Act = {
                   "word": "roveti",
                   "lemma": "roveto",
                   "pos": "noun",
-                  "meaning": "plural of roveto"
+                  "meaning": "brambles"
                 }
               ]
             },
@@ -5743,13 +5743,13 @@ export const toscaAct1: Act = {
                   "word": "arse",
                   "lemma": "arso",
                   "pos": "adjective",
-                  "meaning": "feminine plural of arso"
+                  "meaning": "burned"
                 },
                 {
                   "word": "erbe",
                   "lemma": "erba",
                   "pos": "noun",
-                  "meaning": "plural of erba / vegetables"
+                  "meaning": "herbs"
                 },
                 {
                   "word": "dall",
@@ -5780,13 +5780,13 @@ export const toscaAct1: Act = {
                   "word": "franti",
                   "lemma": "franto",
                   "pos": "verb",
-                  "meaning": "masculine plural of franto"
+                  "meaning": "franti"
                 },
                 {
                   "word": "sepolcreti",
                   "lemma": "sepolcreto",
                   "pos": "noun",
-                  "meaning": "plural of sepolcreto"
+                  "meaning": "burial grounds"
                 }
               ]
             },
@@ -5799,7 +5799,7 @@ export const toscaAct1: Act = {
                   "word": "odorosi",
                   "lemma": "odorosi",
                   "pos": "verb",
-                  "meaning": "odorosi"
+                  "meaning": "odorous"
                 },
                 {
                   "word": "di",
@@ -5836,13 +5836,13 @@ export const toscaAct1: Act = {
                   "word": "escon",
                   "lemma": "uscire",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of uscire"
+                  "meaning": "exit"
                 },
                 {
                   "word": "bisbigli",
                   "lemma": "bisbiglio",
                   "pos": "noun",
-                  "meaning": "plural of bisbiglio"
+                  "meaning": "you whisper"
                 }
               ]
             },
@@ -5861,7 +5861,7 @@ export const toscaAct1: Act = {
                   "word": "minuscoli",
                   "lemma": "minuscolo",
                   "pos": "noun",
-                  "meaning": "plural of minuscolo"
+                  "meaning": "tiny"
                 },
                 {
                   "word": "amori",
@@ -5886,13 +5886,13 @@ export const toscaAct1: Act = {
                   "word": "perfidi",
                   "lemma": "perfido",
                   "pos": "adjective",
-                  "meaning": "masculine plural of perfido"
+                  "meaning": "treacherous"
                 },
                 {
                   "word": "consigli",
                   "lemma": "consiglio",
                   "pos": "noun",
-                  "meaning": "plural of consiglio"
+                  "meaning": "advice"
                 }
               ]
             },
@@ -5911,7 +5911,7 @@ export const toscaAct1: Act = {
                   "word": "ammolliscono",
                   "lemma": "ammollire",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of ammollire"
+                  "meaning": "they soften"
                 },
                 {
                   "word": "i",
@@ -5923,7 +5923,7 @@ export const toscaAct1: Act = {
                   "word": "cuori",
                   "lemma": "cuore",
                   "pos": "noun",
-                  "meaning": "plural of cuore / hearts"
+                  "meaning": "hearts"
                 }
               ]
             },
@@ -5936,7 +5936,7 @@ export const toscaAct1: Act = {
                   "word": "Fiorite",
                   "lemma": "fiorito",
                   "pos": "adjective",
-                  "meaning": "feminine plural of fiorito"
+                  "meaning": "Flower"
                 },
                 {
                   "word": "o",
@@ -5948,19 +5948,19 @@ export const toscaAct1: Act = {
                   "word": "campi",
                   "lemma": "campo",
                   "pos": "noun",
-                  "meaning": "plural of campo"
+                  "meaning": "fields"
                 },
                 {
                   "word": "immensi",
                   "lemma": "immenso",
                   "pos": "adjective",
-                  "meaning": "masculine plural of immenso"
+                  "meaning": "immense"
                 },
                 {
                   "word": "palpitate",
                   "lemma": "palpitare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "palpitate"
                 }
               ]
             },
@@ -6010,7 +6010,7 @@ export const toscaAct1: Act = {
                   "word": "piovete",
                   "lemma": "piovete",
                   "pos": "noun",
-                  "meaning": "piovete"
+                  "meaning": "rain"
                 },
                 {
                   "word": "voluttà",
@@ -6028,7 +6028,7 @@ export const toscaAct1: Act = {
                   "word": "stellate",
                   "lemma": "stellato",
                   "pos": "adjective",
-                  "meaning": "feminine plural of stellato"
+                  "meaning": "starry"
                 }
               ]
             },
@@ -6092,7 +6092,7 @@ export const toscaAct1: Act = {
                   "word": "avvinci",
                   "lemma": "avvincere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "captivate"
                 },
                 {
                   "word": "nei",
@@ -6110,7 +6110,7 @@ export const toscaAct1: Act = {
                   "word": "lacci",
                   "lemma": "laccio",
                   "pos": "noun",
-                  "meaning": "plural of laccio"
+                  "meaning": "laces"
                 }
               ]
             },
@@ -6147,7 +6147,7 @@ export const toscaAct1: Act = {
                   "word": "verrò",
                   "lemma": "verrò",
                   "pos": "noun",
-                  "meaning": "verrò"
+                  "meaning": "I'll come"
                 }
               ]
             },
@@ -6166,7 +6166,7 @@ export const toscaAct1: Act = {
                   "word": "lasciami",
                   "lemma": "lasciami",
                   "pos": "verb",
-                  "meaning": "compound of lascia, the second-person singular imperative form of lasciare, with mi"
+                  "meaning": "leave me"
                 },
                 {
                   "word": "al",
@@ -6205,7 +6205,7 @@ export const toscaAct1: Act = {
                   "word": "discacci",
                   "lemma": "discacci",
                   "pos": "verb",
-                  "meaning": "discacci"
+                  "meaning": "leave us"
                 }
               ]
             }
@@ -6224,7 +6224,7 @@ export const toscaAct1: Act = {
                   "word": "Urge",
                   "lemma": "urgere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of urgere"
+                  "meaning": "It's urgent"
                 },
                 {
                   "word": "l",
@@ -6236,7 +6236,7 @@ export const toscaAct1: Act = {
                   "word": "opra",
                   "lemma": "oprare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "op"
                 },
                 {
                   "word": "lo",
@@ -6319,7 +6319,7 @@ export const toscaAct1: Act = {
                   "word": "bionda",
                   "lemma": "biondo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of biondo"
+                  "meaning": "blonde"
                 },
                 {
                   "word": "lassù",
@@ -6371,7 +6371,7 @@ export const toscaAct1: Act = {
                   "word": "piace",
                   "lemma": "piace",
                   "pos": "verb",
-                  "meaning": "piace"
+                  "meaning": "like it"
                 }
               ]
             }
@@ -6402,7 +6402,7 @@ export const toscaAct1: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 }
               ]
             }
@@ -6475,7 +6475,7 @@ export const toscaAct1: Act = {
                   "word": "cilestrini",
                   "lemma": "cilestrino",
                   "pos": "adjective",
-                  "meaning": "masculine plural of cilestrino"
+                  "meaning": "cilestrini"
                 },
                 {
                   "word": "già",
@@ -6596,7 +6596,7 @@ export const toscaAct1: Act = {
                   "word": "impalcato",
                   "lemma": "impalcare",
                   "pos": "verb",
-                  "meaning": "past participle of impalcare"
+                  "meaning": "scaffolded"
                 }
               ]
             },
@@ -6609,7 +6609,7 @@ export const toscaAct1: Act = {
                   "word": "trionfante",
                   "lemma": "trionfare",
                   "pos": "verb",
-                  "meaning": "present participle of trionfare"
+                  "meaning": "triumphant"
                 }
               ]
             },
@@ -6797,7 +6797,7 @@ export const toscaAct1: Act = {
                   "word": "bisbiglio",
                   "lemma": "bisbiglio",
                   "pos": "noun",
-                  "meaning": "whisper, murmur, susurration / rumour, whisper, tittle-tattle"
+                  "meaning": "whisper, murmur, susurration"
                 }
               ]
             },
@@ -6810,7 +6810,7 @@ export const toscaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Qui",
@@ -6880,7 +6880,7 @@ export const toscaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "la",
@@ -6956,7 +6956,7 @@ export const toscaAct1: Act = {
                   "word": "ieri",
                   "lemma": "ieri",
                   "pos": "verb",
-                  "meaning": "ieri"
+                  "meaning": "yesterday"
                 },
                 {
                   "word": "ma",
@@ -7042,7 +7042,7 @@ export const toscaAct1: Act = {
                   "word": "ritrassi",
                   "lemma": "ritrarre",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of ritrarre"
+                  "meaning": "portraits"
                 }
               ]
             }
@@ -7181,7 +7181,7 @@ export const toscaAct1: Act = {
                   "word": "beffarda",
                   "lemma": "beffardo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of beffardo"
+                  "meaning": "mocking"
                 },
                 {
                   "word": "ride",
@@ -7208,7 +7208,7 @@ export const toscaAct1: Act = {
                   "word": "Follia",
                   "lemma": "follia",
                   "pos": "noun",
-                  "meaning": "madness, insanity, craziness, rampage, spree / folly, foolishness, absurdity"
+                  "meaning": "madness, insanity, craziness, rampage, spree"
                 }
               ]
             },
@@ -7234,7 +7234,7 @@ export const toscaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "quegli",
@@ -7315,7 +7315,7 @@ export const toscaAct1: Act = {
                   "word": "paro",
                   "lemma": "paro",
                   "pos": "noun",
-                  "meaning": "alternative form of paio (“pair”)"
+                  "meaning": "par"
                 }
               ]
             },
@@ -7407,7 +7407,7 @@ export const toscaAct1: Act = {
                   "word": "affisa",
                   "lemma": "affisare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "affix"
                 },
                 {
                   "word": "intero",
@@ -7456,7 +7456,7 @@ export const toscaAct1: Act = {
                   "word": "ira",
                   "lemma": "ira",
                   "pos": "verb",
-                  "meaning": "ira"
+                  "meaning": "anger"
                 },
                 {
                   "word": "fiero",
@@ -7517,7 +7517,7 @@ export const toscaAct1: Act = {
                   "word": "paro",
                   "lemma": "paro",
                   "pos": "noun",
-                  "meaning": "alternative form of paio (“pair”)"
+                  "meaning": "par"
                 }
               ]
             },
@@ -7624,7 +7624,7 @@ export const toscaAct1: Act = {
                   "word": "farti",
                   "lemma": "farti",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive fare with ti"
+                  "meaning": "make you"
                 },
                 {
                   "word": "amare",
@@ -7649,7 +7649,7 @@ export const toscaAct1: Act = {
                   "word": "falle",
                   "lemma": "falle",
                   "pos": "verb",
-                  "meaning": "compound of fa', the second-person singular imperative form of fare, with le"
+                  "meaning": "fail"
                 },
                 {
                   "word": "gli",
@@ -7667,7 +7667,7 @@ export const toscaAct1: Act = {
                   "word": "neri",
                   "lemma": "nero",
                   "pos": "adjective",
-                  "meaning": "masculine plural of nero"
+                  "meaning": "black"
                 }
               ]
             }
@@ -7800,7 +7800,7 @@ export const toscaAct1: Act = {
                   "word": "Certa",
                   "lemma": "certo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of certo"
+                  "meaning": "Sure"
                 },
                 {
                   "word": "sono",
@@ -7892,7 +7892,7 @@ export const toscaAct1: Act = {
                   "word": "idolatrata",
                   "lemma": "idolatrato",
                   "pos": "verb",
-                  "meaning": "feminine singular of idolatrato"
+                  "meaning": "idolized"
                 }
               ]
             },
@@ -7935,7 +7935,7 @@ export const toscaAct1: Act = {
                   "word": "piace",
                   "lemma": "piace",
                   "pos": "verb",
-                  "meaning": "piace"
+                  "meaning": "like it"
                 }
               ]
             },
@@ -7954,7 +7954,7 @@ export const toscaAct1: Act = {
                   "word": "ira",
                   "lemma": "ira",
                   "pos": "verb",
-                  "meaning": "ira"
+                  "meaning": "anger"
                 },
                 {
                   "word": "audace",
@@ -8016,7 +8016,7 @@ export const toscaAct1: Act = {
                   "word": "Dilla",
                   "lemma": "dilla",
                   "pos": "verb",
-                  "meaning": "compound of di', the second-person singular imperative form of dire, with la"
+                  "meaning": "Tell it"
                 },
                 {
                   "word": "ancora",
@@ -8053,7 +8053,7 @@ export const toscaAct1: Act = {
                   "word": "consola",
                   "lemma": "consolare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "console"
                 }
               ]
             },
@@ -8066,7 +8066,7 @@ export const toscaAct1: Act = {
                   "word": "Dilla",
                   "lemma": "dilla",
                   "pos": "verb",
-                  "meaning": "compound of di', the second-person singular imperative form of dire, with la"
+                  "meaning": "Tell it"
                 },
                 {
                   "word": "ancora",
@@ -8109,7 +8109,7 @@ export const toscaAct1: Act = {
                   "word": "inquieta",
                   "lemma": "inquieto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of inquieto"
+                  "meaning": "restless"
                 }
               ]
             },
@@ -8159,7 +8159,7 @@ export const toscaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "l",
@@ -8177,7 +8177,7 @@ export const toscaAct1: Act = {
                   "word": "acquieta",
                   "lemma": "acquietare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "quiet"
                 }
               ]
             },
@@ -8241,13 +8241,13 @@ export const toscaAct1: Act = {
                   "word": "quante",
                   "lemma": "quanto",
                   "pos": "particle",
-                  "meaning": "feminine plural of quanto"
+                  "meaning": "how many"
                 },
                 {
                   "word": "peccata",
                   "lemma": "peccato m",
                   "pos": "noun",
-                  "meaning": "plural of peccato m"
+                  "meaning": "sorry"
                 }
               ]
             },
@@ -8278,7 +8278,7 @@ export const toscaAct1: Act = {
                   "word": "spettinata",
                   "lemma": "spettinato",
                   "pos": "verb",
-                  "meaning": "feminine singular of spettinato"
+                  "meaning": "disheveled"
                 }
               ]
             }
@@ -8309,7 +8309,7 @@ export const toscaAct1: Act = {
                   "word": "lasciami",
                   "lemma": "lasciami",
                   "pos": "verb",
-                  "meaning": "compound of lascia, the second-person singular imperative form of lasciare, with mi"
+                  "meaning": "leave me"
                 }
               ]
             }
@@ -8346,7 +8346,7 @@ export const toscaAct1: Act = {
                   "word": "stassera",
                   "lemma": "stassera",
                   "pos": "adverb",
-                  "meaning": "alternative form of stasera"
+                  "meaning": "tonight"
                 }
               ]
             },
@@ -8395,7 +8395,7 @@ export const toscaAct1: Act = {
                   "word": "prometti",
                   "lemma": "promettere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "promise"
                 }
               ]
             },
@@ -8451,7 +8451,7 @@ export const toscaAct1: Act = {
                   "word": "bionda",
                   "lemma": "biondo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of biondo"
+                  "meaning": "blonde"
                 },
                 {
                   "word": "o",
@@ -8506,7 +8506,7 @@ export const toscaAct1: Act = {
                   "word": "nessuna",
                   "lemma": "nessuno",
                   "pos": "particle",
-                  "meaning": "feminine singular of nessuno"
+                  "meaning": "none"
                 }
               ]
             }
@@ -8562,7 +8562,7 @@ export const toscaAct1: Act = {
                   "word": "Quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "How much"
                 },
                 {
                   "word": "m",
@@ -8574,7 +8574,7 @@ export const toscaAct1: Act = {
                   "word": "affretti",
                   "lemma": "affrettare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "hurry up"
                 }
               ]
             }
@@ -8688,7 +8688,7 @@ export const toscaAct1: Act = {
                   "word": "buona",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (feminine)"
+                  "meaning": "good"
                 }
               ]
             },
@@ -8707,7 +8707,7 @@ export const toscaAct1: Act = {
                   "word": "falle",
                   "lemma": "falle",
                   "pos": "verb",
-                  "meaning": "compound of fa', the second-person singular imperative form of fare, with le"
+                  "meaning": "fail"
                 },
                 {
                   "word": "gli",
@@ -8725,7 +8725,7 @@ export const toscaAct1: Act = {
                   "word": "neri",
                   "lemma": "nero",
                   "pos": "adjective",
-                  "meaning": "masculine plural of nero"
+                  "meaning": "black"
                 }
               ]
             },
@@ -8738,7 +8738,7 @@ export const toscaAct1: Act = {
                   "word": "fugge",
                   "lemma": "fuggire",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of fuggire"
+                  "meaning": "runs away"
                 },
                 {
                   "word": "rapidamente",
@@ -8763,7 +8763,7 @@ export const toscaAct1: Act = {
                   "word": "rimane",
                   "lemma": "rimanere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of rimanere"
+                  "meaning": "remains"
                 },
                 {
                   "word": "commosso",
@@ -8817,7 +8817,7 @@ export const toscaAct1: Act = {
                   "word": "buona",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (feminine)"
+                  "meaning": "good"
                 },
                 {
                   "word": "la",
@@ -8847,7 +8847,7 @@ export const toscaAct1: Act = {
                   "word": "credente",
                   "lemma": "credere",
                   "pos": "verb",
-                  "meaning": "present participle of credere"
+                  "meaning": "believer"
                 }
               ]
             },
@@ -8890,7 +8890,7 @@ export const toscaAct1: Act = {
                   "word": "ond'io",
                   "lemma": "ond'io",
                   "pos": "noun",
-                  "meaning": "ond'io"
+                  "meaning": "whence I"
                 },
                 {
                   "word": "mi",
@@ -8902,7 +8902,7 @@ export const toscaAct1: Act = {
                   "word": "tacqui",
                   "lemma": "tacere",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of tacere"
+                  "meaning": "I was silent"
                 }
               ]
             },
@@ -8958,7 +8958,7 @@ export const toscaAct1: Act = {
                   "word": "soli",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone (plural)"
+                  "meaning": "alone"
                 }
               ]
             }
@@ -9044,7 +9044,7 @@ export const toscaAct1: Act = {
                   "word": "eventi",
                   "lemma": "evento",
                   "pos": "noun",
-                  "meaning": "plural of evento"
+                  "meaning": "events"
                 },
                 {
                   "word": "uscir",
@@ -9163,7 +9163,7 @@ export const toscaAct1: Act = {
                   "word": "ascose",
                   "lemma": "ascose",
                   "pos": "verb",
-                  "meaning": "ascose"
+                  "meaning": "hid"
                 },
                 {
                   "word": "un",
@@ -9175,7 +9175,7 @@ export const toscaAct1: Act = {
                   "word": "muliebre",
                   "lemma": "muliebre",
                   "pos": "adjective",
-                  "meaning": "feminine, womanly"
+                  "meaning": "wifely"
                 }
               ]
             },
@@ -9225,7 +9225,7 @@ export const toscaAct1: Act = {
                   "word": "Vesti",
                   "lemma": "veste",
                   "pos": "noun",
-                  "meaning": "plural of veste ; clothes"
+                  "meaning": "Dress up"
                 },
                 {
                   "word": "velo",
@@ -9256,7 +9256,7 @@ export const toscaAct1: Act = {
                   "word": "imbruni",
                   "lemma": "imbruni",
                   "pos": "noun",
-                  "meaning": "imbruni"
+                  "meaning": "dusk"
                 }
               ]
             },
@@ -9269,7 +9269,7 @@ export const toscaAct1: Act = {
                   "word": "indosserò",
                   "lemma": "indossare",
                   "pos": "verb",
-                  "meaning": "first-person singular future of indossare"
+                  "meaning": "I will wear"
                 },
                 {
                   "word": "quei",
@@ -9306,7 +9306,7 @@ export const toscaAct1: Act = {
                   "word": "comprendo",
                   "lemma": "comprendere",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of comprendere"
+                  "meaning": "I understand"
                 }
               ]
             },
@@ -9356,7 +9356,7 @@ export const toscaAct1: Act = {
                   "word": "pregante",
                   "lemma": "pregare",
                   "pos": "verb",
-                  "meaning": "present participle of pregare"
+                  "meaning": "praying"
                 },
                 {
                   "word": "fervore",
@@ -9381,7 +9381,7 @@ export const toscaAct1: Act = {
                   "word": "giovin",
                   "lemma": "giovin",
                   "pos": "noun",
-                  "meaning": "giovin"
+                  "meaning": "young"
                 },
                 {
                   "word": "donna",
@@ -9399,7 +9399,7 @@ export const toscaAct1: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 }
               ]
             },
@@ -9418,7 +9418,7 @@ export const toscaAct1: Act = {
                   "word": "avean",
                   "lemma": "avean",
                   "pos": "noun",
-                  "meaning": "avean"
+                  "meaning": "they had"
                 },
                 {
                   "word": "messo",
@@ -9486,7 +9486,7 @@ export const toscaAct1: Act = {
                   "word": "comprendo",
                   "lemma": "comprendere",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of comprendere"
+                  "meaning": "I understand"
                 }
               ]
             },
@@ -9554,7 +9554,7 @@ export const toscaAct1: Act = {
                   "word": "osato",
                   "lemma": "osare",
                   "pos": "verb",
-                  "meaning": "past participle of osare"
+                  "meaning": "dared"
                 }
               ]
             },
@@ -9573,7 +9573,7 @@ export const toscaAct1: Act = {
                   "word": "sottrarmi",
                   "lemma": "sottrarmi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive sottrarre with mi"
+                  "meaning": "subtract me"
                 },
                 {
                   "word": "a",
@@ -9636,7 +9636,7 @@ export const toscaAct1: Act = {
                   "word": "affina",
                   "lemma": "affinare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "refine"
                 }
               ]
             },
@@ -9655,13 +9655,13 @@ export const toscaAct1: Act = {
                   "word": "devote",
                   "lemma": "devota",
                   "pos": "adjective",
-                  "meaning": "feminine plural of devota"
+                  "meaning": "devoted"
                 },
                 {
                   "word": "pratiche",
                   "lemma": "pratico",
                   "pos": "adjective",
-                  "meaning": "feminine plural of pratico"
+                  "meaning": "practices"
                 }
               ]
             },
@@ -9797,7 +9797,7 @@ export const toscaAct1: Act = {
                   "word": "costasse",
                   "lemma": "costare",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect subjunctive of costare"
+                  "meaning": "it cost"
                 },
                 {
                   "word": "vi",
@@ -9809,7 +9809,7 @@ export const toscaAct1: Act = {
                   "word": "salverò",
                   "lemma": "salvare",
                   "pos": "verb",
-                  "meaning": "first-person singular future of salvare"
+                  "meaning": "I will save"
                 }
               ]
             },
@@ -9828,7 +9828,7 @@ export const toscaAct1: Act = {
                   "word": "indugiar",
                   "lemma": "indugiar",
                   "pos": "verb",
-                  "meaning": "apocopic form of indugiare"
+                  "meaning": "linger"
                 },
                 {
                   "word": "fino",
@@ -9922,7 +9922,7 @@ export const toscaAct1: Act = {
                   "word": "cappella",
                   "lemma": "cappella",
                   "pos": "noun",
-                  "meaning": "chapel / choir and accompanying musicians assigned to a church"
+                  "meaning": "chapel"
                 },
                 {
                   "word": "mette",
@@ -10032,7 +10032,7 @@ export const toscaAct1: Act = {
                   "word": "campi",
                   "lemma": "campo",
                   "pos": "noun",
-                  "meaning": "plural of campo"
+                  "meaning": "fields"
                 },
                 {
                   "word": "a",
@@ -10155,7 +10155,7 @@ export const toscaAct1: Act = {
                   "word": "raggiungo",
                   "lemma": "raggiungere",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of raggiungere"
+                  "meaning": "I reach"
                 },
                 {
                   "word": "portate",
@@ -10192,7 +10192,7 @@ export const toscaAct1: Act = {
                   "word": "vesti",
                   "lemma": "veste",
                   "pos": "noun",
-                  "meaning": "plural of veste ; clothes"
+                  "meaning": "dress"
                 },
                 {
                   "word": "femminili",
@@ -10237,7 +10237,7 @@ export const toscaAct1: Act = {
                   "word": "indossi",
                   "lemma": "indossare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "you wear"
                 }
               ]
             }
@@ -10346,7 +10346,7 @@ export const toscaAct1: Act = {
                   "word": "urgesse",
                   "lemma": "urgere",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect subjunctive of urgere"
+                  "meaning": "urgent"
                 },
                 {
                   "word": "il",
@@ -10364,7 +10364,7 @@ export const toscaAct1: Act = {
                   "word": "correte",
                   "lemma": "correte",
                   "pos": "noun",
-                  "meaning": "run (imperative)"
+                  "meaning": "run"
                 }
               ]
             },
@@ -10462,7 +10462,7 @@ export const toscaAct1: Act = {
                   "word": "canna",
                   "lemma": "canna",
                   "pos": "verb",
-                  "meaning": "canna"
+                  "meaning": "cane"
                 },
                 {
                   "word": "un",
@@ -10659,13 +10659,13 @@ export const toscaAct1: Act = {
                   "word": "sbirri",
                   "lemma": "sbirro",
                   "pos": "noun",
-                  "meaning": "plural of sbirro"
+                  "meaning": "cops"
                 },
                 {
                   "word": "sguinzaglia",
                   "lemma": "sguinzagliare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "unleashes"
                 }
               ]
             }
@@ -10717,13 +10717,13 @@ export const toscaAct1: Act = {
                   "word": "verrò",
                   "lemma": "verrò",
                   "pos": "noun",
-                  "meaning": "verrò"
+                  "meaning": "I'll come"
                 },
                 {
                   "word": "Staremo",
                   "lemma": "stare",
                   "pos": "verb",
-                  "meaning": "first-person plural future of stare"
+                  "meaning": "We will stay"
                 },
                 {
                   "word": "all",
@@ -10735,7 +10735,7 @@ export const toscaAct1: Act = {
                   "word": "erta",
                   "lemma": "erto",
                   "pos": "verb",
-                  "meaning": "feminine singular of erto"
+                  "meaning": "steep"
                 }
               ]
             }
@@ -10793,7 +10793,7 @@ export const toscaAct1: Act = {
                   "word": "assalgon",
                   "lemma": "assalire",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of assalire"
+                  "meaning": "assault"
                 },
                 {
                   "word": "battaglia",
@@ -10890,7 +10890,7 @@ export const toscaAct1: Act = {
                   "word": "dolente",
                   "lemma": "dolere",
                   "pos": "verb",
-                  "meaning": "present participle of dolere"
+                  "meaning": "sore"
                 }
               ]
             },
@@ -10909,7 +10909,7 @@ export const toscaAct1: Act = {
                   "word": "contrista",
                   "lemma": "contristare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "sad"
                 },
                 {
                   "word": "un",
@@ -10921,7 +10921,7 @@ export const toscaAct1: Act = {
                   "word": "miscredente",
                   "lemma": "miscredere",
                   "pos": "verb",
-                  "meaning": "present participle of miscredere"
+                  "meaning": "unbeliever"
                 }
               ]
             },
@@ -10940,7 +10940,7 @@ export const toscaAct1: Act = {
                   "word": "guadagna",
                   "lemma": "guadagnare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "earn"
                 },
                 {
                   "word": "un",
@@ -11102,7 +11102,7 @@ export const toscaAct1: Act = {
                   "word": "sapete",
                   "lemma": "sapere",
                   "pos": "verb",
-                  "meaning": "you know (plural)"
+                  "meaning": "you know"
                 }
               ]
             },
@@ -11192,13 +11192,13 @@ export const toscaAct1: Act = {
                   "word": "spennato",
                   "lemma": "spennare",
                   "pos": "verb",
-                  "meaning": "past participle of spennare"
+                  "meaning": "plucked"
                 },
                 {
                   "word": "sfracellato",
                   "lemma": "sfracellare",
                   "pos": "verb",
-                  "meaning": "past participle of sfracellare"
+                  "meaning": "smashed"
                 }
               ]
             },
@@ -11217,7 +11217,7 @@ export const toscaAct1: Act = {
                   "word": "piombato",
                   "lemma": "piombare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "plumbed"
                 },
                 {
                   "word": "a",
@@ -11323,7 +11323,7 @@ export const toscaAct1: Act = {
                   "word": "veridica",
                   "lemma": "veridico",
                   "pos": "adjective",
-                  "meaning": "feminine singular of veridico"
+                  "meaning": "truthful"
                 },
                 {
                   "word": "parola",
@@ -11354,7 +11354,7 @@ export const toscaAct1: Act = {
                   "word": "giunse",
                   "lemma": "giungere",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of giungere"
+                  "meaning": "came"
                 },
                 {
                   "word": "la",
@@ -11391,7 +11391,7 @@ export const toscaAct1: Act = {
                   "word": "festeggi",
                   "lemma": "festeggiare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "celebrate"
                 },
                 {
                   "word": "la",
@@ -11521,7 +11521,7 @@ export const toscaAct1: Act = {
                   "word": "apposita",
                   "lemma": "apposito",
                   "pos": "adjective",
-                  "meaning": "feminine singular of apposito"
+                  "meaning": "specific"
                 }
               ]
             },
@@ -11590,7 +11590,7 @@ export const toscaAct1: Act = {
                   "word": "chiese",
                   "lemma": "chiesa",
                   "pos": "noun",
-                  "meaning": "plural of chiesa"
+                  "meaning": "he asked"
                 }
               ]
             },
@@ -11603,7 +11603,7 @@ export const toscaAct1: Act = {
                   "word": "inni",
                   "lemma": "inni",
                   "pos": "verb",
-                  "meaning": "inni"
+                  "meaning": "hymns"
                 },
                 {
                   "word": "al",
@@ -11646,7 +11646,7 @@ export const toscaAct1: Act = {
                   "word": "vestirvi",
                   "lemma": "vestirvi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive vestire with vi"
+                  "meaning": "get dressed"
                 }
               ]
             },
@@ -11784,7 +11784,7 @@ export const toscaAct1: Act = {
                   "word": "festeggi",
                   "lemma": "festeggiare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "celebrate"
                 },
                 {
                   "word": "la",
@@ -11838,7 +11838,7 @@ export const toscaAct1: Act = {
                   "word": "baccano",
                   "lemma": "baccano",
                   "pos": "verb",
-                  "meaning": "baccano"
+                  "meaning": "din"
                 },
                 {
                   "word": "in",
@@ -11922,7 +11922,7 @@ export const toscaAct1: Act = {
                   "word": "Apprestate",
                   "lemma": "apprestare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "Get ready"
                 },
                 {
                   "word": "per",
@@ -11998,7 +11998,7 @@ export const toscaAct1: Act = {
                   "word": "muovo",
                   "lemma": "muovere",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of muovere"
+                  "meaning": "I move"
                 }
               ]
             }
@@ -12049,7 +12049,7 @@ export const toscaAct1: Act = {
                   "word": "angolo",
                   "lemma": "angolo",
                   "pos": "verb",
-                  "meaning": "angolo"
+                  "meaning": "corner"
                 }
               ]
             },
@@ -12062,7 +12062,7 @@ export const toscaAct1: Act = {
                   "word": "raccogli",
                   "lemma": "raccogliere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "collect"
                 },
                 {
                   "word": "ogni",
@@ -12074,7 +12074,7 @@ export const toscaAct1: Act = {
                   "word": "traccia",
                   "lemma": "traccia",
                   "pos": "verb",
-                  "meaning": "traccia"
+                  "meaning": "track"
                 }
               ]
             }
@@ -12215,7 +12215,7 @@ export const toscaAct1: Act = {
                   "word": "risposte",
                   "lemma": "risposta",
                   "pos": "noun",
-                  "meaning": "plural of risposta"
+                  "meaning": "answers"
                 },
                 {
                   "word": "Un",
@@ -12227,7 +12227,7 @@ export const toscaAct1: Act = {
                   "word": "prigionier",
                   "lemma": "prigioniero",
                   "pos": "adjective",
-                  "meaning": "feminine plural of prigioniero"
+                  "meaning": "prisoner"
                 },
                 {
                   "word": "di",
@@ -12276,7 +12276,7 @@ export const toscaAct1: Act = {
                   "word": "Castel",
                   "lemma": "castel",
                   "pos": "noun",
-                  "meaning": "apocopic form of castello"
+                  "meaning": "Castle"
                 },
                 {
                   "word": "Sant'Angelo",
@@ -12394,7 +12394,7 @@ export const toscaAct1: Act = {
                   "word": "Cappella",
                   "lemma": "cappella",
                   "pos": "noun",
-                  "meaning": "chapel / choir and accompanying musicians assigned to a church"
+                  "meaning": "chapel"
                 },
                 {
                   "word": "degli",
@@ -12440,13 +12440,13 @@ export const toscaAct1: Act = {
                   "word": "Aperta",
                   "lemma": "aperta",
                   "pos": "verb",
-                  "meaning": "aperta"
+                  "meaning": "Open"
                 },
                 {
                   "word": "Arcangeli",
                   "lemma": "arcangelo",
                   "pos": "noun",
-                  "meaning": "plural of arcangelo"
+                  "meaning": "Archangels"
                 }
               ]
             },
@@ -12609,7 +12609,7 @@ export const toscaAct1: Act = {
                   "word": "volo",
                   "lemma": "volo",
                   "pos": "verb",
-                  "meaning": "volo"
+                  "meaning": "I fly"
                 },
                 {
                   "word": "ma",
@@ -12621,7 +12621,7 @@ export const toscaAct1: Act = {
                   "word": "lasciò",
                   "lemma": "lasciare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of lasciare"
+                  "meaning": "left"
                 },
                 {
                   "word": "una",
@@ -12633,7 +12633,7 @@ export const toscaAct1: Act = {
                   "word": "preda",
                   "lemma": "preda",
                   "pos": "verb",
-                  "meaning": "preda"
+                  "meaning": "prey"
                 }
               ]
             },
@@ -12646,7 +12646,7 @@ export const toscaAct1: Act = {
                   "word": "preziosa",
                   "lemma": "prezioso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of prezioso"
+                  "meaning": "precious"
                 },
                 {
                   "word": "un",
@@ -12695,7 +12695,7 @@ export const toscaAct1: Act = {
                   "word": "preparò",
                   "lemma": "preparare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of preparare"
+                  "meaning": "prepared"
                 }
               ]
             },
@@ -12801,7 +12801,7 @@ export const toscaAct1: Act = {
                   "word": "pitture",
                   "lemma": "pittura",
                   "pos": "noun",
-                  "meaning": "plural of pittura"
+                  "meaning": "paintings"
                 }
               ]
             }
@@ -12984,7 +12984,7 @@ export const toscaAct1: Act = {
                   "word": "volterrian",
                   "lemma": "volterriano",
                   "pos": "adjective",
-                  "meaning": "feminine plural of volterriano"
+                  "meaning": "Voltarian"
                 }
               ]
             }
@@ -13005,13 +13005,13 @@ export const toscaAct1: Act = {
                   "word": "Vuoto",
                   "lemma": "vuoto",
                   "pos": "verb",
-                  "meaning": "vuoto"
+                  "meaning": "Empty"
                 },
                 {
                   "word": "Vuoto",
                   "lemma": "vuoto",
                   "pos": "verb",
-                  "meaning": "vuoto"
+                  "meaning": "Empty"
                 }
               ]
             }
@@ -13090,7 +13090,7 @@ export const toscaAct1: Act = {
                   "word": "ritrovò",
                   "lemma": "ritrovare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of ritrovare"
+                  "meaning": "found again"
                 },
                 {
                   "word": "nella",
@@ -13102,7 +13102,7 @@ export const toscaAct1: Act = {
                   "word": "Cappella",
                   "lemma": "cappella",
                   "pos": "noun",
-                  "meaning": "chapel / choir and accompanying musicians assigned to a church"
+                  "meaning": "chapel"
                 }
               ]
             },
@@ -13210,7 +13210,7 @@ export const toscaAct1: Act = {
                   "word": "pittor",
                   "lemma": "pittor",
                   "pos": "noun",
-                  "meaning": "pittor"
+                  "meaning": "painter"
                 },
                 {
                   "word": "ma",
@@ -13241,7 +13241,7 @@ export const toscaAct1: Act = {
                   "word": "Sputa",
                   "lemma": "sputare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "Spit"
                 },
                 {
                   "word": "quello",
@@ -13292,7 +13292,7 @@ export const toscaAct1: Act = {
                   "word": "lasciai",
                   "lemma": "lasciai",
                   "pos": "verb",
-                  "meaning": "lasciai"
+                  "meaning": "I left"
                 },
                 {
                   "word": "ripieno",
@@ -13317,13 +13317,13 @@ export const toscaAct1: Act = {
                   "word": "cibo",
                   "lemma": "cibo",
                   "pos": "verb",
-                  "meaning": "cibo"
+                  "meaning": "food"
                 },
                 {
                   "word": "prelibato",
                   "lemma": "prelibare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "delicious"
                 }
               ]
             },
@@ -13342,7 +13342,7 @@ export const toscaAct1: Act = {
                   "word": "pranzo",
                   "lemma": "pranzo",
                   "pos": "verb",
-                  "meaning": "pranzo"
+                  "meaning": "lunch"
                 },
                 {
                   "word": "del",
@@ -13354,7 +13354,7 @@ export const toscaAct1: Act = {
                   "word": "pittor",
                   "lemma": "pittor",
                   "pos": "noun",
-                  "meaning": "pittor"
+                  "meaning": "painter"
                 }
               ]
             }
@@ -13381,7 +13381,7 @@ export const toscaAct1: Act = {
                   "word": "pranzato",
                   "lemma": "pranzare",
                   "pos": "verb",
-                  "meaning": "past participle of pranzare"
+                  "meaning": "had lunch"
                 }
               ]
             }
@@ -13408,7 +13408,7 @@ export const toscaAct1: Act = {
                   "word": "Cappella",
                   "lemma": "cappella",
                   "pos": "noun",
-                  "meaning": "chapel / choir and accompanying musicians assigned to a church"
+                  "meaning": "chapel"
                 }
               ]
             },
@@ -13433,7 +13433,7 @@ export const toscaAct1: Act = {
                   "word": "avea",
                   "lemma": "avea",
                   "pos": "verb",
-                  "meaning": "alternative form of aveva"
+                  "meaning": "had"
                 },
                 {
                   "word": "la",
@@ -13464,13 +13464,13 @@ export const toscaAct1: Act = {
                   "word": "contava",
                   "lemma": "contare",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect indicative of contare"
+                  "meaning": "it mattered"
                 },
                 {
                   "word": "pranzar",
                   "lemma": "pranzare",
                   "pos": "verb",
-                  "meaning": "pranzare"
+                  "meaning": "have lunch"
                 },
                 {
                   "word": "disse",
@@ -13513,7 +13513,7 @@ export const toscaAct1: Act = {
                   "word": "avea",
                   "lemma": "avea",
                   "pos": "verb",
-                  "meaning": "alternative form of aveva"
+                  "meaning": "had"
                 },
                 {
                   "word": "già",
@@ -13544,7 +13544,7 @@ export const toscaAct1: Act = {
                   "word": "riparo",
                   "lemma": "riparo",
                   "pos": "verb",
-                  "meaning": "riparo"
+                  "meaning": "shelter"
                 }
               ]
             },
@@ -13575,7 +13575,7 @@ export const toscaAct1: Act = {
                   "word": "riposto",
                   "lemma": "riporre",
                   "pos": "verb",
-                  "meaning": "past participle of riporre"
+                  "meaning": "stored away"
                 },
                 {
                   "word": "il",
@@ -13654,7 +13654,7 @@ export const toscaAct1: Act = {
                   "word": "contegno",
                   "lemma": "contegno",
                   "pos": "verb",
-                  "meaning": "contegno"
+                  "meaning": "demeanor"
                 },
                 {
                   "word": "di",
@@ -13679,7 +13679,7 @@ export const toscaAct1: Act = {
                   "word": "Libera",
                   "lemma": "libero",
                   "pos": "adjective",
-                  "meaning": "feminine singular of libero"
+                  "meaning": "Free"
                 },
                 {
                   "word": "me",
@@ -13798,7 +13798,7 @@ export const toscaAct1: Act = {
                   "word": "preda",
                   "lemma": "preda",
                   "pos": "verb",
-                  "meaning": "preda"
+                  "meaning": "prey"
                 }
               ]
             },
@@ -13891,7 +13891,7 @@ export const toscaAct1: Act = {
                   "word": "Jago",
                   "lemma": "Jago",
                   "pos": "noun",
-                  "meaning": "Jago"
+                  "meaning": "Iago"
                 },
                 {
                   "word": "ebbe",

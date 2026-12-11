@@ -27,7 +27,7 @@ export const fidelioAct2: Act = {
                   "word": "Dunkel",
                   "lemma": "Dunkel",
                   "pos": "noun",
-                  "meaning": "darkness / gloom (neuter)"
+                  "meaning": "Dark"
                 }
               ]
             },
@@ -92,7 +92,7 @@ export const fidelioAct2: Act = {
                   "word": "außer mir",
                   "lemma": "außer",
                   "pos": "preposition",
-                  "meaning": "except me (governs dative 'mir')"
+                  "meaning": "except me"
                 }
               ]
             },
@@ -125,7 +125,7 @@ export const fidelioAct2: Act = {
                   "word": "Gottes Wille",
                   "lemma": "Wille",
                   "pos": "noun",
-                  "meaning": "God's will (genitive Gottes + weak masculine nominative Wille)"
+                  "meaning": "God's will"
                 }
               ],
               "grammarNote": "Florestan puts 'gerecht' (just / righteous) first to emphasize his acceptance of his fate: 'Just is the will of God!'"
@@ -152,13 +152,13 @@ export const fidelioAct2: Act = {
                   "word": "Maß",
                   "lemma": "Maß",
                   "pos": "noun",
-                  "meaning": "measure / span (neuter)"
+                  "meaning": "Dimension"
                 },
                 {
                   "word": "der Leiden",
                   "lemma": "Leiden",
                   "pos": "noun",
-                  "meaning": "of sufferings (genitive plural)"
+                  "meaning": "of suffering"
                 },
                 {
                   "word": "steht bei dir",
@@ -178,13 +178,13 @@ export const fidelioAct2: Act = {
                   "word": "des Lebens",
                   "lemma": "Leben",
                   "pos": "noun",
-                  "meaning": "of life (genitive)"
+                  "meaning": "of life"
                 },
                 {
                   "word": "Frühlingstagen",
                   "lemma": "Frühlingstag",
                   "pos": "noun",
-                  "meaning": "springtime days (dative plural)"
+                  "meaning": "Spring days"
                 }
               ]
             },
@@ -203,7 +203,7 @@ export const fidelioAct2: Act = {
                   "word": "gefloh'n",
                   "lemma": "fliehen",
                   "pos": "verb",
-                  "meaning": "fled (past participle with auxiliary sein)"
+                  "meaning": "fled"
                 }
               ],
               "grammarNote": "Perfect tense of motion verb with sein: 'ist ... geflohn'."
@@ -217,13 +217,13 @@ export const fidelioAct2: Act = {
                   "word": "Wahrheit",
                   "lemma": "Wahrheit",
                   "pos": "noun",
-                  "meaning": "truth (accusative)"
+                  "meaning": "Truth"
                 },
                 {
                   "word": "wagt'",
                   "lemma": "wagen",
                   "pos": "verb",
-                  "meaning": "dared (past tense)"
+                  "meaning": "dares'"
                 },
                 {
                   "word": "kühn",
@@ -300,7 +300,7 @@ export const fidelioAct2: Act = {
                   "word": "süßer Trost",
                   "lemma": "Trost",
                   "pos": "noun",
-                  "meaning": "sweet comfort (masculine nominative)"
+                  "meaning": "sweet comfort"
                 }
               ]
             },
@@ -319,7 +319,7 @@ export const fidelioAct2: Act = {
                   "word": "getan",
                   "lemma": "tun",
                   "pos": "verb",
-                  "meaning": "done (past participle)"
+                  "meaning": "done"
                 }
               ],
               "grammarNote": "Putting 'meine Pflicht' (my duty) first underscores his moral resolve: 'My duty have I fulfilled!'"
@@ -404,7 +404,7 @@ export const fidelioAct2: Act = {
                   "word": "tröstend",
                   "lemma": "trösten",
                   "pos": "verb",
-                  "meaning": "comforting (present participle adverbial)"
+                  "meaning": "comforting"
                 },
                 {
                   "word": "zur Seite stellen",
@@ -424,19 +424,19 @@ export const fidelioAct2: Act = {
                   "word": "Leonoren",
                   "lemma": "Leonore",
                   "pos": "noun",
-                  "meaning": "to Leonore (archaic dative feminine inflection)"
+                  "meaning": "Leonore"
                 },
                 {
                   "word": "der Gattin",
                   "lemma": "Gattin",
                   "pos": "noun",
-                  "meaning": "to the wife (dative)"
+                  "meaning": "the wife"
                 },
                 {
                   "word": "gleich",
                   "lemma": "gleich",
                   "pos": "adjective",
-                  "meaning": "resembling / like (governs dative)"
+                  "meaning": "same"
                 }
               ],
               "grammarNote": "Adjective 'gleich' governing the dative noun phrases."
@@ -1070,7 +1070,7 @@ export const fidelioAct2: Act = {
                   "word": "warm werden",
                   "lemma": "warm",
                   "pos": "verb",
-                  "meaning": "to get warm (impersonal with dative 'dir')"
+                  "meaning": "get warm"
                 }
               ]
             }
@@ -3585,13 +3585,13 @@ export const fidelioAct2: Act = {
                   "word": "Euch",
                   "lemma": "ihr",
                   "pos": "pronoun",
-                  "meaning": "to you (dative plural)"
+                  "meaning": "you"
                 },
                 {
                   "word": "werde",
                   "lemma": "werden",
                   "pos": "verb",
-                  "meaning": "may be granted (subjunctive wish)"
+                  "meaning": "will"
                 },
                 {
                   "word": "Lohn",
@@ -3617,19 +3617,19 @@ export const fidelioAct2: Act = {
                   "word": "Himmel",
                   "lemma": "Himmel",
                   "pos": "noun",
-                  "meaning": "heaven (subject nominative)"
+                  "meaning": "Heaven"
                 },
                 {
                   "word": "euch",
                   "lemma": "ihr",
                   "pos": "pronoun",
-                  "meaning": "you (accusative direct object)"
+                  "meaning": "you"
                 },
                 {
                   "word": "mir",
                   "lemma": "ich",
                   "pos": "pronoun",
-                  "meaning": "to me (dative)"
+                  "meaning": "me"
                 },
                 {
                   "word": "geschickt",
@@ -3821,7 +3821,7 @@ export const fidelioAct2: Act = {
                   "word": "scharfem Schmerz",
                   "lemma": "Schmerz",
                   "pos": "noun",
-                  "meaning": "sharp sorrow / acute agony (dative)"
+                  "meaning": "sharp pain"
                 }
               ]
             }
@@ -3875,7 +3875,7 @@ export const fidelioAct2: Act = {
                   "word": "Rührung",
                   "lemma": "Rührung",
                   "pos": "noun",
-                  "meaning": "tender emotion / pity (accusative)"
+                  "meaning": "emotion"
                 },
                 {
                   "word": "dieser Mann",
@@ -4367,7 +4367,7 @@ export const fidelioAct2: Act = {
                   "word": "So sei es",
                   "lemma": "sein",
                   "pos": "noun",
-                  "meaning": "so be it (subjunctive wish)"
+                  "meaning": "So be it"
                 },
                 {
                   "word": "wagen",
@@ -4393,7 +4393,7 @@ export const fidelioAct2: Act = {
                   "word": "nimm",
                   "lemma": "nehmen",
                   "pos": "verb",
-                  "meaning": "take (imperative)"
+                  "meaning": "take"
                 },
                 {
                   "word": "Brot",
@@ -4704,7 +4704,7 @@ export const fidelioAct2: Act = {
                   "word": "Rührung",
                   "lemma": "Rührung",
                   "pos": "noun",
-                  "meaning": "tender emotion / pity (accusative)"
+                  "meaning": "emotion"
                 },
                 {
                   "word": "dieser Mann",
@@ -5139,7 +5139,7 @@ export const fidelioAct2: Act = {
                   "word": "Sei",
                   "lemma": "sein",
                   "pos": "verb",
-                  "meaning": "be (subjunctive I)"
+                  "meaning": "Be"
                 },
                 {
                   "word": "ruhig",
@@ -5380,7 +5380,7 @@ export const fidelioAct2: Act = {
                   "word": "Er sterbe",
                   "lemma": "sterben",
                   "pos": "verb",
-                  "meaning": "let him die (jussive subjunctive I)"
+                  "meaning": "He's dying"
                 },
                 {
                   "word": "erst",
@@ -5406,7 +5406,7 @@ export const fidelioAct2: Act = {
                   "word": "wes",
                   "lemma": "wer",
                   "pos": "pronoun",
-                  "meaning": "whose / of whom (archaic genitive interrogative/relative)"
+                  "meaning": "wes"
                 },
                 {
                   "word": "zerfleischt",
@@ -5444,7 +5444,7 @@ export const fidelioAct2: Act = {
                   "word": "sei",
                   "lemma": "sein",
                   "pos": "verb",
-                  "meaning": "be (subjunctive I)"
+                  "meaning": "be"
                 },
                 {
                   "word": "zerrissen",
@@ -5865,7 +5865,7 @@ export const fidelioAct2: Act = {
                   "word": "sei",
                   "lemma": "sein",
                   "pos": "verb",
-                  "meaning": "be (subjunctive I)"
+                  "meaning": "be"
                 },
                 {
                   "word": "dir",
@@ -6007,7 +6007,7 @@ export const fidelioAct2: Act = {
                   "word": "Töt'",
                   "lemma": "töten",
                   "pos": "verb",
-                  "meaning": "kill (imperative singular)"
+                  "meaning": "Kill"
                 },
                 {
                   "word": "erst",
@@ -6738,7 +6738,7 @@ export const fidelioAct2: Act = {
                   "word": "sei",
                   "lemma": "sein",
                   "pos": "verb",
-                  "meaning": "be (subjunctive I)"
+                  "meaning": "be"
                 },
                 {
                   "word": "dir",
@@ -7027,7 +7027,7 @@ export const fidelioAct2: Act = {
                   "word": "sei",
                   "lemma": "sein",
                   "pos": "verb",
-                  "meaning": "be (subjunctive I)"
+                  "meaning": "be"
                 },
                 {
                   "word": "Gott",
@@ -7253,7 +7253,7 @@ export const fidelioAct2: Act = {
                   "word": "Verflucht sei",
                   "lemma": "verfluchen",
                   "pos": "noun",
-                  "meaning": "cursed be (subjunctive wish)"
+                  "meaning": "Cursed be it"
                 }
               ]
             },
@@ -7393,7 +7393,7 @@ export const fidelioAct2: Act = {
                   "word": "Verflucht sei",
                   "lemma": "verfluchen",
                   "pos": "noun",
-                  "meaning": "cursed be (subjunctive wish)"
+                  "meaning": "Cursed be it"
                 }
               ]
             },
@@ -7432,7 +7432,7 @@ export const fidelioAct2: Act = {
                   "word": "im Bunde",
                   "lemma": "Bund",
                   "pos": "noun",
-                  "meaning": "in league / allied with (dative)"
+                  "meaning": "in the league"
                 }
               ]
             },
@@ -7471,7 +7471,7 @@ export const fidelioAct2: Act = {
                   "word": "im Bunde",
                   "lemma": "Bund",
                   "pos": "noun",
-                  "meaning": "in league / allied with (dative)"
+                  "meaning": "in the league"
                 }
               ]
             },
@@ -7871,7 +7871,7 @@ export const fidelioAct2: Act = {
                   "word": "Armen",
                   "lemma": "Arm",
                   "pos": "noun",
-                  "meaning": "arms (dative plural)"
+                  "meaning": "poor"
                 }
               ]
             }
@@ -8195,19 +8195,19 @@ export const fidelioAct2: Act = {
                   "word": "sei",
                   "lemma": "sein",
                   "pos": "verb",
-                  "meaning": "be (subjunctive wish)"
+                  "meaning": "be"
                 },
                 {
                   "word": "dem Tag",
                   "lemma": "Tag",
                   "pos": "noun",
-                  "meaning": "to the day (dative)"
+                  "meaning": "the day"
                 },
                 {
                   "word": "der Stunde",
                   "lemma": "Stunde",
                   "pos": "noun",
-                  "meaning": "to the hour (dative)"
+                  "meaning": "of the hour"
                 }
               ],
               "grammarNote": "A joyful greeting: 'Hail to the day, hail to the hour!'"
@@ -8303,7 +8303,7 @@ export const fidelioAct2: Act = {
                   "word": "Des besten Königs",
                   "lemma": "König",
                   "pos": "noun",
-                  "meaning": "of the best king (genitive)"
+                  "meaning": "Of the best king"
                 },
                 {
                   "word": "Wink",
@@ -8446,7 +8446,7 @@ export const fidelioAct2: Act = {
                   "word": "sei",
                   "lemma": "sein",
                   "pos": "verb",
-                  "meaning": "be (subjunctive I)"
+                  "meaning": "be"
                 },
                 {
                   "word": "mir",
@@ -8522,7 +8522,7 @@ export const fidelioAct2: Act = {
                   "word": "sei",
                   "lemma": "sein",
                   "pos": "verb",
-                  "meaning": "be (subjunctive I)"
+                  "meaning": "be"
                 },
                 {
                   "word": "dem",
@@ -8749,7 +8749,7 @@ export const fidelioAct2: Act = {
                   "word": "rede",
                   "lemma": "reden",
                   "pos": "verb",
-                  "meaning": "speak (imperative)"
+                  "meaning": "talk"
                 }
               ]
             }
@@ -9406,7 +9406,7 @@ export const fidelioAct2: Act = {
                   "word": "sei",
                   "lemma": "sein",
                   "pos": "verb",
-                  "meaning": "be (subjunctive I)"
+                  "meaning": "be"
                 },
                 {
                   "word": "der",
@@ -9932,7 +9932,7 @@ export const fidelioAct2: Act = {
                   "word": "stimm",
                   "lemma": "einstimmen",
                   "pos": "verb",
-                  "meaning": "join in (imperative)"
+                  "meaning": "agree"
                 },
                 {
                   "word": "in",
@@ -9977,13 +9977,13 @@ export const fidelioAct2: Act = {
                   "word": "Retterin",
                   "lemma": "Retterin",
                   "pos": "noun",
-                  "meaning": "savior / deliverer (feminine)"
+                  "meaning": "Savior"
                 },
                 {
                   "word": "des Gatten",
                   "lemma": "Gatte",
                   "pos": "noun",
-                  "meaning": "of the spouse / husband (genitive)"
+                  "meaning": "of the husband"
                 }
               ]
             }
@@ -10009,7 +10009,7 @@ export const fidelioAct2: Act = {
                   "word": "erhielt",
                   "lemma": "erhalten",
                   "pos": "verb",
-                  "meaning": "preserved / sustained (past tense)"
+                  "meaning": "received"
                 }
               ]
             },
@@ -10124,13 +10124,13 @@ export const fidelioAct2: Act = {
                   "word": "Leonorens",
                   "lemma": "Leonore",
                   "pos": "noun",
-                  "meaning": "Leonore's (archaic genitive)"
+                  "meaning": "Leonorens"
                 },
                 {
                   "word": "edlen Mut",
                   "lemma": "Mut",
                   "pos": "noun",
-                  "meaning": "noble courage (accusative)"
+                  "meaning": "noble courage"
                 }
               ]
             }
@@ -10150,13 +10150,13 @@ export const fidelioAct2: Act = {
                   "word": "solches Weib",
                   "lemma": "Weib",
                   "pos": "noun",
-                  "meaning": "such a wife (neuter)"
+                  "meaning": "such a woman"
                 },
                 {
                   "word": "errungen",
                   "lemma": "erringen",
                   "pos": "verb",
-                  "meaning": "won / achieved through struggle (past participle)"
+                  "meaning": "achieved"
                 }
               ],
               "grammarNote": "Famous quotation echoing Schiller's Ode to Joy ('Wer ein holdes Weib errungen...')."
@@ -10170,7 +10170,7 @@ export const fidelioAct2: Act = {
                   "word": "stimm",
                   "lemma": "einstimmen",
                   "pos": "verb",
-                  "meaning": "join in (imperative)"
+                  "meaning": "agree"
                 },
                 {
                   "word": "in",
@@ -10238,13 +10238,13 @@ export const fidelioAct2: Act = {
                   "word": "Retterin",
                   "lemma": "Retterin",
                   "pos": "noun",
-                  "meaning": "savior / deliverer (feminine)"
+                  "meaning": "Savior"
                 },
                 {
                   "word": "des Gatten",
                   "lemma": "Gatte",
                   "pos": "noun",
-                  "meaning": "of the spouse / husband (genitive)"
+                  "meaning": "of the husband"
                 }
               ]
             }
@@ -10326,7 +10326,7 @@ export const fidelioAct2: Act = {
                   "word": "sei",
                   "lemma": "sein",
                   "pos": "verb",
-                  "meaning": "be (subjunctive I)"
+                  "meaning": "be"
                 },
                 {
                   "word": "es",
@@ -10395,13 +10395,13 @@ export const fidelioAct2: Act = {
                   "word": "solches Weib",
                   "lemma": "Weib",
                   "pos": "noun",
-                  "meaning": "such a wife (neuter)"
+                  "meaning": "such a woman"
                 },
                 {
                   "word": "errungen",
                   "lemma": "erringen",
                   "pos": "verb",
-                  "meaning": "won / achieved through struggle (past participle)"
+                  "meaning": "achieved"
                 }
               ],
               "grammarNote": "Famous quotation echoing Schiller's Ode to Joy ('Wer ein holdes Weib errungen...')."
@@ -10415,7 +10415,7 @@ export const fidelioAct2: Act = {
                   "word": "stimm",
                   "lemma": "einstimmen",
                   "pos": "verb",
-                  "meaning": "join in (imperative)"
+                  "meaning": "agree"
                 },
                 {
                   "word": "in",
@@ -10460,13 +10460,13 @@ export const fidelioAct2: Act = {
                   "word": "Retterin",
                   "lemma": "Retterin",
                   "pos": "noun",
-                  "meaning": "savior / deliverer (feminine)"
+                  "meaning": "Savior"
                 },
                 {
                   "word": "des Gatten",
                   "lemma": "Gatte",
                   "pos": "noun",
-                  "meaning": "of the spouse / husband (genitive)"
+                  "meaning": "of the husband"
                 }
               ]
             }
@@ -10517,7 +10517,7 @@ export const fidelioAct2: Act = {
                   "word": "stimm",
                   "lemma": "einstimmen",
                   "pos": "verb",
-                  "meaning": "join in (imperative)"
+                  "meaning": "agree"
                 },
                 {
                   "word": "in",
@@ -10562,13 +10562,13 @@ export const fidelioAct2: Act = {
                   "word": "Retterin",
                   "lemma": "Retterin",
                   "pos": "noun",
-                  "meaning": "savior / deliverer (feminine)"
+                  "meaning": "Savior"
                 },
                 {
                   "word": "des Gatten",
                   "lemma": "Gatte",
                   "pos": "noun",
-                  "meaning": "of the spouse / husband (genitive)"
+                  "meaning": "of the husband"
                 }
               ]
             }

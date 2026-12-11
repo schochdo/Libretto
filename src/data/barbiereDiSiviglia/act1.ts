@@ -91,7 +91,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "venite",
                   "lemma": "venire",
                   "pos": "verb",
-                  "meaning": "come! (plural)"
+                  "meaning": "come"
                 },
                 {
                   "word": "qua",
@@ -135,7 +135,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "eccoci",
                   "lemma": "eccoci",
                   "pos": "verb",
-                  "meaning": "eccoci"
+                  "meaning": "here we are"
                 },
                 {
                   "word": "qua",
@@ -210,7 +210,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "die",
                   "lemma": "die",
                   "pos": "noun",
-                  "meaning": "alternative form of dì (“day”)"
+                  "meaning": "day"
                 },
                 {
                   "word": "i",
@@ -228,7 +228,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "canti",
                   "lemma": "canti",
                   "pos": "verb",
-                  "meaning": "canti"
+                  "meaning": "you sing"
                 }
               ]
             },
@@ -361,7 +361,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "pronti",
                   "lemma": "pronti",
                   "pos": "verb",
-                  "meaning": "pronti"
+                  "meaning": "ready"
                 },
                 {
                   "word": "già",
@@ -386,13 +386,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Bravi",
                   "lemma": "bravo",
                   "pos": "adjective",
-                  "meaning": "masculine plural of bravo"
+                  "meaning": "Well done"
                 },
                 {
                   "word": "bravissimi",
                   "lemma": "bravissimo",
                   "pos": "adjective",
-                  "meaning": "masculine plural of bravissimo"
+                  "meaning": "very good"
                 }
               ]
             },
@@ -559,13 +559,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "aurora",
                   "lemma": "aurora",
                   "pos": "verb",
-                  "meaning": "aurora"
+                  "meaning": "dawn"
                 }
               ]
             },
@@ -596,7 +596,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sorgi",
                   "lemma": "sorgere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "arise"
                 },
                 {
                   "word": "ancora",
@@ -646,7 +646,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Sorgi",
                   "lemma": "sorgere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "Arise"
                 },
                 {
                   "word": "mia",
@@ -683,7 +683,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "bell'idol",
                   "lemma": "bell'idol",
                   "pos": "noun",
-                  "meaning": "bell'idol"
+                  "meaning": "beautiful idol"
                 },
                 {
                   "word": "mio",
@@ -702,7 +702,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "rendi",
                   "lemma": "rendere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "make"
                 },
                 {
                   "word": "men",
@@ -763,7 +763,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "ferì",
                   "lemma": "ferire",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of ferire"
+                  "meaning": "hurt"
                 }
               ]
             },
@@ -794,7 +794,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "veggo",
                   "lemma": "veggo",
                   "pos": "verb",
-                  "meaning": "veggo"
+                  "meaning": "I see"
                 }
               ]
             },
@@ -882,7 +882,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "istante",
                   "lemma": "istante",
                   "pos": "verb",
-                  "meaning": "istante"
+                  "meaning": "instant"
                 },
                 {
                   "word": "d",
@@ -957,7 +957,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "eguale",
                   "lemma": "eguale",
                   "pos": "adjective",
-                  "meaning": "alternative form of uguale"
+                  "meaning": "equal"
                 },
                 {
                   "word": "non",
@@ -1088,7 +1088,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "ch",
@@ -1106,7 +1106,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "vana",
                   "lemma": "vana",
                   "pos": "verb",
-                  "meaning": "vana"
+                  "meaning": "vain"
                 },
                 {
                   "word": "ogni",
@@ -1118,7 +1118,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "speranza",
                   "lemma": "speranza",
                   "pos": "verb",
-                  "meaning": "speranza"
+                  "meaning": "hope"
                 }
               ]
             }
@@ -1161,7 +1161,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "avanza",
                   "lemma": "avanzare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "advance"
                 }
               ]
             }
@@ -1180,7 +1180,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "che",
@@ -1235,7 +1235,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "buona",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (feminine)"
+                  "meaning": "good"
                 },
                 {
                   "word": "gente",
@@ -1320,7 +1320,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "suoni",
                   "lemma": "suono",
                   "pos": "noun",
-                  "meaning": "plural of suono"
+                  "meaning": "sounds"
                 },
                 {
                   "word": "più",
@@ -1338,7 +1338,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "canti",
                   "lemma": "canti",
                   "pos": "verb",
-                  "meaning": "canti"
+                  "meaning": "you sing"
                 }
               ]
             },
@@ -1363,7 +1363,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "ormai",
                   "lemma": "ormai",
                   "pos": "adverb",
-                  "meaning": "by now, by this time, now, at this point, by then / already, yet"
+                  "meaning": "by now, by this time, now, at this point, by then"
                 },
                 {
                   "word": "non",
@@ -1396,7 +1396,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Buona",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (feminine)"
+                  "meaning": "Good"
                 },
                 {
                   "word": "notte",
@@ -1482,7 +1482,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Buona",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (feminine)"
+                  "meaning": "Good"
                 },
                 {
                   "word": "notte",
@@ -1611,7 +1611,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "favore",
                   "lemma": "favore",
                   "pos": "verb",
-                  "meaning": "favore"
+                  "meaning": "please"
                 },
                 {
                   "word": "dell",
@@ -1636,7 +1636,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "di",
@@ -1667,7 +1667,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "obbligati",
                   "lemma": "obbligato",
                   "pos": "noun",
-                  "meaning": "plural of obbligato"
+                  "meaning": "obliged"
                 },
                 {
                   "word": "in",
@@ -1679,7 +1679,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "verità",
                   "lemma": "verità",
                   "pos": "noun",
-                  "meaning": "verità"
+                  "meaning": "truth"
                 }
               ]
             },
@@ -1747,7 +1747,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "qulità",
                   "lemma": "qulità",
                   "pos": "noun",
-                  "meaning": "qulità"
+                  "meaning": "quality"
                 }
               ]
             },
@@ -1858,7 +1858,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "gridate",
                   "lemma": "gridare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "shout"
                 }
               ]
             },
@@ -1871,7 +1871,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Maledetti",
                   "lemma": "maledetto",
                   "pos": "verb",
-                  "meaning": "masculine plural of maledetto"
+                  "meaning": "Cursed"
                 },
                 {
                   "word": "andate",
@@ -1896,7 +1896,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "canaglia",
@@ -1939,7 +1939,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "how much"
                 },
                 {
                   "word": "il",
@@ -1976,7 +1976,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sveglierà",
                   "lemma": "svegliare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of svegliare"
+                  "meaning": "will wake up"
                 }
               ]
             },
@@ -2032,7 +2032,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "how much"
                 },
                 {
                   "word": "il",
@@ -2069,7 +2069,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sveglierà",
                   "lemma": "svegliare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of svegliare"
+                  "meaning": "will wake up"
                 }
               ]
             },
@@ -2119,7 +2119,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "maledetti",
                   "lemma": "maledetto",
                   "pos": "verb",
-                  "meaning": "masculine plural of maledetto"
+                  "meaning": "cursed"
                 },
                 {
                   "word": "andate",
@@ -2150,7 +2150,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "how much"
                 },
                 {
                   "word": "il",
@@ -2187,7 +2187,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sveglierà",
                   "lemma": "svegliare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of svegliare"
+                  "meaning": "will wake up"
                 }
               ]
             },
@@ -2200,7 +2200,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Maledetti",
                   "lemma": "maledetto",
                   "pos": "verb",
-                  "meaning": "masculine plural of maledetto"
+                  "meaning": "Cursed"
                 },
                 {
                   "word": "via",
@@ -2264,13 +2264,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Zitti",
                   "lemma": "zitto",
                   "pos": "interjection",
-                  "meaning": "quiet! (plural)"
+                  "meaning": "Shut up"
                 },
                 {
                   "word": "zitti",
                   "lemma": "zitto",
                   "pos": "interjection",
-                  "meaning": "quiet! (plural)"
+                  "meaning": "shut up"
                 },
                 {
                   "word": "che",
@@ -2282,7 +2282,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "rumore",
                   "lemma": "rumore",
                   "pos": "verb",
-                  "meaning": "rumore"
+                  "meaning": "noise"
                 }
               ]
             },
@@ -2295,7 +2295,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Maledetti",
                   "lemma": "maledetto",
                   "pos": "verb",
-                  "meaning": "masculine plural of maledetto"
+                  "meaning": "Cursed"
                 },
                 {
                   "word": "andate",
@@ -2320,7 +2320,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "canaglia",
@@ -2388,7 +2388,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "che",
@@ -2431,7 +2431,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Maledetti",
                   "lemma": "maledetto",
                   "pos": "verb",
-                  "meaning": "masculine plural of maledetto"
+                  "meaning": "Cursed"
                 },
                 {
                   "word": "andate",
@@ -2456,7 +2456,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "canagalïa",
@@ -2530,7 +2530,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "indiscreta",
                   "lemma": "indiscreto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of indiscreto"
+                  "meaning": "indiscreet"
                 }
               ]
             }
@@ -2549,13 +2549,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "quasi",
                   "lemma": "quasi",
                   "pos": "verb",
-                  "meaning": "quasi"
+                  "meaning": "almost"
                 }
               ]
             },
@@ -2605,7 +2605,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "how much"
                 },
                 {
                   "word": "il",
@@ -2617,7 +2617,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "quartiere",
                   "lemma": "quartiere",
                   "pos": "verb",
-                  "meaning": "quartiere"
+                  "meaning": "neighborhood"
                 },
                 {
                   "word": "han",
@@ -2629,7 +2629,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "risvegliato",
                   "lemma": "risvegliare",
                   "pos": "verb",
-                  "meaning": "past participle of risvegliare"
+                  "meaning": "awakened"
                 }
               ]
             },
@@ -2654,7 +2654,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "partiti",
                   "lemma": "partito",
                   "pos": "adjective",
-                  "meaning": "masculine plural of partito"
+                  "meaning": "parties"
                 }
               ]
             }
@@ -2712,7 +2712,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Lasciamolo",
                   "lemma": "lasciamolo",
                   "pos": "verb",
-                  "meaning": "compound of lasciamo, the first-person plural imperative form of lasciare, with lo"
+                  "meaning": "Let's leave it"
                 },
                 {
                   "word": "passar",
@@ -2737,7 +2737,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "archi",
                   "lemma": "arco",
                   "pos": "noun",
-                  "meaning": "plural of arco"
+                  "meaning": "arches"
                 }
               ]
             },
@@ -2756,19 +2756,19 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "veduto",
                   "lemma": "veduto",
                   "pos": "verb",
-                  "meaning": "veduto"
+                  "meaning": "seen"
                 },
                 {
                   "word": "vedrò",
                   "lemma": "vedrò",
                   "pos": "noun",
-                  "meaning": "vedrò"
+                  "meaning": "I'll see"
                 },
                 {
                   "word": "quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "how much"
                 },
                 {
                   "word": "bisogna",
@@ -2871,7 +2871,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Largo",
                   "lemma": "largo",
                   "pos": "verb",
-                  "meaning": "largo"
+                  "meaning": "Wide"
                 },
                 {
                   "word": "al",
@@ -2927,7 +2927,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "bottega",
                   "lemma": "bottega",
                   "pos": "verb",
-                  "meaning": "bottega"
+                  "meaning": "shop"
                 }
               ],
               "grammarNote": "'Hurry to the shop, for dawn is already here.' Figaro describes his tireless daily routine serving the town."
@@ -2978,7 +2978,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "che",
@@ -3022,7 +3022,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "piacere",
                   "lemma": "piacere",
                   "pos": "verb",
-                  "meaning": "piacere"
+                  "meaning": "pleasure"
                 }
               ]
             },
@@ -3079,7 +3079,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "bravo",
@@ -3110,7 +3110,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "brayissimo",
                   "lemma": "brayissimo",
                   "pos": "noun",
-                  "meaning": "brayissimo"
+                  "meaning": "very brayissimo"
                 }
               ]
             },
@@ -3142,7 +3142,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "verità",
                   "lemma": "verità",
                   "pos": "noun",
-                  "meaning": "verità"
+                  "meaning": "truth"
                 }
               ]
             },
@@ -3385,7 +3385,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "pettini",
                   "lemma": "pettine",
                   "pos": "noun",
-                  "meaning": "plural of pettine"
+                  "meaning": "combs"
                 }
               ]
             },
@@ -3398,7 +3398,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "lancette",
                   "lemma": "lancetta",
                   "pos": "noun",
-                  "meaning": "plural of lancetta"
+                  "meaning": "hands"
                 },
                 {
                   "word": "e",
@@ -3435,7 +3435,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "comando",
                   "lemma": "comare",
                   "pos": "verb",
-                  "meaning": "verb gerund (-ing)"
+                  "meaning": "command"
                 }
               ]
             },
@@ -3516,7 +3516,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "mestiere",
                   "lemma": "mestiere",
                   "pos": "verb",
-                  "meaning": "mestiere"
+                  "meaning": "profession"
                 }
               ]
             },
@@ -3535,7 +3535,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "donnetta",
                   "lemma": "donnetta",
                   "pos": "verb",
-                  "meaning": "donnetta"
+                  "meaning": "little woman"
                 }
               ]
             },
@@ -3567,7 +3567,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "che",
@@ -3611,7 +3611,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "piacere",
                   "lemma": "piacere",
                   "pos": "verb",
-                  "meaning": "piacere"
+                  "meaning": "pleasure"
                 }
               ]
             },
@@ -3680,7 +3680,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "chiedono",
                   "lemma": "chiedere",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of chiedere"
+                  "meaning": "they ask"
                 }
               ],
               "grammarNote": "'Everyone asks for me, everyone wants me!' Figaro's signature rapid patter monologue."
@@ -3744,7 +3744,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fanciulle",
                   "lemma": "fanciulla",
                   "pos": "noun",
-                  "meaning": "plural of fanciulla"
+                  "meaning": "girls"
                 }
               ]
             },
@@ -3819,7 +3819,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sanguigna",
                   "lemma": "sanguigno",
                   "pos": "adjective",
-                  "meaning": "feminine singular of sanguigno"
+                  "meaning": "blood"
                 }
               ]
             },
@@ -4164,7 +4164,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "bravo",
@@ -4239,7 +4239,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "mancherà",
                   "lemma": "mancare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of mancare"
+                  "meaning": "will be missed"
                 }
               ]
             }
@@ -4260,7 +4260,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "ah",
@@ -4278,7 +4278,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "vita",
@@ -4401,7 +4401,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "riputazione",
                   "lemma": "riputazione",
                   "pos": "noun",
-                  "meaning": "alternative form of reputazione"
+                  "meaning": "reputation"
                 }
               ]
             },
@@ -4457,7 +4457,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "accasa",
                   "lemma": "accasare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "home"
                 },
                 {
                   "word": "in",
@@ -4525,7 +4525,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "ricorre",
                   "lemma": "ricorrere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of ricorrere"
+                  "meaning": "recurs"
                 },
                 {
                   "word": "peI",
@@ -4605,7 +4605,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "chitarra",
                   "lemma": "chitarra",
                   "pos": "noun",
-                  "meaning": "guitar / a tool used in making pasta: a frame with a series of parallel wires crossing it"
+                  "meaning": "guitar"
                 },
                 {
                   "word": "col",
@@ -4679,7 +4679,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "er",
                   "lemma": "el",
                   "pos": "particle",
-                  "meaning": "dialectal form of el, whence modern il"
+                  "meaning": "er"
                 },
                 {
                   "word": "dir",
@@ -4715,7 +4715,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "piacere",
                   "lemma": "piacere",
                   "pos": "verb",
-                  "meaning": "piacere"
+                  "meaning": "pleasure"
                 }
               ]
             },
@@ -4770,7 +4770,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "mestiere",
                   "lemma": "mestiere",
                   "pos": "verb",
-                  "meaning": "mestiere"
+                  "meaning": "profession"
                 }
               ]
             },
@@ -4801,7 +4801,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "bottega",
                   "lemma": "bottega",
                   "pos": "verb",
-                  "meaning": "bottega"
+                  "meaning": "shop"
                 }
               ],
               "grammarNote": "'Hurry to the shop, for dawn is already here.' Figaro describes his tireless daily routine serving the town."
@@ -4840,7 +4840,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "desso",
                   "lemma": "desso",
                   "pos": "pronoun",
-                  "meaning": "alternative form of esso"
+                  "meaning": "now"
                 },
                 {
                   "word": "o",
@@ -5007,7 +5007,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "veggo",
                   "lemma": "veggo",
                   "pos": "verb",
-                  "meaning": "veggo"
+                  "meaning": "I see"
                 },
                 {
                   "word": "Eccellenza",
@@ -5211,7 +5211,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "libertà",
                   "lemma": "libertà",
                   "pos": "noun",
-                  "meaning": "libertà"
+                  "meaning": "freedom"
                 }
               ]
             }
@@ -5317,7 +5317,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "disegni",
                   "lemma": "disegno",
                   "pos": "noun",
-                  "meaning": "plural of disegno"
+                  "meaning": "drawings"
                 },
                 {
                   "word": "miei",
@@ -5391,7 +5391,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "buona",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (feminine)"
+                  "meaning": "good"
                 },
                 {
                   "word": "lana",
@@ -5465,7 +5465,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "veggo",
                   "lemma": "veggo",
                   "pos": "verb",
-                  "meaning": "veggo"
+                  "meaning": "I see"
                 },
                 {
                   "word": "grasso",
@@ -5483,7 +5483,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "tondo",
                   "lemma": "tondo",
                   "pos": "verb",
-                  "meaning": "tondo"
+                  "meaning": "round"
                 }
               ]
             }
@@ -5508,7 +5508,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "miseria",
                   "lemma": "miseria",
                   "pos": "verb",
-                  "meaning": "miseria"
+                  "meaning": "misery"
                 },
                 {
                   "word": "signore",
@@ -5533,7 +5533,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "birbo",
@@ -5595,7 +5595,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "giudizio",
                   "lemma": "giudizio",
                   "pos": "noun",
-                  "meaning": "judgment, wisdom, sense / trial, proceedings, judgment, verdict"
+                  "meaning": "judgment, wisdom, sense"
                 }
               ]
             }
@@ -5749,7 +5749,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "bellezza",
                   "lemma": "bellezza",
                   "pos": "verb",
-                  "meaning": "bellezza"
+                  "meaning": "beauty"
                 },
                 {
                   "word": "una",
@@ -5761,7 +5761,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fanciulla",
                   "lemma": "fanciulla",
                   "pos": "verb",
-                  "meaning": "fanciulla"
+                  "meaning": "girl"
                 }
               ]
             },
@@ -5798,7 +5798,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "medico",
                   "lemma": "medico",
                   "pos": "verb",
-                  "meaning": "medico"
+                  "meaning": "doctor"
                 },
                 {
                   "word": "barbogio",
@@ -5859,7 +5859,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "stabilito",
                   "lemma": "stabilire",
                   "pos": "verb",
-                  "meaning": "past participle of stabilire"
+                  "meaning": "established"
                 }
               ]
             },
@@ -5890,7 +5890,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "invaghito",
                   "lemma": "invaghire",
                   "pos": "verb",
-                  "meaning": "past participle of invaghire"
+                  "meaning": "infatuated"
                 }
               ]
             },
@@ -5903,13 +5903,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "lasciai",
                   "lemma": "lasciai",
                   "pos": "verb",
-                  "meaning": "lasciai"
+                  "meaning": "I left"
                 },
                 {
                   "word": "patria",
                   "lemma": "patria",
                   "pos": "verb",
-                  "meaning": "patria"
+                  "meaning": "homeland"
                 },
                 {
                   "word": "e",
@@ -5921,7 +5921,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "parenti",
                   "lemma": "parente",
                   "pos": "noun",
-                  "meaning": "plural of parente"
+                  "meaning": "relatives"
                 },
                 {
                   "word": "e",
@@ -5945,7 +5945,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "venni",
                   "lemma": "venni",
                   "pos": "verb",
-                  "meaning": "venni"
+                  "meaning": "I came"
                 }
               ]
             },
@@ -6013,7 +6013,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "girando",
                   "lemma": "girare",
                   "pos": "verb",
-                  "meaning": "gerund of girare"
+                  "meaning": "turning"
                 },
                 {
                   "word": "a",
@@ -6031,7 +6031,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "balconi",
                   "lemma": "balcone",
                   "pos": "noun",
-                  "meaning": "plural of balcone"
+                  "meaning": "balconies"
                 },
                 {
                   "word": "intorno",
@@ -6068,7 +6068,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "balconi",
                   "lemma": "balcone",
                   "pos": "noun",
-                  "meaning": "plural of balcone"
+                  "meaning": "balconies"
                 },
                 {
                   "word": "un",
@@ -6080,7 +6080,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "medico",
                   "lemma": "medico",
                   "pos": "verb",
-                  "meaning": "medico"
+                  "meaning": "doctor"
                 },
                 {
                   "word": "Oh",
@@ -6166,7 +6166,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "cascato",
                   "lemma": "cascare",
                   "pos": "verb",
-                  "meaning": "past participle of cascare"
+                  "meaning": "fell"
                 }
               ]
             }
@@ -6272,13 +6272,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "spezial",
                   "lemma": "speziale",
                   "pos": "adjective",
-                  "meaning": "alternative form of speciale"
+                  "meaning": "special"
                 },
                 {
                   "word": "veteinario",
                   "lemma": "veteinario",
                   "pos": "noun",
-                  "meaning": "veteinario"
+                  "meaning": "veterinary surgeon"
                 }
               ]
             },
@@ -6414,7 +6414,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "medico",
                   "lemma": "medico",
                   "pos": "verb",
-                  "meaning": "medico"
+                  "meaning": "doctor"
                 },
                 {
                   "word": "E",
@@ -6526,7 +6526,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Cos'è",
                   "lemma": "cos'è",
                   "pos": "noun",
-                  "meaning": "cos'è"
+                  "meaning": "What is it"
                 }
               ]
             }
@@ -6683,7 +6683,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "tesoro",
                   "lemma": "tesoro",
                   "pos": "verb",
-                  "meaning": "tesoro"
+                  "meaning": "darling"
                 }
               ]
             },
@@ -6702,7 +6702,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "veggo",
                   "lemma": "veggo",
                   "pos": "verb",
-                  "meaning": "veggo"
+                  "meaning": "I see"
                 },
                 {
                   "word": "alfine",
@@ -6766,7 +6766,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "dargli",
                   "lemma": "dargli",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive dare with gli"
+                  "meaning": "give it"
                 },
                 {
                   "word": "il",
@@ -6842,7 +6842,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Cos'è",
                   "lemma": "cos'è",
                   "pos": "noun",
-                  "meaning": "cos'è"
+                  "meaning": "What is it"
                 },
                 {
                   "word": "quella",
@@ -6979,7 +6979,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Inutil",
                   "lemma": "inutil",
                   "pos": "adjective",
-                  "meaning": "apocopic form of inutile"
+                  "meaning": "Useless"
                 },
                 {
                   "word": "precauzione",
@@ -7017,7 +7017,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "furba",
                   "lemma": "furbo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of furbo"
+                  "meaning": "clever"
                 }
               ]
             }
@@ -7036,7 +7036,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Cos'è",
                   "lemma": "cos'è",
                   "pos": "noun",
-                  "meaning": "cos'è"
+                  "meaning": "What is it"
                 },
                 {
                   "word": "questa",
@@ -7055,7 +7055,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Inutil",
                   "lemma": "inutil",
                   "pos": "adjective",
-                  "meaning": "apocopic form of inutile"
+                  "meaning": "Useless"
                 },
                 {
                   "word": "precauzione",
@@ -7086,7 +7086,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "è",
@@ -7141,7 +7141,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "musica",
                   "lemma": "musica",
                   "pos": "verb",
-                  "meaning": "musica"
+                  "meaning": "music"
                 }
               ]
             }
@@ -7172,7 +7172,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "Beautiful"
                 },
                 {
                   "word": "cosa",
@@ -7211,7 +7211,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "meschina",
                   "lemma": "meschino",
                   "pos": "adjective",
-                  "meaning": "feminine singular of meschino"
+                  "meaning": "mean"
                 },
                 {
                   "word": "L",
@@ -7254,7 +7254,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Raccoglietela",
                   "lemma": "raccogliere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of raccogliere (tela: tela)"
+                  "meaning": "Pick it up"
                 },
                 {
                   "word": "presto",
@@ -7448,7 +7448,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "il",
@@ -7460,7 +7460,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "vento",
                   "lemma": "vento",
                   "pos": "verb",
-                  "meaning": "vento"
+                  "meaning": "wind"
                 },
                 {
                   "word": "l",
@@ -7478,7 +7478,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "portata",
                   "lemma": "portare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "scope"
                 },
                 {
                   "word": "via",
@@ -7497,7 +7497,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Guardate",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "look! (plural)"
+                  "meaning": "Look"
                 }
               ]
             }
@@ -7536,7 +7536,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "veggo",
                   "lemma": "veggo",
                   "pos": "verb",
-                  "meaning": "veggo"
+                  "meaning": "I see"
                 }
               ]
             },
@@ -7555,7 +7555,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "signorina",
                   "lemma": "signorina",
                   "pos": "verb",
-                  "meaning": "signorina"
+                  "meaning": "Miss"
                 },
                 {
                   "word": "non",
@@ -7830,7 +7830,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "che",
@@ -7854,7 +7854,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "crepare",
                   "lemma": "crepare",
                   "pos": "verb",
-                  "meaning": "to crack / to no longer be able to contain or tolerate; to burst [with di or da ‘from ’]"
+                  "meaning": "to crack"
                 }
               ]
             }
@@ -7882,13 +7882,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Povera",
                   "lemma": "povero",
                   "pos": "adjective",
-                  "meaning": "poor (feminine)"
+                  "meaning": "Poor"
                 },
                 {
                   "word": "disgraziata",
                   "lemma": "disgraziare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "unfortunate"
                 }
               ]
             },
@@ -7919,7 +7919,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "infelice",
                   "lemma": "infelice",
                   "pos": "verb",
-                  "meaning": "infelice"
+                  "meaning": "unhappy"
                 }
               ]
             },
@@ -7950,7 +7950,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "interessa",
                   "lemma": "interessare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "interests"
                 }
               ]
             }
@@ -8058,13 +8058,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "assidue",
                   "lemma": "assiduo",
                   "pos": "adjective",
-                  "meaning": "feminine plural of assiduo"
+                  "meaning": "assiduous"
                 },
                 {
                   "word": "premure",
                   "lemma": "premura",
                   "pos": "noun",
-                  "meaning": "plural of premura"
+                  "meaning": "thoughtfulness"
                 },
                 {
                   "word": "hanno",
@@ -8076,7 +8076,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "eccitata",
                   "lemma": "eccitato",
                   "pos": "adjective",
-                  "meaning": "feminine singular of eccitato"
+                  "meaning": "excited"
                 },
                 {
                   "word": "la",
@@ -8094,7 +8094,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "curiosità",
                   "lemma": "curiosità",
                   "pos": "noun",
-                  "meaning": "curiosità"
+                  "meaning": "curiosity"
                 },
                 {
                   "word": "Il",
@@ -8166,13 +8166,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "allontanato",
                   "lemma": "allontanare",
                   "pos": "verb",
-                  "meaning": "past participle of allontanare"
+                  "meaning": "removed"
                 },
                 {
                   "word": "procurate",
                   "lemma": "procurare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "procure"
                 },
                 {
                   "word": "d",
@@ -8184,7 +8184,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "indicarmi",
                   "lemma": "indicarmi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive indicare with mi"
+                  "meaning": "indicate me"
                 },
                 {
                   "word": "il",
@@ -8244,7 +8244,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "intenzioni",
                   "lemma": "intenzione",
                   "pos": "noun",
-                  "meaning": "plural of intenzione"
+                  "meaning": "intentions"
                 },
                 {
                   "word": "Io",
@@ -8304,7 +8304,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "compagnia",
                   "lemma": "compagnia",
                   "pos": "verb",
-                  "meaning": "compagnia"
+                  "meaning": "company"
                 },
                 {
                   "word": "del",
@@ -8364,7 +8364,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "disposta",
                   "lemma": "disposto",
                   "pos": "verb",
-                  "meaning": "feminine singular of disposto"
+                  "meaning": "willing"
                 },
                 {
                   "word": "a",
@@ -8406,7 +8406,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "catene",
                   "lemma": "catena",
                   "pos": "noun",
-                  "meaning": "plural of catena"
+                  "meaning": "chains"
                 },
                 {
                   "word": "la",
@@ -8418,7 +8418,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sventurata",
                   "lemma": "sventurato",
                   "pos": "adjective",
-                  "meaning": "feminine singular of sventurato"
+                  "meaning": "unfortunate"
                 },
                 {
                   "word": "Rosina",
@@ -8461,7 +8461,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "romperà",
                   "lemma": "rompere",
                   "pos": "verb",
-                  "meaning": "third-person singular future of rompere"
+                  "meaning": "it will break"
                 }
               ]
             }
@@ -8596,7 +8596,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "aprite",
                   "lemma": "aprire",
                   "pos": "verb",
-                  "meaning": "open! (plural)"
+                  "meaning": "open"
                 },
                 {
                   "word": "a",
@@ -8639,7 +8639,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "venisse",
                   "lemma": "venire",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect subjunctive of venire"
+                  "meaning": "come"
                 },
                 {
                   "word": "a",
@@ -8651,7 +8651,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "ricercarmi",
                   "lemma": "ricercarmi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive ricercare with mi"
+                  "meaning": "look for me"
                 },
                 {
                   "word": "che",
@@ -8669,7 +8669,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "aspetti",
                   "lemma": "aspetti",
                   "pos": "verb",
-                  "meaning": "aspetti"
+                  "meaning": "wait"
                 }
               ]
             },
@@ -8743,7 +8743,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "dentr'oggi",
                   "lemma": "dentr'oggi",
                   "pos": "noun",
-                  "meaning": "dentr'oggi"
+                  "meaning": "today"
                 },
                 {
                   "word": "finir",
@@ -8788,7 +8788,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Dentr'oggi",
                   "lemma": "Dentr'oggi",
                   "pos": "noun",
-                  "meaning": "Dentr'oggi"
+                  "meaning": "Inside today"
                 },
                 {
                   "word": "le",
@@ -8831,7 +8831,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "vecchio",
@@ -8843,7 +8843,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "rimbambito",
                   "lemma": "rimbambire",
                   "pos": "verb",
-                  "meaning": "past participle of rimbambire"
+                  "meaning": "dazed"
                 }
               ]
             },
@@ -8953,7 +8953,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "matrimoni",
                   "lemma": "matrimonio",
                   "pos": "noun",
-                  "meaning": "plural of matrimonio"
+                  "meaning": "weddings"
                 }
               ]
             },
@@ -8990,7 +8990,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "vero",
                   "lemma": "vero",
                   "pos": "verb",
-                  "meaning": "vero"
+                  "meaning": "true"
                 },
                 {
                   "word": "disperato",
@@ -9027,7 +9027,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "quattrino",
                   "lemma": "quattrino",
                   "pos": "noun",
-                  "meaning": "a former very small Italian coin / a very small amount of money"
+                  "meaning": "a former very small Italian coin"
                 }
               ]
             },
@@ -9064,7 +9064,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "musica",
                   "lemma": "musica",
                   "pos": "verb",
-                  "meaning": "musica"
+                  "meaning": "music"
                 }
               ]
             },
@@ -9077,7 +9077,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "insegna",
                   "lemma": "insegna",
                   "pos": "verb",
-                  "meaning": "insegna"
+                  "meaning": "teaches"
                 },
                 {
                   "word": "alla",
@@ -9133,7 +9133,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "giova",
                   "lemma": "giova",
                   "pos": "verb",
-                  "meaning": "giova"
+                  "meaning": "good"
                 },
                 {
                   "word": "saper",
@@ -9164,7 +9164,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "pensate",
                   "lemma": "pensata",
                   "pos": "noun",
-                  "meaning": "plural of pensata"
+                  "meaning": "think"
                 }
               ]
             },
@@ -9183,7 +9183,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "Rosina",
@@ -9208,7 +9208,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "soddisfar",
                   "lemma": "soddisfar",
                   "pos": "verb",
-                  "meaning": "apocopic form of soddisfare"
+                  "meaning": "satisfy"
                 },
                 {
                   "word": "le",
@@ -9306,7 +9306,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "assicurarmi",
                   "lemma": "assicurarmi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive assicurare with mi"
+                  "meaning": "make sure"
                 }
               ]
             },
@@ -9398,7 +9398,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "ricchezze",
                   "lemma": "ricchezza",
                   "pos": "noun",
-                  "meaning": "plural of ricchezza"
+                  "meaning": "riches"
                 },
                 {
                   "word": "e",
@@ -9416,7 +9416,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "titoli",
                   "lemma": "titolo",
                   "pos": "noun",
-                  "meaning": "plural of titolo"
+                  "meaning": "titles"
                 }
               ]
             },
@@ -9453,7 +9453,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "tu",
@@ -9465,7 +9465,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "potresti",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "second-person singular conditional of potere"
+                  "meaning": "you could"
                 }
               ]
             }
@@ -9566,7 +9566,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "buona",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (feminine)"
+                  "meaning": "good"
                 },
                 {
                   "word": "il",
@@ -9591,7 +9591,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "spiegatele",
                   "lemma": "spiegare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative (tele: tele)"
+                  "meaning": "explain them"
                 },
                 {
                   "word": "signor",
@@ -9659,7 +9659,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "chitarra",
                   "lemma": "chitarra",
                   "pos": "noun",
-                  "meaning": "guitar / a tool used in making pasta: a frame with a series of parallel wires crossing it"
+                  "meaning": "guitar"
                 },
                 {
                   "word": "presto",
@@ -9752,7 +9752,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "proviamo",
                   "lemma": "provare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "let's try"
                 }
               ]
             }
@@ -9807,7 +9807,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "bramate",
                   "lemma": "bramare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "crave"
                 }
               ],
               "grammarNote": "The Count sings a lyrical serenade under Rosina's balcony, introducing himself as the humble student 'Lindoro' to test her genuine affection."
@@ -9851,7 +9851,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "ascoltate",
                   "lemma": "ascoltare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "listen"
                 }
               ]
             },
@@ -9907,7 +9907,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "adoro",
                   "lemma": "adorare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of adorare"
+                  "meaning": "I love it"
                 }
               ]
             },
@@ -10031,7 +10031,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "aurora",
                   "lemma": "aurora",
                   "pos": "verb",
-                  "meaning": "aurora"
+                  "meaning": "dawn"
                 },
                 {
                   "word": "al",
@@ -10131,7 +10131,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "che",
@@ -10223,7 +10223,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "seguite",
                   "lemma": "seguire",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "follow"
                 }
               ]
             }
@@ -10291,7 +10291,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "darvi",
                   "lemma": "darvi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive dare with vi"
+                  "meaning": "give you"
                 },
                 {
                   "word": "mia",
@@ -10315,7 +10315,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "tesoro",
                   "lemma": "tesoro",
                   "pos": "verb",
-                  "meaning": "tesoro"
+                  "meaning": "darling"
                 }
               ]
             },
@@ -10377,7 +10377,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "dono",
                   "lemma": "dono",
                   "pos": "verb",
-                  "meaning": "dono"
+                  "meaning": "gift"
                 }
               ]
             },
@@ -10458,7 +10458,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sola",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone (feminine)"
+                  "meaning": "alone"
                 },
                 {
                   "word": "sospira",
@@ -10489,7 +10489,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "aurora",
                   "lemma": "aurora",
                   "pos": "verb",
-                  "meaning": "aurora"
+                  "meaning": "dawn"
                 },
                 {
                   "word": "al",
@@ -10540,7 +10540,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "amorosa",
                   "lemma": "amoroso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of amoroso"
+                  "meaning": "loving"
                 },
                 {
                   "word": "e",
@@ -10552,7 +10552,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sincera",
                   "lemma": "sincero",
                   "pos": "adjective",
-                  "meaning": "feminine singular of sincero"
+                  "meaning": "sincere"
                 },
                 {
                   "word": "Rosina",
@@ -10639,7 +10639,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "stanza",
                   "lemma": "stanza",
                   "pos": "verb",
-                  "meaning": "stanza"
+                  "meaning": "room"
                 }
               ]
             },
@@ -10676,7 +10676,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "entrato",
                   "lemma": "entrare",
                   "pos": "verb",
-                  "meaning": "past participle of entrare"
+                  "meaning": "entered"
                 },
                 {
                   "word": "sia",
@@ -10734,7 +10734,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "cospettone",
@@ -10771,7 +10771,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "avvampo",
                   "lemma": "avvampare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of avvampare"
+                  "meaning": "I blush"
                 },
                 {
                   "word": "Oh",
@@ -10808,7 +10808,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "vederla",
                   "lemma": "vederla",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive vedere with la"
+                  "meaning": "see her"
                 },
                 {
                   "word": "io",
@@ -10832,13 +10832,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "parlarle",
                   "lemma": "parlarle",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive parlare with le"
+                  "meaning": "talk to her"
                 },
                 {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "tu",
@@ -10894,13 +10894,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ih",
                   "lemma": "Ih",
                   "pos": "noun",
-                  "meaning": "Ih"
+                  "meaning": "Hee"
                 },
                 {
                   "word": "ih",
                   "lemma": "ih",
                   "pos": "noun",
-                  "meaning": "ih"
+                  "meaning": "hee"
                 },
                 {
                   "word": "che",
@@ -10943,7 +10943,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "aiuterò",
                   "lemma": "aiutare",
                   "pos": "verb",
-                  "meaning": "first-person singular future of aiutare"
+                  "meaning": "I will help"
                 }
               ]
             }
@@ -10974,7 +10974,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "entr'oggi",
                   "lemma": "entr'oggi",
                   "pos": "noun",
-                  "meaning": "entr'oggi"
+                  "meaning": "by today"
                 }
               ]
             },
@@ -11011,7 +11011,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "introduca",
                   "lemma": "introdurre",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "introduce"
                 },
                 {
                   "word": "in",
@@ -11154,7 +11154,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "vedrò",
                   "lemma": "vedrò",
                   "pos": "noun",
-                  "meaning": "vedrò"
+                  "meaning": "I'll see"
                 },
                 {
                   "word": "ma",
@@ -11258,7 +11258,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fatiche",
                   "lemma": "fatico",
                   "pos": "adjective",
-                  "meaning": "feminine plural of fatico"
+                  "meaning": "labors"
                 }
               ]
             },
@@ -11271,7 +11271,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "largo",
                   "lemma": "largo",
                   "pos": "verb",
-                  "meaning": "largo"
+                  "meaning": "wide"
                 },
                 {
                   "word": "compenso",
@@ -11439,7 +11439,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "non",
@@ -11451,7 +11451,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sapete",
                   "lemma": "sapere",
                   "pos": "verb",
-                  "meaning": "you know (plural)"
+                  "meaning": "you know"
                 }
               ]
             },
@@ -11470,19 +11470,19 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "simpatici",
                   "lemma": "simpatico",
                   "pos": "adjective",
-                  "meaning": "masculine plural of simpatico"
+                  "meaning": "nice"
                 },
                 {
                   "word": "effetti",
                   "lemma": "effetto",
                   "pos": "noun",
-                  "meaning": "plural of effetto"
+                  "meaning": "effects"
                 },
                 {
                   "word": "prodigiosi",
                   "lemma": "prodigioso",
                   "pos": "adjective",
-                  "meaning": "masculine plural of prodigioso"
+                  "meaning": "prodigious"
                 }
               ]
             },
@@ -11544,7 +11544,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "produce",
                   "lemma": "produrre",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of produrre"
+                  "meaning": "produces"
                 },
                 {
                   "word": "in",
@@ -11699,7 +11699,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "incomincia",
                   "lemma": "incominciare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "begins"
                 },
                 {
                   "word": "a",
@@ -11711,7 +11711,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "diventar",
                   "lemma": "diventar",
                   "pos": "verb",
-                  "meaning": "apocopic form of diventare"
+                  "meaning": "become"
                 }
               ]
             }
@@ -11867,7 +11867,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "dovreste",
                   "lemma": "dovere",
                   "pos": "verb",
-                  "meaning": "second-person plural conditional of dovere"
+                  "meaning": "you should"
                 },
                 {
                   "word": "travestirvi",
@@ -11892,7 +11892,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "esempio",
                   "lemma": "esempio",
                   "pos": "verb",
-                  "meaning": "esempio"
+                  "meaning": "example"
                 },
                 {
                   "word": "da",
@@ -12114,7 +12114,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "benon",
                   "lemma": "bene",
                   "pos": "adverb",
-                  "meaning": "augmentative of bene; very well"
+                  "meaning": "benon"
                 }
               ]
             }
@@ -12214,7 +12214,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "aprirà",
                   "lemma": "aprire",
                   "pos": "verb",
-                  "meaning": "third-person singular future of aprire"
+                  "meaning": "will open"
                 }
               ]
             },
@@ -12300,7 +12300,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "trovata",
                   "lemma": "trovare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "found"
                 }
               ]
             },
@@ -12350,7 +12350,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "prelibata",
                   "lemma": "prelibare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "delicious"
                 }
               ]
             },
@@ -12388,7 +12388,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "verità",
                   "lemma": "verità",
                   "pos": "noun",
-                  "meaning": "verità"
+                  "meaning": "truth"
                 }
               ]
             },
@@ -12401,13 +12401,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "Beautiful"
                 },
                 {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 }
               ]
             }
@@ -12543,7 +12543,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fingerà",
                   "lemma": "fingere",
                   "pos": "verb",
-                  "meaning": "third-person singular future of fingere"
+                  "meaning": "he will pretend"
                 }
               ]
             }
@@ -12743,7 +12743,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "credete",
                   "lemma": "credere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "believe"
                 },
                 {
                   "word": "a",
@@ -12786,7 +12786,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fiderà",
                   "lemma": "fidare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of fidare"
+                  "meaning": "will trust"
                 }
               ]
             },
@@ -12843,7 +12843,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "prelibata",
                   "lemma": "prelibare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "delicious"
                 }
               ]
             },
@@ -12881,7 +12881,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "verità",
                   "lemma": "verità",
                   "pos": "noun",
-                  "meaning": "verità"
+                  "meaning": "truth"
                 }
               ]
             },
@@ -12894,13 +12894,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "Beautiful"
                 },
                 {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 }
               ]
             }
@@ -12944,7 +12944,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "opra",
                   "lemma": "oprare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "op"
                 }
               ]
             }
@@ -13031,7 +13031,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "scordavo",
                   "lemma": "scordare",
                   "pos": "verb",
-                  "meaning": "first-person singular imperfect indicative of scordare"
+                  "meaning": "I forgot"
                 }
               ]
             },
@@ -13074,7 +13074,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "bottega",
                   "lemma": "bottega",
                   "pos": "verb",
-                  "meaning": "bottega"
+                  "meaning": "shop"
                 }
               ]
             },
@@ -13093,7 +13093,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "trovarti",
                   "lemma": "trovarti",
                   "pos": "verb",
-                  "meaning": "trovarti"
+                  "meaning": "find you"
                 },
                 {
                   "word": "dove",
@@ -13132,7 +13132,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "bottega",
                   "lemma": "bottega",
                   "pos": "verb",
-                  "meaning": "bottega"
+                  "meaning": "shop"
                 },
                 {
                   "word": "Non",
@@ -13150,7 +13150,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sbaglia",
                   "lemma": "sbagliare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "wrong"
                 }
               ]
             },
@@ -13237,13 +13237,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "gradini",
                   "lemma": "gradino",
                   "pos": "noun",
-                  "meaning": "plural of gradino"
+                  "meaning": "steps"
                 },
                 {
                   "word": "facciata",
                   "lemma": "facciare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "facade"
                 },
                 {
                   "word": "bianca",
@@ -13268,7 +13268,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "parrucche",
                   "lemma": "parrucca",
                   "pos": "noun",
-                  "meaning": "plural of parrucca"
+                  "meaning": "wigs"
                 },
                 {
                   "word": "nella",
@@ -13280,7 +13280,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "vetrina",
                   "lemma": "vetrina",
                   "pos": "noun",
-                  "meaning": "display window, shop window, window / showcase, display cabinet"
+                  "meaning": "display window, shop window, window"
                 }
               ]
             },
@@ -13317,7 +13317,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fina",
                   "lemma": "fino",
                   "pos": "adjective",
-                  "meaning": "feminine singular of fino"
+                  "meaning": "fine"
                 }
               ]
             },
@@ -13354,7 +13354,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "moderna",
                   "lemma": "moderno",
                   "pos": "adjective",
-                  "meaning": "feminine singular of moderno"
+                  "meaning": "modern"
                 }
               ]
             },
@@ -13385,7 +13385,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "insegna",
                   "lemma": "insegna",
                   "pos": "verb",
-                  "meaning": "insegna"
+                  "meaning": "teaches"
                 },
                 {
                   "word": "una",
@@ -13434,7 +13434,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "troverà",
                   "lemma": "trovare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of trovare"
+                  "meaning": "will find"
                 }
               ]
             }
@@ -13632,7 +13632,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "attendo",
                   "lemma": "attendere",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of attendere"
+                  "meaning": "I wait"
                 }
               ]
             }
@@ -13707,7 +13707,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Porterò",
                   "lemma": "portare",
                   "pos": "verb",
-                  "meaning": "first-person singular future of portare"
+                  "meaning": "I will bring"
                 },
                 {
                   "word": "meco",
@@ -13744,7 +13744,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "piena",
                   "lemma": "piena",
                   "pos": "verb",
-                  "meaning": "piena"
+                  "meaning": "full"
                 }
               ]
             }
@@ -13842,7 +13842,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "dubiti",
                   "lemma": "dubitare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "you doubt"
                 }
               ]
             },
@@ -13886,7 +13886,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "che",
@@ -14079,7 +14079,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "maggior",
                   "lemma": "maggior",
                   "pos": "noun",
-                  "meaning": "maggior"
+                  "meaning": "major"
                 },
                 {
                   "word": "mi",
@@ -14104,7 +14104,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "che",
@@ -14166,7 +14166,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "propizia",
                   "lemma": "propizio",
                   "pos": "adjective",
-                  "meaning": "feminine singular of propizio"
+                  "meaning": "propitious"
                 }
               ]
             },
@@ -14179,7 +14179,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "die",
                   "lemma": "die",
                   "pos": "noun",
-                  "meaning": "alternative form of dì (“day”)"
+                  "meaning": "day"
                 },
                 {
                   "word": "in",
@@ -14349,7 +14349,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "die",
                   "lemma": "die",
                   "pos": "noun",
-                  "meaning": "alternative form of dì (“day”)"
+                  "meaning": "day"
                 },
                 {
                   "word": "in",
@@ -14511,7 +14511,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "maggior",
                   "lemma": "maggior",
                   "pos": "noun",
-                  "meaning": "maggior"
+                  "meaning": "major"
                 },
                 {
                   "word": "mi",
@@ -14609,7 +14609,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "risuonò",
                   "lemma": "risuonare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of risuonare"
+                  "meaning": "rang out"
                 }
               ]
             },
@@ -14640,7 +14640,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "ferito",
                   "lemma": "ferire",
                   "pos": "verb",
-                  "meaning": "past participle of ferire"
+                  "meaning": "injured"
                 },
                 {
                   "word": "è",
@@ -14695,7 +14695,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "piagò",
                   "lemma": "piagare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of piagare"
+                  "meaning": "he cried"
                 }
               ]
             },
@@ -14745,7 +14745,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "giurai",
                   "lemma": "giurare",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of giurare"
+                  "meaning": "I swore"
                 },
                 {
                   "word": "la",
@@ -14757,7 +14757,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "vincerò",
                   "lemma": "vincere",
                   "pos": "verb",
-                  "meaning": "first-person singular future of vincere"
+                  "meaning": "I will win"
                 }
               ]
             },
@@ -14782,7 +14782,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "ricuserà",
                   "lemma": "ricusare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of ricusare"
+                  "meaning": "will refuse"
                 }
               ]
             },
@@ -14807,13 +14807,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "ingegno",
                   "lemma": "ingegno",
                   "pos": "verb",
-                  "meaning": "ingegno"
+                  "meaning": "ingenuity"
                 },
                 {
                   "word": "aguzzerò",
                   "lemma": "aguzzare",
                   "pos": "verb",
-                  "meaning": "first-person singular future of aguzzare"
+                  "meaning": "I will sharpen"
                 }
               ]
             },
@@ -14844,7 +14844,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "accheterà",
                   "lemma": "acchetare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of acchetare"
+                  "meaning": "it will stick"
                 }
               ]
             },
@@ -14863,7 +14863,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "contenta",
                   "lemma": "contento",
                   "pos": "adjective",
-                  "meaning": "feminine singular of contento"
+                  "meaning": "happy"
                 },
                 {
                   "word": "io",
@@ -14875,7 +14875,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "resterò",
                   "lemma": "restare",
                   "pos": "verb",
-                  "meaning": "first-person singular future of restare"
+                  "meaning": "I will stay"
                 }
               ]
             },
@@ -14925,7 +14925,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "giurai",
                   "lemma": "giurare",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of giurare"
+                  "meaning": "I swore"
                 },
                 {
                   "word": "la",
@@ -14937,7 +14937,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "vincerò",
                   "lemma": "vincere",
                   "pos": "verb",
-                  "meaning": "first-person singular future of vincere"
+                  "meaning": "I will win"
                 }
               ]
             },
@@ -14974,7 +14974,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "rispettosa",
                   "lemma": "rispettoso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of rispettoso"
+                  "meaning": "respectful"
                 }
               ]
             },
@@ -14993,7 +14993,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "ubbediente",
                   "lemma": "ubbediente",
                   "pos": "noun",
-                  "meaning": "ubbediente"
+                  "meaning": "obedient"
                 },
                 {
                   "word": "dolce",
@@ -15005,7 +15005,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "amorosa",
                   "lemma": "amoroso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of amoroso"
+                  "meaning": "loving"
                 }
               ]
             },
@@ -15030,7 +15030,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "reggere",
                   "lemma": "reggere",
                   "pos": "verb",
-                  "meaning": "to bear, to hold up, to support, to carry, to hold / to stand"
+                  "meaning": "to bear, to hold up, to support, to carry, to hold"
                 },
                 {
                   "word": "mi",
@@ -15048,7 +15048,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "guidar",
                   "lemma": "guidar",
                   "pos": "verb",
-                  "meaning": "apocopic form of guidare"
+                  "meaning": "drive"
                 }
               ]
             },
@@ -15079,7 +15079,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "toccano",
                   "lemma": "toccare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of toccare"
+                  "meaning": "they touch"
                 },
                 {
                   "word": "dov'è",
@@ -15128,7 +15128,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "vipera",
                   "lemma": "vipera",
                   "pos": "verb",
-                  "meaning": "vipera"
+                  "meaning": "viper"
                 },
                 {
                   "word": "e",
@@ -15146,7 +15146,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "trappole",
                   "lemma": "trappola",
                   "pos": "noun",
-                  "meaning": "plural of trappola"
+                  "meaning": "traps"
                 }
               ]
             },
@@ -15183,7 +15183,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "giocar",
                   "lemma": "giocar",
                   "pos": "verb",
-                  "meaning": "apocopic form of giocare"
+                  "meaning": "play"
                 }
               ]
             },
@@ -15214,13 +15214,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "vincerò",
                   "lemma": "vincere",
                   "pos": "verb",
-                  "meaning": "first-person singular future of vincere"
+                  "meaning": "I will win"
                 },
                 {
                   "word": "Potessi",
                   "lemma": "potessi",
                   "pos": "verb",
-                  "meaning": "potessi"
+                  "meaning": "I could"
                 },
                 {
                   "word": "almeno",
@@ -15239,7 +15239,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "mandargli",
                   "lemma": "mandargli",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive mandare with gli"
+                  "meaning": "send him"
                 },
                 {
                   "word": "questa",
@@ -15331,7 +15331,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "cent'occhi",
                   "lemma": "cent'occhi",
                   "pos": "noun",
-                  "meaning": "cent'occhi"
+                  "meaning": "a hundred eyes"
                 },
                 {
                   "word": "basta",
@@ -15356,7 +15356,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sigilliamola",
                   "lemma": "sigillare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative (la: her / it)"
+                  "meaning": "let's seal it"
                 },
                 {
                   "word": "intanto",
@@ -15418,7 +15418,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "discorrer",
                   "lemma": "discorrere",
                   "pos": "verb",
-                  "meaning": "to discuss [with di ‘about’] / to run here and there, to run about"
+                  "meaning": "to discuss [with di ‘about’]"
                 },
                 {
                   "word": "l",
@@ -15436,7 +15436,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "veduto",
                   "lemma": "veduto",
                   "pos": "verb",
-                  "meaning": "veduto"
+                  "meaning": "seen"
                 },
                 {
                   "word": "più",
@@ -15510,7 +15510,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "giovin",
                   "lemma": "giovin",
                   "pos": "noun",
-                  "meaning": "giovin"
+                  "meaning": "young"
                 },
                 {
                   "word": "di",
@@ -15571,7 +15571,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "protegga",
                   "lemma": "proteggere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "protect"
                 },
                 {
                   "word": "il",
@@ -15635,7 +15635,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "signorina",
                   "lemma": "signorina",
                   "pos": "verb",
-                  "meaning": "signorina"
+                  "meaning": "Miss"
                 }
               ]
             }
@@ -15802,7 +15802,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "e",
@@ -15814,7 +15814,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "spiritosa",
                   "lemma": "spiritoso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of spiritoso"
+                  "meaning": "witty"
                 }
               ]
             }
@@ -15833,7 +15833,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "ah",
@@ -15913,7 +15913,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "giova",
                   "lemma": "giova",
                   "pos": "verb",
-                  "meaning": "giova"
+                  "meaning": "good"
                 },
                 {
                   "word": "la",
@@ -15925,7 +15925,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "bellezza",
                   "lemma": "bellezza",
                   "pos": "verb",
-                  "meaning": "bellezza"
+                  "meaning": "beauty"
                 }
               ]
             },
@@ -16037,7 +16037,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "proprio",
                   "lemma": "proprio",
                   "pos": "verb",
-                  "meaning": "proprio"
+                  "meaning": "own"
                 },
                 {
                   "word": "in",
@@ -16225,13 +16225,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Salva",
                   "lemma": "salva",
                   "pos": "noun",
-                  "meaning": "discharge of an unloaded gun, often for celebratory purposes; volley, salvo / loud collective manifestation of approval or disapproval; salvo, volley, storm"
+                  "meaning": "discharge of an unloaded gun, often for celebratory purposes; volley, salvo"
                 },
                 {
                   "word": "salva",
                   "lemma": "salva",
                   "pos": "noun",
-                  "meaning": "discharge of an unloaded gun, often for celebratory purposes; volley, salvo / loud collective manifestation of approval or disapproval; salvo, volley, storm"
+                  "meaning": "discharge of an unloaded gun, often for celebratory purposes; volley, salvo"
                 },
                 {
                   "word": "fra",
@@ -16262,7 +16262,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "rivedremo",
                   "lemma": "rivedere",
                   "pos": "verb",
-                  "meaning": "first-person plural future of rivedere"
+                  "meaning": "we'll see again"
                 },
                 {
                   "word": "ho",
@@ -16280,7 +16280,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "dirvi",
                   "lemma": "dirvi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive dire with vi"
+                  "meaning": "tell you"
                 },
                 {
                   "word": "qualche",
@@ -16356,7 +16356,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Bravissima",
                   "lemma": "bravissimo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of bravissimo"
+                  "meaning": "Very good"
                 }
               ]
             },
@@ -16390,7 +16390,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "How much"
                 },
                 {
                   "word": "è",
@@ -16430,7 +16430,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "disgraziato",
@@ -16455,7 +16455,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "indegno",
@@ -16473,7 +16473,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "maledetto",
                   "lemma": "maledetto",
                   "pos": "verb",
-                  "meaning": "maledetto"
+                  "meaning": "damn"
                 },
                 {
                   "word": "ah",
@@ -16524,7 +16524,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "grida",
                   "lemma": "grida",
                   "pos": "verb",
-                  "meaning": "grida"
+                  "meaning": "he shouts"
                 }
               ]
             }
@@ -16592,7 +16592,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "spedale",
                   "lemma": "spedale",
                   "pos": "noun",
-                  "meaning": "alternative form of ospedale"
+                  "meaning": "hospital"
                 },
                 {
                   "word": "ha",
@@ -16672,7 +16672,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sangue",
                   "lemma": "sangue",
                   "pos": "verb",
-                  "meaning": "sangue"
+                  "meaning": "blood"
                 },
                 {
                   "word": "e",
@@ -16684,7 +16684,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "stranutiglia",
                   "lemma": "stranutiglia",
                   "pos": "noun",
-                  "meaning": "stranutiglia"
+                  "meaning": "weirdo"
                 }
               ]
             },
@@ -16697,7 +16697,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Signorina",
                   "lemma": "signorina",
                   "pos": "verb",
-                  "meaning": "signorina"
+                  "meaning": "Miss"
                 },
                 {
                   "word": "il",
@@ -16728,7 +16728,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "vedeste",
                   "lemma": "vedere",
                   "pos": "verb",
-                  "meaning": "second-person plural past historic / second-person plural imperfect subjunctive"
+                  "meaning": "you saw"
                 }
               ]
             }
@@ -16809,7 +16809,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "anch'egli",
                   "lemma": "anch'egli",
                   "pos": "particle",
-                  "meaning": "contraction of anche + egli; he too"
+                  "meaning": "him too"
                 }
               ]
             },
@@ -16828,7 +16828,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "adombra",
                   "lemma": "adombrare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "overshadows"
                 }
               ]
             }
@@ -16922,7 +16922,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "veduto",
                   "lemma": "veduto",
                   "pos": "verb",
-                  "meaning": "veduto"
+                  "meaning": "seen"
                 }
               ]
             },
@@ -16959,7 +16959,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "piace",
                   "lemma": "piace",
                   "pos": "verb",
-                  "meaning": "piace"
+                  "meaning": "like it"
                 },
                 {
                   "word": "m",
@@ -16977,7 +16977,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "simpatico",
                   "lemma": "simpatico",
                   "pos": "adjective",
-                  "meaning": "nice, pleasing, popular, cute, amusing, funny / sympathetic, invisible"
+                  "meaning": "nice, pleasing, popular, cute, amusing, funny"
                 }
               ]
             },
@@ -17002,7 +17002,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "discorso",
                   "lemma": "discorso",
                   "pos": "verb",
-                  "meaning": "discorso"
+                  "meaning": "speech"
                 },
                 {
                   "word": "il",
@@ -17063,7 +17063,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "maledetto",
                   "lemma": "maledetto",
                   "pos": "verb",
-                  "meaning": "maledetto"
+                  "meaning": "damn"
                 }
               ]
             }
@@ -17094,7 +17094,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "grazietta",
                   "lemma": "grazietta",
                   "pos": "noun",
-                  "meaning": "grazietta"
+                  "meaning": "thank you"
                 }
               ]
             },
@@ -17143,7 +17143,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sprezza",
                   "lemma": "sprezzare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "scorns"
                 },
                 {
                   "word": "la",
@@ -17155,7 +17155,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "briccona",
                   "lemma": "briccona",
                   "pos": "noun",
-                  "meaning": "briccona"
+                  "meaning": "rascal"
                 }
               ]
             },
@@ -17257,7 +17257,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Barbiere",
@@ -17306,7 +17306,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "pagherai",
                   "lemma": "pagare",
                   "pos": "verb",
-                  "meaning": "second-person singular future of pagare"
+                  "meaning": "you will pay"
                 },
                 {
                   "word": "Qua",
@@ -17337,7 +17337,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "giungete",
                   "lemma": "giungere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "come"
                 },
                 {
                   "word": "a",
@@ -17429,7 +17429,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sposar",
                   "lemma": "sposare",
                   "pos": "verb",
-                  "meaning": "to cause  to get married, to give a spouse to, to marry / to embrace, to espouse, to join"
+                  "meaning": "to cause  to get married, to give a spouse to, to marry"
                 },
                 {
                   "word": "la",
@@ -17535,7 +17535,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "veniva",
                   "lemma": "venire",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect indicative of venire"
+                  "meaning": "he was coming"
                 },
                 {
                   "word": "ad",
@@ -17547,7 +17547,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "avvisarvi",
                   "lemma": "avvisarvi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive avvisare with vi"
+                  "meaning": "warn you"
                 }
               ]
             },
@@ -17728,7 +17728,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "qui",
@@ -17851,7 +17851,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "buona",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (feminine)"
+                  "meaning": "good"
                 },
                 {
                   "word": "grazia",
@@ -17944,7 +17944,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "metta",
                   "lemma": "mettere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "put"
                 },
                 {
                   "word": "in",
@@ -17962,7 +17962,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "vista",
                   "lemma": "vista",
                   "pos": "verb",
-                  "meaning": "vista"
+                  "meaning": "view"
                 }
               ]
             },
@@ -17975,7 +17975,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "die",
                   "lemma": "die",
                   "pos": "noun",
-                  "meaning": "alternative form of dì (“day”)"
+                  "meaning": "day"
                 },
                 {
                   "word": "comparir",
@@ -18036,7 +18036,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "perduta",
                   "lemma": "perduto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of perduto"
+                  "meaning": "lost"
                 }
               ]
             },
@@ -18067,7 +18067,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "servirò",
                   "lemma": "servire",
                   "pos": "verb",
-                  "meaning": "first-person singular future of servire"
+                  "meaning": "I will serve"
                 },
                 {
                   "word": "fra",
@@ -18098,7 +18098,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "credete",
                   "lemma": "credere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "believe"
                 },
                 {
                   "word": "a",
@@ -18214,7 +18214,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "credete",
                   "lemma": "credere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "believe"
                 }
               ]
             }
@@ -18288,7 +18288,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sbaglia",
                   "lemma": "sbagliare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "wrong"
                 }
               ]
             }
@@ -18313,7 +18313,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "vorreste",
                   "lemma": "volere",
                   "pos": "verb",
-                  "meaning": "second-person plural conditional of volere"
+                  "meaning": "you would like"
                 }
               ]
             },
@@ -18357,7 +18357,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "dunque",
@@ -18388,7 +18388,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "cos'è",
                   "lemma": "cos'è",
                   "pos": "noun",
-                  "meaning": "cos'è"
+                  "meaning": "what is it"
                 },
                 {
                   "word": "voi",
@@ -18406,7 +18406,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sapete",
                   "lemma": "sapere",
                   "pos": "verb",
-                  "meaning": "you know (plural)"
+                  "meaning": "you know"
                 }
               ]
             }
@@ -18456,7 +18456,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Uditemi",
                   "lemma": "udire",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative (mi: me)"
+                  "meaning": "Listen to me"
                 },
                 {
                   "word": "e",
@@ -18468,7 +18468,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "tacete",
                   "lemma": "tacere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "keep quiet"
                 }
               ]
             }
@@ -18531,7 +18531,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "auretta",
                   "lemma": "auretta",
                   "pos": "noun",
-                  "meaning": "auretta"
+                  "meaning": "aurette"
                 },
                 {
                   "word": "assai",
@@ -18600,7 +18600,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "incomincia",
                   "lemma": "incominciare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "begins"
                 },
                 {
                   "word": "a",
@@ -18662,7 +18662,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sibilando",
                   "lemma": "sibilare",
                   "pos": "verb",
-                  "meaning": "gerund of sibilare"
+                  "meaning": "hissing"
                 }
               ]
             },
@@ -18681,7 +18681,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "scorrendo",
                   "lemma": "scorrere",
                   "pos": "verb",
-                  "meaning": "gerund of scorrere"
+                  "meaning": "scrolling"
                 },
                 {
                   "word": "va",
@@ -18693,7 +18693,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "ronzando",
                   "lemma": "ronzare",
                   "pos": "verb",
-                  "meaning": "gerund of ronzare"
+                  "meaning": "buzzing"
                 }
               ]
             },
@@ -18743,7 +18743,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "introduce",
                   "lemma": "introdurre",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of introdurre"
+                  "meaning": "introduces"
                 },
                 {
                   "word": "destramente",
@@ -18792,7 +18792,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "cervelli",
                   "lemma": "cervello",
                   "pos": "noun",
-                  "meaning": "plural of cervello"
+                  "meaning": "brains"
                 }
               ]
             },
@@ -18829,7 +18829,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "gonfiar",
                   "lemma": "gonfiar",
                   "pos": "verb",
-                  "meaning": "apocopic form of gonfiare"
+                  "meaning": "inflate"
                 }
               ]
             },
@@ -18860,7 +18860,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "uscendo",
                   "lemma": "uscire",
                   "pos": "verb",
-                  "meaning": "gerund of uscire"
+                  "meaning": "going out"
                 }
               ]
             },
@@ -18879,7 +18879,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "schiamazzo",
                   "lemma": "schiamazzo",
                   "pos": "noun",
-                  "meaning": "boisterous noise, clamour, din, disturbance / cackle, chatter"
+                  "meaning": "boisterous noise, clamour, din, disturbance"
                 },
                 {
                   "word": "va",
@@ -18891,7 +18891,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "crescendo",
                   "lemma": "crescere",
                   "pos": "verb",
-                  "meaning": "gerund of crescere"
+                  "meaning": "growing up"
                 }
               ]
             },
@@ -18972,7 +18972,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "loco",
                   "lemma": "loco",
                   "pos": "verb",
-                  "meaning": "loco"
+                  "meaning": "site"
                 },
                 {
                   "word": "in",
@@ -18984,7 +18984,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "loco",
                   "lemma": "loco",
                   "pos": "verb",
-                  "meaning": "loco"
+                  "meaning": "site"
                 }
               ]
             },
@@ -18997,7 +18997,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sembra",
                   "lemma": "sembra",
                   "pos": "verb",
-                  "meaning": "sembra"
+                  "meaning": "it seems"
                 },
                 {
                   "word": "il",
@@ -19077,7 +19077,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fischiando",
                   "lemma": "fischiare",
                   "pos": "verb",
-                  "meaning": "gerund of fischiare"
+                  "meaning": "whistling"
                 },
                 {
                   "word": "brontolando",
@@ -19151,7 +19151,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "trabocca",
                   "lemma": "traboccare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "overflows"
                 },
                 {
                   "word": "e",
@@ -19182,7 +19182,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "propaga",
                   "lemma": "propagare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "propagate"
                 },
                 {
                   "word": "si",
@@ -19194,7 +19194,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "raddoppia",
                   "lemma": "raddoppiare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "double"
                 }
               ]
             },
@@ -19213,7 +19213,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "produce",
                   "lemma": "produrre",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of produrre"
+                  "meaning": "produces"
                 },
                 {
                   "word": "un",
@@ -19281,7 +19281,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "tremuoto",
                   "lemma": "tremuoto",
                   "pos": "noun",
-                  "meaning": "alternative form of terremoto (“earthquake”)"
+                  "meaning": "tremor"
                 },
                 {
                   "word": "un",
@@ -19355,7 +19355,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "rimbombar",
                   "lemma": "rimbombar",
                   "pos": "verb",
-                  "meaning": "apocopic form of rimbombare"
+                  "meaning": "rumble"
                 }
               ]
             },
@@ -19386,7 +19386,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "calunniato",
                   "lemma": "calunniare",
                   "pos": "verb",
-                  "meaning": "past participle of calunniare"
+                  "meaning": "slandered"
                 }
               ]
             },
@@ -19399,13 +19399,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "avvilito",
                   "lemma": "avvilire",
                   "pos": "verb",
-                  "meaning": "past participle of avvilire"
+                  "meaning": "dejected"
                 },
                 {
                   "word": "calpestato",
                   "lemma": "calpestare",
                   "pos": "verb",
-                  "meaning": "past participle of calpestare"
+                  "meaning": "trampled"
                 }
               ]
             },
@@ -19473,7 +19473,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "crepar",
                   "lemma": "crepare",
                   "pos": "verb",
-                  "meaning": "to crack / to no longer be able to contain or tolerate; to burst [with di or da ‘from ’]"
+                  "meaning": "to crack"
                 }
               ]
             }
@@ -19492,7 +19492,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "che",
@@ -19719,7 +19719,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "contratto",
                   "lemma": "contrarre",
                   "pos": "adjective",
-                  "meaning": "past participle of contrarre / contracted, shrunk, tense"
+                  "meaning": "contract"
                 },
                 {
                   "word": "di",
@@ -19743,7 +19743,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "stendiamo",
                   "lemma": "stendere",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "let's lay it down"
                 }
               ]
             },
@@ -19799,13 +19799,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "zerbinotti",
                   "lemma": "zerbinotto",
                   "pos": "noun",
-                  "meaning": "plural of zerbinotto"
+                  "meaning": "doormats"
                 },
                 {
                   "word": "innamorati",
                   "lemma": "innamorato",
                   "pos": "adjective",
-                  "meaning": "masculine plural of innamorato"
+                  "meaning": "in love"
                 }
               ]
             },
@@ -19818,7 +19818,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "metterla",
                   "lemma": "metterla",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive mettere with la"
+                  "meaning": "put it"
                 },
                 {
                   "word": "in",
@@ -19869,13 +19869,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Vengan",
                   "lemma": "vengan",
                   "pos": "verb",
-                  "meaning": "apocopic form of vengano"
+                  "meaning": "Vengan"
                 },
                 {
                   "word": "denari",
                   "lemma": "denaro",
                   "pos": "noun",
-                  "meaning": "plural of denaro / The suit of coins"
+                  "meaning": "money"
                 },
                 {
                   "word": "al",
@@ -19939,7 +19939,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "bravi",
                   "lemma": "bravo",
                   "pos": "adjective",
-                  "meaning": "masculine plural of bravo"
+                  "meaning": "good"
                 },
                 {
                   "word": "ma",
@@ -19951,7 +19951,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "benone",
                   "lemma": "bene",
                   "pos": "adverb",
-                  "meaning": "augmentative of bene; very well"
+                  "meaning": "fine"
                 }
               ]
             },
@@ -20056,7 +20056,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Pulisciti",
                   "lemma": "pulirsi",
                   "pos": "verb",
-                  "meaning": "second-person singular imperative of pulirsi"
+                  "meaning": "Clean yourself up"
                 },
                 {
                   "word": "il",
@@ -20105,7 +20105,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "chiusi",
                   "lemma": "chiusi",
                   "pos": "verb",
-                  "meaning": "chiusi"
+                  "meaning": "closed"
                 }
               ]
             },
@@ -20118,7 +20118,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "procuriam",
                   "lemma": "procurare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "procuriam"
                 },
                 {
                   "word": "di",
@@ -20219,13 +20219,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "cose",
                   "lemma": "cose",
                   "pos": "verb",
-                  "meaning": "cose"
+                  "meaning": "things"
                 },
                 {
                   "word": "signorina",
                   "lemma": "signorina",
                   "pos": "verb",
-                  "meaning": "signorina"
+                  "meaning": "Miss"
                 }
               ]
             }
@@ -20269,7 +20269,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Mangerem",
                   "lemma": "mangiare",
                   "pos": "verb",
-                  "meaning": "first-person plural future of mangiare"
+                  "meaning": "We will eat"
                 },
                 {
                   "word": "dei",
@@ -20281,7 +20281,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "confetti",
                   "lemma": "confetto",
                   "pos": "noun",
-                  "meaning": "plural of confetto"
+                  "meaning": "confetti"
                 }
               ]
             }
@@ -20398,7 +20398,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "stabilito",
                   "lemma": "stabilire",
                   "pos": "verb",
-                  "meaning": "past participle of stabilire"
+                  "meaning": "established"
                 }
               ]
             },
@@ -20423,7 +20423,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "doman",
                   "lemma": "domare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of domare"
+                  "meaning": "tomorrow"
                 },
                 {
                   "word": "vostro",
@@ -20516,7 +20516,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "stender",
                   "lemma": "stender",
                   "pos": "verb",
-                  "meaning": "apocopic form of stendere"
+                  "meaning": "spread"
                 },
                 {
                   "word": "il",
@@ -20528,7 +20528,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "contratto",
                   "lemma": "contrarre",
                   "pos": "adjective",
-                  "meaning": "past participle of contrarre / contracted, shrunk, tense"
+                  "meaning": "contract"
                 }
               ]
             },
@@ -20559,7 +20559,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "musica",
                   "lemma": "musica",
                   "pos": "verb",
-                  "meaning": "musica"
+                  "meaning": "music"
                 }
               ]
             },
@@ -20602,7 +20602,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "serrato",
                   "lemma": "serrare",
                   "pos": "verb",
-                  "meaning": "past participle of serrare"
+                  "meaning": "tight"
                 }
               ]
             }
@@ -20645,13 +20645,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sbagliata",
                   "lemma": "sbagliato",
                   "pos": "verb",
-                  "meaning": "feminine singular of sbagliato"
+                  "meaning": "wrong"
                 },
                 {
                   "word": "affè",
                   "lemma": "affè",
                   "pos": "noun",
-                  "meaning": "affè"
+                  "meaning": "ah"
                 }
               ]
             },
@@ -20786,7 +20786,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "finestre",
                   "lemma": "finestra",
                   "pos": "noun",
-                  "meaning": "plural of finestra"
+                  "meaning": "windows"
                 }
               ]
             },
@@ -20799,7 +20799,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "parlavate",
                   "lemma": "parlare",
                   "pos": "verb",
-                  "meaning": "second-person plural imperfect indicative of parlare"
+                  "meaning": "you were talking"
                 },
                 {
                   "word": "a",
@@ -20836,7 +20836,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "un",
@@ -20879,13 +20879,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "giovinotto",
                   "lemma": "giovinotto",
                   "pos": "noun",
-                  "meaning": "alternative form of giovanotto: a young man"
+                  "meaning": "young man"
                 },
                 {
                   "word": "buona",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (feminine)"
+                  "meaning": "good"
                 },
                 {
                   "word": "testa",
@@ -20947,7 +20947,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "studi",
                   "lemma": "studiare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "studies"
                 },
                 {
                   "word": "a",
@@ -20959,7 +20959,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "compire",
                   "lemma": "compire",
                   "pos": "verb",
-                  "meaning": "alternative form of compiere (“to finish, to complete”)"
+                  "meaning": "accomplish"
                 }
               ]
             },
@@ -20984,7 +20984,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "poverin",
                   "lemma": "poverina",
                   "pos": "noun",
-                  "meaning": "plural of poverina"
+                  "meaning": "poor thing"
                 },
                 {
                   "word": "cerca",
@@ -21131,7 +21131,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "addosso",
                   "lemma": "addosso",
                   "pos": "verb",
-                  "meaning": "addosso"
+                  "meaning": "on"
                 }
               ]
             }
@@ -21181,7 +21181,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "grande",
@@ -21274,7 +21274,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "interessa",
                   "lemma": "interessare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "interests"
                 },
                 {
                   "word": "moltissimo",
@@ -21336,7 +21336,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "credete",
                   "lemma": "credere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "believe"
                 }
               ]
             }
@@ -21398,7 +21398,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 }
               ]
             },
@@ -21417,7 +21417,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "abita",
                   "lemma": "abitare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "lives"
                 },
                 {
                   "word": "lontano",
@@ -21510,7 +21510,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 }
               ]
             }
@@ -21535,7 +21535,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "assai",
@@ -21603,13 +21603,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "grassotta",
                   "lemma": "grassotta",
                   "pos": "noun",
-                  "meaning": "grassotta"
+                  "meaning": "fat"
                 },
                 {
                   "word": "genialotta",
                   "lemma": "genialotta",
                   "pos": "noun",
-                  "meaning": "genialotta"
+                  "meaning": "brilliant genius"
                 }
               ]
             },
@@ -21640,7 +21640,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "porporina",
                   "lemma": "porporino",
                   "pos": "adjective",
-                  "meaning": "feminine singular of porporino"
+                  "meaning": "purple"
                 }
               ]
             },
@@ -21683,7 +21683,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "innamora",
                   "lemma": "innamorare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "fall in love"
                 }
               ]
             }
@@ -21733,7 +21733,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "il",
@@ -21776,7 +21776,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "che",
@@ -21906,7 +21906,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "rosi",
                   "lemma": "rodere",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of rodere"
+                  "meaning": "roses"
                 },
                 {
                   "word": "Rosina",
@@ -22006,7 +22006,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fortunata",
                   "lemma": "fortunato",
                   "pos": "adjective",
-                  "meaning": "feminine singular of fortunato"
+                  "meaning": "lucky"
                 }
               ]
             },
@@ -22043,7 +22043,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "immaginata",
                   "lemma": "immaginato",
                   "pos": "verb",
-                  "meaning": "feminine singular of immaginato"
+                  "meaning": "imagined"
                 }
               ]
             },
@@ -22062,7 +22062,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sapevo",
                   "lemma": "sapere",
                   "pos": "verb",
-                  "meaning": "first-person singular imperfect indicative of sapere"
+                  "meaning": "I knew"
                 },
                 {
                   "word": "pria",
@@ -22150,7 +22150,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "Rosina",
@@ -22175,7 +22175,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "die",
                   "lemma": "die",
                   "pos": "noun",
-                  "meaning": "alternative form of dì (“day”)"
+                  "meaning": "day"
                 },
                 {
                   "word": "volpe",
@@ -22187,7 +22187,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sopraffina",
                   "lemma": "sopraffino",
                   "pos": "adjective",
-                  "meaning": "feminine singular of sopraffino"
+                  "meaning": "superfine"
                 }
               ]
             },
@@ -22415,7 +22415,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "parlarmi",
                   "lemma": "parlarmi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive parlare with mi"
+                  "meaning": "talk to me"
                 },
                 {
                   "word": "Bravo",
@@ -22526,7 +22526,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "tarda",
                   "lemma": "tardo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of tardo"
+                  "meaning": "late"
                 },
                 {
                   "word": "ma",
@@ -22569,7 +22569,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "attende",
                   "lemma": "attende",
                   "pos": "verb",
-                  "meaning": "attende"
+                  "meaning": "waits"
                 },
                 {
                   "word": "qualche",
@@ -22594,7 +22594,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "poverin",
                   "lemma": "poverina",
                   "pos": "noun",
-                  "meaning": "plural of poverina"
+                  "meaning": "poor thing"
                 },
                 {
                   "word": "del",
@@ -22637,7 +22637,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "righe",
                   "lemma": "righe",
                   "pos": "verb",
-                  "meaning": "righe"
+                  "meaning": "lines"
                 },
                 {
                   "word": "di",
@@ -22668,7 +22668,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "mandate",
                   "lemma": "mandare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "send"
                 },
                 {
                   "word": "e",
@@ -22786,7 +22786,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "saprei",
                   "lemma": "saprei",
                   "pos": "verb",
-                  "meaning": "saprei"
+                  "meaning": "I would know"
                 }
               ]
             }
@@ -22817,7 +22817,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "righe",
                   "lemma": "righe",
                   "pos": "verb",
-                  "meaning": "righe"
+                  "meaning": "lines"
                 }
               ]
             }
@@ -22842,7 +22842,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "vergogno",
                   "lemma": "vergognare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of vergognare"
+                  "meaning": "shame"
                 }
               ]
             }
@@ -23014,7 +23014,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "scritto",
                   "lemma": "scrivere",
                   "pos": "verb",
-                  "meaning": "past participle of scrivere"
+                  "meaning": "written"
                 },
                 {
                   "word": "Ve",
@@ -23082,7 +23082,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "che",
@@ -23162,7 +23162,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "eterni",
                   "lemma": "eterno",
                   "pos": "adjective",
-                  "meaning": "masculine plural of eterno"
+                  "meaning": "eternal"
                 },
                 {
                   "word": "Dei",
@@ -23286,13 +23286,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Fortunati",
                   "lemma": "fortunato",
                   "pos": "adjective",
-                  "meaning": "masculine plural of fortunato"
+                  "meaning": "Lucky"
                 },
                 {
                   "word": "affetti",
                   "lemma": "affetto",
                   "pos": "adjective",
-                  "meaning": "masculine plural of affetto"
+                  "meaning": "affections"
                 },
                 {
                   "word": "miei",
@@ -23317,7 +23317,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "comincio",
                   "lemma": "cominciare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of cominciare"
+                  "meaning": "I'll begin"
                 },
                 {
                   "word": "a",
@@ -23329,7 +23329,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "respirar",
                   "lemma": "respirar",
                   "pos": "verb",
-                  "meaning": "apocopic form of respirare"
+                  "meaning": "breathe"
                 }
               ]
             },
@@ -23342,7 +23342,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "tu",
@@ -23486,7 +23486,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "giovinotto",
                   "lemma": "giovinotto",
                   "pos": "noun",
-                  "meaning": "alternative form of giovanotto: a young man"
+                  "meaning": "young man"
                 }
               ]
             }
@@ -23507,7 +23507,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Insomma",
                   "lemma": "insomma",
                   "pos": "adverb",
-                  "meaning": "in short, in sum, in a word, in conclusion / then, well, after all"
+                  "meaning": "in short, in sum, in a word, in conclusion"
                 },
                 {
                   "word": "colle",
@@ -23667,7 +23667,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "parlò",
                   "lemma": "parlare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of parlare"
+                  "meaning": "spoke"
                 }
               ]
             }
@@ -23692,7 +23692,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "parlò",
                   "lemma": "parlare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of parlare"
+                  "meaning": "spoke"
                 }
               ]
             }
@@ -23723,7 +23723,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "diceva",
                   "lemma": "diceva",
                   "pos": "verb",
-                  "meaning": "diceva"
+                  "meaning": "he said"
                 }
               ]
             }
@@ -23754,7 +23754,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "parlò",
                   "lemma": "parlare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of parlare"
+                  "meaning": "spoke"
                 },
                 {
                   "word": "di",
@@ -23772,7 +23772,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "bagatelle",
                   "lemma": "bagatella",
                   "pos": "noun",
-                  "meaning": "plural of bagatella"
+                  "meaning": "trifles"
                 }
               ]
             },
@@ -23791,7 +23791,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "figurin",
                   "lemma": "figurina",
                   "pos": "noun",
-                  "meaning": "plural of figurina"
+                  "meaning": "figurine"
                 },
                 {
                   "word": "di",
@@ -23803,7 +23803,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Francia",
                   "lemma": "francia",
                   "pos": "verb",
-                  "meaning": "francia"
+                  "meaning": "France"
                 }
               ]
             },
@@ -23941,7 +23941,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sporco",
                   "lemma": "sporco",
                   "pos": "adjective",
-                  "meaning": "dirty, filthy, unclean, soiled / dirty, foul, shady, coarse, obscene"
+                  "meaning": "dirty, filthy, unclean, soiled"
                 },
                 {
                   "word": "d",
@@ -23972,7 +23972,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Sporco",
                   "lemma": "sporco",
                   "pos": "adjective",
-                  "meaning": "dirty, filthy, unclean, soiled / dirty, foul, shady, coarse, obscene"
+                  "meaning": "dirty, filthy, unclean, soiled"
                 },
                 {
                   "word": "oh",
@@ -24015,13 +24015,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "avea",
                   "lemma": "avea",
                   "pos": "verb",
-                  "meaning": "alternative form of aveva"
+                  "meaning": "had"
                 },
                 {
                   "word": "scottato",
                   "lemma": "scottare",
                   "pos": "verb",
-                  "meaning": "past participle of scottare"
+                  "meaning": "scalded"
                 }
               ]
             },
@@ -24076,7 +24076,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "medicato",
                   "lemma": "medicare",
                   "pos": "verb",
-                  "meaning": "past participle of medicare"
+                  "meaning": "medicated"
                 }
               ]
             }
@@ -24122,7 +24122,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fogli",
                   "lemma": "foglio",
                   "pos": "noun",
-                  "meaning": "plural of foglio"
+                  "meaning": "sheets"
                 }
               ]
             },
@@ -24184,7 +24184,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fogli",
                   "lemma": "foglio",
                   "pos": "noun",
-                  "meaning": "plural of foglio"
+                  "meaning": "sheets"
                 },
                 {
                   "word": "è",
@@ -24196,7 +24196,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "vero",
                   "lemma": "vero",
                   "pos": "verb",
-                  "meaning": "vero"
+                  "meaning": "true"
                 }
               ]
             },
@@ -24233,7 +24233,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "servita",
                   "lemma": "servito",
                   "pos": "verb",
-                  "meaning": "feminine singular of servito"
+                  "meaning": "served"
                 }
               ]
             },
@@ -24252,7 +24252,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "mandar",
                   "lemma": "mandar",
                   "pos": "verb",
-                  "meaning": "apocopic form of mandare"
+                  "meaning": "send"
                 },
                 {
                   "word": "dei",
@@ -24264,7 +24264,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "confetti",
                   "lemma": "confetto",
                   "pos": "noun",
-                  "meaning": "plural of confetto"
+                  "meaning": "confetti"
                 },
                 {
                   "word": "a",
@@ -24295,7 +24295,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Bravissima",
                   "lemma": "bravissimo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of bravissimo"
+                  "meaning": "Very good"
                 },
                 {
                   "word": "E",
@@ -24338,7 +24338,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "temperata",
                   "lemma": "temperato",
                   "pos": "verb",
-                  "meaning": "feminine singular of temperato"
+                  "meaning": "temperate"
                 }
               ]
             }
@@ -24359,7 +24359,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Maledetto",
                   "lemma": "maledetto",
                   "pos": "verb",
-                  "meaning": "maledetto"
+                  "meaning": "Cursed"
                 }
               ]
             },
@@ -24509,7 +24509,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "fraschetta",
@@ -24572,7 +24572,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Credete",
                   "lemma": "credere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Believe"
                 }
               ]
             }
@@ -24647,7 +24647,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "tacete",
                   "lemma": "tacere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "keep quiet"
                 }
               ]
             }
@@ -24716,13 +24716,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "scuse",
                   "lemma": "scusa",
                   "pos": "noun",
-                  "meaning": "plural of scusa"
+                  "meaning": "apologies"
                 },
                 {
                   "word": "signorina",
                   "lemma": "signorina",
                   "pos": "verb",
-                  "meaning": "signorina"
+                  "meaning": "Miss"
                 }
               ]
             },
@@ -24753,7 +24753,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "carina",
                   "lemma": "carino",
                   "pos": "adjective",
-                  "meaning": "feminine singular of carino"
+                  "meaning": "cute"
                 }
               ]
             },
@@ -24790,7 +24790,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "imposturar",
                   "lemma": "imposturar",
                   "pos": "noun",
-                  "meaning": "imposturar"
+                  "meaning": "imposture"
                 }
               ]
             },
@@ -24809,7 +24809,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "confetti",
                   "lemma": "confetto",
                   "pos": "noun",
-                  "meaning": "plural of confetto"
+                  "meaning": "confetti"
                 },
                 {
                   "word": "alla",
@@ -24871,7 +24871,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "scottaste",
                   "lemma": "scottare",
                   "pos": "verb",
-                  "meaning": "second-person plural past historic / second-person plural imperfect subjunctive"
+                  "meaning": "you burned"
                 },
                 {
                   "word": "eh",
@@ -24939,7 +24939,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "potermi",
                   "lemma": "potermi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive potere with mi"
+                  "meaning": "be able to"
                 },
                 {
                   "word": "corbellar",
@@ -25007,13 +25007,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "cotesto",
                   "lemma": "cotesto",
                   "pos": "particle",
-                  "meaning": "Old Italian form of codesto"
+                  "meaning": "this"
                 },
                 {
                   "word": "imbroglio",
                   "lemma": "imbroglio",
                   "pos": "noun",
-                  "meaning": "tangle, entanglement, muddle, scrape / cheat, swindle, trick, diddle, fraud"
+                  "meaning": "tangle, entanglement, muddle, scrape"
                 }
               ]
             },
@@ -25032,7 +25032,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "inutili",
                   "lemma": "inutile",
                   "pos": "adjective",
-                  "meaning": "plural of inutile"
+                  "meaning": "useless"
                 },
                 {
                   "word": "le",
@@ -25044,7 +25044,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "smorfie",
                   "lemma": "smorfia",
                   "pos": "noun",
-                  "meaning": "plural of smorfia"
+                  "meaning": "grimaces"
                 }
               ]
             },
@@ -25088,7 +25088,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "toccate",
                   "lemma": "toccare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "touch"
                 }
               ]
             },
@@ -25125,7 +25125,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sperate",
                   "lemma": "sperare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "you hope"
                 }
               ]
             },
@@ -25181,13 +25181,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "carina",
                   "lemma": "carino",
                   "pos": "adjective",
-                  "meaning": "feminine singular of carino"
+                  "meaning": "cute"
                 },
                 {
                   "word": "confessate",
                   "lemma": "confessare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "confess"
                 }
               ]
             },
@@ -25206,7 +25206,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "disposto",
                   "lemma": "disporre",
                   "pos": "verb",
-                  "meaning": "past participle of disporre"
+                  "meaning": "willing"
                 },
                 {
                   "word": "a",
@@ -25249,7 +25249,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "ostinate",
                   "lemma": "ostinato",
                   "pos": "adjective",
-                  "meaning": "feminine plural of ostinato"
+                  "meaning": "stubborn"
                 }
               ]
             },
@@ -25317,7 +25317,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Signorina",
                   "lemma": "signorina",
                   "pos": "verb",
-                  "meaning": "signorina"
+                  "meaning": "Miss"
                 },
                 {
                   "word": "un",
@@ -25397,7 +25397,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "servitori",
                   "lemma": "servitore",
                   "pos": "noun",
-                  "meaning": "plural of servitore"
+                  "meaning": "servants"
                 }
               ]
             },
@@ -25447,7 +25447,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "non",
@@ -25459,7 +25459,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "servono",
                   "lemma": "servire",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of servire"
+                  "meaning": "they are needed"
                 },
                 {
                   "word": "le",
@@ -25471,7 +25471,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "smorfie",
                   "lemma": "smorfia",
                   "pos": "noun",
-                  "meaning": "plural of smorfia"
+                  "meaning": "grimaces"
                 }
               ]
             },
@@ -25508,7 +25508,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "morta",
                   "lemma": "morire",
                   "pos": "adjective",
-                  "meaning": "dead (feminine)"
+                  "meaning": "dead"
                 }
               ]
             },
@@ -25521,7 +25521,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Cospetton",
                   "lemma": "Cospetton",
                   "pos": "noun",
-                  "meaning": "Cospetton"
+                  "meaning": "Copetton"
                 },
                 {
                   "word": "per",
@@ -25601,7 +25601,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "innocentina",
                   "lemma": "innocentina",
                   "pos": "noun",
-                  "meaning": "innocentina"
+                  "meaning": "innocent girl"
                 }
               ]
             },
@@ -25614,13 +25614,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sconsolata",
                   "lemma": "sconsolato",
                   "pos": "adjective",
-                  "meaning": "feminine singular of sconsolato"
+                  "meaning": "disconsolate"
                 },
                 {
                   "word": "disperata",
                   "lemma": "disperato",
                   "pos": "adjective",
-                  "meaning": "feminine singular of disperato"
+                  "meaning": "desperate"
                 }
               ]
             },
@@ -25651,7 +25651,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "serrata",
                   "lemma": "serrare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "tight"
                 }
               ]
             },
@@ -25761,7 +25761,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "parve",
                   "lemma": "parve",
                   "pos": "verb",
-                  "meaning": "parve"
+                  "meaning": "it seemed"
                 },
                 {
                   "word": "di",
@@ -25883,7 +25883,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "ragazze",
                   "lemma": "ragazze",
                   "pos": "verb",
-                  "meaning": "ragazze"
+                  "meaning": "girls"
                 }
               ]
             },
@@ -25908,7 +25908,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "voglion",
                   "lemma": "voglion",
                   "pos": "verb",
-                  "meaning": "apocopic form of vogliono"
+                  "meaning": "they want"
                 },
                 {
                   "word": "capir",
@@ -25927,7 +25927,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Battono",
                   "lemma": "battere",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of battere"
+                  "meaning": "They beat"
                 }
               ]
             }
@@ -25948,7 +25948,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Aprite",
                   "lemma": "aprire",
                   "pos": "verb",
-                  "meaning": "open! (plural)"
+                  "meaning": "Open"
                 }
               ]
             }
@@ -26082,7 +26082,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "buona",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (feminine)"
+                  "meaning": "good"
                 },
                 {
                   "word": "gente",
@@ -26119,7 +26119,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "niun",
                   "lemma": "niun",
                   "pos": "noun",
-                  "meaning": "niun"
+                  "meaning": "none"
                 },
                 {
                   "word": "mi",
@@ -26250,7 +26250,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "maledetti",
                   "lemma": "maledetto",
                   "pos": "verb",
-                  "meaning": "masculine plural of maledetto"
+                  "meaning": "cursed"
                 }
               ]
             }
@@ -26308,7 +26308,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "si",
@@ -26332,7 +26332,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "obbligato",
                   "lemma": "obbligato",
                   "pos": "adjective",
-                  "meaning": "obliged, compelled, constrained, forced, bound / obligatory, unavoidable, forced"
+                  "meaning": "obliged, compelled, constrained, forced, bound"
                 }
               ]
             }
@@ -26514,7 +26514,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "ah",
@@ -26615,7 +26615,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "bravissimo",
@@ -26677,7 +26677,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "poca",
                   "lemma": "poco",
                   "pos": "particle",
-                  "meaning": "feminine singular of poco"
+                  "meaning": "little"
                 },
                 {
                   "word": "differenza",
@@ -26733,13 +26733,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "How much"
                 },
                 {
                   "word": "tarda",
                   "lemma": "tardo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of tardo"
+                  "meaning": "late"
                 },
                 {
                   "word": "dove",
@@ -26784,7 +26784,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "perdo",
                   "lemma": "perdere",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of perdere"
+                  "meaning": "I lose"
                 },
                 {
                   "word": "la",
@@ -26920,7 +26920,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "benissimo",
@@ -27096,7 +27096,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "osservate",
                   "lemma": "osservare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "observe"
                 },
                 {
                   "word": "eccolo",
@@ -27171,7 +27171,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "crepo",
                   "lemma": "crepare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of crepare"
+                  "meaning": "I die"
                 },
                 {
                   "word": "in",
@@ -27183,7 +27183,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "vertià",
                   "lemma": "vertià",
                   "pos": "noun",
-                  "meaning": "vertià"
+                  "meaning": "truth"
                 }
               ]
             },
@@ -27196,7 +27196,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "ch",
@@ -27284,13 +27284,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "venisse",
                   "lemma": "venire",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect subjunctive of venire"
+                  "meaning": "come"
                 },
                 {
                   "word": "il",
@@ -27333,7 +27333,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "felicità",
                   "lemma": "felicità",
                   "pos": "noun",
-                  "meaning": "felicità"
+                  "meaning": "happiness"
                 }
               ]
             },
@@ -27383,7 +27383,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "pien",
                   "lemma": "pien",
                   "pos": "adjective",
-                  "meaning": "apocopic form of pieno"
+                  "meaning": "full"
                 },
                 {
                   "word": "d",
@@ -27407,7 +27407,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "attende",
                   "lemma": "attende",
                   "pos": "verb",
-                  "meaning": "attende"
+                  "meaning": "waits"
                 },
                 {
                   "word": "qua",
@@ -27492,7 +27492,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "faranno",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "third-person plural future of fare"
+                  "meaning": "they will"
                 },
                 {
                   "word": "qua",
@@ -27594,7 +27594,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "avvicina",
                   "lemma": "avvicina",
                   "pos": "verb",
-                  "meaning": "avvicina"
+                  "meaning": "come closer"
                 }
               ]
             }
@@ -27673,13 +27673,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "giudizio",
                   "lemma": "giudizio",
                   "pos": "noun",
-                  "meaning": "judgment, wisdom, sense / trial, proceedings, judgment, verdict"
+                  "meaning": "judgment, wisdom, sense"
                 },
                 {
                   "word": "per",
@@ -27712,7 +27712,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Signorina",
                   "lemma": "signorina",
                   "pos": "verb",
-                  "meaning": "signorina"
+                  "meaning": "Miss"
                 },
                 {
                   "word": "che",
@@ -27792,7 +27792,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "gridate",
                   "lemma": "gridare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "shout"
                 }
               ]
             }
@@ -27958,7 +27958,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 }
               ]
             }
@@ -28351,7 +28351,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "mostrerò",
                   "lemma": "mostrare",
                   "pos": "verb",
-                  "meaning": "first-person singular future of mostrare"
+                  "meaning": "I will show"
                 }
               ]
             }
@@ -28372,7 +28372,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "se",
@@ -28390,7 +28390,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "restar",
                   "lemma": "restar",
                   "pos": "noun",
-                  "meaning": "restar"
+                  "meaning": "stay"
                 },
                 {
                   "word": "non",
@@ -28511,7 +28511,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "smanie",
                   "lemma": "smania",
                   "pos": "noun",
-                  "meaning": "plural of smania"
+                  "meaning": "cravings"
                 },
                 {
                   "word": "io",
@@ -28529,7 +28529,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "addosso",
                   "lemma": "addosso",
                   "pos": "verb",
-                  "meaning": "addosso"
+                  "meaning": "on"
                 }
               ]
             },
@@ -28542,7 +28542,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "più",
@@ -28554,7 +28554,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "reggere",
                   "lemma": "reggere",
                   "pos": "verb",
-                  "meaning": "to bear, to hold up, to support, to carry, to hold / to stand"
+                  "meaning": "to bear, to hold up, to support, to carry, to hold"
                 },
                 {
                   "word": "non",
@@ -28587,7 +28587,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "trovano",
@@ -28648,7 +28648,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "troverò",
                   "lemma": "trovare",
                   "pos": "verb",
-                  "meaning": "first-person singular future of trovare"
+                  "meaning": "I will find"
                 }
               ]
             },
@@ -28736,7 +28736,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Esentiamo",
                   "lemma": "esentare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "We exempt"
                 }
               ]
             }
@@ -28818,7 +28818,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "seccar",
                   "lemma": "seccar",
                   "pos": "noun",
-                  "meaning": "seccar"
+                  "meaning": "dry"
                 }
               ]
             }
@@ -28941,7 +28941,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fissato",
                   "lemma": "fissare",
                   "pos": "verb",
-                  "meaning": "past participle of fissare"
+                  "meaning": "fixed"
                 }
               ]
             },
@@ -29009,7 +29009,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "restar",
                   "lemma": "restar",
                   "pos": "noun",
-                  "meaning": "restar"
+                  "meaning": "stay"
                 }
               ]
             }
@@ -29028,7 +29028,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Restar",
                   "lemma": "restar",
                   "pos": "noun",
-                  "meaning": "restar"
+                  "meaning": "Stay"
                 },
                 {
                   "word": "sicuro",
@@ -29254,7 +29254,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "Beautiful"
                 },
                 {
                   "word": "cosa",
@@ -29328,7 +29328,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Osservate",
                   "lemma": "osservare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Observe"
                 },
                 {
                   "word": "questo",
@@ -29371,7 +29371,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "inimico",
                   "lemma": "inimicare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of inimicare"
+                  "meaning": "enemy"
                 },
                 {
                   "word": "voi",
@@ -29540,7 +29540,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "cos'è",
                   "lemma": "cos'è",
                   "pos": "noun",
-                  "meaning": "cos'è"
+                  "meaning": "what is it"
                 },
                 {
                   "word": "ah",
@@ -29859,7 +29859,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "chiedete",
                   "lemma": "chiedere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "you ask"
                 }
               ]
             },
@@ -29896,7 +29896,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "cascato",
                   "lemma": "cascare",
                   "pos": "verb",
-                  "meaning": "past participle of cascare"
+                  "meaning": "fell"
                 }
               ]
             },
@@ -29954,7 +29954,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "fraschetta",
@@ -29985,7 +29985,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "che",
@@ -30071,7 +30071,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "son",
@@ -30083,7 +30083,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "proprio",
                   "lemma": "proprio",
                   "pos": "verb",
-                  "meaning": "proprio"
+                  "meaning": "own"
                 },
                 {
                   "word": "un",
@@ -30108,7 +30108,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "che",
@@ -30213,7 +30213,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "entrato",
                   "lemma": "entrare",
                   "pos": "verb",
-                  "meaning": "past participle of entrare"
+                  "meaning": "entered"
                 },
                 {
                   "word": "è",
@@ -30320,7 +30320,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "imbroglio",
                   "lemma": "imbroglio",
                   "pos": "noun",
-                  "meaning": "tangle, entanglement, muddle, scrape / cheat, swindle, trick, diddle, fraud"
+                  "meaning": "tangle, entanglement, muddle, scrape"
                 },
                 {
                   "word": "qui",
@@ -30383,7 +30383,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "istoria",
                   "lemma": "istoria",
                   "pos": "noun",
-                  "meaning": "Old Italian form of storia"
+                  "meaning": "history"
                 }
               ]
             },
@@ -30402,7 +30402,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "oppressa",
                   "lemma": "oppresso",
                   "pos": "verb",
-                  "meaning": "feminine singular of oppresso"
+                  "meaning": "oppressed"
                 },
                 {
                   "word": "e",
@@ -30414,7 +30414,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "maltrattata",
                   "lemma": "maltrattato",
                   "pos": "verb",
-                  "meaning": "feminine singular of maltrattato"
+                  "meaning": "mistreated"
                 }
               ]
             },
@@ -30445,7 +30445,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "disperata",
                   "lemma": "disperato",
                   "pos": "adjective",
-                  "meaning": "feminine singular of disperato"
+                  "meaning": "desperate"
                 }
               ]
             },
@@ -30482,7 +30482,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sopportar",
                   "lemma": "sopportare",
                   "pos": "verb",
-                  "meaning": "to bear, sustain, carry, take, withstand / to suffer, undergo, bear, endure, put up with, tolerate, stand"
+                  "meaning": "to bear, sustain, carry, take, withstand"
                 }
               ]
             }
@@ -30503,7 +30503,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Rosina",
@@ -30591,13 +30591,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "fermate",
                   "lemma": "fermata",
                   "pos": "noun",
-                  "meaning": "plural of fermata"
+                  "meaning": "stops"
                 },
                 {
                   "word": "niente",
@@ -30630,7 +30630,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "canaglia",
@@ -30669,7 +30669,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fermatevi",
                   "lemma": "fermarsi",
                   "pos": "verb",
-                  "meaning": "second-person plural imperative of fermarsi"
+                  "meaning": "stop"
                 },
                 {
                   "word": "signore",
@@ -30712,7 +30712,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "subissar",
                   "lemma": "subissare",
                   "pos": "verb",
-                  "meaning": "to sink, to destroy, to ruin / to sink, to fall, to be ruined"
+                  "meaning": "to sink, to destroy, to ruin"
                 }
               ]
             }
@@ -30745,7 +30745,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "soccorrete",
                   "lemma": "soccorrere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "help"
                 },
                 {
                   "word": "lo",
@@ -30770,7 +30770,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Lasciatemi",
                   "lemma": "lasciatemi",
                   "pos": "verb",
-                  "meaning": "compound of lasciate, the second-person plural imperative form of lasciare, with mi"
+                  "meaning": "Leave me"
                 }
               ]
             }
@@ -30868,7 +30868,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "accadde",
                   "lemma": "accadere",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of accadere"
+                  "meaning": "it happened"
                 }
               ]
             },
@@ -30881,7 +30881,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "signori",
                   "lemma": "signori",
                   "pos": "verb",
-                  "meaning": "signori"
+                  "meaning": "gentlemen"
                 },
                 {
                   "word": "miei",
@@ -30931,7 +30931,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Eterni",
                   "lemma": "eterno",
                   "pos": "adjective",
-                  "meaning": "masculine plural of eterno"
+                  "meaning": "Eternals"
                 },
                 {
                   "word": "Dei",
@@ -31050,7 +31050,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "giudizio",
                   "lemma": "giudizio",
                   "pos": "noun",
-                  "meaning": "judgment, wisdom, sense / trial, proceedings, judgment, verdict"
+                  "meaning": "judgment, wisdom, sense"
                 }
               ]
             },
@@ -31166,7 +31166,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "disgraziato",
@@ -31193,13 +31193,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "maledetto",
                   "lemma": "maledetto",
                   "pos": "verb",
-                  "meaning": "maledetto"
+                  "meaning": "damn"
                 }
               ]
             }
@@ -31339,7 +31339,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "insegnerà",
                   "lemma": "insegnare",
                   "pos": "verb",
-                  "meaning": "third-person singular future of insegnare"
+                  "meaning": "will teach"
                 }
               ]
             },
@@ -31358,7 +31358,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "giudizio",
                   "lemma": "giudizio",
                   "pos": "noun",
-                  "meaning": "judgment, wisdom, sense / trial, proceedings, judgment, verdict"
+                  "meaning": "judgment, wisdom, sense"
                 }
               ]
             },
@@ -31612,7 +31612,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "ucciderlo",
                   "lemma": "ucciderlo",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive uccidere with lo"
+                  "meaning": "kill him"
                 }
               ]
             },
@@ -31662,7 +31662,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Zitti",
                   "lemma": "zitto",
                   "pos": "interjection",
-                  "meaning": "quiet! (plural)"
+                  "meaning": "Shut up"
                 },
                 {
                   "word": "che",
@@ -31674,7 +31674,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "battono",
                   "lemma": "battere",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of battere"
+                  "meaning": "they beat"
                 }
               ]
             },
@@ -31764,7 +31764,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "aprite",
                   "lemma": "aprire",
                   "pos": "verb",
-                  "meaning": "open! (plural)"
+                  "meaning": "open"
                 },
                 {
                   "word": "qua",
@@ -31857,7 +31857,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fatta",
                   "lemma": "fatto",
                   "pos": "verb",
-                  "meaning": "feminine singular of fatto"
+                  "meaning": "done"
                 }
               ]
             }
@@ -31926,7 +31926,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "finirà",
                   "lemma": "finire",
                   "pos": "verb",
-                  "meaning": "third-person singular future of finire"
+                  "meaning": "it will end"
                 }
               ]
             }
@@ -31954,7 +31954,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Fermi",
                   "lemma": "fermo",
                   "pos": "adjective",
-                  "meaning": "masculine plural of fermo"
+                  "meaning": "Stop"
                 },
                 {
                   "word": "tutti",
@@ -31966,7 +31966,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Niun",
                   "lemma": "niun",
                   "pos": "noun",
-                  "meaning": "niun"
+                  "meaning": "No"
                 },
                 {
                   "word": "si",
@@ -31978,7 +31978,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "mova",
                   "lemma": "mova",
                   "pos": "noun",
-                  "meaning": "mova"
+                  "meaning": "move"
                 }
               ]
             },
@@ -31997,7 +31997,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "signori",
                   "lemma": "signori",
                   "pos": "verb",
-                  "meaning": "signori"
+                  "meaning": "gentlemen"
                 },
                 {
                   "word": "che",
@@ -32163,7 +32163,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "maltrattato",
                   "lemma": "maltrattare",
                   "pos": "verb",
-                  "meaning": "past participle of maltrattare"
+                  "meaning": "mistreated"
                 }
               ]
             }
@@ -32194,7 +32194,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "venni",
                   "lemma": "venni",
                   "pos": "verb",
-                  "meaning": "venni"
+                  "meaning": "I came"
                 },
                 {
                   "word": "mio",
@@ -32237,7 +32237,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "acquetare",
                   "lemma": "acquetare",
                   "pos": "verb",
-                  "meaning": "alternative form of acquietare"
+                  "meaning": "water down"
                 }
               ]
             },
@@ -32299,7 +32299,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "rumore",
                   "lemma": "rumore",
                   "pos": "verb",
-                  "meaning": "rumore"
+                  "meaning": "noise"
                 }
               ]
             },
@@ -32423,7 +32423,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Perdonate",
                   "lemma": "perdonare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Forgive me"
                 },
                 {
                   "word": "poverino",
@@ -32506,7 +32506,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Galantuom",
                   "lemma": "Galantuom",
                   "pos": "noun",
-                  "meaning": "Galantuom"
+                  "meaning": "Gentleman"
                 },
                 {
                   "word": "siete",
@@ -32612,7 +32612,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Fermi",
                   "lemma": "fermo",
                   "pos": "adjective",
-                  "meaning": "masculine plural of fermo"
+                  "meaning": "Stop"
                 },
                 {
                   "word": "olà",
@@ -32649,7 +32649,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "trattiene",
                   "lemma": "trattenere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of trattenere"
+                  "meaning": "holds back"
                 },
                 {
                   "word": "i",
@@ -32661,7 +32661,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "soldati",
                   "lemma": "soldare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "soldiers"
                 },
                 {
                   "word": "che",
@@ -32679,7 +32679,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "arrestano",
                   "lemma": "arrestare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of arrestare"
+                  "meaning": "they arrest"
                 },
                 {
                   "word": "Egli",
@@ -32703,7 +32703,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sè",
                   "lemma": "sè",
                   "pos": "noun",
-                  "meaning": "sè"
+                  "meaning": "himself"
                 },
                 {
                   "word": "l",
@@ -32775,7 +32775,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sorpreso",
                   "lemma": "sorprendere",
                   "pos": "verb",
-                  "meaning": "past participle of sorprendere"
+                  "meaning": "surprised"
                 },
                 {
                   "word": "vuoi",
@@ -32787,7 +32787,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fargli",
                   "lemma": "fargli",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive fare with gli"
+                  "meaning": "do it"
                 },
                 {
                   "word": "un",
@@ -32799,7 +32799,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "inchino",
                   "lemma": "inchino",
                   "pos": "verb",
-                  "meaning": "inchino"
+                  "meaning": "I bow"
                 },
                 {
                   "word": "e",
@@ -32829,7 +32829,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "trattiene",
                   "lemma": "trattenere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of trattenere"
+                  "meaning": "holds back"
                 }
               ]
             },
@@ -32872,7 +32872,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "soldati",
                   "lemma": "soldare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "soldiers"
                 },
                 {
                   "word": "che",
@@ -32890,7 +32890,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "ritirano",
                   "lemma": "ritirare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of ritirare"
+                  "meaning": "they withdraw"
                 },
                 {
                   "word": "indietro",
@@ -32908,7 +32908,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "anch'egli",
                   "lemma": "anch'egli",
                   "pos": "particle",
-                  "meaning": "contraction of anche + egli; he too"
+                  "meaning": "him too"
                 },
                 {
                   "word": "fa",
@@ -32994,7 +32994,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Freddo(a",
                   "lemma": "Freddo(a",
                   "pos": "noun",
-                  "meaning": "Freddo(a"
+                  "meaning": "Cold(a"
                 },
                 {
                   "word": "ed",
@@ -33075,7 +33075,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "respirar",
                   "lemma": "respirar",
                   "pos": "verb",
-                  "meaning": "apocopic form of respirare"
+                  "meaning": "breathe"
                 }
               ]
             }
@@ -33156,7 +33156,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "restagli",
                   "lemma": "restagli",
                   "pos": "verb",
-                  "meaning": "compound of resta, the second-person singular imperative form of restare, with gli"
+                  "meaning": "stay with him"
                 }
               ]
             },
@@ -33175,7 +33175,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "respirar",
                   "lemma": "respirar",
                   "pos": "verb",
-                  "meaning": "apocopic form of respirare"
+                  "meaning": "breathe"
                 }
               ]
             }
@@ -33221,7 +33221,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Sembra",
                   "lemma": "sembra",
                   "pos": "verb",
-                  "meaning": "sembra"
+                  "meaning": "It seems"
                 },
                 {
                   "word": "una",
@@ -33246,7 +33246,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "ah",
@@ -33289,7 +33289,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "crepar",
                   "lemma": "crepare",
                   "pos": "verb",
-                  "meaning": "to crack / to no longer be able to contain or tolerate; to burst [with di or da ‘from ’]"
+                  "meaning": "to crack"
                 }
               ]
             }
@@ -33509,7 +33509,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "gridar",
                   "lemma": "gridar",
                   "pos": "noun",
-                  "meaning": "gridar"
+                  "meaning": "shout"
                 }
               ]
             }
@@ -33559,7 +33559,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Zitti",
                   "lemma": "zitto",
                   "pos": "interjection",
-                  "meaning": "quiet! (plural)"
+                  "meaning": "Shut up"
                 },
                 {
                   "word": "voi",
@@ -33615,7 +33615,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Pensiam",
                   "lemma": "pensare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "I think"
                 },
                 {
                   "word": "noi",
@@ -33677,7 +33677,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "finisca",
                   "lemma": "finire",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "finish"
                 },
                 {
                   "word": "d",
@@ -33825,7 +33825,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "orrida",
                   "lemma": "orrido",
                   "pos": "adjective",
-                  "meaning": "feminine singular of orrido"
+                  "meaning": "horrid"
                 },
                 {
                   "word": "fucina",
@@ -33850,7 +33850,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "cresce",
                   "lemma": "crescere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of crescere"
+                  "meaning": "grows"
                 },
                 {
                   "word": "e",
@@ -33893,13 +33893,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "incudini",
                   "lemma": "incudine",
                   "pos": "noun",
-                  "meaning": "plural of incudine"
+                  "meaning": "anvils"
                 },
                 {
                   "word": "sonore",
                   "lemma": "sonoro",
                   "pos": "adjective",
-                  "meaning": "feminine plural of sonoro"
+                  "meaning": "sonorous"
                 }
               ]
             },
@@ -33924,7 +33924,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "strepitar",
                   "lemma": "strepitare",
                   "pos": "verb",
-                  "meaning": "to make a din; to screech, to roar, etc. / to shout, to scream"
+                  "meaning": "to make a din; to screech, to roar, etc."
                 }
               ]
             },
@@ -33937,7 +33937,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Alternando",
                   "lemma": "alternare",
                   "pos": "verb",
-                  "meaning": "gerund of alternare"
+                  "meaning": "Alternating"
                 },
                 {
                   "word": "questo",
@@ -34018,7 +34018,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "muri",
                   "lemma": "muro",
                   "pos": "noun",
-                  "meaning": "plural of muro"
+                  "meaning": "walls"
                 },
                 {
                   "word": "e",
@@ -34036,7 +34036,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "rimbombar",
                   "lemma": "rimbombar",
                   "pos": "verb",
-                  "meaning": "apocopic form of rimbombare"
+                  "meaning": "rumble"
                 }
               ]
             },
@@ -34092,7 +34092,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sbalordito",
                   "lemma": "sbalordire",
                   "pos": "verb",
-                  "meaning": "past participle of sbalordire"
+                  "meaning": "stunned"
                 }
               ]
             },
@@ -34111,7 +34111,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "ragiona",
                   "lemma": "ragionare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "reason"
                 },
                 {
                   "word": "si",
@@ -34142,7 +34142,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "riduce",
                   "lemma": "ridurre",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of ridurre"
+                  "meaning": "reduces"
                 },
                 {
                   "word": "ad",
@@ -34154,7 +34154,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "impazzar",
                   "lemma": "impazzare",
                   "pos": "verb",
-                  "meaning": "to be manifested in a tumultuous or rowdy way; to go wild; to revel / to curdle or split [auxiliary essere]"
+                  "meaning": "to be manifested in a tumultuous or rowdy way; to go wild; to revel"
                 }
               ]
             }

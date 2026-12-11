@@ -44,13 +44,13 @@ export const laBohemeAct3: Act = {
                   "word": "guardie",
                   "lemma": "guardie",
                   "pos": "verb",
-                  "meaning": "guardie"
+                  "meaning": "guards"
                 },
                 {
                   "word": "Aprite",
                   "lemma": "aprire",
                   "pos": "verb",
-                  "meaning": "open! (plural)"
+                  "meaning": "Open"
                 },
                 {
                   "word": "Ohè",
@@ -118,7 +118,7 @@ export const laBohemeAct3: Act = {
                   "word": "Fiocca",
                   "lemma": "fiocca",
                   "pos": "verb",
-                  "meaning": "fiocca"
+                  "meaning": "Flake"
                 },
                 {
                   "word": "la",
@@ -160,7 +160,7 @@ export const laBohemeAct3: Act = {
                   "word": "agghiaccia",
                   "lemma": "agghiaccia",
                   "pos": "verb",
-                  "meaning": "agghiaccia"
+                  "meaning": "it's chilling"
                 }
               ]
             }
@@ -347,7 +347,7 @@ export const laBohemeAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Se",
@@ -402,7 +402,7 @@ export const laBohemeAct3: Act = {
                   "word": "giovin",
                   "lemma": "giovin",
                   "pos": "noun",
-                  "meaning": "giovin"
+                  "meaning": "young"
                 },
                 {
                   "word": "bocca",
@@ -460,7 +460,7 @@ export const laBohemeAct3: Act = {
                   "word": "Eva",
                   "lemma": "eva",
                   "pos": "verb",
-                  "meaning": "eva"
+                  "meaning": "Eve"
                 },
                 {
                   "word": "e",
@@ -472,7 +472,7 @@ export const laBohemeAct3: Act = {
                   "word": "Noè",
                   "lemma": "noè",
                   "pos": "noun",
-                  "meaning": "noè"
+                  "meaning": "Noah"
                 }
               ]
             }
@@ -618,7 +618,7 @@ export const laBohemeAct3: Act = {
                   "word": "Burro",
                   "lemma": "burro",
                   "pos": "verb",
-                  "meaning": "burro"
+                  "meaning": "Butter"
                 },
                 {
                   "word": "e",
@@ -655,7 +655,7 @@ export const laBohemeAct3: Act = {
                   "word": "uova",
                   "lemma": "uova",
                   "pos": "verb",
-                  "meaning": "uova"
+                  "meaning": "eggs"
                 }
               ]
             },
@@ -717,7 +717,7 @@ export const laBohemeAct3: Act = {
                   "word": "Michele",
                   "lemma": "michele",
                   "pos": "verb",
-                  "meaning": "michele"
+                  "meaning": "Michael"
                 }
               ]
             },
@@ -736,7 +736,7 @@ export const laBohemeAct3: Act = {
                   "word": "troverem",
                   "lemma": "troverem",
                   "pos": "noun",
-                  "meaning": "troverem"
+                  "meaning": "we will find"
                 },
                 {
                   "word": "più",
@@ -767,7 +767,7 @@ export const laBohemeAct3: Act = {
                   "word": "mezzodì",
                   "lemma": "mezzodì",
                   "pos": "noun",
-                  "meaning": "mezzodì"
+                  "meaning": "noon"
                 }
               ]
             }
@@ -809,13 +809,13 @@ export const laBohemeAct3: Act = {
                   "word": "scusi",
                   "lemma": "scusi",
                   "pos": "verb",
-                  "meaning": "scusi"
+                  "meaning": "sorry"
                 },
                 {
                   "word": "qual'è",
                   "lemma": "qual'è",
                   "pos": "noun",
-                  "meaning": "qual'è"
+                  "meaning": "which one it is"
                 },
                 {
                   "word": "l",
@@ -852,13 +852,13 @@ export const laBohemeAct3: Act = {
                   "word": "pittor",
                   "lemma": "pittor",
                   "pos": "noun",
-                  "meaning": "pittor"
+                  "meaning": "painter"
                 },
                 {
                   "word": "lavora",
                   "lemma": "lavora",
                   "pos": "verb",
-                  "meaning": "lavora"
+                  "meaning": "work"
                 }
               ]
             }
@@ -919,7 +919,7 @@ export const laBohemeAct3: Act = {
                   "word": "buona",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (feminine)"
+                  "meaning": "good"
                 },
                 {
                   "word": "donna",
@@ -949,7 +949,7 @@ export const laBohemeAct3: Act = {
                   "word": "favore",
                   "lemma": "favore",
                   "pos": "verb",
-                  "meaning": "favore"
+                  "meaning": "please"
                 }
               ]
             },
@@ -968,7 +968,7 @@ export const laBohemeAct3: Act = {
                   "word": "cercarmi",
                   "lemma": "cercarmi",
                   "pos": "verb",
-                  "meaning": "cercarmi"
+                  "meaning": "look for me"
                 },
                 {
                   "word": "il",
@@ -980,7 +980,7 @@ export const laBohemeAct3: Act = {
                   "word": "pittore",
                   "lemma": "pittore",
                   "pos": "verb",
-                  "meaning": "pittore"
+                  "meaning": "painter"
                 }
               ]
             },
@@ -1011,7 +1011,7 @@ export const laBohemeAct3: Act = {
                   "word": "parlargli",
                   "lemma": "parlargli",
                   "pos": "verb",
-                  "meaning": "parlargli"
+                  "meaning": "talk to him"
                 },
                 {
                   "word": "Ho",
@@ -1042,7 +1042,7 @@ export const laBohemeAct3: Act = {
                   "word": "Ditegli",
                   "lemma": "ditegli",
                   "pos": "verb",
-                  "meaning": "ditegli"
+                  "meaning": "Tell him"
                 },
                 {
                   "word": "piano",
@@ -1126,7 +1126,7 @@ export const laBohemeAct3: Act = {
                   "word": "Vuoto",
                   "lemma": "vuoto",
                   "pos": "verb",
-                  "meaning": "vuoto"
+                  "meaning": "Empty"
                 }
               ]
             }
@@ -1201,7 +1201,7 @@ export const laBohemeAct3: Act = {
                   "word": "Speravo",
                   "lemma": "speravo",
                   "pos": "verb",
-                  "meaning": "speravo"
+                  "meaning": "I hoped"
                 },
                 {
                   "word": "di",
@@ -1213,7 +1213,7 @@ export const laBohemeAct3: Act = {
                   "word": "trovarti",
                   "lemma": "trovarti",
                   "pos": "verb",
-                  "meaning": "trovarti"
+                  "meaning": "find you"
                 },
                 {
                   "word": "qui",
@@ -1274,7 +1274,7 @@ export const laBohemeAct3: Act = {
                   "word": "mese",
                   "lemma": "mese",
                   "pos": "verb",
-                  "meaning": "mese"
+                  "meaning": "month"
                 }
               ]
             },
@@ -1311,7 +1311,7 @@ export const laBohemeAct3: Act = {
                   "word": "spese",
                   "lemma": "spese",
                   "pos": "verb",
-                  "meaning": "spese"
+                  "meaning": "expenses"
                 }
               ]
             },
@@ -1330,7 +1330,7 @@ export const laBohemeAct3: Act = {
                   "word": "insegna",
                   "lemma": "insegna",
                   "pos": "verb",
-                  "meaning": "insegna"
+                  "meaning": "teaches"
                 },
                 {
                   "word": "il",
@@ -1354,7 +1354,7 @@ export const laBohemeAct3: Act = {
                   "word": "passeggeri",
                   "lemma": "passeggeri",
                   "pos": "verb",
-                  "meaning": "passeggeri"
+                  "meaning": "passengers"
                 }
               ]
             },
@@ -1385,7 +1385,7 @@ export const laBohemeAct3: Act = {
                   "word": "guerrier",
                   "lemma": "guerrier",
                   "pos": "noun",
-                  "meaning": "guerrier"
+                  "meaning": "warrior"
                 }
               ]
             },
@@ -1404,7 +1404,7 @@ export const laBohemeAct3: Act = {
                   "word": "facciata",
                   "lemma": "facciare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "facade"
                 }
               ]
             },
@@ -1429,7 +1429,7 @@ export const laBohemeAct3: Act = {
                   "word": "Entrate",
                   "lemma": "entrare",
                   "pos": "verb",
-                  "meaning": "enter! (plural)"
+                  "meaning": "Come in"
                 }
               ]
             }
@@ -1599,13 +1599,13 @@ export const laBohemeAct3: Act = {
                   "word": "Cos'è",
                   "lemma": "cos'è",
                   "pos": "noun",
-                  "meaning": "cos'è"
+                  "meaning": "What is it"
                 },
                 {
                   "word": "avvenuto",
                   "lemma": "avvenuto",
                   "pos": "verb",
-                  "meaning": "avvenuto"
+                  "meaning": "happened"
                 }
               ]
             }
@@ -1753,7 +1753,7 @@ export const laBohemeAct3: Act = {
                   "word": "vezzo",
                   "lemma": "vezzo",
                   "pos": "verb",
-                  "meaning": "vezzo"
+                  "meaning": "quirk"
                 },
                 {
                   "word": "un",
@@ -1777,7 +1777,7 @@ export const laBohemeAct3: Act = {
                   "word": "mettono",
                   "lemma": "mettono",
                   "pos": "verb",
-                  "meaning": "mettono"
+                  "meaning": "they put"
                 },
                 {
                   "word": "in",
@@ -1808,7 +1808,7 @@ export const laBohemeAct3: Act = {
                   "word": "corrucci",
                   "lemma": "corrucci",
                   "pos": "verb",
-                  "meaning": "corrucci"
+                  "meaning": "frowns"
                 },
                 {
                   "word": "ed",
@@ -1851,7 +1851,7 @@ export const laBohemeAct3: Act = {
                   "word": "fingo",
                   "lemma": "fingo",
                   "pos": "verb",
-                  "meaning": "fingo"
+                  "meaning": "I pretend"
                 },
                 {
                   "word": "di",
@@ -1919,7 +1919,7 @@ export const laBohemeAct3: Act = {
                   "word": "spiarmi",
                   "lemma": "spiarmi",
                   "pos": "verb",
-                  "meaning": "spiarmi"
+                  "meaning": "spy on me"
                 },
                 {
                   "word": "i",
@@ -1962,7 +1962,7 @@ export const laBohemeAct3: Act = {
                   "word": "grida",
                   "lemma": "grida",
                   "pos": "verb",
-                  "meaning": "grida"
+                  "meaning": "he shouts"
                 },
                 {
                   "word": "ad",
@@ -1980,7 +1980,7 @@ export const laBohemeAct3: Act = {
                   "word": "istante",
                   "lemma": "istante",
                   "pos": "verb",
-                  "meaning": "istante"
+                  "meaning": "instant"
                 }
               ]
             },
@@ -2017,7 +2017,7 @@ export const laBohemeAct3: Act = {
                   "word": "prenditi",
                   "lemma": "prenditi",
                   "pos": "verb",
-                  "meaning": "prenditi"
+                  "meaning": "get yourself"
                 },
                 {
                   "word": "un",
@@ -2115,7 +2115,7 @@ export const laBohemeAct3: Act = {
                   "word": "rispondergli",
                   "lemma": "rispondergli",
                   "pos": "verb",
-                  "meaning": "rispondergli"
+                  "meaning": "answer him"
                 },
                 {
                   "word": "Marcello",
@@ -2194,7 +2194,7 @@ export const laBohemeAct3: Act = {
                   "word": "compagnia",
                   "lemma": "compagnia",
                   "pos": "verb",
-                  "meaning": "compagnia"
+                  "meaning": "company"
                 }
               ]
             },
@@ -2286,7 +2286,7 @@ export const laBohemeAct3: Act = {
                   "word": "amiamo",
                   "lemma": "amiamo",
                   "pos": "verb",
-                  "meaning": "amiamo"
+                  "meaning": "we love"
                 },
                 {
                   "word": "in",
@@ -2311,7 +2311,7 @@ export const laBohemeAct3: Act = {
                   "word": "Canti",
                   "lemma": "canti",
                   "pos": "verb",
-                  "meaning": "canti"
+                  "meaning": "You sing"
                 },
                 {
                   "word": "e",
@@ -2360,7 +2360,7 @@ export const laBohemeAct3: Act = {
                   "word": "invariabile",
                   "lemma": "invariabile",
                   "pos": "verb",
-                  "meaning": "invariabile"
+                  "meaning": "invariable"
                 },
                 {
                   "word": "amor",
@@ -2397,7 +2397,7 @@ export const laBohemeAct3: Act = {
                   "word": "Lasciarci",
                   "lemma": "lasciarci",
                   "pos": "verb",
-                  "meaning": "lasciarci"
+                  "meaning": "Leave us"
                 },
                 {
                   "word": "conviene",
@@ -2416,7 +2416,7 @@ export const laBohemeAct3: Act = {
                   "word": "Aiutateci",
                   "lemma": "aiutateci",
                   "pos": "verb",
-                  "meaning": "aiutateci"
+                  "meaning": "Help us"
                 },
                 {
                   "word": "voi",
@@ -2446,7 +2446,7 @@ export const laBohemeAct3: Act = {
                   "word": "provato",
                   "lemma": "provare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "tried"
                 }
               ]
             },
@@ -2477,7 +2477,7 @@ export const laBohemeAct3: Act = {
                   "word": "invano",
                   "lemma": "invano",
                   "pos": "verb",
-                  "meaning": "invano"
+                  "meaning": "in vain"
                 }
               ]
             },
@@ -2557,7 +2557,7 @@ export const laBohemeAct3: Act = {
                   "word": "sveglio",
                   "lemma": "sveglio",
                   "pos": "verb",
-                  "meaning": "sveglio"
+                  "meaning": "awake"
                 }
               ]
             }
@@ -2601,7 +2601,7 @@ export const laBohemeAct3: Act = {
                   "word": "piombato",
                   "lemma": "piombare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "plumbed"
                 },
                 {
                   "word": "qui",
@@ -2656,7 +2656,7 @@ export const laBohemeAct3: Act = {
                   "word": "assopì",
                   "lemma": "assopì",
                   "pos": "noun",
-                  "meaning": "assopì"
+                  "meaning": "dozed off"
                 }
               ]
             },
@@ -2694,7 +2694,7 @@ export const laBohemeAct3: Act = {
                   "word": "Guardate",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "look! (plural)"
+                  "meaning": "Look"
                 }
               ]
             },
@@ -2740,7 +2740,7 @@ export const laBohemeAct3: Act = {
                   "word": "ieri",
                   "lemma": "ieri",
                   "pos": "verb",
-                  "meaning": "ieri"
+                  "meaning": "yesterday"
                 },
                 {
                   "word": "ho",
@@ -2795,7 +2795,7 @@ export const laBohemeAct3: Act = {
                   "word": "stanotte",
                   "lemma": "stanotte",
                   "pos": "verb",
-                  "meaning": "stanotte"
+                  "meaning": "tonight"
                 }
               ]
             },
@@ -2808,7 +2808,7 @@ export const laBohemeAct3: Act = {
                   "word": "dicendomi",
                   "lemma": "dicendomi",
                   "pos": "verb",
-                  "meaning": "dicendomi"
+                  "meaning": "telling me"
                 },
                 {
                   "word": "È",
@@ -2851,7 +2851,7 @@ export const laBohemeAct3: Act = {
                   "word": "uscita",
                   "lemma": "uscita",
                   "pos": "verb",
-                  "meaning": "uscita"
+                  "meaning": "exit"
                 }
               ]
             },
@@ -2882,7 +2882,7 @@ export const laBohemeAct3: Act = {
                   "word": "venni",
                   "lemma": "venni",
                   "pos": "verb",
-                  "meaning": "venni"
+                  "meaning": "I came"
                 },
                 {
                   "word": "a",
@@ -2951,7 +2951,7 @@ export const laBohemeAct3: Act = {
                   "word": "alza",
                   "lemma": "alza",
                   "pos": "verb",
-                  "meaning": "alza"
+                  "meaning": "raise"
                 },
                 {
                   "word": "mi",
@@ -3039,7 +3039,7 @@ export const laBohemeAct3: Act = {
                   "word": "rincasate",
                   "lemma": "rincasare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "go home"
                 }
               ]
             },
@@ -3089,7 +3089,7 @@ export const laBohemeAct3: Act = {
                   "word": "scene",
                   "lemma": "scene",
                   "pos": "verb",
-                  "meaning": "scene"
+                  "meaning": "scenes"
                 },
                 {
                   "word": "qua",
@@ -3141,7 +3141,7 @@ export const laBohemeAct3: Act = {
                   "word": "niun",
                   "lemma": "niun",
                   "pos": "noun",
-                  "meaning": "niun"
+                  "meaning": "none"
                 },
                 {
                   "word": "ci",
@@ -3178,7 +3178,7 @@ export const laBohemeAct3: Act = {
                   "word": "separarmi",
                   "lemma": "separarmi",
                   "pos": "verb",
-                  "meaning": "separarmi"
+                  "meaning": "separate me"
                 },
                 {
                   "word": "da",
@@ -3217,7 +3217,7 @@ export const laBohemeAct3: Act = {
                   "word": "volubil",
                   "lemma": "volubil",
                   "pos": "noun",
-                  "meaning": "volubil"
+                  "meaning": "fickle"
                 },
                 {
                   "word": "così",
@@ -3266,7 +3266,7 @@ export const laBohemeAct3: Act = {
                   "word": "credetti",
                   "lemma": "credetti",
                   "pos": "verb",
-                  "meaning": "credetti"
+                  "meaning": "I believed"
                 },
                 {
                   "word": "morto",
@@ -3327,7 +3327,7 @@ export const laBohemeAct3: Act = {
                   "word": "azzurri",
                   "lemma": "azzurri",
                   "pos": "verb",
-                  "meaning": "azzurri"
+                  "meaning": "blue"
                 },
                 {
                   "word": "allo",
@@ -3364,7 +3364,7 @@ export const laBohemeAct3: Act = {
                   "word": "risorto",
                   "lemma": "risorto",
                   "pos": "verb",
-                  "meaning": "risorto"
+                  "meaning": "risen"
                 }
               ]
             },
@@ -3389,7 +3389,7 @@ export const laBohemeAct3: Act = {
                   "word": "tedio",
                   "lemma": "tedio",
                   "pos": "verb",
-                  "meaning": "tedio"
+                  "meaning": "tedium"
                 },
                 {
                   "word": "l",
@@ -3401,7 +3401,7 @@ export const laBohemeAct3: Act = {
                   "word": "assale",
                   "lemma": "assale",
                   "pos": "verb",
-                  "meaning": "assale"
+                  "meaning": "assails"
                 }
               ]
             }
@@ -3438,7 +3438,7 @@ export const laBohemeAct3: Act = {
                   "word": "rinnovare",
                   "lemma": "rinnovare",
                   "pos": "verb",
-                  "meaning": "rinnovare"
+                  "meaning": "renew"
                 },
                 {
                   "word": "il",
@@ -3450,7 +3450,7 @@ export const laBohemeAct3: Act = {
                   "word": "funerale",
                   "lemma": "funerale",
                   "pos": "verb",
-                  "meaning": "funerale"
+                  "meaning": "funeral"
                 }
               ]
             }
@@ -3496,13 +3496,13 @@ export const laBohemeAct3: Act = {
                   "word": "Cambia",
                   "lemma": "cambia",
                   "pos": "verb",
-                  "meaning": "cambia"
+                  "meaning": "Change"
                 },
                 {
                   "word": "metro",
                   "lemma": "metro",
                   "pos": "verb",
-                  "meaning": "metro"
+                  "meaning": "meter"
                 }
               ]
             },
@@ -3545,7 +3545,7 @@ export const laBohemeAct3: Act = {
                   "word": "tetro",
                   "lemma": "tetro",
                   "pos": "verb",
-                  "meaning": "tetro"
+                  "meaning": "gloomy"
                 }
               ]
             },
@@ -3570,7 +3570,7 @@ export const laBohemeAct3: Act = {
                   "word": "distilla",
                   "lemma": "distilla",
                   "pos": "verb",
-                  "meaning": "distilla"
+                  "meaning": "distill"
                 }
               ]
             },
@@ -3607,7 +3607,7 @@ export const laBohemeAct3: Act = {
                   "word": "sfavilla",
                   "lemma": "sfavilla",
                   "pos": "verb",
-                  "meaning": "sfavilla"
+                  "meaning": "sparkles"
                 }
               ]
             },
@@ -3638,7 +3638,7 @@ export const laBohemeAct3: Act = {
                   "word": "fiacco",
                   "lemma": "fiacco",
                   "pos": "verb",
-                  "meaning": "fiacco"
+                  "meaning": "weak"
                 },
                 {
                   "word": "e",
@@ -3650,7 +3650,7 @@ export const laBohemeAct3: Act = {
                   "word": "roco",
                   "lemma": "roco",
                   "pos": "verb",
-                  "meaning": "roco"
+                  "meaning": "hoarse"
                 }
               ]
             },
@@ -3719,19 +3719,19 @@ export const laBohemeAct3: Act = {
                   "word": "Collerico",
                   "lemma": "collerico",
                   "pos": "verb",
-                  "meaning": "collerico"
+                  "meaning": "Choleric"
                 },
                 {
                   "word": "lunatico",
                   "lemma": "lunatico",
                   "pos": "verb",
-                  "meaning": "lunatico"
+                  "meaning": "moody"
                 },
                 {
                   "word": "imbevuto",
                   "lemma": "imbevuto",
                   "pos": "verb",
-                  "meaning": "imbevuto"
+                  "meaning": "soaked"
                 }
               ]
             },
@@ -3750,19 +3750,19 @@ export const laBohemeAct3: Act = {
                   "word": "pregiudizi",
                   "lemma": "pregiudizi",
                   "pos": "verb",
-                  "meaning": "pregiudizi"
+                  "meaning": "prejudices"
                 },
                 {
                   "word": "noioso",
                   "lemma": "noioso",
                   "pos": "verb",
-                  "meaning": "noioso"
+                  "meaning": "boring"
                 },
                 {
                   "word": "cocciuto",
                   "lemma": "cocciuto",
                   "pos": "verb",
-                  "meaning": "cocciuto"
+                  "meaning": "stubborn"
                 }
               ]
             }
@@ -3818,7 +3818,7 @@ export const laBohemeAct3: Act = {
                   "word": "frascheggia",
                   "lemma": "frascheggia",
                   "pos": "verb",
-                  "meaning": "frascheggia"
+                  "meaning": "branches"
                 },
                 {
                   "word": "con",
@@ -3842,7 +3842,7 @@ export const laBohemeAct3: Act = {
                   "word": "moscardino",
                   "lemma": "moscardino",
                   "pos": "verb",
-                  "meaning": "moscardino"
+                  "meaning": "octopus"
                 }
               ]
             },
@@ -3904,7 +3904,7 @@ export const laBohemeAct3: Act = {
                   "word": "triglia",
                   "lemma": "triglia",
                   "pos": "verb",
-                  "meaning": "triglia"
+                  "meaning": "mullet"
                 }
               ]
             },
@@ -3923,7 +3923,7 @@ export const laBohemeAct3: Act = {
                   "word": "sgonnella",
                   "lemma": "sgonnella",
                   "pos": "verb",
-                  "meaning": "sgonnella"
+                  "meaning": "swollen"
                 },
                 {
                   "word": "e",
@@ -3935,7 +3935,7 @@ export const laBohemeAct3: Act = {
                   "word": "scopre",
                   "lemma": "scopre",
                   "pos": "verb",
-                  "meaning": "scopre"
+                  "meaning": "discovers"
                 },
                 {
                   "word": "la",
@@ -3947,7 +3947,7 @@ export const laBohemeAct3: Act = {
                   "word": "caviglia",
                   "lemma": "caviglia",
                   "pos": "verb",
-                  "meaning": "caviglia"
+                  "meaning": "ankle"
                 }
               ]
             },
@@ -3978,7 +3978,7 @@ export const laBohemeAct3: Act = {
                   "word": "promettente",
                   "lemma": "promettente",
                   "pos": "verb",
-                  "meaning": "promettente"
+                  "meaning": "promising"
                 },
                 {
                   "word": "e",
@@ -3990,7 +3990,7 @@ export const laBohemeAct3: Act = {
                   "word": "lusinghier",
                   "lemma": "lusinghier",
                   "pos": "noun",
-                  "meaning": "lusinghier"
+                  "meaning": "flattering"
                 }
               ]
             }
@@ -4042,13 +4042,13 @@ export const laBohemeAct3: Act = {
                   "word": "sembri",
                   "lemma": "sembri",
                   "pos": "verb",
-                  "meaning": "sembri"
+                  "meaning": "you seem"
                 },
                 {
                   "word": "sincer",
                   "lemma": "sincer",
                   "pos": "noun",
-                  "meaning": "sincer"
+                  "meaning": "sincerely"
                 }
               ]
             }
@@ -4112,7 +4112,7 @@ export const laBohemeAct3: Act = {
                   "word": "nascondo",
                   "lemma": "nascondo",
                   "pos": "verb",
-                  "meaning": "nascondo"
+                  "meaning": "I hide"
                 }
               ]
             },
@@ -4143,7 +4143,7 @@ export const laBohemeAct3: Act = {
                   "word": "tortura",
                   "lemma": "tortura",
                   "pos": "verb",
-                  "meaning": "tortura"
+                  "meaning": "torture"
                 }
               ]
             },
@@ -4168,7 +4168,7 @@ export const laBohemeAct3: Act = {
                   "word": "sovra",
                   "lemma": "sovra",
                   "pos": "verb",
-                  "meaning": "sovra"
+                  "meaning": "above"
                 },
                 {
                   "word": "ogni",
@@ -4284,7 +4284,7 @@ export const laBohemeAct3: Act = {
                   "word": "malata",
                   "lemma": "malato",
                   "pos": "adjective",
-                  "meaning": "sick / ill (feminine)"
+                  "meaning": "sick"
                 }
               ]
             },
@@ -4334,13 +4334,13 @@ export const laBohemeAct3: Act = {
                   "word": "povera",
                   "lemma": "povero",
                   "pos": "adjective",
-                  "meaning": "poor (feminine)"
+                  "meaning": "poor"
                 },
                 {
                   "word": "piccina",
                   "lemma": "piccina",
                   "pos": "verb",
-                  "meaning": "piccina"
+                  "meaning": "little one"
                 }
               ]
             },
@@ -4359,7 +4359,7 @@ export const laBohemeAct3: Act = {
                   "word": "condannata",
                   "lemma": "condannare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "condemned"
                 }
               ]
             }
@@ -4439,7 +4439,7 @@ export const laBohemeAct3: Act = {
                   "word": "terribil",
                   "lemma": "terribil",
                   "pos": "noun",
-                  "meaning": "terribil"
+                  "meaning": "terrible"
                 },
                 {
                   "word": "tosse",
@@ -4464,7 +4464,7 @@ export const laBohemeAct3: Act = {
                   "word": "esil",
                   "lemma": "esil",
                   "pos": "noun",
-                  "meaning": "esil"
+                  "meaning": "syl"
                 },
                 {
                   "word": "petto",
@@ -4482,7 +4482,7 @@ export const laBohemeAct3: Act = {
                   "word": "scuote",
                   "lemma": "scuote",
                   "pos": "verb",
-                  "meaning": "scuote"
+                  "meaning": "shakes"
                 }
               ]
             },
@@ -4513,7 +4513,7 @@ export const laBohemeAct3: Act = {
                   "word": "smunte",
                   "lemma": "smunte",
                   "pos": "verb",
-                  "meaning": "smunte"
+                  "meaning": "haggard"
                 },
                 {
                   "word": "gote",
@@ -4538,7 +4538,7 @@ export const laBohemeAct3: Act = {
                   "word": "sangue",
                   "lemma": "sangue",
                   "pos": "verb",
-                  "meaning": "sangue"
+                  "meaning": "blood"
                 },
                 {
                   "word": "ha",
@@ -4550,7 +4550,7 @@ export const laBohemeAct3: Act = {
                   "word": "rosse",
                   "lemma": "rosse",
                   "pos": "verb",
-                  "meaning": "rosse"
+                  "meaning": "red"
                 }
               ]
             }
@@ -4569,7 +4569,7 @@ export const laBohemeAct3: Act = {
                   "word": "Povera",
                   "lemma": "povero",
                   "pos": "adjective",
-                  "meaning": "poor (feminine)"
+                  "meaning": "Poor"
                 },
                 {
                   "word": "Mimì",
@@ -4635,7 +4635,7 @@ export const laBohemeAct3: Act = {
                   "word": "stanza",
                   "lemma": "stanza",
                   "pos": "verb",
-                  "meaning": "stanza"
+                  "meaning": "room"
                 },
                 {
                   "word": "è",
@@ -4653,7 +4653,7 @@ export const laBohemeAct3: Act = {
                   "word": "tana",
                   "lemma": "tana",
                   "pos": "verb",
-                  "meaning": "tana"
+                  "meaning": "den"
                 }
               ]
             },
@@ -4666,7 +4666,7 @@ export const laBohemeAct3: Act = {
                   "word": "squallida",
                   "lemma": "squallida",
                   "pos": "verb",
-                  "meaning": "squallida"
+                  "meaning": "squalid"
                 }
               ]
             },
@@ -4734,7 +4734,7 @@ export const laBohemeAct3: Act = {
                   "word": "aggira",
                   "lemma": "aggira",
                   "pos": "verb",
-                  "meaning": "aggira"
+                  "meaning": "bypass"
                 },
                 {
                   "word": "il",
@@ -4746,7 +4746,7 @@ export const laBohemeAct3: Act = {
                   "word": "vento",
                   "lemma": "vento",
                   "pos": "verb",
-                  "meaning": "vento"
+                  "meaning": "wind"
                 }
               ]
             },
@@ -4765,7 +4765,7 @@ export const laBohemeAct3: Act = {
                   "word": "tramontana",
                   "lemma": "tramontana",
                   "pos": "verb",
-                  "meaning": "tramontana"
+                  "meaning": "north"
                 }
               ]
             },
@@ -4821,7 +4821,7 @@ export const laBohemeAct3: Act = {
                   "word": "rimorso",
                   "lemma": "rimorso",
                   "pos": "verb",
-                  "meaning": "rimorso"
+                  "meaning": "remorse"
                 },
                 {
                   "word": "m",
@@ -4833,7 +4833,7 @@ export const laBohemeAct3: Act = {
                   "word": "assale",
                   "lemma": "assale",
                   "pos": "verb",
-                  "meaning": "assale"
+                  "meaning": "assails"
                 }
               ]
             },
@@ -4895,7 +4895,7 @@ export const laBohemeAct3: Act = {
                   "word": "uccide",
                   "lemma": "uccide",
                   "pos": "verb",
-                  "meaning": "uccide"
+                  "meaning": "kills"
                 }
               ]
             },
@@ -4920,7 +4920,7 @@ export const laBohemeAct3: Act = {
                   "word": "serra",
                   "lemma": "serra",
                   "pos": "verb",
-                  "meaning": "serra"
+                  "meaning": "greenhouse"
                 },
                 {
                   "word": "è",
@@ -4945,7 +4945,7 @@ export const laBohemeAct3: Act = {
                   "word": "Povertà",
                   "lemma": "povertà",
                   "pos": "noun",
-                  "meaning": "povertà"
+                  "meaning": "Poverty"
                 },
                 {
                   "word": "l",
@@ -4963,7 +4963,7 @@ export const laBohemeAct3: Act = {
                   "word": "sfiorita",
                   "lemma": "sfiorita",
                   "pos": "verb",
-                  "meaning": "sfiorita"
+                  "meaning": "faded"
                 }
               ]
             },
@@ -4982,7 +4982,7 @@ export const laBohemeAct3: Act = {
                   "word": "richiamarla",
                   "lemma": "richiamarla",
                   "pos": "verb",
-                  "meaning": "richiamarla"
+                  "meaning": "call her back"
                 },
                 {
                   "word": "in",
@@ -5101,7 +5101,7 @@ export const laBohemeAct3: Act = {
                   "word": "Povera",
                   "lemma": "povero",
                   "pos": "adjective",
-                  "meaning": "poor (feminine)"
+                  "meaning": "Poor"
                 },
                 {
                   "word": "Mimì",
@@ -5283,7 +5283,7 @@ export const laBohemeAct3: Act = {
                   "word": "sentito",
                   "lemma": "sentito",
                   "pos": "verb",
-                  "meaning": "sentito"
+                  "meaning": "heard"
                 }
               ]
             }
@@ -5316,7 +5316,7 @@ export const laBohemeAct3: Act = {
                   "word": "ascoltava",
                   "lemma": "ascoltava",
                   "pos": "verb",
-                  "meaning": "ascoltava"
+                  "meaning": "he listened"
                 }
               ]
             }
@@ -5335,7 +5335,7 @@ export const laBohemeAct3: Act = {
                   "word": "Facile",
                   "lemma": "facile",
                   "pos": "verb",
-                  "meaning": "facile"
+                  "meaning": "Easy"
                 },
                 {
                   "word": "alla",
@@ -5384,7 +5384,7 @@ export const laBohemeAct3: Act = {
                   "word": "arrovello",
                   "lemma": "arrovello",
                   "pos": "verb",
-                  "meaning": "arrovello"
+                  "meaning": "I agonize"
                 }
               ]
             },
@@ -5415,7 +5415,7 @@ export const laBohemeAct3: Act = {
                   "word": "tepor",
                   "lemma": "tepor",
                   "pos": "noun",
-                  "meaning": "tepor"
+                  "meaning": "warmth"
                 }
               ]
             }
@@ -5448,7 +5448,7 @@ export const laBohemeAct3: Act = {
                   "word": "tanfo",
                   "lemma": "tanfo",
                   "pos": "verb",
-                  "meaning": "tanfo"
+                  "meaning": "stench"
                 },
                 {
                   "word": "mi",
@@ -5460,7 +5460,7 @@ export const laBohemeAct3: Act = {
                   "word": "soffoca",
                   "lemma": "soffoca",
                   "pos": "verb",
-                  "meaning": "soffoca"
+                  "meaning": "suffocates"
                 }
               ]
             }
@@ -5479,7 +5479,7 @@ export const laBohemeAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Mimì",
@@ -5562,7 +5562,7 @@ export const laBohemeAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "la",
@@ -5587,7 +5587,7 @@ export const laBohemeAct3: Act = {
                   "word": "Imparerai",
                   "lemma": "imparerai",
                   "pos": "verb",
-                  "meaning": "imparerai"
+                  "meaning": "You will learn"
                 }
               ]
             }
@@ -5677,7 +5677,7 @@ export const laBohemeAct3: Act = {
                   "word": "lieta",
                   "lemma": "lieta",
                   "pos": "verb",
-                  "meaning": "lieta"
+                  "meaning": "happy"
                 },
                 {
                   "word": "uscì",
@@ -5739,7 +5739,7 @@ export const laBohemeAct3: Act = {
                   "word": "sola",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone (feminine)"
+                  "meaning": "alone"
                 },
                 {
                   "word": "Mimì",
@@ -5764,7 +5764,7 @@ export const laBohemeAct3: Act = {
                   "word": "solitario",
                   "lemma": "solitario",
                   "pos": "verb",
-                  "meaning": "solitario"
+                  "meaning": "lonely"
                 },
                 {
                   "word": "nido",
@@ -5820,13 +5820,13 @@ export const laBohemeAct3: Act = {
                   "word": "intesser",
                   "lemma": "intesser",
                   "pos": "noun",
-                  "meaning": "intesser"
+                  "meaning": "weave"
                 },
                 {
                   "word": "finti",
                   "lemma": "finti",
                   "pos": "verb",
-                  "meaning": "finti"
+                  "meaning": "fake"
                 },
                 {
                   "word": "fior",
@@ -5857,7 +5857,7 @@ export const laBohemeAct3: Act = {
                   "word": "rancor",
                   "lemma": "rancor",
                   "pos": "noun",
-                  "meaning": "rancor"
+                  "meaning": "grudge"
                 }
               ]
             },
@@ -5901,13 +5901,13 @@ export const laBohemeAct3: Act = {
                   "word": "robe",
                   "lemma": "robe",
                   "pos": "verb",
-                  "meaning": "robe"
+                  "meaning": "stuff"
                 },
                 {
                   "word": "aduna",
                   "lemma": "aduna",
                   "pos": "verb",
-                  "meaning": "aduna"
+                  "meaning": "gather"
                 },
                 {
                   "word": "che",
@@ -5919,7 +5919,7 @@ export const laBohemeAct3: Act = {
                   "word": "lasciai",
                   "lemma": "lasciai",
                   "pos": "verb",
-                  "meaning": "lasciai"
+                  "meaning": "I left"
                 }
               ]
             },
@@ -5932,7 +5932,7 @@ export const laBohemeAct3: Act = {
                   "word": "sparse",
                   "lemma": "sparse",
                   "pos": "verb",
-                  "meaning": "sparse"
+                  "meaning": "scattered"
                 },
                 {
                   "word": "Nel",
@@ -5950,7 +5950,7 @@ export const laBohemeAct3: Act = {
                   "word": "cassetto",
                   "lemma": "cassetto",
                   "pos": "verb",
-                  "meaning": "cassetto"
+                  "meaning": "drawer"
                 }
               ]
             },
@@ -5969,7 +5969,7 @@ export const laBohemeAct3: Act = {
                   "word": "chiusi",
                   "lemma": "chiusi",
                   "pos": "verb",
-                  "meaning": "chiusi"
+                  "meaning": "closed"
                 },
                 {
                   "word": "quel",
@@ -5981,7 +5981,7 @@ export const laBohemeAct3: Act = {
                   "word": "cerchietto",
                   "lemma": "cerchietto",
                   "pos": "verb",
-                  "meaning": "cerchietto"
+                  "meaning": "circle"
                 }
               ]
             },
@@ -6018,7 +6018,7 @@ export const laBohemeAct3: Act = {
                   "word": "libro",
                   "lemma": "libro",
                   "pos": "verb",
-                  "meaning": "libro"
+                  "meaning": "book"
                 },
                 {
                   "word": "di",
@@ -6030,7 +6030,7 @@ export const laBohemeAct3: Act = {
                   "word": "preghiere",
                   "lemma": "preghiere",
                   "pos": "verb",
-                  "meaning": "preghiere"
+                  "meaning": "prayers"
                 }
               ]
             },
@@ -6043,7 +6043,7 @@ export const laBohemeAct3: Act = {
                   "word": "Involgi",
                   "lemma": "involgi",
                   "pos": "verb",
-                  "meaning": "involgi"
+                  "meaning": "Involve"
                 },
                 {
                   "word": "tutto",
@@ -6055,7 +6055,7 @@ export const laBohemeAct3: Act = {
                   "word": "quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "how much"
                 },
                 {
                   "word": "in",
@@ -6073,7 +6073,7 @@ export const laBohemeAct3: Act = {
                   "word": "grembiale",
                   "lemma": "grembiale",
                   "pos": "verb",
-                  "meaning": "grembiale"
+                  "meaning": "apron"
                 }
               ]
             },
@@ -6092,7 +6092,7 @@ export const laBohemeAct3: Act = {
                   "word": "manderò",
                   "lemma": "manderò",
                   "pos": "noun",
-                  "meaning": "manderò"
+                  "meaning": "I will send"
                 },
                 {
                   "word": "il",
@@ -6104,7 +6104,7 @@ export const laBohemeAct3: Act = {
                   "word": "portiere",
                   "lemma": "portiere",
                   "pos": "verb",
-                  "meaning": "portiere"
+                  "meaning": "goalkeeper"
                 }
               ]
             },
@@ -6197,7 +6197,7 @@ export const laBohemeAct3: Act = {
                   "word": "serbarla",
                   "lemma": "serbarla",
                   "pos": "verb",
-                  "meaning": "serbarla"
+                  "meaning": "keep it"
                 },
                 {
                   "word": "a",
@@ -6209,7 +6209,7 @@ export const laBohemeAct3: Act = {
                   "word": "ricordo",
                   "lemma": "ricordo",
                   "pos": "verb",
-                  "meaning": "ricordo"
+                  "meaning": "I remember"
                 },
                 {
                   "word": "d",
@@ -6246,7 +6246,7 @@ export const laBohemeAct3: Act = {
                   "word": "rancor",
                   "lemma": "rancor",
                   "pos": "noun",
-                  "meaning": "rancor"
+                  "meaning": "grudge"
                 }
               ]
             }
@@ -6280,7 +6280,7 @@ export const laBohemeAct3: Act = {
                   "word": "proprio",
                   "lemma": "proprio",
                   "pos": "verb",
-                  "meaning": "proprio"
+                  "meaning": "own"
                 },
                 {
                   "word": "finita",
@@ -6347,7 +6347,7 @@ export const laBohemeAct3: Act = {
                   "word": "piccina",
                   "lemma": "piccina",
                   "pos": "verb",
-                  "meaning": "piccina"
+                  "meaning": "little one"
                 }
               ]
             },
@@ -6409,7 +6409,7 @@ export const laBohemeAct3: Act = {
                   "word": "svegliare",
                   "lemma": "svegliare",
                   "pos": "verb",
-                  "meaning": "svegliare"
+                  "meaning": "wake up"
                 },
                 {
                   "word": "alla",
@@ -6447,7 +6447,7 @@ export const laBohemeAct3: Act = {
                   "word": "sognante",
                   "lemma": "sognante",
                   "pos": "verb",
-                  "meaning": "sognante"
+                  "meaning": "dreamy"
                 },
                 {
                   "word": "vita",
@@ -6478,7 +6478,7 @@ export const laBohemeAct3: Act = {
                   "word": "rabbuffi",
                   "lemma": "rabbuffi",
                   "pos": "verb",
-                  "meaning": "rabbuffi"
+                  "meaning": "you scold"
                 },
                 {
                   "word": "e",
@@ -6490,7 +6490,7 @@ export const laBohemeAct3: Act = {
                   "word": "gelosie",
                   "lemma": "gelosie",
                   "pos": "verb",
-                  "meaning": "gelosie"
+                  "meaning": "jealousies"
                 }
               ]
             }
@@ -6535,7 +6535,7 @@ export const laBohemeAct3: Act = {
                   "word": "acqueta",
                   "lemma": "acqueta",
                   "pos": "verb",
-                  "meaning": "acqueta"
+                  "meaning": "acquata"
                 }
               ]
             }
@@ -6598,13 +6598,13 @@ export const laBohemeAct3: Act = {
                   "word": "Pungenti",
                   "lemma": "pungenti",
                   "pos": "verb",
-                  "meaning": "pungenti"
+                  "meaning": "Pungent"
                 },
                 {
                   "word": "amarezze",
                   "lemma": "amarezze",
                   "pos": "verb",
-                  "meaning": "amarezze"
+                  "meaning": "bitterness"
                 }
               ]
             }
@@ -6641,7 +6641,7 @@ export const laBohemeAct3: Act = {
                   "word": "vero",
                   "lemma": "vero",
                   "pos": "verb",
-                  "meaning": "vero"
+                  "meaning": "true"
                 },
                 {
                   "word": "poeta",
@@ -6660,7 +6660,7 @@ export const laBohemeAct3: Act = {
                   "word": "rimavo",
                   "lemma": "rimavo",
                   "pos": "verb",
-                  "meaning": "rimavo"
+                  "meaning": "I rhymed"
                 },
                 {
                   "word": "con",
@@ -6691,7 +6691,7 @@ export const laBohemeAct3: Act = {
                   "word": "Soli",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone (plural)"
+                  "meaning": "Alone"
                 },
                 {
                   "word": "d",
@@ -6740,7 +6740,7 @@ export const laBohemeAct3: Act = {
                   "word": "Soli",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone (plural)"
+                  "meaning": "Alone"
                 },
                 {
                   "word": "Mentre",
@@ -6822,7 +6822,7 @@ export const laBohemeAct3: Act = {
                   "word": "facevi",
                   "lemma": "facevi",
                   "pos": "verb",
-                  "meaning": "facevi"
+                  "meaning": "you did"
                 },
                 {
                   "word": "che",
@@ -6834,7 +6834,7 @@ export const laBohemeAct3: Act = {
                   "word": "dicevi",
                   "lemma": "dicevi",
                   "pos": "verb",
-                  "meaning": "dicevi"
+                  "meaning": "you said"
                 }
               ]
             },
@@ -6931,7 +6931,7 @@ export const laBohemeAct3: Act = {
                   "word": "Niuno",
                   "lemma": "niuno",
                   "pos": "verb",
-                  "meaning": "niuno"
+                  "meaning": "None"
                 },
                 {
                   "word": "è",
@@ -7005,13 +7005,13 @@ export const laBohemeAct3: Act = {
                   "word": "mutato",
                   "lemma": "mutare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "changed"
                 },
                 {
                   "word": "colore",
                   "lemma": "colore",
                   "pos": "verb",
-                  "meaning": "colore"
+                  "meaning": "color"
                 }
               ]
             }
@@ -7050,7 +7050,7 @@ export const laBohemeAct3: Act = {
                   "word": "diceva",
                   "lemma": "diceva",
                   "pos": "verb",
-                  "meaning": "diceva"
+                  "meaning": "he said"
                 }
               ]
             },
@@ -7081,7 +7081,7 @@ export const laBohemeAct3: Act = {
                   "word": "signorina",
                   "lemma": "signorina",
                   "pos": "verb",
-                  "meaning": "signorina"
+                  "meaning": "Miss"
                 }
               ]
             }
@@ -7163,7 +7163,7 @@ export const laBohemeAct3: Act = {
                   "word": "frivola",
                   "lemma": "frivola",
                   "pos": "verb",
-                  "meaning": "frivola"
+                  "meaning": "frivolous"
                 },
                 {
                   "word": "civetta",
@@ -7188,13 +7188,13 @@ export const laBohemeAct3: Act = {
                   "word": "Arrossendo",
                   "lemma": "arrossare",
                   "pos": "verb",
-                  "meaning": "verb gerund (-ing)"
+                  "meaning": "Blushing"
                 },
                 {
                   "word": "rispondeva",
                   "lemma": "rispondeva",
                   "pos": "verb",
-                  "meaning": "rispondeva"
+                  "meaning": "he replied"
                 }
               ]
             },
@@ -7207,7 +7207,7 @@ export const laBohemeAct3: Act = {
                   "word": "Ballerei",
                   "lemma": "ballerei",
                   "pos": "verb",
-                  "meaning": "ballerei"
+                  "meaning": "I would dance"
                 },
                 {
                   "word": "sera",
@@ -7250,25 +7250,25 @@ export const laBohemeAct3: Act = {
                   "word": "discorso",
                   "lemma": "discorso",
                   "pos": "verb",
-                  "meaning": "discorso"
+                  "meaning": "speech"
                 },
                 {
                   "word": "asconde",
                   "lemma": "asconde",
                   "pos": "verb",
-                  "meaning": "asconde"
+                  "meaning": "hides"
                 },
                 {
                   "word": "mire",
                   "lemma": "mire",
                   "pos": "verb",
-                  "meaning": "mire"
+                  "meaning": "aims"
                 },
                 {
                   "word": "disoneste",
                   "lemma": "disoneste",
                   "pos": "verb",
-                  "meaning": "disoneste"
+                  "meaning": "dishonest"
                 }
               ]
             }
@@ -7299,7 +7299,7 @@ export const laBohemeAct3: Act = {
                   "word": "nidi",
                   "lemma": "nidi",
                   "pos": "verb",
-                  "meaning": "nidi"
+                  "meaning": "nests"
                 },
                 {
                   "word": "un",
@@ -7311,7 +7311,7 @@ export const laBohemeAct3: Act = {
                   "word": "cinguettio",
                   "lemma": "cinguettio",
                   "pos": "verb",
-                  "meaning": "cinguettio"
+                  "meaning": "chirping"
                 },
                 {
                   "word": "gentile",
@@ -7342,13 +7342,13 @@ export const laBohemeAct3: Act = {
                   "word": "piena",
                   "lemma": "piena",
                   "pos": "verb",
-                  "meaning": "piena"
+                  "meaning": "full"
                 },
                 {
                   "word": "libertà",
                   "lemma": "libertà",
                   "pos": "noun",
-                  "meaning": "libertà"
+                  "meaning": "freedom"
                 }
               ]
             }
@@ -7379,7 +7379,7 @@ export const laBohemeAct3: Act = {
                   "word": "acconcio",
                   "lemma": "acconcio",
                   "pos": "verb",
-                  "meaning": "acconcio"
+                  "meaning": "I adapt"
                 },
                 {
                   "word": "per",
@@ -7397,7 +7397,7 @@ export const laBohemeAct3: Act = {
                   "word": "feste",
                   "lemma": "feste",
                   "pos": "verb",
-                  "meaning": "feste"
+                  "meaning": "parties"
                 }
               ]
             },
@@ -7434,7 +7434,7 @@ export const laBohemeAct3: Act = {
                   "word": "incivettire",
                   "lemma": "incivettire",
                   "pos": "verb",
-                  "meaning": "incivettire"
+                  "meaning": "to get naughty"
                 }
               ]
             }
@@ -7461,7 +7461,7 @@ export const laBohemeAct3: Act = {
                   "word": "fiorir",
                   "lemma": "fiorir",
                   "pos": "noun",
-                  "meaning": "fiorir"
+                  "meaning": "flourish"
                 },
                 {
                   "word": "di",
@@ -7523,7 +7523,7 @@ export const laBohemeAct3: Act = {
                   "word": "Chiacchieran",
                   "lemma": "chiacchieran",
                   "pos": "noun",
-                  "meaning": "chiacchieran"
+                  "meaning": "They will chat"
                 },
                 {
                   "word": "le",
@@ -7535,7 +7535,7 @@ export const laBohemeAct3: Act = {
                   "word": "fontane",
                   "lemma": "fontane",
                   "pos": "verb",
-                  "meaning": "fontane"
+                  "meaning": "fountains"
                 }
               ]
             },
@@ -7597,7 +7597,7 @@ export const laBohemeAct3: Act = {
                   "word": "gridi",
                   "lemma": "gridi",
                   "pos": "verb",
-                  "meaning": "gridi"
+                  "meaning": "you shout"
                 },
                 {
                   "word": "Ché",
@@ -7615,7 +7615,7 @@ export const laBohemeAct3: Act = {
                   "word": "canti",
                   "lemma": "canti",
                   "pos": "verb",
-                  "meaning": "canti"
+                  "meaning": "you sing"
                 }
               ]
             },
@@ -7652,7 +7652,7 @@ export const laBohemeAct3: Act = {
                   "word": "uniti",
                   "lemma": "uniti",
                   "pos": "verb",
-                  "meaning": "uniti"
+                  "meaning": "united"
                 }
               ]
             }
@@ -7726,13 +7726,13 @@ export const laBohemeAct3: Act = {
                   "word": "certi",
                   "lemma": "certi",
                   "pos": "verb",
-                  "meaning": "certi"
+                  "meaning": "certain"
                 },
                 {
                   "word": "ornamenti",
                   "lemma": "ornamenti",
                   "pos": "verb",
-                  "meaning": "ornamenti"
+                  "meaning": "ornaments"
                 }
               ]
             }
@@ -7757,7 +7757,7 @@ export const laBohemeAct3: Act = {
                   "word": "detesto",
                   "lemma": "detesto",
                   "pos": "verb",
-                  "meaning": "detesto"
+                  "meaning": "I hate it"
                 },
                 {
                   "word": "quegli",
@@ -7849,7 +7849,7 @@ export const laBohemeAct3: Act = {
                   "word": "zimbello",
                   "lemma": "zimbello",
                   "pos": "verb",
-                  "meaning": "zimbello"
+                  "meaning": "laughing stock"
                 }
               ]
             },
@@ -7868,13 +7868,13 @@ export const laBohemeAct3: Act = {
                   "word": "novizi",
                   "lemma": "novizi",
                   "pos": "verb",
-                  "meaning": "novizi"
+                  "meaning": "novices"
                 },
                 {
                   "word": "intraprendenti",
                   "lemma": "intraprendenti",
                   "pos": "verb",
-                  "meaning": "intraprendenti"
+                  "meaning": "enterprising"
                 }
               ]
             }
@@ -7893,13 +7893,13 @@ export const laBohemeAct3: Act = {
                   "word": "Balsami",
                   "lemma": "balsami",
                   "pos": "verb",
-                  "meaning": "balsami"
+                  "meaning": "Balms"
                 },
                 {
                   "word": "stende",
                   "lemma": "stende",
                   "pos": "verb",
-                  "meaning": "stende"
+                  "meaning": "lays down"
                 },
                 {
                   "word": "sulle",
@@ -7911,13 +7911,13 @@ export const laBohemeAct3: Act = {
                   "word": "doglie",
                   "lemma": "doglie",
                   "pos": "verb",
-                  "meaning": "doglie"
+                  "meaning": "labor pains"
                 },
                 {
                   "word": "umane",
                   "lemma": "umane",
                   "pos": "verb",
-                  "meaning": "umane"
+                  "meaning": "human"
                 }
               ]
             }
@@ -7972,7 +7972,7 @@ export const laBohemeAct3: Act = {
                   "word": "piace",
                   "lemma": "piace",
                   "pos": "verb",
-                  "meaning": "piace"
+                  "meaning": "like it"
                 }
               ]
             }
@@ -7997,7 +7997,7 @@ export const laBohemeAct3: Act = {
                   "word": "frivola",
                   "lemma": "frivola",
                   "pos": "verb",
-                  "meaning": "frivola"
+                  "meaning": "frivolous"
                 },
                 {
                   "word": "civetta",
@@ -8034,7 +8034,7 @@ export const laBohemeAct3: Act = {
                   "word": "garba",
                   "lemma": "garba",
                   "pos": "verb",
-                  "meaning": "garba"
+                  "meaning": "nice"
                 },
                 {
                   "word": "Ebbene",
@@ -8157,7 +8157,7 @@ export const laBohemeAct3: Act = {
                   "word": "divenuto",
                   "lemma": "divenuto",
                   "pos": "verb",
-                  "meaning": "divenuto"
+                  "meaning": "become"
                 },
                 {
                   "word": "Vi",
@@ -8202,7 +8202,7 @@ export const laBohemeAct3: Act = {
                   "word": "spettiam",
                   "lemma": "spettiam",
                   "pos": "noun",
-                  "meaning": "spettiam"
+                  "meaning": "we wait"
                 }
               ]
             },
@@ -8427,7 +8427,7 @@ export const laBohemeAct3: Act = {
                   "word": "Pittore",
                   "lemma": "pittore",
                   "pos": "verb",
-                  "meaning": "pittore"
+                  "meaning": "Painter"
                 },
                 {
                   "word": "da",
@@ -8439,7 +8439,7 @@ export const laBohemeAct3: Act = {
                   "word": "bottega",
                   "lemma": "bottega",
                   "pos": "verb",
-                  "meaning": "bottega"
+                  "meaning": "shop"
                 }
               ]
             }
@@ -8460,7 +8460,7 @@ export const laBohemeAct3: Act = {
                   "word": "Vipera",
                   "lemma": "vipera",
                   "pos": "verb",
-                  "meaning": "vipera"
+                  "meaning": "Viper"
                 }
               ]
             }
@@ -8481,7 +8481,7 @@ export const laBohemeAct3: Act = {
                   "word": "Rospo",
                   "lemma": "rospo",
                   "pos": "verb",
-                  "meaning": "rospo"
+                  "meaning": "Toad"
                 }
               ]
             }
@@ -8574,7 +8574,7 @@ export const laBohemeAct3: Act = {
                   "word": "lasceremo",
                   "lemma": "lasceremo",
                   "pos": "verb",
-                  "meaning": "lasceremo"
+                  "meaning": "we will leave"
                 }
               ]
             }
@@ -8599,7 +8599,7 @@ export const laBohemeAct3: Act = {
                   "word": "lasceremo",
                   "lemma": "lasceremo",
                   "pos": "verb",
-                  "meaning": "lasceremo"
+                  "meaning": "we will leave"
                 },
                 {
                   "word": "alla",
@@ -8611,7 +8611,7 @@ export const laBohemeAct3: Act = {
                   "word": "stagion",
                   "lemma": "stagion",
                   "pos": "noun",
-                  "meaning": "stagion"
+                  "meaning": "season"
                 },
                 {
                   "word": "dei",
@@ -8648,7 +8648,7 @@ export const laBohemeAct3: Act = {
                   "word": "stagion",
                   "lemma": "stagion",
                   "pos": "noun",
-                  "meaning": "stagion"
+                  "meaning": "season"
                 },
                 {
                   "word": "dei",
@@ -8691,7 +8691,7 @@ export const laBohemeAct3: Act = {
                   "word": "eterno",
                   "lemma": "eterno",
                   "pos": "verb",
-                  "meaning": "eterno"
+                  "meaning": "eternal"
                 }
               ]
             },
@@ -8704,7 +8704,7 @@ export const laBohemeAct3: Act = {
                   "word": "durasse",
                   "lemma": "durasse",
                   "pos": "verb",
-                  "meaning": "durasse"
+                  "meaning": "lasted"
                 },
                 {
                   "word": "il",
@@ -8716,7 +8716,7 @@ export const laBohemeAct3: Act = {
                   "word": "verno",
                   "lemma": "verno",
                   "pos": "verb",
-                  "meaning": "verno"
+                  "meaning": "winter"
                 }
               ]
             }
@@ -8741,7 +8741,7 @@ export const laBohemeAct3: Act = {
                   "word": "lascerem",
                   "lemma": "lascerem",
                   "pos": "noun",
-                  "meaning": "lascerem"
+                  "meaning": "we will leave"
                 },
                 {
                   "word": "alla",
@@ -8753,7 +8753,7 @@ export const laBohemeAct3: Act = {
                   "word": "stagion",
                   "lemma": "stagion",
                   "pos": "noun",
-                  "meaning": "stagion"
+                  "meaning": "season"
                 },
                 {
                   "word": "dei",

@@ -82,13 +82,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "how much"
                 },
                 {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 }
               ]
             },
@@ -164,7 +164,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Tradirmi",
                   "lemma": "tradirmi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive tradire with mi"
+                  "meaning": "Betray me"
                 },
                 {
                   "word": "non",
@@ -263,7 +263,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "crini",
                   "lemma": "crine",
                   "pos": "noun",
-                  "meaning": "plural of crine"
+                  "meaning": "hair"
                 },
                 {
                   "word": "già",
@@ -325,7 +325,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "litigi",
                   "lemma": "litigio",
                   "pos": "noun",
-                  "meaning": "plural of litigio"
+                  "meaning": "quarrels"
                 }
               ]
             },
@@ -338,7 +338,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Finiscano",
                   "lemma": "finire",
                   "pos": "verb",
-                  "meaning": "third-person plural subjunctive present / third-person plural imperative"
+                  "meaning": "Let them finish"
                 },
                 {
                   "word": "qua",
@@ -419,7 +419,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "infide",
                   "lemma": "infido",
                   "pos": "adjective",
-                  "meaning": "feminine plural of infido"
+                  "meaning": "treacherous"
                 },
                 {
                   "word": "esser",
@@ -431,7 +431,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ponno",
                   "lemma": "ponno",
                   "pos": "verb",
-                  "meaning": "alternative form of possono"
+                  "meaning": "ponno"
                 }
               ]
             },
@@ -444,7 +444,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Provar",
                   "lemma": "provar",
                   "pos": "noun",
-                  "meaning": "provar"
+                  "meaning": "Try it"
                 },
                 {
                   "word": "ce'l",
@@ -506,13 +506,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "prove",
                   "lemma": "prova",
                   "pos": "noun",
-                  "meaning": "plural of prova"
+                  "meaning": "tests"
                 },
                 {
                   "word": "lasciamo",
                   "lemma": "lasciare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "let's leave"
                 }
               ]
             },
@@ -612,7 +612,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Rompiam",
                   "lemma": "rompere",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "Let's break"
                 },
                 {
                   "word": "l",
@@ -724,7 +724,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sortire",
                   "lemma": "sortire",
                   "pos": "verb",
-                  "meaning": "to be drawn by lot, to be produced by drawing lots / to go out"
+                  "meaning": "to be drawn by lot, to be produced by drawing lots"
                 },
                 {
                   "word": "un",
@@ -869,7 +869,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Meschini",
                   "lemma": "meschino",
                   "pos": "noun",
-                  "meaning": "plural of meschino"
+                  "meaning": "Petty"
                 },
                 {
                   "word": "ci",
@@ -919,7 +919,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Fuor",
                   "lemma": "fuor",
                   "pos": "noun",
-                  "meaning": "fuor"
+                  "meaning": "Out"
                 },
                 {
                   "word": "la",
@@ -937,7 +937,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Scegliete",
                   "lemma": "scegliere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Choose"
                 }
               ]
             },
@@ -980,7 +980,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "piace",
                   "lemma": "piace",
                   "pos": "verb",
-                  "meaning": "piace"
+                  "meaning": "like it"
                 }
               ]
             }
@@ -1044,7 +1044,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "duelli",
                   "lemma": "duello",
                   "pos": "noun",
-                  "meaning": "plural of duello"
+                  "meaning": "duels"
                 },
                 {
                   "word": "non",
@@ -1107,7 +1107,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "battervi",
                   "lemma": "battervi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive battere with vi"
+                  "meaning": "fight"
                 },
                 {
                   "word": "o",
@@ -1181,13 +1181,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Sospettate",
                   "lemma": "sospettare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Be suspicious"
                 },
                 {
                   "word": "capaci",
                   "lemma": "capace",
                   "pos": "adjective",
-                  "meaning": "plural of capace"
+                  "meaning": "capable"
                 }
               ]
             }
@@ -1218,7 +1218,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "how much"
                 },
                 {
                   "word": "mi",
@@ -1249,7 +1249,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Cessate",
                   "lemma": "cessare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Cease"
                 },
                 {
                   "word": "di",
@@ -1403,7 +1403,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "razza",
                   "lemma": "razza",
                   "pos": "verb",
-                  "meaning": "razza"
+                  "meaning": "race"
                 },
                 {
                   "word": "di",
@@ -1415,7 +1415,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "animali",
                   "lemma": "animale",
                   "pos": "noun",
-                  "meaning": "plural of animale"
+                  "meaning": "animals"
                 }
               ]
             },
@@ -1440,7 +1440,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "belle",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful (feminine plural)"
+                  "meaning": "beautiful"
                 }
               ]
             },
@@ -1520,7 +1520,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "mangian",
                   "lemma": "mangian",
                   "pos": "verb",
-                  "meaning": "apocopic form of mangiano"
+                  "meaning": "they eat"
                 },
                 {
                   "word": "come",
@@ -1544,13 +1544,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "veston",
                   "lemma": "vestire",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of vestire"
+                  "meaning": "veston"
                 },
                 {
                   "word": "gonne",
                   "lemma": "gonna",
                   "pos": "noun",
-                  "meaning": "plural of gonna"
+                  "meaning": "skirts"
                 }
               ]
             },
@@ -1575,7 +1575,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Dee",
                   "lemma": "dea",
                   "pos": "noun",
-                  "meaning": "plural of dea"
+                  "meaning": "Goddesses"
                 },
                 {
                   "word": "se",
@@ -1711,7 +1711,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "pretendete",
                   "lemma": "pretendere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "you demand"
                 }
               ]
             },
@@ -1736,7 +1736,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "fedeltà",
                   "lemma": "fedeltà",
                   "pos": "noun",
-                  "meaning": "loyalty, faithfulness, fidelity, trustworthiness, allegiance / accuracy, exactness"
+                  "meaning": "loyalty, faithfulness, fidelity, trustworthiness, allegiance"
                 }
               ]
             },
@@ -1749,7 +1749,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "How much"
                 },
                 {
                   "word": "mi",
@@ -1841,7 +1841,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "araba",
                   "lemma": "arabo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of arabo"
+                  "meaning": "Arab"
                 },
                 {
                   "word": "fenice",
@@ -2159,7 +2159,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "araba",
                   "lemma": "arabo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of arabo"
+                  "meaning": "Arab"
                 },
                 {
                   "word": "fenice",
@@ -2264,7 +2264,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Scioccherie",
                   "lemma": "Scioccherie",
                   "pos": "noun",
-                  "meaning": "Scioccherie"
+                  "meaning": "Nonsense"
                 },
                 {
                   "word": "di",
@@ -2276,7 +2276,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "poeti",
                   "lemma": "poeti",
                   "pos": "verb",
-                  "meaning": "poeti"
+                  "meaning": "poets"
                 }
               ]
             }
@@ -2295,7 +2295,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Scempiaggini",
                   "lemma": "scempiaggine",
                   "pos": "noun",
-                  "meaning": "plural of scempiaggine"
+                  "meaning": "Nonsense"
                 },
                 {
                   "word": "di",
@@ -2332,7 +2332,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "udite",
                   "lemma": "udire",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "listen"
                 }
               ]
             },
@@ -2418,7 +2418,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "costanti",
                   "lemma": "costante",
                   "pos": "adjective",
-                  "meaning": "plural of costante"
+                  "meaning": "constants"
                 }
               ]
             },
@@ -2437,7 +2437,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sien",
                   "lemma": "sien",
                   "pos": "verb",
-                  "meaning": "apocopic form of sieno"
+                  "meaning": "sien"
                 },
                 {
                   "word": "le",
@@ -2498,7 +2498,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "invariabili",
                   "lemma": "invariabile",
                   "pos": "adjective",
-                  "meaning": "plural of invariabile"
+                  "meaning": "invariable"
                 }
               ]
             },
@@ -2529,7 +2529,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cori",
                   "lemma": "coro",
                   "pos": "noun",
-                  "meaning": "plural of coro"
+                  "meaning": "choirs"
                 }
               ]
             }
@@ -2548,7 +2548,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Lunga",
                   "lemma": "lungo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of lungo"
+                  "meaning": "Long"
                 },
                 {
                   "word": "esperienza",
@@ -2635,7 +2635,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "umor",
                   "lemma": "umor",
                   "pos": "noun",
-                  "meaning": "apocopic form of umore"
+                  "meaning": "humor"
                 }
               ]
             }
@@ -2698,7 +2698,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Promesse",
                   "lemma": "promessa",
                   "pos": "noun",
-                  "meaning": "plural of promessa"
+                  "meaning": "Promises"
                 }
               ]
             }
@@ -2717,7 +2717,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Proteste",
                   "lemma": "protesta",
                   "pos": "noun",
-                  "meaning": "plural of protesta"
+                  "meaning": "Protests"
                 }
               ]
             }
@@ -2736,7 +2736,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Giuramenti",
                   "lemma": "giuramento",
                   "pos": "noun",
-                  "meaning": "plural of giuramento"
+                  "meaning": "Oaths"
                 }
               ]
             }
@@ -2755,13 +2755,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Pianti",
                   "lemma": "pianto",
                   "pos": "noun",
-                  "meaning": "plural of pianto"
+                  "meaning": "Cries"
                 },
                 {
                   "word": "sospir",
                   "lemma": "sospir",
                   "pos": "noun",
-                  "meaning": "apocopic form of sospiro"
+                  "meaning": "he sighed"
                 },
                 {
                   "word": "carezze",
@@ -2773,7 +2773,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "svenimenti",
                   "lemma": "svenimento",
                   "pos": "noun",
-                  "meaning": "plural of svenimento"
+                  "meaning": "fainting"
                 }
               ]
             },
@@ -2786,7 +2786,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Lasciatemi",
                   "lemma": "lasciatemi",
                   "pos": "verb",
-                  "meaning": "compound of lasciate, the second-person plural imperative form of lasciare, with mi"
+                  "meaning": "Leave me"
                 },
                 {
                   "word": "un",
@@ -2836,7 +2836,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Finite",
                   "lemma": "finito",
                   "pos": "adjective",
-                  "meaning": "feminine plural of finito"
+                  "meaning": "Finish"
                 },
                 {
                   "word": "di",
@@ -2848,7 +2848,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "deriderci",
                   "lemma": "deriderci",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive deridere with ci"
+                  "meaning": "mock us"
                 }
               ]
             }
@@ -2867,7 +2867,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Pian",
                   "lemma": "pian",
                   "pos": "noun",
-                  "meaning": "pian"
+                  "meaning": "Plan"
                 },
                 {
                   "word": "piano",
@@ -2898,7 +2898,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "toccar",
                   "lemma": "toccar",
                   "pos": "verb",
-                  "meaning": "apocopic form of toccare"
+                  "meaning": "touch"
                 },
                 {
                   "word": "con",
@@ -3046,7 +3046,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Giochiam",
                   "lemma": "giocare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "Let's play"
                 }
               ]
             }
@@ -3065,7 +3065,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Giochiamo",
                   "lemma": "giocare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "Let's play"
                 }
               ]
             }
@@ -3090,7 +3090,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "zecchini",
                   "lemma": "zecchino",
                   "pos": "noun",
-                  "meaning": "plural of zecchino"
+                  "meaning": "sequins"
                 }
               ]
             }
@@ -3165,7 +3165,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Parolissima",
                   "lemma": "Parolissima",
                   "pos": "noun",
-                  "meaning": "Parolissima"
+                  "meaning": "Very good word"
                 }
               ]
             }
@@ -3233,7 +3233,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Giurate",
                   "lemma": "giurare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Swear"
                 },
                 {
                   "word": "di",
@@ -3313,7 +3313,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Giuriamo",
                   "lemma": "giurare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "We swear"
                 }
               ]
             }
@@ -3338,7 +3338,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "soldati",
                   "lemma": "soldare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "soldiers"
                 },
                 {
                   "word": "d",
@@ -3375,7 +3375,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "soldati",
                   "lemma": "soldare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "soldiers"
                 },
                 {
                   "word": "d",
@@ -3424,7 +3424,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "farete",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "second-person plural future of fare"
+                  "meaning": "you will"
                 }
               ]
             },
@@ -3505,7 +3505,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Tuttissimo",
                   "lemma": "Tuttissimo",
                   "pos": "noun",
-                  "meaning": "Tuttissimo"
+                  "meaning": "Very much"
                 }
               ]
             }
@@ -3524,7 +3524,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Bravissimi",
                   "lemma": "bravissimo",
                   "pos": "adjective",
-                  "meaning": "masculine plural of bravissimo"
+                  "meaning": "Well done"
                 }
               ]
             }
@@ -3593,7 +3593,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "spese",
                   "lemma": "spese",
                   "pos": "verb",
-                  "meaning": "spese"
+                  "meaning": "expenses"
                 },
                 {
                   "word": "vostre",
@@ -3617,7 +3617,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "divertiremo",
                   "lemma": "divertire",
                   "pos": "verb",
-                  "meaning": "first-person plural future of divertire"
+                  "meaning": "we will have fun"
                 }
               ]
             }
@@ -3642,7 +3642,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "alternative form of di"
+                  "meaning": "de"
                 },
                 {
                   "word": "cento",
@@ -3654,7 +3654,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "zecchini",
                   "lemma": "zecchino",
                   "pos": "noun",
-                  "meaning": "plural of zecchino"
+                  "meaning": "sequins"
                 },
                 {
                   "word": "che",
@@ -3666,7 +3666,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "faremo",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "first-person plural future of fare"
+                  "meaning": "we'll do it"
                 }
               ]
             }
@@ -3693,7 +3693,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "serenata",
@@ -3779,7 +3779,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Citerea",
                   "lemma": "Citerea",
                   "pos": "noun",
-                  "meaning": "Citerea"
+                  "meaning": "Cytherea"
                 }
               ]
             },
@@ -3847,13 +3847,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "alternative form of di"
+                  "meaning": "de"
                 },
                 {
                   "word": "convitati",
                   "lemma": "convitato",
                   "pos": "noun",
-                  "meaning": "plural of convitato"
+                  "meaning": "guests"
                 }
               ]
             }
@@ -3921,13 +3921,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "brindisi",
                   "lemma": "brindisi",
                   "pos": "noun",
-                  "meaning": "Brindisi"
+                  "meaning": "toast"
                 },
                 {
                   "word": "replicati",
                   "lemma": "replicato",
                   "pos": "verb",
-                  "meaning": "masculine plural of replicato"
+                  "meaning": "replicated"
                 }
               ]
             },
@@ -4000,7 +4000,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "guarda",
@@ -4043,7 +4043,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 }
               ]
             },
@@ -4119,7 +4119,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Osserva",
                   "lemma": "osservare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "Observe"
                 },
                 {
                   "word": "tu",
@@ -4174,7 +4174,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sguardi",
                   "lemma": "sguardo",
                   "pos": "noun",
-                  "meaning": "plural of sguardo"
+                  "meaning": "looks"
                 }
               ]
             },
@@ -4224,7 +4224,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sembran",
                   "lemma": "sembran",
                   "pos": "verb",
-                  "meaning": "apocopic form of sembrano"
+                  "meaning": "they seem"
                 },
                 {
                   "word": "scoccar",
@@ -4348,7 +4348,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "alletta",
                   "lemma": "allettare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "entices"
                 },
                 {
                   "word": "e",
@@ -4522,7 +4522,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Vivendo",
                   "lemma": "vivere",
                   "pos": "verb",
-                  "meaning": "gerund of vivere"
+                  "meaning": "Living"
                 },
                 {
                   "word": "penar",
@@ -4584,7 +4584,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Farei",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "first-person singular conditional of fare"
+                  "meaning": "I would"
                 },
                 {
                   "word": "la",
@@ -4596,7 +4596,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "pazzarella",
                   "lemma": "pazzarella",
                   "pos": "noun",
-                  "meaning": "pazzarella"
+                  "meaning": "crazy"
                 },
                 {
                   "word": "ho",
@@ -4645,7 +4645,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "pizzicor",
                   "lemma": "pizzicor",
                   "pos": "noun",
-                  "meaning": "apocopic form of pizzicore"
+                  "meaning": "pinch"
                 },
                 {
                   "word": "entro",
@@ -4663,7 +4663,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "vene",
                   "lemma": "vena",
                   "pos": "noun",
-                  "meaning": "plural of vena"
+                  "meaning": "veins"
                 }
               ]
             },
@@ -4700,7 +4700,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sapessi",
                   "lemma": "sapere",
                   "pos": "verb",
-                  "meaning": "first/second-person singular imperfect subjunctive of sapere"
+                  "meaning": "if you knew"
                 }
               ]
             },
@@ -4774,7 +4774,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "vero",
                   "lemma": "vero",
                   "pos": "verb",
-                  "meaning": "vero"
+                  "meaning": "true"
                 }
               ]
             },
@@ -4836,7 +4836,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "provo",
                   "lemma": "provare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of provare"
+                  "meaning": "I try"
                 },
                 {
                   "word": "io",
@@ -4848,7 +4848,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "giurerei",
                   "lemma": "giurare",
                   "pos": "verb",
-                  "meaning": "first-person singular conditional of giurare"
+                  "meaning": "I would swear"
                 }
               ]
             },
@@ -4867,7 +4867,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "lontane",
                   "lemma": "lontano",
                   "pos": "adjective",
-                  "meaning": "feminine plural of lontano"
+                  "meaning": "distant"
                 },
                 {
                   "word": "non",
@@ -4891,7 +4891,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "imenei",
                   "lemma": "imeneo",
                   "pos": "noun",
-                  "meaning": "plural of imeneo"
+                  "meaning": "hymenae"
                 }
               ]
             }
@@ -4910,7 +4910,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Dammi",
                   "lemma": "dammi",
                   "pos": "verb",
-                  "meaning": "dammi"
+                  "meaning": "Give me"
                 },
                 {
                   "word": "la",
@@ -4940,7 +4940,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "astrologarti",
                   "lemma": "astrologare",
                   "pos": "verb",
-                  "meaning": "to astrologize, to divine using astrology / to rack one's brains, to puzzle (ti: thee / you)"
+                  "meaning": "to astrologize, to divine using astrology"
                 }
               ]
             },
@@ -4965,7 +4965,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "bell'Emme",
                   "lemma": "bell'emme",
                   "pos": "noun",
-                  "meaning": "bell'emme"
+                  "meaning": "beautiful Emme"
                 },
                 {
                   "word": "E",
@@ -5069,7 +5069,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "gusto",
                   "lemma": "gusto",
                   "pos": "verb",
-                  "meaning": "gusto"
+                  "meaning": "taste"
                 }
               ]
             }
@@ -5198,7 +5198,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ritardano",
                   "lemma": "ritardare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of ritardare"
+                  "meaning": "They delay"
                 },
                 {
                   "word": "a",
@@ -5253,7 +5253,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Eccoli",
                   "lemma": "eccoli",
                   "pos": "verb",
-                  "meaning": "eccoli"
+                  "meaning": "Here they are"
                 }
               ]
             }
@@ -5412,7 +5412,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Riverisco",
                   "lemma": "riverire",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of riverire"
+                  "meaning": "I revere"
                 }
               ]
             }
@@ -5431,7 +5431,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Cos'è",
                   "lemma": "cos'è",
                   "pos": "noun",
-                  "meaning": "cos'è"
+                  "meaning": "What is it"
                 },
                 {
                   "word": "Perché",
@@ -5461,7 +5461,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "piangete",
                   "lemma": "piangere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "cry"
                 }
               ]
             },
@@ -5554,7 +5554,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "idol",
                   "lemma": "idol",
                   "pos": "noun",
-                  "meaning": "apocopic form of idolo"
+                  "meaning": "idol"
                 },
                 {
                   "word": "mio",
@@ -5647,7 +5647,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Balbettando",
                   "lemma": "balbettare",
                   "pos": "verb",
-                  "meaning": "gerund of balbettare"
+                  "meaning": "Stammering"
                 },
                 {
                   "word": "il",
@@ -5678,7 +5678,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Fuor",
                   "lemma": "fuor",
                   "pos": "noun",
-                  "meaning": "fuor"
+                  "meaning": "Out"
                 },
                 {
                   "word": "la",
@@ -5764,7 +5764,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "farete",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "second-person plural future of fare"
+                  "meaning": "you will"
                 },
                 {
                   "word": "Che",
@@ -5992,7 +5992,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "armarvi",
                   "lemma": "armarvi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive armare with vi"
+                  "meaning": "arm yourself"
                 }
               ]
             },
@@ -6079,7 +6079,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "addivenuto",
                   "lemma": "addivenire",
                   "pos": "verb",
-                  "meaning": "past participle of addivenire"
+                  "meaning": "arrived"
                 },
                 {
                   "word": "mai",
@@ -6202,7 +6202,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Morti",
                   "lemma": "morte",
                   "pos": "noun",
-                  "meaning": "plural of morte / plural of morto"
+                  "meaning": "Dead"
                 },
                 {
                   "word": "non",
@@ -6244,7 +6244,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "morti",
                   "lemma": "morte",
                   "pos": "noun",
-                  "meaning": "plural of morte / plural of morto"
+                  "meaning": "dead"
                 }
               ]
             }
@@ -6263,7 +6263,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Feriti",
                   "lemma": "ferito",
                   "pos": "verb",
-                  "meaning": "masculine plural of ferito"
+                  "meaning": "Injured"
                 }
               ]
             }
@@ -6301,7 +6301,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ammalati",
                   "lemma": "ammalato",
                   "pos": "adjective",
-                  "meaning": "masculine plural of ammalato"
+                  "meaning": "Sick"
                 }
               ]
             }
@@ -6320,7 +6320,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Neppur",
                   "lemma": "neppur",
                   "pos": "adverb",
-                  "meaning": "apocopic form of neppure"
+                  "meaning": "Not even"
                 }
               ]
             }
@@ -6469,7 +6469,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "partiran",
                   "lemma": "partiran",
                   "pos": "verb",
-                  "meaning": "apocopic form of partiranno"
+                  "meaning": "they will leave"
                 }
               ]
             }
@@ -6549,7 +6549,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "impedirlo",
                   "lemma": "impedirlo",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive impedire with lo"
+                  "meaning": "prevent it"
                 }
               ]
             }
@@ -6636,7 +6636,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Gl'infelici",
                   "lemma": "Gl'infelici",
                   "pos": "noun",
-                  "meaning": "Gl'infelici"
+                  "meaning": "The unfortunate ones"
                 },
                 {
                   "word": "non",
@@ -6673,7 +6673,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "vedervi",
                   "lemma": "vedervi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive vedere with vi"
+                  "meaning": "see you"
                 }
               ]
             },
@@ -6710,7 +6710,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "bramate",
                   "lemma": "bramare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "crave"
                 }
               ]
             },
@@ -6729,7 +6729,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "pronti",
                   "lemma": "pronti",
                   "pos": "verb",
-                  "meaning": "pronti"
+                  "meaning": "ready"
                 }
               ]
             }
@@ -6779,7 +6779,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "entrate",
                   "lemma": "entrare",
                   "pos": "verb",
-                  "meaning": "enter! (plural)"
+                  "meaning": "come in"
                 }
               ]
             }
@@ -6868,7 +6868,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "avante",
                   "lemma": "avante",
                   "pos": "adverb",
-                  "meaning": "alternative form of avanti"
+                  "meaning": "forward"
                 }
               ]
             }
@@ -6906,7 +6906,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "palpitante",
                   "lemma": "palpitare",
                   "pos": "verb",
-                  "meaning": "present participle of palpitare"
+                  "meaning": "palpitating"
                 }
               ]
             },
@@ -6937,7 +6937,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "pronunziar",
                   "lemma": "pronunziare",
                   "pos": "verb",
-                  "meaning": "alternative form of pronunciare"
+                  "meaning": "pronounce"
                 }
               ]
             }
@@ -6974,7 +6974,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "terribili",
                   "lemma": "terribile",
                   "pos": "adjective",
-                  "meaning": "plural of terribile"
+                  "meaning": "terrible"
                 }
               ]
             },
@@ -7011,7 +7011,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "palesa",
                   "lemma": "palesare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "obvious"
                 }
               ]
             }
@@ -7042,7 +7042,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "abbiam",
                   "lemma": "abbiam",
                   "pos": "verb",
-                  "meaning": "apocopic form of abbiamo"
+                  "meaning": "we have"
                 },
                 {
                   "word": "la",
@@ -7165,7 +7165,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Immergeteci",
                   "lemma": "immergere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative (ci: us)"
+                  "meaning": "Dive into it"
                 },
                 {
                   "word": "l",
@@ -7177,7 +7177,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "acciar",
                   "lemma": "acciaro",
                   "pos": "noun",
-                  "meaning": "alternative form of acciaio (“steel”)"
+                  "meaning": "steel"
                 }
               ]
             }
@@ -7196,7 +7196,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Idol",
                   "lemma": "idol",
                   "pos": "noun",
-                  "meaning": "apocopic form of idolo"
+                  "meaning": "Idol"
                 },
                 {
                   "word": "mio",
@@ -7220,7 +7220,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "incolpa",
                   "lemma": "incolpare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "blame"
                 }
               ]
             },
@@ -7245,13 +7245,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "deggio",
                   "lemma": "deggio",
                   "pos": "verb",
-                  "meaning": "alternative form of devo, first-person singular present indicative of dovere"
+                  "meaning": "I deggio"
                 },
                 {
                   "word": "abbandonar",
                   "lemma": "abbandonar",
                   "pos": "verb",
-                  "meaning": "apocopic form of abbandonare"
+                  "meaning": "abandon"
                 }
               ]
             }
@@ -7270,7 +7270,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "no",
@@ -7294,7 +7294,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "partirai",
                   "lemma": "partire",
                   "pos": "verb",
-                  "meaning": "second-person singular future of partire"
+                  "meaning": "you will leave"
                 }
               ]
             }
@@ -7378,7 +7378,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cavarmi",
                   "lemma": "cavarmi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive cavare with mi"
+                  "meaning": "get me out"
                 },
                 {
                   "word": "il",
@@ -7497,7 +7497,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "avvedi",
                   "lemma": "avvedersi",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "come on"
                 }
               ]
             }
@@ -7530,7 +7530,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "finem",
                   "lemma": "finem",
                   "pos": "noun",
-                  "meaning": "finem"
+                  "meaning": "fine"
                 },
                 {
                   "word": "lauda",
@@ -7575,7 +7575,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "defrauda",
                   "lemma": "defraudare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "defrauds"
                 }
               ]
             },
@@ -7594,19 +7594,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "speranze",
                   "lemma": "speranza",
                   "pos": "noun",
-                  "meaning": "plural of speranza"
+                  "meaning": "hopes"
                 },
                 {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "alternative form of di"
+                  "meaning": "de"
                 },
                 {
                   "word": "mortali",
                   "lemma": "mortale",
                   "pos": "noun",
-                  "meaning": "plural of mortale"
+                  "meaning": "deadly"
                 }
               ]
             },
@@ -7619,7 +7619,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "chi",
@@ -7649,7 +7649,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "mali",
                   "lemma": "mali",
                   "pos": "noun",
-                  "meaning": "Mali"
+                  "meaning": "evils"
                 }
               ]
             },
@@ -7723,7 +7723,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "idol",
                   "lemma": "idol",
                   "pos": "noun",
-                  "meaning": "apocopic form of idolo"
+                  "meaning": "idol"
                 },
                 {
                   "word": "mio",
@@ -7754,7 +7754,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "disperarti",
                   "lemma": "disperarti",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive disperare with ti"
+                  "meaning": "despair"
                 }
               ]
             },
@@ -7767,7 +7767,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Adorata",
                   "lemma": "adorato",
                   "pos": "verb",
-                  "meaning": "feminine singular of adorato"
+                  "meaning": "Adored"
                 },
                 {
                   "word": "mia",
@@ -7978,7 +7978,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ritorni",
                   "lemma": "ritornare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "come back"
                 }
               ]
             }
@@ -7997,7 +7997,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Lasciami",
                   "lemma": "lasciami",
                   "pos": "verb",
-                  "meaning": "compound of lascia, the second-person singular imperative form of lasciare, with mi"
+                  "meaning": "Leave me"
                 },
                 {
                   "word": "questo",
@@ -8009,7 +8009,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ferro",
                   "lemma": "ferro",
                   "pos": "verb",
-                  "meaning": "ferro"
+                  "meaning": "iron"
                 },
                 {
                   "word": "ei",
@@ -8126,7 +8126,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Morrei",
                   "lemma": "morire",
                   "pos": "verb",
-                  "meaning": "first-person singular conditional of morire"
+                  "meaning": "I would die"
                 },
                 {
                   "word": "di",
@@ -8174,7 +8174,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "acciaro",
                   "lemma": "acciaro",
                   "pos": "noun",
-                  "meaning": "alternative form of acciaio (“steel”)"
+                  "meaning": "steel"
                 }
               ]
             }
@@ -8230,13 +8230,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "infausti",
                   "lemma": "infausto",
                   "pos": "adjective",
-                  "meaning": "masculine plural of infausto"
+                  "meaning": "unfortunate"
                 },
                 {
                   "word": "presagi",
                   "lemma": "presagio",
                   "pos": "noun",
-                  "meaning": "plural of presagio"
+                  "meaning": "omens"
                 }
               ]
             },
@@ -8249,7 +8249,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Proteggeran",
                   "lemma": "Proteggeran",
                   "pos": "noun",
-                  "meaning": "Proteggeran"
+                  "meaning": "They will protect"
                 },
                 {
                   "word": "gli",
@@ -8378,7 +8378,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "vezzosi",
                   "lemma": "vezzoso",
                   "pos": "adjective",
-                  "meaning": "masculine plural of vezzoso"
+                  "meaning": "charming"
                 }
               ]
             },
@@ -8403,7 +8403,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "protegge",
                   "lemma": "proteggere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of proteggere"
+                  "meaning": "protects"
                 }
               ]
             },
@@ -8434,7 +8434,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "riposi",
                   "lemma": "riposo",
                   "pos": "noun",
-                  "meaning": "plural of riposo"
+                  "meaning": "rest"
                 }
               ]
             },
@@ -8453,7 +8453,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "barbare",
                   "lemma": "barbaro",
                   "pos": "adjective",
-                  "meaning": "feminine plural of barbaro"
+                  "meaning": "barbaric"
                 },
                 {
                   "word": "stelle",
@@ -8472,7 +8472,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ardiscon",
                   "lemma": "ardire",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of ardire"
+                  "meaning": "Ardiscon"
                 },
                 {
                   "word": "turbar",
@@ -8540,7 +8540,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "gira",
                   "lemma": "gira",
                   "pos": "verb",
-                  "meaning": "gira"
+                  "meaning": "turn"
                 }
               ]
             },
@@ -8590,7 +8590,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "spero",
                   "lemma": "spero",
                   "pos": "verb",
-                  "meaning": "spero"
+                  "meaning": "I hope"
                 },
                 {
                   "word": "tornar",
@@ -8664,7 +8664,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Fan",
                   "lemma": "fan",
                   "pos": "noun",
-                  "meaning": "fan"
+                  "meaning": "Fans"
                 },
                 {
                   "word": "ben",
@@ -8777,7 +8777,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "divider",
                   "lemma": "divider",
                   "pos": "verb",
-                  "meaning": "apocopic form of dividere"
+                  "meaning": "divider"
                 },
                 {
                   "word": "mi",
@@ -8807,7 +8807,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "tesoro",
                   "lemma": "tesoro",
                   "pos": "verb",
-                  "meaning": "tesoro"
+                  "meaning": "darling"
                 }
               ]
             }
@@ -8869,7 +8869,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "manco",
                   "lemma": "manco",
                   "pos": "adjective",
-                  "meaning": "faulty, imperfect, maimed, missing something / left"
+                  "meaning": "missing"
                 }
               ]
             }
@@ -8922,7 +8922,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "Beautiful"
                 },
                 {
                   "word": "vita",
@@ -8971,7 +8971,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "loco",
                   "lemma": "loco",
                   "pos": "verb",
-                  "meaning": "loco"
+                  "meaning": "site"
                 }
               ]
             },
@@ -8996,7 +8996,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "doman",
                   "lemma": "domare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of domare"
+                  "meaning": "tomorrow"
                 },
                 {
                   "word": "poco",
@@ -9082,7 +9082,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "trombe",
                   "lemma": "tromba",
                   "pos": "noun",
-                  "meaning": "plural of tromba"
+                  "meaning": "trumpets"
                 },
                 {
                   "word": "e",
@@ -9113,7 +9113,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sparar",
                   "lemma": "sparar",
                   "pos": "verb",
-                  "meaning": "apocopic form of sparare"
+                  "meaning": "shoot"
                 },
                 {
                   "word": "di",
@@ -9125,7 +9125,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "schioppi",
                   "lemma": "schioppo",
                   "pos": "noun",
-                  "meaning": "plural of schioppo"
+                  "meaning": "shotguns"
                 },
                 {
                   "word": "e",
@@ -9137,7 +9137,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "bombe",
                   "lemma": "bomba",
                   "pos": "noun",
-                  "meaning": "plural of bomba"
+                  "meaning": "bombs"
                 }
               ]
             },
@@ -9199,7 +9199,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Vaga",
                   "lemma": "vaga",
                   "pos": "verb",
-                  "meaning": "vaga"
+                  "meaning": "Vague"
                 },
                 {
                   "word": "sol",
@@ -9217,7 +9217,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "trionfar",
                   "lemma": "trionfare",
                   "pos": "verb",
-                  "meaning": "to triumph, to prevail, to win / to be a hit, be a great success"
+                  "meaning": "to triumph, to prevail, to win"
                 }
               ]
             },
@@ -9230,7 +9230,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "Beautiful"
                 },
                 {
                   "word": "vita",
@@ -9329,7 +9329,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "destino",
                   "lemma": "destino",
                   "pos": "verb",
-                  "meaning": "destino"
+                  "meaning": "destiny"
                 },
                 {
                   "word": "anzi",
@@ -9359,7 +9359,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "invita",
                   "lemma": "invitare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "invite"
                 }
               ]
             }
@@ -9478,7 +9478,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "per",
@@ -9583,7 +9583,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Raggiungerla",
                   "lemma": "raggiungerla",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive raggiungere with la"
+                  "meaning": "Reach her"
                 },
                 {
                   "word": "convien",
@@ -9657,7 +9657,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Attendendo",
                   "lemma": "attendere",
                   "pos": "verb",
-                  "meaning": "gerund of attendere"
+                  "meaning": "Waiting"
                 },
                 {
                   "word": "vi",
@@ -9688,13 +9688,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Abbracciami",
                   "lemma": "abbracciami",
                   "pos": "verb",
-                  "meaning": "compound of abbraccia, the second-person singular imperative form of abbracciare, with mi"
+                  "meaning": "Hug me"
                 },
                 {
                   "word": "idol",
                   "lemma": "idol",
                   "pos": "noun",
-                  "meaning": "apocopic form of idolo"
+                  "meaning": "idol"
                 },
                 {
                   "word": "mio",
@@ -9756,7 +9756,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "scrivermi",
                   "lemma": "scrivermi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive scrivere with mi"
+                  "meaning": "write to me"
                 },
                 {
                   "word": "ogni",
@@ -9781,7 +9781,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Giurami",
                   "lemma": "giurami",
                   "pos": "verb",
-                  "meaning": "compound of giura, the second-person singular imperative form of giurare, with mi"
+                  "meaning": "Swear to me"
                 },
                 {
                   "word": "vita",
@@ -9845,7 +9845,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "scrivimi",
                   "lemma": "scrivimi",
                   "pos": "verb",
-                  "meaning": "compound of scrivi, the second-person singular imperative form of scrivere, with mi"
+                  "meaning": "write to me"
                 },
                 {
                   "word": "se",
@@ -9884,7 +9884,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "certa",
                   "lemma": "certo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of certo"
+                  "meaning": "certain"
                 },
                 {
                   "word": "o",
@@ -9958,7 +9958,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "crepo",
                   "lemma": "crepare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of crepare"
+                  "meaning": "I die"
                 },
                 {
                   "word": "se",
@@ -10040,7 +10040,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Serbati",
                   "lemma": "serbato",
                   "pos": "verb",
-                  "meaning": "masculine plural of serbato"
+                  "meaning": "Save yourself"
                 },
                 {
                   "word": "fido",
@@ -10122,7 +10122,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "Beautiful"
                 },
                 {
                   "word": "vita",
@@ -10198,7 +10198,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "partiti",
                   "lemma": "partito",
                   "pos": "adjective",
-                  "meaning": "masculine plural of partito"
+                  "meaning": "parties"
                 }
               ]
             }
@@ -10223,7 +10223,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "dipartenza",
                   "lemma": "dipartenza",
                   "pos": "noun",
-                  "meaning": "dipartenza"
+                  "meaning": "departure"
                 }
               ]
             },
@@ -10236,13 +10236,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Crudelissima",
                   "lemma": "crudelissimo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of crudelissimo"
+                  "meaning": "Extremely cruel"
                 },
                 {
                   "word": "amara",
                   "lemma": "amaro",
                   "pos": "adjective",
-                  "meaning": "feminine singular of amaro"
+                  "meaning": "bitter"
                 }
               ]
             }
@@ -10280,13 +10280,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Carissime",
                   "lemma": "carissimo",
                   "pos": "adjective",
-                  "meaning": "feminine plural of carissimo"
+                  "meaning": "Dearest"
                 },
                 {
                   "word": "figliuole",
                   "lemma": "figliuola",
                   "pos": "noun",
-                  "meaning": "plural of figliuola"
+                  "meaning": "daughters"
                 }
               ]
             },
@@ -10299,7 +10299,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Guardate",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "look! (plural)"
+                  "meaning": "Look"
                 },
                 {
                   "word": "da",
@@ -10330,7 +10330,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "fan",
                   "lemma": "fan",
                   "pos": "noun",
-                  "meaning": "fan"
+                  "meaning": "fans"
                 },
                 {
                   "word": "cenno",
@@ -10393,7 +10393,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "viaggio",
                   "lemma": "viaggio",
                   "pos": "noun",
-                  "meaning": "journey, trip, tour, voyage / travels, travel, travelling/traveling"
+                  "meaning": "journey, trip, tour, voyage"
                 },
                 {
                   "word": "mia",
@@ -10432,7 +10432,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "viaggio",
                   "lemma": "viaggio",
                   "pos": "noun",
-                  "meaning": "journey, trip, tour, voyage / travels, travel, travelling/traveling"
+                  "meaning": "journey, trip, tour, voyage"
                 }
               ]
             }
@@ -10520,7 +10520,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sparisce",
                   "lemma": "sparire",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of sparire"
+                  "meaning": "disappears"
                 }
               ]
             },
@@ -10655,7 +10655,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "giunga",
                   "lemma": "giungere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "come"
                 }
               ]
             },
@@ -10674,13 +10674,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "fortunati",
                   "lemma": "fortunato",
                   "pos": "adjective",
-                  "meaning": "masculine plural of fortunato"
+                  "meaning": "lucky"
                 },
                 {
                   "word": "auspici",
                   "lemma": "auspice",
                   "pos": "noun",
-                  "meaning": "plural of auspice"
+                  "meaning": "wishes"
                 }
               ]
             }
@@ -10717,7 +10717,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "salvi",
                   "lemma": "salvo",
                   "pos": "adjective",
-                  "meaning": "masculine plural of salvo"
+                  "meaning": "save"
                 },
                 {
                   "word": "gli",
@@ -10821,7 +10821,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "vento",
                   "lemma": "vento",
                   "pos": "verb",
-                  "meaning": "vento"
+                  "meaning": "wind"
                 }
               ],
               "grammarNote": "The sublime farewell terzettino praying for gentle winds and calm seas for the departing ship."
@@ -10897,7 +10897,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "risponda",
                   "lemma": "rispondere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "answer"
                 }
               ]
             },
@@ -10916,7 +10916,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "nostri/vostri",
                   "lemma": "nostri/vostri",
                   "pos": "noun",
-                  "meaning": "nostri/vostri"
+                  "meaning": "ours/yours"
                 },
                 {
                   "word": "desir",
@@ -11001,13 +11001,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "concertato",
                   "lemma": "concertare",
                   "pos": "verb",
-                  "meaning": "past participle of concertare"
+                  "meaning": "concerted"
                 },
                 {
                   "word": "loco",
                   "lemma": "loco",
                   "pos": "verb",
-                  "meaning": "loco"
+                  "meaning": "site"
                 },
                 {
                   "word": "i",
@@ -11025,7 +11025,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "campioni",
                   "lemma": "campione",
                   "pos": "noun",
-                  "meaning": "plural of campione"
+                  "meaning": "samples"
                 }
               ]
             },
@@ -11044,7 +11044,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ciprigna",
                   "lemma": "ciprigno",
                   "pos": "adjective",
-                  "meaning": "feminine singular of ciprigno"
+                  "meaning": "Ciprigna"
                 },
                 {
                   "word": "e",
@@ -11081,13 +11081,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "staranno",
                   "lemma": "stare",
                   "pos": "verb",
-                  "meaning": "third-person plural future of stare"
+                  "meaning": "they will stay"
                 },
                 {
                   "word": "attendendo",
                   "lemma": "attendere",
                   "pos": "verb",
-                  "meaning": "gerund of attendere"
+                  "meaning": "waiting"
                 },
                 {
                   "word": "or",
@@ -11118,7 +11118,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Raggiungerli",
                   "lemma": "raggiungerli",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive raggiungere with li"
+                  "meaning": "Reach them"
                 },
                 {
                   "word": "conviene",
@@ -11130,13 +11130,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Quante",
                   "lemma": "quanto",
                   "pos": "particle",
-                  "meaning": "feminine plural of quanto"
+                  "meaning": "How many"
                 },
                 {
                   "word": "smorfie",
                   "lemma": "smorfia",
                   "pos": "noun",
-                  "meaning": "plural of smorfia"
+                  "meaning": "grimaces"
                 }
               ]
             },
@@ -11149,13 +11149,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Quante",
                   "lemma": "quanto",
                   "pos": "particle",
-                  "meaning": "feminine plural of quanto"
+                  "meaning": "How many"
                 },
                 {
                   "word": "buffonerie",
                   "lemma": "buffoneria",
                   "pos": "noun",
-                  "meaning": "plural of buffoneria"
+                  "meaning": "antics"
                 }
               ]
             },
@@ -11230,7 +11230,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "razza",
                   "lemma": "razza",
                   "pos": "verb",
-                  "meaning": "razza"
+                  "meaning": "race"
                 },
                 {
                   "word": "di",
@@ -11266,7 +11266,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "presta",
                   "lemma": "prestare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "lend"
                 }
               ]
             },
@@ -11285,7 +11285,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cangiarsi",
                   "lemma": "cangiar",
                   "pos": "verb",
-                  "meaning": "apocopic form of cangiare (si: oneself / him / her)"
+                  "meaning": "change"
                 },
                 {
                   "word": "d",
@@ -11309,7 +11309,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "poverini",
                   "lemma": "poverino",
                   "pos": "noun",
-                  "meaning": "plural of poverino"
+                  "meaning": "poor things"
                 }
               ]
             },
@@ -11334,7 +11334,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "giocar",
                   "lemma": "giocar",
                   "pos": "verb",
-                  "meaning": "apocopic form of giocare"
+                  "meaning": "play"
                 },
                 {
                   "word": "cento",
@@ -11346,7 +11346,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "zecchini",
                   "lemma": "zecchino",
                   "pos": "noun",
-                  "meaning": "plural of zecchino"
+                  "meaning": "sequins"
                 }
               ]
             },
@@ -11365,13 +11365,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "mare",
                   "lemma": "mare",
                   "pos": "verb",
-                  "meaning": "mare"
+                  "meaning": "sea"
                 },
                 {
                   "word": "solca",
                   "lemma": "solcare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "plows"
                 },
                 {
                   "word": "e",
@@ -11426,13 +11426,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "vento",
                   "lemma": "vento",
                   "pos": "verb",
-                  "meaning": "vento"
+                  "meaning": "wind"
                 },
                 {
                   "word": "spera",
                   "lemma": "spera",
                   "pos": "verb",
-                  "meaning": "spera"
+                  "meaning": "hope"
                 },
                 {
                   "word": "in",
@@ -11545,7 +11545,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "maledetta",
                   "lemma": "maledetta",
                   "pos": "verb",
-                  "meaning": "maledetta"
+                  "meaning": "damn"
                 }
               ]
             },
@@ -11656,7 +11656,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "lavora",
                   "lemma": "lavora",
                   "pos": "verb",
-                  "meaning": "lavora"
+                  "meaning": "work"
                 },
                 {
                   "word": "e",
@@ -11766,7 +11766,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sbatto",
                   "lemma": "sbattere",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of sbattere"
+                  "meaning": "I bang"
                 }
               ]
             },
@@ -11785,7 +11785,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cioccolatte",
                   "lemma": "cioccolatte",
                   "pos": "noun",
-                  "meaning": "cioccolatte"
+                  "meaning": "chocolates"
                 },
                 {
                   "word": "è",
@@ -11834,7 +11834,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Restar",
                   "lemma": "restar",
                   "pos": "noun",
-                  "meaning": "restar"
+                  "meaning": "Stay"
                 },
                 {
                   "word": "ad",
@@ -11846,7 +11846,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "odorarlo",
                   "lemma": "odorare",
                   "pos": "verb",
-                  "meaning": "to smell , to perceive with the sense of smell / to sniff out, to intuit (lo: him / it)"
+                  "meaning": "to smell , to perceive with the sense of smell"
                 },
                 {
                   "word": "a",
@@ -11938,7 +11938,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "garbate",
                   "lemma": "garbare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "polite"
                 },
                 {
                   "word": "signore",
@@ -11975,7 +11975,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "dèssi",
                   "lemma": "dèssi",
                   "pos": "noun",
-                  "meaning": "dèssi"
+                  "meaning": "I said"
                 },
                 {
                   "word": "l",
@@ -12017,7 +12017,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "odore",
                   "lemma": "odore",
                   "pos": "verb",
-                  "meaning": "odore"
+                  "meaning": "smell"
                 }
               ]
             },
@@ -12048,13 +12048,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "assaggiarlo",
                   "lemma": "assaggiarlo",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive assaggiare with lo"
+                  "meaning": "taste it"
                 },
                 {
                   "word": "cospettaccio",
                   "lemma": "cospettaccio",
                   "pos": "noun",
-                  "meaning": "cospettaccio"
+                  "meaning": "bad luck"
                 }
               ]
             },
@@ -12067,7 +12067,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Com",
                   "lemma": "com",
                   "pos": "adverb",
-                  "meaning": "apocopic form of come"
+                  "meaning": "Com"
                 },
                 {
                   "word": "è",
@@ -12165,7 +12165,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Madame",
                   "lemma": "madama",
                   "pos": "noun",
-                  "meaning": "plural of madama"
+                  "meaning": "Madame"
                 },
                 {
                   "word": "ecco",
@@ -12236,7 +12236,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 }
               ]
             }
@@ -12255,7 +12255,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 }
               ]
             }
@@ -12313,7 +12313,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ov'è",
                   "lemma": "ov'è",
                   "pos": "noun",
-                  "meaning": "ov'è"
+                  "meaning": "Where is it"
                 },
                 {
                   "word": "un",
@@ -12325,7 +12325,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "acciaro",
                   "lemma": "acciaro",
                   "pos": "noun",
-                  "meaning": "alternative form of acciaio (“steel”)"
+                  "meaning": "steel"
                 }
               ]
             }
@@ -12400,19 +12400,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "scostati",
                   "lemma": "scostato",
                   "pos": "verb",
-                  "meaning": "masculine plural of scostato"
+                  "meaning": "move away"
                 },
                 {
                   "word": "Paventa",
                   "lemma": "paventare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "Fear"
                 },
                 {
                   "word": "il",
@@ -12424,7 +12424,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "tristo",
                   "lemma": "tristo",
                   "pos": "verb",
-                  "meaning": "tristo"
+                  "meaning": "sad"
                 },
                 {
                   "word": "effetto",
@@ -12486,13 +12486,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "finestre",
                   "lemma": "finestra",
                   "pos": "noun",
-                  "meaning": "plural of finestra"
+                  "meaning": "windows"
                 },
                 {
                   "word": "Odio",
                   "lemma": "odio",
                   "pos": "verb",
-                  "meaning": "odio"
+                  "meaning": "I hate"
                 },
                 {
                   "word": "la",
@@ -12517,7 +12517,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Odio",
                   "lemma": "odio",
                   "pos": "verb",
-                  "meaning": "odio"
+                  "meaning": "I hate"
                 },
                 {
                   "word": "l",
@@ -12541,13 +12541,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "spiro",
                   "lemma": "spirare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of spirare"
+                  "meaning": "spiro"
                 },
                 {
                   "word": "odio",
                   "lemma": "odio",
                   "pos": "verb",
-                  "meaning": "odio"
+                  "meaning": "I hate"
                 },
                 {
                   "word": "me",
@@ -12578,7 +12578,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "schernisce",
                   "lemma": "schernire",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "he scoffs"
                 },
                 {
                   "word": "il",
@@ -12614,7 +12614,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "consola",
                   "lemma": "consolare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "console"
                 }
               ]
             },
@@ -12651,13 +12651,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "lasciami",
                   "lemma": "lasciami",
                   "pos": "verb",
-                  "meaning": "compound of lascia, the second-person singular imperative form of lasciare, with mi"
+                  "meaning": "leave me"
                 },
                 {
                   "word": "sola",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone (feminine)"
+                  "meaning": "alone"
                 }
               ]
             }
@@ -12676,13 +12676,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Smanie",
                   "lemma": "smania",
                   "pos": "noun",
-                  "meaning": "plural of smania"
+                  "meaning": "Cravings"
                 },
                 {
                   "word": "implacabili",
                   "lemma": "implacabile",
                   "pos": "adjective",
-                  "meaning": "plural of implacabile"
+                  "meaning": "implacable"
                 }
               ]
             },
@@ -12707,7 +12707,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "agitate",
                   "lemma": "agitare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative/subjunctive / second-person plural imperative"
+                  "meaning": "shake"
                 }
               ]
             },
@@ -12757,7 +12757,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cessate",
                   "lemma": "cessare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "cease"
                 }
               ]
             },
@@ -12826,7 +12826,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Esempio",
                   "lemma": "esempio",
                   "pos": "verb",
-                  "meaning": "esempio"
+                  "meaning": "Example"
                 },
                 {
                   "word": "misero",
@@ -12870,7 +12870,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Darò",
                   "lemma": "dare",
                   "pos": "verb",
-                  "meaning": "first-person singular future of dare"
+                  "meaning": "I will give"
                 },
                 {
                   "word": "all",
@@ -12945,7 +12945,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "De",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "alternative form of di"
+                  "meaning": "De"
                 },
                 {
                   "word": "miei",
@@ -12957,7 +12957,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sospir",
                   "lemma": "sospir",
                   "pos": "noun",
-                  "meaning": "apocopic form of sospiro"
+                  "meaning": "he sighed"
                 }
               ]
             }
@@ -13014,7 +13014,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ditemi",
                   "lemma": "ditemi",
                   "pos": "verb",
-                  "meaning": "compound of dite, the second-person plural imperative form of dire, with mi"
+                  "meaning": "Tell me"
                 },
                 {
                   "word": "che",
@@ -13026,7 +13026,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cos'è",
                   "lemma": "cos'è",
                   "pos": "noun",
-                  "meaning": "cos'è"
+                  "meaning": "what is it"
                 },
                 {
                   "word": "stato",
@@ -13057,7 +13057,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "terribil",
                   "lemma": "terribil",
                   "pos": "noun",
-                  "meaning": "terribil"
+                  "meaning": "terrible"
                 },
                 {
                   "word": "disgrazia",
@@ -13082,7 +13082,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Sbrigatevi",
                   "lemma": "sbrigarsi",
                   "pos": "verb",
-                  "meaning": "second-person plural imperative of sbrigarsi"
+                  "meaning": "Hurry up"
                 },
                 {
                   "word": "in",
@@ -13094,7 +13094,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "buon'ora",
                   "lemma": "buon'ora",
                   "pos": "noun",
-                  "meaning": "buon'ora"
+                  "meaning": "good time"
                 }
               ]
             }
@@ -13125,7 +13125,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "partiti",
                   "lemma": "partito",
                   "pos": "adjective",
-                  "meaning": "masculine plural of partito"
+                  "meaning": "parties"
                 }
               ]
             },
@@ -13206,7 +13206,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ritorneran",
                   "lemma": "Ritorneran",
                   "pos": "noun",
-                  "meaning": "Ritorneran"
+                  "meaning": "They will return"
                 }
               ]
             }
@@ -13289,7 +13289,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "iti",
                   "lemma": "i",
                   "pos": "verb",
-                  "meaning": "The ninth letter of the Italian alphabet, called i and written in the Latin script. (ti: thee / you)"
+                  "meaning": "iti"
                 }
               ]
             }
@@ -13396,7 +13396,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "carchi",
                   "lemma": "carco",
                   "pos": "adjective",
-                  "meaning": "masculine plural of carco"
+                  "meaning": "loads"
                 },
                 {
                   "word": "d",
@@ -13433,7 +13433,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ponno",
                   "lemma": "ponno",
                   "pos": "verb",
-                  "meaning": "alternative form of possono"
+                  "meaning": "ponno"
                 },
                 {
                   "word": "anche",
@@ -13520,7 +13520,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Sciocca",
                   "lemma": "sciocco",
                   "pos": "adjective",
-                  "meaning": "feminine singular of sciocco"
+                  "meaning": "Silly"
                 },
                 {
                   "word": "che",
@@ -13559,13 +13559,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "pura",
                   "lemma": "puro",
                   "pos": "adjective",
-                  "meaning": "feminine singular of puro"
+                  "meaning": "pure"
                 },
                 {
                   "word": "verità",
                   "lemma": "verità",
                   "pos": "noun",
-                  "meaning": "verità"
+                  "meaning": "truth"
                 },
                 {
                   "word": "due",
@@ -13583,7 +13583,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "perdete",
                   "lemma": "perdere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "lose"
                 }
               ]
             },
@@ -13602,7 +13602,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "restan",
                   "lemma": "restane",
                   "pos": "verb",
-                  "meaning": "compound of resta, the second-person singular imperative form of restare, with ne"
+                  "meaning": "they remain"
                 },
                 {
                   "word": "tutti",
@@ -13639,13 +13639,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "perdendo",
                   "lemma": "perdere",
                   "pos": "verb",
-                  "meaning": "gerund of perdere"
+                  "meaning": "losing"
                 },
                 {
                   "word": "Guglielmo",
@@ -13688,7 +13688,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "morrei",
                   "lemma": "morire",
                   "pos": "verb",
-                  "meaning": "first-person singular conditional of morire"
+                  "meaning": "I would die"
                 }
               ]
             }
@@ -13707,7 +13707,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "Ferrando",
@@ -13719,7 +13719,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "perdendo",
                   "lemma": "perdere",
                   "pos": "verb",
-                  "meaning": "gerund of perdere"
+                  "meaning": "losing"
                 }
               ]
             },
@@ -13762,13 +13762,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "seppellirmi",
                   "lemma": "seppellirmi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive seppellire with mi"
+                  "meaning": "bury me"
                 },
                 {
                   "word": "andrei",
                   "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "first-person singular conditional of andare"
+                  "meaning": "I would go"
                 }
               ]
             }
@@ -13890,7 +13890,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "morta",
                   "lemma": "morire",
                   "pos": "adjective",
-                  "meaning": "dead (feminine)"
+                  "meaning": "dead"
                 }
               ]
             },
@@ -13964,7 +13964,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "compensano",
                   "lemma": "compensare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of compensare"
+                  "meaning": "they compensate"
                 },
                 {
                   "word": "il",
@@ -13976,7 +13976,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "danno",
                   "lemma": "danno",
                   "pos": "verb",
-                  "meaning": "danno"
+                  "meaning": "damage"
                 }
               ]
             }
@@ -14013,7 +14013,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "potria",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "could / might (poetic conditional)"
+                  "meaning": "potria"
                 }
               ]
             },
@@ -14026,7 +14026,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Altr'uom",
                   "lemma": "Altr'uom",
                   "pos": "noun",
-                  "meaning": "Altr'uom"
+                  "meaning": "Other man"
                 },
                 {
                   "word": "amar",
@@ -14198,7 +14198,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "amate",
                   "lemma": "amare",
                   "pos": "verb",
-                  "meaning": "you love (plural)"
+                  "meaning": "love"
                 }
               ]
             },
@@ -14229,7 +14229,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "amerete",
                   "lemma": "amare",
                   "pos": "verb",
-                  "meaning": "second-person plural future of amare"
+                  "meaning": "you will love"
                 },
                 {
                   "word": "uno",
@@ -14364,7 +14364,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "torneran",
                   "lemma": "torneran",
                   "pos": "noun",
-                  "meaning": "torneran"
+                  "meaning": "they will return"
                 },
                 {
                   "word": "ma",
@@ -14382,7 +14382,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "lontani",
                   "lemma": "lontano",
                   "pos": "adjective",
-                  "meaning": "masculine plural of lontano"
+                  "meaning": "far away"
                 }
               ]
             },
@@ -14419,7 +14419,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "vani",
                   "lemma": "vano",
                   "pos": "adjective",
-                  "meaning": "masculine plural of vano"
+                  "meaning": "vain"
                 }
               ]
             },
@@ -14432,7 +14432,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Pianti",
                   "lemma": "pianto",
                   "pos": "noun",
-                  "meaning": "plural of pianto"
+                  "meaning": "Cries"
                 },
                 {
                   "word": "perdere",
@@ -14463,7 +14463,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Pensate",
                   "lemma": "pensata",
                   "pos": "noun",
-                  "meaning": "plural of pensata"
+                  "meaning": "Think"
                 },
                 {
                   "word": "a",
@@ -14475,7 +14475,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "divertirvi",
                   "lemma": "divertirvi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive divertire with vi"
+                  "meaning": "have fun"
                 }
               ]
             }
@@ -14494,7 +14494,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Divertirci",
                   "lemma": "divertirci",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive divertire with ci"
+                  "meaning": "Have fun"
                 }
               ]
             }
@@ -14607,7 +14607,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Faranno",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "third-person plural future of fare"
+                  "meaning": "They will"
                 },
                 {
                   "word": "al",
@@ -14692,7 +14692,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "belle",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful (feminine plural)"
+                  "meaning": "beautiful"
                 }
               ]
             },
@@ -14711,7 +14711,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "fedeltà",
                   "lemma": "fedeltà",
                   "pos": "noun",
-                  "meaning": "loyalty, faithfulness, fidelity, trustworthiness, allegiance / accuracy, exactness"
+                  "meaning": "loyalty, faithfulness, fidelity, trustworthiness, allegiance"
                 },
                 {
                   "word": "d",
@@ -14735,7 +14735,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "esempi",
                   "lemma": "esempio",
                   "pos": "noun",
-                  "meaning": "plural of esempio"
+                  "meaning": "examples"
                 }
               ]
             }
@@ -14766,7 +14766,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Passaro",
                   "lemma": "Passaro",
                   "pos": "noun",
-                  "meaning": "Passaro"
+                  "meaning": "I'll pass"
                 },
                 {
                   "word": "i",
@@ -14778,7 +14778,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "tempi",
                   "lemma": "tempo",
                   "pos": "noun",
-                  "meaning": "plural of tempo"
+                  "meaning": "times"
                 }
               ]
             },
@@ -14809,7 +14809,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "favole",
                   "lemma": "favola",
                   "pos": "noun",
-                  "meaning": "plural of favola"
+                  "meaning": "fairy tales"
                 },
                 {
                   "word": "ai",
@@ -14821,7 +14821,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "bambini",
                   "lemma": "bambino",
                   "pos": "noun",
-                  "meaning": "plural of bambino"
+                  "meaning": "children"
                 }
               ]
             }
@@ -14858,7 +14858,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "soldati",
                   "lemma": "soldare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "soldiers"
                 }
               ]
             },
@@ -14877,7 +14877,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "fedeltà",
                   "lemma": "fedeltà",
                   "pos": "noun",
-                  "meaning": "loyalty, faithfulness, fidelity, trustworthiness, allegiance / accuracy, exactness"
+                  "meaning": "loyalty, faithfulness, fidelity, trustworthiness, allegiance"
                 }
               ]
             },
@@ -14989,13 +14989,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "fronde",
                   "lemma": "fronde",
                   "pos": "noun",
-                  "meaning": "archaic form of fronda"
+                  "meaning": "fronds"
                 },
                 {
                   "word": "mobili",
                   "lemma": "mobile",
                   "pos": "adjective",
-                  "meaning": "plural of mobile"
+                  "meaning": "furniture"
                 }
               ]
             },
@@ -15020,7 +15020,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "incostanti",
                   "lemma": "incostante",
                   "pos": "adjective",
-                  "meaning": "plural of incostante"
+                  "meaning": "inconstant"
                 }
               ]
             },
@@ -15077,13 +15077,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Mentite",
                   "lemma": "mentire",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "You lie"
                 },
                 {
                   "word": "lagrime",
                   "lemma": "lagrima",
                   "pos": "noun",
-                  "meaning": "plural of lagrima"
+                  "meaning": "tears"
                 }
               ]
             },
@@ -15096,13 +15096,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Fallaci",
                   "lemma": "fallace",
                   "pos": "adjective",
-                  "meaning": "plural of fallace"
+                  "meaning": "Fallacious"
                 },
                 {
                   "word": "sguardi",
                   "lemma": "sguardo",
                   "pos": "noun",
-                  "meaning": "plural of sguardo"
+                  "meaning": "looks"
                 }
               ]
             },
@@ -15115,13 +15115,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Voci",
                   "lemma": "voci",
                   "pos": "verb",
-                  "meaning": "voci"
+                  "meaning": "Voices"
                 },
                 {
                   "word": "ingannevoli",
                   "lemma": "ingannevole",
                   "pos": "adjective",
-                  "meaning": "plural of ingannevole"
+                  "meaning": "deceptive"
                 }
               ]
             },
@@ -15140,7 +15140,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "bugiardi",
                   "lemma": "bugiardo",
                   "pos": "adjective",
-                  "meaning": "masculine plural of bugiardo"
+                  "meaning": "liars"
                 }
               ]
             },
@@ -15271,7 +15271,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "dispregiano",
                   "lemma": "dispregiare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of dispregiare"
+                  "meaning": "they despise"
                 }
               ]
             },
@@ -15284,7 +15284,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Neganci",
                   "lemma": "negare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of negare (ci: us)"
+                  "meaning": "Deny us"
                 },
                 {
                   "word": "affetto",
@@ -15321,7 +15321,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "barbari",
                   "lemma": "bárbaro",
                   "pos": "adjective",
-                  "meaning": "masculine plural of bárbaro"
+                  "meaning": "barbarians"
                 }
               ]
             },
@@ -15353,7 +15353,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Paghiam",
                   "lemma": "pagare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "I pay"
                 },
                 {
                   "word": "o",
@@ -15384,7 +15384,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ugual",
                   "lemma": "ugual",
                   "pos": "adjective",
-                  "meaning": "apocopic form of uguale"
+                  "meaning": "equal"
                 },
                 {
                   "word": "moneta",
@@ -15409,7 +15409,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "malefica",
                   "lemma": "malefico",
                   "pos": "adjective",
-                  "meaning": "feminine singular of malefico"
+                  "meaning": "evil"
                 }
               ]
             },
@@ -15422,13 +15422,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Razza",
                   "lemma": "razza",
                   "pos": "verb",
-                  "meaning": "razza"
+                  "meaning": "Race"
                 },
                 {
                   "word": "indiscreta",
                   "lemma": "indiscreto",
                   "pos": "adjective",
-                  "meaning": "feminine singular of indiscreto"
+                  "meaning": "indiscreet"
                 }
               ]
             },
@@ -15441,7 +15441,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Amiam",
                   "lemma": "amare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "Amiam"
                 },
                 {
                   "word": "per",
@@ -15612,7 +15612,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Spirano",
                   "lemma": "spirare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of spirare"
+                  "meaning": "They expire"
                 },
                 {
                   "word": "queste",
@@ -15624,13 +15624,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "stanze",
                   "lemma": "stànza",
                   "pos": "noun",
-                  "meaning": "plural of stànza"
+                  "meaning": "rooms"
                 },
                 {
                   "word": "Poverette",
                   "lemma": "poveretta",
                   "pos": "noun",
-                  "meaning": "plural of poveretta"
+                  "meaning": "Poor things"
                 }
               ]
             },
@@ -15692,7 +15692,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "consolarle",
                   "lemma": "consolarle",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive consolare with le"
+                  "meaning": "console them"
                 },
                 {
                   "word": "infin",
@@ -15735,7 +15735,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "creduli",
                   "lemma": "credulo",
                   "pos": "adjective",
-                  "meaning": "masculine plural of credulo"
+                  "meaning": "credulous"
                 },
                 {
                   "word": "sposi",
@@ -15754,7 +15754,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Com'io",
                   "lemma": "Com'io",
                   "pos": "noun",
-                  "meaning": "Com'io"
+                  "meaning": "Like me"
                 },
                 {
                   "word": "loro",
@@ -15766,7 +15766,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "commisi",
                   "lemma": "commettere",
                   "pos": "verb",
-                  "meaning": "first-person singular past historic of commettere"
+                  "meaning": "I committed"
                 },
                 {
                   "word": "a",
@@ -15791,7 +15791,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Pensiam",
                   "lemma": "pensare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "I think"
                 },
                 {
                   "word": "cosa",
@@ -15858,7 +15858,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "furba",
                   "lemma": "furbo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of furbo"
+                  "meaning": "clever"
                 }
               ]
             },
@@ -15871,19 +15871,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Potrebbe",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "third-person singular conditional of potere"
+                  "meaning": "It could"
                 },
                 {
                   "word": "riconoscerli",
                   "lemma": "riconoscerli",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive riconoscere with li"
+                  "meaning": "recognize them"
                 },
                 {
                   "word": "potrebbe",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "third-person singular conditional of potere"
+                  "meaning": "could"
                 }
               ]
             },
@@ -15896,7 +15896,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Rovesciarmi",
                   "lemma": "rovesciarmi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive rovesciare with mi"
+                  "meaning": "Overturn me"
                 },
                 {
                   "word": "le",
@@ -15908,7 +15908,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "macchine",
                   "lemma": "macchina",
                   "pos": "noun",
-                  "meaning": "plural of macchina"
+                  "meaning": "machines"
                 },
                 {
                   "word": "Vedremo",
@@ -15964,7 +15964,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "regaletto",
                   "lemma": "regaletto",
                   "pos": "noun",
-                  "meaning": "regaletto"
+                  "meaning": "little gift"
                 },
                 {
                   "word": "a",
@@ -15988,7 +15988,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "zecchinetto",
                   "lemma": "zecchinetto",
                   "pos": "noun",
-                  "meaning": "alternative form of zecchinetta"
+                  "meaning": "zecchinet"
                 }
               ]
             },
@@ -16080,7 +16080,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "potria",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "could / might (poetic conditional)"
+                  "meaning": "potria"
                 }
               ]
             },
@@ -16093,7 +16093,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Metterla",
                   "lemma": "metterla",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive mettere with la"
+                  "meaning": "Put it on"
                 },
                 {
                   "word": "in",
@@ -16142,7 +16142,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Eccellente",
                   "lemma": "eccellente",
                   "pos": "adjective",
-                  "meaning": "excellent, superb, first-class / very important, prominent, high-ranking"
+                  "meaning": "excellent, superb, first-class"
                 },
                 {
                   "word": "è",
@@ -16237,7 +16237,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "batte",
                   "lemma": "batte",
                   "pos": "verb",
-                  "meaning": "batte"
+                  "meaning": "beats"
                 }
               ]
             }
@@ -16275,7 +16275,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ih",
                   "lemma": "Ih",
                   "pos": "noun",
-                  "meaning": "Ih"
+                  "meaning": "Hee"
                 }
               ]
             }
@@ -16450,7 +16450,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "fanciulla",
                   "lemma": "fanciulla",
                   "pos": "verb",
-                  "meaning": "fanciulla"
+                  "meaning": "girl"
                 }
               ]
             },
@@ -16542,7 +16542,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "osserva",
                   "lemma": "osservare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "observe"
                 }
               ]
             }
@@ -16575,7 +16575,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "dona",
                   "lemma": "dona",
                   "pos": "verb",
-                  "meaning": "dona"
+                  "meaning": "donate"
                 }
               ]
             }
@@ -16618,7 +16618,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "buona",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (feminine)"
+                  "meaning": "good"
                 }
               ]
             }
@@ -16649,7 +16649,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "vorebbe",
                   "lemma": "vorebbe",
                   "pos": "noun",
-                  "meaning": "vorebbe"
+                  "meaning": "would like"
                 }
               ]
             },
@@ -16754,7 +16754,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "fedeltà",
                   "lemma": "fedeltà",
                   "pos": "noun",
-                  "meaning": "loyalty, faithfulness, fidelity, trustworthiness, allegiance / accuracy, exactness"
+                  "meaning": "loyalty, faithfulness, fidelity, trustworthiness, allegiance"
                 }
               ]
             }
@@ -16890,7 +16890,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "perduti",
                   "lemma": "perduto",
                   "pos": "adjective",
-                  "meaning": "masculine plural of perduto"
+                  "meaning": "lost"
                 },
                 {
                   "word": "gli",
@@ -16964,7 +16964,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "pianti",
                   "lemma": "pianto",
                   "pos": "noun",
-                  "meaning": "plural of pianto"
+                  "meaning": "cry"
                 }
               ]
             },
@@ -16989,7 +16989,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "deliri",
                   "lemma": "delirare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "delusions"
                 },
                 {
                   "word": "loro",
@@ -17001,7 +17001,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "anco",
                   "lemma": "anco",
                   "pos": "adverb",
-                  "meaning": "alternative form of anche"
+                  "meaning": "again"
                 },
                 {
                   "word": "tu",
@@ -17094,7 +17094,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "consolarle",
                   "lemma": "consolarle",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive consolare with le"
+                  "meaning": "console them"
                 },
                 {
                   "word": "un",
@@ -17125,7 +17125,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "trar",
                   "lemma": "trar",
                   "pos": "verb",
-                  "meaning": "apocopic form of trarre"
+                  "meaning": "trar"
                 },
                 {
                   "word": "come",
@@ -17137,7 +17137,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "diciam",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "let's say"
                 },
                 {
                   "word": "chiodo",
@@ -17174,7 +17174,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ritrovassi",
                   "lemma": "ritrovare",
                   "pos": "verb",
-                  "meaning": "first/second-person singular imperfect subjunctive of ritrovare"
+                  "meaning": "I would find it again"
                 },
                 {
                   "word": "il",
@@ -17242,7 +17242,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "soggetti",
                   "lemma": "soggetto",
                   "pos": "adjective",
-                  "meaning": "masculine plural of soggetto"
+                  "meaning": "subjects"
                 },
                 {
                   "word": "di",
@@ -17279,7 +17279,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "provar",
                   "lemma": "provar",
                   "pos": "noun",
-                  "meaning": "provar"
+                  "meaning": "try"
                 },
                 {
                   "word": "già",
@@ -17389,7 +17389,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "riuscir",
                   "lemma": "riuscir",
                   "pos": "verb",
-                  "meaning": "apocopic form of riuscire"
+                  "meaning": "succeed"
                 }
               ]
             }
@@ -17420,7 +17420,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "dispiace",
                   "lemma": "dispiacere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of dispiacere"
+                  "meaning": "sorry"
                 }
               ]
             },
@@ -17482,7 +17482,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "udite",
                   "lemma": "udire",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "listen"
                 }
               ]
             },
@@ -17501,7 +17501,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "giovani",
                   "lemma": "giovane",
                   "pos": "adjective",
-                  "meaning": "plural of giovane"
+                  "meaning": "young people"
                 },
                 {
                   "word": "Son",
@@ -17513,7 +17513,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "belli",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful (plural)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "E",
@@ -17556,7 +17556,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "buona",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good (feminine)"
+                  "meaning": "good"
                 },
                 {
                   "word": "borsa",
@@ -17587,7 +17587,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "concorrenti",
                   "lemma": "concorrente",
                   "pos": "noun",
-                  "meaning": "plural of concorrente"
+                  "meaning": "competitors"
                 }
               ]
             }
@@ -17667,7 +17667,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "giudizio",
                   "lemma": "giudizio",
                   "pos": "noun",
-                  "meaning": "judgment, wisdom, sense / trial, proceedings, judgment, verdict"
+                  "meaning": "judgment, wisdom, sense"
                 }
               ]
             },
@@ -17798,7 +17798,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Direi",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "first-person singular conditional of dire"
+                  "meaning": "I would say"
                 },
                 {
                   "word": "di",
@@ -17846,7 +17846,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "Despinetta",
@@ -17871,7 +17871,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "presento",
                   "lemma": "presento",
                   "pos": "verb",
-                  "meaning": "presento"
+                  "meaning": "I present"
                 },
                 {
                   "word": "amici",
@@ -17902,7 +17902,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "dipende",
                   "lemma": "dipendere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "it depends"
                 },
                 {
                   "word": "che",
@@ -18050,7 +18050,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "pieni",
                   "lemma": "pieno",
                   "pos": "adjective",
-                  "meaning": "masculine plural of pieno"
+                  "meaning": "full"
                 }
               ]
             },
@@ -18075,7 +18075,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "volga",
                   "lemma": "volga",
                   "pos": "noun",
-                  "meaning": "Volga"
+                  "meaning": "vulgar"
                 },
                 {
                   "word": "a",
@@ -18112,7 +18112,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "begli",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "masculine plural of bello"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "occhi",
@@ -18161,7 +18161,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sembianze",
                   "lemma": "sembianza",
                   "pos": "noun",
-                  "meaning": "plural of sembianza"
+                  "meaning": "appearances"
                 },
                 {
                   "word": "Che",
@@ -18192,7 +18192,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "figure",
                   "lemma": "figura",
                   "pos": "noun",
-                  "meaning": "plural of figura"
+                  "meaning": "figures"
                 },
                 {
                   "word": "Che",
@@ -18204,7 +18204,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "mustacchi",
                   "lemma": "mustacchio",
                   "pos": "noun",
-                  "meaning": "plural of mustacchio"
+                  "meaning": "mustaches"
                 }
               ]
             },
@@ -18247,7 +18247,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Valacchi",
                   "lemma": "valacco",
                   "pos": "adjective",
-                  "meaning": "masculine plural of valacco"
+                  "meaning": "Vlachs"
                 }
               ]
             },
@@ -18272,7 +18272,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Turchi",
                   "lemma": "turco",
                   "pos": "adjective",
-                  "meaning": "masculine plural of turco"
+                  "meaning": "Turks"
                 },
                 {
                   "word": "son",
@@ -18405,7 +18405,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "fuor",
                   "lemma": "fuor",
                   "pos": "noun",
-                  "meaning": "fuor"
+                  "meaning": "out"
                 },
                 {
                   "word": "dell",
@@ -18430,7 +18430,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Vero",
                   "lemma": "vero",
                   "pos": "verb",
-                  "meaning": "vero"
+                  "meaning": "True"
                 },
                 {
                   "word": "antidoto",
@@ -18499,7 +18499,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "decisa",
                   "lemma": "deciso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of deciso"
+                  "meaning": "determined"
                 }
               ]
             },
@@ -18530,13 +18530,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "li/ci",
                   "lemma": "li/ci",
                   "pos": "noun",
-                  "meaning": "li/ci"
+                  "meaning": "them/us"
                 },
                 {
                   "word": "ravvisa",
                   "lemma": "ravvisare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "recognizes"
                 }
               ]
             },
@@ -18606,7 +18606,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "figure",
                   "lemma": "figura",
                   "pos": "noun",
-                  "meaning": "plural of figura"
+                  "meaning": "figures"
                 },
                 {
                   "word": "Che",
@@ -18618,7 +18618,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "mustacchi",
                   "lemma": "mustacchio",
                   "pos": "noun",
-                  "meaning": "plural of mustacchio"
+                  "meaning": "mustaches"
                 }
               ]
             },
@@ -18661,7 +18661,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Valacchi",
                   "lemma": "valacco",
                   "pos": "adjective",
-                  "meaning": "masculine plural of valacco"
+                  "meaning": "Vlachs"
                 }
               ]
             },
@@ -18686,7 +18686,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Turchi",
                   "lemma": "turco",
                   "pos": "adjective",
-                  "meaning": "masculine plural of turco"
+                  "meaning": "Turks"
                 },
                 {
                   "word": "son",
@@ -18795,7 +18795,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "istante",
                   "lemma": "istante",
                   "pos": "verb",
-                  "meaning": "istante"
+                  "meaning": "instant"
                 }
               ]
             },
@@ -18844,7 +18844,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ascondo",
                   "lemma": "ascondere",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of ascondere"
+                  "meaning": "I listen"
                 }
               ]
             }
@@ -18865,13 +18865,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ragazzaccia",
                   "lemma": "Ragazzaccia",
                   "pos": "noun",
-                  "meaning": "Ragazzaccia"
+                  "meaning": "Bad girl"
                 },
                 {
                   "word": "tracotante",
                   "lemma": "tracotante",
                   "pos": "adjective",
-                  "meaning": "alternative form of oltracotante"
+                  "meaning": "arrogant"
                 }
               ]
             },
@@ -18908,7 +18908,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "simil",
                   "lemma": "simil",
                   "pos": "noun",
-                  "meaning": "simil"
+                  "meaning": "similar"
                 },
                 {
                   "word": "gente",
@@ -18927,7 +18927,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Falli",
                   "lemma": "falli",
                   "pos": "verb",
-                  "meaning": "compound of fa', the second-person singular imperative form of fare, with li"
+                  "meaning": "Do it"
                 },
                 {
                   "word": "uscire",
@@ -18970,7 +18970,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "pentir",
                   "lemma": "pentir",
                   "pos": "noun",
-                  "meaning": "pentir"
+                  "meaning": "repent"
                 },
                 {
                   "word": "con",
@@ -19003,19 +19003,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "madame",
                   "lemma": "madama",
                   "pos": "noun",
-                  "meaning": "plural of madama"
+                  "meaning": "madame"
                 },
                 {
                   "word": "perdonate",
                   "lemma": "perdonare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "forgive me"
                 }
               ]
             },
@@ -19052,7 +19052,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "mirate",
                   "lemma": "mirato",
                   "pos": "adjective",
-                  "meaning": "feminine plural of mirato"
+                  "meaning": "targeted"
                 }
               ]
             },
@@ -19071,7 +19071,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "meschin",
                   "lemma": "meschino",
                   "pos": "adjective",
-                  "meaning": "feminine plural of meschino"
+                  "meaning": "petty"
                 },
                 {
                   "word": "di",
@@ -19089,7 +19089,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "merto",
                   "lemma": "merto",
                   "pos": "noun",
-                  "meaning": "alternative form of merito / merit"
+                  "meaning": "I'm sorry"
                 }
               ]
             },
@@ -19102,7 +19102,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Spasimanti",
                   "lemma": "spasimante",
                   "pos": "noun",
-                  "meaning": "plural of spasimante"
+                  "meaning": "Suitors"
                 },
                 {
                   "word": "adorator",
@@ -19129,7 +19129,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Giusti",
                   "lemma": "giusto",
                   "pos": "adjective",
-                  "meaning": "masculine plural of giusto"
+                  "meaning": "Right"
                 },
                 {
                   "word": "Numi",
@@ -19240,7 +19240,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "calmante",
                   "lemma": "calmare",
                   "pos": "verb",
-                  "meaning": "present participle of calmare"
+                  "meaning": "calming"
                 },
                 {
                   "word": "quello",
@@ -19271,7 +19271,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "che",
@@ -19320,7 +19320,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "piena",
                   "lemma": "piena",
                   "pos": "verb",
-                  "meaning": "piena"
+                  "meaning": "full"
                 },
                 {
                   "word": "ho",
@@ -19582,7 +19582,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "perdon",
@@ -19664,7 +19664,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sussurro",
                   "lemma": "sussurro",
                   "pos": "verb",
-                  "meaning": "sussurro"
+                  "meaning": "I whisper"
                 },
                 {
                   "word": "che",
@@ -19725,7 +19725,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "pazze",
                   "lemma": "pazzo",
                   "pos": "adjective",
-                  "meaning": "feminine plural of pazzo"
+                  "meaning": "crazy"
                 }
               ]
             },
@@ -19756,7 +19756,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ragazze",
                   "lemma": "ragazze",
                   "pos": "verb",
-                  "meaning": "ragazze"
+                  "meaning": "girls"
                 }
               ]
             },
@@ -19775,7 +19775,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sollevar",
                   "lemma": "sollevare",
                   "pos": "verb",
-                  "meaning": "to raise, lift, put up, rear, stir up, bring up, stand up / to relieve, comfort"
+                  "meaning": "to raise, lift, put up, rear, stir up, bring up, stand up"
                 },
                 {
                   "word": "il",
@@ -19800,7 +19800,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Cos'avete",
                   "lemma": "Cos'avete",
                   "pos": "noun",
-                  "meaning": "Cos'avete"
+                  "meaning": "What have you"
                 },
                 {
                   "word": "Ch",
@@ -19851,7 +19851,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Mirate",
                   "lemma": "mirato",
                   "pos": "adjective",
-                  "meaning": "feminine plural of mirato"
+                  "meaning": "Look"
                 }
               ]
             },
@@ -20042,7 +20042,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "desto",
                   "lemma": "destare",
                   "pos": "verb",
-                  "meaning": "past participle of destare"
+                  "meaning": "awake"
                 },
                 {
                   "word": "Amici",
@@ -20073,7 +20073,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "dolcissimi",
                   "lemma": "dolcissimo",
                   "pos": "adjective",
-                  "meaning": "masculine plural of dolcissimo"
+                  "meaning": "very sweet"
                 },
                 {
                   "word": "amici",
@@ -20153,7 +20153,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "How much"
                 },
                 {
                   "word": "ne",
@@ -20165,7 +20165,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "godo",
                   "lemma": "godere",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of godere"
+                  "meaning": "I enjoy it"
                 }
               ]
             },
@@ -20178,7 +20178,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Secondatemi",
                   "lemma": "secondare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative (mi: me)"
+                  "meaning": "Second me"
                 }
               ]
             }
@@ -20269,13 +20269,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "improvvisata",
                   "lemma": "improvvisato",
                   "pos": "adjective",
-                  "meaning": "feminine singular of improvvisato"
+                  "meaning": "improvised"
                 }
               ]
             }
@@ -20579,7 +20579,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "delinquenti",
                   "lemma": "delinquente",
                   "pos": "noun",
-                  "meaning": "plural of delinquente"
+                  "meaning": "delinquents"
                 },
                 {
                   "word": "ecco",
@@ -20591,7 +20591,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "madame",
                   "lemma": "madama",
                   "pos": "noun",
-                  "meaning": "plural of madama"
+                  "meaning": "madame"
                 }
               ]
             },
@@ -20715,7 +20715,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "conduce",
                   "lemma": "condurre",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of condurre"
+                  "meaning": "leads"
                 }
               ]
             }
@@ -20736,7 +20736,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Vista",
                   "lemma": "vista",
                   "pos": "verb",
-                  "meaning": "vista"
+                  "meaning": "Sight"
                 },
                 {
                   "word": "appena",
@@ -20779,7 +20779,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "fulgidissime",
                   "lemma": "fulgidissime",
                   "pos": "noun",
-                  "meaning": "fulgidissime"
+                  "meaning": "very bright"
                 },
                 {
                   "word": "pupille",
@@ -20822,7 +20822,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "faville",
                   "lemma": "favilla",
                   "pos": "noun",
-                  "meaning": "plural of favilla"
+                  "meaning": "sparks"
                 }
               ]
             }
@@ -20841,13 +20841,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Farfallette",
                   "lemma": "Farfallette",
                   "pos": "noun",
-                  "meaning": "Farfallette"
+                  "meaning": "Butterflies"
                 },
                 {
                   "word": "amorose",
                   "lemma": "amoroso",
                   "pos": "adjective",
-                  "meaning": "feminine plural of amoroso"
+                  "meaning": "loving"
                 },
                 {
                   "word": "e",
@@ -20859,7 +20859,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "agonizzanti",
                   "lemma": "agonizzante",
                   "pos": "adjective",
-                  "meaning": "plural of agonizzante"
+                  "meaning": "dying"
                 }
               ]
             }
@@ -20884,7 +20884,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "voliamo",
                   "lemma": "volare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "let's fly"
                 },
                 {
                   "word": "davanti",
@@ -20921,7 +20921,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "lati",
                   "lemma": "lato",
                   "pos": "adjective",
-                  "meaning": "masculine plural of lato"
+                  "meaning": "sides"
                 },
                 {
                   "word": "ed",
@@ -20988,7 +20988,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "metro",
                   "lemma": "metro",
                   "pos": "verb",
-                  "meaning": "metro"
+                  "meaning": "meter"
                 }
               ]
             }
@@ -21069,13 +21069,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Temerari",
                   "lemma": "temerario",
                   "pos": "adjective",
-                  "meaning": "masculine plural of temerario"
+                  "meaning": "Daredevils"
                 },
                 {
                   "word": "sortite",
                   "lemma": "sortire",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "sorties"
                 }
               ]
             },
@@ -21106,7 +21106,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "loco",
                   "lemma": "loco",
                   "pos": "verb",
-                  "meaning": "loco"
+                  "meaning": "site"
                 },
                 {
                   "word": "e",
@@ -21124,7 +21124,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "profani",
                   "lemma": "profanare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "profane"
                 }
               ]
             },
@@ -21161,13 +21161,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "infami",
                   "lemma": "infame",
                   "pos": "adjective",
-                  "meaning": "plural of infame"
+                  "meaning": "infamous"
                 },
                 {
                   "word": "detti",
                   "lemma": "detto",
                   "pos": "verb",
-                  "meaning": "masculine plural of detto"
+                  "meaning": "sayings"
                 }
               ]
             },
@@ -21216,7 +21216,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "affetti",
                   "lemma": "affetto",
                   "pos": "adjective",
-                  "meaning": "masculine plural of affetto"
+                  "meaning": "affections"
                 }
               ]
             },
@@ -21296,19 +21296,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "nostr'alme",
                   "lemma": "nostr'alme",
                   "pos": "noun",
-                  "meaning": "nostr'alme"
+                  "meaning": "our souls"
                 },
                 {
                   "word": "sedur",
                   "lemma": "sedur",
                   "pos": "noun",
-                  "meaning": "sedur"
+                  "meaning": "seduce"
                 },
                 {
                   "word": "I'intatta",
                   "lemma": "I'intatta",
                   "pos": "noun",
-                  "meaning": "I'intatta"
+                  "meaning": "I'm intact"
                 },
                 {
                   "word": "fede",
@@ -21388,7 +21388,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Saprem",
                   "lemma": "sapere",
                   "pos": "verb",
-                  "meaning": "first-person plural future of sapere"
+                  "meaning": "Saprem"
                 },
                 {
                   "word": "loro",
@@ -21655,7 +21655,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "nacque",
                   "lemma": "nascere",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of nascere"
+                  "meaning": "was born"
                 },
                 {
                   "word": "quella",
@@ -21692,7 +21692,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "piace",
                   "lemma": "piace",
                   "pos": "verb",
-                  "meaning": "piace"
+                  "meaning": "like it"
                 },
                 {
                   "word": "e",
@@ -21710,7 +21710,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "consola",
                   "lemma": "consolare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "console"
                 }
               ]
             },
@@ -21747,7 +21747,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sola",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone (feminine)"
+                  "meaning": "alone"
                 }
               ]
             },
@@ -21772,7 +21772,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cangi",
                   "lemma": "cangiare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "change"
                 },
                 {
                   "word": "affetto",
@@ -21803,7 +21803,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Rispettate",
                   "lemma": "rispettare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Respect"
                 },
                 {
                   "word": "anime",
@@ -21815,7 +21815,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ingrate",
                   "lemma": "ingrato",
                   "pos": "adjective",
-                  "meaning": "feminine plural of ingrato"
+                  "meaning": "ungrateful"
                 }
               ]
             },
@@ -21834,7 +21834,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "esempio",
                   "lemma": "esempio",
                   "pos": "verb",
-                  "meaning": "esempio"
+                  "meaning": "example"
                 },
                 {
                   "word": "di",
@@ -21877,7 +21877,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "speranza",
                   "lemma": "speranza",
                   "pos": "verb",
-                  "meaning": "speranza"
+                  "meaning": "hope"
                 }
               ]
             },
@@ -21902,13 +21902,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "renda",
                   "lemma": "rendere",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "render"
                 },
                 {
                   "word": "audaci",
                   "lemma": "audaci",
                   "pos": "verb",
-                  "meaning": "audaci"
+                  "meaning": "bold"
                 },
                 {
                   "word": "ancor",
@@ -21935,7 +21935,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "non",
@@ -21947,7 +21947,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "partite",
                   "lemma": "partito",
                   "pos": "adjective",
-                  "meaning": "feminine plural of partito"
+                  "meaning": "matches"
                 }
               ]
             }
@@ -21968,19 +21968,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "barbare",
                   "lemma": "barbaro",
                   "pos": "adjective",
-                  "meaning": "feminine plural of barbaro"
+                  "meaning": "barbaric"
                 },
                 {
                   "word": "restate",
                   "lemma": "restare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "stay"
                 }
               ]
             },
@@ -22026,7 +22026,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Aspettate",
                   "lemma": "aspettare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Wait"
                 }
               ]
             },
@@ -22051,7 +22051,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ragazze",
                   "lemma": "ragazze",
                   "pos": "verb",
-                  "meaning": "ragazze"
+                  "meaning": "girls"
                 }
               ]
             },
@@ -22094,7 +22094,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "trista",
                   "lemma": "tristo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of tristo"
+                  "meaning": "sad"
                 },
                 {
                   "word": "figura",
@@ -22133,7 +22133,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "pretendereste",
                   "lemma": "pretendere",
                   "pos": "verb",
-                  "meaning": "second-person plural conditional of pretendere"
+                  "meaning": "you would demand"
                 }
               ]
             }
@@ -22240,7 +22240,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "galantuomini",
                   "lemma": "galantuomo",
                   "pos": "noun",
-                  "meaning": "plural of galantuomo"
+                  "meaning": "gentlemen"
                 }
               ]
             },
@@ -22308,7 +22308,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "dovrei",
                   "lemma": "dovere",
                   "pos": "verb",
-                  "meaning": "first-person singular conditional of dovere"
+                  "meaning": "I should"
                 }
               ]
             }
@@ -22358,7 +22358,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sentirne",
                   "lemma": "sentirne",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive sentire with ne"
+                  "meaning": "hear about it"
                 },
                 {
                   "word": "pietà",
@@ -22531,7 +22531,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "istante",
                   "lemma": "istante",
                   "pos": "verb",
-                  "meaning": "istante"
+                  "meaning": "instant"
                 },
                 {
                   "word": "il",
@@ -22549,7 +22549,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "aprite",
                   "lemma": "aprire",
                   "pos": "verb",
-                  "meaning": "open! (plural)"
+                  "meaning": "open"
                 },
                 {
                   "word": "o",
@@ -22561,7 +22561,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "belle",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful (feminine plural)"
+                  "meaning": "beautiful"
                 }
               ]
             },
@@ -22592,7 +22592,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "facelle",
                   "lemma": "facella",
                   "pos": "noun",
-                  "meaning": "plural of facella"
+                  "meaning": "make them"
                 },
                 {
                   "word": "o",
@@ -22653,7 +22653,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "fedeli",
                   "lemma": "fedele",
                   "pos": "adjective",
-                  "meaning": "plural of fedele"
+                  "meaning": "faithful"
                 },
                 {
                   "word": "amanti",
@@ -22690,7 +22690,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ritrosi",
                   "lemma": "ritroso",
                   "pos": "adjective",
-                  "meaning": "masculine plural of ritroso"
+                  "meaning": "shy"
                 }
               ],
               "grammarNote": "Guglielmo's comic boast of their attractive physical traits and majestic mustaches."
@@ -22704,13 +22704,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Occhietti",
                   "lemma": "occhietto",
                   "pos": "noun",
-                  "meaning": "plural of occhietto"
+                  "meaning": "Little eyes"
                 },
                 {
                   "word": "vezzosi",
                   "lemma": "vezzoso",
                   "pos": "adjective",
-                  "meaning": "masculine plural of vezzoso"
+                  "meaning": "charming"
                 }
               ]
             },
@@ -22729,13 +22729,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "lampi",
                   "lemma": "lampo",
                   "pos": "noun",
-                  "meaning": "plural of lampo"
+                  "meaning": "flashes"
                 },
                 {
                   "word": "amorosi",
                   "lemma": "amoroso",
                   "pos": "adjective",
-                  "meaning": "masculine plural of amoroso"
+                  "meaning": "loving"
                 }
               ]
             },
@@ -22748,7 +22748,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Vibrate",
                   "lemma": "vibrare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Vibrate"
                 },
                 {
                   "word": "un",
@@ -22779,13 +22779,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Felici",
                   "lemma": "felice",
                   "pos": "adjective",
-                  "meaning": "plural of felice"
+                  "meaning": "Happy"
                 },
                 {
                   "word": "rendeteci",
                   "lemma": "rendere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative (ci: us)"
+                  "meaning": "give us back"
                 }
               ]
             },
@@ -22798,7 +22798,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Amate",
                   "lemma": "amare",
                   "pos": "verb",
-                  "meaning": "you love (plural)"
+                  "meaning": "Love"
                 },
                 {
                   "word": "con",
@@ -22835,7 +22835,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "felicissime",
                   "lemma": "felicissimo",
                   "pos": "adjective",
-                  "meaning": "feminine plural of felicissimo"
+                  "meaning": "very happy"
                 }
               ]
             },
@@ -22848,7 +22848,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Faremo",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "first-person plural future of fare"
+                  "meaning": "We'll do it"
                 },
                 {
                   "word": "anche",
@@ -22873,13 +22873,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Guardate",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "look! (plural)"
+                  "meaning": "Look"
                 },
                 {
                   "word": "Toccate",
                   "lemma": "toccare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Touch"
                 }
               ]
             },
@@ -22904,7 +22904,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "osservate",
                   "lemma": "osservare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "observe"
                 }
               ]
             },
@@ -22923,7 +22923,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "forti",
                   "lemma": "forte",
                   "pos": "adjective",
-                  "meaning": "plural of forte"
+                  "meaning": "strong"
                 },
                 {
                   "word": "e",
@@ -22991,7 +22991,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "merto",
                   "lemma": "merto",
                   "pos": "noun",
-                  "meaning": "alternative form of merito / merit"
+                  "meaning": "I'm sorry"
                 },
                 {
                   "word": "sia",
@@ -23041,7 +23041,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Bell'occhio",
                   "lemma": "Bell'occhio",
                   "pos": "noun",
-                  "meaning": "Bell'occhio"
+                  "meaning": "Nice eye"
                 },
                 {
                   "word": "bel",
@@ -23066,7 +23066,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Guardate",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "look! (plural)"
+                  "meaning": "Look"
                 },
                 {
                   "word": "bel",
@@ -23084,13 +23084,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "osservate",
                   "lemma": "osservare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "observe"
                 },
                 {
                   "word": "bell'occhio",
                   "lemma": "bell'occhio",
                   "pos": "noun",
-                  "meaning": "bell'occhio"
+                  "meaning": "nice eye"
                 }
               ]
             },
@@ -23103,7 +23103,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Toccate",
                   "lemma": "toccare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Touch"
                 },
                 {
                   "word": "bel",
@@ -23133,7 +23133,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "osservate",
                   "lemma": "osservare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "observe"
                 }
               ]
             },
@@ -23158,7 +23158,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "mustacchi",
                   "lemma": "mustacchio",
                   "pos": "noun",
-                  "meaning": "plural of mustacchio"
+                  "meaning": "mustaches"
                 }
               ]
             },
@@ -23196,7 +23196,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Trionfi",
                   "lemma": "trionfo",
                   "pos": "noun",
-                  "meaning": "plural of trionfo"
+                  "meaning": "Triumphs"
                 },
                 {
                   "word": "degli",
@@ -23221,7 +23221,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Pennacchi",
                   "lemma": "pennacchio",
                   "pos": "noun",
-                  "meaning": "plural of pennacchio"
+                  "meaning": "Plumes"
                 },
                 {
                   "word": "d",
@@ -23275,7 +23275,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ridete",
                   "lemma": "ridere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "laugh"
                 }
               ]
             }
@@ -23301,7 +23301,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ridiamo",
                   "lemma": "ridere",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "we laugh"
                 }
               ]
             }
@@ -23382,7 +23382,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ridete",
                   "lemma": "ridere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Laugh"
                 },
                 {
                   "word": "piano",
@@ -23413,7 +23413,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "invano",
                   "lemma": "invano",
                   "pos": "verb",
-                  "meaning": "invano"
+                  "meaning": "in vain"
                 }
               ]
             }
@@ -23444,7 +23444,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sentissero",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "third-person plural imperfect subjunctive of sentire"
+                  "meaning": "they heard"
                 }
               ]
             },
@@ -23469,7 +23469,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "scoprissero",
                   "lemma": "scoprire",
                   "pos": "verb",
-                  "meaning": "third-person plural imperfect subjunctive of scoprire"
+                  "meaning": "they discovered"
                 }
               ]
             },
@@ -23488,7 +23488,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "guasterebbe",
                   "lemma": "guastare",
                   "pos": "verb",
-                  "meaning": "third-person singular conditional of guastare"
+                  "meaning": "it would hurt"
                 }
               ]
             },
@@ -23532,7 +23532,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "che",
@@ -23588,7 +23588,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "che",
@@ -23625,7 +23625,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "scoppiar",
                   "lemma": "scoppiare",
                   "pos": "verb",
-                  "meaning": "to explode, to burst / to burst out, to break out, to explode"
+                  "meaning": "to explode, to burst"
                 }
               ]
             }
@@ -23739,13 +23739,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Dee",
                   "lemma": "dea",
                   "pos": "noun",
-                  "meaning": "plural of dea"
+                  "meaning": "Goddesses"
                 },
                 {
                   "word": "terminar",
                   "lemma": "terminar",
                   "pos": "noun",
-                  "meaning": "terminar"
+                  "meaning": "finish"
                 }
               ]
             }
@@ -23852,7 +23852,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cospettaccio",
                   "lemma": "cospettaccio",
                   "pos": "noun",
-                  "meaning": "cospettaccio"
+                  "meaning": "bad luck"
                 }
               ]
             },
@@ -23889,7 +23889,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "abbiam",
                   "lemma": "abbiam",
                   "pos": "verb",
-                  "meaning": "apocopic form of abbiamo"
+                  "meaning": "we have"
                 },
                 {
                   "word": "giusta",
@@ -23951,13 +23951,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Quanto",
                   "lemma": "quanto",
                   "pos": "verb",
-                  "meaning": "quanto"
+                  "meaning": "How much"
                 },
                 {
                   "word": "pagar",
                   "lemma": "pagar",
                   "pos": "verb",
-                  "meaning": "apocopic form of pagare"
+                  "meaning": "pay"
                 },
                 {
                   "word": "volete",
@@ -24027,7 +24027,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Pagate",
                   "lemma": "pagare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Pay"
                 },
                 {
                   "word": "la",
@@ -24060,7 +24060,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Pagate",
                   "lemma": "pagare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Pay"
                 },
                 {
                   "word": "solo",
@@ -24085,7 +24085,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "zecchini",
                   "lemma": "zecchino",
                   "pos": "noun",
-                  "meaning": "plural of zecchino"
+                  "meaning": "sequins"
                 }
               ]
             }
@@ -24106,13 +24106,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Poveri",
                   "lemma": "povero",
                   "pos": "adjective",
-                  "meaning": "masculine plural of povero"
+                  "meaning": "Poor"
                 },
                 {
                   "word": "innocentini",
                   "lemma": "innocentini",
                   "pos": "noun",
-                  "meaning": "innocentini"
+                  "meaning": "innocents"
                 }
               ]
             },
@@ -24125,7 +24125,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Venite",
                   "lemma": "venire",
                   "pos": "verb",
-                  "meaning": "come! (plural)"
+                  "meaning": "Come"
                 },
                 {
                   "word": "qua",
@@ -24168,7 +24168,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ditino",
                   "lemma": "ditino",
                   "pos": "noun",
-                  "meaning": "ditino"
+                  "meaning": "little finger"
                 },
                 {
                   "word": "in",
@@ -24280,7 +24280,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "parlerem",
                   "lemma": "parlare",
                   "pos": "verb",
-                  "meaning": "first-person plural future of parlare"
+                  "meaning": "we'll talk"
                 }
               ]
             }
@@ -24349,7 +24349,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ubbidienza",
                   "lemma": "ubbidienza",
                   "pos": "noun",
-                  "meaning": "alternative form of obbedienza"
+                  "meaning": "obedience"
                 }
               ]
             },
@@ -24374,7 +24374,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "doman",
                   "lemma": "domare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of domare"
+                  "meaning": "tomorrow"
                 },
                 {
                   "word": "mattina",
@@ -24405,7 +24405,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "soldati",
                   "lemma": "soldare",
                   "pos": "verb",
-                  "meaning": "past participle"
+                  "meaning": "soldiers"
                 },
                 {
                   "word": "e",
@@ -24417,7 +24417,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "amiam",
                   "lemma": "amare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "amiam"
                 },
                 {
                   "word": "la",
@@ -24485,13 +24485,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "attendermi",
                   "lemma": "attendermi",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive attendere with mi"
+                  "meaning": "wait for me"
                 },
                 {
                   "word": "entrambi",
                   "lemma": "entrambi",
                   "pos": "verb",
-                  "meaning": "entrambi"
+                  "meaning": "both"
                 },
                 {
                   "word": "in",
@@ -24528,7 +24528,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "manderò",
                   "lemma": "manderò",
                   "pos": "noun",
-                  "meaning": "manderò"
+                  "meaning": "I will send"
                 },
                 {
                   "word": "gli",
@@ -24540,7 +24540,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ordini",
                   "lemma": "ordine",
                   "pos": "noun",
-                  "meaning": "plural of ordine"
+                  "meaning": "orders"
                 },
                 {
                   "word": "miei",
@@ -24589,7 +24589,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "mangia",
                   "lemma": "mangia",
                   "pos": "verb",
-                  "meaning": "mangia"
+                  "meaning": "eat"
                 }
               ]
             }
@@ -24688,7 +24688,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "saporita",
                   "lemma": "saporito",
                   "pos": "adjective",
-                  "meaning": "feminine singular of saporito"
+                  "meaning": "tasty"
                 }
               ]
             }
@@ -24719,7 +24719,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "amorosa",
                   "lemma": "amoroso",
                   "pos": "adjective",
-                  "meaning": "feminine singular of amoroso"
+                  "meaning": "loving"
                 }
               ],
               "grammarNote": "Ferrando's lyrical reflection on the restorative breath of romantic devotion."
@@ -24745,7 +24745,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "tesoro",
                   "lemma": "tesoro",
                   "pos": "verb",
-                  "meaning": "tesoro"
+                  "meaning": "darling"
                 }
               ]
             },
@@ -24795,7 +24795,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "porgerà",
                   "lemma": "porgere",
                   "pos": "verb",
-                  "meaning": "third-person singular future of porgere"
+                  "meaning": "will offer"
                 }
               ]
             },
@@ -24826,7 +24826,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "nudrito",
                   "lemma": "nudrito",
                   "pos": "noun",
-                  "meaning": "nudrito"
+                  "meaning": "fed"
                 }
               ]
             },
@@ -24882,7 +24882,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "esca",
                   "lemma": "esca",
                   "pos": "verb",
-                  "meaning": "esca"
+                  "meaning": "go out"
                 },
                 {
                   "word": "migliore",
@@ -25010,7 +25010,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "costanti",
                   "lemma": "costante",
                   "pos": "adjective",
-                  "meaning": "plural of costante"
+                  "meaning": "constants"
                 },
                 {
                   "word": "in",
@@ -25114,7 +25114,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "fanciulla",
                   "lemma": "fanciulla",
                   "pos": "verb",
-                  "meaning": "fanciulla"
+                  "meaning": "girl"
                 },
                 {
                   "word": "e",
@@ -25175,7 +25175,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "fan",
                   "lemma": "fan",
                   "pos": "noun",
-                  "meaning": "fan"
+                  "meaning": "fans"
                 },
                 {
                   "word": "le",
@@ -25220,7 +25220,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "povere",
                   "lemma": "povero",
                   "pos": "adjective",
-                  "meaning": "feminine plural of povero"
+                  "meaning": "poor"
                 },
                 {
                   "word": "buffone",
@@ -25300,7 +25300,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "mosche",
                   "lemma": "mosca",
                   "pos": "noun",
-                  "meaning": "plural of mosca"
+                  "meaning": "flies"
                 }
               ]
             },
@@ -25399,7 +25399,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "finirà",
                   "lemma": "finire",
                   "pos": "verb",
-                  "meaning": "third-person singular future of finire"
+                  "meaning": "it will end"
                 }
               ]
             },
@@ -25412,7 +25412,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Vogliam",
                   "lemma": "vogliam",
                   "pos": "verb",
-                  "meaning": "apocopic form of vogliamo"
+                  "meaning": "I want"
                 },
                 {
                   "word": "sperare",
@@ -25437,13 +25437,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "faranno",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "third-person plural future of fare"
+                  "meaning": "they will"
                 },
                 {
                   "word": "giudizio",
                   "lemma": "giudizio",
                   "pos": "noun",
-                  "meaning": "judgment, wisdom, sense / trial, proceedings, judgment, verdict"
+                  "meaning": "judgment, wisdom, sense"
                 }
               ]
             }
@@ -25474,7 +25474,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "farei",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "first-person singular conditional of fare"
+                  "meaning": "I would"
                 }
               ]
             },
@@ -25499,7 +25499,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "piangon",
                   "lemma": "piangon",
                   "pos": "verb",
-                  "meaning": "apocopic form of piangono"
+                  "meaning": "they cry"
                 },
                 {
                   "word": "esse",
@@ -25517,7 +25517,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "riderei",
                   "lemma": "ridere",
                   "pos": "verb",
-                  "meaning": "first-person singular conditional of ridere"
+                  "meaning": "I would laugh"
                 }
               ]
             },
@@ -25580,7 +25580,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Guardate",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "look! (plural)"
+                  "meaning": "Look"
                 },
                 {
                   "word": "che",
@@ -25617,7 +25617,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "pigliano",
                   "lemma": "pigliare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of pigliare"
+                  "meaning": "they take"
                 },
                 {
                   "word": "due",
@@ -25703,7 +25703,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "impuntigliarla",
                   "lemma": "impuntigliarla",
                   "pos": "noun",
-                  "meaning": "impuntigliarla"
+                  "meaning": "scrutinize it"
                 }
               ]
             }
@@ -25773,7 +25773,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sola",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone (feminine)"
+                  "meaning": "alone"
                 },
                 {
                   "word": "Amor",
@@ -25785,7 +25785,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cos'è",
                   "lemma": "cos'è",
                   "pos": "noun",
-                  "meaning": "cos'è"
+                  "meaning": "what is it"
                 }
               ]
             },
@@ -25810,7 +25810,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "gusto",
                   "lemma": "gusto",
                   "pos": "verb",
-                  "meaning": "gusto"
+                  "meaning": "taste"
                 }
               ]
             },
@@ -25897,7 +25897,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "diventa",
                   "lemma": "diventare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "becomes"
                 }
               ]
             },
@@ -25916,7 +25916,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "invece",
                   "lemma": "invece",
                   "pos": "verb",
-                  "meaning": "invece"
+                  "meaning": "instead"
                 },
                 {
                   "word": "di",
@@ -25983,7 +25983,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "pazze",
                   "lemma": "pazzo",
                   "pos": "adjective",
-                  "meaning": "feminine plural of pazzo"
+                  "meaning": "crazy"
                 }
               ]
             }
@@ -26008,7 +26008,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "pazze",
                   "lemma": "pazzo",
                   "pos": "adjective",
-                  "meaning": "feminine plural of pazzo"
+                  "meaning": "crazy"
                 }
               ]
             },
@@ -26021,7 +26021,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Faranno",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "third-person plural future of fare"
+                  "meaning": "They will"
                 },
                 {
                   "word": "a",
@@ -26070,7 +26070,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sappiano",
                   "lemma": "sapere",
                   "pos": "verb",
-                  "meaning": "third-person plural present subjunctive / third-person plural imperative"
+                  "meaning": "they know"
                 }
               ]
             },
@@ -26095,7 +26095,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "amate",
                   "lemma": "amare",
                   "pos": "verb",
-                  "meaning": "you love (plural)"
+                  "meaning": "love"
                 },
                 {
                   "word": "da",
@@ -26157,7 +26157,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "riameranno",
                   "lemma": "riamare",
                   "pos": "verb",
-                  "meaning": "third-person plural future of riamare"
+                  "meaning": "they will love again"
                 }
               ]
             },
@@ -26170,7 +26170,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Diglielo",
                   "lemma": "diglielo",
                   "pos": "verb",
-                  "meaning": "compound of di, the second-person singular imperative form of dire, with glie  and lo"
+                  "meaning": "Tell him"
                 },
                 {
                   "word": "si",
@@ -26281,7 +26281,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ritornino",
                   "lemma": "ritornare",
                   "pos": "verb",
-                  "meaning": "third-person plural present subjunctive / third-person plural imperative"
+                  "meaning": "they return"
                 }
               ]
             },
@@ -26306,7 +26306,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "partiti",
                   "lemma": "partito",
                   "pos": "adjective",
-                  "meaning": "masculine plural of partito"
+                  "meaning": "parties"
                 },
                 {
                   "word": "sono",
@@ -26336,7 +26336,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sentano",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "third-person plural present subjunctive / third-person plural imperative"
+                  "meaning": "they hear"
                 }
               ]
             },
@@ -26355,7 +26355,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "tentare",
                   "lemma": "tentare",
                   "pos": "verb",
-                  "meaning": "to try, to attempt / to tempt, to lure, to attract, to entice"
+                  "meaning": "to try, to attempt"
                 },
                 {
                   "word": "si",
@@ -26367,7 +26367,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "lascino",
                   "lemma": "lasciare",
                   "pos": "verb",
-                  "meaning": "third-person plural present subjunctive / third-person plural imperative"
+                  "meaning": "let them"
                 }
               ]
             },
@@ -26392,7 +26392,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "bestioline",
                   "lemma": "bestiolina",
                   "pos": "noun",
-                  "meaning": "plural of bestiolina"
+                  "meaning": "little beasts"
                 }
               ]
             }
@@ -26454,7 +26454,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "condur",
                   "lemma": "condur",
                   "pos": "noun",
-                  "meaning": "condur"
+                  "meaning": "conduct"
                 },
                 {
                   "word": "tutta",
@@ -26534,7 +26534,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "mancar",
                   "lemma": "mancar",
                   "pos": "verb",
-                  "meaning": "apocopic form of mancare"
+                  "meaning": "miss"
                 },
                 {
                   "word": "d",
@@ -26564,7 +26564,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "menati",
                   "lemma": "menato",
                   "pos": "verb",
-                  "meaning": "masculine plural of menato"
+                  "meaning": "beaten"
                 }
               ]
             },
@@ -26577,7 +26577,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Mill'uomini",
                   "lemma": "Mill'uomini",
                   "pos": "noun",
-                  "meaning": "Mill'uomini"
+                  "meaning": "A thousand men"
                 },
                 {
                   "word": "pel",
@@ -26602,13 +26602,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Saprò",
                   "lemma": "sapere",
                   "pos": "verb",
-                  "meaning": "first-person singular future of sapere"
+                  "meaning": "I'll know"
                 },
                 {
                   "word": "menar",
                   "lemma": "menar",
                   "pos": "verb",
-                  "meaning": "apocopic form of menare"
+                  "meaning": "menar"
                 },
                 {
                   "word": "due",
@@ -26639,7 +26639,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ricchi",
                   "lemma": "ricchi",
                   "pos": "verb",
-                  "meaning": "ricchi"
+                  "meaning": "rich"
                 },
                 {
                   "word": "i",
@@ -26657,13 +26657,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "monsù",
                   "lemma": "monsù",
                   "pos": "noun",
-                  "meaning": "A title given to foreign  artists or high-ranking men during the 17th and 18th century. / mister, sir"
+                  "meaning": "A title given to foreign  artists or high-ranking men during the 17th and 18th century."
                 },
                 {
                   "word": "mustacchi",
                   "lemma": "mustacchio",
                   "pos": "noun",
-                  "meaning": "plural of mustacchio"
+                  "meaning": "mustaches"
                 }
               ]
             }
@@ -26688,7 +26688,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ricchissimi",
                   "lemma": "ricchissimo",
                   "pos": "adjective",
-                  "meaning": "masculine plural of ricchissimo"
+                  "meaning": "very rich"
                 }
               ]
             }
@@ -26751,7 +26751,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Attendendo",
                   "lemma": "attendere",
                   "pos": "verb",
-                  "meaning": "gerund of attendere"
+                  "meaning": "Waiting"
                 },
                 {
                   "word": "mi",
@@ -26825,7 +26825,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "picciola",
                   "lemma": "picciolo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of picciolo"
+                  "meaning": "small"
                 },
                 {
                   "word": "porta",
@@ -26856,7 +26856,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "riconduceteli",
                   "lemma": "ricondurre",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of ricondurre (teli: teli)"
+                  "meaning": "bring them back"
                 },
                 {
                   "word": "v",
@@ -26918,7 +26918,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "facciate",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "second-person plural present subjunctive of fare"
+                  "meaning": "facades"
                 }
               ]
             },
@@ -26955,7 +26955,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ordinerò",
                   "lemma": "ordinare",
                   "pos": "verb",
-                  "meaning": "first-person singular future of ordinare"
+                  "meaning": "I will order"
                 },
                 {
                   "word": "pria",
@@ -27047,7 +27047,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "gusto",
                   "lemma": "gusto",
                   "pos": "verb",
-                  "meaning": "gusto"
+                  "meaning": "taste"
                 },
                 {
                   "word": "ed",
@@ -27101,7 +27101,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "che",
@@ -27150,7 +27150,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cangiò",
                   "lemma": "cangiare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of cangiare"
+                  "meaning": "changed"
                 },
                 {
                   "word": "la",
@@ -27181,7 +27181,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "che",
@@ -27205,7 +27205,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "pien",
                   "lemma": "pien",
                   "pos": "adjective",
-                  "meaning": "apocopic form of pieno"
+                  "meaning": "full"
                 },
                 {
                   "word": "di",
@@ -27248,7 +27248,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ormai",
                   "lemma": "ormai",
                   "pos": "adverb",
-                  "meaning": "by now, by this time, now, at this point, by then / already, yet"
+                  "meaning": "by now, by this time, now, at this point, by then"
                 },
                 {
                   "word": "per",
@@ -27328,7 +27328,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ingrate",
                   "lemma": "ingrato",
                   "pos": "adjective",
-                  "meaning": "feminine plural of ingrato"
+                  "meaning": "ungrateful"
                 },
                 {
                   "word": "stelle",
@@ -27353,13 +27353,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sapea",
                   "lemma": "sapea",
                   "pos": "noun",
-                  "meaning": "sapea"
+                  "meaning": "he knew"
                 },
                 {
                   "word": "cos'eran",
                   "lemma": "cos'eran",
                   "pos": "noun",
-                  "meaning": "cos'eran"
+                  "meaning": "what they were"
                 },
                 {
                   "word": "pene",
@@ -27384,7 +27384,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sapea",
                   "lemma": "sapea",
                   "pos": "noun",
-                  "meaning": "sapea"
+                  "meaning": "he knew"
                 },
                 {
                   "word": "languir",
@@ -27396,7 +27396,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cos'è",
                   "lemma": "cos'è",
                   "pos": "noun",
-                  "meaning": "cos'è"
+                  "meaning": "what is it"
                 }
               ]
             },
@@ -27409,7 +27409,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "che",
@@ -27458,7 +27458,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cangiò",
                   "lemma": "cangiare",
                   "pos": "verb",
-                  "meaning": "third-person singular past historic of cangiare"
+                  "meaning": "changed"
                 },
                 {
                   "word": "la",
@@ -27489,7 +27489,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "che",
@@ -27513,7 +27513,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "pien",
                   "lemma": "pien",
                   "pos": "adjective",
-                  "meaning": "apocopic form of pieno"
+                  "meaning": "full"
                 },
                 {
                   "word": "di",
@@ -27556,7 +27556,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ormai",
                   "lemma": "ormai",
                   "pos": "adverb",
-                  "meaning": "by now, by this time, now, at this point, by then / already, yet"
+                  "meaning": "by now, by this time, now, at this point, by then"
                 },
                 {
                   "word": "per",
@@ -27603,7 +27603,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "mora",
                   "lemma": "mora",
                   "pos": "noun",
-                  "meaning": "mulberry ; fruit of a plant of the genus Morus / blackberry , and similar fruits such as loganberry; fruit of a plant of the genus Rubus"
+                  "meaning": "mulberry ; fruit of a plant of the genus Morus"
                 },
                 {
                   "word": "sì",
@@ -27621,7 +27621,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "mora",
                   "lemma": "mora",
                   "pos": "noun",
-                  "meaning": "mulberry ; fruit of a plant of the genus Morus / blackberry , and similar fruits such as loganberry; fruit of a plant of the genus Rubus"
+                  "meaning": "mulberry ; fruit of a plant of the genus Morus"
                 }
               ]
             },
@@ -27640,7 +27640,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "appagar",
                   "lemma": "appagar",
                   "pos": "verb",
-                  "meaning": "apocopic form of appagare"
+                  "meaning": "satisfy"
                 },
                 {
                   "word": "le",
@@ -27652,7 +27652,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ingrate",
                   "lemma": "ingrato",
                   "pos": "adjective",
-                  "meaning": "feminine plural of ingrato"
+                  "meaning": "ungrateful"
                 }
               ]
             }
@@ -27691,7 +27691,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "speranza",
                   "lemma": "speranza",
                   "pos": "verb",
-                  "meaning": "speranza"
+                  "meaning": "hope"
                 },
                 {
                   "word": "ancora",
@@ -27773,13 +27773,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "grida",
                   "lemma": "grida",
                   "pos": "verb",
-                  "meaning": "grida"
+                  "meaning": "he shouts"
                 },
                 {
                   "word": "orribili",
                   "lemma": "orribile",
                   "pos": "adjective",
-                  "meaning": "plural of orribile"
+                  "meaning": "horrible"
                 }
               ]
             }
@@ -27798,7 +27798,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Lasciatemi",
                   "lemma": "lasciatemi",
                   "pos": "verb",
-                  "meaning": "compound of lasciate, the second-person plural imperative form of lasciare, with mi"
+                  "meaning": "Leave me"
                 }
               ]
             }
@@ -27819,7 +27819,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Aspettate",
                   "lemma": "aspettare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Wait"
                 }
               ]
             }
@@ -27858,7 +27858,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "liberi",
                   "lemma": "libero",
                   "pos": "adjective",
-                  "meaning": "masculine plural of libero"
+                  "meaning": "free"
                 }
               ]
             },
@@ -28008,7 +28008,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "istanti",
                   "lemma": "istante",
                   "pos": "noun",
-                  "meaning": "plural of istante"
+                  "meaning": "moments"
                 }
               ]
             },
@@ -28033,7 +28033,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "toglierà",
                   "lemma": "togliere",
                   "pos": "verb",
-                  "meaning": "third-person singular future of togliere"
+                  "meaning": "will take away"
                 }
               ]
             }
@@ -28120,13 +28120,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Barbare",
                   "lemma": "barbaro",
                   "pos": "adjective",
-                  "meaning": "feminine plural of barbaro"
+                  "meaning": "Barbarous"
                 },
                 {
                   "word": "avvicinatevi",
                   "lemma": "avvicinarsi",
                   "pos": "verb",
-                  "meaning": "second-person plural imperative of avvicinarsi"
+                  "meaning": "come closer"
                 }
               ]
             },
@@ -28170,7 +28170,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Mirate",
                   "lemma": "mirato",
                   "pos": "adjective",
-                  "meaning": "feminine plural of mirato"
+                  "meaning": "Look"
                 },
                 {
                   "word": "il",
@@ -28182,7 +28182,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "triste",
                   "lemma": "triste",
                   "pos": "verb",
-                  "meaning": "triste"
+                  "meaning": "sad"
                 },
                 {
                   "word": "effetto",
@@ -28207,13 +28207,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "abbiate",
                   "lemma": "avere",
                   "pos": "verb",
-                  "meaning": "second-person plural present subjunctive / second-person plural imperative"
+                  "meaning": "have"
                 },
                 {
                   "word": "almen",
                   "lemma": "almen",
                   "pos": "adverb",
-                  "meaning": "apocopic form of almeno"
+                  "meaning": "at least"
                 },
                 {
                   "word": "pietà",
@@ -28306,7 +28306,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "che",
@@ -28367,7 +28367,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "diventa",
                   "lemma": "diventare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "becomes"
                 }
               ]
             }
@@ -28386,7 +28386,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Tremo",
                   "lemma": "tremare",
                   "pos": "verb",
-                  "meaning": "first-person singular present indicative of tremare"
+                  "meaning": "I tremble"
                 },
                 {
                   "word": "le",
@@ -28398,7 +28398,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "fibre",
                   "lemma": "fibra",
                   "pos": "noun",
-                  "meaning": "plural of fibra"
+                  "meaning": "fibers"
                 },
                 {
                   "word": "e",
@@ -28441,7 +28441,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "mancar",
                   "lemma": "mancar",
                   "pos": "verb",
-                  "meaning": "apocopic form of mancare"
+                  "meaning": "miss"
                 },
                 {
                   "word": "si",
@@ -28453,7 +28453,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "senta",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "first/second/third-person singular present subjunctive / third-person singular imperative"
+                  "meaning": "listen"
                 }
               ]
             },
@@ -28515,7 +28515,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Accenti",
                   "lemma": "accento",
                   "pos": "noun",
-                  "meaning": "plural of accento"
+                  "meaning": "Accents"
                 },
                 {
                   "word": "articolar",
@@ -28560,7 +28560,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "vicini",
                   "lemma": "vicino",
                   "pos": "noun",
-                  "meaning": "plural of vicino"
+                  "meaning": "neighbors"
                 }
               ]
             },
@@ -28585,7 +28585,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "meschinelli",
                   "lemma": "meschinelli",
                   "pos": "noun",
-                  "meaning": "meschinelli"
+                  "meaning": "petty"
                 }
               ]
             },
@@ -28666,7 +28666,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "accorrete",
                   "lemma": "accorrere",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "hurry"
                 },
                 {
                   "word": "gente",
@@ -28806,7 +28806,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Morti",
                   "lemma": "morte",
                   "pos": "noun",
-                  "meaning": "plural of morte / plural of morto"
+                  "meaning": "Dead"
                 },
                 {
                   "word": "i",
@@ -28818,7 +28818,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "meschini",
                   "lemma": "meschino",
                   "pos": "noun",
-                  "meaning": "plural of meschino"
+                  "meaning": "mean"
                 },
                 {
                   "word": "io",
@@ -28849,7 +28849,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "prossimi",
                   "lemma": "prossimo",
                   "pos": "adjective",
-                  "meaning": "masculine plural of prossimo"
+                  "meaning": "next"
                 },
                 {
                   "word": "a",
@@ -28882,7 +28882,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "che",
@@ -28906,7 +28906,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "vero",
                   "lemma": "vero",
                   "pos": "verb",
-                  "meaning": "vero"
+                  "meaning": "true"
                 }
               ]
             },
@@ -28919,13 +28919,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Furenti",
                   "lemma": "furente",
                   "pos": "adjective",
-                  "meaning": "plural of furente"
+                  "meaning": "Furious"
                 },
                 {
                   "word": "disperati",
                   "lemma": "disperato",
                   "pos": "adjective",
-                  "meaning": "masculine plural of disperato"
+                  "meaning": "desperate"
                 }
               ]
             },
@@ -28950,7 +28950,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "avvelenati",
                   "lemma": "avvelenato",
                   "pos": "verb",
-                  "meaning": "masculine plural of avvelenato"
+                  "meaning": "poisoned"
                 }
               ]
             },
@@ -28994,7 +28994,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Abbandonar",
                   "lemma": "abbandonar",
                   "pos": "verb",
-                  "meaning": "apocopic form of abbandonare"
+                  "meaning": "Give up"
                 },
                 {
                   "word": "i",
@@ -29006,7 +29006,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "miseri",
                   "lemma": "misero",
                   "pos": "adjective",
-                  "meaning": "masculine plural of misero"
+                  "meaning": "miserable"
                 }
               ]
             },
@@ -29019,7 +29019,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Saria",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "would be (poetic conditional)"
+                  "meaning": "Saria"
                 },
                 {
                   "word": "per",
@@ -29050,7 +29050,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Soccorrerli",
                   "lemma": "soccorrerli",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive soccorrere with li"
+                  "meaning": "Rescue them"
                 },
                 {
                   "word": "bisogna",
@@ -29155,7 +29155,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "pietose",
                   "lemma": "pietoso",
                   "pos": "adjective",
-                  "meaning": "feminine plural of pietoso"
+                  "meaning": "pitiful"
                 },
                 {
                   "word": "mani",
@@ -29235,7 +29235,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "correte",
                   "lemma": "correte",
                   "pos": "noun",
-                  "meaning": "run (imperative)"
+                  "meaning": "run"
                 }
               ]
             },
@@ -29254,7 +29254,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "medico",
                   "lemma": "medico",
                   "pos": "verb",
-                  "meaning": "medico"
+                  "meaning": "doctor"
                 },
                 {
                   "word": "un",
@@ -29279,7 +29279,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Voliamo",
                   "lemma": "volare",
                   "pos": "verb",
-                  "meaning": "first-person plural present indicative/subjunctive / first-person plural imperative"
+                  "meaning": "Let's fly"
                 },
                 {
                   "word": "a",
@@ -29324,7 +29324,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cimento",
                   "lemma": "cimento",
                   "pos": "noun",
-                  "meaning": "mixture or concoction used by goldsmiths to purify or assay precious metals / trial"
+                  "meaning": "mixture or concoction used by goldsmiths to purify or assay precious metals"
                 },
                 {
                   "word": "è",
@@ -29386,7 +29386,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "potea",
                   "lemma": "potea",
                   "pos": "noun",
-                  "meaning": "potea"
+                  "meaning": "could"
                 },
                 {
                   "word": "trovar",
@@ -29417,7 +29417,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / fair (feminine)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "commediola",
@@ -29448,7 +29448,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "potea",
                   "lemma": "potea",
                   "pos": "noun",
-                  "meaning": "potea"
+                  "meaning": "could"
                 },
                 {
                   "word": "trovar",
@@ -29467,7 +29467,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 }
               ]
             }
@@ -29488,7 +29488,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Sospiran",
                   "lemma": "sospiran",
                   "pos": "verb",
-                  "meaning": "apocopic form of sospirano"
+                  "meaning": "They sigh"
                 },
                 {
                   "word": "gli",
@@ -29500,7 +29500,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "infelici",
                   "lemma": "infelice",
                   "pos": "adjective",
-                  "meaning": "plural of infelice"
+                  "meaning": "unhappy"
                 }
               ]
             }
@@ -29595,7 +29595,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "dolenti",
                   "lemma": "dolente",
                   "pos": "verb",
-                  "meaning": "plural of dolente"
+                  "meaning": "sore"
                 }
               ]
             },
@@ -29614,13 +29614,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "potriali",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "third-person singular conditional of potere (li: them)"
+                  "meaning": "potrials"
                 },
                 {
                   "word": "abbandonar",
                   "lemma": "abbandonar",
                   "pos": "verb",
-                  "meaning": "apocopic form of abbandonare"
+                  "meaning": "abandon"
                 }
               ]
             }
@@ -29645,13 +29645,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "figure",
                   "lemma": "figura",
                   "pos": "noun",
-                  "meaning": "plural of figura"
+                  "meaning": "figures"
                 },
                 {
                   "word": "interessanti",
                   "lemma": "interessante",
                   "pos": "adjective",
-                  "meaning": "plural of interessante"
+                  "meaning": "interesting"
                 }
               ]
             }
@@ -29678,7 +29678,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "farci",
                   "lemma": "farci",
                   "pos": "verb",
-                  "meaning": "compound of the infinitive fare with ci / to simulate; to act; to pretend"
+                  "meaning": "do it"
                 },
                 {
                   "word": "un",
@@ -29723,7 +29723,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "freddissima",
                   "lemma": "freddissimo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of freddissimo"
+                  "meaning": "very cold"
                 },
                 {
                   "word": "la",
@@ -29754,13 +29754,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Fredda",
                   "lemma": "freddo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of freddo"
+                  "meaning": "Cold"
                 },
                 {
                   "word": "fredda",
                   "lemma": "freddo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of freddo"
+                  "meaning": "cold"
                 },
                 {
                   "word": "è",
@@ -29840,7 +29840,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "gliel",
                   "lemma": "gliel",
                   "pos": "pronoun",
-                  "meaning": "apocopic form of glielo"
+                  "meaning": "give it to him"
                 },
                 {
                   "word": "sento",
@@ -29871,7 +29871,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "batte",
                   "lemma": "batte",
                   "pos": "verb",
-                  "meaning": "batte"
+                  "meaning": "beats"
                 },
                 {
                   "word": "lento",
@@ -29902,7 +29902,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "se",
@@ -29914,7 +29914,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "tarda",
                   "lemma": "tardo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of tardo"
+                  "meaning": "late"
                 },
                 {
                   "word": "ancor",
@@ -29932,7 +29932,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "aita",
                   "lemma": "aitare",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative / second-person singular imperative"
+                  "meaning": "help"
                 }
               ]
             },
@@ -30006,7 +30006,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "domestiche",
                   "lemma": "domestico",
                   "pos": "adjective",
-                  "meaning": "feminine plural of domestico"
+                  "meaning": "domestic"
                 },
                 {
                   "word": "e",
@@ -30018,7 +30018,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "trattabili",
                   "lemma": "trattabile",
                   "pos": "adjective",
-                  "meaning": "plural of trattabile"
+                  "meaning": "negotiable"
                 }
               ]
             },
@@ -30043,7 +30043,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "diventate",
                   "lemma": "diventare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "become"
                 }
               ]
             },
@@ -30123,7 +30123,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "terminar",
                   "lemma": "terminar",
                   "pos": "noun",
-                  "meaning": "terminar"
+                  "meaning": "finish"
                 }
               ]
             }
@@ -30144,7 +30144,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Poverini",
                   "lemma": "poverino",
                   "pos": "noun",
-                  "meaning": "plural of poverino"
+                  "meaning": "Poor things"
                 },
                 {
                   "word": "La",
@@ -30181,13 +30181,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "farebbe",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "third-person singular conditional of fare"
+                  "meaning": "would do"
                 },
                 {
                   "word": "lagrimar",
                   "lemma": "lagrimare",
                   "pos": "verb",
-                  "meaning": "alternative form of lacrimare"
+                  "meaning": "weep"
                 }
               ]
             }
@@ -30227,7 +30227,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "medico",
                   "lemma": "medico",
                   "pos": "verb",
-                  "meaning": "medico"
+                  "meaning": "doctor"
                 }
               ]
             },
@@ -30246,7 +30246,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "belle",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful (feminine plural)"
+                  "meaning": "beautiful"
                 }
               ]
             }
@@ -30296,7 +30296,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "trista",
                   "lemma": "tristo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of tristo"
+                  "meaning": "sad"
                 },
                 {
                   "word": "pelle",
@@ -30323,13 +30323,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Salvete",
                   "lemma": "Salvete",
                   "pos": "noun",
-                  "meaning": "Salvete"
+                  "meaning": "Hello"
                 },
                 {
                   "word": "amabiles",
                   "lemma": "amabiles",
                   "pos": "noun",
-                  "meaning": "amabiles"
+                  "meaning": "amiables"
                 }
               ]
             },
@@ -30342,7 +30342,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Buonae",
                   "lemma": "Buonae",
                   "pos": "noun",
-                  "meaning": "Buonae"
+                  "meaning": "Good"
                 },
                 {
                   "word": "puellae",
@@ -30429,7 +30429,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "comandano",
                   "lemma": "comandare",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of comandare"
+                  "meaning": "they command"
                 }
               ]
             },
@@ -30621,7 +30621,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "linguaggi",
                   "lemma": "linguaggio",
                   "pos": "noun",
-                  "meaning": "plural of linguaggio"
+                  "meaning": "languages"
                 }
               ]
             },
@@ -30646,7 +30646,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "conservi",
                   "lemma": "conservare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "keep"
                 }
               ]
             },
@@ -30665,7 +30665,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "miserabili",
                   "lemma": "miserabile",
                   "pos": "noun",
-                  "meaning": "plural of miserabile"
+                  "meaning": "miserable"
                 }
               ]
             },
@@ -30690,7 +30690,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "osservi",
                   "lemma": "osservare",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / first/second/third-person singular present subjunctive"
+                  "meaning": "observe"
                 }
               ]
             },
@@ -30721,7 +30721,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "tossico",
                   "lemma": "tossico",
                   "pos": "verb",
-                  "meaning": "tossico"
+                  "meaning": "toxic"
                 }
               ]
             },
@@ -30833,7 +30833,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "bisognami",
                   "lemma": "bisogna",
                   "pos": "verb",
-                  "meaning": "thing, matter, affair / necessity, requirement, need (mi: me)"
+                  "meaning": "thing, matter, affair"
                 }
               ]
             },
@@ -30927,7 +30927,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "calda",
                   "lemma": "caldo",
                   "pos": "adjective",
-                  "meaning": "feminine singular of caldo"
+                  "meaning": "hot"
                 },
                 {
                   "word": "o",
@@ -30939,7 +30939,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "frigida",
                   "lemma": "frigido",
                   "pos": "adjective",
-                  "meaning": "feminine singular of frigido"
+                  "meaning": "frigid"
                 }
               ]
             },
@@ -30958,7 +30958,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "poca",
                   "lemma": "poco",
                   "pos": "particle",
-                  "meaning": "feminine singular of poco"
+                  "meaning": "little"
                 },
                 {
                   "word": "o",
@@ -30970,7 +30970,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "molta",
                   "lemma": "molto",
                   "pos": "particle",
-                  "meaning": "feminine singular of molto"
+                  "meaning": "a lot"
                 }
               ]
             },
@@ -31014,7 +31014,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Bebberla",
                   "lemma": "Bebberla",
                   "pos": "noun",
-                  "meaning": "Bebberla"
+                  "meaning": "Drink it"
                 },
                 {
                   "word": "o",
@@ -31121,7 +31121,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "bebbero",
                   "lemma": "bebbero",
                   "pos": "noun",
-                  "meaning": "bebbero"
+                  "meaning": "they drank"
                 }
               ]
             },
@@ -31183,7 +31183,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sorso",
                   "lemma": "sorso",
                   "pos": "verb",
-                  "meaning": "sorso"
+                  "meaning": "sip"
                 }
               ]
             },
@@ -31208,7 +31208,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "mandar",
                   "lemma": "mandar",
                   "pos": "verb",
-                  "meaning": "apocopic form of mandare"
+                  "meaning": "send"
                 },
                 {
                   "word": "giù",
@@ -31245,7 +31245,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "affannate",
                   "lemma": "affannare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "breathless"
                 }
               ]
             },
@@ -31270,7 +31270,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "turbate",
                   "lemma": "turbare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "upset"
                 }
               ]
             },
@@ -31363,7 +31363,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ferro",
                   "lemma": "ferro",
                   "pos": "verb",
-                  "meaning": "ferro"
+                  "meaning": "iron"
                 }
               ]
             },
@@ -31388,7 +31388,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "fornita",
                   "lemma": "fornito",
                   "pos": "verb",
-                  "meaning": "feminine singular of fornito"
+                  "meaning": "provided"
                 }
               ]
             }
@@ -31463,7 +31463,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "mesmerica",
                   "lemma": "mesmerico",
                   "pos": "adjective",
-                  "meaning": "feminine singular of mesmerico"
+                  "meaning": "mesmeric"
                 }
               ]
             },
@@ -31569,7 +31569,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Francia",
                   "lemma": "francia",
                   "pos": "verb",
-                  "meaning": "francia"
+                  "meaning": "France"
                 },
                 {
                   "word": "fu",
@@ -31608,7 +31608,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "muovono",
                   "lemma": "muovere",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of muovere"
+                  "meaning": "they move"
                 }
               ]
             },
@@ -31621,13 +31621,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Torcono",
                   "lemma": "torcere",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of torcere"
+                  "meaning": "They twist"
                 },
                 {
                   "word": "scuotono",
                   "lemma": "scuotere",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of scuotere"
+                  "meaning": "they shake"
                 }
               ]
             },
@@ -31677,7 +31677,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "percuotono",
                   "lemma": "percuotere",
                   "pos": "verb",
-                  "meaning": "third-person plural present indicative of percuotere"
+                  "meaning": "they strike"
                 }
               ]
             }
@@ -31696,7 +31696,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "lor",
@@ -31727,7 +31727,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Tenete",
                   "lemma": "tenete",
                   "pos": "verb",
-                  "meaning": "tenete"
+                  "meaning": "Here"
                 },
                 {
                   "word": "su",
@@ -31752,7 +31752,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Eccoci",
                   "lemma": "eccoci",
                   "pos": "verb",
-                  "meaning": "eccoci"
+                  "meaning": "Here we are"
                 },
                 {
                   "word": "pronte",
@@ -31779,7 +31779,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Tenete",
                   "lemma": "tenete",
                   "pos": "verb",
-                  "meaning": "tenete"
+                  "meaning": "Here"
                 },
                 {
                   "word": "forte",
@@ -31798,7 +31798,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Corraggio",
                   "lemma": "Corraggio",
                   "pos": "noun",
-                  "meaning": "Corraggio"
+                  "meaning": "Courage"
                 },
                 {
                   "word": "or",
@@ -31810,7 +31810,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "liberi",
                   "lemma": "libero",
                   "pos": "adjective",
-                  "meaning": "masculine plural of libero"
+                  "meaning": "free"
                 }
               ]
             },
@@ -31872,7 +31872,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "loco",
                   "lemma": "loco",
                   "pos": "verb",
-                  "meaning": "loco"
+                  "meaning": "site"
                 },
                 {
                   "word": "è",
@@ -32007,7 +32007,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Citerea",
                   "lemma": "Citerea",
                   "pos": "noun",
-                  "meaning": "Citerea"
+                  "meaning": "Cytherea"
                 }
               ]
             },
@@ -32075,7 +32075,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ravviso",
                   "lemma": "ravviso",
                   "pos": "verb",
-                  "meaning": "ravviso"
+                  "meaning": "notice"
                 },
                 {
                   "word": "al",
@@ -32167,7 +32167,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sola",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone (feminine)"
+                  "meaning": "alone"
                 },
                 {
                   "word": "è",
@@ -32218,7 +32218,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "effetti",
                   "lemma": "effetto",
                   "pos": "noun",
-                  "meaning": "plural of effetto"
+                  "meaning": "effects"
                 },
                 {
                   "word": "ancor",
@@ -32255,7 +32255,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "abbiate",
                   "lemma": "avere",
                   "pos": "verb",
-                  "meaning": "second-person plural present subjunctive / second-person plural imperative"
+                  "meaning": "have"
                 },
                 {
                   "word": "alcun",
@@ -32310,7 +32310,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "smorfie",
                   "lemma": "smorfia",
                   "pos": "noun",
-                  "meaning": "plural of smorfia"
+                  "meaning": "grimaces"
                 }
               ]
             },
@@ -32372,7 +32372,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "voglia",
                   "lemma": "voglia",
                   "pos": "verb",
-                  "meaning": "voglia"
+                  "meaning": "desire"
                 },
                 {
                   "word": "ch",
@@ -32415,7 +32415,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "polmon",
                   "lemma": "polmon",
                   "pos": "noun",
-                  "meaning": "apocopic form of polmone"
+                  "meaning": "lung"
                 },
                 {
                   "word": "mi",
@@ -32464,7 +32464,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "bell'idol",
                   "lemma": "bell'idol",
                   "pos": "noun",
-                  "meaning": "bell'idol"
+                  "meaning": "beautiful idol"
                 },
                 {
                   "word": "mio",
@@ -32509,7 +32509,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "poss'io",
                   "lemma": "poss'io",
                   "pos": "noun",
-                  "meaning": "poss'io"
+                  "meaning": "I can"
                 }
               ]
             }
@@ -32528,7 +32528,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Volgi",
                   "lemma": "volgere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative / second-person singular imperative"
+                  "meaning": "Turn"
                 },
                 {
                   "word": "a",
@@ -32552,13 +32552,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "luci",
                   "lemma": "lucere",
                   "pos": "verb",
-                  "meaning": "second-person singular present indicative of lucere"
+                  "meaning": "lights"
                 },
                 {
                   "word": "liete",
                   "lemma": "lieto",
                   "pos": "adjective",
-                  "meaning": "feminine plural of lieto"
+                  "meaning": "happy"
                 }
               ]
             }
@@ -32585,7 +32585,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "poch'ore",
                   "lemma": "poch'ore",
                   "pos": "noun",
-                  "meaning": "poch'ore"
+                  "meaning": "a few hours"
                 },
                 {
                   "word": "lo",
@@ -32641,7 +32641,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Finirà",
                   "lemma": "finire",
                   "pos": "verb",
-                  "meaning": "third-person singular future of finire"
+                  "meaning": "It will end"
                 },
                 {
                   "word": "quel",
@@ -32666,7 +32666,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Torneranno",
                   "lemma": "tornare",
                   "pos": "verb",
-                  "meaning": "third-person plural future of tornare"
+                  "meaning": "They will return"
                 },
                 {
                   "word": "al",
@@ -32684,7 +32684,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "umor",
                   "lemma": "umor",
                   "pos": "noun",
-                  "meaning": "apocopic form of umore"
+                  "meaning": "humor"
                 }
               ]
             }
@@ -32703,7 +32703,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Dammi",
                   "lemma": "dammi",
                   "pos": "verb",
-                  "meaning": "dammi"
+                  "meaning": "Give me"
                 },
                 {
                   "word": "un",
@@ -32733,7 +32733,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "tesoro",
                   "lemma": "tesoro",
                   "pos": "verb",
-                  "meaning": "tesoro"
+                  "meaning": "darling"
                 }
               ]
             },
@@ -32834,7 +32834,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Secondate",
                   "lemma": "secondare",
                   "pos": "verb",
-                  "meaning": "second-person plural present indicative / second-person plural imperative"
+                  "meaning": "Seconded"
                 }
               ]
             },
@@ -32865,7 +32865,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "bontate",
                   "lemma": "bontate",
                   "pos": "noun",
-                  "meaning": "alternative form of bontà"
+                  "meaning": "goodness"
                 }
               ]
             }
@@ -32884,7 +32884,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "noun",
-                  "meaning": "ah"
+                  "meaning": "Oh"
                 },
                 {
                   "word": "che",
@@ -32908,7 +32908,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "richiede",
                   "lemma": "richiedere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of richiedere"
+                  "meaning": "requires"
                 }
               ]
             },
@@ -32958,7 +32958,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Oltraggiata",
                   "lemma": "oltraggiato",
                   "pos": "verb",
-                  "meaning": "feminine singular of oltraggiato"
+                  "meaning": "Outraged"
                 },
                 {
                   "word": "è",
@@ -32995,7 +32995,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Oltraggiato",
                   "lemma": "oltraggiare",
                   "pos": "verb",
-                  "meaning": "past participle of oltraggiare"
+                  "meaning": "Outraged"
                 },
                 {
                   "word": "è",
@@ -33032,13 +33032,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Disperati",
                   "lemma": "disperato",
                   "pos": "adjective",
-                  "meaning": "masculine plural of disperato"
+                  "meaning": "Desperate"
                 },
                 {
                   "word": "attossicati",
                   "lemma": "attossicato",
                   "pos": "verb",
-                  "meaning": "masculine plural of attossicato"
+                  "meaning": "poisoned"
                 }
               ]
             },
@@ -33106,7 +33106,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "pentirete",
                   "lemma": "pentirsi",
                   "pos": "verb",
-                  "meaning": "second-person plural future of pentirsi"
+                  "meaning": "you will regret"
                 }
               ]
             },
@@ -33131,7 +33131,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cresce",
                   "lemma": "crescere",
                   "pos": "verb",
-                  "meaning": "third-person singular present indicative of crescere"
+                  "meaning": "grows"
                 },
                 {
                   "word": "il",
@@ -33174,7 +33174,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "quadretto",
                   "lemma": "quadro",
                   "pos": "noun",
-                  "meaning": "diminutive of quadro / small square"
+                  "meaning": "little picture"
                 },
                 {
                   "word": "più",
@@ -33309,7 +33309,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ira",
                   "lemma": "ira",
                   "pos": "verb",
-                  "meaning": "ira"
+                  "meaning": "anger"
                 },
                 {
                   "word": "e",
@@ -33440,7 +33440,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "quadretto",
                   "lemma": "quadro",
                   "pos": "noun",
-                  "meaning": "diminutive of quadro / small square"
+                  "meaning": "little picture"
                 },
                 {
                   "word": "più",
@@ -33575,7 +33575,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ira",
                   "lemma": "ira",
                   "pos": "verb",
-                  "meaning": "ira"
+                  "meaning": "anger"
                 },
                 {
                   "word": "e",
@@ -33643,7 +33643,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Terminasse",
                   "lemma": "terminare",
                   "pos": "verb",
-                  "meaning": "third-person singular imperfect subjunctive of terminare"
+                  "meaning": "Finished"
                 },
                 {
                   "word": "in",
@@ -33667,7 +33667,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "amor",
                   "lemma": "amor",
                   "pos": "noun",
-                  "meaning": "apocopic form of amore"
+                  "meaning": "love"
                 }
               ]
             }
