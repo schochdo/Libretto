@@ -45,7 +45,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -57,7 +57,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -75,7 +75,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -164,7 +164,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -246,7 +246,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -264,7 +264,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -339,7 +339,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -391,7 +391,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -441,7 +441,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -486,7 +486,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -505,7 +505,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -556,7 +556,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -568,7 +568,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -590,7 +590,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s1_c13_l1",
               "original": "Questa è la cameriera",
-              "literal": "This is the waitress",
+              "literal": "This is the maid",
               "tokens": [
                 {
                   "word": "Questa",
@@ -607,7 +607,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -621,7 +621,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s1_c13_l2",
               "original": "che della vostra sposa",
-              "literal": "than your bride",
+              "literal": "who of your bride",
               "tokens": [
                 {
                   "word": "che",
@@ -683,12 +683,12 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s1_c13_l4",
               "original": "Il cuoco... il servitor...",
-              "literal": "The cook... the waiter...",
+              "literal": "The cook... the manservant...",
               "tokens": [
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -700,7 +700,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -764,7 +764,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "I",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -786,7 +786,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s1_c15_l1",
               "original": "Miss Nuvola leggiera.",
-              "literal": "Miss Cloud light.",
+              "literal": "Miss Light Cloud.",
               "tokens": [
                 {
                   "word": "Miss",
@@ -822,7 +822,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -894,12 +894,12 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s1_c16_l2",
               "original": "Il riso è frutto e fiore.",
-              "literal": "Rice is fruit and flower.",
+              "literal": "Laughter is fruit and flower.",
               "tokens": [
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -948,7 +948,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -968,7 +968,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s1_c16_l4",
               "original": "dei crucci la trama",
-              "literal": "of the plot's worries",
+              "literal": "the web of sorrows",
               "tokens": [
                 {
                   "word": "dei",
@@ -985,7 +985,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -999,7 +999,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s1_c16_l5",
               "original": "smaglia il sorriso.",
-              "literal": "the smile fades.",
+              "literal": "a smile unravels.",
               "tokens": [
                 {
                   "word": "smaglia",
@@ -1010,7 +1010,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1047,7 +1047,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1178,7 +1178,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1198,7 +1198,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s1_c16_l12",
               "original": "dei crucci la trama",
-              "literal": "of the plot's worries",
+              "literal": "the web of sorrows",
               "tokens": [
                 {
                   "word": "dei",
@@ -1215,7 +1215,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -1229,7 +1229,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s1_c16_l13",
               "original": "smaglia il sorriso.",
-              "literal": "the smile fades.",
+              "literal": "a smile unravels.",
               "tokens": [
                 {
                   "word": "smaglia",
@@ -1240,7 +1240,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1267,7 +1267,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -1285,13 +1285,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
                   "word": "par",
                   "lemma": "par",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "seems / appears / equal"
                 },
                 {
@@ -1335,7 +1335,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -1359,7 +1359,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -1454,7 +1454,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -1522,7 +1522,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1541,7 +1541,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1559,7 +1559,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -1584,7 +1584,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -1614,7 +1614,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1669,7 +1669,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1696,7 +1696,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -1708,7 +1708,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -1720,7 +1720,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -1757,7 +1757,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -1769,7 +1769,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -1812,7 +1812,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1825,8 +1825,8 @@ export const butterflyAct1: Act = {
             },
             {
               "id": "a1_s1_c24_l4",
-              "original": "Mettiam fara gli ascendenti...",
-              "literal": "Let's put the ascendants...",
+              "original": "Mettiam fra gli ascendenti...",
+              "literal": "Let's put among the ascendants...",
               "tokens": [
                 {
                   "word": "Mettiam",
@@ -1843,7 +1843,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -1868,7 +1868,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1880,7 +1880,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -1967,7 +1967,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -2012,7 +2012,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -2085,12 +2085,12 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s1_c27_l1",
               "original": "Il Consol sale.",
-              "literal": "The Consol goes up.",
+              "literal": "The Consul is coming up.",
               "tokens": [
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2148,7 +2148,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -2347,7 +2347,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2359,7 +2359,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2392,7 +2392,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -2416,7 +2416,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -2460,7 +2460,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -2472,7 +2472,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -2497,7 +2497,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
@@ -2521,7 +2521,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -2533,7 +2533,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2547,7 +2547,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s1_c38_l3",
               "original": "Sono in questo paese elastici del par, case e contratti.",
-              "literal": "They are in this country par elastics, houses and contracts.",
+              "literal": "In this country, houses and contracts are equally elastic.",
               "tokens": [
                 {
                   "word": "Sono",
@@ -2558,7 +2558,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -2588,7 +2588,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "par",
                   "lemma": "par",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "seems / appears / equal"
                 },
                 {
@@ -2710,7 +2710,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -2761,7 +2761,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -2792,7 +2792,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -2822,7 +2822,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -2865,7 +2865,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2896,7 +2896,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -2908,7 +2908,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -2933,7 +2933,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2957,7 +2957,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -2977,7 +2977,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s2_c4_l3",
               "original": "Così mi sposo all'uso giapponese",
-              "literal": "So I follow the Japanese way",
+              "literal": "Thus I marry in the Japanese manner",
               "tokens": [
                 {
                   "word": "Così",
@@ -2988,7 +2988,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -3025,7 +3025,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -3045,7 +3045,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s2_c4_l5",
               "original": "Salvo a prosciogliermi ogni mese.",
-              "literal": "Unless I get acquitted every month.",
+              "literal": "Subject to releasing myself every month.",
               "tokens": [
                 {
                   "word": "Salvo",
@@ -3056,7 +3056,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -3099,7 +3099,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -3206,7 +3206,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -3233,7 +3233,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -3245,7 +3245,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -3270,7 +3270,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -3319,7 +3319,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -3356,7 +3356,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -3374,7 +3374,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -3411,7 +3411,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -3430,13 +3430,13 @@ export const butterflyAct1: Act = {
           "lines": [
             {
               "id": "a1_s2_c10_l1",
-              "original": "(con viva impazienza, allontanadosi)",
+              "original": "(con viva impazienza, allontanandosi)",
               "literal": "(with great impatience, walking away)",
               "tokens": [
                 {
                   "word": "con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
@@ -3504,7 +3504,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -3534,7 +3534,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -3571,7 +3571,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -3585,7 +3585,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s2_c11_l2",
               "original": "Sareste addirittura cotto?",
-              "literal": "Would you even be cooked?",
+              "literal": "Are you downright smitten?",
               "tokens": [
                 {
                   "word": "Sareste",
@@ -3670,7 +3670,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -3684,7 +3684,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s2_c12_l3",
               "original": "Amore o grillo, dir non saprei.",
-              "literal": "Love or cricket, I don't know.",
+              "literal": "Love or whim, I couldn't say.",
               "tokens": [
                 {
                   "word": "Amore",
@@ -3707,7 +3707,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "dir",
                   "lemma": "dir",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "to say"
                 },
                 {
@@ -3727,7 +3727,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s2_c12_l4",
               "original": "Certo costei",
-              "literal": "Of course she is",
+              "literal": "Certainly she",
               "tokens": [
                 {
                   "word": "Certo",
@@ -3745,8 +3745,8 @@ export const butterflyAct1: Act = {
             },
             {
               "id": "a1_s2_c12_l5",
-              "original": "m'ha coll'ingenue arti in vescato.",
-              "literal": "He has left me with my naive arts.",
+              "original": "m'ha coll'ingenue arti invescato.",
+              "literal": "has ensnared me with her naive arts.",
               "tokens": [
                 {
                   "word": "m",
@@ -3781,7 +3781,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -3863,7 +3863,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s2_c12_l8",
               "original": "sembra figura da paravento.",
-              "literal": "he looks like a screen figure.",
+              "literal": "she looks like a figure on a folding screen.",
               "tokens": [
                 {
                   "word": "sembra",
@@ -3880,7 +3880,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -3929,7 +3929,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -3942,8 +3942,8 @@ export const butterflyAct1: Act = {
             },
             {
               "id": "a1_s2_c12_l10",
-              "original": "come con subito mo to si stacca,",
-              "literal": "as it immediately detaches itself,",
+              "original": "come con subito moto si stacca,",
+              "literal": "as with a sudden movement she detaches herself,",
               "tokens": [
                 {
                   "word": "come",
@@ -3954,7 +3954,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
@@ -3978,7 +3978,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -4034,7 +4034,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
@@ -4071,7 +4071,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -4103,12 +4103,12 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s2_c12_l14",
               "original": "se pure in frangerne dovessi l'ale.",
-              "literal": "even if I had to break my wings.",
+              "literal": "even if I should break her wings.",
               "tokens": [
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -4120,7 +4120,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -4183,7 +4183,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -4207,7 +4207,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -4226,7 +4226,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -4238,7 +4238,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -4276,12 +4276,12 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s2_c13_l3",
               "original": "Di sua voce il mistero l'anima mi colpì.",
-              "literal": "The mystery of his voice struck my soul.",
+              "literal": "The mystery of her voice struck my soul.",
               "tokens": [
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -4299,7 +4299,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -4323,7 +4323,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -4415,7 +4415,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -4464,7 +4464,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -4519,7 +4519,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -4538,7 +4538,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -4562,7 +4562,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -4623,7 +4623,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -4783,7 +4783,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -4831,7 +4831,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -4927,7 +4927,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -4939,7 +4939,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -4958,7 +4958,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
@@ -4976,13 +4976,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -5064,7 +5064,7 @@ export const butterflyAct1: Act = {
             },
             {
               "id": "a1_s2_c20_l2",
-              "original": "Già del femmmineo sciame qual di vento infogliame",
+              "original": "Già del femmineo sciame qual di vento in fogliame",
               "literal": "Already of the feminine swarm like the leaf of the wind",
               "tokens": [
                 {
@@ -5100,7 +5100,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -5137,7 +5137,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5310,7 +5310,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -5335,13 +5335,13 @@ export const butterflyAct1: Act = {
             },
             {
               "id": "a1_s2_c23_l2",
-              "original": "LE AMICHE  Come sei tarda!",
+              "original": "LE AMICHE Come sei tarda!",
               "literal": "THE FRIENDS How late you are!",
               "tokens": [
                 {
                   "word": "LE",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5358,9 +5358,9 @@ export const butterflyAct1: Act = {
                 },
                 {
                   "word": "sei",
-                  "lemma": "sei",
-                  "pos": "noun",
-                  "meaning": "six"
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "you are"
                 },
                 {
                   "word": "tarda",
@@ -5409,7 +5409,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -5529,7 +5529,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -5554,7 +5554,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -5566,7 +5566,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -5633,7 +5633,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -5737,7 +5737,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5749,7 +5749,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -5773,7 +5773,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -5804,7 +5804,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -6015,13 +6015,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -6033,13 +6033,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -6082,7 +6082,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -6094,7 +6094,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -6149,7 +6149,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6167,7 +6167,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -6247,13 +6247,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -6265,13 +6265,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -6314,7 +6314,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -6326,7 +6326,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -6363,7 +6363,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6381,7 +6381,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -6523,7 +6523,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -6541,7 +6541,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -6566,13 +6566,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -6746,13 +6746,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -6846,7 +6846,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -6858,7 +6858,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -6883,7 +6883,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -6922,7 +6922,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -6946,7 +6946,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -7001,8 +7001,8 @@ export const butterflyAct1: Act = {
           "lines": [
             {
               "id": "a1_s4_c12_l1",
-              "original": "Nessuno so confessa mai nato in povertà;",
-              "literal": "No one I know confesses that he was ever born in poverty;",
+              "original": "Nessuno si confessa mai nato in povertà;",
+              "literal": "No one ever confesses to being born in poverty;",
               "tokens": [
                 {
                   "word": "Nessuno",
@@ -7037,7 +7037,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -7086,7 +7086,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -7112,12 +7112,12 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s4_c12_l3",
               "original": "di gran prosapia.",
-              "literal": "of great prosacy.",
+              "literal": "of great lineage.",
               "tokens": [
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -7154,7 +7154,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -7179,7 +7179,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7197,7 +7197,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7223,7 +7223,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s4_c12_l6",
               "original": "e abbiam fatto la ghescia",
-              "literal": "and we played the gesha",
+              "literal": "and we worked as geishas",
               "tokens": [
                 {
                   "word": "e",
@@ -7246,7 +7246,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -7265,7 +7265,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -7337,7 +7337,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -7355,7 +7355,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -7421,12 +7421,12 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s4_c15_l1",
               "original": "Con quel fare di bambola quando parla m'infiamma.",
-              "literal": "With that doll-like attitude he sets me alight when he speaks.",
+              "literal": "With that doll-like manner, when she speaks she inflames me.",
               "tokens": [
                 {
                   "word": "Con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
@@ -7444,7 +7444,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -7501,7 +7501,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -7550,7 +7550,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -7577,7 +7577,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -8015,7 +8015,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8081,7 +8081,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -8131,7 +8131,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -8143,7 +8143,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -8238,7 +8238,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s4_c33_l7",
               "original": "Eccolo là",
-              "literal": "There it is",
+              "literal": "There he is",
               "tokens": [
                 {
                   "word": "Eccolo",
@@ -8262,7 +8262,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "LA",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -8288,7 +8288,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s4_c33_l9",
               "original": "Bello non è.",
-              "literal": "It's not beautiful.",
+              "literal": "He's not handsome.",
               "tokens": [
                 {
                   "word": "Bello",
@@ -8321,7 +8321,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s4_c34_l1",
               "original": "Bello è così che non si può... sognar di più.",
-              "literal": "It's so beautiful that you can't dream of more.",
+              "literal": "He is so handsome that one cannot... dream of more.",
               "tokens": [
                 {
                   "word": "Bello",
@@ -8356,7 +8356,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -8374,7 +8374,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -8399,7 +8399,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -8411,7 +8411,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -8461,7 +8461,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -8473,7 +8473,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -8492,7 +8492,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "In",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -8517,7 +8517,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -8581,7 +8581,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -8599,7 +8599,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -8624,7 +8624,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -8642,7 +8642,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -8664,7 +8664,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s4_c37_l1",
               "original": "Goro l'offrì pur anco a me.",
-              "literal": "Goro offered it to me too.",
+              "literal": "Goro offered him to me too.",
               "tokens": [
                 {
                   "word": "Goro",
@@ -8699,13 +8699,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 }
               ]
@@ -8726,7 +8726,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -8738,7 +8738,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 }
               ]
@@ -8777,7 +8777,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -8802,7 +8802,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -8913,19 +8913,19 @@ export const butterflyAct1: Act = {
                 {
                   "word": "con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -8944,7 +8944,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -8975,7 +8975,7 @@ export const butterflyAct1: Act = {
             },
             {
               "id": "a1_s4_c39_l7",
-              "original": "Divorzier`. Spero di sì.",
+              "original": "Divorzierà. Spero di sì.",
               "literal": "He will get divorced. I hope so.",
               "tokens": [
                 {
@@ -8993,7 +8993,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -9012,7 +9012,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -9057,7 +9057,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -9075,7 +9075,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -9133,7 +9133,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "LA",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -9151,7 +9151,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "LA",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -9182,7 +9182,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -9212,7 +9212,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -9280,7 +9280,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -9305,7 +9305,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -9392,7 +9392,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -9485,7 +9485,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "LA",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -9503,7 +9503,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "LA",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -9522,7 +9522,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -9534,7 +9534,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -9552,7 +9552,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -9564,7 +9564,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -9613,7 +9613,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -9631,7 +9631,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -9643,7 +9643,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -9655,7 +9655,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -9668,7 +9668,7 @@ export const butterflyAct1: Act = {
             },
             {
               "id": "a1_s4_c41_l15",
-              "original": "bello è così che non si può sognar id più, sognar di più.",
+              "original": "bello è così che non si può sognar di più, sognar di più.",
               "literal": "it's so beautiful that you can't dream more, dream more.",
               "tokens": [
                 {
@@ -9704,7 +9704,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -9740,7 +9740,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -9759,7 +9759,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -9771,7 +9771,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -9789,7 +9789,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -9801,7 +9801,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -9813,7 +9813,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -9835,7 +9835,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s4_c42_l1",
               "original": "Goro l'offrì pur anco a me, ma s'ebbe un no!",
-              "literal": "Goro offered it to me too, but the answer was no!",
+              "literal": "Goro offered him to me too, but he got a no!",
               "tokens": [
                 {
                   "word": "Goro",
@@ -9870,13 +9870,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -9900,7 +9900,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -9914,7 +9914,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s4_c42_l2",
               "original": "bello non è in verità. Goro l'offrì pur anco a me",
-              "literal": "it's not beautiful in truth. Goro offered it to me too",
+              "literal": "he's not handsome in truth. Goro offered him to me too",
               "tokens": [
                 {
                   "word": "bello",
@@ -9937,7 +9937,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -9979,13 +9979,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 }
               ]
@@ -9993,7 +9993,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s4_c42_l3",
               "original": "ma s'ebbe un no. In verità bello non è, in verità.",
-              "literal": "but there was a no. In truth it is not beautiful, in truth.",
+              "literal": "but he got a no. In truth he is not handsome, in truth.",
               "tokens": [
                 {
                   "word": "ma",
@@ -10016,7 +10016,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -10028,7 +10028,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "In",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -10058,7 +10058,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -10089,7 +10089,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -10134,7 +10134,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s4_c42_l6",
               "original": "Bello non è, in verità, bello non è!",
-              "literal": "It's not beautiful, in truth, it's not beautiful!",
+              "literal": "He's not handsome, in truth, he's not handsome!",
               "tokens": [
                 {
                   "word": "Bello",
@@ -10157,7 +10157,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -10189,7 +10189,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s4_c42_l7",
               "original": "bello non è, in verità. Goro l'offrì pur anco a me",
-              "literal": "it's not beautiful, in truth. Goro offered it to me too",
+              "literal": "he's not handsome, in truth. Goro offered him to me too",
               "tokens": [
                 {
                   "word": "bello",
@@ -10212,7 +10212,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -10254,13 +10254,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 }
               ]
@@ -10268,7 +10268,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s4_c42_l8",
               "original": "ma s'ebbe un no. In verità bello non è, in verità.",
-              "literal": "but there was a no. In truth it is not beautiful, in truth.",
+              "literal": "but he got a no. In truth he is not handsome, in truth.",
               "tokens": [
                 {
                   "word": "ma",
@@ -10291,7 +10291,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -10303,7 +10303,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "In",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -10333,7 +10333,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -10364,13 +10364,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -10409,7 +10409,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s4_c42_l11",
               "original": "Bello è così che non si può sognar di più!",
-              "literal": "It's so beautiful that you can't dream of anything more!",
+              "literal": "He is so handsome that you can't dream of anything more!",
               "tokens": [
                 {
                   "word": "Bello",
@@ -10444,7 +10444,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -10462,7 +10462,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -10476,12 +10476,12 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s4_c42_l12",
               "original": "Mi pare un re. Vale un Perù! In verità è così bel",
-              "literal": "He seems like a king to me. Worth a Peru! It's actually so beautiful",
+              "literal": "He seems like a king to me. Worth a Peru! In truth he is so handsome",
               "tokens": [
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -10493,7 +10493,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -10511,7 +10511,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -10523,7 +10523,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "In",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -10572,7 +10572,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -10584,7 +10584,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -10596,19 +10596,19 @@ export const butterflyAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
                   "word": "par",
                   "lemma": "par",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "seems / appears / equal"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -10620,7 +10620,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -10651,13 +10651,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -10688,13 +10688,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -10733,7 +10733,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s4_c42_l17",
               "original": "Bello non è, in verità, bello non è!",
-              "literal": "It's not beautiful, in truth, it's not beautiful!",
+              "literal": "He's not handsome, in truth, he's not handsome!",
               "tokens": [
                 {
                   "word": "Bello",
@@ -10756,7 +10756,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -10788,7 +10788,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s4_c42_l18",
               "original": "Goro l'offrì pur anco a te, ma s'ebbe un no! ma s'ebbe un no!",
-              "literal": "Goro offered it to you too, but he got a no! but there was a no!",
+              "literal": "Goro offered him to you too, but he got a no! but he got a no!",
               "tokens": [
                 {
                   "word": "Goro",
@@ -10823,13 +10823,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -10853,7 +10853,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -10883,7 +10883,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -10897,12 +10897,12 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s4_c42_l19",
               "original": "La sua beltà già disfiorì, già disfiorì. Divorzierà.",
-              "literal": "Its beauty has already faded, has already faded. He will get divorced.",
+              "literal": "Her beauty has already faded, has already faded. He will get divorced.",
               "tokens": [
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -10963,13 +10963,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -11024,7 +11024,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -11042,7 +11042,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -11085,7 +11085,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -11115,7 +11115,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -11164,7 +11164,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -11191,7 +11191,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -11209,7 +11209,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -11223,7 +11223,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s4_c44_l2",
               "original": "Sch! sch! sch!",
-              "literal": "Sch! sch! sch!",
+              "literal": "Sh! sh! sh!",
               "tokens": [
                 {
                   "word": "Sch",
@@ -11359,13 +11359,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 }
               ]
@@ -11421,7 +11421,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Egli",
                   "lemma": "egli",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "he"
                 },
                 {
@@ -11439,7 +11439,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -11451,7 +11451,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -11471,7 +11471,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s4_c46_l1",
               "original": "Sì, è vero, è un fiore, un fiore! ...",
-              "literal": "Yes, that's right, it's a flower, a flower! ...",
+              "literal": "Yes, it's true, she's a flower, a flower! ...",
               "tokens": [
                 {
                   "word": "Sì",
@@ -11500,7 +11500,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -11512,7 +11512,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -11635,13 +11635,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 }
               ]
@@ -11697,7 +11697,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Egli",
                   "lemma": "egli",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "he"
                 },
                 {
@@ -11715,7 +11715,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -11727,7 +11727,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -11795,7 +11795,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -11893,7 +11893,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -12004,7 +12004,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -12035,7 +12035,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -12398,13 +12398,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
                   "word": "par",
                   "lemma": "par",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "seems / appears / equal"
                 }
               ]
@@ -12429,7 +12429,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -12454,7 +12454,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -12485,19 +12485,19 @@ export const butterflyAct1: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -12522,7 +12522,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -12540,7 +12540,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -12585,13 +12585,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 }
               ]
@@ -12610,7 +12610,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -12634,7 +12634,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -12646,7 +12646,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -12671,7 +12671,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -12757,7 +12757,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -12800,7 +12800,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -12812,7 +12812,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -12843,7 +12843,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -12855,7 +12855,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -12867,7 +12867,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -12941,7 +12941,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -12972,7 +12972,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -12984,7 +12984,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -13021,7 +13021,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -13033,7 +13033,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -13126,13 +13126,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Ella",
                   "lemma": "ella",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "she"
                 },
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -13202,13 +13202,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -13233,7 +13233,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "uno",
                   "lemma": "uno",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -13270,7 +13270,7 @@ export const butterflyAct1: Act = {
             },
             {
               "id": "a1_s4_c57_l4",
-              "original": "Al cenno di Butterly tutti si inchinano innanzi a Pinkerton ed a Sharpless.",
+              "original": "Al cenno di Butterfly tutti si inchinano innanzi a Pinkerton ed a Sharpless.",
               "literal": "At Butterfly's signal everyone bows before Pinkerton and Sharpless.",
               "tokens": [
                 {
@@ -13288,7 +13288,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -13306,7 +13306,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -13324,7 +13324,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -13342,7 +13342,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -13392,7 +13392,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -13404,7 +13404,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -13475,7 +13475,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -13506,7 +13506,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -13570,7 +13570,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -13654,7 +13654,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -13666,7 +13666,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -13685,7 +13685,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -13703,7 +13703,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Uno",
                   "lemma": "uno",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -13722,7 +13722,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -13774,7 +13774,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -13786,7 +13786,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -13806,7 +13806,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s4_c66_l1",
               "original": "Ohibò!",
-              "literal": "Ouch!",
+              "literal": "Fie!",
               "tokens": [
                 {
                   "word": "Ohibò",
@@ -13832,7 +13832,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -13884,8 +13884,8 @@ export const butterflyAct1: Act = {
           "lines": [
             {
               "id": "a1_s4_c69_l1",
-              "original": "Cosa sacra a mia.",
-              "literal": "Something sacred to me.",
+              "original": "Cosa sacra è mia.",
+              "literal": "Something sacred of mine.",
               "tokens": [
                 {
                   "word": "Cosa",
@@ -13902,7 +13902,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -13941,7 +13941,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -14021,7 +14021,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s4_c72_l1",
               "original": "È un presente del Mikado a suo padre...",
-              "literal": "It is a present from the Mikado to his father...",
+              "literal": "It is a present from the Mikado to her father...",
               "tokens": [
                 {
                   "word": "È",
@@ -14032,7 +14032,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -14056,7 +14056,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -14099,7 +14099,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -14111,7 +14111,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -14135,7 +14135,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -14157,7 +14157,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s4_c73_l1",
               "original": "E ... suo padre?",
-              "literal": "And… his father?",
+              "literal": "And ... her father?",
               "tokens": [
                 {
                   "word": "E",
@@ -14255,7 +14255,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -14323,7 +14323,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s4_c77_l1",
               "original": "Son l'anime degli avi.",
-              "literal": "I am the souls of the ancestors.",
+              "literal": "They are the souls of the ancestors.",
               "tokens": [
                 {
                   "word": "Son",
@@ -14377,7 +14377,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -14643,7 +14643,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s5_c2_l7",
               "original": "d'unirsi in matrimonio, per dritto il primo,",
-              "literal": "to join in marriage, for straight the first,",
+              "literal": "to unite in marriage, by right the first,",
               "tokens": [
                 {
                   "word": "d",
@@ -14660,7 +14660,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -14672,7 +14672,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -14684,7 +14684,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -14734,13 +14734,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "ella",
                   "lemma": "ella",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "she"
                 },
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -14766,7 +14766,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s5_c2_l10",
               "original": "qui testimonî all'atto.",
-              "literal": "here he testified to the act.",
+              "literal": "here witnesses to the deed.",
               "tokens": [
                 {
                   "word": "qui",
@@ -14810,7 +14810,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -14835,7 +14835,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -14984,7 +14984,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "I",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -15017,7 +15017,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -15075,7 +15075,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -15106,7 +15106,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -15154,7 +15154,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -15214,7 +15214,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -15257,7 +15257,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -15640,7 +15640,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -15671,7 +15671,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -15708,7 +15708,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -15739,7 +15739,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -15829,7 +15829,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -15918,7 +15918,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -15975,7 +15975,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -16058,13 +16058,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -16107,7 +16107,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -16126,7 +16126,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -16213,7 +16213,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -16232,7 +16232,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -16506,7 +16506,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -16530,7 +16530,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 }
               ]
@@ -16580,7 +16580,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -16632,7 +16632,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "In",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -16925,7 +16925,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -17025,7 +17025,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -17146,7 +17146,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -17158,7 +17158,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -17262,7 +17262,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -17286,7 +17286,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -17335,7 +17335,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -17347,7 +17347,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -17466,7 +17466,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -17485,13 +17485,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -17522,7 +17522,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -17585,7 +17585,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -17610,7 +17610,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -17647,13 +17647,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "fra",
                   "lemma": "fra",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "between / among"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -17690,7 +17690,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -17912,7 +17912,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -17982,7 +17982,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -18012,9 +18012,9 @@ export const butterflyAct1: Act = {
                 },
                 {
                   "word": "sei",
-                  "lemma": "sei",
-                  "pos": "noun",
-                  "meaning": "six"
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "you are"
                 },
                 {
                   "word": "qui",
@@ -18104,13 +18104,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -18149,7 +18149,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
@@ -18186,7 +18186,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -18219,7 +18219,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -18258,7 +18258,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -18334,7 +18334,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -18346,7 +18346,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -18365,7 +18365,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -18377,7 +18377,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -18389,7 +18389,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -18414,7 +18414,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Tra",
                   "lemma": "tra",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "between / among"
                 },
                 {
@@ -18444,7 +18444,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -18514,7 +18514,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
@@ -18526,7 +18526,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -18538,7 +18538,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -18673,13 +18673,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -18691,13 +18691,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -18715,7 +18715,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -18778,7 +18778,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -18879,7 +18879,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -18903,9 +18903,9 @@ export const butterflyAct1: Act = {
                 },
                 {
                   "word": "sei",
-                  "lemma": "sei",
-                  "pos": "noun",
-                  "meaning": "six"
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "you are"
                 },
                 {
                   "word": "tutta",
@@ -18928,9 +18928,9 @@ export const butterflyAct1: Act = {
               "tokens": [
                 {
                   "word": "Sei",
-                  "lemma": "sei",
-                  "pos": "noun",
-                  "meaning": "six"
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "you are"
                 },
                 {
                   "word": "tutta",
@@ -18947,7 +18947,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -18966,7 +18966,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -18978,7 +18978,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -19009,13 +19009,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "fra",
                   "lemma": "fra",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "between / among"
                 },
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -19054,7 +19054,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -19085,7 +19085,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -19134,7 +19134,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -19195,7 +19195,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -19263,13 +19263,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -19306,7 +19306,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -19466,7 +19466,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -19490,7 +19490,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -19514,7 +19514,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -19545,7 +19545,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -19581,7 +19581,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -19605,7 +19605,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -19624,7 +19624,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -19648,7 +19648,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -19748,7 +19748,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -19849,7 +19849,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 }
               ]
@@ -19868,13 +19868,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 }
               ]
@@ -19924,7 +19924,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -19967,7 +19967,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -20023,7 +20023,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
@@ -20035,7 +20035,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -20048,7 +20048,7 @@ export const butterflyAct1: Act = {
             },
             {
               "id": "a1_s7_c20_l8",
-              "original": "e dite corse che mai non intesi.",
+              "original": "e dite cose che mai non intesi.",
               "literal": "and say things that I never understood.",
               "tokens": [
                 {
@@ -20166,7 +20166,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -20186,12 +20186,12 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s7_c20_l12",
               "original": "un bene da bambino,",
-              "literal": "a child's possession,",
+              "literal": "a child's love,",
               "tokens": [
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -20203,7 +20203,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -20228,19 +20228,19 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -20279,7 +20279,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
@@ -20366,7 +20366,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -20422,7 +20422,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -20489,7 +20489,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -20501,7 +20501,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -20632,7 +20632,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -20644,7 +20644,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -20687,13 +20687,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
                   "word": "uno",
                   "lemma": "uno",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -20718,8 +20718,8 @@ export const butterflyAct1: Act = {
             },
             {
               "id": "a1_s7_c22_l4",
-              "original": "ed in travola infitta!",
-              "literal": "and in thick trouble!",
+              "original": "ed in tavola infitta!",
+              "literal": "and pinned to a board!",
               "tokens": [
                 {
                   "word": "ed",
@@ -20730,7 +20730,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -20763,7 +20763,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -20775,7 +20775,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -20812,13 +20812,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -20838,7 +20838,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s7_c23_l3",
               "original": "Perché non fugga più.",
-              "literal": "So that he doesn't run away anymore.",
+              "literal": "So that she doesn't fly away anymore.",
               "tokens": [
                 {
                   "word": "Perché",
@@ -20874,7 +20874,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -20905,7 +20905,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -20929,9 +20929,9 @@ export const butterflyAct1: Act = {
               "tokens": [
                 {
                   "word": "Sei",
-                  "lemma": "sei",
-                  "pos": "noun",
-                  "meaning": "six"
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "you are"
                 },
                 {
                   "word": "mia",
@@ -20963,13 +20963,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -21033,7 +21033,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -21222,7 +21222,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -21445,7 +21445,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -21555,9 +21555,9 @@ export const butterflyAct1: Act = {
                 },
                 {
                   "word": "sei",
-                  "lemma": "sei",
-                  "pos": "noun",
-                  "meaning": "six"
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "you are"
                 },
                 {
                   "word": "mia",
@@ -21599,7 +21599,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -21679,7 +21679,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -21804,7 +21804,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -21821,9 +21821,9 @@ export const butterflyAct1: Act = {
                 },
                 {
                   "word": "Sei",
-                  "lemma": "sei",
-                  "pos": "noun",
-                  "meaning": "six"
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "you are"
                 },
                 {
                   "word": "mia",
@@ -21858,9 +21858,9 @@ export const butterflyAct1: Act = {
                 },
                 {
                   "word": "sei",
-                  "lemma": "sei",
-                  "pos": "noun",
-                  "meaning": "six"
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "you are"
                 },
                 {
                   "word": "mia",
@@ -21916,12 +21916,12 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s7_c37_l5",
               "original": "Ti serro palpitante. Ah, vien!",
-              "literal": "I hold you throbbing. Ah, he's coming!",
+              "literal": "I hold you throbbing. Ah, come!",
               "tokens": [
                 {
                   "word": "Ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -22019,7 +22019,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -22093,7 +22093,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -22209,9 +22209,9 @@ export const butterflyAct1: Act = {
                 },
                 {
                   "word": "sei",
-                  "lemma": "sei",
-                  "pos": "noun",
-                  "meaning": "six"
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "you are"
                 },
                 {
                   "word": "mia",

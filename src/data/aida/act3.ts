@@ -33,7 +33,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -44,9 +44,9 @@ export const aidaAct3: Act = {
                 },
                 {
                   "word": "sei",
-                  "lemma": "sei",
-                  "pos": "noun",
-                  "meaning": "six"
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "you are"
                 },
                 {
                   "word": "d",
@@ -113,7 +113,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -133,7 +133,7 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c1_l4",
               "original": "Desti agli umani in cor,",
-              "literal": "Attentive to the humans in the heart,",
+              "literal": "Awaken in the hearts of humans,",
               "tokens": [
                 {
                   "word": "Desti",
@@ -156,7 +156,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -181,13 +181,13 @@ export const aidaAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
@@ -239,8 +239,8 @@ export const aidaAct3: Act = {
           "lines": [
             {
               "id": "a3_s1_c2_l1",
-              "original": "Vieni d'Iside al tempio: all vigilia",
-              "literal": "Come from Isis to the temple: on the eve",
+              "original": "Vieni d'Iside al tempio: alla vigilia",
+              "literal": "Come to the temple of Isis: on the eve",
               "tokens": [
                 {
                   "word": "Vieni",
@@ -337,7 +337,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -406,7 +406,7 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c2_l5",
               "original": "Degli umani a lei è noto.",
-              "literal": "Of humans she is known.",
+              "literal": "Of humans is known to her.",
               "tokens": [
                 {
                   "word": "Degli",
@@ -423,13 +423,13 @@ export const aidaAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "lei",
                   "lemma": "lei",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "her"
                 },
                 {
@@ -466,7 +466,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -490,7 +490,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -515,7 +515,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -539,7 +539,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -557,13 +557,13 @@ export const aidaAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "lui",
                   "lemma": "lui",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "him"
                 }
               ]
@@ -588,7 +588,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -652,7 +652,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -689,13 +689,13 @@ export const aidaAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
@@ -796,7 +796,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -814,13 +814,13 @@ export const aidaAct3: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -839,7 +839,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -900,7 +900,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -925,7 +925,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -974,7 +974,7 @@ export const aidaAct3: Act = {
             },
             {
               "id": "a3_s1_c6_l6",
-              "original": "O patria mia, mai più ti revedrò!",
+              "original": "O patria mia, mai più ti rivedrò!",
               "literal": "O my homeland, I will never see you again!",
               "tokens": [
                 {
@@ -1010,7 +1010,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -1073,7 +1073,7 @@ export const aidaAct3: Act = {
             },
             {
               "id": "a3_s1_c6_l8",
-              "original": "Dove sereno il nio mattin brillò,",
+              "original": "Dove sereno il mio mattin brillò,",
               "literal": "Where the early morning shone serenely,",
               "tokens": [
                 {
@@ -1091,7 +1091,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1159,7 +1159,7 @@ export const aidaAct3: Act = {
             },
             {
               "id": "a3_s1_c6_l10",
-              "original": "O patria mia, mai più ti revedrò!",
+              "original": "O patria mia, mai più ti rivedrò!",
               "literal": "O my homeland, I will never see you again!",
               "tokens": [
                 {
@@ -1195,7 +1195,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -1270,7 +1270,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -1300,7 +1300,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -1343,7 +1343,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1398,7 +1398,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -1461,13 +1461,13 @@ export const aidaAct3: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -1487,7 +1487,7 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c7_l2",
               "original": "M'adduce, Aida. Nulla sfugge al mio",
-              "literal": "He leads me, Aida. Nothing escapes mine",
+              "literal": "Brings me, Aida. Nothing escapes my",
               "tokens": [
                 {
                   "word": "M",
@@ -1559,7 +1559,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -1578,7 +1578,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -1614,7 +1614,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -1645,7 +1645,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -1706,13 +1706,13 @@ export const aidaAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
@@ -1732,7 +1732,7 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c8_l1",
               "original": "E in suo potere io sto! Io, d'Amonasro",
-              "literal": "And I am in his power! I, d'Amonasro",
+              "literal": "And in her power I stand! I, Amonasro's",
               "tokens": [
                 {
                   "word": "E",
@@ -1743,7 +1743,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -1761,7 +1761,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -1773,7 +1773,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -1817,7 +1817,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "In",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -1829,13 +1829,13 @@ export const aidaAct3: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
                   "word": "lei",
                   "lemma": "lei",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "her"
                 },
                 {
@@ -1847,13 +1847,13 @@ export const aidaAct3: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -1872,7 +1872,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -1890,7 +1890,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -1951,7 +1951,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -1965,7 +1965,7 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c9_l4",
               "original": "Rivedrai le foreste imbalsamate,",
-              "literal": "You will see the embalmed forests again,",
+              "literal": "You will see the fragrant forests again,",
               "tokens": [
                 {
                   "word": "Rivedrai",
@@ -1976,7 +1976,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2002,7 +2002,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2020,7 +2020,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2058,7 +2058,7 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c10_l1",
               "original": "Rivedrò le foreste imbalsamate,",
-              "literal": "I will see the embalmed forests again,",
+              "literal": "I will see the fragrant forests again,",
               "tokens": [
                 {
                   "word": "Rivedrò",
@@ -2069,7 +2069,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2094,7 +2094,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2112,7 +2112,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2167,13 +2167,13 @@ export const aidaAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "lui",
                   "lemma": "lui",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "him"
                 },
                 {
@@ -2247,7 +2247,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -2271,7 +2271,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -2296,7 +2296,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -2308,7 +2308,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -2320,7 +2320,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -2364,7 +2364,7 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c13_l1",
               "original": "Pur rammenti che a noi l'egizio immite,",
-              "literal": "Even if you remember that the Egyptian imitates us,",
+              "literal": "Yet remember that the merciless Egyptian",
               "tokens": [
                 {
                   "word": "Pur",
@@ -2387,13 +2387,13 @@ export const aidaAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
@@ -2424,7 +2424,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2436,7 +2436,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2474,7 +2474,7 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c13_l3",
               "original": "Trasse in ceppi le vergini rapite;",
-              "literal": "He held the kidnapped virgins in chains;",
+              "literal": "Dragged the abducted maidens in chains;",
               "tokens": [
                 {
                   "word": "Trasse",
@@ -2485,7 +2485,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -2497,7 +2497,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2608,7 +2608,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2626,7 +2626,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2651,8 +2651,8 @@ export const aidaAct3: Act = {
             },
             {
               "id": "a3_s1_c14_l3",
-              "original": "Deh! fate, o Numi, che per soi ritorni",
-              "literal": "Oh! do, O Gods, that you return by yourself",
+              "original": "Deh! fate, o Numi, che per noi ritorni",
+              "literal": "Ah! grant, O Gods, that for us may return",
               "tokens": [
                 {
                   "word": "Deh",
@@ -2687,7 +2687,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -2763,7 +2763,7 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c15_l2",
               "original": "Non fia che tardi. In armi ora si desta",
-              "literal": "It won't be too late. Armed now he wakes up",
+              "literal": "Let it not be delayed. In arms now awakens",
               "tokens": [
                 {
                   "word": "Non",
@@ -2792,7 +2792,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "In",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -2810,7 +2810,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -2829,7 +2829,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2896,7 +2896,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -2908,7 +2908,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -2939,7 +2939,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -3013,7 +3013,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -3038,7 +3038,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 }
               ]
@@ -3124,7 +3124,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -3174,7 +3174,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -3186,7 +3186,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -3225,7 +3225,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Su",
                   "lemma": "su",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "on / upon"
                 },
                 {
@@ -3264,7 +3264,7 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c21_l3",
               "original": "Col fuoco struggete",
-              "literal": "With fire you melt",
+              "literal": "With fire destroy",
               "tokens": [
                 {
                   "word": "Col",
@@ -3294,7 +3294,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -3325,7 +3325,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -3344,7 +3344,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -3356,7 +3356,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -3369,8 +3369,8 @@ export const aidaAct3: Act = {
             },
             {
               "id": "a3_s1_c21_l7",
-              "original": "Al vostro fuore",
-              "literal": "To your outside",
+              "original": "Al vostro furore",
+              "literal": "To your fury",
               "tokens": [
                 {
                   "word": "Al",
@@ -3493,7 +3493,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -3555,7 +3555,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -3606,7 +3606,7 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c25_l3",
               "original": "Vedi? Dai negri vortici",
-              "literal": "See? Come on niggas swirls",
+              "literal": "See? From the dark whirlpools",
               "tokens": [
                 {
                   "word": "Vedi",
@@ -3642,7 +3642,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -3654,7 +3654,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -3673,7 +3673,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -3710,19 +3710,19 @@ export const aidaAct3: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -3785,12 +3785,12 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c27_l1",
               "original": "Una larva orribile",
-              "literal": "A horrible larva",
+              "literal": "A horrible phantom",
               "tokens": [
                 {
                   "word": "Una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -3815,7 +3815,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Fra",
                   "lemma": "fra",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "between / among"
                 },
                 {
@@ -3833,13 +3833,13 @@ export const aidaAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
@@ -3870,7 +3870,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -4021,7 +4021,7 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c33_l1",
               "original": "... ravvisala...",
-              "literal": "...recognize it...",
+              "literal": "...recognize her...",
               "tokens": [
                 {
                   "word": "ravvisala",
@@ -4059,12 +4059,12 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c35_l1",
               "original": "Ti maledice...",
-              "literal": "He curses you...",
+              "literal": "She curses you...",
               "tokens": [
                 {
                   "word": "Ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -4160,9 +4160,9 @@ export const aidaAct3: Act = {
                 },
                 {
                   "word": "sei",
-                  "lemma": "sei",
-                  "pos": "noun",
-                  "meaning": "six"
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "you are"
                 },
                 {
                   "word": "mia",
@@ -4198,19 +4198,19 @@ export const aidaAct3: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
                   "word": "sei",
-                  "lemma": "sei",
-                  "pos": "noun",
-                  "meaning": "six"
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "you are"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -4272,7 +4272,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -4432,7 +4432,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -4463,13 +4463,13 @@ export const aidaAct3: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -4536,7 +4536,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -4557,7 +4557,7 @@ export const aidaAct3: Act = {
           "lines": [
             {
               "id": "a3_s1_c41_l1",
-              "original": "Coraggia! ei giunge... là tutto udrò.",
+              "original": "Coraggio! ei giunge... là tutto udrò.",
               "literal": "Come on! he comes... there I will hear everything.",
               "tokens": [
                 {
@@ -4620,7 +4620,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -4712,13 +4712,13 @@ export const aidaAct3: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -4748,7 +4748,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -4767,19 +4767,19 @@ export const aidaAct3: Act = {
           "lines": [
             {
               "id": "a3_s1_c45_l1",
-              "original": "Te i riti attendono d'um altro amor.",
+              "original": "Te i riti attendono d'un altro amor.",
               "literal": "The rites await you with another love.",
               "tokens": [
                 {
                   "word": "Te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -4803,7 +4803,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "um",
                   "lemma": "um",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "um"
                 },
                 {
@@ -4878,13 +4878,13 @@ export const aidaAct3: Act = {
             },
             {
               "id": "a3_s1_c46_l2",
-              "original": "Te sola, Aida, te deggia amar.",
-              "literal": "You alone, Aida, I deserve to love.",
+              "original": "Te sola, Aida, te deggio amar.",
+              "literal": "You alone, Aida, I must love.",
               "tokens": [
                 {
                   "word": "Te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -4902,7 +4902,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -4927,7 +4927,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -4951,7 +4951,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -4988,7 +4988,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "uno",
                   "lemma": "uno",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -5006,7 +5006,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -5320,7 +5320,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -5345,7 +5345,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5363,7 +5363,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -5382,7 +5382,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "I",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5406,7 +5406,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -5431,7 +5431,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -5468,13 +5468,13 @@ export const aidaAct3: Act = {
                 {
                   "word": "Fra",
                   "lemma": "fra",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "between / among"
                 },
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5486,13 +5486,13 @@ export const aidaAct3: Act = {
                 {
                   "word": "fra",
                   "lemma": "fra",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "between / among"
                 },
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5535,7 +5535,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -5547,7 +5547,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -5559,7 +5559,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5584,13 +5584,13 @@ export const aidaAct3: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5696,12 +5696,12 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c51_l2",
               "original": "Il vindice furor? La sua vendetta",
-              "literal": "The avenging fury? His revenge",
+              "literal": "The avenging fury? Her revenge",
               "tokens": [
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5719,7 +5719,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -5775,13 +5775,13 @@ export const aidaAct3: Act = {
                 {
                   "word": "su",
                   "lemma": "su",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "on / upon"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -5805,7 +5805,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "su",
                   "lemma": "su",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "on / upon"
                 },
                 {
@@ -5830,13 +5830,13 @@ export const aidaAct3: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -5856,7 +5856,7 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c53_l1",
               "original": "Invan, tu nol potresti.",
-              "literal": "Invan, you couldn't.",
+              "literal": "In vain, you could not.",
               "tokens": [
                 {
                   "word": "Invan",
@@ -5867,7 +5867,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -5898,13 +5898,13 @@ export const aidaAct3: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -5934,7 +5934,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -5953,7 +5953,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -5965,13 +5965,13 @@ export const aidaAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 }
               ]
@@ -6054,7 +6054,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -6079,7 +6079,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -6110,7 +6110,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -6153,7 +6153,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -6178,7 +6178,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "tra",
                   "lemma": "tra",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "between / among"
                 },
                 {
@@ -6203,7 +6203,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -6228,7 +6228,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "In",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -6253,7 +6253,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -6290,7 +6290,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -6310,7 +6310,7 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c58_l2",
               "original": "Teco fuggir dovrei!",
-              "literal": "I should flee from you!",
+              "literal": "I should flee with you!",
               "tokens": [
                 {
                   "word": "Teco",
@@ -6347,7 +6347,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -6361,7 +6361,7 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c58_l4",
               "original": "L'are dei nostri Dei!",
-              "literal": "The are of our Gods!",
+              "literal": "The altars of our Gods!",
               "tokens": [
                 {
                   "word": "L",
@@ -6397,7 +6397,7 @@ export const aidaAct3: Act = {
             },
             {
               "id": "a3_s1_c58_l5",
-              "original": "l suol dov'io raccolsi",
+              "original": "Il suol dov'io raccolsi",
               "literal": "the soil where I gathered",
               "tokens": [
                 {
@@ -6434,7 +6434,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -6446,7 +6446,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6471,7 +6471,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6613,7 +6613,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6644,7 +6644,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6706,7 +6706,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6780,7 +6780,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6885,7 +6885,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -6947,7 +6947,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -6961,7 +6961,7 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c62_l2",
               "original": "L'are dei nostri Dei!",
-              "literal": "The are of our Gods!",
+              "literal": "The altars of our Gods!",
               "tokens": [
                 {
                   "word": "L",
@@ -7003,7 +7003,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7092,7 +7092,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -7240,7 +7240,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "par",
                   "lemma": "par",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "seems / appears / equal"
                 },
                 {
@@ -7272,7 +7272,7 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c68_l1",
               "original": "Va... va... t'attende all'ara",
-              "literal": "Go... go... he's waiting for you at the altar",
+              "literal": "Go... go... she's waiting for you at the altar",
               "tokens": [
                 {
                   "word": "Va",
@@ -7395,7 +7395,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -7409,18 +7409,18 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c70_l3",
               "original": "Su me, sul padre mio...",
-              "literal": "About me, about my father...",
+              "literal": "Upon me, upon my father...",
               "tokens": [
                 {
                   "word": "Su",
                   "lemma": "su",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "on / upon"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -7494,7 +7494,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -7568,7 +7568,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -7593,7 +7593,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -7605,7 +7605,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -7636,7 +7636,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "I",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7656,18 +7656,18 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c71_l7",
               "original": "A noi talamo saranno,",
-              "literal": "They will be in our bed,",
+              "literal": "Will be our bridal bed,",
               "tokens": [
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
@@ -7692,19 +7692,19 @@ export const aidaAct3: Act = {
                 {
                   "word": "Su",
                   "lemma": "su",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "on / upon"
                 },
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -7729,7 +7729,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -7761,7 +7761,7 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c72_l1",
               "original": "Nella terra avventurata",
-              "literal": "In the adventured land",
+              "literal": "In the fortunate land",
               "tokens": [
                 {
                   "word": "Nella",
@@ -7786,7 +7786,7 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c72_l2",
               "original": "De' miei padri, il ciel ne attende;",
-              "literal": "Heaven awaits my fathers;",
+              "literal": "Of my fathers, heaven awaits us;",
               "tokens": [
                 {
                   "word": "De",
@@ -7809,7 +7809,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7835,7 +7835,7 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c72_l3",
               "original": "Ivi l'aura è imbalsamata,",
-              "literal": "There the aura is embalmed,",
+              "literal": "There the air is fragrant,",
               "tokens": [
                 {
                   "word": "Ivi",
@@ -7883,7 +7883,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7958,18 +7958,18 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c72_l6",
               "original": "A noi talamo saranno,",
-              "literal": "They will be in our bed,",
+              "literal": "Will be our bridal bed,",
               "tokens": [
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
@@ -7994,19 +7994,19 @@ export const aidaAct3: Act = {
                 {
                   "word": "Su",
                   "lemma": "su",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "on / upon"
                 },
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -8031,7 +8031,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -8113,7 +8113,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -8175,13 +8175,13 @@ export const aidaAct3: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
@@ -8238,7 +8238,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -8257,8 +8257,8 @@ export const aidaAct3: Act = {
             },
             {
               "id": "a3_s1_c74_l2",
-              "original": "Eviterem le sciere",
-              "literal": "We'll avoid the skies",
+              "original": "Eviterem le schiere",
+              "literal": "We'll avoid the ranks",
               "tokens": [
                 {
                   "word": "Eviterem",
@@ -8269,7 +8269,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8313,7 +8313,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8350,7 +8350,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -8399,7 +8399,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -8457,7 +8457,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8476,7 +8476,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -8501,7 +8501,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -8513,7 +8513,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8527,7 +8527,7 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c78_l2",
               "original": "Ivi saranno i miei.",
-              "literal": "There they will be mine.",
+              "literal": "There my men will be.",
               "tokens": [
                 {
                   "word": "Ivi",
@@ -8544,7 +8544,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8581,7 +8581,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -8618,7 +8618,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8648,7 +8648,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8673,7 +8673,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -8685,13 +8685,13 @@ export const aidaAct3: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8814,7 +8814,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -8845,13 +8845,13 @@ export const aidaAct3: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -8932,12 +8932,12 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c85_l1",
               "original": "Un soglio innalzerà!",
-              "literal": "He will raise a throne!",
+              "literal": "Will raise a throne!",
               "tokens": [
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -8968,7 +8968,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -8993,13 +8993,13 @@ export const aidaAct3: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -9011,7 +9011,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -9031,12 +9031,12 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c87_l1",
               "original": "Ti calma!",
-              "literal": "It calms you down!",
+              "literal": "Calm yourself!",
               "tokens": [
                 {
                   "word": "Ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -9067,7 +9067,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -9078,9 +9078,9 @@ export const aidaAct3: Act = {
                 },
                 {
                   "word": "sei",
-                  "lemma": "sei",
-                  "pos": "noun",
-                  "meaning": "six"
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "you are"
                 },
                 {
                   "word": "colpevole",
@@ -9135,7 +9135,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -9210,13 +9210,13 @@ export const aidaAct3: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -9228,7 +9228,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -9259,7 +9259,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -9270,9 +9270,9 @@ export const aidaAct3: Act = {
                 },
                 {
                   "word": "sei",
-                  "lemma": "sei",
-                  "pos": "noun",
-                  "meaning": "six"
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "you are"
                 },
                 {
                   "word": "colpevole",
@@ -9291,12 +9291,12 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c94_l1",
               "original": "Ti calma...",
-              "literal": "It calms you down...",
+              "literal": "Calm yourself...",
               "tokens": [
                 {
                   "word": "Ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -9318,7 +9318,7 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c95_l1",
               "original": "Vien: oltre il Nil ne attendono",
-              "literal": "Come: beyond the Nil they await",
+              "literal": "Come: beyond the Nile they await us",
               "tokens": [
                 {
                   "word": "Vien",
@@ -9335,7 +9335,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -9366,7 +9366,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "I",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -9378,13 +9378,13 @@ export const aidaAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
@@ -9398,7 +9398,7 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c95_l3",
               "original": "Là del tuo core i voti",
-              "literal": "There are the votes in your core",
+              "literal": "There the vows of your heart",
               "tokens": [
                 {
                   "word": "Là",
@@ -9427,7 +9427,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -9441,7 +9441,7 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c95_l4",
               "original": "Coronerà l'amor.",
-              "literal": "It will crown love.",
+              "literal": "Love will crown.",
               "tokens": [
                 {
                   "word": "Coronerà",
@@ -9521,7 +9521,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -9572,7 +9572,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -9663,7 +9663,7 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c101_l1",
               "original": "Guardie, olà!",
-              "literal": "Guards, hooray!",
+              "literal": "Guards, ho there!",
               "tokens": [
                 {
                   "word": "Guardie",
@@ -9750,7 +9750,7 @@ export const aidaAct3: Act = {
             {
               "id": "a3_s1_c104_l1",
               "original": "L'inseguite!",
-              "literal": "You chase her!",
+              "literal": "Pursue them!",
               "tokens": [
                 {
                   "word": "L",
@@ -9788,7 +9788,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -9800,7 +9800,7 @@ export const aidaAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {

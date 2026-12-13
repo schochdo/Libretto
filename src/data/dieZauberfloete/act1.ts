@@ -742,7 +742,7 @@ export const dieZauberfloeteAct1: Act = {
                   "notes": "Modal 'sollen' with directional adverb 'fort' acting as verb."
                 },
                 {
-                  "word": "Ei, ei!",
+                  "word": "Ei, ei",
                   "lemma": "ei",
                   "pos": "interjection",
                   "meaning": "Well, well! / My, my!"

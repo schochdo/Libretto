@@ -25,7 +25,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -45,7 +45,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s1_c1_l2",
               "original": "Capace non è:",
-              "literal": "Capable is not:",
+              "literal": "She is not capable:",
               "tokens": [
                 {
                   "word": "Capace",
@@ -100,7 +100,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -112,7 +112,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -138,7 +138,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -158,7 +158,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s1_c2_l2",
               "original": "Tradirmi non sa:",
-              "literal": "He doesn't know how to betray me:",
+              "literal": "She doesn't know how to betray me:",
               "tokens": [
                 {
                   "word": "Tradirmi",
@@ -194,13 +194,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
                   "word": "lei",
                   "lemma": "lei",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "her"
                 },
                 {
@@ -256,7 +256,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -393,7 +393,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -438,7 +438,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s1_c3_l8",
               "original": "Provar ce'l dovete,",
-              "literal": "You have to try it,",
+              "literal": "You have to prove it to us,",
               "tokens": [
                 {
                   "word": "Provar",
@@ -468,7 +468,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -561,7 +561,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -575,7 +575,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s1_c4_l4",
               "original": "O, fuori la spada,",
-              "literal": "O, take out the sword,",
+              "literal": "Or, draw your sword,",
               "tokens": [
                 {
                   "word": "O",
@@ -592,7 +592,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -673,7 +673,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -687,7 +687,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s1_c4_l8",
               "original": "chi lascia di bocca",
-              "literal": "who leaves his mouth",
+              "literal": "who lets from his mouth",
               "tokens": [
                 {
                   "word": "chi",
@@ -704,7 +704,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -718,7 +718,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s1_c4_l9",
               "original": "sortire un accento",
-              "literal": "give off an accent",
+              "literal": "come out a word",
               "tokens": [
                 {
                   "word": "sortire",
@@ -729,7 +729,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -743,7 +743,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s1_c4_l10",
               "original": "che torto le fa.",
-              "literal": "what wrong he does her.",
+              "literal": "that wrongs her.",
               "tokens": [
                 {
                   "word": "che",
@@ -760,7 +760,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -818,7 +818,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -863,7 +863,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s1_c5_l4",
               "original": "Meschini ci fa.",
-              "literal": "Meschini does it.",
+              "literal": "Makes us wretched.",
               "tokens": [
                 {
                   "word": "Meschini",
@@ -874,7 +874,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -924,7 +924,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -955,13 +955,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
@@ -973,7 +973,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -1000,7 +1000,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -1018,7 +1018,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -1061,7 +1061,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -1073,7 +1073,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -1118,7 +1118,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "dir",
                   "lemma": "dir",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "to say"
                 },
                 {
@@ -1155,7 +1155,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1175,7 +1175,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s1_c7_l3",
               "original": "Sospettate capaci!",
-              "literal": "Capable suspects!",
+              "literal": "You suspect capable!",
               "tokens": [
                 {
                   "word": "Sospettate",
@@ -1223,7 +1223,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -1254,7 +1254,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -1309,7 +1309,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -1408,7 +1408,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -1422,7 +1422,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s1_c10_l5",
               "original": "Son queste belle,",
-              "literal": "These are beautiful,",
+              "literal": "These beauties are,",
               "tokens": [
                 {
                   "word": "Son",
@@ -1452,7 +1452,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -1476,7 +1476,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
@@ -1513,7 +1513,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -1531,13 +1531,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -1557,7 +1557,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s1_c10_l8",
               "original": "Alfin, se Dee, se donne son...",
-              "literal": "Finally, if Dee, if they are women...",
+              "literal": "Finally, if goddesses, if women they are...",
               "tokens": [
                 {
                   "word": "Alfin",
@@ -1568,7 +1568,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -1580,7 +1580,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -1698,7 +1698,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -1723,7 +1723,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -1754,7 +1754,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -1797,7 +1797,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -1865,7 +1865,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -1883,7 +1883,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -1897,7 +1897,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s1_c12_l4",
               "original": "Dove sia, nessun lo sa.",
-              "literal": "Where he is, no one knows.",
+              "literal": "Where it is, no one knows.",
               "tokens": [
                 {
                   "word": "Dove",
@@ -1920,7 +1920,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -1947,7 +1947,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -1986,7 +1986,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -2090,7 +2090,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -2115,7 +2115,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -2183,7 +2183,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -2201,7 +2201,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -2215,7 +2215,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s1_c15_l6",
               "original": "Dove sia, nessun lo sa.",
-              "literal": "Where he is, no one knows.",
+              "literal": "Where it is, no one knows.",
               "tokens": [
                 {
                   "word": "Dove",
@@ -2238,7 +2238,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -2269,7 +2269,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -2300,7 +2300,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -2362,7 +2362,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -2376,7 +2376,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s1_c18_l3",
               "original": "Qual prova avete voi che ognor costanti",
-              "literal": "What proof do you have that are always constant",
+              "literal": "What proof do you have that always constant",
               "tokens": [
                 {
                   "word": "Qual",
@@ -2399,7 +2399,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -2425,12 +2425,12 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s1_c18_l4",
               "original": "Vi sien le vostre amanti;",
-              "literal": "Let your lovers be there;",
+              "literal": "Your lovers are to you;",
               "tokens": [
                 {
                   "word": "Vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -2442,7 +2442,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2473,7 +2473,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -2505,7 +2505,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s1_c18_l6",
               "original": "Sono i lor cori?",
-              "literal": "Are they their choirs?",
+              "literal": "Are their hearts?",
               "tokens": [
                 {
                   "word": "Sono",
@@ -2516,7 +2516,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2791,7 +2791,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -2817,7 +2817,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s1_c29_l1",
               "original": "Cospetto!",
-              "literal": "Look!",
+              "literal": "By Jove!",
               "tokens": [
                 {
                   "word": "Cospetto",
@@ -2841,7 +2841,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -2891,7 +2891,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -2903,7 +2903,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
@@ -2917,7 +2917,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s1_c30_l3",
               "original": "Oggi vi fo che come l'altre sono?",
-              "literal": "Do I make you like the others today?",
+              "literal": "Today I make you see that they are like the others?",
               "tokens": [
                 {
                   "word": "Oggi",
@@ -2928,7 +2928,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -2978,7 +2978,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s1_c31_l1",
               "original": "Non si può dar!",
-              "literal": "It cannot be given!",
+              "literal": "It cannot be!",
               "tokens": [
                 {
                   "word": "Non",
@@ -2989,7 +2989,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -3120,7 +3120,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -3189,7 +3189,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -3201,7 +3201,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -3213,7 +3213,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -3238,7 +3238,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -3256,7 +3256,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -3331,7 +3331,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -3368,7 +3368,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -3442,13 +3442,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -3460,7 +3460,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -3586,7 +3586,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -3610,7 +3610,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -3686,7 +3686,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -3706,7 +3706,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s1_c50_l2",
               "original": "Far io voglio alla mia Dea.",
-              "literal": "Do what I want to my Goddess.",
+              "literal": "I want to give to my Goddess.",
               "tokens": [
                 {
                   "word": "Far",
@@ -3717,7 +3717,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -3760,7 +3760,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "In",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -3772,7 +3772,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -3791,7 +3791,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -3803,7 +3803,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -3871,7 +3871,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -4024,7 +4024,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -4055,7 +4055,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -4086,7 +4086,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -4124,13 +4124,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -4186,7 +4186,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -4198,7 +4198,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -4212,7 +4212,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s2_c2_l4",
               "original": "Non sembran scoccar.",
-              "literal": "They don't seem to explode.",
+              "literal": "They don't seem to shoot.",
               "tokens": [
                 {
                   "word": "Non",
@@ -4248,7 +4248,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -4260,7 +4260,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -4310,7 +4310,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -4322,7 +4322,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -4378,7 +4378,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -4421,7 +4421,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 }
               ]
@@ -4440,7 +4440,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -4466,7 +4466,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s2_c7_l2",
               "original": "Mai cangia desio,",
-              "literal": "Never changes desire,",
+              "literal": "Ever changes desire,",
               "tokens": [
                 {
                   "word": "Mai",
@@ -4502,7 +4502,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -4546,13 +4546,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
                   "word": "par",
                   "lemma": "par",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "seems / appears / equal"
                 },
                 {
@@ -4589,7 +4589,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -4607,7 +4607,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -4632,7 +4632,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -4656,7 +4656,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -4693,7 +4693,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -4724,7 +4724,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -4755,7 +4755,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -4767,7 +4767,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -4798,7 +4798,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -4841,7 +4841,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -4855,7 +4855,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s2_c9_l4",
               "original": "Che lontane non siam dagli imenei.",
-              "literal": "That we are not far from the hymenes.",
+              "literal": "That we are not far from nuptials.",
               "tokens": [
                 {
                   "word": "Che",
@@ -4904,7 +4904,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s2_c10_l1",
               "original": "Dammi la mano: io voglio astrologarti.",
-              "literal": "Give me your hand: I want to astrologate you.",
+              "literal": "Give me your hand: I want to read your fortune.",
               "tokens": [
                 {
                   "word": "Dammi",
@@ -4915,7 +4915,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -4927,7 +4927,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -4947,7 +4947,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s2_c10_l2",
               "original": "Uh, che bell'Emme! E questo",
-              "literal": "Uh, how beautiful Emme! And this",
+              "literal": "Oh, what a lovely M! And this",
               "tokens": [
                 {
                   "word": "Uh",
@@ -4984,7 +4984,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s2_c10_l3",
               "original": "È un Pi! Va bene: matrimonio presto.",
-              "literal": "It's a Pi! Okay: wedding soon.",
+              "literal": "Is a P! Good: wedding soon.",
               "tokens": [
                 {
                   "word": "È",
@@ -4995,7 +4995,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -5039,7 +5039,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s2_c11_l1",
               "original": "Affé che ci avrei gusto!",
-              "literal": "After all, I would enjoy it!",
+              "literal": "In faith, I would enjoy it!",
               "tokens": [
                 {
                   "word": "Affé",
@@ -5056,7 +5056,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -5093,7 +5093,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -5105,7 +5105,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -5160,7 +5160,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "dir",
                   "lemma": "dir",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "to say"
                 },
                 {
@@ -5172,7 +5172,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5203,7 +5203,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -5227,14 +5227,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
                   "word": "sei",
-                  "lemma": "sei",
-                  "pos": "noun",
-                  "meaning": "six"
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "you are"
                 }
               ]
             }
@@ -5374,7 +5374,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5454,7 +5454,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -5468,7 +5468,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s3_c4_l2",
               "original": "Parlate, per pietà: che cosa è nato?",
-              "literal": "Speak, for pity's sake: what was born?",
+              "literal": "Speak, for pity's sake: what has happened?",
               "tokens": [
                 {
                   "word": "Parlate",
@@ -5479,7 +5479,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -5609,7 +5609,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "dir",
                   "lemma": "dir",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "to say"
                 },
                 {
@@ -5652,7 +5652,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5683,7 +5683,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -5726,7 +5726,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -5783,7 +5783,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s3_c7_l6",
               "original": "Oh, che gran fatalità!",
-              "literal": "Oh, what a great fate!",
+              "literal": "Oh, what a great calamity!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -5825,7 +5825,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -5843,7 +5843,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -5868,19 +5868,19 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -5917,7 +5917,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -5954,7 +5954,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -6016,7 +6016,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -6110,7 +6110,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s3_c10_l3",
               "original": "Forse è morto il mio bene?",
-              "literal": "Maybe my good has died?",
+              "literal": "Maybe my beloved has died?",
               "tokens": [
                 {
                   "word": "Forse",
@@ -6133,7 +6133,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6158,7 +6158,7 @@ export const cosiFanTutteAct1: Act = {
           "lines": [
             {
               "id": "a1_s3_c11_l1",
-              "original": "E morto il mio?",
+              "original": "È morto il mio?",
               "literal": "Is mine dead?",
               "tokens": [
                 {
@@ -6176,7 +6176,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6482,7 +6482,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s3_c21_l1",
               "original": "Sul fatto.",
-              "literal": "On the fact.",
+              "literal": "At once.",
               "tokens": [
                 {
                   "word": "Sul",
@@ -6604,7 +6604,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -6666,7 +6666,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -6691,19 +6691,19 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -6838,7 +6838,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s4_c1_l2",
               "original": "È restio nel girle avante.",
-              "literal": "He is reluctant to move forward.",
+              "literal": "It is reluctant to go before her.",
               "tokens": [
                 {
                   "word": "È",
@@ -6887,7 +6887,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6913,7 +6913,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s4_c2_l2",
               "original": "Non può detto pronunziar.",
-              "literal": "He can't say that.",
+              "literal": "Cannot utter a word.",
               "tokens": [
                 {
                   "word": "Non",
@@ -7024,7 +7024,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s4_c4_l1",
               "original": "Or che abbiam la nuova intesa,",
-              "literal": "Now that we have the new understanding,",
+              "literal": "Now that we have heard the news,",
               "tokens": [
                 {
                   "word": "Or",
@@ -7047,7 +7047,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -7072,13 +7072,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -7090,7 +7090,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -7102,7 +7102,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7116,7 +7116,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s4_c4_l3",
               "original": "Fate core: a entrambe in seno",
-              "literal": "Do core: both in your bosom",
+              "literal": "Take heart: in both their bosoms",
               "tokens": [
                 {
                   "word": "Fate",
@@ -7133,7 +7133,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -7145,7 +7145,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -7159,7 +7159,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s4_c4_l4",
               "original": "Immergeteci l'acciar.",
-              "literal": "Dip the steel in it.",
+              "literal": "Plunge the steel into us.",
               "tokens": [
                 {
                   "word": "Immergeteci",
@@ -7190,7 +7190,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s4_c5_l1",
               "original": "Idol mio, la sorte incolpa",
-              "literal": "My idol, fate blames",
+              "literal": "My idol, blame fate",
               "tokens": [
                 {
                   "word": "Idol",
@@ -7207,7 +7207,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -7232,13 +7232,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -7332,7 +7332,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -7360,7 +7360,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s4_c8_l1",
               "original": "Voglio pria cavarmi il core!",
-              "literal": "I want to get my heart out first!",
+              "literal": "I want to tear out my heart first!",
               "tokens": [
                 {
                   "word": "Voglio",
@@ -7383,7 +7383,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7414,7 +7414,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -7484,7 +7484,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -7512,7 +7512,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s4_c12_l1",
               "original": "Saldo, amico: finem lauda.",
-              "literal": "Balance, friend: finem lauda.",
+              "literal": "Steady, friend: praise the end.",
               "tokens": [
                 {
                   "word": "Saldo",
@@ -7556,7 +7556,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7587,7 +7587,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7636,7 +7636,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "fra",
                   "lemma": "fra",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "between / among"
                 },
                 {
@@ -7679,7 +7679,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -7823,7 +7823,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s4_c16_l2",
               "original": "È troppo giusta",
-              "literal": "It's too right",
+              "literal": "It's too just",
               "tokens": [
                 {
                   "word": "È",
@@ -7853,7 +7853,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -7865,7 +7865,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -7916,7 +7916,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -7928,7 +7928,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -7965,7 +7965,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -8020,7 +8020,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -8045,7 +8045,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -8076,7 +8076,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "In",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -8094,13 +8094,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -8120,7 +8120,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s4_c20_l1",
               "original": "Morrei di duol; d'uopo non ho d'acciaro.",
-              "literal": "I would die of pain; I don't have any steel.",
+              "literal": "I would die of grief; I have no need of steel.",
               "tokens": [
                 {
                   "word": "Morrei",
@@ -8131,7 +8131,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -8243,7 +8243,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s4_c21_l3",
               "original": "Proteggeran gli Dei",
-              "literal": "They will protect the Gods",
+              "literal": "The Gods will protect",
               "tokens": [
                 {
                   "word": "Proteggeran",
@@ -8254,7 +8254,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -8273,7 +8273,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -8421,13 +8421,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
                   "word": "loro",
                   "lemma": "loro",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "them / their"
                 },
                 {
@@ -8446,7 +8446,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8466,7 +8466,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s4_c22_l6",
               "original": "Ardiscon turbar.",
-              "literal": "Ardiscon disturb.",
+              "literal": "Dare to disturb.",
               "tokens": [
                 {
                   "word": "Ardiscon",
@@ -8485,12 +8485,12 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s4_c22_l7",
               "original": "Il ciglio sereno,",
-              "literal": "The serene eyelash,",
+              "literal": "The serene brow,",
               "tokens": [
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8527,13 +8527,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -8583,7 +8583,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -8614,7 +8614,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -8675,13 +8675,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
                   "word": "loro",
                   "lemma": "loro",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "them / their"
                 },
                 {
@@ -8739,7 +8739,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8770,7 +8770,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -8782,7 +8782,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -8837,7 +8837,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -8862,7 +8862,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -8887,7 +8887,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -8958,7 +8958,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -9020,7 +9020,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -9063,7 +9063,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -9075,7 +9075,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -9106,7 +9106,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -9118,7 +9118,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -9210,7 +9210,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -9322,7 +9322,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -9340,7 +9340,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -9483,13 +9483,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -9563,7 +9563,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -9625,7 +9625,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "su",
                   "lemma": "su",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "on / upon"
                 },
                 {
@@ -9662,7 +9662,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -9713,7 +9713,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s5_c10_l1",
               "original": "Muoio d'affanno.",
-              "literal": "I'm dying of exhaustion.",
+              "literal": "I'm dying of grief.",
               "tokens": [
                 {
                   "word": "Muoio",
@@ -9749,7 +9749,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -9838,7 +9838,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -9850,7 +9850,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -9951,7 +9951,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -9963,7 +9963,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -10008,13 +10008,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -10304,7 +10304,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -10323,7 +10323,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -10341,7 +10341,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
@@ -10353,7 +10353,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -10483,7 +10483,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -10544,7 +10544,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -10574,7 +10574,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -10667,7 +10667,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
@@ -10704,13 +10704,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -10722,7 +10722,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -10734,19 +10734,19 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -10814,7 +10814,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -10885,7 +10885,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s6_c9_l6",
               "original": "Benigno risponda",
-              "literal": "Benigno respond",
+              "literal": "Kindly respond",
               "tokens": [
                 {
                   "word": "Benigno",
@@ -10989,7 +10989,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s7_c1_l2",
               "original": "Al concertato loco i due campioni",
-              "literal": "At the concerted site the two champions",
+              "literal": "At the agreed place the two champions",
               "tokens": [
                 {
                   "word": "Al",
@@ -11012,7 +11012,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -11032,12 +11032,12 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s7_c1_l3",
               "original": "Di Ciprigna e di Marte",
-              "literal": "Of Cyprigna and Mars",
+              "literal": "Of Cypris and Mars",
               "tokens": [
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -11055,7 +11055,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -11074,7 +11074,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -11112,7 +11112,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s7_c1_l5",
               "original": "Raggiungerli conviene. Quante smorfie,",
-              "literal": "Reaching them is worth it. How many grimaces,",
+              "literal": "I must join them. How many grimaces,",
               "tokens": [
                 {
                   "word": "Raggiungerli",
@@ -11179,13 +11179,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 }
               ]
@@ -11235,7 +11235,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -11253,7 +11253,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -11273,12 +11273,12 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s7_c1_l10",
               "original": "A cangiarsi d'umore. Oh, poverini!",
-              "literal": "To change your mood. Oh, poor things!",
+              "literal": "To change their mood. Oh, poor things!",
               "tokens": [
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -11321,7 +11321,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -11402,7 +11402,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s7_c1_l13",
               "original": "E il vago vento spera in rete accogliere",
-              "literal": "And the vague wind hopes to welcome you online",
+              "literal": "And the wandering wind hopes to catch in a net",
               "tokens": [
                 {
                   "word": "E",
@@ -11413,7 +11413,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -11437,7 +11437,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -11486,7 +11486,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -11498,7 +11498,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -11552,7 +11552,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s8_c1_l2",
               "original": "È il far la cameriera!",
-              "literal": "It's being a waitress!",
+              "literal": "It's being a maid!",
               "tokens": [
                 {
                   "word": "È",
@@ -11563,7 +11563,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -11575,7 +11575,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -11625,7 +11625,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -11637,7 +11637,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -11649,7 +11649,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -11680,7 +11680,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -11698,7 +11698,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -11722,13 +11722,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 }
               ]
@@ -11736,7 +11736,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s8_c1_l6",
               "original": "È mezza ora che sbatto;",
-              "literal": "I've been banging for half an hour;",
+              "literal": "I've been whisking for half an hour;",
               "tokens": [
                 {
                   "word": "È",
@@ -11773,12 +11773,12 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s8_c1_l7",
               "original": "Il cioccolatte è fatto, ed a me tocca",
-              "literal": "The chocolate is done, and it's my turn",
+              "literal": "The chocolate is done, and it falls to me",
               "tokens": [
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -11808,13 +11808,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -11851,7 +11851,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -11894,7 +11894,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -11912,7 +11912,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -11926,7 +11926,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s8_c1_l10",
               "original": "O garbate signore,",
-              "literal": "O kind sir,",
+              "literal": "O polite ladies,",
               "tokens": [
                 {
                   "word": "O",
@@ -11951,7 +11951,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s8_c1_l11",
               "original": "Che a voi dèssi l'essenza, e a me l'odore?",
-              "literal": "That I gave you the essence, and me the smell?",
+              "literal": "That to you should be given the essence, and to me the smell?",
               "tokens": [
                 {
                   "word": "Che",
@@ -11962,13 +11962,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -11998,13 +11998,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -12024,12 +12024,12 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s8_c1_l12",
               "original": "Per Bacco, vo' assaggiarlo: cospettaccio!",
-              "literal": "By Bacchus, I want to taste it: what a shame!",
+              "literal": "By Bacchus, I want to taste it: confound it!",
               "tokens": [
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -12105,7 +12105,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s8_c1_l15",
               "original": "Oh ciel, son le padrone!",
-              "literal": "Oh heavens, they are the masters!",
+              "literal": "Oh heavens, they are the mistresses!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -12128,7 +12128,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -12176,7 +12176,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -12196,7 +12196,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s9_c1_l2",
               "original": "Diamine, cosa fate?",
-              "literal": "Hell, what do you do?",
+              "literal": "What the deuce are you doing?",
               "tokens": [
                 {
                   "word": "Diamine",
@@ -12270,7 +12270,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s9_c4_l1",
               "original": "Che cosa è nato?",
-              "literal": "What was born?",
+              "literal": "What has happened?",
               "tokens": [
                 {
                   "word": "Che",
@@ -12307,7 +12307,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s9_c5_l1",
               "original": "Ov'è un acciaro?",
-              "literal": "Where is a steel mill?",
+              "literal": "Where is a blade?",
               "tokens": [
                 {
                   "word": "Ov'è",
@@ -12318,7 +12318,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -12343,7 +12343,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -12369,7 +12369,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s9_c7_l1",
               "original": "Padrone, dico!...",
-              "literal": "Master, I say!...",
+              "literal": "Mistresses, I say!...",
               "tokens": [
                 {
                   "word": "Padrone",
@@ -12417,7 +12417,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -12448,7 +12448,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -12497,7 +12497,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -12552,7 +12552,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -12583,7 +12583,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -12607,7 +12607,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -12638,7 +12638,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -12739,7 +12739,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s9_c9_l4",
               "original": "Più non cessate",
-              "literal": "Don't stop anymore",
+              "literal": "Never cease",
               "tokens": [
                 {
                   "word": "Più",
@@ -12764,7 +12764,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s9_c9_l5",
               "original": "Fin che l'angoscia",
-              "literal": "As long as the anguish",
+              "literal": "Until the anguish",
               "tokens": [
                 {
                   "word": "Fin",
@@ -12800,7 +12800,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -12894,7 +12894,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -12970,7 +12970,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s9_c10_l1",
               "original": "Signora Dorabella,",
-              "literal": "Mrs Dorabella,",
+              "literal": "Lady Dorabella,",
               "tokens": [
                 {
                   "word": "Signora",
@@ -12989,7 +12989,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s9_c10_l2",
               "original": "Signora Fiordiligi,",
-              "literal": "Mrs Fiordiligi,",
+              "literal": "Lady Fiordiligi,",
               "tokens": [
                 {
                   "word": "Signora",
@@ -13076,7 +13076,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s9_c12_l1",
               "original": "Sbrigatevi in buon'ora.",
-              "literal": "Hurry up early.",
+              "literal": "Get on with it, for heaven's sake.",
               "tokens": [
                 {
                   "word": "Sbrigatevi",
@@ -13087,7 +13087,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -13112,7 +13112,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -13143,7 +13143,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -13246,7 +13246,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s9_c16_l1",
               "original": "Come, chi sa?",
-              "literal": "Like, who knows?",
+              "literal": "What do you mean, who knows?",
               "tokens": [
                 {
                   "word": "Come",
@@ -13321,7 +13321,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -13358,13 +13358,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "loro",
                   "lemma": "loro",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "them / their"
                 }
               ]
@@ -13494,13 +13494,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 }
               ]
@@ -13552,7 +13552,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -13590,12 +13590,12 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s9_c22_l2",
               "original": "Vi restan tutti gli altri.",
-              "literal": "All the others remain there.",
+              "literal": "All the others remain to you.",
               "tokens": [
                 {
                   "word": "Vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -13613,7 +13613,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -13663,7 +13663,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -13681,7 +13681,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -13726,18 +13726,18 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s9_c24_l2",
               "original": "Mi par che viva a seppellirmi andrei!",
-              "literal": "It seems to me that he lives and I would go and bury myself!",
+              "literal": "It seems to me that alive I would go to bury myself!",
               "tokens": [
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
                   "word": "par",
                   "lemma": "par",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "seems / appears / equal"
                 },
                 {
@@ -13755,7 +13755,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -13792,13 +13792,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
                   "word": "par",
                   "lemma": "par",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "seems / appears / equal"
                 },
                 {
@@ -13847,7 +13847,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -13902,13 +13902,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -13969,7 +13969,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -14020,7 +14020,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s9_c26_l2",
               "original": "Altr'uom amar chi s'ebbe per amante",
-              "literal": "It's another man to love someone he had as a lover",
+              "literal": "Love another man, she who had as a lover",
               "tokens": [
                 {
                   "word": "Altr'uom",
@@ -14055,7 +14055,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -14074,7 +14074,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -14086,7 +14086,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -14117,7 +14117,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -14179,7 +14179,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -14210,7 +14210,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -14234,7 +14234,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "uno",
                   "lemma": "uno",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -14314,7 +14314,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -14412,7 +14412,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -14426,7 +14426,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s9_c27_l9",
               "original": "Pianti perdere il tempo,",
-              "literal": "Stop wasting time,",
+              "literal": "Tears waste time,",
               "tokens": [
                 {
                   "word": "Pianti",
@@ -14443,7 +14443,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -14468,7 +14468,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -14552,7 +14552,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s9_c29_l2",
               "original": "Far all'amor come assassine, e come",
-              "literal": "Making love like murderers, and how",
+              "literal": "Make love like heartbreakers, and as",
               "tokens": [
                 {
                   "word": "Far",
@@ -14601,7 +14601,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s9_c29_l3",
               "original": "Faranno al campo i vostri cari amanti.",
-              "literal": "They will make your dear lovers at the camp.",
+              "literal": "Your dear lovers will do at the camp.",
               "tokens": [
                 {
                   "word": "Faranno",
@@ -14624,7 +14624,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -14704,7 +14704,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -14771,7 +14771,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -14790,7 +14790,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -14839,7 +14839,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "In",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -14851,7 +14851,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -14895,7 +14895,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -14913,7 +14913,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -14932,7 +14932,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -14977,12 +14977,12 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s9_c32_l6",
               "original": "Le fronde mobili,",
-              "literal": "The mobile fronds,",
+              "literal": "The shifting leaves,",
               "tokens": [
                 {
                   "word": "Le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -15002,7 +15002,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s9_c32_l7",
               "original": "L'aure incostanti",
-              "literal": "The fickle auras",
+              "literal": "The fickle breezes",
               "tokens": [
                 {
                   "word": "L",
@@ -15109,7 +15109,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s9_c32_l12",
               "original": "Voci ingannevoli,",
-              "literal": "Deceptive rumors,",
+              "literal": "Deceptive voices,",
               "tokens": [
                 {
                   "word": "Voci",
@@ -15128,7 +15128,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s9_c32_l13",
               "original": "Vezzi bugiardi,",
-              "literal": "You old liars,",
+              "literal": "Lying charms,",
               "tokens": [
                 {
                   "word": "Vezzi",
@@ -15147,7 +15147,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s9_c32_l14",
               "original": "Son le primarie",
-              "literal": "It's the primaries",
+              "literal": "Are their primary",
               "tokens": [
                 {
                   "word": "Son",
@@ -15158,7 +15158,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -15196,13 +15196,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "In",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
@@ -15222,7 +15222,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s9_c32_l17",
               "original": "Che il lor diletto;",
-              "literal": "That their delight;",
+              "literal": "Except their delight;",
               "tokens": [
                 {
                   "word": "Che",
@@ -15233,7 +15233,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -15264,7 +15264,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -15297,7 +15297,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s9_c32_l20",
               "original": "Né val da' barbari",
-              "literal": "Nor is it valid for barbarians",
+              "literal": "Nor does it avail from barbarians",
               "tokens": [
                 {
                   "word": "Né",
@@ -15314,7 +15314,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -15435,7 +15435,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s9_c32_l26",
               "original": "Amiam per comodo,",
-              "literal": "Let me love you for convenience,",
+              "literal": "Let us love for convenience,",
               "tokens": [
                 {
                   "word": "Amiam",
@@ -15446,7 +15446,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -15465,7 +15465,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -15484,7 +15484,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -15496,31 +15496,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
-                  "meaning": "the / her / it"
-                },
-                {
-                  "word": "ra",
-                  "lemma": "ra",
-                  "pos": "noun",
-                  "meaning": "Ra"
-                },
-                {
-                  "word": "la",
-                  "lemma": "la",
-                  "pos": "noun",
-                  "meaning": "the / her / it"
-                },
-                {
-                  "word": "la",
-                  "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -15532,13 +15514,31 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
+                  "pos": "particle",
+                  "meaning": "the / her / it"
+                },
+                {
+                  "word": "ra",
+                  "lemma": "ra",
                   "pos": "noun",
+                  "meaning": "Ra"
+                },
+                {
+                  "word": "la",
+                  "lemma": "la",
+                  "pos": "particle",
+                  "meaning": "the / her / it"
+                },
+                {
+                  "word": "la",
+                  "lemma": "la",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 }
               ]
@@ -15592,7 +15592,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -15606,7 +15606,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s10_c1_l2",
               "original": "Spirano queste stanze. Poverette!",
-              "literal": "These rooms expire. Poor things!",
+              "literal": "These rooms breathe. Poor things!",
               "tokens": [
                 {
                   "word": "Spirano",
@@ -15666,7 +15666,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -15722,7 +15722,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "I",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -15748,7 +15748,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s10_c1_l6",
               "original": "Com'io loro commisi, a mascherarsi,",
-              "literal": "As I committed them, to disguise themselves,",
+              "literal": "As I instructed them, to disguise themselves,",
               "tokens": [
                 {
                   "word": "Com'io",
@@ -15759,7 +15759,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "loro",
                   "lemma": "loro",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "them / their"
                 },
                 {
@@ -15771,7 +15771,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -15827,7 +15827,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -15839,7 +15839,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -15865,7 +15865,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s10_c1_l9",
               "original": "Potrebbe riconoscerli; potrebbe",
-              "literal": "He might recognize them; could",
+              "literal": "She might recognize them; she could",
               "tokens": [
                 {
                   "word": "Potrebbe",
@@ -15890,7 +15890,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s10_c1_l10",
               "original": "Rovesciarmi le macchine. Vedremo...",
-              "literal": "Overturning my cars. We'll see...",
+              "literal": "Overturn my schemes. We'll see...",
               "tokens": [
                 {
                   "word": "Rovesciarmi",
@@ -15901,7 +15901,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -15926,7 +15926,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -15952,12 +15952,12 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s10_c1_l12",
               "original": "Un regaletto a tempo: un zecchinetto",
-              "literal": "A little present in time: a little zecchinet",
+              "literal": "A little present in time: a little sequin",
               "tokens": [
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -15969,7 +15969,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -15981,7 +15981,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -15995,18 +15995,18 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s10_c1_l13",
               "original": "Per una cameriera è un gran scongiuro.",
-              "literal": "For a waitress it is a great spell.",
+              "literal": "For a maid it is a great charm.",
               "tokens": [
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -16024,7 +16024,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -16055,7 +16055,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -16073,7 +16073,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -16098,7 +16098,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -16110,7 +16110,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -16153,7 +16153,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -16167,12 +16167,12 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s10_c1_l17",
               "original": "La sua camera è questa.",
-              "literal": "This is his room.",
+              "literal": "This is her room.",
               "tokens": [
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -16225,7 +16225,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s10_c2_l1",
               "original": "Chi batte?",
-              "literal": "Who beats?",
+              "literal": "Who knocks?",
               "tokens": [
                 {
                   "word": "Chi",
@@ -16307,13 +16307,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 }
               ]
@@ -16321,7 +16321,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s10_c5_l2",
               "original": "Bisogno avrei.",
-              "literal": "I would need it.",
+              "literal": "I would have need.",
               "tokens": [
                 {
                   "word": "Bisogno",
@@ -16346,7 +16346,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s10_c6_l1",
               "original": "Ed io niente di lei.",
-              "literal": "And I have nothing about her.",
+              "literal": "And I nothing from you.",
               "tokens": [
                 {
                   "word": "Ed",
@@ -16357,7 +16357,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -16369,13 +16369,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
                   "word": "lei",
                   "lemma": "lei",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "her"
                 }
               ]
@@ -16394,7 +16394,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -16437,13 +16437,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -16462,7 +16462,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -16480,7 +16480,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "lei",
                   "lemma": "lei",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "her"
                 },
                 {
@@ -16518,7 +16518,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s10_c9_l1",
               "original": "Parla piano, ed osserva.",
-              "literal": "Speak slowly, and observe.",
+              "literal": "Speak softly, and look.",
               "tokens": [
                 {
                   "word": "Parla",
@@ -16562,13 +16562,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -16599,7 +16599,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -16610,9 +16610,9 @@ export const cosiFanTutteAct1: Act = {
                 },
                 {
                   "word": "sei",
-                  "lemma": "sei",
-                  "pos": "noun",
-                  "meaning": "six"
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "you are"
                 },
                 {
                   "word": "buona",
@@ -16679,7 +16679,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -16741,7 +16741,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -16858,7 +16858,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -16895,7 +16895,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -16920,7 +16920,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -16951,7 +16951,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -16982,7 +16982,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -16994,7 +16994,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "loro",
                   "lemma": "loro",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "them / their"
                 },
                 {
@@ -17006,7 +17006,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -17068,7 +17068,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -17087,7 +17087,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -17099,7 +17099,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -17148,7 +17148,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -17167,7 +17167,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -17179,7 +17179,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -17198,7 +17198,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -17210,7 +17210,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -17230,7 +17230,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s10_c19_l6",
               "original": "Due soggetti di garbo",
-              "literal": "Two graceful subjects",
+              "literal": "Two respectable gentlemen",
               "tokens": [
                 {
                   "word": "Due",
@@ -17247,7 +17247,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -17261,7 +17261,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s10_c19_l7",
               "original": "Che vorrieno provar... già mi capisci...",
-              "literal": "What I would like to try... you already understand me...",
+              "literal": "Who would like to try... you already understand me...",
               "tokens": [
                 {
                   "word": "Che",
@@ -17290,7 +17290,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -17321,7 +17321,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -17333,19 +17333,19 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -17370,7 +17370,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -17413,7 +17413,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -17457,7 +17457,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
@@ -17538,7 +17538,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s10_c20_l5",
               "original": "Hanno una buona borsa",
-              "literal": "They have a good stock",
+              "literal": "They have a good purse",
               "tokens": [
                 {
                   "word": "Hanno",
@@ -17549,7 +17549,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -17574,7 +17574,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "I",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -17660,7 +17660,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -17803,7 +17803,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -17864,7 +17864,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -17913,13 +17913,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
                   "word": "lei",
                   "lemma": "lei",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "her"
                 }
               ]
@@ -17938,7 +17938,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -17970,13 +17970,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -18000,7 +18000,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -18019,7 +18019,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -18037,7 +18037,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -18057,7 +18057,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s11_c2_l3",
               "original": "Fa' che volga a me sereni",
-              "literal": "Make me feel at ease",
+              "literal": "Make her turn to me serene",
               "tokens": [
                 {
                   "word": "Fa",
@@ -18080,13 +18080,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -18100,12 +18100,12 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s11_c2_l4",
               "original": "I begli occhi il mio tesor.",
-              "literal": "Beautiful eyes are my treasure.",
+              "literal": "Her beautiful eyes, my treasure.",
               "tokens": [
                 {
                   "word": "I",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -18123,7 +18123,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -18216,7 +18216,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -18234,7 +18234,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -18265,7 +18265,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -18310,19 +18310,19 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
                   "word": "par",
                   "lemma": "par",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "seems / appears / equal"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -18355,7 +18355,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -18381,7 +18381,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s11_c5_l2",
               "original": "Hanno un muso fuor dell'uso,",
-              "literal": "They have a snout out of use,",
+              "literal": "They have a face out of the ordinary,",
               "tokens": [
                 {
                   "word": "Hanno",
@@ -18392,7 +18392,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -18474,7 +18474,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -18511,7 +18511,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -18630,7 +18630,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -18648,7 +18648,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -18679,7 +18679,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -18757,7 +18757,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -18813,7 +18813,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
@@ -18825,7 +18825,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -18901,7 +18901,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
@@ -18921,7 +18921,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s11_c11_l3",
               "original": "Falli uscire immantinente,",
-              "literal": "Let them out immediately,",
+              "literal": "Make them leave immediately,",
               "tokens": [
                 {
                   "word": "Falli",
@@ -18957,7 +18957,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -18975,7 +18975,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
@@ -19022,7 +19022,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s11_c12_l2",
               "original": "Al bel piè languir mirate",
-              "literal": "Aimed at the beautiful languishing foot",
+              "literal": "At your fair feet languishing behold",
               "tokens": [
                 {
                   "word": "Al",
@@ -19059,7 +19059,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s11_c12_l3",
               "original": "Due meschin, di vostro merto",
-              "literal": "Two meanies, by your credit",
+              "literal": "Two wretches, of your merit",
               "tokens": [
                 {
                   "word": "Due",
@@ -19076,7 +19076,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -19227,8 +19227,8 @@ export const cosiFanTutteAct1: Act = {
           "lines": [
             {
               "id": "a1_s11_c14_l1",
-              "original": "Deh, calmante quello sdegno!",
-              "literal": "Ah, that indignation is calming!",
+              "original": "Deh, calmate quello sdegno!",
+              "literal": "Ah, calm that indignation!",
               "tokens": [
                 {
                   "word": "Deh",
@@ -19343,7 +19343,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -19362,7 +19362,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -19380,7 +19380,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -19405,7 +19405,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -19417,7 +19417,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -19429,7 +19429,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -19511,7 +19511,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -19743,7 +19743,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -19763,7 +19763,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s11_c19_l4",
               "original": "Volete sollevar il vicinato?",
-              "literal": "Do you want to lift up the neighborhood?",
+              "literal": "Do you want to rouse the neighborhood?",
               "tokens": [
                 {
                   "word": "Volete",
@@ -19780,7 +19780,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -19794,7 +19794,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s11_c19_l5",
               "original": "Cos'avete? Ch'è nato?",
-              "literal": "What do you have? Who was born?",
+              "literal": "What's wrong with you? What happened?",
               "tokens": [
                 {
                   "word": "Cos'avete",
@@ -19833,7 +19833,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s11_c20_l1",
               "original": "Oh, ciel! Mirate:",
-              "literal": "Oh, heavens! Target:",
+              "literal": "Oh, heavens! Look:",
               "tokens": [
                 {
                   "word": "Oh",
@@ -19869,7 +19869,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -19953,7 +19953,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "In",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -19984,7 +19984,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -20086,12 +20086,12 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s11_c23_l3",
               "original": "Voi qui? Come? perché? quando? in qual modo?",
-              "literal": "You here? As? Why? When? in what way?",
+              "literal": "You here? How? Why? When? In what way?",
               "tokens": [
                 {
                   "word": "Voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -20121,7 +20121,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -20262,7 +20262,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -20305,7 +20305,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 }
               ]
@@ -20326,7 +20326,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -20363,7 +20363,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -20400,7 +20400,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -20418,7 +20418,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -20449,7 +20449,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -20492,7 +20492,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -20659,7 +20659,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -20673,7 +20673,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s11_c32_l2",
               "original": "Sì possente per voi qui ci conduce...",
-              "literal": "Yes mighty for you here he leads us...",
+              "literal": "So mighty, for you here he leads us...",
               "tokens": [
                 {
                   "word": "Sì",
@@ -20690,13 +20690,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -20708,7 +20708,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -20747,7 +20747,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -20766,7 +20766,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -20877,7 +20877,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -20932,7 +20932,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -20952,12 +20952,12 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s11_c38_l1",
               "original": "... per implorar pietade in flebil metro.",
-              "literal": "... to beg for mercy in feeble meter.",
+              "literal": "... to beg for mercy in plaintive meter.",
               "tokens": [
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -20975,7 +20975,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -21063,7 +21063,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s11_c41_l1",
               "original": "Temerari, sortite",
-              "literal": "Daredevils, sorties",
+              "literal": "Rash men, go out",
               "tokens": [
                 {
                   "word": "Temerari",
@@ -21093,7 +21093,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -21223,7 +21223,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s11_c41_l5",
               "original": "Invan per voi, per gli altri invan si cerca",
-              "literal": "We search in vain for you, for others",
+              "literal": "In vain by you, by others in vain is sought",
               "tokens": [
                 {
                   "word": "Invan",
@@ -21234,25 +21234,25 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -21270,7 +21270,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -21283,13 +21283,13 @@ export const cosiFanTutteAct1: Act = {
             },
             {
               "id": "a1_s11_c41_l6",
-              "original": "Le nostr'alme sedur: I'intatta fede",
+              "original": "Le nostr'alme sedur: l'intatta fede",
               "literal": "Our souls seduce: the intact faith",
               "tokens": [
                 {
                   "word": "Le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -21321,7 +21321,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s11_c41_l7",
               "original": "Che per noi già si diede ai cari amanti,",
-              "literal": "Who already gave himself to dear lovers for us,",
+              "literal": "Which by us was already given to our dear lovers,",
               "tokens": [
                 {
                   "word": "Che",
@@ -21332,13 +21332,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
@@ -21350,7 +21350,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -21393,7 +21393,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "loro",
                   "lemma": "loro",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "them / their"
                 },
                 {
@@ -21411,7 +21411,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -21430,7 +21430,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -21525,7 +21525,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -21543,7 +21543,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -21557,7 +21557,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s11_c42_l3",
               "original": "Così ognor quest'alma è forte",
-              "literal": "So every day this soul is strong",
+              "literal": "So always this soul is strong",
               "tokens": [
                 {
                   "word": "Così",
@@ -21637,18 +21637,18 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s11_c42_l5",
               "original": "Con noi nacque quella face",
-              "literal": "That face was born with us",
+              "literal": "With us was born that torch",
               "tokens": [
                 {
                   "word": "Con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
@@ -21685,7 +21685,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -21703,7 +21703,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -21734,7 +21734,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -21783,7 +21783,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -21839,7 +21839,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -21853,7 +21853,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s11_c42_l11",
               "original": "E una barbara speranza",
-              "literal": "It's a barbaric hope",
+              "literal": "And a cruel hope",
               "tokens": [
                 {
                   "word": "E",
@@ -21864,7 +21864,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -21895,7 +21895,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -21998,7 +21998,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -22038,7 +22038,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -22069,7 +22069,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -22171,7 +22171,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -22196,7 +22196,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -22208,7 +22208,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -22326,7 +22326,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -22376,7 +22376,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -22419,7 +22419,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -22451,7 +22451,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s11_c49_l5",
               "original": "Cui rimediar può solo",
-              "literal": "Which he can only remedy",
+              "literal": "Which can only be remedied by",
               "tokens": [
                 {
                   "word": "Cui",
@@ -22487,7 +22487,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -22518,7 +22518,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -22536,7 +22536,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -22568,12 +22568,12 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s11_c49_l8",
               "original": "A sue dolci facelle, o a voi davanti",
-              "literal": "To her sweet faces, or to you in front",
+              "literal": "To its sweet torches, or before you",
               "tokens": [
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -22603,13 +22603,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -22640,7 +22640,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -22742,7 +22742,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s11_c50_l4",
               "original": "Vibrate un po' qua.",
-              "literal": "Vibrate a little here.",
+              "literal": "Flash a little here.",
               "tokens": [
                 {
                   "word": "Vibrate",
@@ -22753,7 +22753,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -22803,13 +22803,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 }
               ]
@@ -22817,7 +22817,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s11_c50_l7",
               "original": "E noi felicissime",
-              "literal": "And we are very happy",
+              "literal": "And we most happy",
               "tokens": [
                 {
                   "word": "E",
@@ -22828,7 +22828,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
@@ -22842,7 +22842,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s11_c50_l8",
               "original": "Faremo anche voi.",
-              "literal": "We'll do it for you too.",
+              "literal": "Will make you too.",
               "tokens": [
                 {
                   "word": "Faremo",
@@ -22859,7 +22859,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 }
               ]
@@ -22891,7 +22891,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -22979,7 +22979,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s11_c50_l13",
               "original": "Sia merto, sia caso,",
-              "literal": "Both by chance and by chance,",
+              "literal": "Whether by merit, or by chance,",
               "tokens": [
                 {
                   "word": "Sia",
@@ -23120,7 +23120,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -23176,7 +23176,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -23268,7 +23268,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -23356,7 +23356,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -23376,7 +23376,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s12_c5_l1",
               "original": "Ridete piano!",
-              "literal": "Laugh slowly!",
+              "literal": "Laugh softly!",
               "tokens": [
                 {
                   "word": "Ridete",
@@ -23431,13 +23431,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -23456,13 +23456,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -23481,7 +23481,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -23599,7 +23599,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -23613,7 +23613,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s12_c8_l4",
               "original": "Sento scoppiar!",
-              "literal": "I hear it exploding!",
+              "literal": "I feel bursting!",
               "tokens": [
                 {
                   "word": "Sento",
@@ -23645,7 +23645,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -23657,7 +23657,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -23696,7 +23696,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s12_c9_l3",
               "original": "Ma so che in piangere",
-              "literal": "But I know I'm crying",
+              "literal": "But I know that in weeping",
               "tokens": [
                 {
                   "word": "Ma",
@@ -23719,7 +23719,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -23733,7 +23733,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s12_c9_l4",
               "original": "Dee terminar.",
-              "literal": "Dee finish.",
+              "literal": "It must end.",
               "tokens": [
                 {
                   "word": "Dee",
@@ -23765,7 +23765,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -23783,7 +23783,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -23802,7 +23802,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -23814,7 +23814,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -23870,7 +23870,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -23913,7 +23913,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -23970,7 +23970,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s12_c12_l2",
               "original": "E a monte è la scommessa?",
-              "literal": "And is the bet upstream?",
+              "literal": "And is the bet off?",
               "tokens": [
                 {
                   "word": "E",
@@ -23981,7 +23981,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -23999,7 +23999,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -24032,7 +24032,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -24136,7 +24136,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -24161,7 +24161,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -24173,7 +24173,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -24229,7 +24229,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -24273,7 +24273,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -24367,7 +24367,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -24422,7 +24422,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -24459,7 +24459,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -24473,7 +24473,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s12_c21_l2",
               "original": "Ad attendermi entrambi in giardinetto,",
-              "literal": "Both of them waiting for me in the garden,",
+              "literal": "To wait for me both in the little garden,",
               "tokens": [
                 {
                   "word": "Ad",
@@ -24496,7 +24496,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -24521,7 +24521,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -24533,7 +24533,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -24582,7 +24582,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -24626,7 +24626,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -24646,7 +24646,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s12_c23_l3",
               "original": "Fia la cena per noi più saporita.",
-              "literal": "Let's make it the tastiest dinner for us.",
+              "literal": "The supper will be tastier for us.",
               "tokens": [
                 {
                   "word": "Fia",
@@ -24657,7 +24657,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -24669,13 +24669,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
@@ -24701,12 +24701,12 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s12_c24_l1",
               "original": "Un'aura amorosa",
-              "literal": "A loving aura",
+              "literal": "A loving breeze",
               "tokens": [
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -24757,7 +24757,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -24838,7 +24838,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -24850,7 +24850,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -24869,13 +24869,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -24895,7 +24895,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s12_c24_l8",
               "original": "Bisogno non ha.",
-              "literal": "He doesn't need it.",
+              "literal": "It has no need.",
               "tokens": [
                 {
                   "word": "Bisogno",
@@ -24948,7 +24948,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -24960,7 +24960,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -24997,7 +24997,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -25015,7 +25015,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -25131,7 +25131,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -25180,7 +25180,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -25213,7 +25213,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -25263,7 +25263,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -25330,7 +25330,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -25461,13 +25461,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -25510,7 +25510,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -25560,7 +25560,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -25604,7 +25604,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -25634,7 +25634,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "uno",
                   "lemma": "uno",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -25691,7 +25691,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s13_c5_l2",
               "original": "Bisogna impuntigliarla.",
-              "literal": "You have to sharpen it.",
+              "literal": "We must egg her on.",
               "tokens": [
                 {
                   "word": "Bisogna",
@@ -25735,7 +25735,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -25884,7 +25884,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -25909,7 +25909,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -25921,7 +25921,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -26026,7 +26026,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -26077,7 +26077,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s13_c8_l4",
               "original": "D'essere amate da color.",
-              "literal": "Of being loved by color.",
+              "literal": "Of being loved by those men.",
               "tokens": [
                 {
                   "word": "D",
@@ -26100,7 +26100,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -26125,7 +26125,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -26175,7 +26175,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -26288,7 +26288,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s13_c11_l3",
               "original": "Or che partiti sono, e che li sentano",
-              "literal": "Now what parties are they, and let them hear them",
+              "literal": "Now that they have left, and that they hear them",
               "tokens": [
                 {
                   "word": "Or",
@@ -26360,7 +26360,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -26410,13 +26410,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -26435,7 +26435,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -26447,7 +26447,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -26465,7 +26465,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -26502,7 +26502,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -26516,7 +26516,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s13_c12_l4",
               "original": "Non può mancar d'effetto: ho già menati",
-              "literal": "It can't fail to have an effect: I've already beaten them",
+              "literal": "It can't fail to have an effect: I've already led",
               "tokens": [
                 {
                   "word": "Non",
@@ -26596,7 +26596,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s13_c12_l6",
               "original": "Saprò menar due femmine.",
-              "literal": "I will know how to beat two females.",
+              "literal": "I will know how to lead two females.",
               "tokens": [
                 {
                   "word": "Saprò",
@@ -26627,7 +26627,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s13_c12_l7",
               "original": "Son ricchi i due monsù mustacchi?",
-              "literal": "Are the two mustachioed monsù rich?",
+              "literal": "Are the two mustachioed gentlemen rich?",
               "tokens": [
                 {
                   "word": "Son",
@@ -26644,7 +26644,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -26756,7 +26756,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -26776,7 +26776,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s13_c16_l1",
               "original": "Ite e sul fatto",
-              "literal": "Ite and on the fact",
+              "literal": "Go and at once",
               "tokens": [
                 {
                   "word": "Ite",
@@ -26807,18 +26807,18 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s13_c16_l2",
               "original": "Per la picciola porta",
-              "literal": "For the small door",
+              "literal": "Through the small door",
               "tokens": [
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -26843,13 +26843,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -26942,7 +26942,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -26966,7 +26966,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -26985,7 +26985,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "I",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -27017,7 +27017,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s13_c16_l8",
               "original": "Ed essi avranno il gusto, ed io la gloria.",
-              "literal": "And they will have the taste, and I will have the glory.",
+              "literal": "And they will have the pleasure, and I the glory.",
               "tokens": [
                 {
                   "word": "Ed",
@@ -27040,7 +27040,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -27058,13 +27058,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -27118,13 +27118,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -27143,7 +27143,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -27155,7 +27155,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -27192,7 +27192,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -27210,7 +27210,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -27235,7 +27235,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -27253,13 +27253,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 }
               ]
@@ -27267,7 +27267,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s14_c1_l5",
               "original": "Finché meco il caro bene",
-              "literal": "As long as my dear good is with me",
+              "literal": "As long as my dear beloved",
               "tokens": [
                 {
                   "word": "Finché",
@@ -27284,7 +27284,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -27304,12 +27304,12 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s14_c1_l6",
               "original": "Mi lasciar le ingrate stelle,",
-              "literal": "Leave me the ungrateful stars,",
+              "literal": "Left me the ungrateful stars,",
               "tokens": [
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -27321,7 +27321,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -27341,7 +27341,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s14_c1_l7",
               "original": "Non sapea cos'eran pene,",
-              "literal": "He didn't know what pains were,",
+              "literal": "I didn't know what pains were,",
               "tokens": [
                 {
                   "word": "Non",
@@ -27372,7 +27372,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s14_c1_l8",
               "original": "Non sapea languir cos'è",
-              "literal": "He didn't know how to languish what it is",
+              "literal": "I didn't know what languishing is",
               "tokens": [
                 {
                   "word": "Non",
@@ -27426,13 +27426,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -27451,7 +27451,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -27463,7 +27463,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -27500,7 +27500,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -27518,7 +27518,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -27543,7 +27543,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -27561,13 +27561,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 }
               ]
@@ -27591,12 +27591,12 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s15_c1_l1",
               "original": "Si mora, sì, si mora",
-              "literal": "Yes, yes, yes",
+              "literal": "Let us die, yes, let us die",
               "tokens": [
                 {
                   "word": "Si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -27614,7 +27614,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -27645,7 +27645,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -27684,7 +27684,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -27851,7 +27851,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -27870,7 +27870,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -27909,7 +27909,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -27995,7 +27995,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -28020,7 +28020,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -28051,7 +28051,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -28082,7 +28082,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -28094,7 +28094,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -28144,7 +28144,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -28175,7 +28175,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -28237,7 +28237,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -28268,7 +28268,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -28280,7 +28280,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -28300,7 +28300,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s15_c12_l1",
               "original": "Ah, che del sole il raggio",
-              "literal": "Ah, what a ray of the sun",
+              "literal": "Ah, for the sun's ray",
               "tokens": [
                 {
                   "word": "Ah",
@@ -28329,7 +28329,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -28354,13 +28354,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -28391,7 +28391,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -28423,12 +28423,12 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s15_c13_l2",
               "original": "Par che mancar si senta,",
-              "literal": "It seems that we feel missing,",
+              "literal": "It seems to feel itself failing,",
               "tokens": [
                 {
                   "word": "Par",
                   "lemma": "par",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "seems / appears / equal"
                 },
                 {
@@ -28446,7 +28446,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -28477,7 +28477,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -28495,7 +28495,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -28509,7 +28509,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s15_c13_l4",
               "original": "Accenti articolar!",
-              "literal": "Articular accents!",
+              "literal": "Articulate words!",
               "tokens": [
                 {
                   "word": "Accenti",
@@ -28536,7 +28536,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s15_c14_l1",
               "original": "Giacché a morir vicini",
-              "literal": "Since we are close to dying",
+              "literal": "Since close to dying",
               "tokens": [
                 {
                   "word": "Giacché",
@@ -28547,7 +28547,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -28567,7 +28567,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s15_c14_l2",
               "original": "Sono quei meschinelli,",
-              "literal": "They are those scoundrels,",
+              "literal": "Are those poor wretches,",
               "tokens": [
                 {
                   "word": "Sono",
@@ -28609,7 +28609,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -28634,7 +28634,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -28696,7 +28696,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -28740,7 +28740,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -28800,7 +28800,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s15_c18_l2",
               "original": "Morti i meschini io credo,",
-              "literal": "The mean ones are dead, I believe,",
+              "literal": "The poor wretches are dead, I believe,",
               "tokens": [
                 {
                   "word": "Morti",
@@ -28811,7 +28811,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -28823,7 +28823,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -28837,7 +28837,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s15_c18_l3",
               "original": "O prossimi a spirar!",
-              "literal": "O near to expire!",
+              "literal": "Or near to expiring!",
               "tokens": [
                 {
                   "word": "O",
@@ -28854,7 +28854,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -28937,7 +28937,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -28999,7 +28999,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -29024,13 +29024,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -29111,7 +29111,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -29143,7 +29143,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s15_c22_l2",
               "original": "Colle pietose mani",
-              "literal": "With pitiful hands",
+              "literal": "With compassionate hands",
               "tokens": [
                 {
                   "word": "Colle",
@@ -29179,7 +29179,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -29216,19 +29216,19 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
                   "word": "con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -29247,7 +29247,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -29259,7 +29259,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -29273,7 +29273,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s15_c22_l6",
               "original": "Voliamo a ricercar.",
-              "literal": "Let's fly to research.",
+              "literal": "Let's fly to seek.",
               "tokens": [
                 {
                   "word": "Voliamo",
@@ -29284,7 +29284,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -29379,7 +29379,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -29430,7 +29430,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s15_c24_l2",
               "original": "Non si potea trovar!",
-              "literal": "He couldn't be found!",
+              "literal": "Could not be found!",
               "tokens": [
                 {
                   "word": "Non",
@@ -29441,7 +29441,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -29493,7 +29493,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -29545,7 +29545,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -29576,7 +29576,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "In",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -29602,7 +29602,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s15_c28_l2",
               "original": "Chi potriali abbandonar?",
-              "literal": "Who could they abandon?",
+              "literal": "Who could abandon them?",
               "tokens": [
                 {
                   "word": "Chi",
@@ -29683,7 +29683,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -29728,7 +29728,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -29791,7 +29791,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s15_c33_l1",
               "original": "Ed il polso?",
-              "literal": "And the wrist?",
+              "literal": "And the pulse?",
               "tokens": [
                 {
                   "word": "Ed",
@@ -29802,7 +29802,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -29827,7 +29827,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -29907,7 +29907,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -29939,7 +29939,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s15_c36_l2",
               "original": "Speme più non v'è di vita!",
-              "literal": "Hope there is no more life!",
+              "literal": "There is no more hope of life!",
               "tokens": [
                 {
                   "word": "Speme",
@@ -29974,7 +29974,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -30061,7 +30061,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -30104,7 +30104,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -30116,7 +30116,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -30149,7 +30149,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -30174,7 +30174,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -30220,7 +30220,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -30270,7 +30270,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -30317,7 +30317,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s16_c3_l1",
               "original": "Salvete, amabiles",
-              "literal": "Hello, amiables",
+              "literal": "Hail, lovely",
               "tokens": [
                 {
                   "word": "Salvete",
@@ -30336,7 +30336,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s16_c3_l2",
               "original": "Buonae puellae!",
-              "literal": "Good luck!",
+              "literal": "Good girls!",
               "tokens": [
                 {
                   "word": "Buonae",
@@ -30361,7 +30361,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s16_c4_l1",
               "original": "Parla un linguaggio",
-              "literal": "Speak a language",
+              "literal": "He speaks a language",
               "tokens": [
                 {
                   "word": "Parla",
@@ -30372,7 +30372,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -30466,7 +30466,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -30498,7 +30498,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s16_c5_l4",
               "original": "So il turco e il vandalo;",
-              "literal": "I know the Turk and the Vandal;",
+              "literal": "I know Turkish and Vandal;",
               "tokens": [
                 {
                   "word": "So",
@@ -30509,7 +30509,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -30527,7 +30527,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -30541,12 +30541,12 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s16_c5_l5",
               "original": "Lo svevo e il tartaro",
-              "literal": "The Swabian and the Tartar",
+              "literal": "Swabian and Tartar",
               "tokens": [
                 {
                   "word": "Lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -30564,7 +30564,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -30633,13 +30633,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "sé",
                   "lemma": "sé",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself"
                 },
                 {
@@ -30677,7 +30677,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -30697,7 +30697,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s16_c6_l5",
               "original": "Preso hanno il tossico,",
-              "literal": "They've got the drug addict,",
+              "literal": "They have taken the poison,",
               "tokens": [
                 {
                   "word": "Preso",
@@ -30714,7 +30714,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -30739,7 +30739,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -30795,7 +30795,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -30851,7 +30851,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -30920,7 +30920,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -30951,7 +30951,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -30982,19 +30982,19 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -31025,7 +31025,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -31097,7 +31097,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s16_c9_l3",
               "original": "Qui dentro il bebbero.",
-              "literal": "The drink is inside here.",
+              "literal": "They drank it in here.",
               "tokens": [
                 {
                   "word": "Qui",
@@ -31114,7 +31114,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -31133,7 +31133,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -31170,13 +31170,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -31190,12 +31190,12 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s16_c9_l6",
               "original": "Se 'l mandar giù.",
-              "literal": "If you swallow it.",
+              "literal": "They swallowed it down.",
               "tokens": [
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -31238,7 +31238,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -31263,7 +31263,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -31288,7 +31288,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -31307,7 +31307,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -31338,7 +31338,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Egli",
                   "lemma": "egli",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "he"
                 },
                 {
@@ -31350,13 +31350,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -31375,7 +31375,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -31437,7 +31437,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -31562,7 +31562,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -31601,7 +31601,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -31639,7 +31639,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "In",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -31651,7 +31651,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -31707,7 +31707,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -31721,7 +31721,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s16_c14_l2",
               "original": "Tenete su.",
-              "literal": "Hold on.",
+              "literal": "Hold up.",
               "tokens": [
                 {
                   "word": "Tenete",
@@ -31732,7 +31732,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "su",
                   "lemma": "su",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "on / upon"
                 }
               ]
@@ -31791,7 +31791,7 @@ export const cosiFanTutteAct1: Act = {
             },
             {
               "id": "a1_s16_c16_l2",
-              "original": "Corraggio; or liberi",
+              "original": "Coraggio; or liberi",
               "literal": "Courage; now free",
               "tokens": [
                 {
@@ -31817,7 +31817,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s16_c16_l3",
               "original": "Siete da morte.",
-              "literal": "You're dead.",
+              "literal": "You are from death.",
               "tokens": [
                 {
                   "word": "Siete",
@@ -31828,7 +31828,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -31848,7 +31848,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s16_c17_l1",
               "original": "Dove son? che loco è questo?",
-              "literal": "Where are they? what place is this?",
+              "literal": "Where am I? what place is this?",
               "tokens": [
                 {
                   "word": "Dove",
@@ -31891,7 +31891,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s16_c17_l2",
               "original": "Chi è colui? Color chi sono?",
-              "literal": "Who is that? Color who am I?",
+              "literal": "Who is that? Who are those people?",
               "tokens": [
                 {
                   "word": "Chi",
@@ -31934,7 +31934,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s16_c17_l3",
               "original": "Son di Giove innanzi al trono?",
-              "literal": "Are they from Jupiter before the throne?",
+              "literal": "Am I before Jupiter's throne?",
               "tokens": [
                 {
                   "word": "Son",
@@ -31945,7 +31945,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -31977,18 +31977,18 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s16_c17_l4",
               "original": "Sei tu Palla o Citerea?",
-              "literal": "Are you Palla or Cytherea?",
+              "literal": "Are you Pallas or Cytherea?",
               "tokens": [
                 {
                   "word": "Sei",
-                  "lemma": "sei",
-                  "pos": "noun",
-                  "meaning": "six"
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "you are"
                 },
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -32025,14 +32025,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
                   "word": "sei",
-                  "lemma": "sei",
-                  "pos": "noun",
-                  "meaning": "six"
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "you are"
                 },
                 {
                   "word": "l",
@@ -32068,7 +32068,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -32178,7 +32178,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -32206,7 +32206,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s16_c18_l1",
               "original": "Sono effetti ancor del tosco:",
-              "literal": "These are still Tuscan effects:",
+              "literal": "They are still effects of the poison:",
               "tokens": [
                 {
                   "word": "Sono",
@@ -32389,7 +32389,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -32408,7 +32408,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -32420,7 +32420,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -32451,7 +32451,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -32522,7 +32522,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s16_c22_l1",
               "original": "...Volgi a me le luci liete!",
-              "literal": "...Turn your happy lights towards me!",
+              "literal": "...Turn your happy eyes towards me!",
               "tokens": [
                 {
                   "word": "Volgi",
@@ -32533,19 +32533,19 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -32578,7 +32578,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "In",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -32590,7 +32590,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -32609,7 +32609,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -32708,7 +32708,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -32745,7 +32745,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -32775,7 +32775,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -32808,7 +32808,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -32828,7 +32828,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s16_c26_l1",
               "original": "Secondate",
-              "literal": "Seconded",
+              "literal": "Humour them",
               "tokens": [
                 {
                   "word": "Secondate",
@@ -32846,7 +32846,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -32858,7 +32858,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -32901,7 +32901,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -32920,13 +32920,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -32969,7 +32969,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -33026,7 +33026,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s16_c28_l1",
               "original": "Disperati, attossicati,",
-              "literal": "Desperate, intoxicated,",
+              "literal": "Desperate, poisoned,",
               "tokens": [
                 {
                   "word": "Disperati",
@@ -33082,7 +33082,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s16_c28_l3",
               "original": "Tardi inver vi pentirete",
-              "literal": "Late winter you will regret",
+              "literal": "Too late indeed you will repent",
               "tokens": [
                 {
                   "word": "Tardi",
@@ -33099,7 +33099,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -33118,7 +33118,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -33136,7 +33136,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -33167,7 +33167,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -33204,7 +33204,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -33216,7 +33216,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -33228,7 +33228,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -33265,7 +33265,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -33277,7 +33277,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -33345,7 +33345,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -33383,7 +33383,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s16_c29_l6",
               "original": "Cangerassi in quel d'amor.",
-              "literal": "You could change in that of love.",
+              "literal": "Will turn into that of love.",
               "tokens": [
                 {
                   "word": "Cangerassi",
@@ -33394,7 +33394,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -33433,7 +33433,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -33470,7 +33470,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -33482,7 +33482,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -33494,7 +33494,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -33531,7 +33531,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -33648,7 +33648,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -33679,5 +33679,3 @@ export const cosiFanTutteAct1: Act = {
     }
   ]
 };
-
-export default cosiFanTutteAct1;

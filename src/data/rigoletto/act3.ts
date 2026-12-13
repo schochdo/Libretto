@@ -94,7 +94,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -137,7 +137,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -180,7 +180,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -198,7 +198,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -309,13 +309,13 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -352,7 +352,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -444,7 +444,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Egli",
                   "lemma": "egli",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "he"
                 }
               ]
@@ -522,7 +522,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -562,7 +562,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -642,7 +642,7 @@ export const rigolettoAct3: Act = {
             {
               "id": "a3_s1_c15_l2",
               "original": "E tosto...",
-              "literal": "And tough...",
+              "literal": "And quickly...",
               "tokens": [
                 {
                   "word": "E",
@@ -691,7 +691,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -729,7 +729,7 @@ export const rigolettoAct3: Act = {
             {
               "id": "a3_s1_c18_l1",
               "original": "(Son questi i suoi costumi!)",
-              "literal": "(These are his costumes!)",
+              "literal": "(These are his habits!)",
               "tokens": [
                 {
                   "word": "Son",
@@ -746,7 +746,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -774,7 +774,7 @@ export const rigolettoAct3: Act = {
             {
               "id": "a3_s1_c19_l1",
               "original": "(Oh, il bel zerbino!)",
-              "literal": "(Oh, the beautiful doormat!)",
+              "literal": "(Oh, the handsome dandy!)",
               "tokens": [
                 {
                   "word": "Oh",
@@ -785,7 +785,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -818,7 +818,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -912,7 +912,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -937,7 +937,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -975,7 +975,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "In",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -993,7 +993,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -1062,13 +1062,13 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "lei",
                   "lemma": "lei",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "her"
                 },
                 {
@@ -1099,7 +1099,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-her"
                 },
                 {
@@ -1130,7 +1130,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / his"
                 },
                 {
@@ -1256,7 +1256,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "La",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1436,7 +1436,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1517,7 +1517,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -1551,7 +1551,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -1563,7 +1563,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -1619,7 +1619,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -1631,13 +1631,13 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -1736,7 +1736,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -1829,7 +1829,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1866,7 +1866,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -1878,7 +1878,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1897,7 +1897,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -1936,7 +1936,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -2094,7 +2094,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -2212,7 +2212,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -2255,7 +2255,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -2443,7 +2443,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -2486,7 +2486,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -2529,7 +2529,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -2595,7 +2595,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -2720,13 +2720,13 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -2744,7 +2744,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -2763,7 +2763,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2837,7 +2837,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2892,7 +2892,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -2906,7 +2906,7 @@ export const rigolettoAct3: Act = {
             {
               "id": "a3_s2_c24_l2",
               "original": "Che tai baie costan poco",
-              "literal": "That these bays are cheap",
+              "literal": "For such trifles cost little",
               "tokens": [
                 {
                   "word": "Che",
@@ -2960,7 +2960,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -3053,7 +3053,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -3115,19 +3115,19 @@ export const rigolettoAct3: Act = {
             },
             {
               "id": "a3_s2_c25_l2",
-              "original": "A me pur intame ho udito!",
-              "literal": "In my heart I heard!",
+              "original": "A me pur infame ho udito!",
+              "literal": "I heard the villain speak to me too!",
               "tokens": [
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -3189,7 +3189,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -3234,7 +3234,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -3282,9 +3282,9 @@ export const rigolettoAct3: Act = {
                 },
                 {
                   "word": "sei",
-                  "lemma": "sei",
-                  "pos": "noun",
-                  "meaning": "six"
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "you are"
                 },
                 {
                   "word": "sicura",
@@ -3326,7 +3326,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -3345,7 +3345,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -3413,7 +3413,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -3433,7 +3433,7 @@ export const rigolettoAct3: Act = {
             {
               "id": "a3_s2_c26_l7",
               "original": "M'odi! ritorna a casa.",
-              "literal": "You hate me! return home.",
+              "literal": "Listen to me! return home.",
               "tokens": [
                 {
                   "word": "M",
@@ -3456,7 +3456,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -3487,7 +3487,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -3506,7 +3506,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -3555,7 +3555,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -3586,7 +3586,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -3728,7 +3728,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -3754,7 +3754,7 @@ export const rigolettoAct3: Act = {
             {
               "id": "a3_s3_c1_l2",
               "original": "E dopo l'opra il resto.",
-              "literal": "And after the opera the rest.",
+              "literal": "And after the deed the rest.",
               "tokens": [
                 {
                   "word": "E",
@@ -3783,7 +3783,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -3909,7 +3909,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -3939,7 +3939,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -3976,7 +3976,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -3994,7 +3994,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -4025,7 +4025,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -4076,7 +4076,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -4095,7 +4095,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Egli",
                   "lemma": "egli",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "he"
                 },
                 {
@@ -4125,7 +4125,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 }
               ]
@@ -4144,7 +4144,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -4193,7 +4193,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -4215,7 +4215,7 @@ export const rigolettoAct3: Act = {
             {
               "id": "a3_s3_c9_l1",
               "original": "Maddalena?",
-              "literal": "Madeleine?",
+              "literal": "Maddalena?",
               "tokens": [
                 {
                   "word": "Maddalena",
@@ -4343,7 +4343,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "tra",
                   "lemma": "tra",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "between / among"
                 },
                 {
@@ -4387,7 +4387,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -4399,7 +4399,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -4477,7 +4477,7 @@ export const rigolettoAct3: Act = {
             {
               "id": "a3_s3_c16_l1",
               "original": "Ah no! partite.",
-              "literal": "Oh no! matches.",
+              "literal": "Ah no! leave.",
               "tokens": [
                 {
                   "word": "Ah",
@@ -4515,7 +4515,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
@@ -4616,7 +4616,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -4634,19 +4634,19 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -4671,7 +4671,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -4716,13 +4716,13 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -4829,7 +4829,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -4909,7 +4909,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -4972,7 +4972,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 }
               ]
@@ -4985,7 +4985,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "La",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5182,7 +5182,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -5237,7 +5237,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -5258,13 +5258,13 @@ export const rigolettoAct3: Act = {
           "lines": [
             {
               "id": "a3_s3_c27_l1",
-              "original": "La spada, s'ci dorme, va', portami giù.",
-              "literal": "The sword, if it sleeps there, go, take me down.",
+              "original": "La spada, s'ei dorme, va', portami giù.",
+              "literal": "The sword, if he is sleeping, go, bring it down to me.",
               "tokens": [
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -5282,7 +5282,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -5364,7 +5364,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -5506,7 +5506,7 @@ export const rigolettoAct3: Act = {
           "lines": [
             {
               "id": "a3_s3_c31_l1",
-              "original": "Al diavol ten vaI",
+              "original": "Al diavol ten va!",
               "literal": "Go to hell",
               "tokens": [
                 {
@@ -5555,7 +5555,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -5579,7 +5579,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -5750,7 +5750,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5774,13 +5774,13 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 }
               ]
@@ -5873,7 +5873,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5910,7 +5910,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -5941,7 +5941,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5990,7 +5990,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -6002,7 +6002,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -6106,7 +6106,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6180,7 +6180,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6198,7 +6198,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -6303,7 +6303,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -6339,7 +6339,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -6376,13 +6376,13 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -6407,7 +6407,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -6474,7 +6474,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -6545,7 +6545,7 @@ export const rigolettoAct3: Act = {
             {
               "id": "a3_s3_c45_l1",
               "original": "Fuggire il fo adesso.",
-              "literal": "Flee the fo now.",
+              "literal": "I'll make him flee now.",
               "tokens": [
                 {
                   "word": "Fuggire",
@@ -6556,7 +6556,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6615,12 +6615,12 @@ export const rigolettoAct3: Act = {
             {
               "id": "a3_s3_c47_l1",
               "original": "Gli scudi perdiamo.",
-              "literal": "We lose shields.",
+              "literal": "We lose the crowns.",
               "tokens": [
                 {
                   "word": "Gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -6726,7 +6726,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -6750,7 +6750,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6762,7 +6762,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -6805,7 +6805,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -6848,7 +6848,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -6860,7 +6860,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6897,7 +6897,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -6915,7 +6915,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -6972,7 +6972,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -7148,13 +7148,13 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "lui",
                   "lemma": "lui",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "him"
                 },
                 {
@@ -7174,7 +7174,7 @@ export const rigolettoAct3: Act = {
             {
               "id": "a3_s3_c56_l2",
               "original": "Ah, s'egli al mio amore divenne rubello,",
-              "literal": "Ah, if he became rueful to my love,",
+              "literal": "Ah, if he became a rebel to my love,",
               "tokens": [
                 {
                   "word": "Ah",
@@ -7191,7 +7191,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "egli",
                   "lemma": "egli",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "he"
                 },
                 {
@@ -7234,7 +7234,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -7246,13 +7246,13 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -7270,7 +7270,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -7296,12 +7296,12 @@ export const rigolettoAct3: Act = {
             {
               "id": "a3_s3_c57_l1",
               "original": "Si picchia?",
-              "literal": "Does he beat himself?",
+              "literal": "Someone is knocking?",
               "tokens": [
                 {
                   "word": "Si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -7334,7 +7334,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7354,12 +7354,12 @@ export const rigolettoAct3: Act = {
             {
               "id": "a3_s3_c59_l1",
               "original": "Si picchia, ti dico.",
-              "literal": "He beats himself, I tell you.",
+              "literal": "Someone is knocking, I tell you.",
               "tokens": [
                 {
                   "word": "Si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -7371,7 +7371,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -7445,7 +7445,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -7470,13 +7470,13 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -7488,13 +7488,13 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "lui",
                   "lemma": "lui",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "him"
                 },
                 {
@@ -7583,7 +7583,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Su",
                   "lemma": "su",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "on / upon"
                 },
                 {
@@ -7638,7 +7638,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -7650,7 +7650,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
@@ -7719,7 +7719,7 @@ export const rigolettoAct3: Act = {
             {
               "id": "a3_s3_c65_l2",
               "original": "Più ch'altro gli scudi mi preme salvar.",
-              "literal": "More than anything else I care about saving the shields.",
+              "literal": "More than anything else I care about saving the crowns.",
               "tokens": [
                 {
                   "word": "Più",
@@ -7742,7 +7742,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -7754,7 +7754,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -7846,7 +7846,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -7858,7 +7858,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -7889,7 +7889,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -7907,7 +7907,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -7974,7 +7974,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -8062,7 +8062,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Loro",
                   "lemma": "loro",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "them / their"
                 },
                 {
@@ -8162,7 +8162,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -8199,7 +8199,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -8217,7 +8217,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -8248,7 +8248,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -8364,7 +8364,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -8383,7 +8383,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -8395,7 +8395,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -8414,7 +8414,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "In",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -8426,7 +8426,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -8475,7 +8475,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -8554,7 +8554,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 }
               ]
@@ -8606,7 +8606,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8649,7 +8649,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -8676,7 +8676,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -8694,7 +8694,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8731,7 +8731,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8768,7 +8768,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -8801,7 +8801,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -8837,7 +8837,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8886,7 +8886,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8929,7 +8929,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -8968,7 +8968,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Egli",
                   "lemma": "egli",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "he"
                 },
                 {
@@ -9072,7 +9072,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -9103,7 +9103,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -9146,7 +9146,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -9164,7 +9164,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -9190,7 +9190,7 @@ export const rigolettoAct3: Act = {
             {
               "id": "a3_s4_c9_l6",
               "original": "Ei sta sotto ai miei piedi!... È desso! O gioia!",
-              "literal": "He is under my feet!... It is now! O joy!",
+              "literal": "He is under my feet!... It is he! O joy!",
               "tokens": [
                 {
                   "word": "Ei",
@@ -9280,7 +9280,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -9335,13 +9335,13 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "lui",
                   "lemma": "lui",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "him"
                 },
                 {
@@ -9355,12 +9355,12 @@ export const rigolettoAct3: Act = {
             {
               "id": "a3_s4_c9_l9",
               "original": "Un sacco il suo lenzuolo!",
-              "literal": "A lot of his sheet!",
+              "literal": "A sack his shroud!",
               "tokens": [
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -9372,7 +9372,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -9434,7 +9434,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "La",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -9565,7 +9565,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "La",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -9748,7 +9748,7 @@ export const rigolettoAct3: Act = {
             {
               "id": "a3_s4_c11_l2",
               "original": "No!… No! egli è desso...",
-              "literal": "Ninth! he is now...",
+              "literal": "No!… No! it is he...",
               "tokens": [
                 {
                   "word": "No",
@@ -9765,7 +9765,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "egli",
                   "lemma": "egli",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "he"
                 },
                 {
@@ -9785,7 +9785,7 @@ export const rigolettoAct3: Act = {
             {
               "id": "a3_s4_c11_l3",
               "original": "Maledizione! Olà … dimon bandito!",
-              "literal": "Damn it! Hey... dimon banished!",
+              "literal": "Curse it! Ho there… demon bandit!",
               "tokens": [
                 {
                   "word": "Maledizione",
@@ -9857,7 +9857,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -9882,7 +9882,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -9980,7 +9980,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -9998,7 +9998,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -10050,7 +10050,7 @@ export const rigolettoAct3: Act = {
             {
               "id": "a3_s4_c11_l10",
               "original": "O mia Gilda: fanciulla, a me rispondi!",
-              "literal": "O my Guild: girl, answer me!",
+              "literal": "O my Gilda: girl, answer me!",
               "tokens": [
                 {
                   "word": "O",
@@ -10079,13 +10079,13 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -10116,7 +10116,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -10228,7 +10228,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -10253,7 +10253,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Ella",
                   "lemma": "ella",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "she"
                 },
                 {
@@ -10265,7 +10265,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -10332,7 +10332,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -10351,7 +10351,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -10363,7 +10363,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -10442,14 +10442,14 @@ export const rigolettoAct3: Act = {
                 },
                 {
                   "word": "Sei",
-                  "lemma": "sei",
-                  "pos": "noun",
-                  "meaning": "six"
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "you are"
                 },
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -10500,7 +10500,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -10556,7 +10556,7 @@ export const rigolettoAct3: Act = {
           "lines": [
             {
               "id": "a3_s4_c18_l1",
-              "original": "Vho ingannato... colpevole fui...",
+              "original": "V'ho ingannato... colpevole fui...",
               "literal": "I deceived you... I was guilty...",
               "tokens": [
                 {
@@ -10623,13 +10623,13 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "lui",
                   "lemma": "lui",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "him"
                 }
               ]
@@ -10643,7 +10643,7 @@ export const rigolettoAct3: Act = {
             {
               "id": "a3_s4_c19_l1",
               "original": "(Dio tremendo! Ella stessa fu colta",
-              "literal": "(God awful! She herself was caught",
+              "literal": "(Dreadful God! She herself was struck",
               "tokens": [
                 {
                   "word": "Dio",
@@ -10660,7 +10660,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Ella",
                   "lemma": "ella",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "she"
                 },
                 {
@@ -10703,7 +10703,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -10729,7 +10729,7 @@ export const rigolettoAct3: Act = {
             {
               "id": "a3_s4_c19_l3",
               "original": "Angiol caro, mi guarda, m'ascolta...",
-              "literal": "Dear Angiol, he looks at me, he listens to me...",
+              "literal": "Dear angel, look at me, listen to me...",
               "tokens": [
                 {
                   "word": "Angiol",
@@ -10746,7 +10746,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -10826,7 +10826,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -10838,25 +10838,25 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "lui",
                   "lemma": "lui",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "him"
                 },
                 {
@@ -10924,7 +10924,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -10962,7 +10962,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "In",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -10974,13 +10974,13 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -11064,7 +11064,7 @@ export const rigolettoAct3: Act = {
             {
               "id": "a3_s4_c21_l2",
               "original": "Mia colomba, lasciarmi non dei!",
-              "literal": "My dove, leave me no gods!",
+              "literal": "My dove, you must not leave me!",
               "tokens": [
                 {
                   "word": "Mia",
@@ -11106,7 +11106,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -11173,7 +11173,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -11193,7 +11193,7 @@ export const rigolettoAct3: Act = {
             {
               "id": "a3_s4_c21_l5",
               "original": "Oh, mia figlia! Oh, mia Gilda!",
-              "literal": "Oh, my daughter! Oh, my Guild!",
+              "literal": "Oh, my daughter! Oh, my Gilda!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -11236,7 +11236,7 @@ export const rigolettoAct3: Act = {
             {
               "id": "a3_s4_c21_l6",
               "original": "Gilda! mia Gilda!... è morta!",
-              "literal": "Guild! my Guild!... she's dead!",
+              "literal": "Gilda! my Gilda!... she's dead!",
               "tokens": [
                 {
                   "word": "Gilda",
@@ -11284,7 +11284,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -11309,7 +11309,7 @@ export const rigolettoAct3: Act = {
                 {
                   "word": "i",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {

@@ -16972,7 +16972,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c10_l1",
               "original": "Erklinge, Glockenspiel, erklinge,",
-              "literal": "It's all over with my life, then! –",
+              "literal": "It's all over with my life, then! –"
             },
             {
               "id": "a2_s14_c10_l2",

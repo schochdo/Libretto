@@ -5385,7 +5385,7 @@ export const tannhaeuserAct3: Act = {
             {
               "id": "a3_s3_c41_l3",
               "original": "Dies ist das Zauberreich der Minne,",
-              "literal": "This is the magic realm of Minne,",
+              "literal": "This is the magic realm of Love,",
               "tokens": [
                 {
                   "word": "Zauberreich",

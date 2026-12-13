@@ -5539,7 +5539,7 @@ export const tannhaeuserAct2: Act = {
           "lines": [
             {
               "id": "a2_s4_c21_l1",
-              "original": "Zurück das Schwert! lhr, Sänger, haltet Frieden!",
+              "original": "Zurück das Schwert! Ihr, Sänger, haltet Frieden!",
               "literal": "Back with the sword! Ye minstrels, keep peace!",
               "tokens": [
                 {
@@ -10259,7 +10259,7 @@ export const tannhaeuserAct2: Act = {
             },
             {
               "id": "a2_s4_c50_l4",
-              "original": "Er wird erlöst durch Büss' und Reu'.",
+              "original": "Er wird erlöst durch Buss' und Reu'.",
               "literal": "He will be redeemed through penance and remorse.",
               "tokens": [
                 {

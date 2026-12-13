@@ -286,8 +286,8 @@ export const faustAct1: Act = {
             },
             {
               "id": "a1_s1_c1_l8",
-              "original": "Oui m'attache encore à la terre!",
-              "literal": "Yes still ties me to the earth!",
+              "original": "Qui m'attache encore à la terre!",
+              "literal": "Which still ties me to the earth!",
               "tokens": [
                 {
                   "word": "Oui",
@@ -472,7 +472,7 @@ export const faustAct1: Act = {
             {
               "id": "a1_s1_c1_l13",
               "original": "S'évanouit!",
-              "literal": "Faints!",
+              "literal": "Vanishes!",
               "tokens": [
                 {
                   "word": "S",
@@ -656,7 +656,7 @@ export const faustAct1: Act = {
             {
               "id": "a1_s1_c1_l17",
               "original": "Pourquoi n'allé-je pas vers elle?",
-              "literal": "Why didn't I go to her?",
+              "literal": "Why do I not go to her?",
               "tokens": [
                 {
                   "word": "Pourquoi",
@@ -699,7 +699,7 @@ export const faustAct1: Act = {
             {
               "id": "a1_s1_c1_l18",
               "original": "Salut! ô mon dernier, matin!",
-              "literal": "Hello! O my last, morning!",
+              "literal": "Hail! O my last morning!",
               "tokens": [
                 {
                   "word": "Salut",
@@ -1063,7 +1063,7 @@ export const faustAct1: Act = {
             },
             {
               "id": "a1_s1_c1_l29",
-              "original": "L'aube carressante",
+              "original": "L'aube caressante",
               "literal": "The caressing dawn",
               "tokens": [
                 {
@@ -1430,7 +1430,7 @@ export const faustAct1: Act = {
             {
               "id": "a1_s1_c2_l5",
               "original": "CHŒUR DES LABOUREURS",
-              "literal": "CHORUS OF THE PLABORERS",
+              "literal": "CHORUS OF THE PLOWMEN",
               "tokens": [
                 {
                   "word": "CHŒUR",
@@ -1454,7 +1454,7 @@ export const faustAct1: Act = {
             },
             {
               "id": "a1_s1_c2_l6",
-              "original": "Aux champs l'aurore nous rapelle!",
+              "original": "Aux champs l'aurore nous rappelle!",
               "literal": "Dawn calls us back to the fields!",
               "tokens": [
                 {
@@ -1540,8 +1540,8 @@ export const faustAct1: Act = {
             },
             {
               "id": "a1_s1_c2_l8",
-              "original": "Oui vole et plonge d'un coup d'aile",
-              "literal": "Yes flies and dives with a wing stroke",
+              "original": "Qui vole et plonge d'un coup d'aile",
+              "literal": "Which flies and dives with a stroke of its wing",
               "tokens": [
                 {
                   "word": "Oui",
@@ -1699,7 +1699,7 @@ export const faustAct1: Act = {
             },
             {
               "id": "a1_s1_c2_l11",
-              "original": "Aux champs l'aurore nous rapelle!",
+              "original": "Aux champs l'aurore nous rappelle!",
               "literal": "Dawn calls us back to the fields!",
               "tokens": [
                 {
@@ -1742,7 +1742,7 @@ export const faustAct1: Act = {
             },
             {
               "id": "a1_s1_c2_l12",
-              "original": "Beni soit Dieu!",
+              "original": "Béni soit Dieu!",
               "literal": "Blessed be God!",
               "tokens": [
                 {
@@ -1980,8 +1980,8 @@ export const faustAct1: Act = {
             },
             {
               "id": "a1_s1_c4_l5",
-              "original": "Oui me font ramper ici-bas!",
-              "literal": "Yes make me crawl down here!",
+              "original": "Qui me font ramper ici-bas!",
+              "literal": "Which make me crawl down here!",
               "tokens": [
                 {
                   "word": "Oui",
@@ -2207,7 +2207,7 @@ export const faustAct1: Act = {
             },
             {
               "id": "a1_s1_c4_l10",
-              "original": "La prière et la foit!",
+              "original": "La prière et la foi!",
               "literal": "Prayer and faith!",
               "tokens": [
                 {
@@ -2270,7 +2270,7 @@ export const faustAct1: Act = {
             {
               "id": "a1_s1_c4_l12",
               "original": "A moi, Satan! à moi!",
-              "literal": "Mine, Satan! mine!",
+              "literal": "To me, Satan! to me!",
               "tokens": [
                 {
                   "word": "A",
@@ -2465,7 +2465,7 @@ export const faustAct1: Act = {
             {
               "id": "a1_s2_c6_l1",
               "original": "Fi! c'est là ta reconnaissance!",
-              "literal": "Fi! This is your gratitude!",
+              "literal": "Fie! This is your gratitude!",
               "tokens": [
                 {
                   "word": "Fi",
@@ -2551,7 +2551,7 @@ export const faustAct1: Act = {
             {
               "id": "a1_s2_c6_l3",
               "original": "L'on en doit user d'autre sorte,",
-              "literal": "We must use it in another way,",
+              "literal": "One must deal with him differently,",
               "tokens": [
                 {
                   "word": "L",
@@ -3327,7 +3327,7 @@ export const faustAct1: Act = {
             {
               "id": "a1_s2_c13_l9",
               "original": "Des instincts puissants,",
-              "literal": "Powerful instincts,",
+              "literal": "Of powerful instincts,",
               "tokens": [
                 {
                   "word": "Des",
@@ -3711,7 +3711,7 @@ export const faustAct1: Act = {
             {
               "id": "a1_s2_c16_l3",
               "original": "Mais là-bas, tu seras au mien!",
-              "literal": "But there, you will be mine!",
+              "literal": "But down there, you will be at mine!",
               "tokens": [
                 {
                   "word": "Mais",
@@ -3760,7 +3760,7 @@ export const faustAct1: Act = {
             {
               "id": "a1_s2_c17_l1",
               "original": "Là-bas? ...",
-              "literal": "There? ...",
+              "literal": "Down there? ...",
               "tokens": [
                 {
                   "word": "Là-bas",
@@ -3781,7 +3781,7 @@ export const faustAct1: Act = {
             {
               "id": "a1_s2_c18_l1",
               "original": "Là-bas ....",
-              "literal": "There....",
+              "literal": "Down there....",
               "tokens": [
                 {
                   "word": "Là-bas",

@@ -7560,5 +7560,3 @@ export const carmenAct4: Act = {
     }
   ]
 };
-
-export default carmenAct4;

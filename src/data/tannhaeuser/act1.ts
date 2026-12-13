@@ -214,7 +214,7 @@ export const tannhaeuserAct1: Act = {
       "title": "Geliebter, sag', wo weilt dein Sinn? (Tannhäuser und Venus)",
       "titleTranslation": "Beloved, say, where dwells your mind? (Tannhäuser and Venus)",
       "originalDescription": "Tannhäuser erwacht wie aus einem Traume. Sehnsucht nach der sterblichen Welt, dem Frühling und den Glockenklängen der Erde treibt ihn an, Venus trotz aller Verlockungen zu entsagen.",
-      "description": "Tannh\u00e4user awakens as if from a dream. Longing for the mortal world, spring, and the chiming bells of earth drives him to renounce Venus despite all allurements.",
+      "description": "Tannhäuser awakens as if from a dream. Longing for the mortal world, spring, and the chiming bells of earth drives him to renounce Venus despite all allurements.",
       "cues": [
         {
           "id": "a1_s2_c1",
@@ -4376,7 +4376,7 @@ export const tannhaeuserAct1: Act = {
             },
             {
               "id": "a1_s2_c28_l17",
-              "original": "Dann leuchte dein Schande,",
+              "original": "Dann leuchte deine Schande,",
               "literal": "Then let your shame shine forth,",
               "tokens": [
                 {
@@ -6581,7 +6581,7 @@ export const tannhaeuserAct1: Act = {
             },
             {
               "id": "a1_s3_c3_l3",
-              "original": "da strahlte warm die Sonnen,",
+              "original": "da strahlte warm die Sonne,",
               "literal": "then the sun shone warmly,",
               "tokens": [
                 {
@@ -7631,7 +7631,7 @@ export const tannhaeuserAct1: Act = {
           "lines": [
             {
               "id": "a1_s4_c1_l1",
-              "original": "Wer ist der dort in brunstigem Gebete?",
+              "original": "Wer ist der dort in brünstigem Gebete?",
               "literal": "Who is that one there in fervent prayer?",
               "tokens": [
                 {

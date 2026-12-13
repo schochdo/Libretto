@@ -3210,7 +3210,7 @@ export const carmenAct2: Act = {
             {
               "id": "a2_s1_c30_l1",
               "original": "Je le sais, pardieu ! bien que tu n’y es pas allée… le brigadier qui était chargé de te conduire ayant jugé à propos de te laisser échapper… et de se faire dégrader et emprisonner pour cela…",
-              "literal": "I know it, by God! well that you did not go there... the corporal who was charged with conducting you having deemed it fitting to let you escape... and to get himself demoted and imprisoned for that...",
+              "literal": "I know it, by God! although you did not go there... the corporal who was charged with conducting you having deemed it fitting to let you escape... and to get himself demoted and imprisoned for that...",
               "tokens": [
                 {
                   "word": "Je",
@@ -3690,7 +3690,7 @@ export const carmenAct2: Act = {
           "lines": [
             {
               "id": "a2_s1_c35_l1",
-              "original": "Et ce pauvre garçon et redevenu simple soldat ?…",
+              "original": "Et ce pauvre garçon est redevenu simple soldat ?…",
               "literal": "And that poor boy became a simple private again?...",
               "tokens": [
                 {
@@ -6419,7 +6419,7 @@ export const carmenAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a"
                 },
                 {
@@ -6606,7 +6606,7 @@ export const carmenAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a"
                 },
                 {
@@ -8394,7 +8394,7 @@ export const carmenAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a"
                 },
                 {
@@ -12704,7 +12704,7 @@ export const carmenAct2: Act = {
                 {
                   "word": "les",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -16129,7 +16129,7 @@ export const carmenAct2: Act = {
             {
               "id": "a2_s5_c2_l1",
               "original": "Il y a deux heures seulement que je suis sorti de prison.",
-              "literal": "Carmen...",
+              "literal": "It has been only two hours since I came out of prison.",
               "tokens": [
                 {
                   "word": "Il",
@@ -16214,7 +16214,7 @@ export const carmenAct2: Act = {
             {
               "id": "a2_s5_c3_l1",
               "original": "Qui t’empêchait de sortir plus tôt ? Je t’avais envoyé une lime et une pièce d’or : avec la lime il fallait scier le plus gros barreau de ta prison ; avec la pièce d’or il fallait, chez le premier fripier venu, changer ton uniforme pour un habit bourgeois.",
-              "literal": "Do you come out of prison?",
+              "literal": "Who prevented you from coming out sooner? I had sent you a file and a gold coin: with the file you had to saw the thickest bar of your prison; with the gold coin you had to, at the first second-hand clothes dealer you came to, exchange your uniform for civilian clothes.",
               "tokens": [
                 {
                   "word": "Qui",
@@ -16527,7 +16527,7 @@ export const carmenAct2: Act = {
             {
               "id": "a2_s5_c4_l1",
               "original": "En effet, tout cela était possible.",
-              "literal": "I have been out of it since yesterday.",
+              "literal": "Indeed, all that was possible.",
               "tokens": [
                 {
                   "word": "En",
@@ -19217,7 +19217,7 @@ export const carmenAct2: Act = {
             },
             {
               "id": "a2_s5_c28_l2",
-              "original": "C’est toi qui me les a prises, mes castagnettes ?",
+              "original": "C’est toi qui me les as prises, mes castagnettes ?",
               "literal": "Is it you who took my castanets from me?",
               "tokens": [
                 {
@@ -23403,7 +23403,7 @@ export const carmenAct2: Act = {
             },
             {
               "id": "a2_s5_c56_l2",
-              "original": "Pour pays l’univers, pour toi la volonté,",
+              "original": "Pour pays l’univers, pour loi ta volonté,",
               "literal": "for country the universe, for law your will,",
               "tokens": [
                 {
@@ -26050,5 +26050,3 @@ export const carmenAct2: Act = {
     }
   ]
 };
-
-export default carmenAct2;

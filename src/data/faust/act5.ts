@@ -169,7 +169,7 @@ export const faustAct5: Act = {
             {
               "id": "a5_s1_c4_l2",
               "original": "Ici, docteur, tout m'est soumis.",
-              "literal": "Here, doctor, everything is submitted to me.",
+              "literal": "Here, doctor, everything is subject to me.",
               "tokens": [
                 {
                   "word": "Ici",
@@ -262,7 +262,7 @@ export const faustAct5: Act = {
             {
               "id": "a5_s1_c4_l5",
               "original": "Voici la nuit de Walpurgis! Hou, hou!",
-              "literal": "It's Walpurgis Night! Whoa, whoa!",
+              "literal": "It's Walpurgis Night! Hoo, hoo!",
               "tokens": [
                 {
                   "word": "Voici",
@@ -772,7 +772,7 @@ export const faustAct5: Act = {
             {
               "id": "a5_s1_c7_l9",
               "original": "De nos accords joyeux!",
-              "literal": "Of our joyful agreements!",
+              "literal": "With our joyful harmonies!",
               "tokens": [
                 {
                   "word": "De",
@@ -1001,7 +1001,7 @@ export const faustAct5: Act = {
           "lines": [
             {
               "id": "a5_s1_c9_l1",
-              "original": "Qu'as tu donc?",
+              "original": "Qu'as-tu donc?",
               "literal": "So what do you have?",
               "tokens": [
                 {
@@ -1273,8 +1273,8 @@ export const faustAct5: Act = {
             },
             {
               "id": "a5_s1_c10_l6",
-              "original": "Marguerite! ... je sens se dresser me cheveux!",
-              "literal": "Daisy! ...I feel my hair standing up!",
+              "original": "Marguerite! ... je sens se dresser mes cheveux!",
+              "literal": "Marguerite! ... I feel my hair standing on end!",
               "tokens": [
                 {
                   "word": "Marguerite",
@@ -1439,7 +1439,7 @@ export const faustAct5: Act = {
             {
               "id": "a5_s1_c11_l2",
               "original": "Décide sans retard Marguerite à te suivre,",
-              "literal": "Decide without delay Marguerite to follow you,",
+              "literal": "Persuade Marguerite without delay to follow you,",
               "tokens": [
                 {
                   "word": "Décide",
@@ -1700,7 +1700,155 @@ export const faustAct5: Act = {
       "titleTranslation": "My heart is penetrated with dread (Marguerite in her Cell)",
       "originalDescription": "Dans un cachot sombre et humide Marguerite attend son exécution au lever du jour pour avoir noyé son enfant dans le délire. Faust pénètre dans la cellule pour la délivrer mais l'esprit troublé de la condamnée revit leurs premières étreintes amoureuses.",
       "description": "In a dark and damp dungeon Marguerite awaits her execution at daybreak for having drowned her child in delirium. Faust enters the cell to rescue her but the condemned woman's troubled mind relives their earliest romantic encounters.",
-      "cues": []
+      "cues": [
+        {
+          "id": "a5_s2_c1",
+          "speaker": "Faust",
+          "lines": [
+            {
+              "id": "a5_s2_c1_l1",
+              "original": "Mon cœur est pénétré d'épouvante !",
+              "literal": "My heart is pierced with terror!",
+              "tokens": [
+                {
+                  "word": "Mon",
+                  "lemma": "mon",
+                  "pos": "adjective",
+                  "meaning": "my"
+                },
+                {
+                  "word": "cœur",
+                  "lemma": "cœur",
+                  "pos": "noun",
+                  "meaning": "heart"
+                },
+                {
+                  "word": "est",
+                  "lemma": "être",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "pénétré",
+                  "lemma": "pénétrer",
+                  "pos": "verb",
+                  "meaning": "pierced / filled"
+                },
+                {
+                  "word": "d'épouvante",
+                  "lemma": "de + épouvante",
+                  "pos": "noun",
+                  "meaning": "with terror"
+                }
+              ]
+            },
+            {
+              "id": "a5_s2_c1_l2",
+              "original": "Ô torture ! ô source de regrets et d'éternels remords !",
+              "literal": "O torture! O source of regrets and eternal remorse!",
+              "tokens": [
+                {
+                  "word": "Ô",
+                  "lemma": "ô",
+                  "pos": "interjection",
+                  "meaning": "O"
+                },
+                {
+                  "word": "torture",
+                  "lemma": "torture",
+                  "pos": "noun",
+                  "meaning": "torture"
+                },
+                {
+                  "word": "source",
+                  "lemma": "source",
+                  "pos": "noun",
+                  "meaning": "source"
+                },
+                {
+                  "word": "de",
+                  "lemma": "de",
+                  "pos": "preposition",
+                  "meaning": "of"
+                },
+                {
+                  "word": "regrets",
+                  "lemma": "regret",
+                  "pos": "noun",
+                  "meaning": "regrets"
+                },
+                {
+                  "word": "et",
+                  "lemma": "et",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "d'éternels",
+                  "lemma": "de + éternel",
+                  "pos": "adjective",
+                  "meaning": "of eternal"
+                },
+                {
+                  "word": "remords",
+                  "lemma": "remords",
+                  "pos": "noun",
+                  "meaning": "remorse"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "a5_s2_c2",
+          "speaker": "Marguerite",
+          "lines": [
+            {
+              "id": "a5_s2_c2_l1",
+              "original": "Ah ! c'est la voix du bien-aimé !",
+              "literal": "Ah! It is the voice of the beloved!",
+              "tokens": [
+                {
+                  "word": "Ah",
+                  "lemma": "ah",
+                  "pos": "interjection",
+                  "meaning": "ah"
+                },
+                {
+                  "word": "c'est",
+                  "lemma": "ce + être",
+                  "pos": "verb",
+                  "meaning": "it is"
+                },
+                {
+                  "word": "la",
+                  "lemma": "le",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "voix",
+                  "lemma": "voix",
+                  "pos": "noun",
+                  "meaning": "voice"
+                },
+                {
+                  "word": "du",
+                  "lemma": "de + le",
+                  "pos": "preposition",
+                  "meaning": "of the"
+                },
+                {
+                  "word": "bien-aimé",
+                  "lemma": "bien-aimé",
+                  "pos": "noun",
+                  "meaning": "beloved"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "sceneNumber": 3,
@@ -1865,7 +2013,7 @@ export const faustAct5: Act = {
             {
               "id": "a5_s3_c4_l2",
               "original": "Ici, docteur, tout m'est soumis.",
-              "literal": "Here, doctor, everything is submitted to me.",
+              "literal": "Here, doctor, everything is subject to me.",
               "tokens": [
                 {
                   "word": "Ici",
@@ -1958,7 +2106,7 @@ export const faustAct5: Act = {
             {
               "id": "a5_s3_c4_l5",
               "original": "Voici la nuit de Walpurgis! Hou, hou!",
-              "literal": "It's Walpurgis Night! Whoa, whoa!",
+              "literal": "It's Walpurgis Night! Hoo, hoo!",
               "tokens": [
                 {
                   "word": "Voici",
@@ -4878,7 +5026,7 @@ export const faustAct5: Act = {
             {
               "id": "a5_s3_c21_l8",
               "original": "Et je n'ai pas besoin qu'on me donne la main.«",
-              "literal": "And I don't need anyone to shake hands.\"",
+              "literal": "And I don't need anyone's hand.\"",
               "tokens": [
                 {
                   "word": "Et",
@@ -5043,7 +5191,7 @@ export const faustAct5: Act = {
             {
               "id": "a5_s3_c23_l1",
               "original": "Non! ... Reste encore! et que ton bras",
-              "literal": "No! ... Stay again! and your arm",
+              "literal": "No! ... Stay a little longer! and your arm",
               "tokens": [
                 {
                   "word": "Non",
@@ -5218,7 +5366,7 @@ export const faustAct5: Act = {
             {
               "id": "a5_s3_c27_l1",
               "original": "Non, reste encore!",
-              "literal": "No, stay again!",
+              "literal": "No, stay a little longer!",
               "tokens": [
                 {
                   "word": "Non",
@@ -5419,8 +5567,8 @@ export const faustAct5: Act = {
           "lines": [
             {
               "id": "a5_s3_c30_l1",
-              "original": "Le démon! le démon! - Le vois-tu? ... là ... dans lombre",
-              "literal": "The demon! the demon! - Do you see it? ...there...in the shadows",
+              "original": "Le démon! le démon! - Le vois-tu? ... là ... dans l'ombre",
+              "literal": "The demon! the demon! - Do you see him? ...there...in the shadows",
               "tokens": [
                 {
                   "word": "Le",
@@ -5529,7 +5677,7 @@ export const faustAct5: Act = {
             },
             {
               "id": "a5_s3_c30_l3",
-              "original": "Que nous veut-il? - Chasse le du saint lieu!",
+              "original": "Que nous veut-il? - Chasse-le du saint lieu!",
               "literal": "What does he want from us? - Drive him out of the holy place!",
               "tokens": [
                 {
@@ -5734,7 +5882,7 @@ export const faustAct5: Act = {
             },
             {
               "id": "a5_s3_c31_l5",
-              "original": "Viens! sauvons-la! Peut'être il en est temps encore.",
+              "original": "Viens! sauvons-la! Peut-être il en est temps encore.",
               "literal": "Come! let's save her! Maybe there's still time.",
               "tokens": [
                 {
@@ -5925,7 +6073,7 @@ export const faustAct5: Act = {
           "lines": [
             {
               "id": "a5_s3_c34_l1",
-              "original": "Anges pure, anges radieux,",
+              "original": "Anges purs, anges radieux,",
               "literal": "Pure angels, radiant angels,",
               "tokens": [
                 {
@@ -6153,7 +6301,7 @@ export const faustAct5: Act = {
           "lines": [
             {
               "id": "a5_s3_c36_l1",
-              "original": "Anges pure, anges radieux,",
+              "original": "Anges purs, anges radieux,",
               "literal": "Pure angels, radiant angels,",
               "tokens": [
                 {
@@ -6793,7 +6941,7 @@ export const faustAct5: Act = {
           "lines": [
             {
               "id": "a5_s3_c42_l1",
-              "original": "Anges pure, anges radieux,",
+              "original": "Anges purs, anges radieux,",
               "literal": "Pure angels, radiant angels,",
               "tokens": [
                 {
@@ -6881,7 +7029,7 @@ export const faustAct5: Act = {
             {
               "id": "a5_s3_c43_l1",
               "original": "Marguerite!",
-              "literal": "Daisy!",
+              "literal": "Marguerite!",
               "tokens": [
                 {
                   "word": "Marguerite",
@@ -6937,7 +7085,7 @@ export const faustAct5: Act = {
             {
               "id": "a5_s3_c45_l1",
               "original": "Marguerite!",
-              "literal": "Daisy!",
+              "literal": "Marguerite!",
               "tokens": [
                 {
                   "word": "Marguerite",
@@ -6957,7 +7105,7 @@ export const faustAct5: Act = {
           "lines": [
             {
               "id": "a5_s3_c46_l1",
-              "original": "Pourquoi ces mains rouge de sang?",
+              "original": "Pourquoi ces mains rouges de sang?",
               "literal": "Why are these hands red with blood?",
               "tokens": [
                 {
@@ -7078,7 +7226,7 @@ export const faustAct5: Act = {
             {
               "id": "a5_s3_c48_l2",
               "original": "CHŒUR GÉNÉRAL",
-              "literal": "GENERAL CHOIR",
+              "literal": "FULL CHORUS",
               "tokens": [
                 {
                   "word": "CHŒUR",
@@ -7268,7 +7416,7 @@ export const faustAct5: Act = {
                   "meaning": "is (3rd sg. pres.)"
                 },
                 {
-                  "word": "ressuscité!",
+                  "word": "ressuscité",
                   "lemma": "ressusciter",
                   "pos": "verb",
                   "meaning": "risen / resurrected"

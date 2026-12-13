@@ -22,7 +22,7 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s1_c1_l1",
               "original": "Son nov'ore; di ritorno il Dottore esser dovria.",
-              "literal": "It's nine hours; The Doctor should be back.",
+              "literal": "It's nine o'clock; the Doctor should be back.",
               "tokens": [
                 {
                   "word": "Son",
@@ -39,7 +39,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -51,7 +51,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -126,7 +126,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -169,7 +169,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -194,7 +194,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -239,12 +239,12 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s1_c1_l8",
               "original": "se veder non ve la fo.",
-              "literal": "if you can't see it.",
+              "literal": "if I don't make you see it.",
               "tokens": [
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -268,7 +268,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -379,7 +379,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
@@ -398,19 +398,19 @@ export const donPasqualeAct1: Act = {
           "lines": [
             {
               "id": "a1_s2_c3_l1",
-              "original": "lo mi struggo d'impazienza. La sposina?",
+              "original": "Io mi struggo d'impazienza. La sposina?",
               "literal": "I'm dying of impatience. The bride?",
               "tokens": [
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -434,7 +434,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -454,12 +454,12 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s2_c4_l1",
               "original": "Si trovò.",
-              "literal": "He found himself.",
+              "literal": "She's been found.",
               "tokens": [
                 {
                   "word": "Si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -498,7 +498,7 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s2_c6_l1",
               "original": "(Che babbione!)",
-              "literal": "(What a bigot!)",
+              "literal": "(What a fool!)",
               "tokens": [
                 {
                   "word": "Che",
@@ -540,7 +540,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -554,7 +554,7 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s2_c6_l3",
               "original": "Ascoltate, in due parole il ritratto ve ne fo.",
-              "literal": "Listen, in a few words I'll give you a portrait of him.",
+              "literal": "Listen, in a few words I'll give you a portrait of her.",
               "tokens": [
                 {
                   "word": "Ascoltate",
@@ -565,7 +565,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -583,7 +583,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -663,7 +663,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -706,7 +706,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -726,7 +726,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -763,7 +763,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -868,7 +868,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -981,7 +981,7 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s2_c9_l2",
               "original": "Non cape in petto il cor.",
-              "literal": "The heart doesn't understand in the chest.",
+              "literal": "My heart cannot fit in my chest.",
               "tokens": [
                 {
                   "word": "Non",
@@ -998,7 +998,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -1010,7 +1010,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1030,7 +1030,7 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s2_c10_l1",
               "original": "Alma innocente, ingenua,",
-              "literal": "Alma innocent, naive,",
+              "literal": "Innocent, naive soul,",
               "tokens": [
                 {
                   "word": "Alma",
@@ -1185,13 +1185,13 @@ export const donPasqualeAct1: Act = {
             },
             {
               "id": "a1_s2_c10_l7",
-              "original": "il cel l'ha fatta nascere",
-              "literal": "the cel gave birth to it",
+              "original": "il ciel l'ha fatta nascere",
+              "literal": "heaven made her be born",
               "tokens": [
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1234,7 +1234,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -1252,7 +1252,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -1333,7 +1333,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1420,7 +1420,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -1487,7 +1487,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -1512,7 +1512,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -1599,7 +1599,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -1636,7 +1636,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1668,12 +1668,12 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s2_c20_l2",
               "original": "Fra poco qui verrà.",
-              "literal": "He'll be here soon.",
+              "literal": "She'll be here soon.",
               "tokens": [
                 {
                   "word": "Fra",
                   "lemma": "fra",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "between / among"
                 },
                 {
@@ -1724,7 +1724,7 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s2_c22_l1",
               "original": "Preparatevi, e ve la porto qua.",
-              "literal": "Get ready, and I'll bring it here.",
+              "literal": "Get ready, and I'll bring her here to you.",
               "tokens": [
                 {
                   "word": "Preparatevi",
@@ -1747,7 +1747,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -1859,7 +1859,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "Si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -1916,7 +1916,7 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s2_c27_l2",
               "original": "o casco morto qua.",
-              "literal": "or dead helmet here.",
+              "literal": "or I'll drop dead here.",
               "tokens": [
                 {
                   "word": "o",
@@ -1958,7 +1958,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -1979,12 +1979,12 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s2_c27_l4",
               "original": "mi sento addosso,",
-              "literal": "I feel like I'm wearing you,",
+              "literal": "I feel upon me,",
               "tokens": [
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -2028,7 +2028,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -2090,7 +2090,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2109,7 +2109,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -2140,7 +2140,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -2198,7 +2198,7 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s2_c27_l13",
               "original": "Ecco di bamboli",
-              "literal": "Here's to dolls",
+              "literal": "Here of babies",
               "tokens": [
                 {
                   "word": "Ecco",
@@ -2209,7 +2209,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -2297,13 +2297,13 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -2367,7 +2367,7 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s2_c28_l2",
               "original": "Or si parli al nipotino:",
-              "literal": "Now let's talk to the grandson:",
+              "literal": "Now let's talk to the nephew:",
               "tokens": [
                 {
                   "word": "Or",
@@ -2378,7 +2378,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -2409,7 +2409,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -2421,7 +2421,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2452,7 +2452,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -2511,7 +2511,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -2536,7 +2536,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -2548,7 +2548,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -2562,7 +2562,7 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s3_c1_l3",
               "original": "Favorite.",
-              "literal": "Favorites.",
+              "literal": "Please, come in.",
               "tokens": [
                 {
                   "word": "Favorite",
@@ -2604,7 +2604,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 }
               ]
@@ -2630,7 +2630,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -2642,7 +2642,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -2747,7 +2747,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -2765,7 +2765,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -2783,7 +2783,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -2870,7 +2870,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -2884,12 +2884,12 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s3_c4_l2",
               "original": "un bell'assegnamento,",
-              "literal": "a nice assignment,",
+              "literal": "a handsome allowance,",
               "tokens": [
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -2988,7 +2988,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -3000,7 +3000,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -3031,7 +3031,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -3068,7 +3068,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -3142,7 +3142,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -3234,8 +3234,8 @@ export const donPasqualeAct1: Act = {
           "lines": [
             {
               "id": "a1_s3_c9_l1",
-              "original": "No! posso; amo Norina,",
-              "literal": "No! I can; I love Norina,",
+              "original": "No! non posso; amo Norina,",
+              "literal": "No! I cannot; I love Norina,",
               "tokens": [
                 {
                   "word": "No",
@@ -3266,12 +3266,12 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s3_c9_l2",
               "original": "la mia fed' è impegnata...",
-              "literal": "my fed' is busy...",
+              "literal": "my faith is pledged...",
               "tokens": [
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -3309,7 +3309,7 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s3_c10_l1",
               "original": "Sì, con una spiantata.",
-              "literal": "Yes, with a pinch.",
+              "literal": "Yes, with a penniless girl.",
               "tokens": [
                 {
                   "word": "Sì",
@@ -3320,13 +3320,13 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -3357,7 +3357,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -3487,7 +3487,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -3499,7 +3499,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -3530,7 +3530,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -3555,7 +3555,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -3598,7 +3598,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -3623,7 +3623,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 }
               ]
@@ -3642,7 +3642,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -3723,7 +3723,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "Voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 }
               ]
@@ -3754,7 +3754,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -3797,7 +3797,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -3847,7 +3847,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "Voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -3904,7 +3904,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -3917,13 +3917,13 @@ export const donPasqualeAct1: Act = {
             },
             {
               "id": "a1_s3_c22_l2",
-              "original": "lo, Pasquale da Corneto,",
+              "original": "Io, Pasquale da Corneto,",
               "literal": "I, Pasquale da Corneto,",
               "tokens": [
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -3935,7 +3935,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -3991,7 +3991,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -4071,7 +4071,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -4108,7 +4108,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "Voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -4128,7 +4128,7 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s3_c24_l1",
               "original": "Scherzo un corno,",
-              "literal": "I'm joking a lot,",
+              "literal": "I'm not joking at all,",
               "tokens": [
                 {
                   "word": "Scherzo",
@@ -4139,7 +4139,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -4158,7 +4158,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -4263,7 +4263,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -4294,7 +4294,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -4312,7 +4312,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -4331,7 +4331,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "Voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -4362,7 +4362,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -4387,7 +4387,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "Ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -4418,7 +4418,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -4436,7 +4436,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -4555,13 +4555,13 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -4611,7 +4611,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -4679,13 +4679,13 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 }
               ]
@@ -4698,8 +4698,8 @@ export const donPasqualeAct1: Act = {
           "lines": [
             {
               "id": "a1_s3_c26_l1",
-              "original": "(Ma veh, che originale'",
-              "literal": "(Oh well, how original'",
+              "original": "(Ma veh, che originale!",
+              "literal": "(Oh well, how original!",
               "tokens": [
                 {
                   "word": "Ma",
@@ -4730,7 +4730,7 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s3_c26_l2",
               "original": "Che tanghero ostinato!",
-              "literal": "What a stubborn bastard!",
+              "literal": "What a stubborn boor!",
               "tokens": [
                 {
                   "word": "Che",
@@ -4785,13 +4785,13 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
                   "word": "par",
                   "lemma": "par",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "seems / appears / equal"
                 },
                 {
@@ -4828,7 +4828,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -4871,7 +4871,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -4927,7 +4927,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "egli",
                   "lemma": "egli",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "he"
                 },
                 {
@@ -4984,7 +4984,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -5058,7 +5058,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -5070,7 +5070,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -5101,7 +5101,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -5120,7 +5120,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5194,7 +5194,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -5281,7 +5281,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "Vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -5371,7 +5371,7 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s3_c35_l1",
               "original": "Come? Come? Oh, questo poi...",
-              "literal": "How? As? Oh, this then...",
+              "literal": "What? What? Oh, this then...",
               "tokens": [
                 {
                   "word": "Come",
@@ -5427,7 +5427,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -5445,13 +5445,13 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "fra",
                   "lemma": "fra",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "between / among"
                 },
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 }
               ]
@@ -5464,7 +5464,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -5476,7 +5476,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -5590,7 +5590,7 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s3_c38_l1",
               "original": "Del dottor.",
-              "literal": "By Dr.",
+              "literal": "The doctor's.",
               "tokens": [
                 {
                   "word": "Del",
@@ -5626,7 +5626,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -5638,7 +5638,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5694,7 +5694,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -5737,7 +5737,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -5793,7 +5793,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -5819,7 +5819,7 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s3_c39_l7",
               "original": "Ah! non si dà martoro",
-              "literal": "Ah! he doesn't give himself a martyr",
+              "literal": "Ah! there is no torment",
               "tokens": [
                 {
                   "word": "Ah",
@@ -5836,7 +5836,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -5856,7 +5856,7 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s3_c39_l8",
               "original": "egual al mio martor!)",
-              "literal": "equal to my marten!)",
+              "literal": "equal to my torment!)",
               "tokens": [
                 {
                   "word": "egual",
@@ -5895,7 +5895,7 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s3_c40_l1",
               "original": "(L'amico è bello e cotto,",
-              "literal": "(The friend is beautiful and cooked,",
+              "literal": "(The friend is completely hooked,",
               "tokens": [
                 {
                   "word": "L",
@@ -5943,7 +5943,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -6012,7 +6012,7 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s3_c40_l4",
               "original": "l'affoga il crepacuor.",
-              "literal": "heartbreak drowns her.",
+              "literal": "heartbreak chokes him.",
               "tokens": [
                 {
                   "word": "l",
@@ -6029,7 +6029,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6048,7 +6048,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "Si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -6060,7 +6060,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -6103,7 +6103,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -6128,7 +6128,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -6147,7 +6147,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -6159,7 +6159,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6196,7 +6196,7 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s4_c1_l1",
               "original": "«Quel guardo il cavaliere",
-              "literal": "«That I look at the knight",
+              "literal": "«That glance pierced the knight",
               "tokens": [
                 {
                   "word": "Quel",
@@ -6213,7 +6213,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6233,7 +6233,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -6276,7 +6276,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6350,7 +6350,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -6381,7 +6381,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -6406,7 +6406,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6511,7 +6511,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6573,7 +6573,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -6605,7 +6605,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -6617,7 +6617,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -6666,7 +6666,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -6680,12 +6680,12 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s4_c1_l15",
               "original": "i cori a lento foco;",
-              "literal": "the slow-burning choirs;",
+              "literal": "hearts over a slow fire;",
               "tokens": [
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6697,7 +6697,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -6728,7 +6728,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -6784,7 +6784,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -6815,7 +6815,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -6846,7 +6846,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6896,7 +6896,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6939,7 +6939,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -6951,7 +6951,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -7026,7 +7026,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -7045,7 +7045,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -7070,7 +7070,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -7082,7 +7082,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -7101,7 +7101,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -7144,7 +7144,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -7156,7 +7156,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -7187,7 +7187,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -7289,7 +7289,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7307,7 +7307,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -7376,7 +7376,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -7419,7 +7419,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -7506,7 +7506,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -7530,7 +7530,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -7544,7 +7544,7 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s4_c2_l9",
               "original": "Oh! me meschina!",
-              "literal": "Oh! mean me!",
+              "literal": "Oh, poor me!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -7555,7 +7555,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -7614,7 +7614,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7645,7 +7645,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "Me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -7663,7 +7663,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7754,7 +7754,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -7767,8 +7767,8 @@ export const donPasqualeAct1: Act = {
             },
             {
               "id": "a1_s5_c5_l2",
-              "original": "colla morte nel cuore,,.",
-              "literal": "with death in my heart,,.",
+              "original": "colla morte nel cuore...",
+              "literal": "with death in my heart...",
               "tokens": [
                 {
                   "word": "colla",
@@ -7804,7 +7804,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "Lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -7854,7 +7854,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -7885,7 +7885,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -7934,7 +7934,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -7959,7 +7959,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -7971,7 +7971,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -7996,7 +7996,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -8046,7 +8046,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -8058,13 +8058,13 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 }
               ]
@@ -8170,8 +8170,8 @@ export const donPasqualeAct1: Act = {
             },
             {
               "id": "a1_s5_c5_l15",
-              "original": "è l'ardente mio voto. Il vostro Ernesto.>,",
-              "literal": "it is my ardent vote. Your Ernesto.>,",
+              "original": "è l'ardente mio voto. Il vostro Ernesto.»",
+              "literal": "is my ardent wish. Your Ernesto.»",
               "tokens": [
                 {
                   "word": "è",
@@ -8206,7 +8206,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8231,7 +8231,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "Le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8274,7 +8274,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "egli",
                   "lemma": "egli",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "he"
                 },
                 {
@@ -8330,7 +8330,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "In",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -8361,13 +8361,13 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
                   "word": "lui",
                   "lemma": "lui",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "him"
                 },
                 {
@@ -8392,13 +8392,13 @@ export const donPasqualeAct1: Act = {
             },
             {
               "id": "a1_s5_c7_l4",
-              "original": "lo metto a parte, ed ei rimane,",
+              "original": "Io metto a parte, ed ei rimane,",
               "literal": "I set him aside, and he remains,",
               "tokens": [
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -8410,7 +8410,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -8453,7 +8453,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
@@ -8465,7 +8465,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -8515,7 +8515,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -8558,7 +8558,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -8570,7 +8570,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8650,7 +8650,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -8724,7 +8724,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -8841,7 +8841,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -8866,13 +8866,13 @@ export const donPasqualeAct1: Act = {
             },
             {
               "id": "a1_s5_c11_l5",
-              "original": "mi pongo a secondario.",
-              "literal": "I put myself in secondary school.",
+              "original": "mi pongo a secondarlo.",
+              "literal": "I set about humoring him.",
               "tokens": [
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -8884,7 +8884,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -8934,7 +8934,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -8958,7 +8958,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -8977,7 +8977,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -8996,7 +8996,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -9015,7 +9015,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "egli",
                   "lemma": "egli",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "he"
                 },
                 {
@@ -9027,7 +9027,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -9045,7 +9045,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -9082,7 +9082,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -9096,12 +9096,12 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s5_c11_l11",
               "original": "vi vede, resta cotto.",
-              "literal": "he sees you, he's cooked.",
+              "literal": "he sees you, he's smitten.",
               "tokens": [
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -9182,8 +9182,8 @@ export const donPasqualeAct1: Act = {
             },
             {
               "id": "a1_s5_c13_l2",
-              "original": "Canotto mio cugino",
-              "literal": "My cousin's dinghy",
+              "original": "Carlotto mio cugino",
+              "literal": "My cousin Carlotto",
               "tokens": [
                 {
                   "word": "Canotto",
@@ -9213,7 +9213,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -9225,7 +9225,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -9274,13 +9274,13 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 }
               ]
@@ -9293,7 +9293,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "Lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -9311,7 +9311,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -9348,7 +9348,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -9441,7 +9441,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -9465,7 +9465,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -9571,7 +9571,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -9595,7 +9595,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -9620,7 +9620,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "Voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -9632,7 +9632,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -9681,7 +9681,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -9712,7 +9712,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -9732,7 +9732,7 @@ export const donPasqualeAct1: Act = {
             {
               "id": "a1_s5_c17_l4",
               "original": "Don Pasquale a corbellar.",
-              "literal": "Don Pasquale to corbellar.",
+              "literal": "to fool Don Pasquale.",
               "tokens": [
                 {
                   "word": "Don",
@@ -9749,7 +9749,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -9762,8 +9762,8 @@ export const donPasqualeAct1: Act = {
             },
             {
               "id": "a1_s5_c17_l5",
-              "original": "N0RINA",
-              "literal": "N0RINA",
+              "original": "NORINA",
+              "literal": "NORINA",
               "tokens": [
                 {
                   "word": "N0RINA",
@@ -9812,19 +9812,19 @@ export const donPasqualeAct1: Act = {
           "lines": [
             {
               "id": "a1_s5_c18_l1",
-              "original": "lo la parte ora v'insegno.",
+              "original": "Io la parte ora v'insegno.",
               "literal": "I'll teach you the part now.",
               "tokens": [
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -9855,8 +9855,8 @@ export const donPasqualeAct1: Act = {
             },
             {
               "id": "a1_s5_c18_l2",
-              "original": "N0RINA",
-              "literal": "N0RINA",
+              "original": "NORINA",
+              "literal": "NORINA",
               "tokens": [
                 {
                   "word": "N0RINA",
@@ -9874,7 +9874,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -9924,7 +9924,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -9967,7 +9967,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -10016,7 +10016,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -10097,7 +10097,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -10140,7 +10140,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -10183,7 +10183,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -10208,7 +10208,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -10226,7 +10226,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -10269,7 +10269,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -10388,7 +10388,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -10419,8 +10419,8 @@ export const donPasqualeAct1: Act = {
           "lines": [
             {
               "id": "a1_s5_c30_l1",
-              "original": "Brava, brava, bricconcella'",
-              "literal": "Well done, well done, rascal",
+              "original": "Brava, brava, bricconcella!",
+              "literal": "Well done, well done, rascal!",
               "tokens": [
                 {
                   "word": "Brava",
@@ -10673,7 +10673,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -10704,7 +10704,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -10728,7 +10728,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -10765,7 +10765,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -10802,7 +10802,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -10846,7 +10846,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -10877,13 +10877,13 @@ export const donPasqualeAct1: Act = {
             },
             {
               "id": "a1_s5_c36_l4",
-              "original": "lo l'ho detto e tanto basta,",
+              "original": "Io l'ho detto e tanto basta,",
               "literal": "I said it and that's enough,",
               "tokens": [
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -10932,7 +10932,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -10944,7 +10944,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -10993,7 +10993,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -11018,7 +11018,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -11030,7 +11030,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -11055,7 +11055,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -11067,7 +11067,7 @@ export const donPasqualeAct1: Act = {
                 {
                   "word": "fra",
                   "lemma": "fra",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "between / among"
                 },
                 {

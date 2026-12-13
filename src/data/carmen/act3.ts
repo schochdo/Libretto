@@ -2450,7 +2450,7 @@ export const carmenAct3: Act = {
           "lines": [
             {
               "id": "a3_s2_c7_l1",
-              "original": "Je me dis que là-bas… à sept ou huit lieues d’ici tout au plus, il y a un village, et dans ce village une bonne vielle femme qui croit que je suis encore un honnête homme.",
+              "original": "Je me dis que là-bas… à sept ou huit lieues d’ici tout au plus, il y a un village, et dans ce village une bonne vieille femme qui croit que je suis encore un honnête homme.",
               "literal": "I tell myself that down there... seven or eight leagues from here at most, there is a village, and in that village a good old woman who believes that I am still an honest man.",
               "tokens": [
                 {
@@ -8301,7 +8301,7 @@ export const carmenAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "an"
                 },
                 {
@@ -8368,7 +8368,7 @@ export const carmenAct3: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8651,7 +8651,7 @@ export const carmenAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "an"
                 },
                 {
@@ -8718,7 +8718,7 @@ export const carmenAct3: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -11379,7 +11379,7 @@ export const carmenAct3: Act = {
             },
             {
               "id": "a3_s5_c1_l20",
-              "original": "Mais… je ne me trompe pas… à cents pas d’ici… sur ce rocher… c’est don José…",
+              "original": "Mais… je ne me trompe pas… à cent pas d’ici… sur ce rocher… c’est don José…",
               "literal": "But... I am not mistaken... a hundred paces from here... upon that rock... it is Don José...",
               "tokens": [
                 {
@@ -14496,7 +14496,7 @@ export const carmenAct3: Act = {
                 {
                   "word": "Le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -18136,5 +18136,3 @@ export const carmenAct3: Act = {
     }
   ]
 };
-
-export default carmenAct3;

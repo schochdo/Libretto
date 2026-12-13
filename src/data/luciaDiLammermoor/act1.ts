@@ -12,7 +12,266 @@ export const luciaDiLammermoorAct1: Act = {
       "titleTranslation": "Scour the neighboring shores / Cruel, fatal frenzy",
       "originalDescription": "Atrio nel castello di Ravenswood. Normanno e i cacciatori perlustrano i boschi vicini alla ricerca di un misterioso intruso. Lord Enrico Ashton apprende con furore che la sorella Lucia rifiuta il matrimonio combinato con Arturo per incontrare in segreto il mortale nemico Edgardo.",
       "description": "Hall in Ravenswood Castle. Normanno and the hunters scour the neighboring woods in search of a mysterious intruder. Lord Enrico Ashton learns with fury that his sister Lucia rejects the arranged marriage with Arturo to meet secretly with their mortal enemy Edgardo.",
-      "cues": []
+      "cues": [
+        {
+          "id": "a1_s1_c1",
+          "speaker": "Normanno e Coro",
+          "lines": [
+            {
+              "id": "a1_s1_c1_l1",
+              "original": "Percorrete le spiagge vicine,",
+              "literal": "Scour the neighboring shores,",
+              "tokens": [
+                {
+                  "word": "Percorrete",
+                  "lemma": "percorrere",
+                  "pos": "verb",
+                  "meaning": "scour / traverse (imperative)"
+                },
+                {
+                  "word": "le",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "spiagge",
+                  "lemma": "spiaggia",
+                  "pos": "noun",
+                  "meaning": "shores"
+                },
+                {
+                  "word": "vicine",
+                  "lemma": "vicino",
+                  "pos": "adjective",
+                  "meaning": "neighboring / nearby"
+                }
+              ]
+            },
+            {
+              "id": "a1_s1_c1_l2",
+              "original": "Della torre le vaste rovine;",
+              "literal": "the vast ruins of the tower;",
+              "tokens": [
+                {
+                  "word": "Della",
+                  "lemma": "di + la",
+                  "pos": "preposition",
+                  "meaning": "of the"
+                },
+                {
+                  "word": "torre",
+                  "lemma": "torre",
+                  "pos": "noun",
+                  "meaning": "tower"
+                },
+                {
+                  "word": "le",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "vaste",
+                  "lemma": "vasto",
+                  "pos": "adjective",
+                  "meaning": "vast"
+                },
+                {
+                  "word": "rovine",
+                  "lemma": "rovina",
+                  "pos": "noun",
+                  "meaning": "ruins"
+                }
+              ]
+            },
+            {
+              "id": "a1_s1_c1_l3",
+              "original": "Cada il vel di sì turpe mistero,",
+              "literal": "Let the veil of so foul a mystery fall,",
+              "tokens": [
+                {
+                  "word": "Cada",
+                  "lemma": "cadere",
+                  "pos": "verb",
+                  "meaning": "let fall (subjunctive)"
+                },
+                {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "vel",
+                  "lemma": "velo",
+                  "pos": "noun",
+                  "meaning": "veil"
+                },
+                {
+                  "word": "di",
+                  "lemma": "di",
+                  "pos": "preposition",
+                  "meaning": "of"
+                },
+                {
+                  "word": "sì",
+                  "lemma": "sì",
+                  "pos": "adverb",
+                  "meaning": "so"
+                },
+                {
+                  "word": "turpe",
+                  "lemma": "turpe",
+                  "pos": "adjective",
+                  "meaning": "foul / shameful"
+                },
+                {
+                  "word": "mistero",
+                  "lemma": "mistero",
+                  "pos": "noun",
+                  "meaning": "mystery"
+                }
+              ]
+            },
+            {
+              "id": "a1_s1_c1_l4",
+              "original": "Lo domandan l'onore, il dover.",
+              "literal": "honor and duty demand it.",
+              "tokens": [
+                {
+                  "word": "Lo",
+                  "lemma": "lo",
+                  "pos": "pronoun",
+                  "meaning": "it"
+                },
+                {
+                  "word": "domandan",
+                  "lemma": "domandare",
+                  "pos": "verb",
+                  "meaning": "demand"
+                },
+                {
+                  "word": "l'onore",
+                  "lemma": "onore",
+                  "pos": "noun",
+                  "meaning": "honor"
+                },
+                {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "dover",
+                  "lemma": "dovere",
+                  "pos": "noun",
+                  "meaning": "duty"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "a1_s1_c2",
+          "speaker": "Coro",
+          "lines": [
+            {
+              "id": "a1_s1_c2_l1",
+              "original": "Tutto è calma, e nell'aure serene",
+              "literal": "All is calm, and in the serene breezes",
+              "tokens": [
+                {
+                  "word": "Tutto",
+                  "lemma": "tutto",
+                  "pos": "pronoun",
+                  "meaning": "all / everything"
+                },
+                {
+                  "word": "è",
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "calma",
+                  "lemma": "calma",
+                  "pos": "noun",
+                  "meaning": "calm"
+                },
+                {
+                  "word": "e",
+                  "lemma": "e",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "nell'aure",
+                  "lemma": "in + le + aura",
+                  "pos": "noun",
+                  "meaning": "in the breezes"
+                },
+                {
+                  "word": "serene",
+                  "lemma": "sereno",
+                  "pos": "adjective",
+                  "meaning": "serene"
+                }
+              ]
+            },
+            {
+              "id": "a1_s1_c2_l2",
+              "original": "Non risuona che il grido di guerra.",
+              "literal": "only the cry of war resounds.",
+              "tokens": [
+                {
+                  "word": "Non",
+                  "lemma": "non",
+                  "pos": "adverb",
+                  "meaning": "not"
+                },
+                {
+                  "word": "risuona",
+                  "lemma": "risuonare",
+                  "pos": "verb",
+                  "meaning": "resounds"
+                },
+                {
+                  "word": "che",
+                  "lemma": "che",
+                  "pos": "conjunction",
+                  "meaning": "except / only"
+                },
+                {
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
+                },
+                {
+                  "word": "grido",
+                  "lemma": "grido",
+                  "pos": "noun",
+                  "meaning": "cry"
+                },
+                {
+                  "word": "di",
+                  "lemma": "di",
+                  "pos": "preposition",
+                  "meaning": "of"
+                },
+                {
+                  "word": "guerra",
+                  "lemma": "guerra",
+                  "pos": "noun",
+                  "meaning": "war"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "sceneNumber": 2,
@@ -33,14 +292,14 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
                   "word": "sei",
-                  "lemma": "sei",
-                  "pos": "noun",
-                  "meaning": "six"
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "you are"
                 },
                 {
                   "word": "turbato",
@@ -58,19 +317,19 @@ export const luciaDiLammermoorAct1: Act = {
           "lines": [
             {
               "id": "a1_s2_c2_l1",
-              "original": "En'ho ben donde. – Il sai:",
+              "original": "E n'ho ben donde. – Il sai:",
               "literal": "I have good reason for it. – You know:",
               "tokens": [
                 {
-                  "word": "En'ho",
-                  "lemma": "En'ho",
+                  "word": "E n'ho",
+                  "lemma": "E n'ho",
                   "pos": "noun",
                   "meaning": "I have (of it)"
                 },
                 {
                   "word": "ben",
                   "lemma": "ben",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "well / good"
                 },
                 {
@@ -88,7 +347,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -125,7 +384,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -137,7 +396,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -193,7 +452,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -242,7 +501,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -285,7 +544,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -303,7 +562,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -354,7 +613,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c2_l8",
               "original": "Osa respinger quella mano ... Ah! suora",
-              "literal": "Dare to push back that hand... Ah! nun",
+              "literal": "Dares to push away that hand... Ah! sister",
               "tokens": [
                 {
                   "word": "Osa",
@@ -390,7 +649,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "suora",
                   "lemma": "suora",
                   "pos": "noun",
-                  "meaning": "nun / sister"
+                  "meaning": "sister"
                 }
               ]
             },
@@ -495,7 +754,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -544,7 +803,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -568,7 +827,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -729,14 +988,14 @@ export const luciaDiLammermoorAct1: Act = {
           "lines": [
             {
               "id": "a1_s2_c6_l1",
-              "original": "O detto! ...",
-              "literal": "O said! ...",
+              "original": "Ho detto! ...",
+              "literal": "I have spoken! ...",
               "tokens": [
                 {
-                  "word": "O",
-                  "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "word": "Ho",
+                  "lemma": "avere",
+                  "pos": "verb",
+                  "meaning": "I have"
                 },
                 {
                   "word": "detto",
@@ -755,7 +1014,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c7_l1",
               "original": "M' udite. Ella sen gía colà, del parco",
-              "literal": "You hear me. She's already there, from the park",
+              "literal": "Listen to me. She was going there, in the park",
               "tokens": [
                 {
                   "word": "M",
@@ -772,7 +1031,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Ella",
                   "lemma": "ella",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "she"
                 },
                 {
@@ -783,9 +1042,9 @@ export const luciaDiLammermoorAct1: Act = {
                 },
                 {
                   "word": "gía",
-                  "lemma": "gía",
-                  "pos": "noun",
-                  "meaning": "yes"
+                  "lemma": "gire",
+                  "pos": "verb",
+                  "meaning": "was going (poetic)"
                 },
                 {
                   "word": "colà",
@@ -839,7 +1098,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -895,19 +1154,19 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "su",
                   "lemma": "su",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "on / upon"
                 },
                 {
                   "word": "lei",
                   "lemma": "lei",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "her"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -932,7 +1191,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -956,7 +1215,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -975,7 +1234,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -1024,7 +1283,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -1104,7 +1363,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1134,7 +1393,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -1215,7 +1474,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1290,7 +1549,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "In",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -1321,7 +1580,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -1335,7 +1594,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c16_l2",
               "original": "Ne tu scovristi il seduttor?",
-              "literal": "Did you find the seducer?",
+              "literal": "Nor did you discover the seducer?",
               "tokens": [
                 {
                   "word": "Ne",
@@ -1346,19 +1605,19 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
                   "word": "scovristi",
                   "lemma": "scovrire",
                   "pos": "verb",
-                  "meaning": "scouters"
+                  "meaning": "you discovered"
                 },
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1396,7 +1655,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -1428,7 +1687,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c18_l1",
               "original": "Ah! parla.",
-              "literal": "Ah! speaks.",
+              "literal": "Ah! speak.",
               "tokens": [
                 {
                   "word": "Ah",
@@ -1438,9 +1697,9 @@ export const luciaDiLammermoorAct1: Act = {
                 },
                 {
                   "word": "parla",
-                  "lemma": "parla",
-                  "pos": "noun",
-                  "meaning": "speaks"
+                  "lemma": "parlare",
+                  "pos": "verb",
+                  "meaning": "speak (imperative)"
                 }
               ]
             }
@@ -1509,18 +1768,18 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c21_l1",
               "original": "Tu lo detesti.",
-              "literal": "You hate it.",
+              "literal": "You detest him.",
               "tokens": [
                 {
                   "word": "Tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -1595,7 +1854,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -1645,7 +1904,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -1669,7 +1928,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -1750,7 +2009,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -1781,19 +2040,19 @@ export const luciaDiLammermoorAct1: Act = {
             },
             {
               "id": "a1_s2_c25_l6",
-              "original": "Mi si solleva il criu!",
-              "literal": "My cheek lifts!",
+              "original": "Mi si solleva il crin!",
+              "literal": "My hair stands on end!",
               "tokens": [
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -1805,14 +2064,14 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
-                  "word": "criu",
-                  "lemma": "criu",
+                  "word": "crin",
+                  "lemma": "crine",
                   "pos": "noun",
-                  "meaning": "criu"
+                  "meaning": "hair"
                 }
               ]
             },
@@ -1830,7 +2089,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -1850,7 +2109,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c25_l8",
               "original": "Chi suora mia nascéa! –",
-              "literal": "Who was born my nun! –",
+              "literal": "She who was born my sister! –",
               "tokens": [
                 {
                   "word": "Chi",
@@ -1862,7 +2121,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "suora",
                   "lemma": "suora",
                   "pos": "noun",
-                  "meaning": "nun / sister"
+                  "meaning": "sister"
                 },
                 {
                   "word": "mia",
@@ -1916,7 +2175,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -1935,13 +2194,13 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -1966,13 +2225,13 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -1984,7 +2243,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -1998,7 +2257,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c25_l12",
               "original": "Fora men rio dolor.",
-              "literal": "Fora men rio pain.",
+              "literal": "It would be a less cruel grief.",
               "tokens": [
                 {
                   "word": "Fora",
@@ -2015,8 +2274,8 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "rio",
                   "lemma": "rio",
-                  "pos": "noun",
-                  "meaning": "brook; stream; streamlet / a stretch of urban canal"
+                  "pos": "adjective",
+                  "meaning": "cruel / wicked (poetic)"
                 },
                 {
                   "word": "dolor",
@@ -2071,7 +2330,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -2083,13 +2342,13 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -2114,7 +2373,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -2145,13 +2404,13 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -2197,7 +2456,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2241,7 +2500,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c2_l1",
               "original": "Odi tú?",
-              "literal": "Do you hate you?",
+              "literal": "Do you hear?",
               "tokens": [
                 {
                   "word": "Odi",
@@ -2327,7 +2586,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -2383,7 +2642,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
@@ -2451,7 +2710,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -2470,7 +2729,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -2556,7 +2815,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -2576,7 +2835,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c5_l9",
               "original": "Ei sù celere destriero",
-              "literal": "He is a swift steed",
+              "literal": "He upon a swift steed",
               "tokens": [
                 {
                   "word": "Ei",
@@ -2649,7 +2908,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -2667,7 +2926,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -2686,7 +2945,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2761,7 +3020,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Egli",
                   "lemma": "egli",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "he"
                 },
                 {
@@ -2810,7 +3069,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -2890,7 +3149,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -2902,7 +3161,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -2946,7 +3205,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -2971,7 +3230,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -2983,7 +3242,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -3039,7 +3298,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -3070,13 +3329,13 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "su",
                   "lemma": "su",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "on / upon"
                 },
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -3125,7 +3384,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -3144,7 +3403,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -3201,7 +3460,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -3369,7 +3628,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -3447,7 +3706,7 @@ export const luciaDiLammermoorAct1: Act = {
             },
             {
               "id": "a1_s4_c1_l2",
-              "original": "Senzar tremar, non veggo ... Ah tu lo sai",
+              "original": "Senza tremar, non veggo ... Ah tu lo sai",
               "literal": "Without trembling, I can't see... Ah you know it",
               "tokens": [
                 {
@@ -3483,13 +3742,13 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -3508,7 +3767,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -3527,8 +3786,8 @@ export const luciaDiLammermoorAct1: Act = {
             },
             {
               "id": "a1_s4_c1_l4",
-              "original": "Dì geloso furor, l' amata donna",
-              "literal": "Say jealous fury, the beloved woman",
+              "original": "Di geloso furor, l' amata donna",
+              "literal": "Of jealous fury, the beloved woman",
               "tokens": [
                 {
                   "word": "Dì",
@@ -3694,7 +3953,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c2_l1",
               "original": "Che intendo!",
-              "literal": "What do I mean!",
+              "literal": "What do I hear!",
               "tokens": [
                 {
                   "word": "Che",
@@ -3769,7 +4028,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -3806,7 +4065,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -3818,7 +4077,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -3843,7 +4102,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -3893,7 +4152,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Fra",
                   "lemma": "fra",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "between / among"
                 },
                 {
@@ -3917,7 +4176,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -3948,7 +4207,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "su",
                   "lemma": "su",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "on / upon"
                 },
                 {
@@ -3991,7 +4250,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -4016,7 +4275,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -4047,7 +4306,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -4084,13 +4343,13 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -4121,13 +4380,13 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -4152,7 +4411,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -4226,7 +4485,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -4245,7 +4504,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -4294,7 +4553,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "ben",
                   "lemma": "ben",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "well / good"
                 },
                 {
@@ -4337,7 +4596,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "dir",
                   "lemma": "dir",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "to say"
                 },
                 {
@@ -4393,13 +4652,13 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -4436,7 +4695,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Egli",
                   "lemma": "egli",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "he"
                 },
                 {
@@ -4454,7 +4713,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -4511,7 +4770,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c5_l3",
               "original": "Quando rapita in estasi",
-              "literal": "When kidnapped in ecstasy",
+              "literal": "When enraptured in ecstasy",
               "tokens": [
                 {
                   "word": "Quando",
@@ -4528,7 +4787,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -4604,12 +4863,12 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c5_l6",
               "original": "Mi giura eterna fê,",
-              "literal": "He swears eternal fê to me,",
+              "literal": "He swears eternal faith to me,",
               "tokens": [
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -4640,7 +4899,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -4683,7 +4942,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -4714,13 +4973,13 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "lui",
                   "lemma": "lui",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "him"
                 },
                 {
@@ -4739,8 +4998,8 @@ export const luciaDiLammermoorAct1: Act = {
             },
             {
               "id": "a1_s4_c5_l10",
-              "original": "Sì schiuda il ciel per me.",
-              "literal": "Yes, let the sky open for me.",
+              "original": "Si schiuda il ciel per me.",
+              "literal": "Heaven opens for me.",
               "tokens": [
                 {
                   "word": "Sì",
@@ -4757,7 +5016,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -4769,13 +5028,13 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 }
               ]
@@ -4837,13 +5096,13 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 }
               ]
@@ -4890,7 +5149,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -4921,7 +5180,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -4939,7 +5198,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -4964,7 +5223,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -4976,7 +5235,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -5000,7 +5259,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -5112,8 +5371,8 @@ export const luciaDiLammermoorAct1: Act = {
           "lines": [
             {
               "id": "a1_s5_c3_l1",
-              "original": "Pè franchi lidi amici",
-              "literal": "For frank shores friends",
+              "original": "Pe' franchi lidi amici",
+              "literal": "Toward friendly French shores",
               "tokens": [
                 {
                   "word": "Pè",
@@ -5155,7 +5414,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5204,7 +5463,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5247,7 +5506,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -5303,7 +5562,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -5317,7 +5576,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c5_l2",
               "original": "Asthon mi vegga io stenderò placato",
-              "literal": "Asthon see me I will lie down appeased",
+              "literal": "Let Ashton see me; appeased, I will extend",
               "tokens": [
                 {
                   "word": "Asthon",
@@ -5328,7 +5587,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -5340,7 +5599,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -5365,19 +5624,19 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "lui",
                   "lemma": "lui",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "him"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -5395,7 +5654,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -5426,19 +5685,19 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Fra",
                   "lemma": "fra",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "between / among"
                 },
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -5464,7 +5723,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c6_l1",
               "original": "Che ascolto!..",
-              "literal": "What a listen!..",
+              "literal": "What do I hear!..",
               "tokens": [
                 {
                   "word": "Che",
@@ -5525,8 +5784,8 @@ export const luciaDiLammermoorAct1: Act = {
             },
             {
               "id": "a1_s5_c6_l3",
-              "original": "Peror l'arcano affetto ...",
-              "literal": "Peror the arcane affection...",
+              "original": "Per or l'arcano affetto ...",
+              "literal": "For now, our secret love...",
               "tokens": [
                 {
                   "word": "Peror",
@@ -5563,7 +5822,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c7_l1",
               "original": "Intendo! Di mia stirpe",
-              "literal": "I mean! Of my lineage",
+              "literal": "I understand! Of my lineage",
               "tokens": [
                 {
                   "word": "Intendo",
@@ -5574,7 +5833,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -5599,7 +5858,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5644,7 +5903,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c7_l4",
               "original": "Ancor pago non è! Mi tolse il padre ...",
-              "literal": "I'm not even paid yet! He took my father away from me...",
+              "literal": "He is not yet satisfied! He took my father from me...",
               "tokens": [
                 {
                   "word": "Ancor",
@@ -5673,7 +5932,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -5685,7 +5944,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5704,7 +5963,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5767,7 +6026,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c7_l7",
               "original": "Quel cor feroce, e rio?",
-              "literal": "That ferocious heart, is it rio?",
+              "literal": "That ferocious and wicked heart?",
               "tokens": [
                 {
                   "word": "Quel",
@@ -5809,7 +6068,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -5833,7 +6092,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5864,7 +6123,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -5957,7 +6216,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -5969,7 +6228,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -5982,8 +6241,8 @@ export const luciaDiLammermoorAct1: Act = {
             },
             {
               "id": "a1_s5_c8_l2",
-              "original": "M' odì.",
-              "literal": "He hated me.",
+              "original": "M'odi.",
+              "literal": "Hear me.",
               "tokens": [
                 {
                   "word": "M",
@@ -6027,7 +6286,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c10_l1",
               "original": "M' odi, e trema.",
-              "literal": "You hate me, and tremble.",
+              "literal": "Hear me, and tremble.",
               "tokens": [
                 {
                   "word": "M",
@@ -6095,7 +6354,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6157,7 +6416,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -6200,7 +6459,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -6212,7 +6471,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -6224,7 +6483,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -6329,7 +6588,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -6372,7 +6631,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -6390,7 +6649,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -6421,7 +6680,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -6452,7 +6711,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -6464,7 +6723,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -6501,7 +6760,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -6513,7 +6772,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -6593,7 +6852,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6618,7 +6877,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6636,7 +6895,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6685,7 +6944,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -6722,7 +6981,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -6759,7 +7018,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -6802,7 +7061,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -6820,7 +7079,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -6863,7 +7122,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -6912,7 +7171,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6980,7 +7239,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 }
               ]
@@ -6993,7 +7252,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -7036,7 +7295,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -7060,7 +7319,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7128,7 +7387,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -7140,7 +7399,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7214,13 +7473,13 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -7233,13 +7492,13 @@ export const luciaDiLammermoorAct1: Act = {
             },
             {
               "id": "a1_s5_c17_l2",
-              "original": "Il mio cor con tè ne viene.",
-              "literal": "My heart comes with tea.",
+              "original": "Il mio cor con te ne viene.",
+              "literal": "My heart goes with you.",
               "tokens": [
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7257,7 +7516,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
@@ -7294,7 +7553,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7312,13 +7571,13 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -7392,7 +7651,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -7423,7 +7682,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -7448,7 +7707,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -7479,19 +7738,19 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -7547,8 +7806,8 @@ export const luciaDiLammermoorAct1: Act = {
           "lines": [
             {
               "id": "a1_s5_c21_l1",
-              "original": "Veranno a te sull' aura",
-              "literal": "They will come to you on the aura",
+              "original": "Verranno a te sull'aure",
+              "literal": "They will come to you on the breezes",
               "tokens": [
                 {
                   "word": "Veranno",
@@ -7559,13 +7818,13 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -7590,7 +7849,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "I",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7707,13 +7966,13 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -7732,7 +7991,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -7750,7 +8009,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -7775,7 +8034,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -7800,7 +8059,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Su",
                   "lemma": "su",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "on / upon"
                 },
                 {
@@ -7837,7 +8096,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -7889,7 +8148,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c24_l2",
               "original": "Ne stringe il cielo! ...",
-              "literal": "The sky tightens! ...",
+              "literal": "Heaven binds us! ...",
               "tokens": [
                 {
                   "word": "Ne",
@@ -7906,7 +8165,7 @@ export const luciaDiLammermoorAct1: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {

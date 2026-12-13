@@ -22,7 +22,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c1_l1",
               "original": "Vedi! Le fosche notturne spoglie",
-              "literal": "See! The dark, bare nocturnes",
+              "literal": "See! The dark nocturnal garments",
               "tokens": [
                 {
                   "word": "Vedi",
@@ -33,7 +33,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -103,7 +103,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c1_l3",
               "original": "Sembra una vedova che alfin si toglie",
-              "literal": "She looks like a widow who finally takes her own life",
+              "literal": "She looks like a widow who finally takes off",
               "tokens": [
                 {
                   "word": "Sembra",
@@ -114,7 +114,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -138,7 +138,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -157,7 +157,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "I",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -262,7 +262,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -287,7 +287,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -309,7 +309,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c2_l1",
               "original": "Versami un tratto; lena e coraggio",
-              "literal": "Pour me a trait; stamina and courage",
+              "literal": "Pour me a draught; stamina and courage",
               "tokens": [
                 {
                   "word": "Versami",
@@ -320,7 +320,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -357,7 +357,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -448,7 +448,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -578,7 +578,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -603,7 +603,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -636,7 +636,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -648,7 +648,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -669,7 +669,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c4_l2",
               "original": "Corre a quel fuoco - lieta in sembianza;",
-              "literal": "She runs to that fire - happy in appearance;",
+              "literal": "Runs to that fire - happy in appearance;",
               "tokens": [
                 {
                   "word": "Corre",
@@ -680,7 +680,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -704,7 +704,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -729,7 +729,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -766,7 +766,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -798,7 +798,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c4_l5",
               "original": "Sinistra splende - sui volti orribili",
-              "literal": "Left shines - on the horrible faces",
+              "literal": "Sinister shines - on the horrible faces",
               "tokens": [
                 {
                   "word": "Sinistra",
@@ -840,7 +840,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -901,7 +901,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -919,7 +919,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -982,7 +982,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -1019,7 +1019,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1031,7 +1031,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -1043,7 +1043,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -1057,7 +1057,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c4_l11",
               "original": "Sinistra splende - sui volti orribili",
-              "literal": "Left shines - on the horrible faces",
+              "literal": "Sinister shines - on the horrible faces",
               "tokens": [
                 {
                   "word": "Sinistra",
@@ -1099,7 +1099,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -1155,7 +1155,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c5_l1",
               "original": "Mesta è la tua canzon!",
-              "literal": "Mesta is your song!",
+              "literal": "Sad is your song!",
               "tokens": [
                 {
                   "word": "Mesta",
@@ -1172,7 +1172,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -1236,7 +1236,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -1256,12 +1256,12 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c6_l3",
               "original": "Da cui tragge argomento!",
-              "literal": "From which he draws his argument!",
+              "literal": "From which it draws its subject!",
               "tokens": [
                 {
                   "word": "Da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -1287,12 +1287,12 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c6_l4",
               "original": "Mi vendica... Mi vendica!",
-              "literal": "He avenges me... He avenges me!",
+              "literal": "Avenge me... Avenge me!",
               "tokens": [
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -1304,7 +1304,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -1324,7 +1324,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c7_l1",
               "original": "(L'arcana parola ognor!)",
-              "literal": "(The arcane word ognor!)",
+              "literal": "(The mysterious word always!)",
               "tokens": [
                 {
                   "word": "L",
@@ -1378,7 +1378,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1397,7 +1397,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -1409,7 +1409,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -1421,13 +1421,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "su",
                   "lemma": "su",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "on / upon"
                 },
                 {
                   "word": "su",
                   "lemma": "su",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "on / upon"
                 },
                 {
@@ -1446,13 +1446,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1543,7 +1543,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1568,7 +1568,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -1658,7 +1658,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c13_l1",
               "original": "E tu la ignori,",
-              "literal": "And you ignore her,",
+              "literal": "And you do not know it,",
               "tokens": [
                 {
                   "word": "E",
@@ -1669,13 +1669,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -1694,7 +1694,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -1718,7 +1718,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1755,7 +1755,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -1769,7 +1769,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c13_l4",
               "original": "Lungi traea!... Dell'ava il fine acerbo",
-              "literal": "Far away he draws!... The unripe end of his predecessor",
+              "literal": "Far away drew!... The bitter end of your grandmother",
               "tokens": [
                 {
                   "word": "Lungi",
@@ -1798,7 +1798,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1841,7 +1841,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -1872,7 +1872,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -1909,7 +1909,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -1947,7 +1947,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c13_l8",
               "original": "Venne ov'arde quel foco!",
-              "literal": "He came where that fire burns!",
+              "literal": "She was [burned] where that fire burns!",
               "tokens": [
                 {
                   "word": "Venne",
@@ -1986,7 +1986,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c14_l1",
               "original": "Ahi! Sciagurata!",
-              "literal": "Ouch! Wretch!",
+              "literal": "Alas! Wretched woman!",
               "tokens": [
                 {
                   "word": "Ahi",
@@ -2028,7 +2028,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -2096,13 +2096,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -2122,7 +2122,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c15_l3",
               "original": "Infino ad essa un varco tentai, ma invano, aprirmi...",
-              "literal": "I tried to open a passage to it, but in vain...",
+              "literal": "Up to her I tried, in vain, to open a way for myself...",
               "tokens": [
                 {
                   "word": "Infino",
@@ -2145,7 +2145,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -2200,7 +2200,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -2243,7 +2243,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "fra",
                   "lemma": "fra",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "between / among"
                 },
                 {
@@ -2298,7 +2298,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -2310,7 +2310,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -2341,7 +2341,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
@@ -2359,7 +2359,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -2396,7 +2396,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -2414,7 +2414,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -2451,7 +2451,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -2476,7 +2476,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2494,7 +2494,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -2525,7 +2525,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -2556,7 +2556,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2601,7 +2601,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2625,7 +2625,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -2662,7 +2662,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -2681,13 +2681,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -2699,7 +2699,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2760,13 +2760,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -2791,7 +2791,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -2809,7 +2809,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -2834,7 +2834,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -2852,7 +2852,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2864,7 +2864,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -2882,7 +2882,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -2913,7 +2913,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2925,7 +2925,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2956,7 +2956,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -2968,7 +2968,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -3005,7 +3005,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -3029,7 +3029,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -3041,7 +3041,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -3066,7 +3066,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -3110,12 +3110,12 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c19_l10",
               "original": "La fiamma sol divampa, e la sua preda strugge!",
-              "literal": "The flame only blazes, and its prey torments!",
+              "literal": "The flame alone blazes, and consumes its prey!",
               "tokens": [
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -3145,7 +3145,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -3194,7 +3194,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -3218,13 +3218,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -3261,7 +3261,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -3281,7 +3281,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c20_l1",
               "original": "Ah! come?",
-              "literal": "Ah! as?",
+              "literal": "Ah! how?",
               "tokens": [
                 {
                   "word": "Ah",
@@ -3311,7 +3311,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -3430,7 +3430,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -3444,7 +3444,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c23_l2",
               "original": "Sento rizzarsi ancor!",
-              "literal": "I feel myself getting up again!",
+              "literal": "I feel stand on end still!",
               "tokens": [
                 {
                   "word": "Sento",
@@ -3529,7 +3529,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -3562,14 +3562,14 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
                   "word": "sei",
-                  "lemma": "sei",
-                  "pos": "noun",
-                  "meaning": "six"
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "you are"
                 },
                 {
                   "word": "mio",
@@ -3685,7 +3685,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -3710,7 +3710,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -3779,7 +3779,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c27_l5",
               "original": "Tenera madre non m'avesti ognora?",
-              "literal": "Tender mother, didn't you always have me?",
+              "literal": "Did you not always have me as a tender mother?",
               "tokens": [
                 {
                   "word": "Tenera",
@@ -3858,19 +3858,19 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -3890,7 +3890,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c29_l2",
               "original": "Nol dêi? Notturna, nei pugnati campi",
-              "literal": "No gods? Night, in the fought fields",
+              "literal": "Do you not owe it? By night, on the fought fields",
               "tokens": [
                 {
                   "word": "Nol",
@@ -3933,12 +3933,12 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c29_l3",
               "original": "Di Pelilla, ove spento",
-              "literal": "Of Pelilla, where off",
+              "literal": "Of Pelilla, where dead",
               "tokens": [
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -3975,7 +3975,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -3987,7 +3987,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -4001,7 +4001,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c29_l5",
               "original": "Sepoltura non mossi?",
-              "literal": "Burial not moved?",
+              "literal": "Did I not set out to give you burial?",
               "tokens": [
                 {
                   "word": "Sepoltura",
@@ -4026,12 +4026,12 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c29_l6",
               "original": "La fuggente aura vital",
-              "literal": "The fleeting aura vital",
+              "literal": "The fleeting vital breath",
               "tokens": [
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -4057,7 +4057,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c29_l7",
               "original": "Non iscovrì, nel seno",
-              "literal": "It was not discovered in the breast",
+              "literal": "Did it not discover, in my breast",
               "tokens": [
                 {
                   "word": "Non",
@@ -4088,7 +4088,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c29_l8",
               "original": "Non t'arrestò materno affetto?...",
-              "literal": "Didn't maternal affection stop you?...",
+              "literal": "Did maternal affection not hold you?...",
               "tokens": [
                 {
                   "word": "Non",
@@ -4125,7 +4125,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c29_l9",
               "original": "E quante cure non spesi",
-              "literal": "And how many unspent treatments",
+              "literal": "And how much care did I not spend",
               "tokens": [
                 {
                   "word": "E",
@@ -4167,7 +4167,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -4179,7 +4179,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -4279,7 +4279,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -4291,7 +4291,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "fra",
                   "lemma": "fra",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "between / among"
                 },
                 {
@@ -4336,7 +4336,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c30_l4",
               "original": "Volgendo ancor la faccia!... Il rio De Luna",
-              "literal": "Turning your face again!... The Rio De Luna",
+              "literal": "Turning my face!... The cruel De Luna",
               "tokens": [
                 {
                   "word": "Volgendo",
@@ -4353,7 +4353,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -4365,7 +4365,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -4396,13 +4396,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Su",
                   "lemma": "su",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "on / upon"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -4432,7 +4432,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -4446,7 +4446,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c30_l6",
               "original": "Però da forte io caddi!",
-              "literal": "But I fell hard!",
+              "literal": "Yet like a brave man I fell!",
               "tokens": [
                 {
                   "word": "Però",
@@ -4457,7 +4457,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -4469,7 +4469,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -4489,7 +4489,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c31_l1",
               "original": "Ecco mercede",
-              "literal": "Here's mercy",
+              "literal": "Here is the reward",
               "tokens": [
                 {
                   "word": "Ecco",
@@ -4545,7 +4545,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c31_l3",
               "original": "Nel singolar certame",
-              "literal": "In the singular certainty",
+              "literal": "In single combat",
               "tokens": [
                 {
                   "word": "Nel",
@@ -4587,13 +4587,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -4619,7 +4619,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c31_l5",
               "original": "Strana pietà per esso?",
-              "literal": "Strange pity for it?",
+              "literal": "Strange pity for him?",
               "tokens": [
                 {
                   "word": "Strana",
@@ -4636,7 +4636,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -4691,13 +4691,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -4748,7 +4748,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c32_l3",
               "original": "Ei già tocco il suolo avea:",
-              "literal": "I had already touched the ground:",
+              "literal": "He had already touched the ground:",
               "tokens": [
                 {
                   "word": "Ei",
@@ -4771,7 +4771,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -4802,7 +4802,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -4814,7 +4814,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -4870,7 +4870,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -4926,7 +4926,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -4994,7 +4994,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -5026,7 +5026,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c32_l11",
               "original": "Che mi dice: Non ferir!",
-              "literal": "Who tells me: Don't hurt!",
+              "literal": "Which tells me: Do not strike!",
               "tokens": [
                 {
                   "word": "Che",
@@ -5037,7 +5037,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -5135,7 +5135,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -5160,7 +5160,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -5172,7 +5172,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -5184,7 +5184,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5203,7 +5203,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -5264,7 +5264,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -5295,7 +5295,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5352,7 +5352,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c33_l8",
               "original": "Vibra, immergi all'empio in cor.",
-              "literal": "Vibrate, immerse the wicked in the heart.",
+              "literal": "Strike, plunge [it] into the wicked one's heart.",
               "tokens": [
                 {
                   "word": "Vibra",
@@ -5381,7 +5381,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -5414,7 +5414,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -5440,7 +5440,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c34_l2",
               "original": "Scenderà dell'empio in cor.",
-              "literal": "The wicked will descend into the heart.",
+              "literal": "Will descend into the wicked one's heart.",
               "tokens": [
                 {
                   "word": "Scenderà",
@@ -5463,7 +5463,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -5477,7 +5477,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c34_l3",
               "original": "L'usato messo Ruiz invia!",
-              "literal": "The used Ruiz sends!",
+              "literal": "The usual messenger Ruiz sends!",
               "tokens": [
                 {
                   "word": "L",
@@ -5535,12 +5535,12 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s1_c35_l1",
               "original": "Mi vendica!",
-              "literal": "He avenges me!",
+              "literal": "Avenge me!",
               "tokens": [
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -5571,7 +5571,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s2_c1_l1",
               "original": "Inoltra il piè.",
-              "literal": "Forward the footer.",
+              "literal": "Step forward.",
               "tokens": [
                 {
                   "word": "Inoltra",
@@ -5582,7 +5582,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5646,7 +5646,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5670,13 +5670,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 }
               ]
@@ -5692,12 +5692,12 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s2_c3_l1",
               "original": "\"In nostra possa è Castellor; ne dêi",
-              "literal": "\"Castellor is in our power; ne dêi",
+              "literal": "\"Castellor is in our power; you must",
               "tokens": [
                 {
                   "word": "In",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -5746,13 +5746,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -5789,7 +5789,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5807,7 +5807,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -5838,7 +5838,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -5863,7 +5863,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -5877,7 +5877,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s2_c3_l6",
               "original": "Tratta in inganno di tua morte al grido,",
-              "literal": "Deceive your death by shouting,",
+              "literal": "Deceived by the rumor of your death,",
               "tokens": [
                 {
                   "word": "Tratta",
@@ -5888,7 +5888,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -5900,7 +5900,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -5967,7 +5967,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5981,7 +5981,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s2_c3_l8",
               "original": "Cingerà Leonora\".",
-              "literal": "He will gird Leonora.\"",
+              "literal": "Leonora will take [the veil].\"",
               "tokens": [
                 {
                   "word": "Cingerà",
@@ -6033,7 +6033,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s2_c4_l1",
               "original": "(Che fia!)",
-              "literal": "(What a fuss!)",
+              "literal": "(What can it be!)",
               "tokens": [
                 {
                   "word": "Che",
@@ -6077,7 +6077,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -6108,7 +6108,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -6120,13 +6120,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -6193,7 +6193,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6248,7 +6248,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -6378,13 +6378,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
                   "word": "sé",
                   "lemma": "sé",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself"
                 }
               ]
@@ -6419,7 +6419,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s2_c13_l1",
               "original": "No... ferma... odi...",
-              "literal": "No... stop... hate...",
+              "literal": "No... stop... hear me...",
               "tokens": [
                 {
                   "word": "No",
@@ -6450,12 +6450,12 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s2_c14_l1",
               "original": "Mi lascia...",
-              "literal": "He leaves me...",
+              "literal": "Leave me...",
               "tokens": [
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -6494,7 +6494,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -6512,13 +6512,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 }
               ]
@@ -6526,7 +6526,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s2_c15_l2",
               "original": "Perigliarti ancor languente",
-              "literal": "Perigliarti still languishing",
+              "literal": "To risk yourself still languishing",
               "tokens": [
                 {
                   "word": "Perigliarti",
@@ -6551,12 +6551,12 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s2_c15_l3",
               "original": "Per cammin selvaggio ed ermo!",
-              "literal": "To walk wild and wild!",
+              "literal": "Along a wild and lonely path!",
               "tokens": [
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -6593,7 +6593,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6686,7 +6686,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6766,13 +6766,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -6817,7 +6817,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -6848,7 +6848,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6866,7 +6866,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -6977,7 +6977,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -7001,7 +7001,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7026,13 +7026,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -7044,7 +7044,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -7069,7 +7069,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -7112,7 +7112,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7182,7 +7182,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -7208,7 +7208,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s3_c1_l2",
               "original": "Suona l'usato carme...",
-              "literal": "Play the used song...",
+              "literal": "Sounds the accustomed chant...",
               "tokens": [
                 {
                   "word": "Suona",
@@ -7244,7 +7244,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "In",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -7256,7 +7256,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -7307,7 +7307,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s3_c2_l2",
               "original": "Imprendi.",
-              "literal": "Learn.",
+              "literal": "You undertake.",
               "tokens": [
                 {
                   "word": "Imprendi",
@@ -7401,13 +7401,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -7419,7 +7419,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7462,7 +7462,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -7511,7 +7511,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "ella",
                   "lemma": "ella",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "she"
                 },
                 {
@@ -7624,12 +7624,12 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s3_c3_l9",
               "original": "Il balen del suo sorriso",
-              "literal": "The flash of his smile",
+              "literal": "The flash of her smile",
               "tokens": [
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7662,7 +7662,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s3_c3_l10",
               "original": "D'una stella vince il raggio!",
-              "literal": "The ray of a star wins!",
+              "literal": "Outshines the ray of a star!",
               "tokens": [
                 {
                   "word": "D",
@@ -7673,7 +7673,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -7691,7 +7691,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7710,7 +7710,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7748,7 +7748,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s3_c3_l12",
               "original": "Novo infonde in me coraggio!...",
-              "literal": "Novo instills courage in me!...",
+              "literal": "New courage instills in me!...",
               "tokens": [
                 {
                   "word": "Novo",
@@ -7765,13 +7765,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -7828,12 +7828,12 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s3_c3_l14",
               "original": "Le favelli in mio favor!",
-              "literal": "Speak them in my favor!",
+              "literal": "May it speak to her in my favor!",
               "tokens": [
                 {
                   "word": "Le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7845,7 +7845,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -7865,7 +7865,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s3_c3_l15",
               "original": "Sperda il sole d'un suo sguardo",
-              "literal": "Lose the sun from one of your glances",
+              "literal": "May the sun of one of her glances dispel",
               "tokens": [
                 {
                   "word": "Sperda",
@@ -7876,7 +7876,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7894,7 +7894,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -7919,7 +7919,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -7993,7 +7993,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -8018,7 +8018,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8075,7 +8075,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s3_c5_l2",
               "original": "All'altar... si rapisca!...",
-              "literal": "At the altar... let him be kidnapped!...",
+              "literal": "To the altar... let her be abducted!...",
               "tokens": [
                 {
                   "word": "All",
@@ -8092,7 +8092,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -8175,7 +8175,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -8231,7 +8231,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "fra",
                   "lemma": "fra",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "between / among"
                 },
                 {
@@ -8245,7 +8245,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s3_c7_l5",
               "original": "Mia diverrà... Tutto m'investe un foco!",
-              "literal": "It will become mine... Fire fills me with everything!",
+              "literal": "She will become mine... A fire consumes me completely!",
               "tokens": [
                 {
                   "word": "Mia",
@@ -8280,7 +8280,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -8330,7 +8330,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Fra",
                   "lemma": "fra",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "between / among"
                 },
                 {
@@ -8392,7 +8392,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -8404,7 +8404,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8437,13 +8437,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -8468,7 +8468,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "I",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8499,7 +8499,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -8573,7 +8573,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -8616,7 +8616,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -8647,13 +8647,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 }
               ]
@@ -8678,7 +8678,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -8710,7 +8710,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s3_c10_l2",
               "original": "O figlia d'Eva, i rai,",
-              "literal": "O daughter of Eve, the rai,",
+              "literal": "O daughter of Eve, your eyes,",
               "tokens": [
                 {
                   "word": "O",
@@ -8739,7 +8739,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8764,7 +8764,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -8795,7 +8795,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -8807,7 +8807,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -8850,7 +8850,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -8869,7 +8869,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -8881,7 +8881,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -8924,7 +8924,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -9000,7 +9000,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s3_c10_l10",
               "original": "Qui vivo più non è.",
-              "literal": "I don't live here anymore.",
+              "literal": "Is no longer alive here.",
               "tokens": [
                 {
                   "word": "Qui",
@@ -9054,7 +9054,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -9072,7 +9072,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -9086,12 +9086,12 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s3_c10_l12",
               "original": "Si schiuderà per te.",
-              "literal": "It will hatch for you.",
+              "literal": "Will open for you.",
               "tokens": [
                 {
                   "word": "Si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -9103,13 +9103,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 }
               ]
@@ -9176,18 +9176,18 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s4_c2_l2",
               "original": "Tu per sempre ne lasci!",
-              "literal": "You leave it forever!",
+              "literal": "You are leaving us forever!",
               "tokens": [
                 {
                   "word": "Tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -9246,12 +9246,12 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s4_c3_l2",
               "original": "Un riso, una speranza, un fior la terra",
-              "literal": "A rice, a hope, a flower in the earth",
+              "literal": "A smile, a hope, a flower the earth",
               "tokens": [
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -9263,7 +9263,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -9275,7 +9275,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -9287,7 +9287,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -9301,7 +9301,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s4_c3_l3",
               "original": "Non ha per me! Degg'io",
-              "literal": "It doesn't have for me! Say me",
+              "literal": "Has not for me! I must",
               "tokens": [
                 {
                   "word": "Non",
@@ -9318,13 +9318,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -9349,7 +9349,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -9416,7 +9416,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -9447,13 +9447,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "fra",
                   "lemma": "fra",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "between / among"
                 },
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -9491,7 +9491,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s4_c3_l7",
               "original": "Ricongiungermi un dì!... Tergete i rai",
-              "literal": "Rejoin me one day!... Tergete i rai",
+              "literal": "Rejoin me one day!... Wipe your eyes",
               "tokens": [
                 {
                   "word": "Ricongiungermi",
@@ -9502,7 +9502,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -9520,7 +9520,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -9603,7 +9603,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -9653,13 +9653,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -9791,7 +9791,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -9859,7 +9859,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -9871,13 +9871,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -9914,7 +9914,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -9926,7 +9926,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -9945,7 +9945,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -9965,7 +9965,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s4_c11_l5",
               "original": "Non regge a tanto giubilo",
-              "literal": "He can't stand so much jubilation",
+              "literal": "Cannot bear so much jubilation",
               "tokens": [
                 {
                   "word": "Non",
@@ -9982,7 +9982,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -10002,7 +10002,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s4_c11_l6",
               "original": "Rapito, il cor sospeso!",
-              "literal": "Kidnapped, the suspended heart!",
+              "literal": "Enraptured, the suspended heart!",
               "tokens": [
                 {
                   "word": "Rapito",
@@ -10013,7 +10013,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -10037,14 +10037,14 @@ export const trovatoreAct2: Act = {
               "tokens": [
                 {
                   "word": "Sei",
-                  "lemma": "sei",
-                  "pos": "noun",
-                  "meaning": "six"
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "you are"
                 },
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -10069,7 +10069,7 @@ export const trovatoreAct2: Act = {
             },
             {
               "id": "a2_s4_c11_l8",
-              "original": "O in ciel son io cor te?",
+              "original": "O in ciel son io con te?",
               "literal": "Or am I in heaven with you?",
               "tokens": [
                 {
@@ -10081,7 +10081,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -10099,7 +10099,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -10111,7 +10111,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 }
               ]
@@ -10125,7 +10125,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s4_c12_l1",
               "original": "Dunque gli estinti lasciano",
-              "literal": "Therefore the extinct leave",
+              "literal": "So the dead leave",
               "tokens": [
                 {
                   "word": "Dunque",
@@ -10136,7 +10136,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -10161,7 +10161,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -10173,7 +10173,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -10198,7 +10198,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -10229,7 +10229,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -10272,7 +10272,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -10290,7 +10290,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -10304,7 +10304,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s4_c12_l6",
               "original": "De' giorni tuoi gli stami,",
-              "literal": "The stamens of your days,",
+              "literal": "The threads of your days,",
               "tokens": [
                 {
                   "word": "De",
@@ -10327,7 +10327,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -10346,7 +10346,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -10389,25 +10389,25 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
                   "word": "lei",
                   "lemma": "lei",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "her"
                 },
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -10444,7 +10444,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -10501,7 +10501,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s4_c12_l11",
               "original": "Infami sgherri vibrano",
-              "literal": "Infamous henchmen vibrate",
+              "literal": "Infamous henchmen strike",
               "tokens": [
                 {
                   "word": "Infami",
@@ -10624,7 +10624,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -10636,7 +10636,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -10679,13 +10679,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 }
               ]
@@ -10706,7 +10706,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -10718,7 +10718,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -10738,7 +10738,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s4_c13_l2",
               "original": "Pietade avea di te.",
-              "literal": "He had pity on you.",
+              "literal": "Had pity on you.",
               "tokens": [
                 {
                   "word": "Pietade",
@@ -10755,13 +10755,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 }
               ]
@@ -10782,7 +10782,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "Tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -10825,7 +10825,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "egli",
                   "lemma": "egli",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "he"
                 },
                 {
@@ -10854,7 +10854,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s5_c1_l1",
               "original": "Urgel viva!",
-              "literal": "Urgel alive!",
+              "literal": "Long live Urgel!",
               "tokens": [
                 {
                   "word": "Urgel",
@@ -10942,7 +10942,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -10975,7 +10975,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -11016,7 +11016,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s5_c7_l1",
               "original": "T'arresta...",
-              "literal": "He arrests you...",
+              "literal": "Stop!...",
               "tokens": [
                 {
                   "word": "T",
@@ -11043,7 +11043,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s5_c8_l1",
               "original": "Involarmi costei! No!",
-              "literal": "Fly her away from me! No!",
+              "literal": "Steal her away from me! No!",
               "tokens": [
                 {
                   "word": "Involarmi",
@@ -11097,7 +11097,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s5_c10_l1",
               "original": "Che tenti, Signor?",
-              "literal": "What are you trying, Mister?",
+              "literal": "What are you attempting, my Lord?",
               "tokens": [
                 {
                   "word": "Che",
@@ -11130,12 +11130,12 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s5_c11_l1",
               "original": "Di ragione ogni lume perdei!",
-              "literal": "Of course I lost every light!",
+              "literal": "Of reason I lost every light!",
               "tokens": [
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -11209,7 +11209,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -11254,7 +11254,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -11272,13 +11272,13 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 }
               ]
@@ -11366,7 +11366,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -11390,7 +11390,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -11422,7 +11422,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s5_c15_l3",
               "original": "Scende subito la tela",
-              "literal": "The canvas immediately comes down",
+              "literal": "The curtain immediately falls",
               "tokens": [
                 {
                   "word": "Scende",
@@ -11439,7 +11439,7 @@ export const trovatoreAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {

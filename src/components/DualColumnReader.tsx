@@ -1,6 +1,6 @@
 import React, { useRef, useEffect } from 'react';
 import { Scene, Line, Token, Cue, SupportedLanguage, Character } from '../types/libretto';
-import { Volume2, Sparkles, Columns, Rows } from 'lucide-react';
+import { Volume2, Columns, Rows } from 'lucide-react';
 import { speakText, getGenderForSpeaker } from '../utils/speech';
 
 import { SceneSettingCard } from './SceneSettingCard';
@@ -252,7 +252,6 @@ export const DualColumnReader: React.FC<DualColumnReaderProps> = ({
             <div className="space-y-1.5 sm:space-y-1">
               {cue.lines.map((line) => {
                 const isActive = line.id === activeLineId;
-                const hasNotes = !!(line.grammarNote || (line.tokens && line.tokens.length > 0));
 
                 if (isStacked) {
                   return (
@@ -313,18 +312,6 @@ export const DualColumnReader: React.FC<DualColumnReaderProps> = ({
                           >
                             <Volume2 className="w-3.5 h-3.5" />
                           </button>
-
-                          {hasNotes && (
-                            <span 
-                              className={`p-1.5 rounded-md transition-opacity opacity-75 ${
-                                isActive ? '!opacity-100' : 'sm:opacity-0 sm:group-hover:opacity-60'
-                              }`}
-                              style={{ color: 'var(--accent)', backgroundColor: 'var(--bg-tertiary)' }}
-                              title="Notes & word breakdown available"
-                            >
-                              <Sparkles className="w-3.5 h-3.5" />
-                            </span>
-                          )}
                         </div>
                       </div>
 
@@ -403,18 +390,6 @@ export const DualColumnReader: React.FC<DualColumnReaderProps> = ({
                         >
                           <Volume2 className="w-3.5 h-3.5" />
                         </button>
-
-                        {hasNotes && (
-                          <span 
-                            className={`p-1 opacity-75 transition-opacity ${
-                              isActive ? '!opacity-100' : 'sm:opacity-0 sm:group-hover:opacity-60'
-                            }`}
-                            style={{ color: 'var(--accent)' }}
-                            title="Notes available"
-                          >
-                            <Sparkles className="w-3 h-3" />
-                          </span>
-                        )}
                       </div>
                     </div>
 

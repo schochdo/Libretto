@@ -20,7 +20,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s1_c1_l1",
               "original": "Lunge da lei per me non v'ha diletto!",
-              "literal": "Far from it she didn't delight you for me!",
+              "literal": "Far from her there is no delight for me!",
               "tokens": [
                 {
                   "word": "Lunge",
@@ -31,25 +31,25 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
                   "word": "lei",
                   "lemma": "lei",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "her"
                 },
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -123,7 +123,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -143,7 +143,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s1_c1_l4",
               "original": "Agi per me lasciò, dovizie, onori,",
-              "literal": "He left for me wealth, wealth, honors,",
+              "literal": "She left comforts for me, wealth, honors,",
               "tokens": [
                 {
                   "word": "Agi",
@@ -154,13 +154,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -197,7 +197,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -248,7 +248,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s1_c1_l7",
               "original": "Vedea schiavo ciascun di sua bellezza",
-              "literal": "He saw each one as a slave to his own beauty",
+              "literal": "She saw each one a slave to her beauty",
               "tokens": [
                 {
                   "word": "Vedea",
@@ -271,7 +271,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -314,7 +314,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -340,7 +340,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s1_c1_l9",
               "original": "Tutto scorda per me. Qui presso a lei",
-              "literal": "Everything forgets for me. Here with her",
+              "literal": "Forgets everything for me. Here beside her",
               "tokens": [
                 {
                   "word": "Tutto",
@@ -357,13 +357,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -381,13 +381,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "lei",
                   "lemma": "lei",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "her"
                 }
               ]
@@ -400,7 +400,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -412,7 +412,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -469,7 +469,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s1_c1_l12",
               "original": "Scordo ne' gaudii suoi tutto il passato.",
-              "literal": "I forget all the past in his joys.",
+              "literal": "I forget all the past in her joys.",
               "tokens": [
                 {
                   "word": "Scordo",
@@ -504,7 +504,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -555,7 +555,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -580,7 +580,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Ella",
                   "lemma": "ella",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "she"
                 },
                 {
@@ -631,7 +631,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s1_c1_l17",
               "original": "Dal dì che disse: vivere",
-              "literal": "From the day he said: live",
+              "literal": "From the day she said: to live",
               "tokens": [
                 {
                   "word": "Dal",
@@ -668,12 +668,12 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s1_c1_l18",
               "original": "Io voglio a te fedel,",
-              "literal": "I want you faithful,",
+              "literal": "I want, faithful to you,",
               "tokens": [
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -685,13 +685,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -735,7 +735,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -753,7 +753,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -820,7 +820,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -840,7 +840,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s2_c3_l1",
               "original": "Chi tel commise?",
-              "literal": "Who committed this?",
+              "literal": "Who entrusted this to you?",
               "tokens": [
                 {
                   "word": "Chi",
@@ -882,7 +882,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -927,12 +927,12 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s2_c6_l1",
               "original": "Per alienar cavalli, cocchi,",
-              "literal": "To alienate horses, chariots,",
+              "literal": "To sell off horses, carriages,",
               "tokens": [
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -958,7 +958,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s2_c6_l2",
               "original": "E quanto ancor possiede.",
-              "literal": "And how much more he has.",
+              "literal": "And whatever else she still possesses.",
               "tokens": [
                 {
                   "word": "E",
@@ -1031,7 +1031,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -1055,7 +1055,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -1117,7 +1117,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -1129,7 +1129,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1240,7 +1240,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -1254,7 +1254,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s2_c13_l2",
               "original": "Questo colloquio ignori la signora.",
-              "literal": "This conversation ignore the lady.",
+              "literal": "Let the lady remain ignorant of this conversation.",
               "tokens": [
                 {
                   "word": "Questo",
@@ -1277,7 +1277,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -1291,12 +1291,12 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s2_c13_l3",
               "original": "Il tutto valgo a riparare ancora.",
-              "literal": "All worth repairing again.",
+              "literal": "I am still able to repair everything.",
               "tokens": [
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1314,7 +1314,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -1405,7 +1405,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -1436,7 +1436,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1454,7 +1454,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -1473,7 +1473,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1485,7 +1485,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -1499,12 +1499,12 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s3_c1_l5",
               "original": "Per poco in seno acquétati,",
-              "literal": "For a little while in your breasts quenched,",
+              "literal": "For a little while in my breast be still,",
               "tokens": [
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -1516,7 +1516,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -1536,7 +1536,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s3_c1_l6",
               "original": "o grido dell'onore;",
-              "literal": "or cry of honor;",
+              "literal": "O cry of honor;",
               "tokens": [
                 {
                   "word": "o",
@@ -1662,7 +1662,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -1748,7 +1748,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1823,13 +1823,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 }
               ]
@@ -1845,7 +1845,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s4_c7_l1",
               "original": "Sta bene. In breve",
-              "literal": "He's fine. In short",
+              "literal": "Very well. Soon",
               "tokens": [
                 {
                   "word": "Sta",
@@ -1862,7 +1862,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "In",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -1887,7 +1887,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -1977,7 +1977,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -1997,7 +1997,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c1_l2",
               "original": "E m'invita a danzar per questa sera!",
-              "literal": "And he invites me to dance this evening!",
+              "literal": "And invites me to dance this evening!",
               "tokens": [
                 {
                   "word": "E",
@@ -2020,7 +2020,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -2032,7 +2032,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -2052,7 +2052,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c1_l3",
               "original": "Invan m'aspetterà",
-              "literal": "He will wait for me in vain",
+              "literal": "In vain she will wait for me",
               "tokens": [
                 {
                   "word": "Invan",
@@ -2102,7 +2102,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -2139,7 +2139,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "lui",
                   "lemma": "lui",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "him"
                 },
                 {
@@ -2167,7 +2167,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c4_l1",
               "original": "Madamigella Valéry?",
-              "literal": "Mademoiselle Valery?",
+              "literal": "Mademoiselle Valéry?",
               "tokens": [
                 {
                   "word": "Madamigella",
@@ -2203,7 +2203,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 }
               ]
@@ -2217,7 +2217,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c6_l1",
               "original": "D'Alfredo il padre in me vedete!",
-              "literal": "D'Alfredo the father in me you see!",
+              "literal": "Alfredo's father in me you see!",
               "tokens": [
                 {
                   "word": "D",
@@ -2234,7 +2234,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -2246,13 +2246,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -2277,7 +2277,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 }
               ]
@@ -2322,7 +2322,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -2353,13 +2353,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 }
               ]
@@ -2392,7 +2392,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -2410,7 +2410,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -2430,7 +2430,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c9_l2",
               "original": "Ch'io vi lasci assentite,",
-              "literal": "May I leave you assent,",
+              "literal": "Permit me to leave you,",
               "tokens": [
                 {
                   "word": "Ch",
@@ -2441,13 +2441,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -2478,13 +2478,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -2496,13 +2496,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 }
               ]
@@ -2518,7 +2518,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c10_l1",
               "original": "(Quai modi!) Pure",
-              "literal": "(Such ways!) Pure",
+              "literal": "(Such manners!) Yet",
               "tokens": [
                 {
                   "word": "Quai",
@@ -2560,7 +2560,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -2572,7 +2572,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -2738,7 +2738,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -2783,18 +2783,18 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c15_l3",
               "original": "A voi nol sia.",
-              "literal": "Let it not be up to you.",
+              "literal": "Let it not be so to you.",
               "tokens": [
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -2878,7 +2878,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c16_l3",
               "original": "Or volete spogliarvi?",
-              "literal": "Now do you want to undress?",
+              "literal": "Do you now want to strip yourself?",
               "tokens": [
                 {
                   "word": "Or",
@@ -2914,7 +2914,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -3020,7 +3020,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -3060,7 +3060,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c18_l1",
               "original": "Nobili sensi invero!",
-              "literal": "Noble senses indeed!",
+              "literal": "Noble sentiments indeed!",
               "tokens": [
                 {
                   "word": "Nobili",
@@ -3116,12 +3116,12 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c19_l2",
               "original": "Mi suona il vostro accento!",
-              "literal": "Your accent sounds like it to me!",
+              "literal": "Your words sound to me!",
               "tokens": [
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -3133,7 +3133,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -3159,7 +3159,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c20_l1",
               "original": "Ed a tai sensi",
-              "literal": "And in these senses",
+              "literal": "And from such sentiments",
               "tokens": [
                 {
                   "word": "Ed",
@@ -3170,7 +3170,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -3195,7 +3195,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -3223,7 +3223,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c21_l1",
               "original": "Ah no, tacete",
-              "literal": "Oh no, shut up",
+              "literal": "Ah no, be silent",
               "tokens": [
                 {
                   "word": "Ah",
@@ -3248,7 +3248,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c21_l2",
               "original": "Terribil cosa chiedereste certo",
-              "literal": "Terrible what would you ask of course",
+              "literal": "A terrible thing you would surely ask",
               "tokens": [
                 {
                   "word": "Terribil",
@@ -3279,12 +3279,12 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c21_l3",
               "original": "Il previdi... v'attesi... era felice...",
-              "literal": "I predicted... I waited for you... he was happy...",
+              "literal": "I foresaw it... I expected you... I was happy...",
               "tokens": [
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -3343,7 +3343,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c22_l1",
               "original": "D'Alfredo il padre",
-              "literal": "D'Alfredo the father",
+              "literal": "Alfredo's father",
               "tokens": [
                 {
                   "word": "D",
@@ -3360,7 +3360,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -3379,7 +3379,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -3423,7 +3423,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c22_l3",
               "original": "De' suoi due figli.",
-              "literal": "Of his two sons.",
+              "literal": "Of his two children.",
               "tokens": [
                 {
                   "word": "De",
@@ -3465,7 +3465,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -3521,7 +3521,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -3547,19 +3547,19 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
                   "word": "die",
                   "lemma": "die",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "day"
                 },
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -3573,12 +3573,12 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c24_l4",
               "original": "Se Alfredo nega riedere",
-              "literal": "If Alfredo denies it, you can see it again",
+              "literal": "If Alfredo refuses to return",
               "tokens": [
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -3609,7 +3609,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "In",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -3703,7 +3703,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c24_l8",
               "original": "Or si ricusa al vincolo",
-              "literal": "Now we refuse to accept the bond",
+              "literal": "Now refuses the bond",
               "tokens": [
                 {
                   "word": "Or",
@@ -3714,7 +3714,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -3740,7 +3740,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c24_l9",
               "original": "Che lieti ne rendea",
-              "literal": "How happy it made me",
+              "literal": "That made us happy",
               "tokens": [
                 {
                   "word": "Che",
@@ -3771,7 +3771,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c24_l10",
               "original": "Deh, non mutate in triboli",
-              "literal": "Oh, don't turn into tribbles",
+              "literal": "Oh, do not turn into thorns",
               "tokens": [
                 {
                   "word": "Deh",
@@ -3794,7 +3794,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -3813,7 +3813,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -3887,7 +3887,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -3936,7 +3936,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -3961,7 +3961,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -3987,7 +3987,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c25_l3",
               "original": "Fora per me... pur...",
-              "literal": "Fora for me... even...",
+              "literal": "It would be for me... yet...",
               "tokens": [
                 {
                   "word": "Fora",
@@ -3998,13 +3998,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -4067,7 +4067,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c27_l1",
               "original": "Cielo, che più cercate? offersi assai!",
-              "literal": "Heavens, what more are you looking for? you offer a lot!",
+              "literal": "Heavens, what more do you seek? I offered much!",
               "tokens": [
                 {
                   "word": "Cielo",
@@ -4147,7 +4147,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c29_l1",
               "original": "Volete che per sempre a lui rinunzi?",
-              "literal": "Do you want him to give up on him forever?",
+              "literal": "Do you want me to renounce him forever?",
               "tokens": [
                 {
                   "word": "Volete",
@@ -4164,7 +4164,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -4176,13 +4176,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "lui",
                   "lemma": "lui",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "him"
                 },
                 {
@@ -4318,7 +4318,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -4374,7 +4374,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -4392,13 +4392,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "tra",
                   "lemma": "tra",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "between / among"
                 },
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -4466,13 +4466,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
                   "word": "lui",
                   "lemma": "lui",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "him"
                 },
                 {
@@ -4484,7 +4484,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -4498,7 +4498,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c31_l8",
               "original": "Non sapete che colpita",
-              "literal": "You don't know what a hit",
+              "literal": "Do you not know that stricken",
               "tokens": [
                 {
                   "word": "Non",
@@ -4529,7 +4529,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c31_l9",
               "original": "D'altro morbo è la mia vita?",
-              "literal": "Is my life another disease?",
+              "literal": "By another malady is my life?",
               "tokens": [
                 {
                   "word": "D",
@@ -4558,7 +4558,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -4601,7 +4601,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -4638,13 +4638,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -4656,7 +4656,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -4681,7 +4681,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -4699,7 +4699,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -4761,7 +4761,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -4817,7 +4817,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -4899,7 +4899,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c33_l2",
               "original": "V'intendo... m'è impossibile",
-              "literal": "I mean... it's impossible for me",
+              "literal": "I understand you... it is impossible for me",
               "tokens": [
                 {
                   "word": "V",
@@ -4936,12 +4936,12 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c33_l3",
               "original": "Lui solo amar vogl'io.",
-              "literal": "I only want him to love.",
+              "literal": "Him alone I want to love.",
               "tokens": [
                 {
                   "word": "Lui",
                   "lemma": "lui",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "him"
                 },
                 {
@@ -5068,12 +5068,12 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c36_l1",
               "original": "Un dì, quando le veneri",
-              "literal": "One day, when you worship them",
+              "literal": "One day, when your charms",
               "tokens": [
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -5091,7 +5091,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5105,12 +5105,12 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c36_l2",
               "original": "Il tempo avrà fugate,",
-              "literal": "Time will have fled,",
+              "literal": "Time will have driven away,",
               "tokens": [
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5153,7 +5153,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5165,7 +5165,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -5215,13 +5215,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -5246,13 +5246,13 @@ export const laTraviataAct2: Act = {
             },
             {
               "id": "a2_s5_c36_l6",
-              "original": "I più soavi affetti|",
-              "literal": "The sweetest affections |",
+              "original": "I più soavi affetti",
+              "literal": "The sweetest affections",
               "tokens": [
                 {
                   "word": "I",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5315,7 +5315,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c36_l8",
               "original": "Tai nodi benedetti.",
-              "literal": "Tai blessed knots.",
+              "literal": "Such blessed bonds.",
               "tokens": [
                 {
                   "word": "Tai",
@@ -5371,7 +5371,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c38_l1",
               "original": "Ah, dunque sperdasi",
-              "literal": "Ah, so get lost",
+              "literal": "Ah, then let it vanish",
               "tokens": [
                 {
                   "word": "Ah",
@@ -5421,7 +5421,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c38_l3",
               "original": "Siate di mia famiglia",
-              "literal": "Be my family",
+              "literal": "Be of my family",
               "tokens": [
                 {
                   "word": "Siate",
@@ -5432,7 +5432,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -5519,7 +5519,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -5539,7 +5539,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c38_l7",
               "original": "È Dio che ispira, o giovine",
-              "literal": "It is God who inspires, O young man",
+              "literal": "It is God who inspires, O young woman",
               "tokens": [
                 {
                   "word": "È",
@@ -5582,7 +5582,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c38_l8",
               "original": "Tai detti a un genitor.",
-              "literal": "Tai said to a parent.",
+              "literal": "Such words to a father.",
               "tokens": [
                 {
                   "word": "Tai",
@@ -5599,13 +5599,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -5660,7 +5660,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -5685,7 +5685,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -5728,7 +5728,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -5746,7 +5746,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -5789,13 +5789,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "lei",
                   "lemma": "lei",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "her"
                 },
                 {
@@ -5859,7 +5859,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c39_l6",
               "original": "Ch'avvi una vittima - della sventura,",
-              "literal": "Who starts a victim - of misfortune,",
+              "literal": "That there is a victim - of misfortune,",
               "tokens": [
                 {
                   "word": "Ch",
@@ -5876,7 +5876,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -5919,7 +5919,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -5937,7 +5937,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -5951,7 +5951,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c39_l8",
               "original": "Che a lei il sacrifica - e che morrà!",
-              "literal": "That he sacrifices it to her - and that he will die!",
+              "literal": "Who sacrifices it to her - and who will die!",
               "tokens": [
                 {
                   "word": "Che",
@@ -5962,19 +5962,19 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "lei",
                   "lemma": "lei",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "her"
                 },
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6049,7 +6049,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6074,7 +6074,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6098,13 +6098,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -6147,7 +6147,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6167,7 +6167,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c40_l4",
               "original": "Coraggio e il nobile - cor vincerà.",
-              "literal": "Courage and the noble - cor will win.",
+              "literal": "Courage, and your noble - heart will conquer.",
               "tokens": [
                 {
                   "word": "Coraggio",
@@ -6184,7 +6184,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6274,7 +6274,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c43_l1",
               "original": "Nol crederà.",
-              "literal": "Nol will believe.",
+              "literal": "He will not believe it.",
               "tokens": [
                 {
                   "word": "Nol",
@@ -6299,7 +6299,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c44_l1",
               "original": "Partite.",
-              "literal": "Matches.",
+              "literal": "Leave.",
               "tokens": [
                 {
                   "word": "Partite",
@@ -6318,7 +6318,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s5_c45_l1",
               "original": "Seguirammi.",
-              "literal": "Follow me.",
+              "literal": "He will follow me.",
               "tokens": [
                 {
                   "word": "Seguirammi",
@@ -6417,7 +6417,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Tra",
                   "lemma": "tra",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "between / among"
                 },
                 {
@@ -6435,7 +6435,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -6490,7 +6490,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -6515,7 +6515,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -6634,13 +6634,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -6683,7 +6683,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -6745,13 +6745,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6782,7 +6782,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -6806,7 +6806,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -6870,7 +6870,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -6883,7 +6883,7 @@ export const laTraviataAct2: Act = {
             },
             {
               "id": "a2_s5_c52_l3",
-              "original": "Merce' di queste lagrime",
+              "original": "Mercé di queste lagrime",
               "literal": "Thanks to these tears",
               "tokens": [
                 {
@@ -6895,7 +6895,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -6932,7 +6932,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -6969,7 +6969,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -6994,7 +6994,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -7111,7 +7111,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7167,7 +7167,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -7290,7 +7290,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7327,7 +7327,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "ci",
                   "lemma": "ci",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "us / to-us / there"
                 },
                 {
@@ -7414,7 +7414,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -7453,7 +7453,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -7490,7 +7490,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -7535,8 +7535,8 @@ export const laTraviataAct2: Act = {
           "lines": [
             {
               "id": "a2_s6_c5_l1",
-              "original": "Silenzio và all'istante",
-              "literal": "Silence goes instantly",
+              "original": "Silenzio va' all'istante",
+              "literal": "Silence, go at once",
               "tokens": [
                 {
                   "word": "Silenzio",
@@ -7584,7 +7584,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -7596,13 +7596,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "lui",
                   "lemma": "lui",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "him"
                 }
               ]
@@ -7621,7 +7621,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -7651,7 +7651,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -7784,7 +7784,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -7815,13 +7815,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 }
               ]
@@ -7877,7 +7877,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -7902,7 +7902,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -7920,7 +7920,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -8003,7 +8003,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -8052,7 +8052,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -8101,7 +8101,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -8150,7 +8150,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -8193,13 +8193,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -8213,7 +8213,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s6_c19_l3",
               "original": "Ai piedi suoi mi getterò divisi",
-              "literal": "At his feet I will throw myself divided",
+              "literal": "At his feet I will throw myself;",
               "tokens": [
                 {
                   "word": "Ai",
@@ -8236,7 +8236,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -8256,7 +8256,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s6_c19_l4",
               "original": "Ei più non ne vorrà sarem felici",
-              "literal": "If he doesn't want it anymore, we'll be happy",
+              "literal": "He will no longer want us parted, we will be happy",
               "tokens": [
                 {
                   "word": "Ei",
@@ -8316,7 +8316,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -8368,7 +8368,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s6_c20_l1",
               "original": "O, quanto...",
-              "literal": "Or, how much...",
+              "literal": "Oh, how much...",
               "tokens": [
                 {
                   "word": "O",
@@ -8417,7 +8417,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -8472,7 +8472,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -8484,7 +8484,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -8515,7 +8515,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "tra",
                   "lemma": "tra",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "between / among"
                 },
                 {
@@ -8539,13 +8539,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -8762,7 +8762,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -8805,7 +8805,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -8837,7 +8837,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s7_c2_l3",
               "original": "Già corre di Parigi. Annina pure",
-              "literal": "He already runs in Paris. Annina too",
+              "literal": "Already speeds toward Paris. Annina too",
               "tokens": [
                 {
                   "word": "Già",
@@ -8854,7 +8854,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -8891,13 +8891,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
                   "word": "lei",
                   "lemma": "lei",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "her"
                 },
                 {
@@ -8919,12 +8919,12 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s7_c3_l1",
               "original": "Il so, ti calma.",
-              "literal": "I know, it calms you down.",
+              "literal": "I know, calm down.",
               "tokens": [
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8936,7 +8936,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -8973,7 +8973,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "dir",
                   "lemma": "dir",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "to say"
                 },
                 {
@@ -8995,7 +8995,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s7_c5_l1",
               "original": "Va forse d'ogni avere",
-              "literal": "It's perhaps worth every possession",
+              "literal": "Perhaps she is going, of all her possessions,",
               "tokens": [
                 {
                   "word": "Va",
@@ -9049,7 +9049,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -9080,7 +9080,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -9163,7 +9163,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -9202,7 +9202,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 }
               ]
@@ -9221,7 +9221,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -9240,13 +9240,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -9258,19 +9258,19 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -9296,12 +9296,12 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s7_c8_l3",
               "original": "Mi diede questo scritto",
-              "literal": "He gave me this writing",
+              "literal": "Gave me this letter",
               "tokens": [
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -9349,7 +9349,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -9373,7 +9373,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -9392,7 +9392,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -9410,7 +9410,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "ella",
                   "lemma": "ella",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "she"
                 },
                 {
@@ -9490,7 +9490,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -9610,7 +9610,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -9635,7 +9635,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -9685,13 +9685,13 @@ export const laTraviataAct2: Act = {
           "lines": [
             {
               "id": "a2_s8_c4_l1",
-              "original": "Di Provenza il mar, il suol - chi dal cor ti cancello?",
-              "literal": "Of Provence the sea, the soil - who will erase you from your heart?",
+              "original": "Di Provenza il mar, il suol - chi dal cor ti cancellò?",
+              "literal": "The sea, the soil of Provence - who erased it from your heart?",
               "tokens": [
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -9703,7 +9703,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -9715,7 +9715,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -9745,7 +9745,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -9760,7 +9760,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s8_c4_l2",
               "original": "Al natio fulgente sol - qual destino ti furò?",
-              "literal": "To your native shining sun - what fate was yours?",
+              "literal": "From your native shining sun - what fate stole you away?",
               "tokens": [
                 {
                   "word": "Al",
@@ -9801,7 +9801,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -9868,13 +9868,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -9888,7 +9888,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s8_c4_l4",
               "original": "E che pace colà sol - su te splendere ancor può.",
-              "literal": "And what peace there the sun - can still shine on you.",
+              "literal": "And that peace there alone - can still shine on you.",
               "tokens": [
                 {
                   "word": "E",
@@ -9923,13 +9923,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "su",
                   "lemma": "su",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "on / upon"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -9966,7 +9966,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -9991,7 +9991,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -10015,7 +10015,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -10052,7 +10052,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -10064,7 +10064,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -10076,7 +10076,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -10094,7 +10094,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -10119,7 +10119,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -10131,7 +10131,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -10149,19 +10149,19 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -10192,13 +10192,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -10222,13 +10222,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -10254,7 +10254,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s8_c4_l10",
               "original": "Dio m'esaudì!",
-              "literal": "God granted me!",
+              "literal": "God heard my prayer!",
               "tokens": [
                 {
                   "word": "Dio",
@@ -10302,7 +10302,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -10359,7 +10359,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -10378,7 +10378,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -10543,7 +10543,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 }
               ]
@@ -10667,7 +10667,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -10760,7 +10760,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -10778,7 +10778,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -10792,18 +10792,18 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s8_c12_l7",
               "original": "Con me rivedi ancora:",
-              "literal": "With me review again:",
+              "literal": "With me see again:",
               "tokens": [
                 {
                   "word": "Con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -10823,12 +10823,12 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s8_c12_l8",
               "original": "A chi penò finora",
-              "literal": "Who cared so far?",
+              "literal": "To those who have suffered until now",
               "tokens": [
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -10885,12 +10885,12 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s8_c12_l10",
               "original": "Un padre ed una suora",
-              "literal": "A father and a nun",
+              "literal": "A father and a sister",
               "tokens": [
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -10908,7 +10908,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -10939,7 +10939,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -10959,7 +10959,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s8_c13_l1",
               "original": "Ah! ell'è alla festa! volisi",
-              "literal": "Ah! she's at the party! volisi",
+              "literal": "Ah! she's at the party! Let me fly",
               "tokens": [
                 {
                   "word": "Ah",
@@ -11013,7 +11013,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -11100,7 +11100,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -11112,7 +11112,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -11149,7 +11149,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -11211,7 +11211,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -11274,7 +11274,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s9_c3_l1",
               "original": "Fia vero?",
-              "literal": "Fia right?",
+              "literal": "Could it be true?",
               "tokens": [
                 {
                   "word": "Fia",
@@ -11304,7 +11304,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Ella",
                   "lemma": "ella",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "she"
                 },
                 {
@@ -11429,7 +11429,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -11465,7 +11465,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
@@ -11497,7 +11497,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -11572,7 +11572,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -11584,7 +11584,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -11609,13 +11609,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
@@ -11646,7 +11646,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -11714,7 +11714,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -11772,7 +11772,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -11803,7 +11803,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -11834,7 +11834,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -11854,7 +11854,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s10_c4_l2",
               "original": "Ben, vo' me la paghiate",
-              "literal": "Ben, I want you to pay me",
+              "literal": "Well, I want you to pay for it",
               "tokens": [
                 {
                   "word": "Ben",
@@ -11871,13 +11871,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -11916,7 +11916,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -11974,7 +11974,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -11992,7 +11992,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -12023,7 +12023,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -12073,7 +12073,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -12104,7 +12104,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Su",
                   "lemma": "su",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "on / upon"
                 },
                 {
@@ -12116,7 +12116,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -12128,7 +12128,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -12269,7 +12269,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -12281,7 +12281,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
@@ -12312,7 +12312,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -12367,7 +12367,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -12404,7 +12404,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -12416,7 +12416,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -12459,7 +12459,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -12471,7 +12471,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -12508,7 +12508,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
@@ -12576,7 +12576,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
@@ -12638,7 +12638,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -12688,7 +12688,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -12706,7 +12706,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -12737,7 +12737,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "egli",
                   "lemma": "egli",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "he"
                 },
                 {
@@ -12801,7 +12801,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s11_c3_l8",
               "original": "Ma la bella ritrosetta",
-              "literal": "But the beautiful retreat",
+              "literal": "But the coy beauty",
               "tokens": [
                 {
                   "word": "Ma",
@@ -12812,7 +12812,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -12880,13 +12880,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -12906,7 +12906,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s11_c3_l11",
               "original": "Vò vederti ad atterrar;",
-              "literal": "I want to see you land;",
+              "literal": "I want to see you bring down;",
               "tokens": [
                 {
                   "word": "Vò",
@@ -12948,7 +12948,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -13003,7 +13003,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -13023,7 +13023,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s11_c3_l14",
               "original": "Sì, gli disse, e il mattadore,",
-              "literal": "Yes, he told him, and the matador,",
+              "literal": "Yes, she told him, and the matador,",
               "tokens": [
                 {
                   "word": "Sì",
@@ -13034,7 +13034,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -13052,7 +13052,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -13065,8 +13065,8 @@ export const laTraviataAct2: Act = {
             },
             {
               "id": "a2_s11_c3_l15",
-              "original": "Alle giostre mosse il pie';",
-              "literal": "At the jousts he moved his foot;",
+              "original": "Alle giostre mosse il piè;",
+              "literal": "Moved his foot to the jousts;",
               "tokens": [
                 {
                   "word": "Alle",
@@ -13089,7 +13089,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -13145,7 +13145,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "egli",
                   "lemma": "egli",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "he"
                 },
                 {
@@ -13182,7 +13182,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -13213,7 +13213,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -13232,7 +13232,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -13269,7 +13269,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "In",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -13287,7 +13287,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "egli",
                   "lemma": "egli",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "he"
                 },
                 {
@@ -13318,7 +13318,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "tra",
                   "lemma": "tra",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "between / among"
                 },
                 {
@@ -13386,7 +13386,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -13411,13 +13411,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Tra",
                   "lemma": "tra",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "between / among"
                 },
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -13454,7 +13454,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
@@ -13472,7 +13472,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -13497,7 +13497,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "le",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -13523,7 +13523,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s11_c7_l1",
               "original": "Ma qui son più miti i cori;",
-              "literal": "But here the choirs are milder;",
+              "literal": "But here hearts are gentler;",
               "tokens": [
                 {
                   "word": "Ma",
@@ -13558,7 +13558,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "i",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -13577,13 +13577,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
@@ -13669,7 +13669,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -13689,12 +13689,12 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s11_c8_l3",
               "original": "La palestra dischiudiamo",
-              "literal": "Let's open the gym",
+              "literal": "Let us open the arena",
               "tokens": [
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -13767,7 +13767,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 }
               ]
@@ -13806,7 +13806,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s12_c3_l1",
               "original": "Violetta?",
-              "literal": "Violet?",
+              "literal": "Violetta?",
               "tokens": [
                 {
                   "word": "Violetta",
@@ -13904,7 +13904,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -14019,7 +14019,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -14092,7 +14092,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -14125,7 +14125,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -14143,7 +14143,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -14168,13 +14168,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
                   "word": "voi",
                   "lemma": "voi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you (pl.)"
                 },
                 {
@@ -14186,7 +14186,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -14204,7 +14204,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
@@ -14223,7 +14223,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -14293,13 +14293,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -14387,7 +14387,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -14501,8 +14501,8 @@ export const laTraviataAct2: Act = {
           "lines": [
             {
               "id": "a2_s12_c19_l1",
-              "original": "È sempre vincitorel",
-              "literal": "He's always a winner",
+              "original": "È sempre vincitore!",
+              "literal": "He's always a winner!",
               "tokens": [
                 {
                   "word": "È",
@@ -14593,7 +14593,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -14605,7 +14605,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "tra",
                   "lemma": "tra",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "between / among"
                 },
                 {
@@ -14673,7 +14673,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "con",
                   "lemma": "con",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "with"
                 },
                 {
@@ -14691,7 +14691,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -14728,7 +14728,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -14784,13 +14784,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
                   "word": "lei",
                   "lemma": "lei",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "her"
                 }
               ]
@@ -14844,7 +14844,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -14910,7 +14910,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -14959,7 +14959,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -14990,7 +14990,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -15041,7 +15041,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -15078,7 +15078,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -15100,7 +15100,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s12_c32_l1",
               "original": "Ed alla manca cento.",
-              "literal": "And missing a hundred.",
+              "literal": "And on the left a hundred.",
               "tokens": [
                 {
                   "word": "Ed",
@@ -15139,12 +15139,12 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s12_c33_l1",
               "original": "Un asse un fante hai vinto!",
-              "literal": "An axis, an infantryman, you have won!",
+              "literal": "An ace, a jack, you have won!",
               "tokens": [
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -15156,7 +15156,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -15193,7 +15193,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -15218,7 +15218,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -15249,7 +15249,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -15261,7 +15261,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -15313,7 +15313,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -15362,7 +15362,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -15386,7 +15386,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -15406,7 +15406,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s12_c40_l1",
               "original": "Del villeggiar la spesa farà il baron,",
-              "literal": "The baron will do the shopping for the holiday,",
+              "literal": "The baron will pay the expenses of the country holiday,",
               "tokens": [
                 {
                   "word": "Del",
@@ -15423,7 +15423,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -15441,7 +15441,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -15466,7 +15466,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -15518,7 +15518,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -15576,7 +15576,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -15615,7 +15615,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -15658,7 +15658,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -15726,7 +15726,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -15805,7 +15805,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -15825,7 +15825,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s13_c1_l2",
               "original": "Verrà desso? vorrà udirmi?",
-              "literal": "Will he come now? will you want to hear me?",
+              "literal": "Will he come? Will he want to hear me?",
               "tokens": [
                 {
                   "word": "Verrà",
@@ -15899,7 +15899,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s13_c1_l4",
               "original": "Puote in lui più di mia voce",
-              "literal": "You can do more in him than my voice",
+              "literal": "Has more power in him than my voice",
               "tokens": [
                 {
                   "word": "Puote",
@@ -15910,13 +15910,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
                   "word": "lui",
                   "lemma": "lui",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "him"
                 },
                 {
@@ -15928,7 +15928,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -15959,7 +15959,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -15991,7 +15991,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s13_c3_l1",
               "original": "Questi luoghi abbandonate",
-              "literal": "These abandoned places",
+              "literal": "Leave these places",
               "tokens": [
                 {
                   "word": "Questi",
@@ -16021,7 +16021,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -16033,7 +16033,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -16107,7 +16107,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -16237,13 +16237,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "tra",
                   "lemma": "tra",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "between / among"
                 },
                 {
                   "word": "noi",
                   "lemma": "noi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "we"
                 },
                 {
@@ -16286,7 +16286,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -16306,12 +16306,12 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s13_c8_l3",
               "original": "Un sol colpo vi torrìa",
-              "literal": "A single blow will take you away",
+              "literal": "A single blow would take from you",
               "tokens": [
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -16329,7 +16329,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -16360,7 +16360,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -16496,7 +16496,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -16508,13 +16508,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -16534,12 +16534,12 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s13_c10_l1",
               "original": "La mia morte! Che ven cale?",
-              "literal": "My death! What Friday?",
+              "literal": "My death! What does it matter to you?",
               "tokens": [
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -16687,7 +16687,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "I",
                   "lemma": "i",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -16799,7 +16799,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -16842,7 +16842,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -16873,7 +16873,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -16885,7 +16885,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -16910,7 +16910,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -17129,13 +17129,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 }
               ]
@@ -17230,7 +17230,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s14_c3_l1",
               "original": "Chi? Violetta?",
-              "literal": "Who? Violet?",
+              "literal": "Who? Violetta?",
               "tokens": [
                 {
                   "word": "Chi",
@@ -17255,7 +17255,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s14_c4_l1",
               "original": "Che facesse",
-              "literal": "What he did",
+              "literal": "What she did",
               "tokens": [
                 {
                   "word": "Che",
@@ -17343,7 +17343,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s14_c7_l1",
               "original": "Ogni suo aver tal femmina",
-              "literal": "Every one of his having such a female",
+              "literal": "All her possessions this woman",
               "tokens": [
                 {
                   "word": "Ogni",
@@ -17380,12 +17380,12 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s14_c7_l2",
               "original": "Per amor mio sperdea",
-              "literal": "For my love I wasted",
+              "literal": "Squandered for my love",
               "tokens": [
                 {
                   "word": "Per",
                   "lemma": "per",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "for / through"
                 },
                 {
@@ -17416,7 +17416,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -17509,7 +17509,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
@@ -17552,7 +17552,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -17589,7 +17589,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -17656,7 +17656,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -17675,7 +17675,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a / an"
                 },
                 {
@@ -17719,7 +17719,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -17757,7 +17757,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -17777,7 +17777,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s15_c1_l8",
               "original": "Ne desti orror.",
-              "literal": "You were horrified by it.",
+              "literal": "You aroused our horror.",
               "tokens": [
                 {
                   "word": "Ne",
@@ -17813,7 +17813,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -17831,7 +17831,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "if"
                 },
                 {
@@ -17880,7 +17880,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / her / it"
                 },
                 {
@@ -17900,7 +17900,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s15_c2_l3",
               "original": "Dov'è mio figlio? più non lo vedo:",
-              "literal": "Where is my son? I don't see it anymore:",
+              "literal": "Where is my son? I don't see him anymore:",
               "tokens": [
                 {
                   "word": "Dov'è",
@@ -17935,7 +17935,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -17954,13 +17954,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "In",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -18003,7 +18003,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -18015,7 +18015,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "fra",
                   "lemma": "fra",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "between / among"
                 },
                 {
@@ -18047,12 +18047,12 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s15_c2_l6",
               "original": "Di quella misera il sen racchiude",
-              "literal": "The sen contains that miserable woman",
+              "literal": "That miserable woman's breast encloses",
               "tokens": [
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -18070,7 +18070,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -18090,12 +18090,12 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s15_c2_l7",
               "original": "Io so che l'ama, che gli è fedele,",
-              "literal": "I know that he loves him, that he is faithful to him,",
+              "literal": "I know that she loves him, that she is faithful to him,",
               "tokens": [
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -18131,7 +18131,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "to-him / the"
                 },
                 {
@@ -18275,7 +18275,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Mi",
                   "lemma": "mi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me / to-me"
                 },
                 {
@@ -18324,13 +18324,13 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Da",
                   "lemma": "da",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "from / by"
                 },
                 {
                   "word": "lei",
                   "lemma": "lei",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "her"
                 },
                 {
@@ -18459,7 +18459,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the / him / it"
                 },
                 {
@@ -18490,7 +18490,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Me",
                   "lemma": "me",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
@@ -18530,7 +18530,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s15_c4_l1",
               "original": "Alfredo, Alfredo, di questo core",
-              "literal": "Alfredo, Alfredo, of this core",
+              "literal": "Alfredo, Alfredo, of this heart",
               "tokens": [
                 {
                   "word": "Alfredo",
@@ -18547,7 +18547,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of / by"
                 },
                 {
@@ -18615,7 +18615,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "Tu",
                   "lemma": "tu",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
@@ -18645,7 +18645,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "a",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -18688,7 +18688,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -18731,7 +18731,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "in",
                   "lemma": "in",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in / into"
                 },
                 {
@@ -18743,7 +18743,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -18811,7 +18811,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "ti",
                   "lemma": "ti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you"
                 },
                 {
@@ -18831,12 +18831,12 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s15_c4_l8",
               "original": "Io spenta ancora - pur t'amerò.",
-              "literal": "I'm still off - I'll still love you.",
+              "literal": "Even when I am dead - I will still love you.",
               "tokens": [
                 {
                   "word": "Io",
                   "lemma": "io",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "I"
                 },
                 {
@@ -18887,7 +18887,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to / at"
                 },
                 {
@@ -18925,7 +18925,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s15_c5_l2",
               "original": "Qui tutti offese, ma non inulto",
-              "literal": "Here all insults, but not insult",
+              "literal": "Offended everyone here, but not unavenged",
               "tokens": [
                 {
                   "word": "Qui",
@@ -18968,7 +18968,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s15_c5_l3",
               "original": "Fia tanto oltraggio - provar vi voglio",
-              "literal": "It's such an outrage - I want you to try",
+              "literal": "Shall such an outrage be - I want to prove to you",
               "tokens": [
                 {
                   "word": "Fia",
@@ -18997,7 +18997,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you / to-you / there"
                 },
                 {
@@ -19010,8 +19010,8 @@ export const laTraviataAct2: Act = {
             },
             {
               "id": "a2_s15_c5_l4",
-              "original": "Che tanto orgolio - fiaccar saprò.",
-              "literal": "What a lot of pride - I'll know how to wear it out.",
+              "original": "Che tanto orgoglio - fiaccar saprò.",
+              "literal": "That such pride - I'll know how to break.",
               "tokens": [
                 {
                   "word": "Che",
@@ -19056,7 +19056,7 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s15_c6_l1",
               "original": "Ah, quanto peni! Ma pur fa core",
-              "literal": "Ah, how much penis! But it's still heartbreaking",
+              "literal": "Ah, how much you suffer! But take heart",
               "tokens": [
                 {
                   "word": "Ah",
@@ -19148,12 +19148,12 @@ export const laTraviataAct2: Act = {
             {
               "id": "a2_s15_c6_l3",
               "original": "Fra cari amici qui sei soltanto;",
-              "literal": "Among dear friends here you are alone;",
+              "literal": "You are only among dear friends here;",
               "tokens": [
                 {
                   "word": "Fra",
                   "lemma": "fra",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "between / among"
                 },
                 {
@@ -19176,9 +19176,9 @@ export const laTraviataAct2: Act = {
                 },
                 {
                   "word": "sei",
-                  "lemma": "sei",
-                  "pos": "noun",
-                  "meaning": "six"
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "you are"
                 },
                 {
                   "word": "soltanto",
@@ -19202,7 +19202,7 @@ export const laTraviataAct2: Act = {
                 {
                   "word": "il",
                   "lemma": "il",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -19237,5 +19237,3 @@ export const laTraviataAct2: Act = {
     }
   ]
 };
-
-export default laTraviataAct2;

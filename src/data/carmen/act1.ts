@@ -316,7 +316,7 @@ export const carmenAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the (fem. sg.)"
                 },
                 {
@@ -2187,7 +2187,7 @@ export const carmenAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the (fem. sg.)"
                 },
                 {
@@ -5001,7 +5001,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s3_c1_l1",
               "original": "Dites-moi, brigadier…",
-              "literal": "My lieutenant?...",
+              "literal": "Tell me, corporal...",
               "tokens": [
                 {
                   "word": "Dites-moi",
@@ -5027,7 +5027,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s3_c2_l1",
               "original": "Mon lieutenant ?…",
-              "literal": "I have been in the regiment only two days and never had I come to Seville... What is that large building?",
+              "literal": "My lieutenant?...",
               "tokens": [
                 {
                   "word": "Mon",
@@ -5054,7 +5054,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s3_c3_l1",
               "original": "Je ne suis dans le régiment que depuis deux jours et jamais je n’étais venu à Séville… Qu’est-ce que c’est que ce grand bâtiment ?",
-              "literal": "It is the tobacco factory.",
+              "literal": "I have been in the regiment only two days and never had I come to Seville... What is that large building?",
               "tokens": [
                 {
                   "word": "Je",
@@ -5229,7 +5229,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s3_c4_l1",
               "original": "C’est la manufacture de tabacs.",
-              "literal": "Are they women who work there?...",
+              "literal": "It is the tobacco factory.",
               "tokens": [
                 {
                   "word": "C",
@@ -5278,7 +5278,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s3_c5_l1",
               "original": "Ce sont des femmes qui travaillent là ?…",
-              "literal": "Yes, my lieutenant. They are not there now; in a little while, after their dinner, they are going to return... And I answer to you that then there will be a crowd to see them pass!",
+              "literal": "Are they women who work there?...",
               "tokens": [
                 {
                   "word": "Ce",
@@ -5333,7 +5333,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s3_c6_l1",
               "original": "Oui, mon lieutenant. Elles n’y sont pas maintenant ; tout à l’heure, après leur dîner, elles vont revenir… Et je vous réponds qu’alors il y aura du monde pour les voir passer !",
-              "literal": "Are they many?",
+              "literal": "Yes, my lieutenant. They are not there now; in a little while, after their dinner, they are going to return... And I answer to you that then there will be a crowd to see them pass!",
               "tokens": [
                 {
                   "word": "Oui",
@@ -5550,7 +5550,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s3_c7_l1",
               "original": "Elles sont beaucoup ?",
-              "literal": "Upon my word, they are quite four or five hundred who roll cigars in a large hall...",
+              "literal": "Are they many?",
               "tokens": [
                 {
                   "word": "Elles",
@@ -5581,7 +5581,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s3_c8_l1",
               "original": "Ma foi, elles sont bien quatre ou cinq cents qui roulent des cigares dans une grande salle…",
-              "literal": "That must be curious.",
+              "literal": "Upon my word, they are quite four or five hundred who roll cigars in a large hall...",
               "tokens": [
                 {
                   "word": "Ma",
@@ -5696,7 +5696,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s3_c9_l1",
               "original": "Ce doit être curieux.",
-              "literal": "Yes, but men cannot enter that hall without permission...",
+              "literal": "That must be curious.",
               "tokens": [
                 {
                   "word": "Ce",
@@ -5733,7 +5733,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s3_c10_l1",
               "original": "Oui, mais les hommes ne peuvent pas entrer dans cette salle sans une permission…",
-              "literal": "Ah!",
+              "literal": "Yes, but men cannot enter that hall without permission...",
               "tokens": [
                 {
                   "word": "Oui",
@@ -5830,7 +5830,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s3_c11_l1",
               "original": "Ah !",
-              "literal": "Because, when it is hot, these workers make themselves comfortable, especially the young ones.",
+              "literal": "Ah!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -5849,7 +5849,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s3_c12_l1",
               "original": "Parce que, lorsqu’il fait chaud, ces ouvrières se mettent à leur aise, surtout les jeunes.",
-              "literal": "Are there young ones?",
+              "literal": "Because, when it is hot, these workers make themselves comfortable, especially the young ones.",
               "tokens": [
                 {
                   "word": "Parce",
@@ -5958,7 +5958,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s3_c13_l1",
               "original": "Il y en a de jeunes ?",
-              "literal": "Why yes, my lieutenant!",
+              "literal": "Are there young ones?",
               "tokens": [
                 {
                   "word": "Il",
@@ -6007,7 +6007,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s3_c14_l1",
               "original": "Mais oui, mon lieutenant !",
-              "literal": "And pretty ones?",
+              "literal": "Why yes, my lieutenant!",
               "tokens": [
                 {
                   "word": "Mais",
@@ -6044,7 +6044,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s3_c15_l1",
               "original": "Et de jolies ?",
-              "literal": "I suppose so... But to tell you the truth, and although I have been on guard here several times already, I am not quite sure, for I have never looked at them much.",
+              "literal": "And pretty ones?",
               "tokens": [
                 {
                   "word": "Et",
@@ -6076,7 +6076,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s3_c16_l1",
               "original": "Je le suppose… Mais à vous dire vrai, et, bien que j’aie été de garde ici plusieurs fois déjà, je n’en suis pas bien sûr, car je ne les ai jamais beaucoup regardées.",
-              "literal": "Come now!...",
+              "literal": "I suppose so... But to tell you the truth, and although I have been on guard here several times already, I am not quite sure, for I have never looked at them much.",
               "tokens": [
                 {
                   "word": "Je",
@@ -6301,7 +6301,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s3_c17_l1",
               "original": "Allons donc !…",
-              "literal": "What would you have?... these Andalusian women scare me. I am not accustomed to their ways... always mocking... never a word of reason...",
+              "literal": "Come now!...",
               "tokens": [
                 {
                   "word": "Allons",
@@ -6326,7 +6326,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s3_c18_l1",
               "original": "Que voulez-vous ?… ces Andalouses me font peur. Je ne suis pas fait à leurs manières… toujours à railler… jamais un mot de raison…",
-              "literal": "And then we have a weakness for blue skirts and braids falling upon the shoulders...",
+              "literal": "What would you have?... these Andalusian women scare me. I am not accustomed to their ways... always mocking... never a word of reason...",
               "tokens": [
                 {
                   "word": "Que",
@@ -6477,7 +6477,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s3_c19_l1",
               "original": "Et puis nous avons un faible pour les jupes bleues et pour les nattes tombant sur les épaules…",
-              "literal": "Ah! my lieutenant heard what Moralès was saying to me?...",
+              "literal": "And then we have a weakness for blue skirts and braids falling upon the shoulders...",
               "tokens": [
                 {
                   "word": "Et",
@@ -6599,7 +6599,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s3_c20_l1",
               "original": "Ah ! mon lieutenant a entendu ce que me disait Moralès ?…",
-              "literal": "Yes.",
+              "literal": "Ah! my lieutenant heard what Moralès was saying to me?...",
               "tokens": [
                 {
                   "word": "Ah",
@@ -6674,7 +6674,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s3_c21_l1",
               "original": "Oui.",
-              "literal": "I will not deny it... the blue skirt, the braids... it is the costume of Navarre... that reminds me of home...",
+              "literal": "Yes.",
               "tokens": [
                 {
                   "word": "Oui",
@@ -6693,7 +6693,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s3_c22_l1",
               "original": "Je ne le nierai pas… la jupe bleue, les nattes… c’est le costume de la Navarre… ça me rappelle le pays…",
-              "literal": "You are Navarrese?",
+              "literal": "I will not deny it... the blue skirt, the braids... it is the costume of Navarre... that reminds me of home...",
               "tokens": [
                 {
                   "word": "Je",
@@ -6838,7 +6838,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s3_c23_l1",
               "original": "Vous êtes Navarrais ?",
-              "literal": "And Old Christian. Don José Lizzarabengoa... that is my name... They wanted me to enter the Church, and had me study. But I profited little: I loved playing pelota too much... One day when I had won, an Alava lad picked a quarrel with me; I had the advantage again... but that obliged me to leave the country. I became a soldier!... I no longer had my father; my mother followed me and came to settle ten leagues from Seville... with little Micaëla... She is an orphan girl whom my mother took in, and who did not want to be separated from her...",
+              "literal": "You are Navarrese?",
               "tokens": [
                 {
                   "word": "Vous",
@@ -6869,7 +6869,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s3_c24_l1",
               "original": "Et vieux chrétien. Don José Lizzarabengoa… c’est mon nom… On voulait que je fusse d’église, et l’on m’a fait étudier. Mais je ne profitais guère : j’aimais trop jouer à la paume… Un jour que j’avais gagné, un gars de l’Alava me chercha querelle ; j’eus encore l’avantage… mais cela m’obligea de quitter le pays. Je me fis soldat !… Je n’avais plus mon père ; ma mère me suivit et vint s’établir à dix lieues de Séville… avec la petite Micaëla… C’est une orpheline que ma mère a recueillie, et qui n’a pas voulu se séparer d’elle…",
-              "literal": "And what age is she, little Micaëla?",
+              "literal": "And Old Christian. Don José Lizzarabengoa... that is my name... They wanted me to enter the Church, and had me study. But I profited little: I loved playing pelota too much... One day when I had won, an Alava lad picked a quarrel with me; I had the advantage again... but that obliged me to leave the country. I became a soldier!... I no longer had my father; my mother followed me and came to settle ten leagues from Seville... with little Micaëla... She is an orphan girl whom my mother took in, and who did not want to be separated from her...",
               "tokens": [
                 {
                   "word": "Et",
@@ -7536,7 +7536,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s3_c25_l1",
               "original": "Et quel âge a-t-elle, la petite Micaëla ?",
-              "literal": "Seventeen years...",
+              "literal": "And what age is she, little Micaëla?",
               "tokens": [
                 {
                   "word": "Et",
@@ -7591,7 +7591,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s3_c26_l1",
               "original": "Dix-sept ans…",
-              "literal": "You should have said that right away!... I understand now why you cannot tell me if the workers of the factory are pretty or ugly...",
+              "literal": "Seventeen years...",
               "tokens": [
                 {
                   "word": "Dix-sept",
@@ -7617,7 +7617,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s3_c27_l1",
               "original": "Il fallait dire cela tout de suite !… Je comprends maintenant pourquoi vous ne pouvez pas me dire si les ouvrières de la manufacture sont jolies ou laides…",
-              "literal": "Here is the bell ringing, my lieutenant, and you will be able to judge for yourself... As for me, I am going to make a chain to fasten my priming wire.",
+              "literal": "You should have said that right away!... I understand now why you cannot tell me if the workers of the factory are pretty or ugly...",
               "tokens": [
                 {
                   "word": "Il",
@@ -8723,7 +8723,7 @@ export const carmenAct1: Act = {
                 {
                   "word": "les",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8964,7 +8964,7 @@ export const carmenAct1: Act = {
                 {
                   "word": "les",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -9269,7 +9269,7 @@ export const carmenAct1: Act = {
                 {
                   "word": "les",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -14176,7 +14176,7 @@ export const carmenAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "her"
                 },
                 {
@@ -14298,7 +14298,7 @@ export const carmenAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "her"
                 },
                 {
@@ -15495,7 +15495,7 @@ export const carmenAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "her"
                 },
                 {
@@ -15611,7 +15611,7 @@ export const carmenAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "her"
                 },
                 {
@@ -18857,7 +18857,7 @@ export const carmenAct1: Act = {
                 {
                   "word": "La",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the (fem. sg.)"
                 },
                 {
@@ -18956,7 +18956,7 @@ export const carmenAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a"
                 },
                 {
@@ -19005,7 +19005,7 @@ export const carmenAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "le",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the (fem. sg.)"
                 },
                 {
@@ -19061,7 +19061,7 @@ export const carmenAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a"
                 },
                 {
@@ -19098,7 +19098,7 @@ export const carmenAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "a"
                 },
                 {
@@ -27482,5 +27482,3 @@ export const carmenAct1: Act = {
     }
   ]
 };
-
-export default carmenAct1;

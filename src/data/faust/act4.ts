@@ -466,7 +466,7 @@ export const faustAct4: Act = {
             },
             {
               "id": "a4_s1_c3_l6",
-              "original": "Et pourtant, Dieu le sait, je n'était pas infâme;",
+              "original": "Et pourtant, Dieu le sait, je n'étais pas infâme;",
               "literal": "And yet, God knows, I was not infamous;",
               "tokens": [
                 {
@@ -533,7 +533,7 @@ export const faustAct4: Act = {
             },
             {
               "id": "a4_s1_c3_l7",
-              "original": "Tous ce qui t'entraîna, mon âme,",
+              "original": "Tout ce qui t'entraîna, mon âme,",
               "literal": "Everything that led you, my soul,",
               "tokens": [
                 {
@@ -707,7 +707,7 @@ export const faustAct4: Act = {
             {
               "id": "a4_s1_c4_l1",
               "original": "Marguerite!",
-              "literal": "Daisy!",
+              "literal": "Marguerite!",
               "tokens": [
                 {
                   "word": "Marguerite",
@@ -1538,7 +1538,7 @@ export const faustAct4: Act = {
             {
               "id": "a4_s1_c13_l1",
               "original": "Pardon, vous l'aimez encore?",
-              "literal": "Sorry, do you still like him?",
+              "literal": "Sorry, do you still love him?",
               "tokens": [
                 {
                   "word": "Pardon",
@@ -1583,7 +1583,7 @@ export const faustAct4: Act = {
             {
               "id": "a4_s1_c14_l1",
               "original": "Oui! Toujours! mais ce n'est pas à vous",
-              "literal": "Yes! Always! but it's not yours",
+              "literal": "Yes! Always! but it is not for you",
               "tokens": [
                 {
                   "word": "Oui",
@@ -1644,7 +1644,7 @@ export const faustAct4: Act = {
             {
               "id": "a4_s1_c14_l2",
               "original": "De plaindre mon ennui.",
-              "literal": "To complain about my boredom.",
+              "literal": "To pity my sorrow.",
               "tokens": [
                 {
                   "word": "De",
@@ -2218,7 +2218,7 @@ export const faustAct4: Act = {
             {
               "id": "a4_s1_c17_l5",
               "original": "Marguerite!",
-              "literal": "Daisy!",
+              "literal": "Marguerite!",
               "tokens": [
                 {
                   "word": "Marguerite",
@@ -2287,7 +2287,7 @@ export const faustAct4: Act = {
             {
               "id": "a4_s1_c18_l3",
               "original": "Marguerite!",
-              "literal": "Daisy!",
+              "literal": "Marguerite!",
               "tokens": [
                 {
                   "word": "Marguerite",
@@ -2588,7 +2588,7 @@ export const faustAct4: Act = {
             },
             {
               "id": "a4_s1_c21_l2",
-              "original": "Où trouverai'je un protecteur,",
+              "original": "Où trouverai-je un protecteur,",
               "literal": "Where will I find a protector,",
               "tokens": [
                 {
@@ -3216,7 +3216,7 @@ export const faustAct4: Act = {
             },
             {
               "id": "a4_s1_c27_l2",
-              "original": "Sauvez-là, Siebel, j'espère en vous!",
+              "original": "Sauvez-la, Siebel, j'espère en vous!",
               "literal": "Save her, Siebel, I hope in you!",
               "tokens": [
                 {
@@ -3447,7 +3447,7 @@ export const faustAct4: Act = {
             {
               "id": "a4_s1_c28_l1",
               "original": "Eh! parbleu! c'est Siebel!",
-              "literal": "Hey! Parbleu! It's Siebel!",
+              "literal": "Hey! By Jove! It's Siebel!",
               "tokens": [
                 {
                   "word": "Eh",
@@ -3684,7 +3684,7 @@ export const faustAct4: Act = {
             },
             {
               "id": "a4_s1_c32_l2",
-              "original": "Chère sœur! comme elle va préter une oreille attentive,",
+              "original": "Chère sœur! comme elle va prêter une oreille attentive,",
               "literal": "Dear sister! as she will lend an attentive ear,",
               "tokens": [
                 {
@@ -3783,7 +3783,7 @@ export const faustAct4: Act = {
             {
               "id": "a4_s1_c32_l4",
               "original": "LE CHŒUR",
-              "literal": "THE CHOIR",
+              "literal": "THE CHORUS",
               "tokens": [
                 {
                   "word": "LE",
@@ -4038,7 +4038,7 @@ export const faustAct4: Act = {
             {
               "id": "a4_s2_c1_l2",
               "original": "Le verre en main, tu me feras raison!",
-              "literal": "Glass in hand, you'll make me right!",
+              "literal": "Glass in hand, you'll pledge me!",
               "tokens": [
                 {
                   "word": "Le",
@@ -4135,7 +4135,7 @@ export const faustAct4: Act = {
           "lines": [
             {
               "id": "a4_s2_c3_l1",
-              "original": "Pourquoi? tu detourne la tête?",
+              "original": "Pourquoi? tu détournes la tête?",
               "literal": "Why? do you turn your head away?",
               "tokens": [
                 {
@@ -4307,7 +4307,7 @@ export const faustAct4: Act = {
           "lines": [
             {
               "id": "a4_s2_c6_l1",
-              "original": "Arrête! Sois clement, Valentin!",
+              "original": "Arrête! Sois clément, Valentin!",
               "literal": "Stop! Be merciful, Valentine!",
               "tokens": [
                 {
@@ -4747,7 +4747,7 @@ export const faustAct4: Act = {
             {
               "id": "a4_s2_c12_l1",
               "original": "Marguerite!",
-              "literal": "Daisy!",
+              "literal": "Marguerite!",
               "tokens": [
                 {
                   "word": "Marguerite",
@@ -5017,7 +5017,7 @@ export const faustAct4: Act = {
             {
               "id": "a4_s3_c1_l1",
               "original": "Par l'enfer, tais-toi!",
-              "literal": "Hell, shut up!",
+              "literal": "By hell, shut up!",
               "tokens": [
                 {
                   "word": "Par",
@@ -5346,8 +5346,8 @@ export const faustAct4: Act = {
           "lines": [
             {
               "id": "a4_s4_c1_l1",
-              "original": "Pardon! mon camerade,",
-              "literal": "Sorry! my camerade,",
+              "original": "Pardon! mon camarade,",
+              "literal": "Sorry! my comrade,",
               "tokens": [
                 {
                   "word": "Pardon",
@@ -5985,7 +5985,7 @@ export const faustAct4: Act = {
             {
               "id": "a4_s4_c8_l2",
               "original": "Et poussez seulement, cher docteur, moi, je pare.",
-              "literal": "And just push, dear doctor, I'm ready.",
+              "literal": "And just thrust, dear doctor, I'll parry.",
               "tokens": [
                 {
                   "word": "Et",
@@ -6047,8 +6047,8 @@ export const faustAct4: Act = {
           "lines": [
             {
               "id": "a4_s4_c9_l1",
-              "original": "Voici notre héros étendu sur le sableAu large maintenant! ... au large! ...",
-              "literal": "Here is our hero lying on the sand Offshore now! ... off! ...",
+              "original": "Voici notre héros étendu sur le sable! Au large maintenant! ... au large! ...",
+              "literal": "Here is our hero lying on the sand! Away now! ... away! ...",
               "tokens": [
                 {
                   "word": "Voici",
@@ -6141,8 +6141,8 @@ export const faustAct4: Act = {
             },
             {
               "id": "a4_s4_c10_l2",
-              "original": "Des vos plaintes, faites-moi grace! ...",
-              "literal": "Please forgive me for your complaints! ...",
+              "original": "De vos plaintes, faites-moi grâce! ...",
+              "literal": "Spare me your complaints! ...",
               "tokens": [
                 {
                   "word": "Des",
@@ -6179,7 +6179,7 @@ export const faustAct4: Act = {
             {
               "id": "a4_s4_c10_l3",
               "original": "J'ai vu, morbleu! la mort en face",
-              "literal": "I saw, sad! death in the face",
+              "literal": "I have seen, by Jove! death in the face",
               "tokens": [
                 {
                   "word": "J",
@@ -6285,7 +6285,7 @@ export const faustAct4: Act = {
             {
               "id": "a4_s4_c11_l1",
               "original": "Valentin! Valentin!",
-              "literal": "Valentine's Day! Valentine's Day!",
+              "literal": "Valentin! Valentin!",
               "tokens": [
                 {
                   "word": "Valentin",
@@ -6312,7 +6312,7 @@ export const faustAct4: Act = {
             {
               "id": "a4_s4_c12_l1",
               "original": "Marguerite! ma sœur! ...",
-              "literal": "Daisy! my sister! ...",
+              "literal": "Marguerite! my sister! ...",
               "tokens": [
                 {
                   "word": "Marguerite",
@@ -6468,7 +6468,7 @@ export const faustAct4: Act = {
             {
               "id": "a4_s4_c14_l3",
               "original": "Cherché querelle",
-              "literal": "Wanted quarrel",
+              "literal": "Picked a quarrel",
               "tokens": [
                 {
                   "word": "Cherché",
@@ -7001,7 +7001,7 @@ export const faustAct4: Act = {
             },
             {
               "id": "a4_s4_c18_l6",
-              "original": "Tes blanches mains ne traveilleront plus!",
+              "original": "Tes blanches mains ne travailleront plus!",
               "literal": "Your white hands will work no more!",
               "tokens": [
                 {
@@ -7045,7 +7045,7 @@ export const faustAct4: Act = {
             {
               "id": "a4_s4_c18_l7",
               "original": "Tu renîras, pour vivre dans la joie,",
-              "literal": "You will be born again, to live in joy,",
+              "literal": "You will renounce, to live in joy,",
               "tokens": [
                 {
                   "word": "Tu",
@@ -7403,7 +7403,7 @@ export const faustAct4: Act = {
             {
               "id": "a4_s4_c18_l17",
               "original": "SIEBEL, MARTHE ET LE CHŒUR",
-              "literal": "SIEBEL, MARTHA AND THE CHOIR",
+              "literal": "SIEBEL, MARTHA AND THE CHORUS",
               "tokens": [
                 {
                   "word": "SIEBEL",
@@ -7470,7 +7470,7 @@ export const faustAct4: Act = {
             },
             {
               "id": "a4_s4_c18_l19",
-              "original": "A ton heure suprème,",
+              "original": "A ton heure suprême,",
               "literal": "In your supreme hour,",
               "tokens": [
                 {
@@ -7514,7 +7514,7 @@ export const faustAct4: Act = {
             },
             {
               "id": "a4_s4_c18_l21",
-              "original": "Songe, helas! à toi-même",
+              "original": "Songe, hélas! à toi-même",
               "literal": "Think, alas! to yourself",
               "tokens": [
                 {
@@ -7609,7 +7609,7 @@ export const faustAct4: Act = {
             {
               "id": "a4_s4_c19_l1",
               "original": "Marguerite",
-              "literal": "Daisy",
+              "literal": "Marguerite",
               "tokens": [
                 {
                   "word": "Marguerite",
@@ -7818,7 +7818,7 @@ export const faustAct4: Act = {
             },
             {
               "id": "a4_s4_c19_l7",
-              "original": "Et pardonne au pêcheur! -",
+              "original": "Et pardonne au pécheur! -",
               "literal": "And forgive the sinner! –",
               "tokens": [
                 {
