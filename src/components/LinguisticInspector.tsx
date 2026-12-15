@@ -137,7 +137,7 @@ export const LinguisticInspector: React.FC<LinguisticInspectorProps> = ({
               <span className="text-sm font-semibold flex items-center gap-1.5" style={{ color: 'var(--text-secondary)' }}>
                 Vocabulary & Word Breakdown
               </span>
-              <span className="text-xs opacity-75 hidden sm:inline">Tap word to inspect & listen</span>
+              <span className="text-xs opacity-75 hidden sm:inline">Tap word to inspect</span>
             </div>
 
             <div className="flex flex-wrap gap-2">
@@ -149,7 +149,6 @@ export const LinguisticInspector: React.FC<LinguisticInspectorProps> = ({
                     key={idx}
                     onClick={() => {
                       onSelectToken(tok);
-                      handleSpeak(tok.word, false);
                     }}
                     className={`text-sm px-3 py-1.5 rounded-lg border text-left transition-all flex items-center gap-1.5 ${
                       isSelected 
