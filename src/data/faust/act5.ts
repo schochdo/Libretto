@@ -7207,8 +7207,6 @@ export const faustAct5: Act = {
         {
           "id": "a5_s3_c48",
           "speaker": "Méphistophélès",
-          "stageDirection": "Sons de cloches de Pâques. Les murs de la prison se sont ouverts. L'âme de Marguerite s'élève dans les cieux. Faust tombe à genoux et prie. Méphistophélès est à demi renversé sous l'épée lumineuse de l'archange.",
-          "stageDirectionTranslation": "Sounds of Easter bells. The prison walls opened. Marguerite's soul rises into the heavens. Faust falls to his knees and prays. Mephistopheles is half knocked down under the archangel's luminous sword.",
           "lines": [
             {
               "id": "a5_s3_c48_l1",
@@ -7222,26 +7220,15 @@ export const faustAct5: Act = {
                   "meaning": "Judged"
                 }
               ]
-            },
-            {
-              "id": "a5_s3_c48_l2",
-              "original": "CHŒUR GÉNÉRAL",
-              "literal": "GENERAL CHORUS",
-              "tokens": [
-                {
-                  "word": "CHŒUR",
-                  "lemma": "chœur",
-                  "pos": "noun",
-                  "meaning": "choir / chorus"
-                },
-                {
-                  "word": "GÉNÉRAL",
-                  "lemma": "général",
-                  "pos": "noun",
-                  "meaning": "general"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "Sons de cloches de Pâques. Les murs de la prison se sont ouverts. L'âme de Marguerite s'élève dans les cieux. Faust tombe à genoux et prie. Méphistophélès est à demi renversé sous l'épée lumineuse de l'archange.",
+          "stageDirectionTranslation": "Sounds of Easter bells. The prison walls opened. Marguerite's soul rises into the heavens. Faust falls to his knees and prays. Mephistopheles is half knocked down under the archangel's luminous sword."
+        },
+        {
+          "id": "a5_s3_c48_split1",
+          "speaker": "Chœur Général",
+          "lines": [
             {
               "id": "a5_s3_c48_l3",
               "original": "Sauvée!",

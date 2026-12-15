@@ -2911,20 +2911,13 @@ export const rigolettoAct1: Act = {
                   "notes": "Infinitive fare withattached pronoun -lo."
                 }
               ]
-            },
-            {
-              "id": "a1_s1_c40_l2",
-              "original": "RIGOLETTO",
-              "literal": "RIGOLETTO",
-              "tokens": [
-                {
-                  "word": "RlGOLETTO",
-                  "lemma": "Rlgoletto",
-                  "pos": "noun",
-                  "meaning": "Rlgoletto"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s1_c40_split1",
+          "speaker": "Rigoletto",
+          "lines": [
             {
               "id": "a1_s1_c40_l3",
               "original": "Stasera.",
@@ -10502,20 +10495,13 @@ export const rigolettoAct1: Act = {
                   "meaning": "no"
                 }
               ]
-            },
-            {
-              "id": "a1_s3_c22_l2",
-              "original": "RIGOLETTO",
-              "literal": "RIGOLETTO",
-              "tokens": [
-                {
-                  "word": "RlGOLETTO",
-                  "lemma": "Rlgoletto",
-                  "pos": "noun",
-                  "meaning": "Rlgoletto"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s3_c22_split1",
+          "speaker": "Rigoletto",
+          "lines": [
             {
               "id": "a1_s3_c22_l3",
               "original": "Guai!",
@@ -14060,7 +14046,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c15_l2",
               "original": "Le voci tenere sì care a me!)",
-              "literal": "of my maiden dreams, so dear to me!)",
+              "literal": "of my young dreams, so dear to me!)",
               "tokens": [
                 {
                   "word": "Le",

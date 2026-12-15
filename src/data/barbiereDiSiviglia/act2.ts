@@ -8637,8 +8637,6 @@ export const barbiereDiSivigliaAct2: Act = {
         {
           "id": "a2_s4_c6",
           "speaker": "Don Bartolo",
-          "stageDirection": "tra sé",
-          "stageDirectionTranslation": "among himself",
           "lines": [
             {
               "id": "a2_s4_c6_l1",
@@ -8676,32 +8674,15 @@ export const barbiereDiSivigliaAct2: Act = {
                   "meaning": "novelty / item of news"
                 }
               ]
-            },
-            {
-              "id": "a2_s4_c6_l2",
-              "original": "CONTE e FIGARO",
-              "literal": "COUNT and FIGARO",
-              "tokens": [
-                {
-                  "word": "CONTE",
-                  "lemma": "conte",
-                  "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "tra sé",
+          "stageDirectionTranslation": "among himself"
+        },
+        {
+          "id": "a2_s4_c6_split1",
+          "speaker": "Conte e Figaro",
+          "lines": [
             {
               "id": "a2_s4_c6_l3",
               "original": "Qui franchezza ci vorrà.",
@@ -10637,38 +10618,13 @@ export const barbiereDiSivigliaAct2: Act = {
                   "meaning": "wax"
                 }
               ]
-            },
-            {
-              "id": "a2_s4_c37_l2",
-              "original": "CONTE, FIGARO e BARTOLO",
-              "literal": "COUNT, FIGARO, and BARTOLO",
-              "tokens": [
-                {
-                  "word": "CONTE",
-                  "lemma": "conte",
-                  "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
-                },
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "BARTOLO",
-                  "lemma": "Bartolo",
-                  "pos": "noun",
-                  "meaning": "Doctor Bartolo"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a2_s4_c37_split1",
+          "speaker": "Conte, Figaro e Bartolo",
+          "lines": [
             {
               "id": "a2_s4_c37_l3",
               "original": "Oh, brutta assai! …",
@@ -11709,8 +11665,6 @@ export const barbiereDiSivigliaAct2: Act = {
         {
           "id": "a2_s4_c51",
           "speaker": "Don Bartolo",
-          "stageDirection": "scattando",
-          "stageDirectionTranslation": "snapping",
           "lines": [
             {
               "id": "a2_s4_c51_l1",
@@ -12024,38 +11978,15 @@ export const barbiereDiSivigliaAct2: Act = {
                   "meaning": "to crack"
                 }
               ]
-            },
-            {
-              "id": "a2_s4_c51_l14",
-              "original": "ROSINA, CONTE e FIGARO",
-              "literal": "ROSINA, COUNT, and FIGARO",
-              "tokens": [
-                {
-                  "word": "ROSINA",
-                  "lemma": "Rosina",
-                  "pos": "noun",
-                  "meaning": "Rosina (ward of Bartolo)"
-                },
-                {
-                  "word": "CONTE",
-                  "lemma": "conte",
-                  "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "scattando",
+          "stageDirectionTranslation": "snapping"
+        },
+        {
+          "id": "a2_s4_c51_split1",
+          "speaker": "Rosina, Conte e Figaro",
+          "lines": [
             {
               "id": "a2_s4_c51_l15",
               "original": "La testa gli gira.",
@@ -16415,32 +16346,13 @@ export const barbiereDiSivigliaAct2: Act = {
                   "meaning": "Lord / Master / Sir"
                 }
               ]
-            },
-            {
-              "id": "a2_s9_c20_l2",
-              "original": "ROSINA e CONTE",
-              "literal": "ROSINA and COUNT",
-              "tokens": [
-                {
-                  "word": "ROSINA",
-                  "lemma": "Rosina",
-                  "pos": "noun",
-                  "meaning": "Rosina (ward of Bartolo)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "CONTE",
-                  "lemma": "conte",
-                  "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a2_s9_c20_split1",
+          "speaker": "Rosina e Conte",
+          "lines": [
             {
               "id": "a2_s9_c20_l3",
               "original": "Dolce nodo avventurato",
@@ -16880,8 +16792,6 @@ export const barbiereDiSivigliaAct2: Act = {
         {
           "id": "a2_s9_c23",
           "speaker": "Figaro",
-          "stageDirection": "vanno per partire",
-          "stageDirectionTranslation": "they go to leave",
           "lines": [
             {
               "id": "a2_s9_c23_l1",
@@ -16901,38 +16811,15 @@ export const barbiereDiSivigliaAct2: Act = {
                   "meaning": "Lord / Master / Sir"
                 }
               ]
-            },
-            {
-              "id": "a2_s9_c23_l2",
-              "original": "ROSINA, CONTE e FIGARO",
-              "literal": "ROSINA, COUNT, and FIGARO",
-              "tokens": [
-                {
-                  "word": "ROSINA",
-                  "lemma": "Rosina",
-                  "pos": "noun",
-                  "meaning": "Rosina (ward of Bartolo)"
-                },
-                {
-                  "word": "CONTE",
-                  "lemma": "conte",
-                  "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "vanno per partire",
+          "stageDirectionTranslation": "they go to leave"
+        },
+        {
+          "id": "a2_s9_c23_split1",
+          "speaker": "Rosina, Conte e Figaro",
+          "lines": [
             {
               "id": "a2_s9_c23_l3",
               "original": "Che si fa?",
@@ -18199,13 +18086,11 @@ export const barbiereDiSivigliaAct2: Act = {
         {
           "id": "a2_s10_c9",
           "speaker": "Don Basilio",
-          "stageDirection": "Prende l'anello.",
-          "stageDirectionTranslation": "He takes the ring.",
           "lines": [
             {
               "id": "a2_s10_c9_l1",
               "original": "Oibò, prendo l'anello.",
-              "literal": "Fie, I'll take the ring.",
+              "literal": "Wait, I'll take the ring.",
               "tokens": [
                 {
                   "word": "Oibò",
@@ -18251,32 +18136,15 @@ export const barbiereDiSivigliaAct2: Act = {
                   "meaning": "signature / signature"
                 }
               ]
-            },
-            {
-              "id": "a2_s10_c9_l3",
-              "original": "CONTE e ROSINA",
-              "literal": "COUNT and ROSINA",
-              "tokens": [
-                {
-                  "word": "CONTE",
-                  "lemma": "conte",
-                  "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "ROSINA",
-                  "lemma": "Rosina",
-                  "pos": "noun",
-                  "meaning": "Rosina (ward of Bartolo)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "Prende l'anello.",
+          "stageDirectionTranslation": "He takes the ring."
+        },
+        {
+          "id": "a2_s10_c9_split1",
+          "speaker": "Conte e Rosina",
+          "lines": [
             {
               "id": "a2_s10_c9_l4",
               "original": "Eccoci qua.",
@@ -18369,32 +18237,13 @@ export const barbiereDiSivigliaAct2: Act = {
                   "meaning": "bride / wife"
                 }
               ]
-            },
-            {
-              "id": "a2_s10_c9_l7",
-              "original": "FIGARO e BASILIO",
-              "literal": "FIGARO and BASILIO",
-              "tokens": [
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "BASILIO",
-                  "lemma": "Basilio",
-                  "pos": "noun",
-                  "meaning": "Don Basilio (music teacher)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a2_s10_c9_split2",
+          "speaker": "Figaro e Basilio",
+          "lines": [
             {
               "id": "a2_s10_c9_l8",
               "original": "Evviva!",
@@ -18444,8 +18293,6 @@ export const barbiereDiSivigliaAct2: Act = {
         {
           "id": "a2_s10_c11",
           "speaker": "Rosina",
-          "stageDirection": "Nell'atto che il Conte bacia la mano a Rosina, Figaro abbraccia goffamente Basilio, ed entrano Don Bartolo e un Uffiziale con Soldati.",
-          "stageDirectionTranslation": "As the Count kisses Rosina's hand, Figaro awkwardly embraces Basilio, and Don Bartolo and an Officer with Soldiers enter.",
           "lines": [
             {
               "id": "a2_s10_c11_l1",
@@ -18477,32 +18324,15 @@ export const barbiereDiSivigliaAct2: Act = {
                   "meaning": "happiness"
                 }
               ]
-            },
-            {
-              "id": "a2_s10_c11_l2",
-              "original": "FIGARO e BASILIO",
-              "literal": "FIGARO and BASILIO",
-              "tokens": [
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "BASILIO",
-                  "lemma": "Basilio",
-                  "pos": "noun",
-                  "meaning": "Don Basilio (music teacher)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "Nell'atto che il Conte bacia la mano a Rosina, Figaro abbraccia goffamente Basilio, ed entrano Don Bartolo e un Uffiziale con Soldati.",
+          "stageDirectionTranslation": "As the Count kisses Rosina's hand, Figaro awkwardly embraces Basilio, and Don Bartolo and an Officer with Soldiers enter."
+        },
+        {
+          "id": "a2_s10_c11_split1",
+          "speaker": "Figaro e Basilio",
+          "lines": [
             {
               "id": "a2_s10_c11_l3",
               "original": "Evviva!",

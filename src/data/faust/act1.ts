@@ -1246,8 +1246,6 @@ export const faustAct1: Act = {
         {
           "id": "a1_s1_c2",
           "speaker": "Faust",
-          "stageDirection": "Il porte de nouveau la coupe à ses lèvres.",
-          "stageDirectionTranslation": "He brings the cup to his lips again.",
           "lines": [
             {
               "id": "a1_s1_c2_l1",
@@ -1426,32 +1424,15 @@ export const faustAct1: Act = {
                   "meaning": "hand"
                 }
               ]
-            },
-            {
-              "id": "a1_s1_c2_l5",
-              "original": "CHŒUR DES LABOUREURS",
-              "literal": "CHORUS OF FARMERS",
-              "tokens": [
-                {
-                  "word": "CHŒUR",
-                  "lemma": "chœur",
-                  "pos": "noun",
-                  "meaning": "choir / chorus"
-                },
-                {
-                  "word": "DES",
-                  "lemma": "un",
-                  "pos": "particle",
-                  "meaning": "some / of the (pl.)"
-                },
-                {
-                  "word": "LABOUREURS",
-                  "lemma": "laboureur",
-                  "pos": "noun",
-                  "meaning": "LABORERS"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "Il porte de nouveau la coupe à ses lèvres.",
+          "stageDirectionTranslation": "He brings the cup to his lips again."
+        },
+        {
+          "id": "a1_s1_c2_split1",
+          "speaker": "Chœur Des Laboureurs",
+          "lines": [
             {
               "id": "a1_s1_c2_l6",
               "original": "Aux champs l'aurore nous rappelle!",
@@ -2465,7 +2446,7 @@ export const faustAct1: Act = {
             {
               "id": "a1_s2_c6_l1",
               "original": "Fi! c'est là ta reconnaissance!",
-              "literal": "Fie! Is that your gratitude?",
+              "literal": "Shame! Is that your gratitude?",
               "tokens": [
                 {
                   "word": "Fi",

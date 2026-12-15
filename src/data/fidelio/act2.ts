@@ -11,7 +11,7 @@ export const fidelioAct2: Act = {
       "title": "Gott! Welch Dunkel hier! (Introduktion und Arie)",
       "titleTranslation": "God! What darkness here! (Introduction and Aria)",
       "originalDescription": "Florestan beklagt in Ketten seine schwere Prüfung, tröstet sich jedoch mit seinem pflichtbewussten Handeln und hat eine Vision von Leonore als Engel.",
-      "description": "Florestan laments in chains his grievous ordeal, consoling himself with duty faithfully performed, and envisions Leonore as an angel of freedom.",
+      "description": "In chains, Florestan laments his harsh ordeal, consoles himself with having done his duty, and sees a vision of Leonore as an angel of freedom.",
       "cues": [
         {
           "id": "a2_s1_c1",
@@ -21,7 +21,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s1_c1_l1",
               "original": "Gott! Welch Dunkel hier!",
-              "literal": "God! What darkness here!",
+              "literal": "God! How dark it is here!",
               "tokens": [
                 {
                   "word": "Dunkel",
@@ -34,7 +34,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s1_c1_l2",
               "original": "O grauenvolle Stille!",
-              "literal": "O gruesome silence!",
+              "literal": "Oh, dreadful silence!",
               "tokens": [
                 {
                   "word": "grauenvolle",
@@ -53,7 +53,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s1_c1_l3",
               "original": "Öd' ist es um mich her;",
-              "literal": "It is desolate all around me;",
+              "literal": "Everything around me is desolate;",
               "tokens": [
                 {
                   "word": "Öd'",
@@ -73,7 +73,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s1_c1_l4",
               "original": "nichts lebet außer mir.",
-              "literal": "nothing lives except me.",
+              "literal": "nothing is alive except me.",
               "tokens": [
                 {
                   "word": "nichts",
@@ -99,7 +99,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s1_c1_l5",
               "original": "O schwere Prüfung!",
-              "literal": "O grievous trial!",
+              "literal": "Oh, harsh trial!",
               "tokens": [
                 {
                   "word": "schwere Prüfung",
@@ -112,7 +112,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s1_c1_l6",
               "original": "Doch gerecht ist Gottes Wille!",
-              "literal": "Yet just is God's will!",
+              "literal": "Yet God's will is just!",
               "tokens": [
                 {
                   "word": "gerecht",
@@ -172,7 +172,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s1_c1_l9",
               "original": "In des Lebens Frühlingstagen",
-              "literal": "In the spring days of life",
+              "literal": "In the springtime of my life",
               "tokens": [
                 {
                   "word": "des Lebens",
@@ -191,7 +191,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s1_c1_l10",
               "original": "ist das Glück von mir gefloh'n.",
-              "literal": "is the fortune from me fled.",
+              "literal": "happiness fled from me.",
               "tokens": [
                 {
                   "word": "Glück",
@@ -237,7 +237,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s1_c1_l12",
               "original": "und die Ketten sind mein Lohn.",
-              "literal": "and the chains are my reward.",
+              "literal": "and chains are my reward.",
               "tokens": [
                 {
                   "word": "Ketten",
@@ -256,7 +256,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s1_c1_l13",
               "original": "Willig duld' ich alle Schmerzen,",
-              "literal": "Willingly endure I all pains,",
+              "literal": "I willingly endure all these pains,",
               "tokens": [
                 {
                   "word": "Willig",
@@ -275,7 +275,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s1_c1_l14",
               "original": "ende schmählich meine Bahn;",
-              "literal": "end my course of life ignominiously;",
+              "literal": "and end my life's path in disgrace;",
               "tokens": [
                 {
                   "word": "schmählich",
@@ -294,7 +294,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s1_c1_l15",
               "original": "süßer Trost in meinem Herzen:",
-              "literal": "sweet consolation in my heart:",
+              "literal": "one sweet comfort in my heart:",
               "tokens": [
                 {
                   "word": "süßer Trost",
@@ -307,7 +307,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s1_c1_l16",
               "original": "meine Pflicht hab' ich getan!",
-              "literal": "I have done my duty!",
+              "literal": "I did my duty!",
               "tokens": [
                 {
                   "word": "Pflicht",
@@ -327,7 +327,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s1_c1_l17",
               "original": "Und spür' ich nicht linde, sanftsäuselnde Luft?",
-              "literal": "And feel I not gentle, softly whispering air?",
+              "literal": "And don't I feel a mild, softly rustling breeze?",
               "tokens": [
                 {
                   "word": "spür'",
@@ -358,7 +358,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s1_c1_l18",
               "original": "Und ist nicht mein Grab mir erhellet?",
-              "literal": "And is my grave not illuminated for me?",
+              "literal": "And isn't my grave lit up?",
               "tokens": [
                 {
                   "word": "Grab",
@@ -379,7 +379,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s1_c1_l19",
               "original": "Ich seh', wie ein Engel im rosigen Duft",
-              "literal": "I see, how an angel in rosy fragrance",
+              "literal": "I see an angel in a rosy glow",
               "tokens": [
                 {
                   "word": "Engel",
@@ -398,7 +398,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s1_c1_l20",
               "original": "sich tröstend zur Seite mir stellet.",
-              "literal": "places itself comfortingly at my side.",
+              "literal": "standing comfortingly at my side.",
               "tokens": [
                 {
                   "word": "tröstend",
@@ -418,7 +418,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s1_c1_l21",
               "original": "Ein Engel, Leonoren, der Gattin so gleich,",
-              "literal": "An angel, to Leonore, to the wife so like,",
+              "literal": "An angel, so like Leonore, my wife,",
               "tokens": [
                 {
                   "word": "Leonoren",
@@ -444,7 +444,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s1_c1_l22",
               "original": "der führt mich zur Freiheit ins himmlische Reich!",
-              "literal": "who leads me to freedom into the heavenly realm!",
+              "literal": "who leads me to freedom in the heavenly kingdom!",
               "tokens": [
                 {
                   "word": "führt",
@@ -473,7 +473,7 @@ export const fidelioAct2: Act = {
           "speaker": "Florestan",
           "pieceTitle": "Nr.11: Introduktion und Arie",
           "stageDirection": "Er sinkt erschöpft auf den Felsensitz und birgt sein Gesicht in den Händen. Rocco und Leonore kommen im Hintergrund die Treppe herunter. Sie tragen einen Krug und Werkzeug zum Graben und eine Lampe. Die Hintertür öffnet sich, und das Theater erhellt sich zur Hälfte.",
-          "stageDirectionTranslation": "He sinks exhausted upon the stone seat and buries his face in his hands. Rocco and Leonore descend the stairs in the background, carrying a pitcher, digging tools, and a lantern. The rear door opens, and the stage is halfway illuminated.",
+          "stageDirectionTranslation": "Exhausted, he sinks onto the stone seat and buries his face in his hands. In the background, Rocco and Leonore come down the stairs carrying a pitcher, digging tools, and a lamp. The back door opens, and the stage becomes half lit.",
           "lines": []
         }
       ]
@@ -493,7 +493,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c1_l1",
               "original": "Wie kalt ist es in diesem unterirdischen Gewölbe!",
-              "literal": "How cold is it in this subterranean vault!",
+              "literal": "How cold it is in this underground vault!",
               "tokens": [
                 {
                   "word": "unterirdischen",
@@ -519,7 +519,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c2_l1",
               "original": "Das ist natürlich, es ist ja tief.",
-              "literal": "That is natural, it is indeed deep.",
+              "literal": "That's only natural—it's deep underground.",
               "tokens": [
                 {
                   "word": "natürlich",
@@ -547,7 +547,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c3_l1",
               "original": "Ich glaubte schon, wir würden den Eingang gar nicht",
-              "literal": "I already thought we would not find the entrance at all",
+              "literal": "I was starting to think we wouldn't find the entrance",
               "tokens": [
                 {
                   "word": "Ich",
@@ -572,7 +572,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c3_l2",
               "original": "finden.",
-              "literal": "to find.",
+              "literal": "at all.",
               "tokens": [
                 {
                   "word": "finden",
@@ -594,7 +594,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c4_l1",
               "original": "Da ist er.",
-              "literal": "There is he.",
+              "literal": "There he is.",
               "tokens": [
                 {
                   "word": "Da",
@@ -628,7 +628,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c5_l1",
               "original": "Er scheint ganz ohne Bewegung.",
-              "literal": "He seems entirely without movement.",
+              "literal": "He seems completely motionless.",
               "tokens": [
                 {
                   "word": "ohne Bewegung",
@@ -648,7 +648,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c6_l1",
               "original": "Vielleicht ist er tot.",
-              "literal": "Perhaps is he dead.",
+              "literal": "Maybe he's dead.",
               "tokens": [
                 {
                   "word": "Vielleicht",
@@ -714,7 +714,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c9_l1",
               "original": "Nein, nein, er schläft. Das müssen wir benützen und",
-              "literal": "No, no, he is asleep. We must make use of this and",
+              "literal": "No, no, he's asleep. We have to take advantage of this and",
               "tokens": [
                 {
                   "word": "Nein",
@@ -791,7 +791,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c10_l1",
               "original": "Es ist unmöglich, seine Züge zu unterscheiden. Gott",
-              "literal": "It is impossible to distinguish his features. God",
+              "literal": "It's impossible to make out his features. God",
               "tokens": [
                 {
                   "word": "Es",
@@ -816,7 +816,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c10_l2",
               "original": "steh' mir bei, wenn er es ist!",
-              "literal": "stand by me, if it is he!",
+              "literal": "stand by me if it's him!",
               "tokens": [
                 {
                   "word": "mir",
@@ -854,7 +854,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c11_l1",
               "original": "Hier unter diesen Trümmern ist die Zisterne, von der",
-              "literal": "Here beneath this rubble is the cistern of which",
+              "literal": "Here under this rubble is the cistern I",
               "tokens": [
                 {
                   "word": "Hier",
@@ -885,7 +885,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c11_l2",
               "original": "ich dir gesagt habe. Wir brauchen nicht viel zu",
-              "literal": "I told you about. We do not need much to",
+              "literal": "told you about. We don't need to dig much",
               "tokens": [
                 {
                   "word": "ich",
@@ -922,7 +922,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c11_l3",
               "original": "graben, um an die Öffnung zu kommen. Gib mir die",
-              "literal": "to dig in order to reach the opening. Give me the",
+              "literal": "to reach the opening. Hand me the",
               "tokens": [
                 {
                   "word": "graben",
@@ -953,7 +953,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c11_l4",
               "original": "Haue und du, stelle dich hierher.",
-              "literal": "pickaxe, and you, place yourself here.",
+              "literal": "pickaxe, and you stand over here.",
               "tokens": [
                 {
                   "word": "Haue",
@@ -988,12 +988,12 @@ export const fidelioAct2: Act = {
           "speaker": "Rocco",
           "pieceTitle": "Nr.12: Melodram und Duett",
           "stageDirection": "Er steigt bis an die Hüften in die Höhlung hinab, stellt den Krug und legt das Bund Schlüssel neben sich. Leonore steht am Rand und reicht ihm die Haue.",
-          "stageDirectionTranslation": "He climbs waist-deep into the hollow, sets down the pitcher, and places the bunch of keys beside him. Leonore stands at the brink and hands him the pickaxe.",
+          "stageDirectionTranslation": "He climbs waist-deep into the pit, sets down the pitcher, and places the ring of keys beside him. Leonore stands at the edge and hands him the pickaxe.",
           "lines": [
             {
               "id": "a2_s2_c12_l1",
               "original": "Du zitterst? Fürchtest du dich?",
-              "literal": "You tremble? Are you afraid?",
+              "literal": "You're trembling? Are you afraid?",
               "tokens": [
                 {
                   "word": "zitterst",
@@ -1020,7 +1020,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c13_l1",
               "original": "O nein, es ist nur so kalt.",
-              "literal": "O no, it is only so cold.",
+              "literal": "Oh no, it's just so cold.",
               "tokens": [
                 {
                   "word": "nein",
@@ -1058,7 +1058,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c14_l1",
               "original": "So mache fort, im Arbeiten wird dir schon warm werden.",
-              "literal": "So hurry up, you will soon get warm while working.",
+              "literal": "Then keep at it; working will warm you right up.",
               "tokens": [
                 {
                   "word": "mache fort",
@@ -1081,7 +1081,7 @@ export const fidelioAct2: Act = {
           "speaker": "Rocco",
           "pieceTitle": "Nr.12: Melodram und Duett",
           "stageDirection": "Rocco beginnt zu arbeiten. Leonore nutzt den Moment, in dem Rocco sich bückt, um den Gefangenen zu betrachten.",
-          "stageDirectionTranslation": "Rocco begins to work. Leonore seizes the moment when Rocco stoops over to observe the prisoner.",
+          "stageDirectionTranslation": "Rocco begins working. While Rocco bends down, Leonore takes the chance to look closely at the prisoner.",
           "lines": []
         },
         {
@@ -1092,7 +1092,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c16_l1",
               "original": "Nur hurtig fort, nur frisch gegraben,",
-              "literal": "Only briskly on, only freshly dug,",
+              "literal": "Keep briskly at it, dig away,",
               "tokens": [
                 {
                   "word": "Nur",
@@ -1117,7 +1117,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c16_l2",
               "original": "es währt nicht lang, er kommt herein.",
-              "literal": "it lasts not long, he comes inside.",
+              "literal": "it won't be long before he comes in.",
               "tokens": [
                 {
                   "word": "währt",
@@ -1140,12 +1140,12 @@ export const fidelioAct2: Act = {
           "speaker": "Leonore",
           "pieceTitle": "Nr.12: Melodram und Duett",
           "stageDirection": "ebenfalls arbeitend",
-          "stageDirectionTranslation": "likewise working",
+          "stageDirectionTranslation": "also working",
           "lines": [
             {
               "id": "a2_s2_c17_l1",
               "original": "Ihr sollt ja nicht zu klagen haben,",
-              "literal": "You shall certainly have nothing to complain about,",
+              "literal": "You won't have anything to complain about,",
               "tokens": [
                 {
                   "word": "Ihr",
@@ -1182,7 +1182,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c17_l2",
               "original": "ihr sollt gewiß zufrieden sein.",
-              "literal": "you shall certainly be satisfied.",
+              "literal": "you'll certainly be satisfied.",
               "tokens": [
                 {
                   "word": "ihr",
@@ -1245,7 +1245,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c18_l2",
               "original": "Hab Acht! Hab Acht! Er hat Gewicht.",
-              "literal": "Have care! have care! he has weight.",
+              "literal": "Watch out! Watch out! It's heavy.",
               "tokens": [
                 {
                   "word": "Hab",
@@ -1289,7 +1289,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c19_l1",
               "original": "Ich helfe schon, sorgt Euch nicht,",
-              "literal": "I am already helping, do not worry,",
+              "literal": "I'm already helping, don't worry,",
               "tokens": [
                 {
                   "word": "Ich",
@@ -1320,7 +1320,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c19_l2",
               "original": "ich will mir alle Mühe geben.",
-              "literal": "I will take every pains.",
+              "literal": "I'll put all my effort into it.",
               "tokens": [
                 {
                   "word": "ich",
@@ -1364,7 +1364,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c20_l1",
               "original": "Ein wenig noch!",
-              "literal": "A little still!",
+              "literal": "A little more!",
               "tokens": [
                 {
                   "word": "Ein",
@@ -1416,7 +1416,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c22_l1",
               "original": "Er weicht!",
-              "literal": "It gives way!",
+              "literal": "It's giving way!",
               "tokens": [
                 {
                   "word": "Er",
@@ -1436,7 +1436,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c23_l1",
               "original": "Nur etwas noch!",
-              "literal": "Only something still!",
+              "literal": "Just a bit more!",
               "tokens": [
                 {
                   "word": "Nur",
@@ -1468,7 +1468,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c24_l1",
               "original": "Es ist nicht leicht!",
-              "literal": "It is not light!",
+              "literal": "It's not easy!",
               "tokens": [
                 {
                   "word": "Es",
@@ -1514,7 +1514,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c26_l1",
               "original": "Nur hurtig fort, nur frisch gegraben,",
-              "literal": "Only briskly on, only freshly dug,",
+              "literal": "Keep briskly at it, dig away,",
               "tokens": [
                 {
                   "word": "Nur",
@@ -1539,7 +1539,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c26_l2",
               "original": "es währt nicht lang, er kommt herein.",
-              "literal": "it lasts not long, he comes inside.",
+              "literal": "it won't be long before he comes in.",
               "tokens": [
                 {
                   "word": "währt",
@@ -1565,7 +1565,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c27_l1",
               "original": "Laßt mich nur wieder Kräfte haben,",
-              "literal": "Just let me regain my strength,",
+              "literal": "Just let me catch my strength again,",
               "tokens": [
                 {
                   "word": "Laßt",
@@ -1602,7 +1602,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c27_l2",
               "original": "wir werden bald zu Ende sein.",
-              "literal": "we will soon be finished.",
+              "literal": "we'll soon be finished.",
               "tokens": [
                 {
                   "word": "wir",
@@ -1637,12 +1637,12 @@ export const fidelioAct2: Act = {
           "speaker": "Leonore",
           "pieceTitle": "Nr.12: Melodram und Duett",
           "stageDirection": "sucht den Gefangenen zu betrachten; für sich",
-          "stageDirectionTranslation": "tries to observe the prisoner; to oneself",
+          "stageDirectionTranslation": "tries to get a look at the prisoner; to herself",
           "lines": [
             {
               "id": "a2_s2_c28_l1",
               "original": "Wer du auch seist, ich will dich retten,",
-              "literal": "Whoever you may be, I will save you,",
+              "literal": "Whoever you are, I'm going to save you,",
               "tokens": [
                 {
                   "word": "Wer",
@@ -1673,7 +1673,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c28_l2",
               "original": "bei Gott! Du sollst kein Opfer sein!",
-              "literal": "by God! You shall not be a victim!",
+              "literal": "by God! You won't be a victim!",
               "tokens": [
                 {
                   "word": "bei",
@@ -1710,7 +1710,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c28_l3",
               "original": "Gewiß, ich löse deine Ketten,",
-              "literal": "Surely, I will loosen your chains,",
+              "literal": "I swear, I'll undo your chains,",
               "tokens": [
                 {
                   "word": "Gewiß",
@@ -1741,7 +1741,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c28_l4",
               "original": "ich will, du Armer, dich befrei'n!",
-              "literal": "I will, you poor man, free you!",
+              "literal": "poor man, I'm going to free you!",
               "tokens": [
                 {
                   "word": "ich",
@@ -1787,7 +1787,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c29_l1",
               "original": "Was zauderst du in deiner Pflicht?",
-              "literal": "Why do you hesitate in your duty?",
+              "literal": "Why are you hesitating in your duty?",
               "tokens": [
                 {
                   "word": "zauderst",
@@ -1816,7 +1816,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c30_l1",
               "original": "Nein, Vater, nein, ich zaud're nicht.",
-              "literal": "No, father, no, I hesitate not.",
+              "literal": "No, Father, no, I'm not hesitating.",
               "tokens": [
                 {
                   "word": "Nein",
@@ -1854,7 +1854,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c31_l1",
               "original": "Nur hurtig fort, nur frisch gegraben,",
-              "literal": "Only briskly on, only freshly dug,",
+              "literal": "Keep briskly at it, dig away,",
               "tokens": [
                 {
                   "word": "Nur",
@@ -1879,7 +1879,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c31_l2",
               "original": "es währt nicht lang, so kommt er her.",
-              "literal": "it lasts not long, so comes he hither.",
+              "literal": "it won't be long before he gets here.",
               "tokens": [
                 {
                   "word": "es",
@@ -1923,7 +1923,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c32_l1",
               "original": "Ihr sollt ja nicht zu klagen haben,",
-              "literal": "You shall certainly have nothing to complain about,",
+              "literal": "You won't have anything to complain about,",
               "tokens": [
                 {
                   "word": "Ihr",
@@ -1960,7 +1960,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c32_l2",
               "original": "laßt mich nur wieder Kräfte haben,",
-              "literal": "just let me regain my strength,",
+              "literal": "just let me catch my strength again,",
               "tokens": [
                 {
                   "word": "laßt",
@@ -2049,7 +2049,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c34_l1",
               "original": "Er erwacht!",
-              "literal": "He awakens!",
+              "literal": "He's waking up!",
               "tokens": [
                 {
                   "word": "Er",
@@ -2069,7 +2069,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c35_l1",
               "original": "Er erwacht, sagst du?",
-              "literal": "He awakens, say you?",
+              "literal": "He's waking up, you say?",
               "tokens": [
                 {
                   "word": "Er",
@@ -2101,7 +2101,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c36_l1",
               "original": "Ja, er hat eben den Kopf in die Höhe gehoben.",
-              "literal": "Yes, he has just raised his head.",
+              "literal": "Yes, he just lifted his head.",
               "tokens": [
                 {
                   "word": "Ja",
@@ -2139,7 +2139,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c37_l1",
               "original": "Ohne Zweifel wird er wieder tausend Fragen an mich",
-              "literal": "Without doubt he will again put a thousand questions to me",
+              "literal": "No doubt he'll ask me a thousand questions",
               "tokens": [
                 {
                   "word": "Ohne",
@@ -2170,7 +2170,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c37_l2",
               "original": "stellen. Ich muß allein mit ihm reden. Steig du statt meiner hinauf.",
-              "literal": "ask. I must speak with him alone. Climb up in my place.",
+              "literal": "again. I need to speak with him alone. Climb up in my place,",
               "tokens": [
                 {
                   "word": "Ich",
@@ -2201,7 +2201,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c37_l3",
               "original": "meiner hinab und räume noch so viel hinweg, daß",
-              "literal": "mine, and clear away enough so that",
+              "literal": "down in my place, and clear away enough so that",
               "tokens": [
                 {
                   "word": "meiner",
@@ -2232,7 +2232,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c37_l4",
               "original": "man die Zisterne leicht öffnen kann.",
-              "literal": "one can easily open the cistern.",
+              "literal": "the cistern can be opened easily.",
               "tokens": [
                 {
                   "word": "die",
@@ -2267,12 +2267,12 @@ export const fidelioAct2: Act = {
           "speaker": "Leonore",
           "pieceTitle": "Nr.12: Melodram und Duett",
           "stageDirection": "steigt zitternd ein paar Stufen hinab.",
-          "stageDirectionTranslation": "descends trembling a few steps.",
+          "stageDirectionTranslation": "trembling, goes down a few steps.",
           "lines": [
             {
               "id": "a2_s2_c38_l1",
               "original": "Was in mir vorgeht, ist unaussprechlich!",
-              "literal": "What is passing within me is beyond words!",
+              "literal": "What I'm feeling inside is beyond words!",
               "tokens": [
                 {
                   "word": "Was",
@@ -2312,7 +2312,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c39_l1",
               "original": "Nun, Ihr habt wieder einige Augenblicke geruht?",
-              "literal": "Now, you have again rested for a few moments?",
+              "literal": "Well, did you get a few moments of rest again?",
               "tokens": [
                 {
                   "word": "Nun",
@@ -2350,7 +2350,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c40_l1",
               "original": "Geruht? Wie fände ich Ruhe?",
-              "literal": "Rested? How could I find rest?",
+              "literal": "Rest? How could I find rest?",
               "tokens": [
                 {
                   "word": "Wie",
@@ -2379,12 +2379,12 @@ export const fidelioAct2: Act = {
           "speaker": "Leonore",
           "pieceTitle": "Nr.12: Melodram und Duett",
           "stageDirection": "für sich",
-          "stageDirectionTranslation": "to oneself / aside",
+          "stageDirectionTranslation": "to herself",
           "lines": [
             {
               "id": "a2_s2_c41_l1",
               "original": "Diese Stimme! Wenn ich nur einen Augenblick sein",
-              "literal": "This voice! If I only for a moment his",
+              "literal": "That voice! If only I could see his face",
               "tokens": [
                 {
                   "word": "Diese",
@@ -2421,7 +2421,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c41_l2",
               "original": "Gesicht sehen könnte.",
-              "literal": "face could see.",
+              "literal": "for just one moment.",
               "tokens": [
                 {
                   "word": "sehen",
@@ -2447,7 +2447,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c42_l1",
               "original": "Werdet Ihr immer bei meinen Klagen taub sein, hartherziger Mann?",
-              "literal": "Will you always be deaf to my laments, hard-hearted man?",
+              "literal": "Will you always be deaf to my pleas, hard-hearted man?",
               "tokens": [
                 {
                   "word": "Ihr",
@@ -2482,7 +2482,7 @@ export const fidelioAct2: Act = {
           "speaker": "Florestan",
           "pieceTitle": "Nr.12: Melodram und Duett",
           "stageDirection": "Mit den letzten Worten wendet er Leonore sein Gesicht zu.",
-          "stageDirectionTranslation": "With the final words he turns his face towards Leonore.",
+          "stageDirectionTranslation": "On the last words, he turns his face toward Leonore.",
           "lines": []
         },
         {
@@ -2493,7 +2493,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c44_l1",
               "original": "Gott! Er ist's!",
-              "literal": "God! It is he!",
+              "literal": "God! It's him!",
               "tokens": [
                 {
                   "word": "Er ist's",
@@ -2510,7 +2510,7 @@ export const fidelioAct2: Act = {
           "speaker": "Leonore",
           "pieceTitle": "Nr.12: Melodram und Duett",
           "stageDirection": "Sie fällt bewußtlos an den Rand der Grube.",
-          "stageDirectionTranslation": "She falls senseless onto the edge of the pit.",
+          "stageDirectionTranslation": "She collapses unconscious at the edge of the pit.",
           "lines": []
         },
         {
@@ -2604,7 +2604,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c48_l1",
               "original": "Pizarro! Er ist es, dessen Verbrechen ich zu entdecken wagte.",
-              "literal": "Pizarro! It is he whose crimes I dared to expose.",
+              "literal": "Pizarro! He's the one whose crimes I dared to expose.",
               "tokens": [
                 {
                   "word": "Er",
@@ -2638,7 +2638,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c49_l1",
               "original": "O Barbar! Deine Grausamkeit gibt mir meine Kräfte",
-              "literal": "O barbarian! Your cruelty gives me back my strength",
+              "literal": "Oh, savage! Your cruelty gives me back my",
               "tokens": [
                 {
                   "word": "Deine",
@@ -2657,7 +2657,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c49_l2",
               "original": "wieder.",
-              "literal": "again.",
+              "literal": "strength.",
               "tokens": [
                 {
                   "word": "wieder",
@@ -2677,7 +2677,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c50_l1",
               "original": "O schickt so bald wie möglich nach Sevilla, fragt",
-              "literal": "Oh, send as soon as possible to Seville, inquire",
+              "literal": "Oh, send word to Seville as soon as possible; ask",
               "tokens": [
                 {
                   "word": "so",
@@ -2702,7 +2702,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c50_l2",
               "original": "nach Leonore Florestan.",
-              "literal": "after Leonore Florestan.",
+              "literal": "for Leonore Florestan.",
               "tokens": [
                 {
                   "word": "nach",
@@ -2722,7 +2722,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c51_l1",
               "original": "Gott! Er ahnt nicht, daß sie jetzt sein Grab gräbt.",
-              "literal": "God! He suspects not that she is now digging his grave.",
+              "literal": "God! He has no idea that she's digging his grave right now.",
               "tokens": [
                 {
                   "word": "Gott",
@@ -2760,7 +2760,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c52_l1",
               "original": "Sagt ihr, daß ich hier in Ketten liege!",
-              "literal": "Tell her that I lie here in chains!",
+              "literal": "Tell her that I'm lying here in chains!",
               "tokens": [
                 {
                   "word": "Sagt",
@@ -2804,7 +2804,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c53_l1",
               "original": "Es ist unmöglich, sag' ich Euch. Ich würde mich ins",
-              "literal": "It is impossible, I tell you. I would plunge myself into",
+              "literal": "It's impossible, I tell you. I would bring",
               "tokens": [
                 {
                   "word": "Es",
@@ -2829,7 +2829,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c53_l2",
               "original": "Verderben stürzen, ohne Euch genützt zu haben.",
-              "literal": "ruin without having helped you.",
+              "literal": "ruin on myself without having done you any good.",
               "tokens": [
                 {
                   "word": "Verderben",
@@ -2861,7 +2861,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c54_l1",
               "original": "Wenn ich denn verdammt bin, hier mein Leben zu",
-              "literal": "If I then am condemned, here my life to",
+              "literal": "If I'm condemned to end my life",
               "tokens": [
                 {
                   "word": "Wenn",
@@ -2892,7 +2892,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c54_l2",
               "original": "enden, so laßt mich nicht langsam verschmachten.",
-              "literal": "end, then let me not slowly perish of thirst.",
+              "literal": "here, then don't let me waste away slowly.",
               "tokens": [
                 {
                   "word": "so",
@@ -2927,12 +2927,12 @@ export const fidelioAct2: Act = {
           "speaker": "Leonore",
           "pieceTitle": "Nr.12: Melodram und Duett",
           "stageDirection": "springt auf und hält sich an der Mauer fest",
-          "stageDirectionTranslation": "springs up and holds fast to the wall",
+          "stageDirectionTranslation": "jumps up and grabs onto the wall",
           "lines": [
             {
               "id": "a2_s2_c55_l1",
               "original": "O Gott! Wer kann das ertragen?",
-              "literal": "O God! Who can bear that?",
+              "literal": "Oh God! Who can bear this?",
               "tokens": [
                 {
                   "word": "Gott",
@@ -2970,7 +2970,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c56_l1",
               "original": "Aus Barmherzigkeit, gebt mir nur einen Tropfen",
-              "literal": "Out of mercy, give me only a drop",
+              "literal": "Out of mercy, just give me a drop",
               "tokens": [
                 {
                   "word": "Aus",
@@ -2995,7 +2995,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c56_l2",
               "original": "Wasser. Das ist ja so wenig!",
-              "literal": "of water. That is indeed so little!",
+              "literal": "of water. That's so little to ask!",
               "tokens": [
                 {
                   "word": "Wasser",
@@ -3036,12 +3036,12 @@ export const fidelioAct2: Act = {
           "speaker": "Rocco",
           "pieceTitle": "Nr.12: Melodram und Duett",
           "stageDirection": "für sich",
-          "stageDirectionTranslation": "to oneself / aside",
+          "stageDirectionTranslation": "to himself",
           "lines": [
             {
               "id": "a2_s2_c57_l1",
               "original": "Es geht mir wider meinen Willen zu Herzen.",
-              "literal": "It goes against my will to my heart.",
+              "literal": "Against my will, it touches my heart.",
               "tokens": [
                 {
                   "word": "Es",
@@ -3099,7 +3099,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c59_l1",
               "original": "Du gibst mir keine Antwort?",
-              "literal": "You give me no answer?",
+              "literal": "You aren't giving me an answer?",
               "tokens": [
                 {
                   "word": "Antwort",
@@ -3119,7 +3119,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c60_l1",
               "original": "Ich kann Euch nicht verschaffen, was Ihr verlangt.",
-              "literal": "I cannot procure for you what you ask.",
+              "literal": "I can't get you what you're asking for.",
               "tokens": [
                 {
                   "word": "Ich",
@@ -3150,7 +3150,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c60_l2",
               "original": "Alles, was ich Euch anbieten kann, ist ein Restchen",
-              "literal": "All that I can offer you is a little drop",
+              "literal": "All I can offer you is a little bit",
               "tokens": [
                 {
                   "word": "Alles",
@@ -3181,7 +3181,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c60_l3",
               "original": "Wein, das ich in meinem Krug habe.—Fidelio!",
-              "literal": "wine that I have in my pitcher. — Fidelio!",
+              "literal": "of wine left in my pitcher.—Fidelio!",
               "tokens": [
                 {
                   "word": "Wein",
@@ -3222,12 +3222,12 @@ export const fidelioAct2: Act = {
           "speaker": "Leonore",
           "pieceTitle": "Nr.12: Melodram und Duett",
           "stageDirection": "den Krug in größter Eile bringend",
-          "stageDirectionTranslation": "bringing the pitcher in greatest haste",
+          "stageDirectionTranslation": "hurrying to bring the pitcher",
           "lines": [
             {
               "id": "a2_s2_c61_l1",
               "original": "Da ist er! Da ist er!",
-              "literal": "There is he! there is he!",
+              "literal": "Here it is! Here it is!",
               "tokens": [
                 {
                   "word": "Da",
@@ -3305,7 +3305,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c63_l1",
               "original": "Mein Schließer und in wenigen Tagen mein Eidam.",
-              "literal": "My assistant and in a few days my son-in-law.",
+              "literal": "My turnkey, and in a few days my son-in-law.",
               "tokens": [
                 {
                   "word": "Mein",
@@ -3334,12 +3334,12 @@ export const fidelioAct2: Act = {
           "speaker": "Rocco",
           "pieceTitle": "Nr.12: Melodram und Duett",
           "stageDirection": "Er reicht Florestan den Krug; dieser trinkt.",
-          "stageDirectionTranslation": "He passes the pitcher to Florestan; the latter drinks.",
+          "stageDirectionTranslation": "He hands the pitcher to Florestan, who drinks.",
           "lines": [
             {
               "id": "a2_s2_c64_l1",
               "original": "Es ist freilich nur wenig Wein, aber ich gebe ihn Euch",
-              "literal": "It is admittedly only a little wine, but I give it to you",
+              "literal": "It's only a little wine, of course, but I give it to you",
               "tokens": [
                 {
                   "word": "Es",
@@ -3398,7 +3398,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c65_l1",
               "original": "Du bist ja ganz in Bewegung?",
-              "literal": "Why, you are trembling all over?",
+              "literal": "You're completely shaken?",
               "tokens": [
                 {
                   "word": "Du",
@@ -3439,12 +3439,12 @@ export const fidelioAct2: Act = {
           "speaker": "Leonore",
           "pieceTitle": "Nr.12: Melodram und Duett",
           "stageDirection": "in größter Verwirrung",
-          "stageDirectionTranslation": "in greatest confusion / bewilderment",
+          "stageDirectionTranslation": "completely flustered",
           "lines": [
             {
               "id": "a2_s2_c66_l1",
               "original": "Wer sollte es nicht sein? Ihr selbst, Meister Rocco ...",
-              "literal": "Who would not be? You yourself, Master Rocco ...",
+              "literal": "Who wouldn't be? Even you yourself, Master Rocco...",
               "tokens": [
                 {
                   "word": "Wer",
@@ -3488,7 +3488,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c67_l1",
               "original": "Ja, es ist wahr, der Mensch hat so eine Stimme ...",
-              "literal": "Yes, it is true, the man has such a voice ...",
+              "literal": "Yes, it's true, the man has such a voice...",
               "tokens": [
                 {
                   "word": "Ja",
@@ -3532,7 +3532,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s2_c68_l1",
               "original": "Ja, sie dringt in die Tiefe des Herzens.",
-              "literal": "Yes, it penetrates to the depths of the heart.",
+              "literal": "Yes, it pierces to the depths of the heart.",
               "tokens": [
                 {
                   "word": "Ja",
@@ -3579,7 +3579,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c1_l1",
               "original": "Euch werde Lohn in besser'n Welten,",
-              "literal": "To you be reward in better worlds,",
+              "literal": "May you be rewarded in better worlds;",
               "tokens": [
                 {
                   "word": "Euch",
@@ -3642,7 +3642,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c1_l3",
               "original": "O Dank! Ihr habt mich süß erquickt;",
-              "literal": "O thanks! You have sweetly refreshed me;",
+              "literal": "Oh, thank you! You've sweetly refreshed me;",
               "tokens": [
                 {
                   "word": "Ihr",
@@ -3667,7 +3667,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c1_l4",
               "original": "ich kann die Wohltat nicht vergelten.",
-              "literal": "I can the benefit not repay.",
+              "literal": "I can never repay this kindness.",
               "tokens": [
                 {
                   "word": "Wohltat",
@@ -3695,7 +3695,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c2_l1",
               "original": "Ich labt' ihn gern, den armen Mann,",
-              "literal": "I would gladly refresh him, the poor man,",
+              "literal": "I'm glad to comfort him, the poor man,",
               "tokens": [
                 {
                   "word": "Ich",
@@ -3726,7 +3726,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c2_l2",
               "original": "es ist ja bald um ihn getan.",
-              "literal": "it is yes soon around him done.",
+              "literal": "it will all be over for him soon enough.",
               "tokens": [
                 {
                   "word": "es",
@@ -3767,12 +3767,12 @@ export const fidelioAct2: Act = {
           "speaker": "Leonore",
           "pieceTitle": "Nr.13: Terzett",
           "stageDirection": "für sich",
-          "stageDirectionTranslation": "to oneself / aside",
+          "stageDirectionTranslation": "to herself",
           "lines": [
             {
               "id": "a2_s3_c3_l1",
               "original": "Wie heftig pochet dieses Herz!",
-              "literal": "How vehemently this heart beats!",
+              "literal": "How violently this heart is pounding!",
               "tokens": [
                 {
                   "word": "Wie",
@@ -3809,7 +3809,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c3_l2",
               "original": "Es wogt in Freud' und scharfem Schmerz!",
-              "literal": "It surges in joy and sharp pain!",
+              "literal": "It surges with joy and sharp pain!",
               "tokens": [
                 {
                   "word": "wogt",
@@ -3832,12 +3832,12 @@ export const fidelioAct2: Act = {
           "speaker": "Florestan",
           "pieceTitle": "Nr.13: Terzett",
           "stageDirection": "für sich",
-          "stageDirectionTranslation": "to oneself / aside",
+          "stageDirectionTranslation": "to himself",
           "lines": [
             {
               "id": "a2_s3_c4_l1",
               "original": "Bewegt seh' ich den Jüngling hier,",
-              "literal": "Moved I see the youth here,",
+              "literal": "I see the young man here is moved,",
               "tokens": [
                 {
                   "word": "Bewegt",
@@ -3869,7 +3869,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c4_l2",
               "original": "und Rührung zeigt auch dieser Mann,",
-              "literal": "and emotion shows also this man;",
+              "literal": "and this man shows emotion too.",
               "tokens": [
                 {
                   "word": "Rührung",
@@ -3889,7 +3889,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c4_l3",
               "original": "O Gott, du sendest Hoffnung mir,",
-              "literal": "O God, you sendest hope to me,",
+              "literal": "Oh God, you send me hope",
               "tokens": [
                 {
                   "word": "Gott",
@@ -3914,7 +3914,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c4_l4",
               "original": "daß ich sie noch gewinnen kann.",
-              "literal": "that I can still win them over.",
+              "literal": "that I may yet win them over.",
               "tokens": [
                 {
                   "word": "daß",
@@ -3949,12 +3949,12 @@ export const fidelioAct2: Act = {
           "speaker": "Leonore",
           "pieceTitle": "Nr.13: Terzett",
           "stageDirection": "für sich",
-          "stageDirectionTranslation": "to oneself / aside",
+          "stageDirectionTranslation": "to herself",
           "lines": [
             {
               "id": "a2_s3_c5_l1",
               "original": "Wie heftig pochet dieses Herz,",
-              "literal": "How vehemently this heart beats,",
+              "literal": "How violently this heart is pounding!",
               "tokens": [
                 {
                   "word": "Wie",
@@ -3991,7 +3991,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c5_l2",
               "original": "die hehre, bange Stunde winkt,",
-              "literal": "the sublime, anxious hour beckons,",
+              "literal": "the solemn, anxious hour is beckoning",
               "tokens": [
                 {
                   "word": "hehre",
@@ -4016,7 +4016,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c5_l3",
               "original": "die Tod mir oder Rettung bringt.",
-              "literal": "which brings me death or salvation.",
+              "literal": "that brings me either death or rescue.",
               "tokens": [
                 {
                   "word": "Tod",
@@ -4039,7 +4039,7 @@ export const fidelioAct2: Act = {
           "speaker": "Rocco",
           "pieceTitle": "Nr.13: Terzett",
           "stageDirection": "für sich",
-          "stageDirectionTranslation": "to oneself / aside",
+          "stageDirectionTranslation": "to himself",
           "lines": [
             {
               "id": "a2_s3_c6_l1",
@@ -4109,7 +4109,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c7_l1",
               "original": "Dies Stückchen Brot, ja, seit zwei Tagen",
-              "literal": "This piece of bread—yes, for two days",
+              "literal": "This little piece of bread—yes, for two days",
               "tokens": [
                 {
                   "word": "Brot",
@@ -4134,7 +4134,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c7_l2",
               "original": "trag' ich es immer schon bei mir.",
-              "literal": "I have already been carrying it with me.",
+              "literal": "I've kept it with me all along.",
               "tokens": [
                 {
                   "word": "ich",
@@ -4172,7 +4172,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c8_l1",
               "original": "Ich möchte gern, doch sag' ich dir,",
-              "literal": "I would gladly, yet I tell you,",
+              "literal": "I'd like to, yet I'm telling you,",
               "tokens": [
                 {
                   "word": "Ich",
@@ -4203,7 +4203,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c8_l2",
               "original": "das hieße wirklich zu viel wagen.",
-              "literal": "that would truly be daring too much.",
+              "literal": "that would really be risking too much.",
               "tokens": [
                 {
                   "word": "das",
@@ -4235,7 +4235,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c9_l1",
               "original": "Ach! Ihr labtet gern den armen Mann.",
-              "literal": "Ah! You would gladly refresh the poor man.",
+              "literal": "Oh! You'd gladly comfort the poor man.",
               "tokens": [
                 {
                   "word": "Ach",
@@ -4273,7 +4273,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c10_l1",
               "original": "Das geht nicht an, das geht nicht an.",
-              "literal": "That will not do, that will not do.",
+              "literal": "That's out of the question, that's out of the question.",
               "tokens": [
                 {
                   "word": "Das",
@@ -4317,7 +4317,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c11_l1",
               "original": "Es ist ja bald um ihn getan!",
-              "literal": "It is yes soon around him done!",
+              "literal": "It will all be over for him soon enough!",
               "tokens": [
                 {
                   "word": "Es",
@@ -4361,7 +4361,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c12_l1",
               "original": "So sei es, ja, du kannst es wagen!",
-              "literal": "So be it, yes, you can it venture!",
+              "literal": "So be it then, yes, you can risk it!",
               "tokens": [
                 {
                   "word": "So sei es",
@@ -4387,7 +4387,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c13_l1",
               "original": "Da nimm das Brot, du armer Mann!",
-              "literal": "There take the bread, you poor man!",
+              "literal": "Here, take the bread, you poor man!",
               "tokens": [
                 {
                   "word": "nimm",
@@ -4410,12 +4410,12 @@ export const fidelioAct2: Act = {
           "speaker": "Florestan",
           "pieceTitle": "Nr.13: Terzett",
           "stageDirection": "Leonorens Hand ergreifend und an sich drückend",
-          "stageDirectionTranslation": "grasping Leonore's hand and pressing it to himself",
+          "stageDirectionTranslation": "taking Leonore's hand and pressing it to his chest",
           "lines": [
             {
               "id": "a2_s3_c14_l1",
               "original": "O, Dank dir, Dank! O Dank!",
-              "literal": "O, thanks to you, thanks! O thanks!",
+              "literal": "Oh, thank you, thank you! Oh, thank you!",
               "tokens": [
                 {
                   "word": "dir",
@@ -4496,7 +4496,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c14_l4",
               "original": "O Dank! Ihr habt mich süß erquickt.",
-              "literal": "O thanks! You have sweetly refreshed me.",
+              "literal": "Oh, thank you! You've sweetly refreshed me.",
               "tokens": [
                 {
                   "word": "Ihr",
@@ -4528,7 +4528,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c15_l1",
               "original": "Der Himmel schicke Rettung dir,",
-              "literal": "May heaven send salvation to you,",
+              "literal": "May heaven send you rescue,",
               "tokens": [
                 {
                   "word": "Der",
@@ -4559,7 +4559,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c15_l2",
               "original": "dann wird mir hoher Lohn gewährt.",
-              "literal": "then a high reward will be granted me.",
+              "literal": "then I'll receive a great reward.",
               "tokens": [
                 {
                   "word": "dann",
@@ -4628,7 +4628,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c16_l2",
               "original": "doch Hilfe war mir streng verwehrt.",
-              "literal": "yet help was strictly forbidden to me.",
+              "literal": "yet helping was strictly forbidden to me.",
               "tokens": [
                 {
                   "word": "doch",
@@ -4666,7 +4666,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c17_l1",
               "original": "Bewegt seh' ich den Jüngling hier,",
-              "literal": "Moved I see the youth here,",
+              "literal": "I see the young man here is moved,",
               "tokens": [
                 {
                   "word": "Bewegt",
@@ -4698,7 +4698,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c17_l2",
               "original": "und Rührung zeigt auch dieser Mann,",
-              "literal": "and emotion shows also this man;",
+              "literal": "and this man shows emotion too—",
               "tokens": [
                 {
                   "word": "Rührung",
@@ -4718,7 +4718,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c17_l3",
               "original": "o wenn ich sie gewinnen kann!",
-              "literal": "o if I can win them over!",
+              "literal": "oh, if only I can win them over!",
               "tokens": [
                 {
                   "word": "wenn",
@@ -4750,7 +4750,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c18_l1",
               "original": "Ihr labt't ihn gern, den armen Mann!",
-              "literal": "You would gladly refresh him, the poor man!",
+              "literal": "You gladly comforted the poor man!",
               "tokens": [
                 {
                   "word": "Ihr",
@@ -4788,7 +4788,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c19_l1",
               "original": "Ich labt' ihn gern, den armen Mann,",
-              "literal": "I would gladly refresh him, the poor man,",
+              "literal": "I'm glad to comfort the poor man,",
               "tokens": [
                 {
                   "word": "Ich",
@@ -4819,7 +4819,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c19_l2",
               "original": "es ist ja bald um ihn getan!",
-              "literal": "it is yes soon around him done!",
+              "literal": "it will all be over for him soon enough!",
               "tokens": [
                 {
                   "word": "es",
@@ -4860,12 +4860,12 @@ export const fidelioAct2: Act = {
           "speaker": "Rocco",
           "pieceTitle": "Nr.13: Terzett",
           "stageDirection": "Florestan verschlingt das Stück Brot. zu Leonore",
-          "stageDirectionTranslation": "Florestan devours the piece of bread. To Leonore",
+          "stageDirectionTranslation": "Florestan devours the piece of bread. (To Leonore)",
           "lines": [
             {
               "id": "a2_s3_c20_l1",
               "original": "Alles ist bereit. Ich gehe, das Signal zu geben.",
-              "literal": "Everything is ready. I go to give the signal.",
+              "literal": "Everything is ready. I'm going to give the signal.",
               "tokens": [
                 {
                   "word": "Alles",
@@ -4917,7 +4917,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c22_l1",
               "original": "O Gott, gib mir Mut und Kraft!",
-              "literal": "O God, give me courage and strength!",
+              "literal": "Oh God, give me courage and strength!",
               "tokens": [
                 {
                   "word": "Gott",
@@ -4951,7 +4951,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c23_l1",
               "original": "Wo geht er hin?",
-              "literal": "Where goes he thither?",
+              "literal": "Where is he going?",
               "tokens": [
                 {
                   "word": "Wo",
@@ -4991,7 +4991,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c24_l1",
               "original": "Ist das der Vorbote meines Todes?",
-              "literal": "Is that the harbinger of my death?",
+              "literal": "Is that the sign of my coming death?",
               "tokens": [
                 {
                   "word": "Ist",
@@ -5026,12 +5026,12 @@ export const fidelioAct2: Act = {
           "speaker": "Leonore",
           "pieceTitle": "Nr.13: Terzett",
           "stageDirection": "in der heftigsten Bewegung",
-          "stageDirectionTranslation": "in the most violent agitation",
+          "stageDirectionTranslation": "deeply agitated",
           "lines": [
             {
               "id": "a2_s3_c25_l1",
               "original": "Nein, nein! Beruhige dich, lieber Gefangener!",
-              "literal": "No, no! Calm yourself, dear prisoner!",
+              "literal": "No, no! Calm down, dear prisoner!",
               "tokens": [
                 {
                   "word": "Nein",
@@ -5069,7 +5069,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c26_l1",
               "original": "O, meine Leonore, so soll ich dich nie wieder sehen?",
-              "literal": "O, my Leonore, am I never to see you again?",
+              "literal": "Oh, my Leonore, am I never to see you again?",
               "tokens": [
                 {
                   "word": "nie wieder",
@@ -5094,12 +5094,12 @@ export const fidelioAct2: Act = {
           "speaker": "Leonore",
           "pieceTitle": "Nr.13: Terzett",
           "stageDirection": "für sich",
-          "stageDirectionTranslation": "to oneself / aside",
+          "stageDirectionTranslation": "to herself",
           "lines": [
             {
               "id": "a2_s3_c28_l1",
               "original": "Mein ganzes Herz reißt mich zu ihm hin.",
-              "literal": "My whole heart draws me toward him.",
+              "literal": "My whole heart pulls me toward him.",
               "tokens": [
                 {
                   "word": "Mein",
@@ -5133,7 +5133,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c29_l1",
               "original": "Sei ruhig, sag' ich dir. Was du auch hören und sehen",
-              "literal": "Be calm, I tell you. Whatever you may hear and see",
+              "literal": "Stay calm, I'm telling you. Whatever you may hear and",
               "tokens": [
                 {
                   "word": "Sei",
@@ -5164,7 +5164,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c29_l2",
               "original": "magst, vergiß nicht, daß überall eine Vorsehung",
-              "literal": "may, forget not that Providence reigns everywhere.",
+              "literal": "see, don't forget that Providence rules",
               "tokens": [
                 {
                   "word": "magst",
@@ -5189,7 +5189,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c29_l3",
               "original": "herrscht. Ja, ja, es gibt eine Vorsehung!",
-              "literal": "reigns. Yes, yes, there is a Providence!",
+              "literal": "everywhere. Yes, yes, there is a Providence!",
               "tokens": [
                 {
                   "word": "Ja",
@@ -5224,7 +5224,7 @@ export const fidelioAct2: Act = {
           "speaker": "Leonore",
           "pieceTitle": "Nr.13: Terzett",
           "stageDirection": "Sie entfernt sich und geht gegen die Zisterne. Rocco kehrt zurück mit Pizarro, vermummt in einem Mantel.",
-          "stageDirectionTranslation": "She withdraws and steps towards the cistern. Rocco returns with Pizarro, disguised in a cloak.",
+          "stageDirectionTranslation": "She steps back and walks toward the cistern. Rocco returns with Pizarro, muffled in a cloak.",
           "lines": []
         },
         {
@@ -5232,7 +5232,7 @@ export const fidelioAct2: Act = {
           "speaker": "Don Pizarro",
           "pieceTitle": "Nr.13: Terzett",
           "stageDirection": "zu Rocco, die Stimme verstellend",
-          "stageDirectionTranslation": "to Rocco, disguising her voice",
+          "stageDirectionTranslation": "to Rocco, disguising his voice",
           "lines": [
             {
               "id": "a2_s3_c31_l1",
@@ -5269,7 +5269,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c32_l1",
               "original": "Ja. Soll ich ihm die Ketten abnehmen?",
-              "literal": "Yes. Shall I take off his chains?",
+              "literal": "Yes. Should I take off his chains?",
               "tokens": [
                 {
                   "word": "Ja",
@@ -5313,7 +5313,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c33_l1",
               "original": "Nein, aber schließe ihn vom Stein los. Die Zeit",
-              "literal": "No, but unlock him from the stone. Time",
+              "literal": "No, just unchain him from the rock. Time",
               "tokens": [
                 {
                   "word": "Nein",
@@ -5344,7 +5344,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s3_c33_l2",
               "original": "drängt!",
-              "literal": "presses!",
+              "literal": "is pressing!",
               "tokens": []
             }
           ]
@@ -5364,7 +5364,7 @@ export const fidelioAct2: Act = {
       "title": "Er sterbe! Doch er soll erst wissen (Quartett)",
       "titleTranslation": "Let him die! But first he shall know (Quartet)",
       "originalDescription": "Pizarro dringt ein, um Florestan zu erdolchen; Leonore wirft sich schützend dazwischen und zieht eine Pistole.",
-      "description": "Pizarro enters to dagger Florestan; Leonore throws herself between them, revealing her identity at pistol-point.",
+      "description": "Pizarro enters to stab Florestan; Leonore throws herself between them to shield him and draws a pistol.",
       "cues": [
         {
           "id": "a2_s4_c1",
@@ -5374,7 +5374,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c1_l1",
               "original": "Er sterbe! Doch er soll erst wissen,",
-              "literal": "Let him die! But he shall first know,",
+              "literal": "Let him die! Yet first he should know",
               "tokens": [
                 {
                   "word": "Er sterbe",
@@ -5400,7 +5400,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c1_l2",
               "original": "wes ihm sein stolzes Herz zerfleischt.",
-              "literal": "whose hand lacerates his proud heart.",
+              "literal": "whose blade tears his proud heart apart.",
               "tokens": [
                 {
                   "word": "wes",
@@ -5457,7 +5457,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c1_l4",
               "original": "Sieh her! Du hast mich nicht getäuscht!",
-              "literal": "Look here! You have not deceived me!",
+              "literal": "Look here! You didn't fool me!",
               "tokens": [
                 {
                   "word": "her",
@@ -5497,7 +5497,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c2_l1",
               "original": "Pizarro, den du stürzen wolltest,",
-              "literal": "Pizarro, whom you sought to overthrow,",
+              "literal": "Pizarro, whom you wanted to bring down,",
               "tokens": [
                 {
                   "word": "den",
@@ -5516,7 +5516,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c2_l2",
               "original": "Pizarro, den du fürchten solltest,",
-              "literal": "Pizarro, whom you ought to fear,",
+              "literal": "Pizarro, whom you should have feared,",
               "tokens": [
                 {
                   "word": "den",
@@ -5535,7 +5535,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c2_l3",
               "original": "steht nun als Rächer hier.",
-              "literal": "stands now as avenger here.",
+              "literal": "now stands here as your avenger.",
               "tokens": [
                 {
                   "word": "steht",
@@ -5623,7 +5623,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c4_l1",
               "original": "Noch einmal ruf' ich dir,",
-              "literal": "Once more I call to you,",
+              "literal": "Once more I remind you",
               "tokens": [
                 {
                   "word": "Noch",
@@ -5648,7 +5648,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c4_l2",
               "original": "was du getan, zurück.",
-              "literal": "back what you have done.",
+              "literal": "of what you did.",
               "tokens": [
                 {
                   "word": "was",
@@ -5679,7 +5679,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c4_l3",
               "original": "Nur noch ein Augenblick,",
-              "literal": "Only still a moment,",
+              "literal": "Just one more moment,",
               "tokens": [
                 {
                   "word": "Nur",
@@ -5710,7 +5710,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c4_l4",
               "original": "und dieser Dolch ...",
-              "literal": "and this dagger ...",
+              "literal": "and this dagger...",
               "tokens": [
                 {
                   "word": "und",
@@ -5739,7 +5739,7 @@ export const fidelioAct2: Act = {
           "speaker": "Don Pizarro",
           "pieceTitle": "Nr.14: Quartett",
           "stageDirection": "Er will Florestan durchbohren. Leonore springt mit gellendem Schrei hervor und deckt Florestan mit ihrem Körper.",
-          "stageDirectionTranslation": "He attempts to stab Florestan. Leonore leaps forward with a piercing shriek and shields Florestan with her body.",
+          "stageDirectionTranslation": "He tries to stab Florestan. Leonore leaps forward with a piercing scream and shields Florestan with her body.",
           "lines": []
         },
         {
@@ -5750,7 +5750,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c6_l1",
               "original": "Zurück!",
-              "literal": "Back!",
+              "literal": "Stand back!",
               "tokens": [
                 {
                   "word": "Zurück",
@@ -5770,7 +5770,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c7_l1",
               "original": "O Gott!",
-              "literal": "O God!",
+              "literal": "Oh God!",
               "tokens": [
                 {
                   "word": "Gott",
@@ -5790,7 +5790,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c8_l1",
               "original": "Was soll's?",
-              "literal": "What shall's?",
+              "literal": "What's going on?",
               "tokens": [
                 {
                   "word": "Was",
@@ -5810,13 +5810,13 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c9_l1",
               "original": "Durchbohren",
-              "literal": "Pierce",
+              "literal": "You must pierce",
               "tokens": []
             },
             {
               "id": "a2_s4_c9_l2",
               "original": "mußt du erst diese Brust!",
-              "literal": "you must first pierce this breast!",
+              "literal": "this breast first!",
               "tokens": [
                 {
                   "word": "mußt",
@@ -5847,7 +5847,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c9_l3",
               "original": "Der Tod sei dir geschworen",
-              "literal": "Death is sworn to you",
+              "literal": "Death is sworn against you",
               "tokens": [
                 {
                   "word": "Der",
@@ -5910,7 +5910,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c10_l1",
               "original": "Wahnsinniger!",
-              "literal": "Madman!",
+              "literal": "You madman!",
               "tokens": []
             }
           ]
@@ -5920,7 +5920,7 @@ export const fidelioAct2: Act = {
           "speaker": "Don Pizarro",
           "pieceTitle": "Nr.14: Quartett",
           "stageDirection": "Er schleudert sie fort.",
-          "stageDirectionTranslation": "He flings it away.",
+          "stageDirectionTranslation": "He hurls her aside.",
           "lines": []
         },
         {
@@ -5959,7 +5959,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c13_l1",
               "original": "O Gott!",
-              "literal": "O God!",
+              "literal": "Oh God!",
               "tokens": [
                 {
                   "word": "Gott",
@@ -5979,7 +5979,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c14_l1",
               "original": "Er soll bestrafet sein!",
-              "literal": "He shall be punished!",
+              "literal": "He will be punished!",
               "tokens": [
                 {
                   "word": "bestrafet",
@@ -6001,7 +6001,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c15_l1",
               "original": "Töt' erst sein Weib!",
-              "literal": "Kill first his wife!",
+              "literal": "Kill his wife first!",
               "tokens": [
                 {
                   "word": "Töt'",
@@ -6096,7 +6096,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c19_l1",
               "original": "Ja, sieh hier Leonore!",
-              "literal": "Yes, behold Leonore here!",
+              "literal": "Yes, look—here is Leonore!",
               "tokens": [
                 {
                   "word": "Ja",
@@ -6168,7 +6168,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c21_l2",
               "original": "geschworen hab' ich ihm Trost,",
-              "literal": "I have sworn consolation to him,",
+              "literal": "I've sworn comfort to him,",
               "tokens": [
                 {
                   "word": "geschworen",
@@ -6205,7 +6205,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c21_l3",
               "original": "Verderben dir!",
-              "literal": "destruction to you!",
+              "literal": "and destruction to you!",
               "tokens": [
                 {
                   "word": "Verderben",
@@ -6328,7 +6328,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c25_l2",
               "original": "geschworen hab ich ihm Trost,",
-              "literal": "I have sworn consolation to him,",
+              "literal": "I've sworn comfort to him,",
               "tokens": [
                 {
                   "word": "geschworen",
@@ -6365,7 +6365,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c25_l3",
               "original": "Verderben dir!",
-              "literal": "destruction to you!",
+              "literal": "and destruction to you!",
               "tokens": [
                 {
                   "word": "Verderben",
@@ -6417,7 +6417,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c27_l1",
               "original": "Vor Freude starrt mein Blut.",
-              "literal": "With joy my blood freezes.",
+              "literal": "My blood freezes with joy.",
               "tokens": [
                 {
                   "word": "Vor",
@@ -6455,7 +6455,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c28_l1",
               "original": "Mir starrt vor Angst mein Blut.",
-              "literal": "My blood freezes with fear.",
+              "literal": "My blood freezes with terror.",
               "tokens": [
                 {
                   "word": "Mir",
@@ -6490,7 +6490,7 @@ export const fidelioAct2: Act = {
           "speaker": "Leonore",
           "pieceTitle": "Nr.14: Quartett",
           "stageDirection": "für sich",
-          "stageDirectionTranslation": "to oneself / aside",
+          "stageDirectionTranslation": "to herself",
           "lines": [
             {
               "id": "a2_s4_c29_l1",
@@ -6583,7 +6583,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c30_l1",
               "original": "Ha! Soll ich vor einem Weibe beben?",
-              "literal": "Ha! Shall I tremble before a woman?",
+              "literal": "Ha! Should I cower before a woman?",
               "tokens": [
                 {
                   "word": "Soll",
@@ -6614,7 +6614,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c30_l2",
               "original": "So opfr' ich beide meinem Grimm!",
-              "literal": "Then I sacrifice both to my wrath!",
+              "literal": "Then I'll sacrifice both of them to my fury!",
               "tokens": [
                 {
                   "word": "So",
@@ -6645,7 +6645,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c30_l3",
               "original": "Geteilt hast du mit ihm das Leben,",
-              "literal": "You have shared life with him,",
+              "literal": "You shared life with him,",
               "tokens": [
                 {
                   "word": "hast",
@@ -6676,7 +6676,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c30_l4",
               "original": "so teile nun den Tod mit ihm.",
-              "literal": "so share now death with him.",
+              "literal": "so now share death with him.",
               "tokens": [
                 {
                   "word": "so",
@@ -6720,7 +6720,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c31_l1",
               "original": "Der Tod sei dir geschworen,",
-              "literal": "Death is sworn to you,",
+              "literal": "Death is sworn against you,",
               "tokens": [
                 {
                   "word": "Der",
@@ -6757,7 +6757,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c31_l2",
               "original": "durchbohren mußt du erst diese Brust!",
-              "literal": "first you must pierce this breast!",
+              "literal": "you must pierce this breast first!",
               "tokens": [
                 {
                   "word": "mußt",
@@ -6786,12 +6786,12 @@ export const fidelioAct2: Act = {
           "speaker": "Leonore",
           "pieceTitle": "Nr.14: Quartett",
           "stageDirection": "ihm schnell eine Pistole vorhaltend",
-          "stageDirectionTranslation": "quickly holding a pistol before him",
+          "stageDirectionTranslation": "quickly aiming a pistol at him",
           "lines": [
             {
               "id": "a2_s4_c32_l1",
               "original": "Noch einen Laut – und du bist tot!",
-              "literal": "One more sound – and you are dead!",
+              "literal": "One more sound—and you're dead!",
               "tokens": [
                 {
                   "word": "Noch",
@@ -6820,12 +6820,12 @@ export const fidelioAct2: Act = {
           "speaker": "Leonore",
           "pieceTitle": "Nr.14: Quartett",
           "stageDirection": "Vom Turm erklingt die Trompete.",
-          "stageDirectionTranslation": "From the watchtower the trumpet sounds.",
+          "stageDirectionTranslation": "The trumpet sounds from the watchtower.",
           "lines": [
             {
               "id": "a2_s4_c33_l1",
               "original": "Ach! Du bist gerettet! Großer Gott!",
-              "literal": "Ah! You are saved! Great God!",
+              "literal": "Ah! You're saved! Great God!",
               "tokens": [
                 {
                   "word": "gerettet",
@@ -6845,7 +6845,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c34_l1",
               "original": "Ach! Ich bin gerettet! Großer Gott!",
-              "literal": "Ah! I am saved! great God!",
+              "literal": "Ah! I'm saved! Great God!",
               "tokens": [
                 {
                   "word": "Ach",
@@ -6916,7 +6916,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c36_l1",
               "original": "O! Was ist das? Gerechter Gott!",
-              "literal": "O! What is that? Righteous God!",
+              "literal": "Oh! What is that? Righteous God!",
               "tokens": [
                 {
                   "word": "Was",
@@ -6945,7 +6945,7 @@ export const fidelioAct2: Act = {
           "speaker": "Rocco",
           "pieceTitle": "Nr.14: Quartett",
           "stageDirection": "Pizarro steht betäubt; ebenso Rocco. Leonore hängt an Florestans Hals. Die Trompete erklingt lauter. Jaquino, zwei Offiziere und Soldaten mit Fackeln erscheinen an der obersten Gitteröffnung der Treppe.",
-          "stageDirectionTranslation": "Pizarro stands stunned; Rocco likewise. Leonore clings to Florestan's neck. The trumpet sounds louder. Jaquino, two officers, and torch-bearing soldiers appear at the uppermost grated opening of the stairway.",
+          "stageDirectionTranslation": "Pizarro stands stunned, and Rocco as well. Leonore clings to Florestan's neck. The trumpet sounds louder. Jaquino, two officers, and soldiers with torches appear at the top grated opening of the stairs.",
           "lines": []
         },
         {
@@ -6956,7 +6956,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c38_l1",
               "original": "Vater Rocco! Vater Rocco! Der Herr Minister ist",
-              "literal": "Father Rocco! Father Rocco! The Lord Minister has",
+              "literal": "Father Rocco! Father Rocco! The Minister has",
               "tokens": [
                 {
                   "word": "Vater",
@@ -7016,7 +7016,7 @@ export const fidelioAct2: Act = {
           "speaker": "Rocco",
           "pieceTitle": "Nr.14: Quartett",
           "stageDirection": "freudig und überrascht, für sich",
-          "stageDirectionTranslation": "joyful and surprised, aside to himself",
+          "stageDirectionTranslation": "overjoyed and surprised, to himself",
           "lines": [
             {
               "id": "a2_s4_c39_l1",
@@ -7044,12 +7044,12 @@ export const fidelioAct2: Act = {
           "speaker": "Rocco",
           "pieceTitle": "Nr.14: Quartett",
           "stageDirection": "zu Jaquino sehr laut",
-          "stageDirectionTranslation": "to Jaquino very loudly",
+          "stageDirectionTranslation": "very loudly to Jaquino",
           "lines": [
             {
               "id": "a2_s4_c40_l1",
               "original": "Wir kommen; ja, wir kommen augenblicklich! Und",
-              "literal": "We are coming; yes, we are coming instantly! And",
+              "literal": "We're coming; yes, we're coming right away! And",
               "tokens": [
                 {
                   "word": "Wir",
@@ -7086,7 +7086,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c40_l2",
               "original": "diese Leute mit Fackeln sollen heruntersteigen und",
-              "literal": "these people with torches shall come down and",
+              "literal": "these men with torches should come down and",
               "tokens": [
                 {
                   "word": "diese",
@@ -7117,7 +7117,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c40_l3",
               "original": "den Herrn Gouverneur hinaufbegleiten..",
-              "literal": "escort the governor up..",
+              "literal": "escort the Governor upstairs.",
               "tokens": [
                 {
                   "word": "den",
@@ -7140,7 +7140,7 @@ export const fidelioAct2: Act = {
           "speaker": "Rocco",
           "pieceTitle": "Nr.14: Quartett",
           "stageDirection": "Die Soldaten kommen bis an die Tür herunter. Die Offiziere und Jaquino gehen oben ab.",
-          "stageDirectionTranslation": "The soldiers descend as far as the door. The officers and Jaquino exit above.",
+          "stageDirectionTranslation": "The soldiers come down as far as the door. The officers and Jaquino leave at the top.",
           "lines": []
         },
         {
@@ -7151,7 +7151,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c42_l1",
               "original": "Es schlägt der Rache Stunde!",
-              "literal": "The hour of vengeance strikes!",
+              "literal": "The hour of vengeance is striking!",
               "tokens": [
                 {
                   "word": "schlägt",
@@ -7170,7 +7170,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c42_l2",
               "original": "Du sollst gerettet sein!",
-              "literal": "You shall be saved!",
+              "literal": "You're going to be saved!",
               "tokens": [
                 {
                   "word": "Du",
@@ -7208,7 +7208,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c43_l1",
               "original": "Es schlägt der Rache Stunde!",
-              "literal": "The hour of vengeance strikes!",
+              "literal": "The hour of vengeance is striking!",
               "tokens": [
                 {
                   "word": "schlägt",
@@ -7227,7 +7227,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c43_l2",
               "original": "Ich soll gerettet sein!",
-              "literal": "I shall be saved!",
+              "literal": "I'm going to be saved!",
               "tokens": [
                 {
                   "word": "gerettet sein",
@@ -7247,7 +7247,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c44_l1",
               "original": "Verflucht sei diese Stunde!",
-              "literal": "Accursed be this hour!",
+              "literal": "Cursed be this hour!",
               "tokens": [
                 {
                   "word": "Verflucht sei",
@@ -7260,7 +7260,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c44_l2",
               "original": "Die Heuchler spotten mein!",
-              "literal": "The hypocrites mock me!",
+              "literal": "These hypocrites are mocking me!",
               "tokens": [
                 {
                   "word": "Die",
@@ -7286,7 +7286,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c45_l1",
               "original": "O fürchterliche Stunde,",
-              "literal": "Oh, dreadful hour,",
+              "literal": "Oh, terrifying hour,",
               "tokens": [
                 {
                   "word": "Stunde",
@@ -7299,7 +7299,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c45_l2",
               "original": "O Gott, was wartet mein?",
-              "literal": "O God, what awaits me?",
+              "literal": "oh God, what awaits me?",
               "tokens": [
                 {
                   "word": "Gott",
@@ -7337,7 +7337,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c46_l1",
               "original": "Verzweiflung wird im Bunde",
-              "literal": "Despair will be in alliance",
+              "literal": "Despair will join forces",
               "tokens": [
                 {
                   "word": "wird",
@@ -7356,7 +7356,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c46_l2",
               "original": "mit meiner Rache sein.",
-              "literal": "to be with my vengeance.",
+              "literal": "with my vengeance.",
               "tokens": [
                 {
                   "word": "mit",
@@ -7387,7 +7387,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c46_l3",
               "original": "Verflucht sei diese Stunde!",
-              "literal": "Accursed be this hour!",
+              "literal": "Cursed be this hour!",
               "tokens": [
                 {
                   "word": "Verflucht sei",
@@ -7400,7 +7400,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c46_l4",
               "original": "Die Heuchler spotten mein.",
-              "literal": "The hypocrites mock me.",
+              "literal": "These hypocrites are mocking me.",
               "tokens": [
                 {
                   "word": "Die",
@@ -7426,7 +7426,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c47_l1",
               "original": "Die Liebe wird im Bunde",
-              "literal": "Love will in alliance",
+              "literal": "Love, joined with courage,",
               "tokens": [
                 {
                   "word": "im Bunde",
@@ -7439,7 +7439,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c47_l2",
               "original": "mit Mute dich befrei'n!",
-              "literal": "with courage free you!",
+              "literal": "will set you free!",
               "tokens": [
                 {
                   "word": "mit",
@@ -7465,7 +7465,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c48_l1",
               "original": "Die Liebe wird im Bunde",
-              "literal": "Love will in alliance",
+              "literal": "Love, joined with courage,",
               "tokens": [
                 {
                   "word": "im Bunde",
@@ -7478,7 +7478,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c48_l2",
               "original": "mit Mute mich befrei'n!",
-              "literal": "with courage free me!",
+              "literal": "will set me free!",
               "tokens": [
                 {
                   "word": "mit",
@@ -7497,7 +7497,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c48_l3",
               "original": "Es schlägt der Rache Stunde,",
-              "literal": "It strikes the vengeance hour,",
+              "literal": "The hour of vengeance is striking,",
               "tokens": [
                 {
                   "word": "Es",
@@ -7534,7 +7534,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c48_l4",
               "original": "ich soll gerettet sein.",
-              "literal": "I shall be saved.",
+              "literal": "I'm going to be saved.",
               "tokens": [
                 {
                   "word": "ich",
@@ -7572,7 +7572,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c49_l1",
               "original": "Ich will nicht mehr im Bunde",
-              "literal": "I want no more in league",
+              "literal": "I'll no longer be in league",
               "tokens": [
                 {
                   "word": "nicht mehr",
@@ -7585,7 +7585,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c49_l2",
               "original": "mit diesem Wütrich sein.",
-              "literal": "be in league with this tyrant.",
+              "literal": "with this tyrant.",
               "tokens": [
                 {
                   "word": "mit",
@@ -7610,7 +7610,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c49_l3",
               "original": "O fürchterliche Stunde!",
-              "literal": "O dreadful hour!",
+              "literal": "Oh, terrifying hour!",
               "tokens": [
                 {
                   "word": "fürchterliche Stunde",
@@ -7623,7 +7623,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c49_l4",
               "original": "O Gott, was wartet mein?",
-              "literal": "O God, what awaits me?",
+              "literal": "Oh God, what awaits me?",
               "tokens": [
                 {
                   "word": "Gott",
@@ -7658,7 +7658,7 @@ export const fidelioAct2: Act = {
           "speaker": "Rocco",
           "pieceTitle": "Nr.14: Quartett",
           "stageDirection": "Pizarro stürzt fort, indem er Rocco einen Wink gibt, ihm zu folgen; dieser benützt den Augenblick, da Pizarro schon geht, faßt die Hände beider Gatten, drückt sie an seine Brust, deutet gen Himmel und eilt ihm nach. Die Soldaten leuchten Pizarro voraus.",
-          "stageDirectionTranslation": "Pizarro rushes out, giving Rocco a signal to follow; seizing the moment as Pizarro departs, Rocco grasps both spouses' hands, presses them to his breast, points toward heaven, and hurries after him. The soldiers light Pizarro's way ahead.",
+          "stageDirectionTranslation": "Pizarro rushes out, signaling Rocco to follow; seizing the moment as Pizarro leaves, Rocco takes both spouses' hands, presses them to his chest, points toward heaven, and hurries after him. The soldiers light Pizarro's way ahead.",
           "lines": []
         },
         {
@@ -7669,7 +7669,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s4_c51_l1",
               "original": "O, meine Leonore, was hast du für mich getan?",
-              "literal": "O, my Leonore, what have you for me done?",
+              "literal": "Oh, my Leonore, what have you done for me?",
               "tokens": [
                 {
                   "word": "meine",
@@ -7732,7 +7732,7 @@ export const fidelioAct2: Act = {
       "title": "O namenlose Freude! (Duett)",
       "titleTranslation": "O nameless joy! (Duet)",
       "originalDescription": "Trompetenfanfaren künden die Ankunft des Ministers an; Leonore und Florestan fallen sich überglücklich in die Arme.",
-      "description": "Trumpet fanfares herald the Minister's arrival; Leonore and Florestan fall into each other’s arms in ecstatic embrace.",
+      "description": "Trumpet fanfares announce the Minister's arrival; overjoyed, Leonore and Florestan fall into each other's arms.",
       "cues": [
         {
           "id": "a2_s5_c1",
@@ -7742,7 +7742,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s5_c1_l1",
               "original": "O namenlose Freude!",
-              "literal": "O nameless joy!",
+              "literal": "Oh, joy beyond words!",
               "tokens": [
                 {
                   "word": "namenlose",
@@ -7768,7 +7768,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s5_c2_l1",
               "original": "Mein Mann an meiner Brust!",
-              "literal": "My husband upon my breast!",
+              "literal": "My husband against my heart!",
               "tokens": [
                 {
                   "word": "Mann",
@@ -7794,7 +7794,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s5_c3_l1",
               "original": "An Leonorens Brust!",
-              "literal": "At Leonorens breast!",
+              "literal": "Against Leonore's heart!",
               "tokens": [
                 {
                   "word": "An",
@@ -7820,7 +7820,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s5_c4_l1",
               "original": "Nach unnennbaren Leiden",
-              "literal": "After unspeakable sufferings",
+              "literal": "After unspeakable suffering",
               "tokens": [
                 {
                   "word": "Nach",
@@ -7839,7 +7839,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s5_c4_l2",
               "original": "so übergroße Lust!",
-              "literal": "such exceeding great delight!",
+              "literal": "such overwhelming joy!",
               "tokens": [
                 {
                   "word": "übergroße",
@@ -7865,7 +7865,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s5_c5_l1",
               "original": "Du wieder nun in meinen Armen!",
-              "literal": "You again now in my arms!",
+              "literal": "You, back in my arms again!",
               "tokens": [
                 {
                   "word": "Armen",
@@ -7923,7 +7923,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s5_c7_l1",
               "original": "O Dank dir, Gott, für diese Lust!",
-              "literal": "O thanks to you, God, for this delight!",
+              "literal": "Oh, thank you, God, for this joy!",
               "tokens": [
                 {
                   "word": "dir",
@@ -7955,7 +7955,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s5_c8_l1",
               "original": "Mein Mann, mein Mann an meiner Brust!",
-              "literal": "My husband, my husband upon my breast!",
+              "literal": "My husband, my husband against my heart!",
               "tokens": [
                 {
                   "word": "Mein",
@@ -7999,7 +7999,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s5_c9_l1",
               "original": "Mein Weib, mein Weib an meiner Brust!",
-              "literal": "My wife, my wife upon my breast!",
+              "literal": "My wife, my wife against my heart!",
               "tokens": [
                 {
                   "word": "Mein",
@@ -8036,7 +8036,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s5_c9_l2",
               "original": "Du bist's!",
-              "literal": "You are's!",
+              "literal": "It's really you!",
               "tokens": [
                 {
                   "word": "Du",
@@ -8056,7 +8056,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s5_c10_l1",
               "original": "Ich bin's!",
-              "literal": "I am's!",
+              "literal": "It's me!",
               "tokens": [
                 {
                   "word": "Ich",
@@ -8076,7 +8076,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s5_c11_l1",
               "original": "O himmlisches Entzücken!",
-              "literal": "Oh heavenly delight!",
+              "literal": "Oh, heavenly delight!",
               "tokens": []
             },
             {
@@ -8108,7 +8108,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s5_c13_l1",
               "original": "O namenlose Freude,",
-              "literal": "O nameless joy,",
+              "literal": "Oh, joy beyond words,",
               "tokens": [
                 {
                   "word": "Freude",
@@ -8121,7 +8121,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s5_c13_l2",
               "original": "nach unnennbaren Leiden",
-              "literal": "after unspeakable sufferings",
+              "literal": "after unspeakable suffering",
               "tokens": [
                 {
                   "word": "nach",
@@ -8140,7 +8140,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s5_c13_l3",
               "original": "so übergroße Lust!",
-              "literal": "such exceeding great delight!",
+              "literal": "such overwhelming joy!",
               "tokens": [
                 {
                   "word": "übergroße",
@@ -8163,7 +8163,7 @@ export const fidelioAct2: Act = {
           "speaker": "Leonore & Florestan",
           "pieceTitle": "Nr.15: Duett",
           "stageDirection": "Vom dritten Takt der Musik an marschieren die Schloßwachen auf und bilden ein offenes Viereck. Von einer Seite erscheint Don Fernando, von Pizarro begleitet. Volk eilt herzu. Von der anderen Seite treten, von Jaquino und Marzelline geführt, die Staatsgefangenen ein, die vor Don Fernando niederknien.",
-          "stageDirectionTranslation": "From the third measure of the music onward, the palace guards march in and form an open square. From one side appears Don Fernando, accompanied by Pizarro. People rush forward. From the other side, led by Jaquino and Marzelline, enter the state prisoners, who kneel before Don Fernando.",
+          "stageDirectionTranslation": "From the third bar of the music onward, the palace guards march in and form an open square. Don Fernando appears from one side, accompanied by Pizarro. The townspeople hurry in. From the other side, the state prisoners enter, led by Jaquino and Marzelline, and kneel before Don Fernando.",
           "lines": []
         }
       ]
@@ -8183,7 +8183,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c1_l1",
               "original": "Heil sei dem Tag, heil sei der Stunde,",
-              "literal": "Hail to the day, hail to the hour,",
+              "literal": "Hail to the day, hail to the hour",
               "tokens": [
                 {
                   "word": "Heil",
@@ -8215,7 +8215,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c1_l2",
               "original": "die lang ersehnt, doch unvermeint,",
-              "literal": "the long longed-for, yet unexpected,",
+              "literal": "that, long awaited yet unexpected,",
               "tokens": [
                 {
                   "word": "die",
@@ -8252,7 +8252,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c1_l3",
               "original": "Gerechtigkeit mit Huld im Bunde",
-              "literal": "Justice with grace in alliance",
+              "literal": "as justice, allied with mercy,",
               "tokens": [
                 {
                   "word": "Huld",
@@ -8297,7 +8297,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c2_l1",
               "original": "Des besten Königs Wink und Wille",
-              "literal": "The best King's nod and will",
+              "literal": "The command and will of our noble King",
               "tokens": [
                 {
                   "word": "Des besten Königs",
@@ -8316,7 +8316,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c2_l2",
               "original": "führt mich zu euch, ihr Armen, her,",
-              "literal": "leads me hither to you, you poor ones,",
+              "literal": "brings me here to you, poor souls,",
               "tokens": [
                 {
                   "word": "führt",
@@ -8353,7 +8353,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c2_l3",
               "original": "daß ich der Frevel Nacht enthülle,",
-              "literal": "that I may unveil the night of outrages,",
+              "literal": "to uncover the dark night of crime",
               "tokens": [
                 {
                   "word": "daß",
@@ -8390,7 +8390,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c2_l4",
               "original": "die all' umfangen, schwarz und schwer.",
-              "literal": "which all enveloped, black and heavy.",
+              "literal": "that enveloped everyone, black and heavy.",
               "tokens": [
                 {
                   "word": "umfangen",
@@ -8403,7 +8403,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c2_l5",
               "original": "Nein, nicht länger kniet sklavisch nieder,",
-              "literal": "No, no longer kneel slavishly down,",
+              "literal": "No, kneel slavishly no longer,",
               "tokens": [
                 {
                   "word": "Nein",
@@ -8434,7 +8434,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c2_l6",
               "original": "Tyrannenstrenge sei mir fern!",
-              "literal": "Tyrant's severity be far from me!",
+              "literal": "tyrannical harshness is far from me!",
               "tokens": [
                 {
                   "word": "Tyrannenstrenge",
@@ -8459,7 +8459,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c2_l7",
               "original": "Es sucht der Bruder seine Brüder,",
-              "literal": "The brother seeks his brothers,",
+              "literal": "A brother seeks out his brothers,",
               "tokens": [
                 {
                   "word": "Es",
@@ -8490,7 +8490,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c2_l8",
               "original": "und kann er helfen, hilft er gern.",
-              "literal": "and can he help, helps he gladly.",
+              "literal": "and wherever he can help, he gladly helps.",
               "tokens": [
                 {
                   "word": "hilft er gern",
@@ -8510,7 +8510,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c3_l1",
               "original": "Heil sei dem Tag!",
-              "literal": "Hail be to the day!",
+              "literal": "Hail to the day!",
               "tokens": [
                 {
                   "word": "Heil",
@@ -8541,7 +8541,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c3_l2",
               "original": "Heil sei der Stunde!",
-              "literal": "Hail be to the hour!",
+              "literal": "Hail to the hour!",
               "tokens": [
                 {
                   "word": "Heil",
@@ -8561,7 +8561,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c4_l1",
               "original": "Es sucht der Bruder seine Brüder,",
-              "literal": "The brother seeks his brothers,",
+              "literal": "A brother seeks out his brothers,",
               "tokens": [
                 {
                   "word": "Es",
@@ -8592,7 +8592,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c4_l2",
               "original": "und kann er helfen, hilft er gern.",
-              "literal": "and can he help, helps he gladly.",
+              "literal": "and wherever he can help, he gladly helps.",
               "tokens": [
                 {
                   "word": "hilft er gern",
@@ -8620,7 +8620,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c6_l1",
               "original": "Wohlan! So helfet, helfet den Armen!",
-              "literal": "Well then! So help, help the poor ones!",
+              "literal": "Come then! Help, help these poor souls!",
               "tokens": [
                 {
                   "word": "So",
@@ -8646,7 +8646,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c7_l1",
               "original": "Was seh' ich? Ha!",
-              "literal": "What see I? Ha!",
+              "literal": "What do I see? Ha!",
               "tokens": [
                 {
                   "word": "Was",
@@ -8674,7 +8674,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c8_l1",
               "original": "Bewegt es dich?",
-              "literal": "Moved it you?",
+              "literal": "Does it shake you?",
               "tokens": [
                 {
                   "word": "Bewegt",
@@ -8709,7 +8709,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c9_l1",
               "original": "Fort, fort!",
-              "literal": "Away, away!",
+              "literal": "Get away, get away!",
               "tokens": [
                 {
                   "word": "Fort",
@@ -8763,7 +8763,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c11_l1",
               "original": "All' Erbarmen",
-              "literal": "May all mercy",
+              "literal": "Let all mercy",
               "tokens": [
                 {
                   "word": "All",
@@ -8776,7 +8776,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c11_l2",
               "original": "vereine diesem Paare sich!",
-              "literal": "unite itself with this pair!",
+              "literal": "be granted to this couple!",
               "tokens": [
                 {
                   "word": "diesem",
@@ -8795,7 +8795,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c11_l3",
               "original": "Don Florestan ...",
-              "literal": "Don Florestan ...",
+              "literal": "Don Florestan...",
               "tokens": []
             }
           ]
@@ -8810,7 +8810,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c12_l1",
               "original": "Der Totgeglaubte,",
-              "literal": "The one believed dead,",
+              "literal": "The man believed dead,",
               "tokens": [
                 {
                   "word": "Der",
@@ -8829,7 +8829,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c12_l2",
               "original": "der Edle, der für Wahrheit stritt?",
-              "literal": "the noble man who fought for truth?",
+              "literal": "the noble soul who fought for truth?",
               "tokens": [
                 {
                   "word": "der",
@@ -8873,7 +8873,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c13_l1",
               "original": "... und Qualen ohne Zahl erlitt.",
-              "literal": "... and suffered torments without number.",
+              "literal": "...and suffered countless torments.",
               "tokens": [
                 {
                   "word": "und",
@@ -8905,7 +8905,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c14_l1",
               "original": "Mein Freund, mein Freund, der Totgeglaubte?",
-              "literal": "My friend, my friend, the one believed dead?",
+              "literal": "My friend, my friend, whom we thought was dead?",
               "tokens": [
                 {
                   "word": "Mein Freund",
@@ -8918,7 +8918,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c14_l2",
               "original": "Gefesselt, bleich steht er vor mir.",
-              "literal": "Shackled and pale, he stands before me.",
+              "literal": "Chained and pale, he stands before me.",
               "tokens": [
                 {
                   "word": "Gefesselt",
@@ -8962,7 +8962,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c15_l1",
               "original": "Ja, Florestan, ihr seht ihn hier.",
-              "literal": "Yes, Florestan, you see him here.",
+              "literal": "Yes, Florestan, you see him right here.",
               "tokens": [
                 {
                   "word": "Ja",
@@ -8994,7 +8994,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c16_l1",
               "original": "Und Leonore ...",
-              "literal": "And Leonore ...",
+              "literal": "And Leonore...",
               "tokens": [
                 {
                   "word": "Und",
@@ -9029,7 +9029,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c18_l1",
               "original": "... der Frauen Zierde führ' ich vor;",
-              "literal": "... the ornament of womankind I present;",
+              "literal": "...the pride of womankind, I present to you;",
               "tokens": [
                 {
                   "word": "der",
@@ -9042,7 +9042,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c18_l2",
               "original": "sie kam hierher ...",
-              "literal": "she came hither ...",
+              "literal": "she came here...",
               "tokens": [
                 {
                   "word": "sie",
@@ -9068,7 +9068,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c19_l1",
               "original": "Zwei Worte sagen ...",
-              "literal": "Two words to say ...",
+              "literal": "Let me say two words...",
               "tokens": [
                 {
                   "word": "Zwei",
@@ -9100,7 +9100,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c20_l1",
               "original": "Kein Wort!",
-              "literal": "No word!",
+              "literal": "Not a word!",
               "tokens": [
                 {
                   "word": "Kein",
@@ -9128,7 +9128,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c21_l1",
               "original": "Sie kam ...",
-              "literal": "She came ...",
+              "literal": "She came...",
               "tokens": [
                 {
                   "word": "Sie",
@@ -9154,7 +9154,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c22_l1",
               "original": "... dort an mein Tor,",
-              "literal": "... there at my gate,",
+              "literal": "...there to my gate,",
               "tokens": [
                 {
                   "word": "dort",
@@ -9185,7 +9185,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c22_l2",
               "original": "und trat als Knecht in meine Dienste,",
-              "literal": "and entered as servant into my services,",
+              "literal": "and entered my service as a helper,",
               "tokens": [
                 {
                   "word": "Knecht",
@@ -9204,7 +9204,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c22_l3",
               "original": "und tat so brave, treue Dienste,",
-              "literal": "and did so brave, faithful services,",
+              "literal": "and gave such honest, faithful service",
               "tokens": [
                 {
                   "word": "brave",
@@ -9217,7 +9217,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c22_l4",
               "original": "daß ich zum Eidam sie erkor.",
-              "literal": "that I chose her as my son-in-law.",
+              "literal": "that I chose her for my son-in-law.",
               "tokens": [
                 {
                   "word": "daß",
@@ -9261,7 +9261,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c23_l1",
               "original": "O weh mir! Was vernimmt mein Ohr!",
-              "literal": "O woe is me! What does my ear hear!",
+              "literal": "Oh no! What am I hearing!",
               "tokens": [
                 {
                   "word": "mir",
@@ -9287,7 +9287,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c24_l1",
               "original": "Der Unmensch wollt' in dieser Stunde",
-              "literal": "The monster wanted in this hour",
+              "literal": "This monster wanted, in this very hour,",
               "tokens": [
                 {
                   "word": "Unmensch",
@@ -9300,7 +9300,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c24_l2",
               "original": "vollzieh'n an Florestan den Mord.",
-              "literal": "to carry out the murder on Florestan.",
+              "literal": "to carry out the murder of Florestan.",
               "tokens": [
                 {
                   "word": "an",
@@ -9326,7 +9326,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c25_l1",
               "original": "Vollzieh'n, mit ihm!",
-              "literal": "Carry it out, with him!",
+              "literal": "Carry it out—with him!",
               "tokens": [
                 {
                   "word": "mit",
@@ -9352,7 +9352,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c26_l1",
               "original": "Mit uns im Bunde,",
-              "literal": "With us in alliance,",
+              "literal": "With us involved—",
               "tokens": [
                 {
                   "word": "im Bunde",
@@ -9374,7 +9374,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c27_l1",
               "original": "nur euer Kommen rief ihn fort.",
-              "literal": "only your arrival called him away.",
+              "literal": "only your arrival drove him away.",
               "tokens": [
                 {
                   "word": "euer Kommen",
@@ -9400,7 +9400,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c28_l1",
               "original": "Bestrafet sei der Bösewicht,",
-              "literal": "Punished be the scoundrel,",
+              "literal": "Let the villain be punished",
               "tokens": [
                 {
                   "word": "sei",
@@ -9425,7 +9425,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c28_l2",
               "original": "der Unschuld unterdrückt!",
-              "literal": "who oppresses innocence!",
+              "literal": "who oppresses the innocent!",
               "tokens": [
                 {
                   "word": "der",
@@ -9438,7 +9438,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c28_l3",
               "original": "Gerechtigkeit hält zum Gericht",
-              "literal": "Justice holds for judgment",
+              "literal": "Justice holds the sword of vengeance",
               "tokens": [
                 {
                   "word": "Gerechtigkeit",
@@ -9469,7 +9469,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c28_l4",
               "original": "der Rache Schwert gezückt.",
-              "literal": "drawn the sword of vengeance.",
+              "literal": "drawn for judgment.",
               "tokens": [
                 {
                   "word": "der",
@@ -9511,7 +9511,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c30_l1",
               "original": "Du schlossest auf des Edlen Grab:",
-              "literal": "You unlocked the noble man's grave:",
+              "literal": "You opened the noble man's grave:",
               "tokens": [
                 {
                   "word": "Du",
@@ -9579,7 +9579,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c30_l3",
               "original": "Doch halt! Euch, edle Frau, allein,",
-              "literal": "Yet halt! you, noble woman, alone,",
+              "literal": "Wait—no! To you alone, noble lady,",
               "tokens": [
                 {
                   "word": "Doch",
@@ -9610,7 +9610,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c30_l4",
               "original": "euch ziemt es, ganz ihn zu befrei'n.",
-              "literal": "it befits you to free him completely.",
+              "literal": "to you belongs the right to set him completely free.",
               "tokens": [
                 {
                   "word": "euch",
@@ -9648,7 +9648,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c31_l1",
               "original": "O Gott! O welch' ein Augenblick!",
-              "literal": "O God! O what' a moment!",
+              "literal": "Oh God! Oh, what a moment!",
               "tokens": [
                 {
                   "word": "Gott",
@@ -9680,7 +9680,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c32_l1",
               "original": "O unaussprechlich süßes Glück!",
-              "literal": "Oh inexpressibly sweet joy!",
+              "literal": "Oh, unspeakably sweet happiness!",
               "tokens": [
                 {
                   "word": "unaussprechlich",
@@ -9701,12 +9701,11 @@ export const fidelioAct2: Act = {
         {
           "id": "a2_s6_c33",
           "speaker": "Don Fernando",
-          "pieceTitle": "Nr.16: Finale",
           "lines": [
             {
               "id": "a2_s6_c33_l1",
               "original": "Gerecht, o Gott, ist dein Gericht!",
-              "literal": "Just, o God, is your judgment!",
+              "literal": "Just, oh God, is your judgment!",
               "tokens": [
                 {
                   "word": "Gericht",
@@ -9715,17 +9714,18 @@ export const fidelioAct2: Act = {
                   "meaning": "judgment / court / verdict"
                 }
               ]
-            },
-            {
-              "id": "a2_s6_c33_l2",
-              "original": "MARZELLINE, ROCCO",
-              "literal": "MARZELLINE, ROCCO",
-              "tokens": []
-            },
+            }
+          ],
+          "pieceTitle": "Nr.16: Finale"
+        },
+        {
+          "id": "a2_s6_c33_split1",
+          "speaker": "Marzelline, Rocco",
+          "lines": [
             {
               "id": "a2_s6_c33_l3",
               "original": "Du prüfest, du verläßt uns nicht.",
-              "literal": "You test us, you do not abandon us.",
+              "literal": "You test us, yet you never abandon us.",
               "tokens": [
                 {
                   "word": "Du",
@@ -9758,12 +9758,6 @@ export const fidelioAct2: Act = {
                   "meaning": "us (acc./dat.)"
                 }
               ]
-            },
-            {
-              "id": "a2_s6_c33_l4",
-              "original": "CHOR, LEONORE, MARZELLINE,",
-              "literal": "CHOR, LEONORE, MARZELLINE,",
-              "tokens": []
             }
           ]
         },
@@ -9775,7 +9769,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c34_l1",
               "original": "O Gott! O welch' ein Augenblick!",
-              "literal": "O God! O what' a moment!",
+              "literal": "Oh God! Oh, what a moment!",
               "tokens": [
                 {
                   "word": "Gott",
@@ -9800,7 +9794,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c34_l2",
               "original": "O unaussprechlich süßes Glück!",
-              "literal": "Oh inexpressibly sweet joy!",
+              "literal": "Oh, unspeakably sweet happiness!",
               "tokens": [
                 {
                   "word": "unaussprechlich",
@@ -9819,7 +9813,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c34_l3",
               "original": "Gerecht, o Gott! Ist dein Gericht,",
-              "literal": "Just, O God, is your judgment,",
+              "literal": "Just, oh God, is your judgment,",
               "tokens": [
                 {
                   "word": "Gerecht",
@@ -9851,7 +9845,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c34_l4",
               "original": "du prüfest, du verläßt uns nicht.",
-              "literal": "you test us, you do not abandon us.",
+              "literal": "you test us, yet you never abandon us.",
               "tokens": [
                 {
                   "word": "du",
@@ -9895,7 +9889,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c35_l1",
               "original": "Wer ein holdes Weib errungen,",
-              "literal": "Whoever has won a lovely wife,",
+              "literal": "Whoever has won a devoted wife,",
               "tokens": [
                 {
                   "word": "Wer",
@@ -9926,7 +9920,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c35_l2",
               "original": "stimm' in unser'n Jubel ein.",
-              "literal": "join in our jubilation.",
+              "literal": "join in our celebration!",
               "tokens": [
                 {
                   "word": "stimm",
@@ -9957,7 +9951,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c35_l3",
               "original": "Nie wird es zu hoch besungen,",
-              "literal": "Never can it be praised too highly,",
+              "literal": "It can never be praised too highly,",
               "tokens": [
                 {
                   "word": "besungen",
@@ -9971,7 +9965,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c35_l4",
               "original": "Retterin des Gatten sein.",
-              "literal": "to be the rescuer of one's husband.",
+              "literal": "to be the savior of one's husband.",
               "tokens": [
                 {
                   "word": "Retterin",
@@ -9997,7 +9991,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c36_l1",
               "original": "Deine Treu' erhielt mein Leben,",
-              "literal": "Your fidelity preserved my life,",
+              "literal": "Your faithfulness saved my life,",
               "tokens": [
                 {
                   "word": "Treu'",
@@ -10016,7 +10010,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c36_l2",
               "original": "Tugend schreckt den Bösewicht.",
-              "literal": "Virtue terrifies the scoundrel.",
+              "literal": "virtue strikes terror into the wicked.",
               "tokens": [
                 {
                   "word": "den",
@@ -10042,7 +10036,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c37_l1",
               "original": "Liebe führte mein Bestreben,",
-              "literal": "Love guided my endeavor,",
+              "literal": "Love guided my efforts,",
               "tokens": [
                 {
                   "word": "Liebe",
@@ -10067,7 +10061,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c37_l2",
               "original": "wahre Liebe fürchtet nicht.",
-              "literal": "true love fears nothing.",
+              "literal": "true love knows no fear.",
               "tokens": [
                 {
                   "word": "Liebe",
@@ -10093,7 +10087,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c38_l1",
               "original": "Preist mit hoher Freude Glut",
-              "literal": "Praise with the glow of lofty joy",
+              "literal": "Praise with the glow of supreme joy",
               "tokens": [
                 {
                   "word": "Preist",
@@ -10164,7 +10158,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c39_l2",
               "original": "stimm' in unser'n Jubel ein,",
-              "literal": "join in our jubilation,",
+              "literal": "join in our celebration,",
               "tokens": [
                 {
                   "word": "stimm",
@@ -10195,7 +10189,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c39_l3",
               "original": "nie wird es zu hoch besungen,",
-              "literal": "never can it be praised too highly,",
+              "literal": "it can never be praised too highly,",
               "tokens": [
                 {
                   "word": "nie",
@@ -10232,7 +10226,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c39_l4",
               "original": "Retterin des Gatten sein.",
-              "literal": "to be the rescuer of one's husband.",
+              "literal": "to be the savior of one's husband.",
               "tokens": [
                 {
                   "word": "Retterin",
@@ -10253,12 +10247,11 @@ export const fidelioAct2: Act = {
         {
           "id": "a2_s6_c40",
           "speaker": "Leonore",
-          "pieceTitle": "Nr.16: Finale",
           "lines": [
             {
               "id": "a2_s6_c40_l1",
               "original": "Liebend ist es mir gelungen,",
-              "literal": "Through love I have succeeded",
+              "literal": "Through love I succeeded",
               "tokens": [
                 {
                   "word": "ist",
@@ -10289,7 +10282,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c40_l2",
               "original": "dich aus Ketten zu befrei'n.",
-              "literal": "to free you from chains.",
+              "literal": "in freeing you from your chains.",
               "tokens": [
                 {
                   "word": "dich",
@@ -10320,7 +10313,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c40_l3",
               "original": "Liebend sei es hoch besungen,",
-              "literal": "Through love let it be praised in song,",
+              "literal": "Lovingly let it be praised to the skies:",
               "tokens": [
                 {
                   "word": "sei",
@@ -10372,14 +10365,9 @@ export const fidelioAct2: Act = {
                   "meaning": "my"
                 }
               ]
-            },
-            {
-              "id": "a2_s6_c40_l5",
-              "original": "MARZELLINE, JAQUINO,",
-              "literal": "MARZELLINE, JAQUINO,",
-              "tokens": []
             }
-          ]
+          ],
+          "pieceTitle": "Nr.16: Finale"
         },
         {
           "id": "a2_s6_c41",
@@ -10409,7 +10397,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c41_l2",
               "original": "stimm' in unser'n Jubel ein.",
-              "literal": "join in our jubilation.",
+              "literal": "join in our celebration.",
               "tokens": [
                 {
                   "word": "stimm",
@@ -10440,7 +10428,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c41_l3",
               "original": "Nie wird es zu hoch besungen,",
-              "literal": "Never can it be praised too highly,",
+              "literal": "It can never be praised too highly,",
               "tokens": [
                 {
                   "word": "besungen",
@@ -10454,7 +10442,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c41_l4",
               "original": "Retterin des Gatten sein.",
-              "literal": "to be the rescuer of one's husband.",
+              "literal": "to be the savior of one's husband.",
               "tokens": [
                 {
                   "word": "Retterin",
@@ -10480,7 +10468,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c42_l1",
               "original": "Wer ein holdes Weib errungen,",
-              "literal": "Whoever has won a lovely wife,",
+              "literal": "Whoever has won a devoted wife,",
               "tokens": [
                 {
                   "word": "Wer",
@@ -10511,7 +10499,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c42_l2",
               "original": "stimm' in unser'n Jubel ein.",
-              "literal": "join in our jubilation.",
+              "literal": "join in our celebration.",
               "tokens": [
                 {
                   "word": "stimm",
@@ -10542,7 +10530,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c42_l3",
               "original": "Nie wird es zu hoch besungen,",
-              "literal": "Never can it be praised too highly,",
+              "literal": "It can never be praised too highly,",
               "tokens": [
                 {
                   "word": "besungen",
@@ -10556,7 +10544,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c42_l4",
               "original": "Retterin des Gatten sein.",
-              "literal": "to be the rescuer of one's husband.",
+              "literal": "to be the savior of one's husband.",
               "tokens": [
                 {
                   "word": "Retterin",
@@ -10582,7 +10570,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c43_l1",
               "original": "Liebend ist es mir gelungen,",
-              "literal": "Through love I have succeeded",
+              "literal": "Through love I succeeded",
               "tokens": [
                 {
                   "word": "ist",
@@ -10613,7 +10601,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c43_l2",
               "original": "dich aus Ketten zu befrei'n.",
-              "literal": "to free you from chains.",
+              "literal": "in freeing you from your chains.",
               "tokens": [
                 {
                   "word": "dich",
@@ -10651,7 +10639,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c44_l1",
               "original": "Liebend ist es ihr gelungen,",
-              "literal": "Through love she has succeeded",
+              "literal": "Through love she succeeded",
               "tokens": [
                 {
                   "word": "ist",
@@ -10682,7 +10670,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c44_l2",
               "original": "ihn aus Ketten zu befrei'n.",
-              "literal": "to free him from chains.",
+              "literal": "in freeing him from his chains.",
               "tokens": [
                 {
                   "word": "ihn",
@@ -10720,7 +10708,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c45_l1",
               "original": "Liebend ist es dir gelungen,",
-              "literal": "Through love you have succeeded",
+              "literal": "Through love you succeeded",
               "tokens": [
                 {
                   "word": "ist",
@@ -10751,7 +10739,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c45_l2",
               "original": "mich aus Ketten zu befrei'n.",
-              "literal": "to free me from chains.",
+              "literal": "in freeing me from my chains.",
               "tokens": [
                 {
                   "word": "mich",
@@ -10789,7 +10777,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c46_l1",
               "original": "Liebend ist es ihr gelungen,",
-              "literal": "Through love she has succeeded",
+              "literal": "Through love she succeeded",
               "tokens": [
                 {
                   "word": "ist",
@@ -10820,7 +10808,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c46_l2",
               "original": "ihn aus Ketten zu befrei'n.",
-              "literal": "to free him from chains.",
+              "literal": "in freeing him from his chains.",
               "tokens": [
                 {
                   "word": "ihn",
@@ -10858,7 +10846,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c47_l1",
               "original": "Nie wird es zu hoch besungen,",
-              "literal": "Never can it be praised too highly,",
+              "literal": "It can never be praised too highly,",
               "tokens": [
                 {
                   "word": "besungen",
@@ -10872,7 +10860,7 @@ export const fidelioAct2: Act = {
             {
               "id": "a2_s6_c47_l2",
               "original": "Retterin des Gatten sein",
-              "literal": "to be the rescuer of her husband",
+              "literal": "to be the savior of one's husband.",
               "tokens": [
                 {
                   "word": "Retterin",

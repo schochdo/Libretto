@@ -8058,8 +8058,6 @@ export const butterflyAct1: Act = {
         {
           "id": "a1_s4_c33",
           "speaker": "B. F. Pinkerton",
-          "stageDirection": "indicando Pinkerton",
-          "stageDirectionTranslation": "pointing to Pinkerton",
           "lines": [
             {
               "id": "a1_s4_c33_l1",
@@ -8153,38 +8151,15 @@ export const butterflyAct1: Act = {
                   "meaning": "a month's pay / approximately a month"
                 }
               ]
-            },
-            {
-              "id": "a1_s4_c33_l4",
-              "original": "PARENTI, AMICI ed AMICHE",
-              "literal": "RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "AMICI",
-                  "lemma": "amici",
-                  "pos": "noun",
-                  "meaning": "friends"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICHE",
-                  "lemma": "amiche",
-                  "pos": "noun",
-                  "meaning": "friends (fem.)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "indicando Pinkerton",
+          "stageDirectionTranslation": "pointing to Pinkerton"
+        },
+        {
+          "id": "a1_s4_c33_split1",
+          "speaker": "Parenti, Amici ed Amiche",
+          "lines": [
             {
               "id": "a1_s4_c33_l5",
               "original": "Dov'è? Dov'è?",
@@ -8253,38 +8228,13 @@ export const butterflyAct1: Act = {
                   "meaning": "there"
                 }
               ]
-            },
-            {
-              "id": "a1_s4_c33_l8",
-              "original": "LA CUGINA, ed AMICI",
-              "literal": "THE COUSIN and FRIENDS",
-              "tokens": [
-                {
-                  "word": "LA",
-                  "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
-                },
-                {
-                  "word": "CUGINA",
-                  "lemma": "cugino",
-                  "pos": "noun",
-                  "meaning": "female equivalent of cugino , female cousin"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICI",
-                  "lemma": "amici",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s4_c33_split2",
+          "speaker": "La Cugina, ed Amici",
+          "lines": [
             {
               "id": "a1_s4_c33_l9",
               "original": "Bello non è.",
@@ -8421,38 +8371,13 @@ export const butterflyAct1: Act = {
                   "meaning": "king"
                 }
               ]
-            },
-            {
-              "id": "a1_s4_c35_l2",
-              "original": "PARENTI, AMICI ed AMICHE",
-              "literal": "RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "AMICI",
-                  "lemma": "amici",
-                  "pos": "noun",
-                  "meaning": "friends"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICHE",
-                  "lemma": "amiche",
-                  "pos": "noun",
-                  "meaning": "friends (fem.)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s4_c35_split1",
+          "speaker": "Parenti, Amici ed Amiche",
+          "lines": [
             {
               "id": "a1_s4_c35_l3",
               "original": "Mi pare un re.",
@@ -8748,8 +8673,6 @@ export const butterflyAct1: Act = {
         {
           "id": "a1_s4_c39",
           "speaker": "B. F. Pinkerton",
-          "stageDirection": "indicando Yakusidè",
-          "stageDirectionTranslation": "pointing to Yakuside",
           "lines": [
             {
               "id": "a1_s4_c39_l1",
@@ -8830,38 +8753,15 @@ export const butterflyAct1: Act = {
                   "meaning": "madman / crazy"
                 }
               ]
-            },
-            {
-              "id": "a1_s4_c39_l3",
-              "original": "PARENTI, AMICI ed AMICHE",
-              "literal": "RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "AMICI",
-                  "lemma": "amici",
-                  "pos": "noun",
-                  "meaning": "friends"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICHE",
-                  "lemma": "amiche",
-                  "pos": "noun",
-                  "meaning": "friends (fem.)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "indicando Yakusidè",
+          "stageDirectionTranslation": "pointing to Yakuside"
+        },
+        {
+          "id": "a1_s4_c39_split1",
+          "speaker": "Parenti, Amici ed Amiche",
+          "lines": [
             {
               "id": "a1_s4_c39_l4",
               "original": "Ecco, perché prescelta fu,",
@@ -9091,8 +8991,6 @@ export const butterflyAct1: Act = {
         {
           "id": "a1_s4_c41",
           "speaker": "Yakusidé",
-          "stageDirection": "addocchiando i servi che cominciano a portare vini e liquori",
-          "stageDirectionTranslation": "eyeing the servants who begin to bring wines and liqueurs",
           "lines": [
             {
               "id": "a1_s4_c41_l1",
@@ -9124,44 +9022,15 @@ export const butterflyAct1: Act = {
                   "meaning": "is"
                 }
               ]
-            },
-            {
-              "id": "a1_s4_c41_l2",
-              "original": "LA MADRE e LA ZIA",
-              "literal": "THE MOTHER and THE AUNT",
-              "tokens": [
-                {
-                  "word": "LA",
-                  "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
-                },
-                {
-                  "word": "MADRE",
-                  "lemma": "madre",
-                  "pos": "noun",
-                  "meaning": "mother"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "LA",
-                  "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
-                },
-                {
-                  "word": "ZIA",
-                  "lemma": "zia",
-                  "pos": "noun",
-                  "meaning": "aunt"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "addocchiando i servi che cominciano a portare vini e liquori",
+          "stageDirectionTranslation": "eyeing the servants who begin to bring wines and liqueurs"
+        },
+        {
+          "id": "a1_s4_c41_split1",
+          "speaker": "La Madre e la Zia",
+          "lines": [
             {
               "id": "a1_s4_c41_l3",
               "original": "Guardiamo un po'.",
@@ -9222,32 +9091,13 @@ export const butterflyAct1: Act = {
                   "meaning": "little (short for poco)"
                 }
               ]
-            },
-            {
-              "id": "a1_s4_c41_l4",
-              "original": "PARENTI ed AMICHE",
-              "literal": "RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICHE",
-                  "lemma": "amiche",
-                  "pos": "noun",
-                  "meaning": "friends (fem.)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s4_c41_split2",
+          "speaker": "Parenti ed Amiche",
+          "lines": [
             {
               "id": "a1_s4_c41_l5",
               "original": "Ne vidi già color di thè,",
@@ -9358,32 +9208,13 @@ export const butterflyAct1: Act = {
                   "meaning": "huh"
                 }
               ]
-            },
-            {
-              "id": "a1_s4_c41_l8",
-              "original": "PARENTI ed AMICHE",
-              "literal": "RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICHE",
-                  "lemma": "amiche",
-                  "pos": "noun",
-                  "meaning": "friends (fem.)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s4_c41_split3",
+          "speaker": "Parenti ed Amiche",
+          "lines": [
             {
               "id": "a1_s4_c41_l9",
               "original": "La sua beltà già disfiorì,",
@@ -9476,44 +9307,13 @@ export const butterflyAct1: Act = {
                   "meaning": "huh"
                 }
               ]
-            },
-            {
-              "id": "a1_s4_c41_l12",
-              "original": "LA MADRE e LA ZIA",
-              "literal": "THE MOTHER and THE AUNT",
-              "tokens": [
-                {
-                  "word": "LA",
-                  "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
-                },
-                {
-                  "word": "MADRE",
-                  "lemma": "madre",
-                  "pos": "noun",
-                  "meaning": "mother"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "LA",
-                  "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
-                },
-                {
-                  "word": "ZIA",
-                  "lemma": "zia",
-                  "pos": "noun",
-                  "meaning": "aunt"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s4_c41_split4",
+          "speaker": "La Madre e la Zia",
+          "lines": [
             {
               "id": "a1_s4_c41_l13",
               "original": "Mi pare un re. Vale un Perù in verità",
@@ -9829,8 +9629,6 @@ export const butterflyAct1: Act = {
         {
           "id": "a1_s4_c42",
           "speaker": "La Cugina",
-          "stageDirection": "soprani 1",
-          "stageDirectionTranslation": "sopranos 1",
           "lines": [
             {
               "id": "a1_s4_c42_l1",
@@ -10105,32 +9903,15 @@ export const butterflyAct1: Act = {
                   "meaning": "He will get divorced"
                 }
               ]
-            },
-            {
-              "id": "a1_s4_c42_l5",
-              "original": "PARENTI ed AMICHE",
-              "literal": "RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICHE",
-                  "lemma": "amiche",
-                  "pos": "noun",
-                  "meaning": "friends (fem.)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "soprani 1",
+          "stageDirectionTranslation": "sopranos 1"
+        },
+        {
+          "id": "a1_s4_c42_split1",
+          "speaker": "Parenti ed Amiche",
+          "lines": [
             {
               "id": "a1_s4_c42_l6",
               "original": "Bello non è, in verità, bello non è!",
@@ -10380,32 +10161,13 @@ export const butterflyAct1: Act = {
                   "meaning": "He will get divorced"
                 }
               ]
-            },
-            {
-              "id": "a1_s4_c42_l10",
-              "original": "PARENTI ed AMICHE",
-              "literal": "RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICHE",
-                  "lemma": "amiche",
-                  "pos": "noun",
-                  "meaning": "friends (fem.)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s4_c42_split2",
+          "speaker": "Parenti ed Amiche",
+          "lines": [
             {
               "id": "a1_s4_c42_l11",
               "original": "Bello è così che non si può sognar di più!",
@@ -10704,32 +10466,13 @@ export const butterflyAct1: Act = {
                   "meaning": "He will get divorced"
                 }
               ]
-            },
-            {
-              "id": "a1_s4_c42_l16",
-              "original": "PARENTI ed AMICI",
-              "literal": "RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICI",
-                  "lemma": "amici",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s4_c42_split3",
+          "speaker": "Parenti ed Amici",
+          "lines": [
             {
               "id": "a1_s4_c42_l17",
               "original": "Bello non è, in verità, bello non è!",
@@ -13043,32 +12786,13 @@ export const butterflyAct1: Act = {
                   "meaning": "no"
                 }
               ]
-            },
-            {
-              "id": "a1_s4_c55_l11",
-              "original": "PARENTI ed AMICI",
-              "literal": "RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICI",
-                  "lemma": "amici",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s4_c55_split1",
+          "speaker": "Parenti ed Amici",
+          "lines": [
             {
               "id": "a1_s4_c55_l12",
               "original": "E divorzierà, e divorzierà, divorzierà!",
@@ -15761,8 +15485,6 @@ export const butterflyAct1: Act = {
         {
           "id": "a1_s6_c4",
           "speaker": "Il Bonzo",
-          "stageDirection": "sempre più vicino",
-          "stageDirectionTranslation": "ever closer",
           "lines": [
             {
               "id": "a1_s6_c4_l1",
@@ -15851,32 +15573,15 @@ export const butterflyAct1: Act = {
                   "meaning": "mission"
                 }
               ]
-            },
-            {
-              "id": "a1_s6_c4_l5",
-              "original": "PARENTI ed AMICI",
-              "literal": "RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICI",
-                  "lemma": "amici",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "sempre più vicino",
+          "stageDirectionTranslation": "ever closer"
+        },
+        {
+          "id": "a1_s6_c4_split1",
+          "speaker": "Parenti ed Amici",
+          "lines": [
             {
               "id": "a1_s6_c4_l6",
               "original": "Rispondi, Cio-cio-san!",
@@ -15946,8 +15651,6 @@ export const butterflyAct1: Act = {
         {
           "id": "a1_s6_c6",
           "speaker": "Il Bonzo",
-          "stageDirection": "volgendosi, ansiosi, verso Butterfly",
-          "stageDirectionTranslation": "turning, anxiously, towards Butterfly",
           "lines": [
             {
               "id": "a1_s6_c6_l1",
@@ -15985,32 +15688,15 @@ export const butterflyAct1: Act = {
                   "meaning": "done / made"
                 }
               ]
-            },
-            {
-              "id": "a1_s6_c6_l2",
-              "original": "PARENTI ed AMICI",
-              "literal": "RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICI",
-                  "lemma": "amici",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "volgendosi, ansiosi, verso Butterfly",
+          "stageDirectionTranslation": "turning, anxiously, towards Butterfly"
+        },
+        {
+          "id": "a1_s6_c6_split1",
+          "speaker": "Parenti ed Amici",
+          "lines": [
             {
               "id": "a1_s6_c6_l3",
               "original": "Rispondi, Cio-cio-san!",
@@ -16035,8 +15721,6 @@ export const butterflyAct1: Act = {
         {
           "id": "a1_s6_c7",
           "speaker": "Il Bonzo",
-          "stageDirection": "urlando",
-          "stageDirectionTranslation": "screaming",
           "lines": [
             {
               "id": "a1_s6_c7_l1",
@@ -16148,32 +15832,15 @@ export const butterflyAct1: Act = {
                   "meaning": "all / everyone"
                 }
               ]
-            },
-            {
-              "id": "a1_s6_c7_l4",
-              "original": "PARENTI ed AMICI",
-              "literal": "RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICI",
-                  "lemma": "amici",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "urlando",
+          "stageDirectionTranslation": "screaming"
+        },
+        {
+          "id": "a1_s6_c7_split1",
+          "speaker": "Parenti ed Amici",
+          "lines": [
             {
               "id": "a1_s6_c7_l5",
               "original": "Hou! Cio-cio-san!",
@@ -16248,32 +15915,13 @@ export const butterflyAct1: Act = {
                   "meaning": "ancient"
                 }
               ]
-            },
-            {
-              "id": "a1_s6_c8_l3",
-              "original": "PARENTI ed AMICI",
-              "literal": "RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICI",
-                  "lemma": "amici",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s6_c8_split1",
+          "speaker": "Parenti ed Amici",
+          "lines": [
             {
               "id": "a1_s6_c8_l4",
               "original": "Hou! Cio-cio-san!",
@@ -16298,8 +15946,6 @@ export const butterflyAct1: Act = {
         {
           "id": "a1_s6_c9",
           "speaker": "Il Bonzo",
-          "stageDirection": "inprecando contro Butterfly, che si copre il volto colle mani: la madre si avanza per difenderla, ma il Bonzo duramente la respinge e si avvicina terribile a Butterfly, gridandole sulla faccia:",
-          "stageDirectionTranslation": "cursing at Butterfly, who covers her face with her hands: the mother advances to defend her, but the Bonzo harshly rejects her and approaches Butterfly terribly, shouting in her face:",
           "lines": [
             {
               "id": "a1_s6_c9_l1",
@@ -16319,32 +15965,15 @@ export const butterflyAct1: Act = {
                   "meaning": "sarundasic"
                 }
               ]
-            },
-            {
-              "id": "a1_s6_c9_l2",
-              "original": "PARENTI ed AMICI",
-              "literal": "RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICI",
-                  "lemma": "amici",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "inprecando contro Butterfly, che si copre il volto colle mani: la madre si avanza per difenderla, ma il Bonzo duramente la respinge e si avvicina terribile a Butterfly, gridandole sulla faccia:",
+          "stageDirectionTranslation": "cursing at Butterfly, who covers her face with her hands: the mother advances to defend her, but the Bonzo harshly rejects her and approaches Butterfly terribly, shouting in her face:"
+        },
+        {
+          "id": "a1_s6_c9_split1",
+          "speaker": "Parenti ed Amici",
+          "lines": [
             {
               "id": "a1_s6_c9_l3",
               "original": "Hou! Cio-cio-san!",
@@ -16596,8 +16225,6 @@ export const butterflyAct1: Act = {
         {
           "id": "a1_s6_c13",
           "speaker": "B. F. Pinkerton",
-          "stageDirection": "con autorità, ordinando a tutti d'andarsene",
-          "stageDirectionTranslation": "with authority, ordering everyone to leave",
           "lines": [
             {
               "id": "a1_s6_c13_l1",
@@ -16678,32 +16305,15 @@ export const butterflyAct1: Act = {
                   "meaning": "bonzery"
                 }
               ]
-            },
-            {
-              "id": "a1_s6_c13_l3",
-              "original": "PARENTI ed AMICI",
-              "literal": "RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICI",
-                  "lemma": "amici",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "con autorità, ordinando a tutti d'andarsene",
+          "stageDirectionTranslation": "with authority, ordering everyone to leave"
+        },
+        {
+          "id": "a1_s6_c13_split1",
+          "speaker": "Parenti ed Amici",
+          "lines": [
             {
               "id": "a1_s6_c13_l4",
               "original": "Hou!",
@@ -16716,32 +16326,13 @@ export const butterflyAct1: Act = {
                   "meaning": "Hou"
                 }
               ]
-            },
-            {
-              "id": "a1_s6_c13_l5",
-              "original": "PARENTI ed AMICI",
-              "literal": "RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICI",
-                  "lemma": "amici",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s6_c13_split2",
+          "speaker": "Parenti ed Amici",
+          "lines": [
             {
               "id": "a1_s6_c13_l6",
               "original": "Hou! Cio-cio-san!",
@@ -16779,44 +16370,13 @@ export const butterflyAct1: Act = {
                   "meaning": "Cio-cio-san"
                 }
               ]
-            },
-            {
-              "id": "a1_s6_c13_l8",
-              "original": "BONZO, YAKUSIDÈ, PARENTI ed AMICI",
-              "literal": "BONZE, YAKUSIDÈ, RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "BONZO",
-                  "lemma": "Bonzo",
-                  "pos": "noun",
-                  "meaning": "the Bonze (Cio-Cio-San's uncle)"
-                },
-                {
-                  "word": "YAKUSIDÈ",
-                  "lemma": "Yakusidè",
-                  "pos": "noun",
-                  "meaning": "YAKUSIDE"
-                },
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICI",
-                  "lemma": "amici",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s6_c13_split3",
+          "speaker": "Bonzo, Yakusidè, Parenti ed Amici",
+          "lines": [
             {
               "id": "a1_s6_c13_l9",
               "original": "Kami sarundasico!",
@@ -16835,32 +16395,13 @@ export const butterflyAct1: Act = {
                   "meaning": "sarundasic"
                 }
               ]
-            },
-            {
-              "id": "a1_s6_c13_l10",
-              "original": "PARENTI ed AMICI",
-              "literal": "RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICI",
-                  "lemma": "amici",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s6_c13_split4",
+          "speaker": "Parenti ed Amici",
+          "lines": [
             {
               "id": "a1_s6_c13_l11",
               "original": "Hou! Cio-cio-san!",
@@ -16879,44 +16420,13 @@ export const butterflyAct1: Act = {
                   "meaning": "Cio-cio-san"
                 }
               ]
-            },
-            {
-              "id": "a1_s6_c13_l12",
-              "original": "BONZO, YAKUSIDÈ, PARENTI ed AMICI",
-              "literal": "BONZE, YAKUSIDÈ, RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "BONZO",
-                  "lemma": "Bonzo",
-                  "pos": "noun",
-                  "meaning": "the Bonze (Cio-Cio-San's uncle)"
-                },
-                {
-                  "word": "YAKUSIDÈ",
-                  "lemma": "Yakusidè",
-                  "pos": "noun",
-                  "meaning": "YAKUSIDE"
-                },
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICI",
-                  "lemma": "amici",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s6_c13_split5",
+          "speaker": "Bonzo, Yakusidè, Parenti ed Amici",
+          "lines": [
             {
               "id": "a1_s6_c13_l13",
               "original": "Ti rinneghiamo!",
@@ -16935,32 +16445,13 @@ export const butterflyAct1: Act = {
                   "meaning": "we deny"
                 }
               ]
-            },
-            {
-              "id": "a1_s6_c13_l14",
-              "original": "PARENTI ed AMICI",
-              "literal": "RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICI",
-                  "lemma": "amici",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s6_c13_split6",
+          "speaker": "Parenti ed Amici",
+          "lines": [
             {
               "id": "a1_s6_c13_l15",
               "original": "Hou! Cio-cio-san!",
@@ -16979,44 +16470,13 @@ export const butterflyAct1: Act = {
                   "meaning": "Cio-cio-san"
                 }
               ]
-            },
-            {
-              "id": "a1_s6_c13_l16",
-              "original": "BONZO, YAKUSIDÈ, PARENTI ed AMICI",
-              "literal": "BONZO, YAKUSIDÈ, RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "BONZO",
-                  "lemma": "Bonzo",
-                  "pos": "noun",
-                  "meaning": "the Bonze (Cio-Cio-San's uncle)"
-                },
-                {
-                  "word": "YAKUSIDÈ",
-                  "lemma": "Yakusidè",
-                  "pos": "noun",
-                  "meaning": "YAKUSIDE"
-                },
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICI",
-                  "lemma": "amici",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s6_c13_split7",
+          "speaker": "Bonzo, Yakusidè, Parenti ed Amici",
+          "lines": [
             {
               "id": "a1_s6_c13_l17",
               "original": "Ti rinneghiamo!",
@@ -17035,32 +16495,13 @@ export const butterflyAct1: Act = {
                   "meaning": "we deny"
                 }
               ]
-            },
-            {
-              "id": "a1_s6_c13_l18",
-              "original": "PARENTI ed AMICI",
-              "literal": "RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICI",
-                  "lemma": "amici",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s6_c13_split8",
+          "speaker": "Parenti ed Amici",
+          "lines": [
             {
               "id": "a1_s6_c13_l19",
               "original": "Hou! Cio-cio-san!",
@@ -17104,8 +16545,6 @@ export const butterflyAct1: Act = {
         {
           "id": "a1_s6_c14",
           "speaker": "B. F. Pinkerton",
-          "stageDirection": "lontanissimo",
-          "stageDirectionTranslation": "very far away",
           "lines": [
             {
               "id": "a1_s6_c14_l1",
@@ -17168,32 +16607,15 @@ export const butterflyAct1: Act = {
                   "meaning": "frogs"
                 }
               ]
-            },
-            {
-              "id": "a1_s6_c14_l3",
-              "original": "PARENTI ed AMICI",
-              "literal": "RELATIVES and FRIENDS",
-              "tokens": [
-                {
-                  "word": "PARENTI",
-                  "lemma": "parente",
-                  "pos": "noun",
-                  "meaning": "RELATIVES"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "AMICI",
-                  "lemma": "amici",
-                  "pos": "noun",
-                  "meaning": "friends"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "lontanissimo",
+          "stageDirectionTranslation": "very far away"
+        },
+        {
+          "id": "a1_s6_c14_split1",
+          "speaker": "Parenti ed Amici",
+          "lines": [
             {
               "id": "a1_s6_c14_l4",
               "original": "Hou! Cio-cio-san!",
@@ -20217,7 +19639,7 @@ export const butterflyAct1: Act = {
             {
               "id": "a1_s7_c20_l13",
               "original": "quale a me si conviene.",
-              "literal": "such as befits me.",
+              "literal": "as is fitting for me.",
               "tokens": [
                 {
                   "word": "quale",

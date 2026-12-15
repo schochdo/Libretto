@@ -247,26 +247,15 @@ export const laBohemeAct2: Act = {
                   "meaning": "step / pace"
                 }
               ]
-            },
-            {
-              "id": "a2_s1_c2_l3",
-              "original": "DAL CAFFE",
-              "literal": "FROM THE CAFE",
-              "tokens": [
-                {
-                  "word": "DAL",
-                  "lemma": "dal",
-                  "pos": "noun",
-                  "meaning": "from-the"
-                },
-                {
-                  "word": "CAFFE",
-                  "lemma": "caffè",
-                  "pos": "noun",
-                  "meaning": "coffee / café"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "studenti, sartine, borghesi e popolo; gridando e chiamando i Camerieri che vanno e vengono affaccendati",
+          "stageDirectionTranslation": "students, workgirls, citizens and common people; shouting and calling the waiters who bustle to and fro"
+        },
+        {
+          "id": "a2_s1_c2_split1",
+          "speaker": "Dal Caffe",
+          "lines": [
             {
               "id": "a2_s1_c2_l4",
               "original": "Presto qua! Camerier! Un bicchier!",
@@ -347,9 +336,7 @@ export const laBohemeAct2: Act = {
                 }
               ]
             }
-          ],
-          "stageDirection": "studenti, sartine, borghesi e popolo; gridando e chiamando i Camerieri che vanno e vengono affaccendati",
-          "stageDirectionTranslation": "students, workgirls, citizens and common people; shouting and calling the waiters who bustle to and fro"
+          ]
         },
         {
           "id": "a2_s1_c3",
@@ -1576,26 +1563,13 @@ export const laBohemeAct2: Act = {
                   "meaning": "mounted"
                 }
               ]
-            },
-            {
-              "id": "a2_s1_c26_l3",
-              "original": "DAL CAFFE",
-              "literal": "FROM THE CAFE",
-              "tokens": [
-                {
-                  "word": "DAL",
-                  "lemma": "dal",
-                  "pos": "noun",
-                  "meaning": "from-the"
-                },
-                {
-                  "word": "CAFFE",
-                  "lemma": "caffè",
-                  "pos": "noun",
-                  "meaning": "coffee / café"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a2_s1_c26_split1",
+          "speaker": "Dal Caffe",
+          "lines": [
             {
               "id": "a2_s1_c26_l4",
               "original": "Camerier!",
@@ -13104,32 +13078,15 @@ export const laBohemeAct2: Act = {
                   "meaning": "to finish / end"
                 }
               ]
-            },
-            {
-              "id": "a2_s4_c24_l4",
-              "original": "SARTINE e BORGHESI",
-              "literal": "SEAMSTRESSES and CITIZENS",
-              "tokens": [
-                {
-                  "word": "SARTINE",
-                  "lemma": "sartina",
-                  "pos": "noun",
-                  "meaning": "seamstresses / milliners"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "BORGHESI",
-                  "lemma": "borghese",
-                  "pos": "noun",
-                  "meaning": "bourgeois citizens"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "alcune, dalle finestre; La folla ha invaso tutta la scena, la Ritirata si avvicina sempre più dalla sinistra.",
+          "stageDirectionTranslation": "some, from the windows; The crowd has invaded the whole stage, the tattoo draws ever closer from the left."
+        },
+        {
+          "id": "a2_s4_c24_split1",
+          "speaker": "Sartine e Borghesi",
+          "lines": [
             {
               "id": "a2_s4_c24_l5",
               "original": "S'avvicinano di qua!",
@@ -13160,44 +13117,13 @@ export const laBohemeAct2: Act = {
                   "meaning": "here"
                 }
               ]
-            },
-            {
-              "id": "a2_s4_c24_l6",
-              "original": "LA FOLLA e i VENDITORI",
-              "literal": "THE CROWD and VENDORS",
-              "tokens": [
-                {
-                  "word": "LA",
-                  "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
-                },
-                {
-                  "word": "FOLLA",
-                  "lemma": "folla",
-                  "pos": "noun",
-                  "meaning": "crowd / throng"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "i",
-                  "lemma": "i",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "VENDITORI",
-                  "lemma": "venditore",
-                  "pos": "noun",
-                  "meaning": "vendors / street hawkers"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a2_s4_c24_split2",
+          "speaker": "La Folla e i Venditori",
+          "lines": [
             {
               "id": "a2_s4_c24_l7",
               "original": "Sì, di qua!",
@@ -13223,9 +13149,7 @@ export const laBohemeAct2: Act = {
                 }
               ]
             }
-          ],
-          "stageDirection": "alcune, dalle finestre; La folla ha invaso tutta la scena, la Ritirata si avvicina sempre più dalla sinistra.",
-          "stageDirectionTranslation": "some, from the windows; The crowd has invaded the whole stage, the tattoo draws ever closer from the left."
+          ]
         },
         {
           "id": "a2_s4_c25",
@@ -13317,32 +13241,14 @@ export const laBohemeAct2: Act = {
                   "meaning": "military tattoo / retreat patrol"
                 }
               ]
-            },
-            {
-              "id": "a2_s4_c26_l2",
-              "original": "MARCELLO e COLLINE",
-              "literal": "MARCELLO and COLLINE",
-              "tokens": [
-                {
-                  "word": "MARCELLO",
-                  "lemma": "Marcello",
-                  "pos": "noun",
-                  "meaning": "Marcello (painter, baritone)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "COLLINE",
-                  "lemma": "Colline",
-                  "pos": "noun",
-                  "meaning": "Colline (philosopher, bass)"
-                }
-              ]
-            },
+            }
+          ],
+          "pieceTitle": "La ritirata!"
+        },
+        {
+          "id": "a2_s4_c26_split1",
+          "speaker": "Marcello e Colline",
+          "lines": [
             {
               "id": "a2_s4_c26_l3",
               "original": "Che il vecchio non ci veda",
@@ -13418,8 +13324,7 @@ export const laBohemeAct2: Act = {
                 }
               ]
             }
-          ],
-          "pieceTitle": "La ritirata!"
+          ]
         },
         {
           "id": "a2_s4_c27",
@@ -13474,56 +13379,13 @@ export const laBohemeAct2: Act = {
                   "meaning": "get ready"
                 }
               ]
-            },
-            {
-              "id": "a2_s4_c27_l3",
-              "original": "MIMI, MUSETTA, RODOLFO, MARCELLO, SCHAUNARD e COLLINE",
-              "literal": "MIMI, MUSETTA, RODOLFO, MARCELLO, SCHAUNARD and COLLINE",
-              "tokens": [
-                {
-                  "word": "MIMI",
-                  "lemma": "Mimì",
-                  "pos": "noun",
-                  "meaning": "Mimì (seamstress, soprano protagonist)"
-                },
-                {
-                  "word": "MUSETTA",
-                  "lemma": "Musetta",
-                  "pos": "noun",
-                  "meaning": "Musetta (singer, soprano)"
-                },
-                {
-                  "word": "RODOLFO",
-                  "lemma": "Rodolfo",
-                  "pos": "noun",
-                  "meaning": "Rodolfo (poet, tenor protagonist)"
-                },
-                {
-                  "word": "MARCELLO",
-                  "lemma": "Marcello",
-                  "pos": "noun",
-                  "meaning": "Marcello (painter, baritone)"
-                },
-                {
-                  "word": "SCHAUNARD",
-                  "lemma": "Schaunard",
-                  "pos": "noun",
-                  "meaning": "Schaunard (musician, baritone)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "COLLINE",
-                  "lemma": "Colline",
-                  "pos": "noun",
-                  "meaning": "Colline (philosopher, bass)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a2_s4_c27_split1",
+          "speaker": "Mimi, Musetta, Rodolfo, Marcello, Schaunard e Colline",
+          "lines": [
             {
               "id": "a2_s4_c27_l4",
               "original": "Lesti, lesti, lesti!",
@@ -13674,44 +13536,16 @@ export const laBohemeAct2: Act = {
                   "meaning": "row"
                 }
               ]
-            },
-            {
-              "id": "a2_s4_c29_l3",
-              "original": "LA FOLLA e i VENDITORI",
-              "literal": "THE CROWD and VENDORS",
-              "tokens": [
-                {
-                  "word": "LA",
-                  "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
-                },
-                {
-                  "word": "FOLLA",
-                  "lemma": "folla",
-                  "pos": "noun",
-                  "meaning": "crowd / throng"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "i",
-                  "lemma": "i",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "VENDITORI",
-                  "lemma": "venditore",
-                  "pos": "noun",
-                  "meaning": "vendors / street hawkers"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "La ritirata Militare entra da sinistra, la precede un gigantesco Tamburo Maggiore, che maneggia con destrezza e solennità la sua Canna di Comando, indicando la via da percorrere.; La Ritirata attraversa la scena, dirigendosi verso il fondo a destra. Musetta non potendo camminare perché ha un solo piede calzato, è alzata a braccia da Marcello e Colline che rompono le fila degli astanti, per seguire la Ritirata; la folla vedendo Musetta portata trionfalmente, ne prende pretesto per farle clamorose ovazioni. Marcello e Colline con Musetta si mettono in coda alla Ritirata, li seguono Rodolfo e Mimì a braccetto e Schaunard col suo corno imboccato, poi studenti e sartine saltellando allegramente, poi ragazzi, borghesi, donne che prendono il passo di marcia. Tutta questa folla si allontana dal fondo seguendo la Ritirata militare.",
+          "stageDirectionTranslation": "The military tattoo enters from the left, preceded by a gigantic Drum Major, who wields with skill and solemnity his Staff of Command, indicating the route to follow; The tattoo crosses the stage, heading toward the background right. Musetta, unable to walk having only one shoe on, is lifted onto the arms of Marcello and Colline, who break through the ranks of onlookers to follow the tattoo; the crowd, seeing Musetta carried triumphantly, takes occasion to give her clamorous ovations. Marcello and Colline with Musetta take their place at the tail of the tattoo, followed by Rodolfo and Mimì arm in arm, and Schaunard blowing his horn, then students and workgirls skipping merrily, then boys, citizens, and women falling into marching step. All this crowd moves away into the background following the military tattoo.",
+          "pieceTitle": "La ritirata!"
+        },
+        {
+          "id": "a2_s4_c29_split1",
+          "speaker": "La Folla e i Venditori",
+          "lines": [
             {
               "id": "a2_s4_c29_l4",
               "original": "Ecco il Tambur Maggior!",
@@ -13978,10 +13812,7 @@ export const laBohemeAct2: Act = {
                 }
               ]
             }
-          ],
-          "stageDirection": "La ritirata Militare entra da sinistra, la precede un gigantesco Tamburo Maggiore, che maneggia con destrezza e solennità la sua Canna di Comando, indicando la via da percorrere.; La Ritirata attraversa la scena, dirigendosi verso il fondo a destra. Musetta non potendo camminare perché ha un solo piede calzato, è alzata a braccia da Marcello e Colline che rompono le fila degli astanti, per seguire la Ritirata; la folla vedendo Musetta portata trionfalmente, ne prende pretesto per farle clamorose ovazioni. Marcello e Colline con Musetta si mettono in coda alla Ritirata, li seguono Rodolfo e Mimì a braccetto e Schaunard col suo corno imboccato, poi studenti e sartine saltellando allegramente, poi ragazzi, borghesi, donne che prendono il passo di marcia. Tutta questa folla si allontana dal fondo seguendo la Ritirata militare.",
-          "stageDirectionTranslation": "The military tattoo enters from the left, preceded by a gigantic Drum Major, who wields with skill and solemnity his Staff of Command, indicating the route to follow; The tattoo crosses the stage, heading toward the background right. Musetta, unable to walk having only one shoe on, is lifted onto the arms of Marcello and Colline, who break through the ranks of onlookers to follow the tattoo; the crowd, seeing Musetta carried triumphantly, takes occasion to give her clamorous ovations. Marcello and Colline with Musetta take their place at the tail of the tattoo, followed by Rodolfo and Mimì arm in arm, and Schaunard blowing his horn, then students and workgirls skipping merrily, then boys, citizens, and women falling into marching step. All this crowd moves away into the background following the military tattoo.",
-          "pieceTitle": "La ritirata!"
+          ]
         },
         {
           "id": "a2_s4_c30",
@@ -14099,44 +13930,15 @@ export const laBohemeAct2: Act = {
                   "meaning": "latin"
                 }
               ]
-            },
-            {
-              "id": "a2_s4_c30_l6",
-              "original": "LA FOLLA e i VENDITORI",
-              "literal": "THE CROWD and VENDORS",
-              "tokens": [
-                {
-                  "word": "LA",
-                  "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
-                },
-                {
-                  "word": "FOLLA",
-                  "lemma": "folla",
-                  "pos": "noun",
-                  "meaning": "crowd / throng"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "i",
-                  "lemma": "i",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "VENDITORI",
-                  "lemma": "venditore",
-                  "pos": "noun",
-                  "meaning": "vendors / street hawkers"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "Grido della folla, dall'interno Intanto Alcindoro con un paio di scarpe bene incartocciate ritorna verso il Caffè Momus cercando di Musetta; il cameriere, che è presso al tavolo, prende il conto lasciato da questa e cerimoniosamente lo presenta ad Alcindoro, il quale vedendo la somma, non trovando più alcuno, cade su di una sedia, stupefatto, allibito.",
+          "stageDirectionTranslation": "Shout of the crowd from offstage; Meanwhile Alcindoro with a pair of neatly wrapped shoes returns toward Café Momus looking for Musetta; the waiter, who is near the table, takes the bill left by her and ceremoniously presents it to Alcindoro, who, seeing the total, and finding no one there, sinks into a chair, dumbfounded, flabbergasted."
+        },
+        {
+          "id": "a2_s4_c30_split1",
+          "speaker": "La Folla e i Venditori",
+          "lines": [
             {
               "id": "a2_s4_c30_l7",
               "original": "Tutto splendor!",
@@ -14280,9 +14082,7 @@ export const laBohemeAct2: Act = {
                 }
               ]
             }
-          ],
-          "stageDirection": "Grido della folla, dall'interno Intanto Alcindoro con un paio di scarpe bene incartocciate ritorna verso il Caffè Momus cercando di Musetta; il cameriere, che è presso al tavolo, prende il conto lasciato da questa e cerimoniosamente lo presenta ad Alcindoro, il quale vedendo la somma, non trovando più alcuno, cade su di una sedia, stupefatto, allibito.",
-          "stageDirectionTranslation": "Shout of the crowd from offstage; Meanwhile Alcindoro with a pair of neatly wrapped shoes returns toward Café Momus looking for Musetta; the waiter, who is near the table, takes the bill left by her and ceremoniously presents it to Alcindoro, who, seeing the total, and finding no one there, sinks into a chair, dumbfounded, flabbergasted."
+          ]
         }
       ]
     }

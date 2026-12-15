@@ -9920,32 +9920,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "meaning": "susanna"
                 }
               ]
-            },
-            {
-              "id": "a4_s12_c1_l2",
-              "original": "SUSANNA e FIGARO",
-              "literal": "SUSANNA and FIGARO",
-              "tokens": [
-                {
-                  "word": "SUSANNA",
-                  "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a4_s12_c1_split1",
+          "speaker": "Susanna e Figaro",
+          "lines": [
             {
               "id": "a4_s12_c1_l3",
               "original": "Ecco qui l'uccellatore.",
@@ -10019,44 +10000,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "meaning": "tyrant"
                 }
               ]
-            },
-            {
-              "id": "a4_s12_c2_l2",
-              "original": "SUSANNA, IL CONTE e FIGARO",
-              "literal": "SUSANNA, THE COUNT and FIGARO",
-              "tokens": [
-                {
-                  "word": "SUSANNA",
-                  "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
-                },
-                {
-                  "word": "IL",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "CONTE",
-                  "lemma": "conte",
-                  "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a4_s12_c2_split1",
+          "speaker": "Susanna, Il Conte e Figaro",
+          "lines": [
             {
               "id": "a4_s12_c2_l3",
               "original": "Ah, nel sen mi batte il core!",
@@ -10420,56 +10370,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "meaning": "will do / make"
                 }
               ]
-            },
-            {
-              "id": "a4_s12_c6_l3",
-              "original": "SUSANNA, LA CONTESSA, IL CONTE e FIGARO",
-              "literal": "SUSANNA, THE COUNTESS, THE COUNT and FIGARO",
-              "tokens": [
-                {
-                  "word": "SUSANNA",
-                  "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
-                },
-                {
-                  "word": "LA",
-                  "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
-                },
-                {
-                  "word": "CONTESSA",
-                  "lemma": "contessa",
-                  "pos": "noun",
-                  "meaning": "Countess (Countess Almaviva / Rosina)"
-                },
-                {
-                  "word": "IL",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "CONTE",
-                  "lemma": "conte",
-                  "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a4_s12_c6_split1",
+          "speaker": "Susanna, la Contessa, Il Conte e Figaro",
+          "lines": [
             {
               "id": "a4_s12_c6_l4",
               "original": "(Temerario!)",
@@ -10568,56 +10475,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "meaning": "sofa, chesterfield"
                 }
               ]
-            },
-            {
-              "id": "a4_s12_c7_l3",
-              "original": "SUSANNA, LA CONTESSA, IL CONTE e FIGARO",
-              "literal": "SUSANNA, THE COUNTESS, THE COUNT and FIGARO",
-              "tokens": [
-                {
-                  "word": "SUSANNA",
-                  "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
-                },
-                {
-                  "word": "LA",
-                  "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
-                },
-                {
-                  "word": "CONTESSA",
-                  "lemma": "contessa",
-                  "pos": "noun",
-                  "meaning": "Countess (Countess Almaviva / Rosina)"
-                },
-                {
-                  "word": "IL",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "CONTE",
-                  "lemma": "conte",
-                  "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a4_s12_c7_split1",
+          "speaker": "Susanna, la Contessa, Il Conte e Figaro",
+          "lines": [
             {
               "id": "a4_s12_c7_l4",
               "original": "(Se il ribaldo ancor sta saldo",
@@ -10710,38 +10574,15 @@ export const nozzeDiFigaroAct4: Act = {
                   "meaning": "meanwhile / in the meantime"
                 }
               ]
-            },
-            {
-              "id": "a4_s12_c8_l2",
-              "original": "LA CONTESSA e CHERUBINO",
-              "literal": "THE COUNTESS and CHERUBINO",
-              "tokens": [
-                {
-                  "word": "LA",
-                  "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
-                },
-                {
-                  "word": "CONTESSA",
-                  "lemma": "contessa",
-                  "pos": "noun",
-                  "meaning": "Countess (Countess Almaviva / Rosina)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "CHERUBINO",
-                  "lemma": "Cherubino",
-                  "pos": "noun",
-                  "meaning": "Cherubino (the Count's page)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "volendo dar un bacio alla Contessa; Il Conte, mettendosi tra la Contessa ed il paggio, riceve il bacio.; Cherubino entra da Barbarina.",
+          "stageDirectionTranslation": "trying to kiss the Countess; The Count, stepping between the Countess and the page, receives the kiss; Cherubino darts into Barbarina's room."
+        },
+        {
+          "id": "a4_s12_c8_split1",
+          "speaker": "La Contessa e Cherubino",
+          "lines": [
             {
               "id": "a4_s12_c8_l3",
               "original": "Oh cielo, il Conte!",
@@ -10773,9 +10614,7 @@ export const nozzeDiFigaroAct4: Act = {
                 }
               ]
             }
-          ],
-          "stageDirection": "volendo dar un bacio alla Contessa; Il Conte, mettendosi tra la Contessa ed il paggio, riceve il bacio.; Cherubino entra da Barbarina.",
-          "stageDirectionTranslation": "trying to kiss the Countess; The Count, stepping between the Countess and the page, receives the kiss; Cherubino darts into Barbarina's room."
+          ]
         },
         {
           "id": "a4_s12_c9",
@@ -10881,44 +10720,15 @@ export const nozzeDiFigaroAct4: Act = {
                   "meaning": "here"
                 }
               ]
-            },
-            {
-              "id": "a4_s12_c10_l3",
-              "original": "FIGARO, SUSANNA e LA CONTESSA",
-              "literal": "FIGARO, SUSANNA and THE COUNTESS",
-              "tokens": [
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                },
-                {
-                  "word": "SUSANNA",
-                  "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "LA",
-                  "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
-                },
-                {
-                  "word": "CONTESSA",
-                  "lemma": "contessa",
-                  "pos": "noun",
-                  "meaning": "Countess (Countess Almaviva / Rosina)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "crede di dar uno schiaffo al paggio e lo dà a Figaro",
+          "stageDirectionTranslation": "he thinks he is giving the page a slap and gives it to Figaro"
+        },
+        {
+          "id": "a4_s12_c10_split1",
+          "speaker": "Figaro, Susanna e la Contessa",
+          "lines": [
             {
               "id": "a4_s12_c10_l4",
               "original": "(Ah, ci ho/ha fatto un bel guadagno",
@@ -10993,9 +10803,7 @@ export const nozzeDiFigaroAct4: Act = {
                 }
               ]
             }
-          ],
-          "stageDirection": "crede di dar uno schiaffo al paggio e lo dà a Figaro",
-          "stageDirectionTranslation": "he thinks he is giving the page a slap and gives it to Figaro"
+          ]
         },
         {
           "id": "a4_s12_c11",
@@ -11546,44 +11354,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "meaning": "ardor"
                 }
               ]
-            },
-            {
-              "id": "a4_s12_c18_l5",
-              "original": "SUSANNA, LA CONTESSA e FIGARO",
-              "literal": "SUSANNA, THE COUNTESS and FIGARO",
-              "tokens": [
-                {
-                  "word": "SUSANNA",
-                  "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
-                },
-                {
-                  "word": "LA",
-                  "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
-                },
-                {
-                  "word": "CONTESSA",
-                  "lemma": "contessa",
-                  "pos": "noun",
-                  "meaning": "Countess (Countess Almaviva / Rosina)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a4_s12_c18_split1",
+          "speaker": "Susanna, la Contessa e Figaro",
+          "lines": [
             {
               "id": "a4_s12_c18_l6",
               "original": "La cieca prevenzione",
@@ -11876,44 +11653,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "meaning": "benefactor"
                 }
               ]
-            },
-            {
-              "id": "a4_s12_c20_l3",
-              "original": "SUSANNA, IL CONTE e FIGARO",
-              "literal": "SUSANNA, THE COUNT and FIGARO",
-              "tokens": [
-                {
-                  "word": "SUSANNA",
-                  "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
-                },
-                {
-                  "word": "IL",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "CONTE",
-                  "lemma": "conte",
-                  "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a4_s12_c20_split1",
+          "speaker": "Susanna, Il Conte e Figaro",
+          "lines": [
             {
               "id": "a4_s12_c20_l4",
               "original": "Va tutto a maraviglia,",
@@ -12113,32 +11859,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "meaning": "to hide / conceal"
                 }
               ]
-            },
-            {
-              "id": "a4_s12_c22_l3",
-              "original": "SUSANNA e FIGARO",
-              "literal": "SUSANNA and FIGARO",
-              "tokens": [
-                {
-                  "word": "SUSANNA",
-                  "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a4_s12_c22_split1",
+          "speaker": "Susanna e Figaro",
+          "lines": [
             {
               "id": "a4_s12_c22_l4",
               "original": "Mariti scimuniti,",
@@ -12336,38 +12063,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "meaning": "to enter"
                 }
               ]
-            },
-            {
-              "id": "a4_s12_c24_l4",
-              "original": "SUSANNA e LA CONTESSA",
-              "literal": "SUSANNA and THE COUNTESS",
-              "tokens": [
-                {
-                  "word": "SUSANNA",
-                  "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "LA",
-                  "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
-                },
-                {
-                  "word": "CONTESSA",
-                  "lemma": "contessa",
-                  "pos": "noun",
-                  "meaning": "Countess (Countess Almaviva / Rosina)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a4_s12_c24_split1",
+          "speaker": "Susanna e la Contessa",
+          "lines": [
             {
               "id": "a4_s12_c24_l5",
               "original": "I furbi sono in trappola,",
@@ -14520,32 +14222,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "meaning": "I love it"
                 }
               ]
-            },
-            {
-              "id": "a4_s14_c3_l2",
-              "original": "SUSANNA e FIGARO",
-              "literal": "SUSANNA and FIGARO",
-              "tokens": [
-                {
-                  "word": "SUSANNA",
-                  "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a4_s14_c3_split1",
+          "speaker": "Susanna e Figaro",
+          "lines": [
             {
               "id": "a4_s14_c3_l3",
               "original": "Pace, pace, mio dolce tesoro,",
@@ -14680,32 +14363,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "meaning": "wood"
                 }
               ]
-            },
-            {
-              "id": "a4_s14_c4_l2",
-              "original": "SUSANNA e FIGARO",
-              "literal": "SUSANNA and FIGARO",
-              "tokens": [
-                {
-                  "word": "SUSANNA",
-                  "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a4_s14_c4_split1",
+          "speaker": "Susanna e Figaro",
+          "lines": [
             {
               "id": "a4_s14_c4_l3",
               "original": "Questi è il Conte, alla voce il conosco.",
@@ -14936,32 +14600,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "meaning": "madam / lady (Madama Butterfly)"
                 }
               ]
-            },
-            {
-              "id": "a4_s14_c10_l2",
-              "original": "SUSANNA e FIGARO",
-              "literal": "SUSANNA and FIGARO",
-              "tokens": [
-                {
-                  "word": "SUSANNA",
-                  "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a4_s14_c10_split1",
+          "speaker": "Susanna e Figaro",
+          "lines": [
             {
               "id": "a4_s14_c10_l3",
               "original": "La commedia, idol mio, terminiamo,",
@@ -15270,32 +14915,15 @@ export const nozzeDiFigaroAct4: Act = {
                   "meaning": "ribald"
                 }
               ]
-            },
-            {
-              "id": "a4_s14_c15_l2",
-              "original": "SUSANNA e FIGARO",
-              "literal": "SUSANNA and FIGARO",
-              "tokens": [
-                {
-                  "word": "SUSANNA",
-                  "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "Susanna entra nella nicchia.",
+          "stageDirectionTranslation": "Susanna enters the niche."
+        },
+        {
+          "id": "a4_s14_c15_split1",
+          "speaker": "Susanna e Figaro",
+          "lines": [
             {
               "id": "a4_s14_c15_l3",
               "original": "Ah, corriamo, mio bene,",
@@ -15370,9 +14998,7 @@ export const nozzeDiFigaroAct4: Act = {
                 }
               ]
             }
-          ],
-          "stageDirection": "Susanna entra nella nicchia.",
-          "stageDirectionTranslation": "Susanna enters the niche."
+          ]
         },
         {
           "id": "a4_s14_c16",
@@ -15509,32 +15135,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "meaning": "lost"
                 }
               ]
-            },
-            {
-              "id": "a4_s14_c19_l2",
-              "original": "BASILIO ed ANTONIO",
-              "literal": "BASILIO and ANTONIO",
-              "tokens": [
-                {
-                  "word": "BASILIO",
-                  "lemma": "Basilio",
-                  "pos": "noun",
-                  "meaning": "Don Basilio (music teacher)"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "ANTONIO",
-                  "lemma": "Antonio",
-                  "pos": "noun",
-                  "meaning": "Antonio (gardener)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a4_s14_c19_split1",
+          "speaker": "Basilio ed Antonio",
+          "lines": [
             {
               "id": "a4_s14_c19_l3",
               "original": "Cosa avvenne?",
@@ -15664,32 +15271,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "meaning": "to see"
                 }
               ]
-            },
-            {
-              "id": "a4_s14_c20_l4",
-              "original": "BASILIO ed ANTONIO",
-              "literal": "BASILIO and ANTONIO",
-              "tokens": [
-                {
-                  "word": "BASILIO",
-                  "lemma": "Basilio",
-                  "pos": "noun",
-                  "meaning": "Don Basilio (music teacher)"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "ANTONIO",
-                  "lemma": "Antonio",
-                  "pos": "noun",
-                  "meaning": "Antonio (gardener)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a4_s14_c20_split1",
+          "speaker": "Basilio ed Antonio",
+          "lines": [
             {
               "id": "a4_s14_c20_l5",
               "original": "Son stordito, son sbalordito,",
@@ -16014,38 +15602,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "meaning": "mother"
                 }
               ]
-            },
-            {
-              "id": "a4_s14_c24_l2",
-              "original": "BASILIO, ANTONIO e FIGARO",
-              "literal": "BASILIO, ANTONIO and FIGARO",
-              "tokens": [
-                {
-                  "word": "BASILIO",
-                  "lemma": "Basilio",
-                  "pos": "noun",
-                  "meaning": "Don Basilio (music teacher)"
-                },
-                {
-                  "word": "ANTONIO",
-                  "lemma": "Antonio",
-                  "pos": "noun",
-                  "meaning": "Antonio (gardener)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a4_s14_c24_split1",
+          "speaker": "Basilio, Antonio e Figaro",
+          "lines": [
             {
               "id": "a4_s14_c24_l3",
               "original": "Madama!",
@@ -16260,62 +15823,15 @@ export const nozzeDiFigaroAct4: Act = {
                   "meaning": "to give it"
                 }
               ]
-            },
-            {
-              "id": "a4_s14_c29_l2",
-              "original": "BARTOLO, CHERUBINO, MARCELLINA, BASILIO, ANTONIO, SUSANNA e FIGARO",
-              "literal": "BARTOLO, CHERUBINO, MARCELLINA, BASILIO, ANTONIO, SUSANNA and FIGARO",
-              "tokens": [
-                {
-                  "word": "BARTOLO",
-                  "lemma": "Bartolo",
-                  "pos": "noun",
-                  "meaning": "Doctor Bartolo"
-                },
-                {
-                  "word": "CHERUBINO",
-                  "lemma": "Cherubino",
-                  "pos": "noun",
-                  "meaning": "Cherubino (the Count's page)"
-                },
-                {
-                  "word": "MARCELLINA",
-                  "lemma": "Marcellina",
-                  "pos": "noun",
-                  "meaning": "Marcellina (housekeeper)"
-                },
-                {
-                  "word": "BASILIO",
-                  "lemma": "Basilio",
-                  "pos": "noun",
-                  "meaning": "Don Basilio (music teacher)"
-                },
-                {
-                  "word": "ANTONIO",
-                  "lemma": "Antonio",
-                  "pos": "noun",
-                  "meaning": "Antonio (gardener)"
-                },
-                {
-                  "word": "SUSANNA",
-                  "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "s'inginocchiano",
+          "stageDirectionTranslation": "they kneel"
+        },
+        {
+          "id": "a4_s14_c29_split1",
+          "speaker": "Bartolo, Cherubino, Marcellina, Basilio, Antonio, Susanna e Figaro",
+          "lines": [
             {
               "id": "a4_s14_c29_l3",
               "original": "Perdono! Perdono!",
@@ -16335,9 +15851,7 @@ export const nozzeDiFigaroAct4: Act = {
                 }
               ]
             }
-          ],
-          "stageDirection": "s'inginocchiano",
-          "stageDirectionTranslation": "they kneel"
+          ]
         },
         {
           "id": "a4_s14_c30",
@@ -16423,44 +15937,15 @@ export const nozzeDiFigaroAct4: Act = {
                   "meaning": "I will get"
                 }
               ]
-            },
-            {
-              "id": "a4_s14_c31_l3",
-              "original": "BASILIO, IL CONTE e ANTONIO",
-              "literal": "BASILIO, THE COUNT and ANTONIO",
-              "tokens": [
-                {
-                  "word": "BASILIO",
-                  "lemma": "Basilio",
-                  "pos": "noun",
-                  "meaning": "Don Basilio (music teacher)"
-                },
-                {
-                  "word": "IL",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "CONTE",
-                  "lemma": "conte",
-                  "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "ANTONIO",
-                  "lemma": "Antonio",
-                  "pos": "noun",
-                  "meaning": "Antonio (gardener)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "esce dall'altra nicchia e vuole inginocchiarsi, il Conte nol permette",
+          "stageDirectionTranslation": "he comes out of the other niche and wants to kneel, the Count doesn't allow it"
+        },
+        {
+          "id": "a4_s14_c31_split1",
+          "speaker": "Basilio, Il Conte e Antonio",
+          "lines": [
             {
               "id": "a4_s14_c31_l4",
               "original": "(Oh cielo, che veggio!",
@@ -16542,9 +16027,7 @@ export const nozzeDiFigaroAct4: Act = {
                 }
               ]
             }
-          ],
-          "stageDirection": "esce dall'altra nicchia e vuole inginocchiarsi, il Conte nol permette",
-          "stageDirectionTranslation": "he comes out of the other niche and wants to kneel, the Count doesn't allow it"
+          ]
         },
         {
           "id": "a4_s14_c32",

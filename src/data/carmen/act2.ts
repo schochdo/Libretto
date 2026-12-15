@@ -19904,7 +19904,7 @@ export const carmenAct2: Act = {
             }
           ],
           "stageDirection": "Elle fait asseoir José dans un coin du théâtre. Petite danse. — Carmen, du bout des lèvres, fredonne un air qu’elle accompagne avec ses castagnettes ; José la dévore des yeux. On entend au loin, très au loin, des clairons qui sonnent la retraite. José prête l’oreille : il croit entendre les clairons, mais les castagnettes de Carmen claquent bruyamment. Il s’approche de Carmen, lui prend le bras, et l’oblige à s’arrêter.",
-          "stageDirectionTranslation": "She seats José in a corner of the stage [theater]. Little dance. — Carmen, with her lips, hums a tune accompanied by her castanets; José devours her with his eyes. In the distance, very far off, bugles sounding the retreat are heard. José listens: he thinks he hears the bugles, but Carmen's castanets click loudly. He approaches Carmen, takes her arm, and forces her to stop."
+          "stageDirectionTranslation": "She seats José in a corner of the stage. Little dance. — Carmen, with her lips, hums a tune accompanied by her castanets; José devours her with his eyes. In the distance, very far off, bugles sounding the retreat are heard. José listens: he thinks he hears the bugles, but Carmen's castanets click loudly. He approaches Carmen, takes her arm, and forces her to stop."
         },
         {
           "id": "a2_s5_c36",
@@ -21344,7 +21344,7 @@ export const carmenAct2: Act = {
             {
               "id": "a2_s5_c43_l3",
               "original": "Et voilà son amour !",
-              "literal": "And behold his love!",
+              "literal": "And there is his love!",
               "tokens": [
                 {
                   "word": "Et",
@@ -24338,7 +24338,7 @@ export const carmenAct2: Act = {
             {
               "id": "a2_s6_c4_l2",
               "original": "Ah ! fi, la belle,",
-              "literal": "Ah! fie, pretty one,",
+              "literal": "Ah! Shame on you, pretty one,",
               "tokens": [
                 {
                   "word": "Ah",

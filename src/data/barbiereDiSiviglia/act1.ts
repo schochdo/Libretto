@@ -3939,7 +3939,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l45",
               "original": "Ahimè, che furia!",
-              "literal": "Alas, what a rush!",
+              "literal": "Oh no, what a rush!",
               "tokens": [
                 {
                   "word": "Ahimè",
@@ -3964,7 +3964,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l46",
               "original": "Ahimè, che folla!",
-              "literal": "Alas, what a crowd!",
+              "literal": "Oh no, what a crowd!",
               "tokens": [
                 {
                   "word": "Ahimè",
@@ -4248,8 +4248,6 @@ export const barbiereDiSivigliaAct1: Act = {
         {
           "id": "a1_s2_c2",
           "speaker": "Figaro",
-          "stageDirection": "avanzandosi, tra sé",
-          "stageDirectionTranslation": "moving forward, among themselves",
           "lines": [
             {
               "id": "a1_s2_c2_l1",
@@ -4811,20 +4809,15 @@ export const barbiereDiSivigliaAct1: Act = {
               "original": ".",
               "literal": ".",
               "tokens": []
-            },
-            {
-              "id": "a1_s2_c2_l16",
-              "original": "CONTE",
-              "literal": "COUNT",
-              "tokens": [
-                {
-                  "word": "CONTE",
-                  "lemma": "conte",
-                  "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "avanzandosi, tra sé",
+          "stageDirectionTranslation": "moving forward, among themselves"
+        },
+        {
+          "id": "a1_s2_c2_split1",
+          "speaker": "Conte",
+          "lines": [
             {
               "id": "a1_s2_c2_l17",
               "original": "È desso, o pur m'inganno?",
@@ -12303,32 +12296,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "meaning": "found"
                 }
               ]
-            },
-            {
-              "id": "a1_s4_c50_l6",
-              "original": "CONTE e FIGARO",
-              "literal": "COUNT and FIGARO",
-              "tokens": [
-                {
-                  "word": "CONTE",
-                  "lemma": "conte",
-                  "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s4_c50_split1",
+          "speaker": "Conte e Figaro",
+          "lines": [
             {
               "id": "a1_s4_c50_l7",
               "original": "Che invenzione prelibata!",
@@ -12627,8 +12601,6 @@ export const barbiereDiSivigliaAct1: Act = {
         {
           "id": "a1_s4_c55",
           "speaker": "Figaro",
-          "stageDirection": "imitando moderatamente i moti d'un ubriaco",
-          "stageDirectionTranslation": "moderately imitating the movements of a drunk",
           "lines": [
             {
               "id": "a1_s4_c55_l1",
@@ -12789,32 +12761,15 @@ export const barbiereDiSivigliaAct1: Act = {
                   "meaning": "will trust"
                 }
               ]
-            },
-            {
-              "id": "a1_s4_c55_l5",
-              "original": "CONTE e FIGARO",
-              "literal": "COUNT and FIGARO",
-              "tokens": [
-                {
-                  "word": "CONTE",
-                  "lemma": "conte",
-                  "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "imitando moderatamente i moti d'un ubriaco",
+          "stageDirectionTranslation": "moderately imitating the movements of a drunk"
+        },
+        {
+          "id": "a1_s4_c55_split1",
+          "speaker": "Conte e Figaro",
+          "lines": [
             {
               "id": "a1_s4_c55_l6",
               "original": "Che invenzione",
@@ -16064,7 +16019,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s6_c7_l1",
               "original": "In sepoltura? ... ohibò!",
-              "literal": "In a tomb?... Fie!",
+              "literal": "In a tomb?... Ugh!",
               "tokens": [
                 {
                   "word": "In",
@@ -28430,13 +28385,11 @@ export const barbiereDiSivigliaAct1: Act = {
         {
           "id": "a1_s13_c23",
           "speaker": "Rosina",
-          "stageDirection": "piano",
-          "stageDirectionTranslation": "plan",
           "lines": [
             {
               "id": "a1_s13_c23_l1",
               "original": "Ohimè, ci guarda!",
-              "literal": "Alas, he is watching us!",
+              "literal": "Oh no, he is watching us!",
               "tokens": [
                 {
                   "word": "Ohimè",
@@ -28470,32 +28423,15 @@ export const barbiereDiSivigliaAct1: Act = {
                   "meaning": "prudence, caution, carefulness"
                 }
               ]
-            },
-            {
-              "id": "a1_s13_c23_l3",
-              "original": "CONTE e ROSINA",
-              "literal": "COUNT and ROSINA",
-              "tokens": [
-                {
-                  "word": "CONTE",
-                  "lemma": "conte",
-                  "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "ROSINA",
-                  "lemma": "Rosina",
-                  "pos": "noun",
-                  "meaning": "Rosina (ward of Bartolo)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "piano",
+          "stageDirectionTranslation": "plan"
+        },
+        {
+          "id": "a1_s13_c23_split1",
+          "speaker": "Conte e Rosina",
+          "lines": [
             {
               "id": "a1_s13_c23_l4",
               "original": "Cento smanie io sento addosso.",
@@ -29942,8 +29878,6 @@ export const barbiereDiSivigliaAct1: Act = {
         {
           "id": "a1_s13_c39",
           "speaker": "Don Bartolo",
-          "stageDirection": "Le strappa il foglio con violenza.",
-          "stageDirectionTranslation": "He violently tears the paper from her.",
           "lines": [
             {
               "id": "a1_s13_c39_l1",
@@ -30129,32 +30063,15 @@ export const barbiereDiSivigliaAct1: Act = {
                   "meaning": "brutishness, bestiality, brutality / nonsense"
                 }
               ]
-            },
-            {
-              "id": "a1_s13_c39_l6",
-              "original": "ROSINA e CONTE",
-              "literal": "ROSINA and COUNT",
-              "tokens": [
-                {
-                  "word": "ROSINA",
-                  "lemma": "Rosina",
-                  "pos": "noun",
-                  "meaning": "Rosina (ward of Bartolo)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "CONTE",
-                  "lemma": "conte",
-                  "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "Le strappa il foglio con violenza.",
+          "stageDirectionTranslation": "He violently tears the paper from her."
+        },
+        {
+          "id": "a1_s13_c39_split1",
+          "speaker": "Rosina e Conte",
+          "lines": [
             {
               "id": "a1_s13_c39_l7",
               "original": "Bravo, bravo il mammalucco",
@@ -31810,32 +31727,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "meaning": "devil"
                 }
               ]
-            },
-            {
-              "id": "a1_s14_c18_l2",
-              "original": "FIGARO e BASILIO",
-              "literal": "FIGARO and BASILIO",
-              "tokens": [
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "BASILIO",
-                  "lemma": "Basilio",
-                  "pos": "noun",
-                  "meaning": "Don Basilio (music teacher)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s14_c18_split1",
+          "speaker": "Figaro e Basilio",
+          "lines": [
             {
               "id": "a1_s14_c18_l3",
               "original": "L'avete fatta!",
@@ -32240,32 +32138,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "meaning": "water down"
                 }
               ]
-            },
-            {
-              "id": "a1_s15_c3_l3",
-              "original": "BERTA e BASILIO",
-              "literal": "BERTA and BASILIO",
-              "tokens": [
-                {
-                  "word": "BERTA",
-                  "lemma": "Berta",
-                  "pos": "noun",
-                  "meaning": "Berta (governess)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "BASILIO",
-                  "lemma": "Basilio",
-                  "pos": "noun",
-                  "meaning": "Don Basilio (music teacher)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s15_c3_split1",
+          "speaker": "Berta e Basilio",
+          "lines": [
             {
               "id": "a1_s15_c3_l4",
               "original": "Fa un inferno di rumore,",
@@ -32947,44 +32826,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "meaning": "amazement, astonishment / stupor"
                 }
               ]
-            },
-            {
-              "id": "a1_s15_c7_l5",
-              "original": "BARTOLO, ROSINA, BASILIO e BERTA",
-              "literal": "BARTOLO, ROSINA, BASILIO, and BERTA",
-              "tokens": [
-                {
-                  "word": "BARTOLO",
-                  "lemma": "Bartolo",
-                  "pos": "noun",
-                  "meaning": "Doctor Bartolo"
-                },
-                {
-                  "word": "ROSINA",
-                  "lemma": "Rosina",
-                  "pos": "noun",
-                  "meaning": "Rosina (ward of Bartolo)"
-                },
-                {
-                  "word": "BASILIO",
-                  "lemma": "Basilio",
-                  "pos": "noun",
-                  "meaning": "Don Basilio (music teacher)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "BERTA",
-                  "lemma": "Berta",
-                  "pos": "noun",
-                  "meaning": "Berta (governess)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s15_c7_split1",
+          "speaker": "Bartolo, Rosina, Basilio e Berta",
+          "lines": [
             {
               "id": "a1_s15_c7_l6",
               "original": "Freddo(a) ed immobile",

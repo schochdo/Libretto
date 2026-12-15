@@ -4,14 +4,14 @@ export const tannhaeuserAct1: Act = {
   "actNumber": 1,
   "title": "Act I",
   "originalSetting": "Erster Aufzug: Das Innere des Hörselberges bei Eisenach (der Venusberg); hernach ein Tal vor der Wartburg.",
-  "setting": "Act I: The interior of the Hörselberg near Eisenach (the Venusberg); afterwards a valley before the Wartburg.",
+  "setting": "Act I: Inside the Hörselberg near Eisenach (the Venusberg); later, a valley below the Wartburg.",
   "scenes": [
     {
       "sceneNumber": 1,
       "title": "Im Venusberg (Bacchanal und Sirenenchor)",
       "titleTranslation": "In the Venusberg (Bacchanale and Chorus of Sirens)",
       "originalDescription": "Die Bühne stellt das Innere des Venusberges (Hörselberges bei Eisenach) dar. Weite Grotte, welche sich im Hintergrunde durch eine Biegung nach rechts wie unabsehbar dahinzieht. Aus einer zerklüfteten Öffnung, durch welche mattes Tageslicht hereinscheint, stürzt sich die ganze Höhe der Grotte entlang ein grünlicher Wasserfall herab, wild über Gestein schäumend; aus dem Becken welches das Wasser auffängt, fliesst nach dem ferneren Hintergrunde der Bach hin, welcher dort sich zu einem See sammelt, in welchem man die Gestalten badender Najaden und an dessen Ufern gelagerte Sirenen gewahrt. Zu beiden Seiten der Grotte Felsenvorsprünge von unregelmässiger Form, mit wunderbaren, korallenartigen, tropischen Gewächsen bewachsen. Vor einer nach links aufwärts sich dehnenden Grottenöffnung, aus welcher ein zarter rosiger Dämmer herausscheint, liegt im Vordergrunde Venus auf einem reichen Lager, vor ihr, das Haupt in ihrem Schosse, die Harfe zur Seite, Tannhäuser, halb knieend. Das Lager umgeben, in reizender Verschlingung gelagert, die drei Grazien. Zur Seite und hinter dem Lager zahlreiche schlafende Amoretten, wild über und nebeneinander gelagert, einen verworrenen Knäuel bilden, wie Kinder, die, von einer Balgerei ermattet, eingeschlafen sind. Der ganze Vordergrund ist von einem zauberhaften, von unten her durchscheinenden, rötlichen Lichte beleuchtet, durch welches das Smaragdgrün des Wasserfalles, mit dem Weiss seiner schäumenden Wellen, stark durchbricht. Der ferne Hintergrund mit den Seeufern ist von einem verklärt blauen Dufte mondscheinartig erhellt.\n\nBeim Aufzuge des Vorhanges sind, auf den erhöhten Vorsprüngen mit Bechern, noch die Jünglinge gelagert, welche jetzt sofort den verlockenden Winken der Nymphen folgen und zu diesen hinabeilen; die Nymphen hatten um das schäumende Becken des Wasserfalles den auffordernden Reigen begonnen, welcher die Jünglinge zu ihnen führen sollte: die Paare finden und mischen sich; Suchen, Fliehen und reizendes Necken beleben den Tanz. Aus dem fernen Hintergrunde naht ein Zug von Bacchantinnen, welcher durch die Reihen der liebenden Paare, zu wilder Lust auffordernd, daherbraust. Durch Gebärden begeisterter Trunkenheit reizen die Bacchantinnen die Liebenden zu wachsender Ausgelassenheit auf. Die Berauschten stürzen sich in brünstige Liebesumarmungen. Satyre und Faune sind aus den Klüften erschienen und drängen sich jetzt mit ihrem Tanze zwischen die Bacchanten und liebenden Paare. Sie vermehren durch ihre Jagd auf die Nymphen die Verwirrung; der allgemeine Taumel steigert sich zur höchsten Wut.\n\nHier, beim Ausbruch der höchsten Raserei, erheben sich entsetzt die drei Grazien. Sie suchen den Wütenden Einhalt zu tun und sie zu entfernen. Machtlos fürchten sie selbst mit fortgerissen zu werden: sie wenden sich zu den schlafenden Amoretten, rütteln sie auf und jagen sie in die Höhe. Diese flattern wie eine Schar Vögel aufwärts auseinander, nehmen in der Höhe, wie in Schlachtordnung, den ganzen Raum der Höhle ein und schiessen von da herab einen unaufhörlichen Hagel von Pfeilen auf das Getümmel in der Tiefe. Die Verwundeten lassen, von mächtigem Liebessehnen ergriffen, vom rasenden Tanze ab und sinken in Ermattung. Die Grazien bemächtigen sich der Verwundeten und suchen, indem sie die Trunkenen zu Paaren fügen, sie mit sanfter Gewalt nach dem Hintergrunde zu zerstreuen. Dort nach den verschiedensten Richtungen hin, entfernen sich, teils auch von der Höhe herab durch die Amoretten verfolgt, die Bacchanten, Faunen, Satyren, Nymphen und Jünglinge.\n\nEin immer dichterer rosiger Duft senkt sich herab: in ihm verschwinden zuerst die Amoretten, dann bedeckt er den ganzen Hintergrund, so dass endlich, ausser Venus und Tannhäuser, nur noch die drei Grazien sichtbar zurückbleiben. Diese wenden sich jetzt nach dem Vordergrunde zurück; in anmutigen Verschlingungen nahen sie sich Venus, ihr gleichsam von dem Siege berichtend, den sie über die wilden Leidenschaften der Untertanen ihres Reiches gewonnen. Venus blickt dankend zu ihnen. (Der dichte Duft im Hintergrunde zerteilt sich: ein Nebelbild zeigt die Entführung der Europa, welche auf dem Rücken des mit Blumen geschmückten weissen Stieres, von Tritonen und Nereïden geleitet, durch das blaue Meer dahinfährt.)",
-      "description": "The stage represents the interior of the Venusberg (Hörselberg near Eisenach). A vast subterranean grotto, curving off to the right in the background as if stretching into the infinite distance. Through a rugged cleft in the rocks, where dim daylight filters in, a greenish waterfall plunges down the entire height of the grotto, foaming wildly over boulders; from the basin catching the spray, a brook flows toward the distant background, forming a lake where the figures of bathing Naiads and, reclining along its shores, Sirens are visible. On both sides of the grotto are rocky ledges of irregular form, overgrown with wondrous, coral-like tropical vegetation. In the foreground, before an opening of the grotto extending upward to the left from which a delicate rosy glow shines forth, Venus reclines upon a sumptuous couch; before her, his head resting in her lap, his harp beside him, half-kneeling, is Tannhäuser. Surrounding the couch, reclining in charming intertwining embrace, are the three Graces. Beside and behind the couch are numerous sleeping Cupids, clustered wildly over and beside one another in a tangled knot, like children who have fallen asleep exhausted from a playful scuffle. The entire foreground is illuminated by an enchanted reddish light shining through from below, against which the emerald green of the waterfall and the white of its foaming surges contrast vividly. The distant background with the lakeshores is illumined in the manner of moonlight by a transfigured, glowing blue haze.\n\n—As the curtain rises, youths holding drinking goblets are still reclining on the elevated rock ledges; they now promptly follow the seductive beckonings of the Nymphs and hasten down to them; around the foaming basin of the waterfall, the Nymphs have begun the enticing round dance that is to lure the youths to them: the couples find and mingle with one another; seeking, fleeing, and charming coquetry animate the dance. From the distant background approaches a train of Bacchantes, sweeping tempestuously through the ranks of the loving couples and inciting them to wild wantonness. Through gestures of ecstatic frenzy, the Bacchantes provoke the lovers to ever-greater abandon. The intoxicated throng surrenders to passionate, ardent embraces of love. Satyrs and fauns have appeared from the chasms and now intrude with their dance between the bacchantes and loving couples. Chasing after the nymphs, they intensify the chaos; the general intoxication mounts to the utmost delirium.\n\nHere, at the outbreak of the wild frenzy, the three Graces rise in consternation. They seek to restrain the raging revelers and disperse them. Feeling powerless and fearing they will be swept away themselves, they turn to the sleeping Cupids, shake them awake, and drive them aloft. These flutter upward and disperse like a flock of birds, occupying the entire upper vault of the cavern in battle array, and shower down an incessant hail of arrows upon the tumult below. The wounded, seized by a mighty yearning of love, desist from their frantic dance and sink down in exhaustion. The Graces take charge of the wounded and, pairing off the intoxicated revelers, seek to disperse them with gentle constraint toward the background. There, departing in all directions, partly pursued from above by the Cupids, the bacchantes, fauns, satyrs, nymphs, and youths withdraw.\n\nAn ever-denser rosy mist descends: first the Cupids disappear into it, then it veils the entire background so that at last, apart from Venus and Tannhäuser, only the three Graces remain visible. These now turn back toward the foreground; in graceful intertwining postures they approach Venus, as if reporting to her the victory they have won over the wild passions of the subjects of her realm. Venus looks upon them with grateful eyes. (The dense mist in the background parts: a visionary tableau reveals the Abduction of Europa, who, carried upon the back of the flower-adorned white bull and guided by Tritons and Nereids, rides across the blue sea.)",
+      "description": "The stage represents the interior of the Venusberg (Hörselberg near Eisenach). It is a vast grotto curving off to the right in the background as if stretching endlessly into the distance. Through a rugged cleft in the rocks, where dim daylight filters in, a greenish waterfall plunges down the entire height of the grotto, foaming wildly over boulders; from the basin catching the spray, a brook flows toward the far background, gathering into a lake where bathing Naiads and Sirens reclining along the shores can be seen. On both sides of the grotto are jagged rock ledges overgrown with extraordinary, coral-like tropical plants. In the foreground, in front of a grotto opening rising to the left from which a delicate rosy glow shines out, Venus lies on a rich couch; before her, half-kneeling with his head in her lap and his harp beside him, is Tannhäuser. Around the couch, the three Graces rest in graceful poses. Beside and behind the couch, numerous sleeping Cupids lie piled over and beside one another in a tangled heap, like children who have fallen asleep exhausted from a rough-and-tumble game. The entire foreground is lit by an enchanted reddish light shining up from below, against which the emerald green of the waterfall and the white of its foaming waves stand out sharply. The far background with the lakeshores is lit like moonlight by a radiant blue haze.\n\nWhen the curtain rises, youths with drinking goblets are still resting on the raised ledges; they immediately follow the nymphs' seductive gestures and hurry down to them; around the foaming basin of the waterfall, the nymphs have begun an enticing round dance to lure the youths over: the couples find and mingle with one another; seeking, fleeing, and charming teasing enliven the dance. From the far background, a procession of Bacchantes sweeps tempestuously through the ranks of the loving couples, urging them to wild abandon. With gestures of ecstatic frenzy, the Bacchantes rouse the lovers to growing excess. The intoxicated crowd plunges into passionate embraces. Satyrs and fauns have emerged from the chasms and now force their way into the dance between the bacchantes and the loving couples. Chasing after the nymphs, they heighten the chaos; the general frenzy escalates to the highest pitch.\n\nHere, at the outbreak of this wild madness, the three Graces rise in alarm. They try to stop the raging revelers and drive them away. Powerless, and fearing they will be swept up themselves, they turn to the sleeping Cupids, shake them awake, and drive them up into the air. The Cupids flutter upward and spread out like a flock of birds, filling the entire upper vault of the cavern as if in battle formation, and rain down an endless hail of arrows onto the commotion below. Seized by a powerful longing for love, the wounded leave off their frantic dance and sink down in exhaustion. The Graces take charge of the wounded and, pairing off the intoxicated revelers, gently guide them away toward the background. There, scattering in every direction—some still pursued from above by the Cupids—the bacchantes, fauns, satyrs, nymphs, and youths withdraw.\n\nAn ever-denser rosy mist descends: first the Cupids vanish into it, then it covers the entire background so that at last, apart from Venus and Tannhäuser, only the three Graces remain visible. They now turn back toward the foreground; in graceful intertwining movements they approach Venus, as if reporting to her the victory they have won over the wild passions of her realm's subjects. Venus looks at them gratefully. (The thick mist in the background parts: a vision shows the abduction of Europa, who rides across the blue sea on the back of a flower-garlanded white bull, escorted by Tritons and Nereids.)",
       "cues": [
         {
           "id": "a1_s1_c2",
@@ -23,7 +23,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s1_c2_l1",
               "original": "Naht euch dem Strande!",
-              "literal": "Approach the shore!",
+              "literal": "Draw near to the shore!",
               "tokens": [
                 {
                   "word": "Naht euch",
@@ -43,7 +43,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s1_c2_l2",
               "original": "Naht euch dem Lande,",
-              "literal": "Approach the land,",
+              "literal": "Come near to the land,",
               "tokens": [
                 {
                   "word": "Naht euch",
@@ -83,7 +83,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s1_c2_l4",
               "original": "glühender Liebe",
-              "literal": "of glowing love",
+              "literal": "of burning love,",
               "tokens": [
                 {
                   "word": "glühender",
@@ -103,7 +103,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s1_c2_l5",
               "original": "selig Erbarmen",
-              "literal": "blessed mercy",
+              "literal": "blissful compassion",
               "tokens": [
                 {
                   "word": "selig",
@@ -123,7 +123,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s1_c2_l6",
               "original": "still' eure Triebe!",
-              "literal": "shall soothe your desires!",
+              "literal": "will satisfy your desires!",
               "tokens": [
                 {
                   "word": "still'",
@@ -162,7 +162,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s1_c4_l1",
               "original": "Naht euch dem Strande!",
-              "literal": "Approach the shore!",
+              "literal": "Draw near to the shore!",
               "tokens": [
                 {
                   "word": "Naht euch",
@@ -182,7 +182,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s1_c4_l2",
               "original": "Naht euch dem Lande!",
-              "literal": "Approach the land!",
+              "literal": "Come near to the land!",
               "tokens": [
                 {
                   "word": "Naht euch",
@@ -232,7 +232,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c2_l1",
               "original": "Geliebter, sag, wo weilt dein Sinn?",
-              "literal": "Beloved, say, where tarries your mind?",
+              "literal": "Beloved, tell me, where are your thoughts wandering?",
               "tokens": [
                 {
                   "word": "Geliebter",
@@ -300,7 +300,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c4_l1",
               "original": "O, dass ich nun erwachte!",
-              "literal": "Oh, that I might now awake!",
+              "literal": "Oh, if only I could wake up now!",
               "tokens": [
                 {
                   "word": "dass",
@@ -334,7 +334,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c5_l1",
               "original": "Sag mir, was dich mühet!",
-              "literal": "Tell me, what troubles you!",
+              "literal": "Tell me what is troubling you!",
               "tokens": [
                 {
                   "word": "Sag",
@@ -366,7 +366,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c6_l1",
               "original": "Im Traum war mir's als hörte ich",
-              "literal": "In a dream it seemed to me as though I heard —",
+              "literal": "In my dream it seemed as if I heard",
               "tokens": [
                 {
                   "word": "Traum",
@@ -392,7 +392,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c6_l2",
               "original": "was meinem Ohr so lange fremd!",
-              "literal": "what has so long been strange to my ear! —",
+              "literal": "what has been unfamiliar to my ears for so long!",
               "tokens": [
                 {
                   "word": "meinem Ohr",
@@ -418,7 +418,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c6_l3",
               "original": "als hörte ich der Glocken frohes Geläute!",
-              "literal": "as though I heard the joyful ringing of bells!",
+              "literal": "As if I heard the joyful ringing of bells!",
               "tokens": [
                 {
                   "word": "hörte",
@@ -450,7 +450,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c6_l4",
               "original": "O sag, wie lange hört' ich's doch nicht mehr?",
-              "literal": "Oh say, how long have I heard it no more?",
+              "literal": "Oh tell me, how long has it been since I heard them?",
               "tokens": [
                 {
                   "word": "sag",
@@ -490,7 +490,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c7_l1",
               "original": "Was fasst dich an?",
-              "literal": "What seizes you?",
+              "literal": "What has come over you?",
               "tokens": [
                 {
                   "word": "fasst ... an",
@@ -510,7 +510,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c7_l2",
               "original": "Wohin verlierst du dich?",
-              "literal": "Where are you losing yourself?",
+              "literal": "Where are you drifting off to?",
               "tokens": [
                 {
                   "word": "Wohin",
@@ -545,7 +545,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c9_l1",
               "original": "Die Zeit, die hier ich verweil',",
-              "literal": "The time that I linger here,",
+              "literal": "The time I have spent here,",
               "tokens": [
                 {
                   "word": "Die Zeit",
@@ -609,7 +609,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c9_l3",
               "original": "Tage, Monde gibt's für mich nicht mehr;",
-              "literal": "Days, months exist for me no longer;",
+              "literal": "days and months no longer exist for me;",
               "tokens": [
                 {
                   "word": "Tage",
@@ -641,7 +641,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c9_l4",
               "original": "denn nicht mehr sehe ich die Sonne,",
-              "literal": "for no longer do I see the sun,",
+              "literal": "for I no longer see the sun,",
               "tokens": [
                 {
                   "word": "denn",
@@ -673,7 +673,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c9_l5",
               "original": "nicht mehr des Himmels freundliche Gestirne;",
-              "literal": "no longer heaven's friendly stars;",
+              "literal": "no longer the friendly stars of heaven;",
               "tokens": [
                 {
                   "word": "des Himmels",
@@ -699,7 +699,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c9_l6",
               "original": "den Halm seh' ich nicht mehr, der frisch ergrünend",
-              "literal": "the blade of grass I see no more, which, freshly greening,",
+              "literal": "I no longer see the blade of grass, turning fresh and green,",
               "tokens": [
                 {
                   "word": "den Halm",
@@ -732,7 +732,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c9_l7",
               "original": "den neuen Sommer bringt;",
-              "literal": "brings the new summer;",
+              "literal": "that brings the new summer;",
               "tokens": [
                 {
                   "word": "den neuen",
@@ -758,7 +758,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c9_l8",
               "original": "die Nachtigall hör' ich nicht mehr,",
-              "literal": "the nightingale I hear no more,",
+              "literal": "I no longer hear the nightingale",
               "tokens": [
                 {
                   "word": "die Nachtigall",
@@ -784,7 +784,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c9_l9",
               "original": "die mir den Lenz verkünde.",
-              "literal": "that proclaims the spring to me.",
+              "literal": "that announces spring to me.",
               "tokens": [
                 {
                   "word": "die",
@@ -816,7 +816,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c9_l10",
               "original": "Hör' ich sie nie, seh' ich sie niemals mehr?",
-              "literal": "Shall I never hear them, see them nevermore?",
+              "literal": "Will I never hear them, never see them again?",
               "tokens": [
                 {
                   "word": "nie",
@@ -850,7 +850,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c10_l1",
               "original": "Ha! Was vernehm' ich? Welch' tör'ge Klagen!",
-              "literal": "Ha! What do I hear? What foolish laments!",
+              "literal": "Ha! What am I hearing? What foolish complaints!",
               "tokens": [
                 {
                   "word": "vernehm'",
@@ -882,7 +882,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c10_l2",
               "original": "Bist du so bald der holden Wunder müde,",
-              "literal": "Are you so soon weary of the gracious wonders,",
+              "literal": "Are you already tired of the lovely wonders",
               "tokens": [
                 {
                   "word": "so bald",
@@ -914,7 +914,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c10_l3",
               "original": "die meine Liebe dir bereitet?",
-              "literal": "that my love prepared for you?",
+              "literal": "that my love prepares for you?",
               "tokens": [
                 {
                   "word": "die",
@@ -946,7 +946,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c10_l4",
               "original": "Oder wie? könnt'ein Gott zu sein so sehr dich reu'n?",
-              "literal": "Or what? Could being a god cause you so much regret?",
+              "literal": "Or what—could you regret being a god so much?",
               "tokens": [
                 {
                   "word": "Oder wie",
@@ -978,7 +978,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c10_l5",
               "original": "Hast du so bald vergessen, wie du einst",
-              "literal": "Have you so soon forgotten how you once",
+              "literal": "Have you forgotten so soon how you once",
               "tokens": [
                 {
                   "word": "so bald",
@@ -1004,7 +1004,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c10_l6",
               "original": "gelitten, während jetzt du dich erfreust?",
-              "literal": "suffered, whereas now you rejoice?",
+              "literal": "suffered, while now you live in delight?",
               "tokens": [
                 {
                   "word": "gelitten",
@@ -1044,7 +1044,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c11_l1",
               "original": "Mein Sänger, auf!",
-              "literal": "My singer, arise!",
+              "literal": "Rise up, my minstrel!",
               "tokens": [
                 {
                   "word": "Sänger",
@@ -1072,7 +1072,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c12_l1",
               "original": "Auf, und ergreif' deine Harfe;",
-              "literal": "Arise, and take up your harp;",
+              "literal": "Up, and take your harp;",
               "tokens": [
                 {
                   "word": "Auf",
@@ -1098,7 +1098,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c12_l2",
               "original": "die Liebe fei're, die so herrlich du besingst,",
-              "literal": "celebrate love, which you sing so gloriously,",
+              "literal": "celebrate the love you sing of so gloriously,",
               "tokens": [
                 {
                   "word": "die Liebe",
@@ -1130,7 +1130,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c12_l3",
               "original": "dass du der Liebe Göttin selber dir gewannst!",
-              "literal": "that you won for yourself love's goddess herself!",
+              "literal": "so much so that you won the goddess of love herself!",
               "tokens": [
                 {
                   "word": "der Liebe",
@@ -1203,7 +1203,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c13_l1",
               "original": "Dir töne Lob! die Wunder sei'n gepriesen,",
-              "literal": "To you resound praise! Praised be the wonders,",
+              "literal": "May praise ring out to you! May the wonders be praised",
               "tokens": [
                 {
                   "word": "Dir",
@@ -1235,7 +1235,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c13_l2",
               "original": "die deine Macht mir Glücklichem erschuf!",
-              "literal": "that your power created for me, happy one!",
+              "literal": "that your power created for fortunate me!",
               "tokens": [
                 {
                   "word": "die",
@@ -1299,7 +1299,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c13_l4",
               "original": "erheb' mein Lied in lautem Jubelruf!",
-              "literal": "may my song extol in a loud cry of jubilation!",
+              "literal": "my song exalts in a loud cry of joy!",
               "tokens": [
                 {
                   "word": "erheb'",
@@ -1331,7 +1331,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c13_l5",
               "original": "Nach Freude, ach! nach herrlichem Geniessen",
-              "literal": "For joy, for glorious enjoyment",
+              "literal": "For joy, ah, for glorious pleasure",
               "tokens": [
                 {
                   "word": "Nach Freude",
@@ -1363,7 +1363,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c13_l6",
               "original": "verlangt' mein Herz, es dürstete mein Sinn:",
-              "literal": "my heart yearned, my soul thirsted:",
+              "literal": "my heart longed, my senses thirsted:",
               "tokens": [
                 {
                   "word": "verlangt'",
@@ -1395,7 +1395,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c13_l7",
               "original": "da, was nur Göttern einstens du erwiesen,",
-              "literal": "then, what once you granted only to gods,",
+              "literal": "then, what you once granted only to gods,",
               "tokens": [
                 {
                   "word": "da",
@@ -1427,7 +1427,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c13_l8",
               "original": "gab deine Gunst mir Sterblichem dahin.",
-              "literal": "your favor bestowed upon mortal me.",
+              "literal": "your favor gave away to mortal me.",
               "tokens": [
                 {
                   "word": "gab ... dahin",
@@ -1453,7 +1453,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c13_l9",
               "original": "Doch sterblich, ach! bin ich geblieben,",
-              "literal": "Yet mortal, have I remained,",
+              "literal": "Yet mortal, ah, I have remained,",
               "tokens": [
                 {
                   "word": "Doch",
@@ -1479,7 +1479,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c13_l10",
               "original": "und übergross ist mir dein Lieben;",
-              "literal": "and all too great for me is your loving;",
+              "literal": "and your love is overwhelming for me;",
               "tokens": [
                 {
                   "word": "übergross",
@@ -1505,7 +1505,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c13_l11",
               "original": "wenn stets ein Gott geniessen kann,",
-              "literal": "if a god can always enjoy,",
+              "literal": "while a god can always enjoy pleasure,",
               "tokens": [
                 {
                   "word": "wenn",
@@ -1557,7 +1557,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c13_l13",
               "original": "nicht Lust allein liegt mir am Herzen,",
-              "literal": "not pleasure alone lies at my heart,",
+              "literal": "pleasure alone is not all my heart desires,",
               "tokens": [
                 {
                   "word": "Lust",
@@ -1583,7 +1583,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c13_l14",
               "original": "aus Freuden sehn'ich mich nach Schmerzen.",
-              "literal": "out of joy I yearn for pain.",
+              "literal": "out of joy I long for pain.",
               "tokens": [
                 {
                   "word": "Freuden",
@@ -1609,7 +1609,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c13_l15",
               "original": "Aus deinem Reiche muss ich fliehn,",
-              "literal": "From your realm I must flee,",
+              "literal": "I must flee from your realm,",
               "tokens": [
                 {
                   "word": "Reiche",
@@ -1635,7 +1635,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c13_l16",
               "original": "o Königin!",
-              "literal": "o Queen!",
+              "literal": "oh Queen!",
               "tokens": [
                 {
                   "word": "o",
@@ -1654,7 +1654,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c13_l17",
               "original": "Göttin, lass' mich ziehn!",
-              "literal": "Goddess, let me depart!",
+              "literal": "Goddess, let me go!",
               "tokens": [
                 {
                   "word": "Göttin",
@@ -1688,7 +1688,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c14_l1",
               "original": "Was muss ich hören?",
-              "literal": "What must I hear?",
+              "literal": "What do I have to hear?",
               "tokens": [
                 {
                   "word": "Was",
@@ -1713,7 +1713,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c14_l2",
               "original": "Welch ein Sang!",
-              "literal": "What a song!",
+              "literal": "What kind of song is this!",
               "tokens": [
                 {
                   "word": "Welch ein",
@@ -1732,7 +1732,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c14_l3",
               "original": "Welch trübem Ton verfällt dein Lied?",
-              "literal": "To what gloomy tone does your song decline?",
+              "literal": "Into what gloomy tone is your song falling?",
               "tokens": [
                 {
                   "word": "trübem",
@@ -1764,7 +1764,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c14_l4",
               "original": "Wohin floh die Begeistrung dir,",
-              "literal": "Where fled your inspiration,",
+              "literal": "Where has your inspiration fled,",
               "tokens": [
                 {
                   "word": "Wohin",
@@ -1796,7 +1796,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c14_l5",
               "original": "die Wonnesang dir nur gebot?",
-              "literal": "which commanded of you only songs of bliss?",
+              "literal": "that once inspired only songs of bliss?",
               "tokens": [
                 {
                   "word": "die",
@@ -1822,7 +1822,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c14_l6",
               "original": "Was ist's? Worin war meine Liebe lässig.",
-              "literal": "What is it? In what was my love negligent?",
+              "literal": "What is it? How was my love neglectful?",
               "tokens": [
                 {
                   "word": "Worin",
@@ -1848,7 +1848,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c14_l7",
               "original": "Geliebter, wessen klagest du mich an?",
-              "literal": "Beloved, of what do you accuse me?",
+              "literal": "Beloved, what are you accusing me of?",
               "tokens": [
                 {
                   "word": "Geliebter",
@@ -1913,7 +1913,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c15_l2",
               "original": "Beglückt für immer, wer bei dir geweilt!",
-              "literal": "Blessed forever, whoever has dwelled with you!",
+              "literal": "Blessed forever is whoever has stayed with you!",
               "tokens": [
                 {
                   "word": "Beglückt",
@@ -1946,7 +1946,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c15_l3",
               "original": "Ewig beneidet, wer mit warmen Trieben",
-              "literal": "Ever envied, whoever with ardent desires",
+              "literal": "Eternally envied is whoever with warm passion",
               "tokens": [
                 {
                   "word": "Ewig",
@@ -1978,7 +1978,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c15_l4",
               "original": "in deinen Armen Götterglut geteilt!",
-              "literal": "shared divine ardor in your arms!",
+              "literal": "has shared divine fire in your arms!",
               "tokens": [
                 {
                   "word": "in deinen Armen",
@@ -2030,7 +2030,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c15_l6",
               "original": "die Zauber aller Wonnen atm' ich hier;",
-              "literal": "the enchantments of all delights I breathe here;",
+              "literal": "I breathe the magic of every delight here;",
               "tokens": [
                 {
                   "word": "die Zauber",
@@ -2062,7 +2062,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c15_l7",
               "original": "kein Land der weiten Erde bietet Gleiches,",
-              "literal": "no land on the wide earth offers the like,",
+              "literal": "no land on the wide earth offers anything equal,",
               "tokens": [
                 {
                   "word": "kein Land",
@@ -2094,7 +2094,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c15_l8",
               "original": "was sie besitzt, scheint leicht entbehrlich dir.",
-              "literal": "what it possesses seems easily dispensable to you.",
+              "literal": "whatever it possesses seems easy for you to do without.",
               "tokens": [
                 {
                   "word": "was",
@@ -2132,7 +2132,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c15_l9",
               "original": "Doch ich aus diesen ros'gen Düften",
-              "literal": "Yet I, from these rosy fragrances,",
+              "literal": "Yet from these rosy fragrances, I",
               "tokens": [
                 {
                   "word": "Doch",
@@ -2190,7 +2190,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c15_l11",
               "original": "nach unsres Himmels klarem Blau,",
-              "literal": "for our heaven's clear blue,",
+              "literal": "for the clear blue of our sky,",
               "tokens": [
                 {
                   "word": "unsres Himmels",
@@ -2216,7 +2216,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c15_l12",
               "original": "nach unserm frischen Grün der Au',",
-              "literal": "for our fresh green of the meadow,",
+              "literal": "for the fresh green of our meadows,",
               "tokens": [
                 {
                   "word": "unserm frischen",
@@ -2242,7 +2242,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c15_l13",
               "original": "nach unsrer Vöglein liebem Sange,",
-              "literal": "for our little birds' lovely song,",
+              "literal": "for the sweet singing of our little birds,",
               "tokens": [
                 {
                   "word": "unsrer Vöglein",
@@ -2268,7 +2268,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c15_l14",
               "original": "nach unsrer Glocken trautem Klange:",
-              "literal": "for our bells' familiar sound:",
+              "literal": "for the familiar ringing of our bells:",
               "tokens": [
                 {
                   "word": "unsrer Glocken",
@@ -2294,7 +2294,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c15_l15",
               "original": "aus deinem Reiche muss ich fliehn!",
-              "literal": "from your realm I must flee!",
+              "literal": "I must flee from your realm!",
               "tokens": [
                 {
                   "word": "Reiche",
@@ -2319,7 +2319,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c15_l16",
               "original": "O Königin!",
-              "literal": "O Queen!",
+              "literal": "Oh Queen!",
               "tokens": [
                 {
                   "word": "O",
@@ -2339,7 +2339,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c15_l17",
               "original": "Göttin, lass' mich ziehn!",
-              "literal": "Goddess, let me depart!",
+              "literal": "Goddess, let me go!",
               "tokens": [
                 {
                   "word": "Göttin",
@@ -2373,7 +2373,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c16_l1",
               "original": "Treuloser! weh! was lässest du mich hören?",
-              "literal": "Faithless one! Oh no! What do you let me hear?",
+              "literal": "Unfaithful man! Oh no, what are you making me hear?",
               "tokens": [
                 {
                   "word": "Treuloser",
@@ -2405,7 +2405,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c16_l2",
               "original": "Du wagest meine Liebe zu verhöhnen?",
-              "literal": "You dare to deride my love?",
+              "literal": "You dare to mock my love?",
               "tokens": [
                 {
                   "word": "wagest",
@@ -2431,7 +2431,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c16_l3",
               "original": "Du preisest sie, und willst sie dennoch fliehn?",
-              "literal": "You praise it, and yet will flee it?",
+              "literal": "You praise it, and yet you want to flee from it?",
               "tokens": [
                 {
                   "word": "preisest",
@@ -2463,7 +2463,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c16_l4",
               "original": "Zum Überdruss ist dir mein Reiz gediehn?",
-              "literal": "Has my charm grown to a surfeit for you?",
+              "literal": "Have my charms grown tiresome to you?",
               "tokens": [
                 {
                   "word": "Zum Überdruss",
@@ -2501,7 +2501,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c17_l1",
               "original": "Ach schöne Göttin, wolle mir nicht zürnen!",
-              "literal": "Ah, fair goddess, be not angry with me!",
+              "literal": "Ah, lovely goddess, please do not be angry with me!",
               "tokens": [
                 {
                   "word": "schöne",
@@ -2539,7 +2539,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c18_l1",
               "original": "Zum Überdruss ist dir mein Reiz gediehn?",
-              "literal": "Has my charm grown to a surfeit for you?",
+              "literal": "Have my charms grown tiresome to you?",
               "tokens": [
                 {
                   "word": "Zum Überdruss",
@@ -2577,7 +2577,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c19_l1",
               "original": "Dein übergrosser Reiz ist's, den ich fliehe!",
-              "literal": "It is your overwhelming charm that I flee!",
+              "literal": "It is your overwhelming charm that I am fleeing!",
               "tokens": [
                 {
                   "word": "übergrosser",
@@ -2615,7 +2615,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c20_l1",
               "original": "Weh dir! Verräter! Heuchler! Undankbarer!",
-              "literal": "Woe to you! Traitor! Hypocrite! Ingrate!",
+              "literal": "Curse you! Traitor! Hypocrite! Ingrate!",
               "tokens": [
                 {
                   "word": "Weh dir",
@@ -2647,7 +2647,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c20_l2",
               "original": "Ich lass' dich nicht! du darfst nicht von mir ziehen!",
-              "literal": "I will not let you go! You may not depart from me!",
+              "literal": "I won't let you go! You may not leave me!",
               "tokens": [
                 {
                   "word": "lass'",
@@ -2685,7 +2685,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c21_l1",
               "original": "Nie war mein Lieben grösser, niemals wahrer,",
-              "literal": "Never was my love greater, never truer,",
+              "literal": "My love was never greater, never truer,",
               "tokens": [
                 {
                   "word": "Nie",
@@ -2717,7 +2717,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c21_l2",
               "original": "Als jetzt, da ich für ewig dich muss fliehn!",
-              "literal": "Than now, when I must flee you forever!",
+              "literal": "than now, when I must flee you forever!",
               "tokens": [
                 {
                   "word": "Als jetzt",
@@ -2764,7 +2764,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c23_l1",
               "original": "Geliebter, komm! sieh dort die Grotte,",
-              "literal": "Beloved, come! See over there the grotto,",
+              "literal": "Beloved, come! Look at that grotto there,",
               "tokens": [
                 {
                   "word": "Geliebter",
@@ -2796,7 +2796,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c23_l2",
               "original": "von ros'gen Düften mild durchwallt;",
-              "literal": "gently wafted through by rosy fragrances;",
+              "literal": "gently filled with rosy fragrance;",
               "tokens": [
                 {
                   "word": "ros'gen",
@@ -2828,7 +2828,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c23_l3",
               "original": "Entzücken böt' selbst einem Gotte",
-              "literal": "Delight would offer even to a god",
+              "literal": "it would offer delight even to a god,",
               "tokens": [
                 {
                   "word": "Entzücken",
@@ -2860,7 +2860,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c23_l4",
               "original": "der süss'sten Freuden Aufenthalt!",
-              "literal": "this abode of sweetest pleasures!",
+              "literal": "that home of the sweetest joys!",
               "tokens": [
                 {
                   "word": "süss'sten",
@@ -2886,7 +2886,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c23_l5",
               "original": "Besänftigt auf dem weichsten Pfühle,",
-              "literal": "Soothed upon the softest cushion,",
+              "literal": "Soothed upon the softest cushions,",
               "tokens": [
                 {
                   "word": "Besänftigt",
@@ -2913,7 +2913,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c23_l6",
               "original": "flieh' deine Glieder jeder Schmerz;",
-              "literal": "may every pain flee your limbs;",
+              "literal": "every ache will leave your limbs;",
               "tokens": [
                 {
                   "word": "flieh'",
@@ -2939,7 +2939,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c23_l7",
               "original": "dein brennend Haupt umwehe Kühle,",
-              "literal": "may coolness waft around your burning head,",
+              "literal": "a cool breeze will fan your burning head,",
               "tokens": [
                 {
                   "word": "brennend",
@@ -2971,7 +2971,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c23_l8",
               "original": "wonnige Glut durchschwelle dein Herz!",
-              "literal": "may blissful glow surge through your heart!",
+              "literal": "and blissful warmth will fill your heart!",
               "tokens": [
                 {
                   "word": "wonnige",
@@ -3045,7 +3045,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c25_l1",
               "original": "Naht euch dem Strande!",
-              "literal": "Approach the shore!",
+              "literal": "Draw near to the shore!",
               "tokens": [
                 {
                   "word": "Naht euch",
@@ -3071,7 +3071,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c26_l1",
               "original": "Aus holder Ferne mahnen süsse Klänge,",
-              "literal": "From lovely distance sweet sounds summon,",
+              "literal": "From the lovely distance sweet sounds urge",
               "tokens": [
                 {
                   "word": "holder",
@@ -3103,7 +3103,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c26_l2",
               "original": "dass dich mein Arm in trauter Näh' umschlänge;",
-              "literal": "that my arm may enfold you in intimate closeness;",
+              "literal": "that my arms embrace you up close;",
               "tokens": [
                 {
                   "word": "dass",
@@ -3135,7 +3135,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c26_l3",
               "original": "von meinen Lippen, aus meinen Blicken,",
-              "literal": "from my lips, from my glances,",
+              "literal": "from my lips, from my eyes,",
               "tokens": [
                 {
                   "word": "von meinen Lippen",
@@ -3155,7 +3155,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c26_l4",
               "original": "schlürfst du den Göttertrank,",
-              "literal": "you sip the draught of the gods,",
+              "literal": "you drink the nectar of the gods,",
               "tokens": [
                 {
                   "word": "schlürfst",
@@ -3175,7 +3175,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c26_l5",
               "original": "strahlt dir der Liebesdank:",
-              "literal": "radiates for you love's thanksgiving:",
+              "literal": "love's gratitude shines on you:",
               "tokens": [
                 {
                   "word": "strahlt",
@@ -3201,7 +3201,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c26_l6",
               "original": "ein Freudenfest soll unsrem Bund entstehen,",
-              "literal": "a festival of joy shall arise for our union,",
+              "literal": "a festival of joy will rise from our bond,",
               "tokens": [
                 {
                   "word": "Freudenfest",
@@ -3271,7 +3271,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c26_l8",
               "original": "nicht sollst du ihr ein scheues Opfer weihn:",
-              "literal": "no timid sacrifice shall you consecrate to her:",
+              "literal": "you should not bring her a timid sacrifice:",
               "tokens": [
                 {
                   "word": "nicht",
@@ -3309,7 +3309,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c26_l9",
               "original": "mit der Liebe Göttin schwelge im Verein!",
-              "literal": "revel united with the goddess of love!",
+              "literal": "revel together with the goddess of love!",
               "tokens": [
                 {
                   "word": "der Liebe",
@@ -3341,7 +3341,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c26_l10",
               "original": "Sag, holder Freund, sag, mein Geliebter:",
-              "literal": "Say, gracious friend, say, my beloved:",
+              "literal": "Tell me, dear friend, tell me, my beloved:",
               "tokens": [
                 {
                   "word": "Sag",
@@ -3373,7 +3373,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c26_l11",
               "original": "willst du fliehn?",
-              "literal": "do you wish to flee?",
+              "literal": "do you want to flee?",
               "tokens": [
                 {
                   "word": "willst",
@@ -3407,7 +3407,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c27_l1",
               "original": "Stets soll nur dir, nur dir mein Lied ertönen,",
-              "literal": "Ever shall my song resound for you alone, only for you,",
+              "literal": "My song shall always ring out only for you, only for you,",
               "tokens": [
                 {
                   "word": "Stets",
@@ -3445,7 +3445,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c27_l2",
               "original": "gesungen laut sei nur dein Preis von mir!",
-              "literal": "sung aloud be your praise alone by me!",
+              "literal": "only your praise shall be sung aloud by me!",
               "tokens": [
                 {
                   "word": "gesungen",
@@ -3483,7 +3483,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c27_l3",
               "original": "Dein süsser Reiz ist Quelle alles Schönen,",
-              "literal": "Your sweet charm is source of all beauty,",
+              "literal": "Your sweet charm is the source of all beauty,",
               "tokens": [
                 {
                   "word": "süsser",
@@ -3515,7 +3515,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c27_l4",
               "original": "und jedes holde Wunder stammt von dir.",
-              "literal": "and every gracious wonder originates from you.",
+              "literal": "and every lovely wonder comes from you.",
               "tokens": [
                 {
                   "word": "jedes",
@@ -3547,7 +3547,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c27_l5",
               "original": "Die Glut, die du mir in das Herz gegossen,",
-              "literal": "The ardor that you poured into my heart,",
+              "literal": "The fire that you poured into my heart,",
               "tokens": [
                 {
                   "word": "Die Glut",
@@ -3579,7 +3579,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c27_l6",
               "original": "als Flamme lodre hell sie dir allein!",
-              "literal": "may it blaze brightly as a flame for you alone!",
+              "literal": "let it blaze brightly as a flame for you alone!",
               "tokens": [
                 {
                   "word": "Flamme",
@@ -3611,7 +3611,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c27_l7",
               "original": "Ja, gegen alle Welt will unverdrossen",
-              "literal": "Yes, against all the world, undaunted,",
+              "literal": "Yes, against the whole world, tirelessly,",
               "tokens": [
                 {
                   "word": "Ja",
@@ -3643,7 +3643,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c27_l8",
               "original": "fortan ich nun dein kühner Streiter sein!",
-              "literal": "I will henceforth be your bold champion!",
+              "literal": "from now on I will be your bold champion!",
               "tokens": [
                 {
                   "word": "fortan",
@@ -3675,7 +3675,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c27_l9",
               "original": "Doch hin muss ich zur Welt der Erden,",
-              "literal": "Yet hence I must go to the world of earth,",
+              "literal": "Yet I must go back to the earthly world;",
               "tokens": [
                 {
                   "word": "Doch",
@@ -3745,7 +3745,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c27_l11",
               "original": "nach Freiheit doch verlangt es mich,",
-              "literal": "yet for freedom do I yearn,",
+              "literal": "yet it is freedom I crave,",
               "tokens": [
                 {
                   "word": "nach Freiheit",
@@ -3771,7 +3771,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c27_l12",
               "original": "nach Freiheit, Freiheit, dürste ich;",
-              "literal": "for freedom, freedom do I thirst;",
+              "literal": "for freedom, freedom I thirst;",
               "tokens": [
                 {
                   "word": "nach Freiheit",
@@ -3791,7 +3791,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c27_l13",
               "original": "zu Kampf und Streite will ich stehn,",
-              "literal": "for battle and strife will I stand,",
+              "literal": "I want to stand in battle and strife,",
               "tokens": [
                 {
                   "word": "Kampf",
@@ -3823,7 +3823,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c27_l14",
               "original": "sei's auch auf Tod und Untergehn!",
-              "literal": "be it even unto death and ruin! —",
+              "literal": "even if it means death and ruin!",
               "tokens": [
                 {
                   "word": "sei's",
@@ -3855,7 +3855,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c27_l15",
               "original": "Drum muss aus deinem Reich ich fliehn!",
-              "literal": "Therefore from your realm I must flee!",
+              "literal": "That is why I must flee from your realm!",
               "tokens": [
                 {
                   "word": "Drum",
@@ -3881,7 +3881,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c27_l16",
               "original": "O Königin!",
-              "literal": "O Queen!",
+              "literal": "Oh Queen!",
               "tokens": [
                 {
                   "word": "O",
@@ -3901,7 +3901,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c27_l17",
               "original": "Göttin, lass' mich ziehn!",
-              "literal": "Goddess, let me depart!",
+              "literal": "Goddess, let me go!",
               "tokens": [
                 {
                   "word": "Göttin",
@@ -3935,7 +3935,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l1",
               "original": "Zieh hin! Wahnbetörter! Zieh hin!",
-              "literal": "Depart hence! Deluded fool! Depart hence!",
+              "literal": "Go then! Deluded fool! Go then!",
               "tokens": [
                 {
                   "word": "Zieh hin",
@@ -3955,7 +3955,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l2",
               "original": "Geh! Verräter, sieh, nicht halt ich dich!",
-              "literal": "Go! Traitor, look, I hold you not!",
+              "literal": "Go! Traitor, see, I am not holding you back!",
               "tokens": [
                 {
                   "word": "Geh",
@@ -3986,7 +3986,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l3",
               "original": "Flieh, ich geb dich frei",
-              "literal": "Flee, I set you free",
+              "literal": "Flee, I set you free!",
               "tokens": [
                 {
                   "word": "Flieh",
@@ -4006,7 +4006,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l4",
               "original": "Zieh hin! Betörter!",
-              "literal": "Depart hence! Fool!",
+              "literal": "Go then! Fool!",
               "tokens": [
                 {
                   "word": "Zieh hin",
@@ -4025,7 +4025,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l5",
               "original": "was du verlangst, das sei dein Los!",
-              "literal": "what you demand, let that be your lot!",
+              "literal": "What you demand, let that be your fate!",
               "tokens": [
                 {
                   "word": "was",
@@ -4057,7 +4057,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l6",
               "original": "Zieh hin! zieh hin!",
-              "literal": "Depart hence! Depart hence!",
+              "literal": "Go then! Go then!",
               "tokens": [
                 {
                   "word": "Zieh",
@@ -4076,7 +4076,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l7",
               "original": "Hin zu den kalten Menschen flieh,",
-              "literal": "Flee hence to the cold mortals,",
+              "literal": "Flee back to those cold mortals,",
               "tokens": [
                 {
                   "word": "Hin zu",
@@ -4108,7 +4108,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l8",
               "original": "vor deren blödem, trüben Wahn",
-              "literal": "before whose dim, gloomy delusion",
+              "literal": "from whose dull, gloomy delusion",
               "tokens": [
                 {
                   "word": "deren",
@@ -4140,7 +4140,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l9",
               "original": "der Freude Götter wir entflohn",
-              "literal": "we, the gods of joy, fled",
+              "literal": "we gods of joy fled",
               "tokens": [
                 {
                   "word": "der Freude",
@@ -4166,7 +4166,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l10",
               "original": "tief in der Erde wärmenden Schoss.",
-              "literal": "deep into the earth's warming bosom.",
+              "literal": "deep into the warming womb of the earth.",
               "tokens": [
                 {
                   "word": "tief",
@@ -4198,7 +4198,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l11",
               "original": "Zieh hin, Betörter! Suche dein Heil,",
-              "literal": "Depart hence, fool! Seek your salvation,",
+              "literal": "Go then, fool! Search for your salvation,",
               "tokens": [
                 {
                   "word": "Zieh hin",
@@ -4229,7 +4229,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l12",
               "original": "suche dein Heil, - und find' es nie!",
-              "literal": "seek your salvation — and never find it!",
+              "literal": "search for your salvation—and never find it!",
               "tokens": [
                 {
                   "word": "suche",
@@ -4261,7 +4261,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l13",
               "original": "Sie, die du siegend einst verlachtest,",
-              "literal": "Those whom, victorious, you once derided,",
+              "literal": "Those whom you once laughed at in triumph,",
               "tokens": [
                 {
                   "word": "Sie",
@@ -4293,7 +4293,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l14",
               "original": "die jauchzenden Mutes du verhöhnst,",
-              "literal": "whom with exultant spirit you mocked,",
+              "literal": "whom you mocked in exultant spirit,",
               "tokens": [
                 {
                   "word": "die",
@@ -4319,7 +4319,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l15",
               "original": "nun fleh sie an um Gnade, wo du verachtest,",
-              "literal": "now plead with them for mercy, where you once despised,",
+              "literal": "now beg them for mercy where you despise them,",
               "tokens": [
                 {
                   "word": "nun",
@@ -4351,7 +4351,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l16",
               "original": "jammre nun um Hold!",
-              "literal": "now wail for grace!",
+              "literal": "now whine for favor!",
               "tokens": [
                 {
                   "word": "jammre",
@@ -4377,7 +4377,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l17",
               "original": "Dann leuchte deine Schande,",
-              "literal": "Then let your shame shine forth,",
+              "literal": "Then let your shame shine out,",
               "tokens": [
                 {
                   "word": "Dann",
@@ -4403,7 +4403,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l18",
               "original": "der hellen Schmach wird dann ihr Spott!",
-              "literal": "their mockery will then be added to glaring disgrace!",
+              "literal": "their mockery will feed on your glaring disgrace!",
               "tokens": [
                 {
                   "word": "hellen Schmach",
@@ -4429,7 +4429,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l19",
               "original": "Gebannt, verflucht, ha! wie seh' ich schon",
-              "literal": "Outcast, accursed, ha! how I already see",
+              "literal": "Banished, cursed—ha! I can already see",
               "tokens": [
                 {
                   "word": "Gebannt",
@@ -4463,7 +4463,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l20",
               "original": "dich mir nahn, tief das Haupt zur Erde:",
-              "literal": "you approaching me, your head bowed low to the earth: —",
+              "literal": "you approaching me, your head bowed low to the ground:",
               "tokens": [
                 {
                   "word": "nahn",
@@ -4495,7 +4495,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l21",
               "original": "\"o! fändest du sie wieder,",
-              "literal": "\"o! would that you found her again,",
+              "literal": "\"Oh! If only you could find her again,",
               "tokens": [
                 {
                   "word": "o",
@@ -4527,7 +4527,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l22",
               "original": "die einst dir gelächelt!",
-              "literal": "who once smiled upon you!",
+              "literal": "the one who once smiled on you!",
               "tokens": [
                 {
                   "word": "die",
@@ -4559,7 +4559,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l23",
               "original": "ach! öffnete sie dir wieder",
-              "literal": "ah! if only she opened for you again",
+              "literal": "Ah! If only she would open to you again",
               "tokens": [
                 {
                   "word": "ach",
@@ -4591,7 +4591,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l24",
               "original": "die Tore ihrer Wonnen!\"",
-              "literal": "the portals of her delights!\"",
+              "literal": "the gates of her delights!\"",
               "tokens": [
                 {
                   "word": "die Tore",
@@ -4611,7 +4611,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l25",
               "original": "Auf der Schwelle, sieh' da!",
-              "literal": "Upon the threshold, see!",
+              "literal": "On the threshold, look there!",
               "tokens": [
                 {
                   "word": "Auf der Schwelle",
@@ -4631,7 +4631,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l26",
               "original": "ausgestreckt liegt er nun,",
-              "literal": "outstretched he now lies,",
+              "literal": "He lies stretched out now,",
               "tokens": [
                 {
                   "word": "ausgestreckt",
@@ -4689,7 +4689,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l28",
               "original": "Um Mitleid fleht er bettelnd, nicht um Liebe!",
-              "literal": "For pity he pleads begging, not for love!",
+              "literal": "He begs and pleads for pity, not for love!",
               "tokens": [
                 {
                   "word": "Um Mitleid",
@@ -4721,7 +4721,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l29",
               "original": "Zurück! Entweich, Bettler!",
-              "literal": "Back! Begone, beggar!",
+              "literal": "Get back! Get out, beggar!",
               "tokens": [
                 {
                   "word": "Zurück",
@@ -4747,7 +4747,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c28_l30",
               "original": "Knechten nie,",
-              "literal": "Never to slaves,",
+              "literal": "Never to slaves—",
               "tokens": [
                 {
                   "word": "Knechten",
@@ -4799,7 +4799,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c29_l1",
               "original": "Nein! Mein Stolz soll dir den Jammer sparen,",
-              "literal": "No! My pride shall spare you the grief",
+              "literal": "No! My pride will spare you the misery",
               "tokens": [
                 {
                   "word": "Nein",
@@ -4837,7 +4837,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c29_l2",
               "original": "mich entehrt je dir nah zu sehn!",
-              "literal": "of ever seeing me dishonored near you!",
+              "literal": "of ever seeing me near you in disgrace!",
               "tokens": [
                 {
                   "word": "entehrt",
@@ -4870,7 +4870,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c29_l3",
               "original": "Der heut von dir scheidet, o Göttin,",
-              "literal": "He who parts from you today, O goddess,",
+              "literal": "He who parts from you today, oh Goddess,",
               "tokens": [
                 {
                   "word": "Der",
@@ -4902,7 +4902,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c29_l4",
               "original": "der kehret nie zu dir zurück!",
-              "literal": "he shall never return to you!",
+              "literal": "will never return to you!",
               "tokens": [
                 {
                   "word": "der",
@@ -4936,7 +4936,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c30_l1",
               "original": "Ha! du kehrtest nie zurück!",
-              "literal": "Ha! You would never return! —",
+              "literal": "Ha! You would never return!",
               "tokens": [
                 {
                   "word": "kehrtest",
@@ -4956,7 +4956,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c30_l2",
               "original": "Wie sagt' ich?",
-              "literal": "What was I saying?",
+              "literal": "What did I say?",
               "tokens": [
                 {
                   "word": "Wie",
@@ -5020,7 +5020,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c30_l5",
               "original": "wie soll ich's denken?",
-              "literal": "how shall I conceive it?",
+              "literal": "How can I think it?",
               "tokens": [
                 {
                   "word": "wie",
@@ -5045,7 +5045,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c30_l6",
               "original": "Wie es erfassen!",
-              "literal": "How comprehend it!",
+              "literal": "How can I grasp it!",
               "tokens": [
                 {
                   "word": "Wie",
@@ -5065,7 +5065,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c30_l7",
               "original": "Mein Geliebter ewig mich fliehn?",
-              "literal": "My beloved fleeing me forever?",
+              "literal": "My beloved fleeing from me forever?",
               "tokens": [
                 {
                   "word": "Geliebter",
@@ -5099,7 +5099,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c31_l1",
               "original": "Wie hätt' ich das erworben,",
-              "literal": "How could I have earned that,",
+              "literal": "How could I have deserved this,",
               "tokens": [
                 {
                   "word": "hätt'",
@@ -5119,7 +5119,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c31_l2",
               "original": "wie träf' mich solch Verschulden,",
-              "literal": "how could such guilt fall upon me,",
+              "literal": "how could such guilt fall on me,",
               "tokens": [
                 {
                   "word": "träf'",
@@ -5151,7 +5151,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c31_l3",
               "original": "das mir die Lust geraubt,",
-              "literal": "which robbed me of the joy",
+              "literal": "that robbed me of the joy",
               "tokens": [
                 {
                   "word": "das",
@@ -5177,7 +5177,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c31_l4",
               "original": "dem Trauten zu verzeihn?",
-              "literal": "of forgiving the beloved?",
+              "literal": "of forgiving my dear one?",
               "tokens": [
                 {
                   "word": "dem Trauten",
@@ -5237,7 +5237,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c31_l7",
               "original": "wär' einzig dies versagt,",
-              "literal": "would this alone be denied:",
+              "literal": "would this alone be denied—",
               "tokens": [
                 {
                   "word": "wär'",
@@ -5269,7 +5269,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c31_l8",
               "original": "Trost dem Freunde zu weihn?",
-              "literal": "To bestow comfort upon the friend?",
+              "literal": "to offer comfort to a friend?",
               "tokens": [
                 {
                   "word": "Trost",
@@ -5321,7 +5321,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c31_l10",
               "original": "ich sehnsuchtsvoll dir lauschte,",
-              "literal": "I listened to you full of longing,",
+              "literal": "I listened to you with longing,",
               "tokens": [
                 {
                   "word": "sehnsuchtsvoll",
@@ -5347,7 +5347,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c31_l11",
               "original": "den stolzen Sang zu hören,",
-              "literal": "to hear the proud song",
+              "literal": "to hear that proud song",
               "tokens": [
                 {
                   "word": "stolzen",
@@ -5373,7 +5373,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c31_l12",
               "original": "der rings so lang mir verstummt;",
-              "literal": "which all around had so long been silent to me;",
+              "literal": "that had been silent around me for so long;",
               "tokens": [
                 {
                   "word": "der",
@@ -5405,7 +5405,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c31_l13",
               "original": "o! Sag, wie könntest je du wohl wähnen,",
-              "literal": "o! Say, how could you ever imagine",
+              "literal": "oh, tell me, how could you ever imagine",
               "tokens": [
                 {
                   "word": "könntest",
@@ -5437,7 +5437,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c31_l14",
               "original": "dass ungerührt ich bliebe,",
-              "literal": "that I would remain unmoved,",
+              "literal": "that I would remain unmoved",
               "tokens": [
                 {
                   "word": "dass",
@@ -5463,7 +5463,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c31_l15",
               "original": "dräng' zu mir einst deiner Seele",
-              "literal": "if once to me should press your soul's",
+              "literal": "if the sighing of your soul",
               "tokens": [
                 {
                   "word": "dräng'",
@@ -5495,7 +5495,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c31_l16",
               "original": "Seufzen, hört' ich dein Klagen?",
-              "literal": "Sighing, if I heard your lament?",
+              "literal": "ever reached me, if I heard your lament?",
               "tokens": [
                 {
                   "word": "Seufzen",
@@ -5521,7 +5521,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c31_l17",
               "original": "Dass letzte Tröstung in deinem Arm ich fand,",
-              "literal": "That I found final consolation in your arms,",
+              "literal": "Because I found my ultimate comfort in your arms,",
               "tokens": [
                 {
                   "word": "Dass",
@@ -5553,7 +5553,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c31_l18",
               "original": "o, lass' des mich nicht entgelten,",
-              "literal": "o, let me not pay the penalty for that,",
+              "literal": "oh, do not make me pay for that—",
               "tokens": [
                 {
                   "word": "lass'",
@@ -5585,7 +5585,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c31_l19",
               "original": "verschmäh einst auch du nicht meinen Trost!",
-              "literal": "do not one day spurn my comfort either!",
+              "literal": "do not scorn my comfort someday either!",
               "tokens": [
                 {
                   "word": "verschmäh",
@@ -5619,7 +5619,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c32_l1",
               "original": "Kehrst du mir nicht zurück,",
-              "literal": "If you do not return to me,",
+              "literal": "If you do not come back to me,",
               "tokens": [
                 {
                   "word": "Kehrst ... zurück",
@@ -5645,7 +5645,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c32_l2",
               "original": "so treffe Fluch die ganze Welt!",
-              "literal": "then may a curse strike the whole world!",
+              "literal": "then let a curse strike the whole world!",
               "tokens": [
                 {
                   "word": "so",
@@ -5677,7 +5677,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c32_l3",
               "original": "und für ewig sei öde sie,",
-              "literal": "and may it be desolate forever,",
+              "literal": "And may it be desolate forever,",
               "tokens": [
                 {
                   "word": "für ewig",
@@ -5709,7 +5709,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c32_l4",
               "original": "aus der die Göttin wich!",
-              "literal": "from which the goddess withdrew!",
+              "literal": "now that the goddess has departed from it!",
               "tokens": [
                 {
                   "word": "aus der",
@@ -5743,7 +5743,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c33_l1",
               "original": "O kehr, kehr wieder!",
-              "literal": "O return, return again!",
+              "literal": "Oh come back, come back again!",
               "tokens": [
                 {
                   "word": "O",
@@ -5794,7 +5794,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c34_l1",
               "original": "Wer, Göttin, dir entfliehet,",
-              "literal": "Whoever flees from you, goddess,",
+              "literal": "Whoever flees from you, Goddess,",
               "tokens": [
                 {
                   "word": "Wer",
@@ -5820,7 +5820,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c34_l2",
               "original": "flieht ewig jeder Huld!",
-              "literal": "flees forever all grace!",
+              "literal": "flees every grace forever!",
               "tokens": [
                 {
                   "word": "flieht",
@@ -5852,7 +5852,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c35_l1",
               "original": "Nicht wehre stolz deinem Sehnen,",
-              "literal": "Do not proudly resist your longing,",
+              "literal": "Do not proudly resist your longing",
               "tokens": [
                 {
                   "word": "Nicht wehre",
@@ -5916,7 +5916,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c36_l1",
               "original": "Mein Sehnen drängt zum Kampfe,",
-              "literal": "My longing drives me to battle,",
+              "literal": "My longing drives me toward struggle,",
               "tokens": [
                 {
                   "word": "Sehnen",
@@ -5942,7 +5942,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c36_l2",
               "original": "nicht such ich Wonn' und Lust!",
-              "literal": "not bliss and pleasure do I seek!",
+              "literal": "I am not looking for bliss and pleasure!",
               "tokens": [
                 {
                   "word": "Wonn'",
@@ -5968,7 +5968,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c36_l3",
               "original": "ach, mögest du es fassen, Göttin!",
-              "literal": "ah, could you but grasp it, goddess!",
+              "literal": "Ah, if only you could understand it, Goddess!",
               "tokens": [
                 {
                   "word": "ach",
@@ -6000,7 +6000,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c36_l4",
               "original": "Hin zum Tod, den ich suche,",
-              "literal": "Toward death, which I seek,",
+              "literal": "Toward the death I seek,",
               "tokens": [
                 {
                   "word": "Hin zum Tod",
@@ -6026,7 +6026,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c36_l5",
               "original": "zum Tode drängt es mich!",
-              "literal": "toward death it urges me!",
+              "literal": "toward death it drives me!",
               "tokens": [
                 {
                   "word": "zum Tode",
@@ -6052,7 +6052,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c37_l1",
               "original": "Kehr zurück, wenn der Tod selbst dich flieht,",
-              "literal": "Return when death itself flees from you,",
+              "literal": "Come back when death itself flees from you,",
               "tokens": [
                 {
                   "word": "Kehr zurück",
@@ -6084,7 +6084,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c37_l2",
               "original": "wenn vor dir das Grab selbst sich schliesst.",
-              "literal": "when before you the grave itself closes.",
+              "literal": "when even the grave closes itself against you.",
               "tokens": [
                 {
                   "word": "vor dir",
@@ -6116,7 +6116,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c38_l1",
               "original": "Den Tod, das Grab, hier im Herzen ich trag',",
-              "literal": "Death, the grave, here in my heart I bear,",
+              "literal": "Death and the grave I carry right here in my heart;",
               "tokens": [
                 {
                   "word": "Den Tod",
@@ -6148,7 +6148,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c38_l2",
               "original": "durch Buss' und Sühne wohl find ich Ruh' für mich!",
-              "literal": "through penance and atonement I shall surely find rest for myself!",
+              "literal": "through penance and atonement I will surely find peace for myself!",
               "tokens": [
                 {
                   "word": "durch Buss'",
@@ -6186,7 +6186,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c39_l1",
               "original": "Nie ist Ruh' dir beschieden,",
-              "literal": "Never is rest granted to you,",
+              "literal": "Peace is never granted to you,",
               "tokens": [
                 {
                   "word": "Nie",
@@ -6212,7 +6212,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c39_l2",
               "original": "nie findest du Frieden!",
-              "literal": "never will you find peace!",
+              "literal": "you will never find rest!",
               "tokens": [
                 {
                   "word": "nie",
@@ -6237,7 +6237,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c39_l3",
               "original": "kehr wieder mir,",
-              "literal": "return to me,",
+              "literal": "Come back to me",
               "tokens": [
                 {
                   "word": "kehr ... wieder",
@@ -6256,7 +6256,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s2_c39_l4",
               "original": "suchst einst du dein Heil!",
-              "literal": "when one day you seek your salvation!",
+              "literal": "if someday you seek your salvation!",
               "tokens": [
                 {
                   "word": "suchst",
@@ -6384,7 +6384,7 @@ export const tannhaeuserAct1: Act = {
       "title": "Frau Holda kam aus dem Berg hervor (Ein junger Hirt)",
       "titleTranslation": "Lady Holda came forth from the mountain (A Young Shepherd)",
       "originalDescription": "Tannhäuser, der seine Stellung nicht verlassen hat, befindet sich plötzlich in ein schönes Tal versetzt. Blauer Himmel, heitere Sonnenbeleuchtung. - Rechts im Hintergrunde die Wartburg; durch die Talöffnung nach links erblickt man den Hörselberg. - Rechts führt auf der halben Höhe des Tales ein Bergweg von der Richtung der Wartburg her nach dem Vordergrunde zu, wo er dann seitwärts abbiegt; in demselben Vordergrunde ist ein Muttergottesbild, zu welchem ein niedriger Bergvorsprung hinaufführt. - Von der Höhe links vernimmt man das Geläute von Herdeglocken; auf einem hohen Vorsprunge sitzt ein junger Hirt mit der Schalmei, dem Tale zugekehrt.",
-      "description": "Tannhäuser, who has not changed his position, finds himself suddenly transported into a beautiful valley. Blue sky, cheerful sunlight.—To the right in the background, the Wartburg Castle; through the opening of the valley to the left, one catches sight of the Hörselberg.—To the right, halfway up the valley slope, a mountain path leads from the direction of the Wartburg toward the foreground, where it then turns aside; in this same foreground stands a shrine of the Virgin Mary, reached by a low rocky ledge.—From the height on the left, the ringing of herd bells is heard; on a high ledge sits a young shepherd with his shawm, facing toward the valley.",
+      "description": "Tannhäuser, who has not changed his position, suddenly finds himself transported into a beautiful valley. Blue sky, bright sunlight.—To the right in the background stands the Wartburg Castle; through the valley opening to the left, you can see the Hörselberg.—To the right, halfway up the valley slope, a mountain path leads from the direction of the Wartburg toward the foreground, where it turns aside; in this same foreground stands a shrine of the Virgin Mary, reached by a low rocky ledge.—From the height on the left, the ringing of herd bells is heard; on a high ledge sits a young shepherd with his shawm, facing the valley.",
       "cues": [
         {
           "id": "a1_s3_c2",
@@ -6394,7 +6394,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c2_l1",
               "original": "Frau Holda kam aus dem Berg hervor,",
-              "literal": "Dame Holda stepped forth from the mountain,",
+              "literal": "Lady Holda came out from the mountain",
               "tokens": [
                 {
                   "word": "Frau Holda",
@@ -6420,7 +6420,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c2_l2",
               "original": "zu ziehn durch Fluren und Auen,",
-              "literal": "to wander through fields and meadows,",
+              "literal": "to wander through fields and meadows;",
               "tokens": [
                 {
                   "word": "zu ziehn",
@@ -6452,7 +6452,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c2_l3",
               "original": "gar süssen Klang vernahm da mein Ohr,",
-              "literal": "most sweet sound did my ear catch then,",
+              "literal": "then my ear caught a very sweet sound,",
               "tokens": [
                 {
                   "word": "gar",
@@ -6484,7 +6484,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c2_l4",
               "original": "mein Auge begehrte zu schauen.",
-              "literal": "my eye desired to see.",
+              "literal": "and my eyes longed to see.",
               "tokens": [
                 {
                   "word": "mein Auge",
@@ -6550,7 +6550,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c3_l2",
               "original": "und als mein Aug' erschlossen kaum,",
-              "literal": "and scarcely had my eye opened,",
+              "literal": "and when my eyes had barely opened,",
               "tokens": [
                 {
                   "word": "als",
@@ -6582,7 +6582,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c3_l3",
               "original": "da strahlte warm die Sonne,",
-              "literal": "then the sun shone warmly,",
+              "literal": "the sun was shining warmly—",
               "tokens": [
                 {
                   "word": "da",
@@ -6634,7 +6634,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c3_l5",
               "original": "Nun spiel ich lustig die Schalmei,",
-              "literal": "Now merrily I play the shawm,",
+              "literal": "Now I merrily play my shawm,",
               "tokens": [
                 {
                   "word": "Nun",
@@ -6666,7 +6666,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c3_l6",
               "original": "der Mai ist da, der liebe Mai!",
-              "literal": "May is here, dear May!",
+              "literal": "May is here, lovely May!",
               "tokens": [
                 {
                   "word": "ist da",
@@ -6705,7 +6705,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c5_l1",
               "original": "Zu dir wall ich, mein Jesus Christ,",
-              "literal": "To you I make pilgrimage, my Jesus Christ,",
+              "literal": "To you I make my pilgrimage, my Jesus Christ,",
               "tokens": [
                 {
                   "word": "Zu dir",
@@ -6731,7 +6731,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c5_l2",
               "original": "der du des Pilgers Hoffnung bist!",
-              "literal": "who are the pilgrim's hope!",
+              "literal": "you who are the pilgrim's hope!",
               "tokens": [
                 {
                   "word": "der du",
@@ -6763,7 +6763,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c5_l3",
               "original": "Gelobt sei, Jungfrau süss und rein,",
-              "literal": "Praised be, Virgin sweet and pure,",
+              "literal": "Praised be you, Virgin sweet and pure,",
               "tokens": [
                 {
                   "word": "Gelobt sei",
@@ -6795,7 +6795,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c5_l4",
               "original": "der Wallfahrt wolle günstig sein!",
-              "literal": "be gracious unto our pilgrimage!",
+              "literal": "look favorably upon our pilgrimage!",
               "tokens": [
                 {
                   "word": "der Wallfahrt",
@@ -6829,7 +6829,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c6_l1",
               "original": "Ach, schwer drückt mich der Sünden Last,",
-              "literal": "Ah, heavy upon me weighs the burden of sins,",
+              "literal": "Ah, the burden of my sins weighs heavily on me,",
               "tokens": [
                 {
                   "word": "schwer",
@@ -6867,7 +6867,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c6_l2",
               "original": "kann länger sie nicht mehr ertragen!",
-              "literal": "I can bear it no longer!",
+              "literal": "I cannot bear it any longer!",
               "tokens": [
                 {
                   "word": "kann",
@@ -6899,7 +6899,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c6_l3",
               "original": "Drum will ich auch nicht Ruh' noch Rast,",
-              "literal": "Therefore I want neither rest nor repose,",
+              "literal": "That is why I want neither peace nor rest,",
               "tokens": [
                 {
                   "word": "Drum",
@@ -6931,7 +6931,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c6_l4",
               "original": "und wähle gern mir Müh' und Plagen.",
-              "literal": "and gladly choose toil and suffering for myself.",
+              "literal": "and gladly choose hardship and suffering for myself.",
               "tokens": [
                 {
                   "word": "wähle",
@@ -6969,7 +6969,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c6_l5",
               "original": "Am hohen Fest der Gnad' und Huld,",
-              "literal": "At the high feast of grace and mercy,",
+              "literal": "On the high feast of mercy and grace,",
               "tokens": [
                 {
                   "word": "hohen",
@@ -7026,7 +7026,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c6_l7",
               "original": "gesegnet, wer im Glauben treu:",
-              "literal": "blessed is he who is faithful in faith:",
+              "literal": "blessed is the one who is faithful in belief:",
               "tokens": [
                 {
                   "word": "gesegnet",
@@ -7059,7 +7059,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c6_l8",
               "original": "er wird erlöst durch Buss' und Reu'.",
-              "literal": "he is redeemed through penance and contrition.",
+              "literal": "he will be redeemed through penance and repentance.",
               "tokens": [
                 {
                   "word": "wird erlöst",
@@ -7093,7 +7093,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c7_l1",
               "original": "Glück auf! Glück auf nach Rom!",
-              "literal": "Godspeed! Godspeed on the way to Rome!",
+              "literal": "Godspeed! Godspeed on your way to Rome!",
               "tokens": [
                 {
                   "word": "Glück auf",
@@ -7152,7 +7152,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c9_l1",
               "original": "Allmächt'ger, dir sei Preis!",
-              "literal": "Almighty One, praise be to you!",
+              "literal": "Almighty God, praise be to you!",
               "tokens": [
                 {
                   "word": "Allmächt'ger",
@@ -7216,7 +7216,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c11_l1",
               "original": "Zu dir wall ich, mein Jesus Christ,",
-              "literal": "To you I make pilgrimage, my Jesus Christ,",
+              "literal": "To you I make my pilgrimage, my Jesus Christ,",
               "tokens": [
                 {
                   "word": "Zu dir",
@@ -7242,7 +7242,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c11_l2",
               "original": "der du des Pilgers Hoffnung bist!",
-              "literal": "who are the pilgrim's hope!",
+              "literal": "you who are the pilgrim's hope!",
               "tokens": [
                 {
                   "word": "der du",
@@ -7282,7 +7282,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c12_l1",
               "original": "Gelobt sei, Jungfrau süss und rein,",
-              "literal": "Praised be, Virgin sweet and pure,",
+              "literal": "Praised be you, Virgin sweet and pure,",
               "tokens": [
                 {
                   "word": "Gelobt sei",
@@ -7314,7 +7314,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c12_l2",
               "original": "der Wallfahrt wolle günstig sein!",
-              "literal": "be gracious unto our pilgrimage!",
+              "literal": "look favorably upon our pilgrimage!",
               "tokens": [
                 {
                   "word": "der Wallfahrt",
@@ -7350,12 +7350,12 @@ export const tannhaeuserAct1: Act = {
           "id": "a1_s3_c14",
           "speaker": "Tannhäuser",
           "stageDirection": "auf den Knien, wie in brünstiges Gebet versunken",
-          "stageDirectionTranslation": "on her knees, as if absorbed in fervent prayer",
+          "stageDirectionTranslation": "on his knees, as if lost in fervent prayer",
           "lines": [
             {
               "id": "a1_s3_c14_l1",
               "original": "Ach, schwer drückt mich der Sünden Last,",
-              "literal": "Ah, heavy upon me weighs the burden of sins,",
+              "literal": "Ah, the burden of my sins weighs heavily on me,",
               "tokens": [
                 {
                   "word": "schwer",
@@ -7393,7 +7393,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c14_l2",
               "original": "kann länger sie nicht mehr ertragen:",
-              "literal": "I can bear it no longer:",
+              "literal": "I cannot bear it any longer:",
               "tokens": [
                 {
                   "word": "kann",
@@ -7425,7 +7425,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c14_l3",
               "original": "drum will ich auch nicht Ruh' noch Rast,",
-              "literal": "therefore I want neither rest nor repose,",
+              "literal": "that is why I want neither peace nor rest,",
               "tokens": [
                 {
                   "word": "drum",
@@ -7457,7 +7457,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c14_l4",
               "original": "und wähle gern mir Müh' und Plagen.",
-              "literal": "and gladly choose toil and suffering for myself.",
+              "literal": "and gladly choose hardship and suffering for myself.",
               "tokens": [
                 {
                   "word": "wähle",
@@ -7498,7 +7498,7 @@ export const tannhaeuserAct1: Act = {
           "id": "a1_s3_c15",
           "speaker": "Tannhäuser",
           "stageDirection": "Tränen ersticken seine Stimme; er neigt das Haupt tief zur Erde und scheint, wie von Eisenach her, hört man Glockengeläute",
-          "stageDirectionTranslation": "Tears choke his voice; he bows his head deep to the earth and seems lost in grief; from the direction of Eisenach, ringing of bells is heard.",
+          "stageDirectionTranslation": "Tears choke his voice; he bows his head low to the ground and seems lost in grief; from the direction of Eisenach, bells are heard ringing.",
           "lines": []
         },
         {
@@ -7510,7 +7510,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c16_l1",
               "original": "Am hohen Fest der Gnad' und Huld,",
-              "literal": "At the high feast of grace and mercy,",
+              "literal": "On the high feast of mercy and grace,",
               "tokens": [
                 {
                   "word": "hohen",
@@ -7575,7 +7575,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s3_c17_l1",
               "original": "gesegnet, wer im Glauben treu.",
-              "literal": "blessed is he who is faithful in faith.",
+              "literal": "blessed is the one who is faithful in belief.",
               "tokens": [
                 {
                   "word": "gesegnet",
@@ -7632,7 +7632,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c1_l1",
               "original": "Wer ist der dort in brünstigem Gebete?",
-              "literal": "Who is that one there in fervent prayer?",
+              "literal": "Who is that over there in fervent prayer?",
               "tokens": [
                 {
                   "word": "Wer",
@@ -7670,7 +7670,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c2_l1",
               "original": "Ein Büsser wohl.",
-              "literal": "A penitent, likely.",
+              "literal": "A penitent, it seems.",
               "tokens": [
                 {
                   "word": "Ein Büsser",
@@ -7696,7 +7696,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c3_l1",
               "original": "Nach seiner Tracht ein Ritter.",
-              "literal": "By his attire, a knight.",
+              "literal": "By his dress, a knight.",
               "tokens": [
                 {
                   "word": "Nach",
@@ -7730,7 +7730,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c4_l1",
               "original": "Er ist es!",
-              "literal": "It is he!",
+              "literal": "It's him!",
               "tokens": [
                 {
                   "word": "Er",
@@ -7762,7 +7762,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c5_l1",
               "original": "Heinrich! Heinrich! Seh' ich recht?",
-              "literal": "Heinrich! Heinrich! Do I see aright?",
+              "literal": "Heinrich! Heinrich! Am I seeing this right?",
               "tokens": [
                 {
                   "word": "Heinrich",
@@ -7801,7 +7801,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c7_l1",
               "original": "Du bist es wirklich? Kehrest in den Kreis",
-              "literal": "Is it truly you? Do you return to the circle",
+              "literal": "Is it really you? Are you returning to the circle",
               "tokens": [
                 {
                   "word": "wirklich",
@@ -7827,7 +7827,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c7_l2",
               "original": "zurück, den du in Hochmut stolz verliessest?",
-              "literal": "back, which in pride you haughtily left?",
+              "literal": "that you so proudly abandoned in arrogance?",
               "tokens": [
                 {
                   "word": "zurück",
@@ -7871,7 +7871,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c8_l1",
               "original": "Sag, was uns deine Wiederkehr bedeutet?",
-              "literal": "Say, what your return signifies to us?",
+              "literal": "Tell us, what does your return mean for us?",
               "tokens": [
                 {
                   "word": "Sag",
@@ -7909,7 +7909,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c9_l1",
               "original": "Sag es an!",
-              "literal": "Declare it!",
+              "literal": "Tell us!",
               "tokens": [
                 {
                   "word": "Sag ... an",
@@ -7935,7 +7935,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c10_l1",
               "original": "Versöhnung? oder gilt's erneutem Kampf?",
-              "literal": "Reconciliation? Or does it mean renewed combat?",
+              "literal": "Reconciliation? Or does it mean renewed conflict?",
               "tokens": [
                 {
                   "word": "Versöhnung",
@@ -7973,7 +7973,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c11_l1",
               "original": "Nahst du als Freund uns oder Feind?",
-              "literal": "Do you approach us as friend or foe?",
+              "literal": "Do you approach us as a friend or an enemy?",
               "tokens": [
                 {
                   "word": "Nahst du",
@@ -8011,7 +8011,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c12_l1",
               "original": "Als Feind?",
-              "literal": "As foe?",
+              "literal": "As an enemy?",
               "tokens": [
                 {
                   "word": "Als",
@@ -8037,7 +8037,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c13_l1",
               "original": "O fraget nicht! Ist dies des Hochmuts Miene?",
-              "literal": "O ask not! Is this the mien of pride?",
+              "literal": "Oh, don't ask! Is this the face of arrogance?",
               "tokens": [
                 {
                   "word": "fraget nicht",
@@ -8071,7 +8071,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c14_l1",
               "original": "Gegrüsst sei uns, du kühner Sänger,",
-              "literal": "Be greeted by us, you bold singer,",
+              "literal": "We greet you, bold minstrel,",
               "tokens": [
                 {
                   "word": "Gegrüsst sei",
@@ -8103,7 +8103,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c14_l2",
               "original": "der ach! so lang' in unsrer Mitte fehlt!",
-              "literal": "who, has been missing so long from our midst!",
+              "literal": "who has been missing from our midst for so long!",
               "tokens": [
                 {
                   "word": "der",
@@ -8147,7 +8147,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c15_l1",
               "original": "Willkommen, wenn du friedlich nahst!",
-              "literal": "Welcome, if you approach peacefully!",
+              "literal": "Welcome, if you come in peace!",
               "tokens": [
                 {
                   "word": "Willkommen",
@@ -8185,7 +8185,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c16_l1",
               "original": "Gegrüsst, wenn du uns Freunde nennst!",
-              "literal": "Be greeted, if you call us friends!",
+              "literal": "Greetings, if you call us friends!",
               "tokens": [
                 {
                   "word": "Gegrüsst",
@@ -8223,7 +8223,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c16_l2",
               "original": "Gegrüsst, gegrüsst, gegrüsst sei uns!",
-              "literal": "Greeted, greeted, greeted be you to us!",
+              "literal": "Welcome, welcome, welcome among us!",
               "tokens": [
                 {
                   "word": "Gegrüsst",
@@ -8255,7 +8255,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c17_l1",
               "original": "Gegrüsst, gegrüsst, gegrüsst sei uns!",
-              "literal": "Greeted, greeted, greeted be you to us!",
+              "literal": "Welcome, welcome, welcome among us!",
               "tokens": [
                 {
                   "word": "Gegrüsst",
@@ -8287,7 +8287,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c18_l1",
               "original": "So sei willkommen denn auch mir!",
-              "literal": "Then be welcome also to me!",
+              "literal": "Then be welcome to me as well!",
               "tokens": [
                 {
                   "word": "So",
@@ -8325,7 +8325,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c18_l2",
               "original": "Sag' an, wo weiltest du so lang?",
-              "literal": "Speak out, where did you linger so long?",
+              "literal": "Tell us, where have you been staying so long?",
               "tokens": [
                 {
                   "word": "Sag' an",
@@ -8363,7 +8363,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c19_l1",
               "original": "Ich wanderte in weiter, weiter Fern'",
-              "literal": "I wandered in far, far distance",
+              "literal": "I wandered in far, distant lands",
               "tokens": [
                 {
                   "word": "Ich wanderte",
@@ -8389,7 +8389,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c19_l2",
               "original": "da, wo ich nimmer Rast noch Ruhe fand.",
-              "literal": "there, where I never found rest nor repose.",
+              "literal": "where I never found rest or peace.",
               "tokens": [
                 {
                   "word": "da, wo",
@@ -8421,7 +8421,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c19_l3",
               "original": "Fragt nicht! Zum Kampf mit euch kam ich nicht her;",
-              "literal": "Ask not! For combat with you I came not here;",
+              "literal": "Do not ask! I did not come here to fight with you;",
               "tokens": [
                 {
                   "word": "Fragt nicht",
@@ -8453,7 +8453,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c19_l4",
               "original": "seid mir versöhnt - und lasst mich weiter ziehn!",
-              "literal": "be reconciled with me - and let me wander on!",
+              "literal": "make peace with me—and let me go on my way!",
               "tokens": [
                 {
                   "word": "seid ... versöhnt",
@@ -8491,7 +8491,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c20_l1",
               "original": "Nicht doch! Der unsre bist du neu geworden.",
-              "literal": "Not so! Ours have you newly become.",
+              "literal": "Not at all! You have become one of us again.",
               "tokens": [
                 {
                   "word": "Nicht doch",
@@ -8529,7 +8529,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c21_l1",
               "original": "Du darfst nicht ziehn.",
-              "literal": "You may not depart.",
+              "literal": "You must not leave.",
               "tokens": [
                 {
                   "word": "darfst",
@@ -8561,7 +8561,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c22_l1",
               "original": "Wir lassen dich nicht fort.",
-              "literal": "We will not let you go away.",
+              "literal": "We won't let you go.",
               "tokens": [
                 {
                   "word": "Wir lassen",
@@ -8625,7 +8625,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c24_l1",
               "original": "Lasst mich! Mir frommet kein Verweilen;",
-              "literal": "Leave me! No tarrying avails me;",
+              "literal": "Let me go! Staying here does me no good,",
               "tokens": [
                 {
                   "word": "Lasst mich",
@@ -8651,7 +8651,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c24_l2",
               "original": "und nimmer kann ich rastend stehn!",
-              "literal": "and never can I stand resting!",
+              "literal": "and I can never stand still to rest!",
               "tokens": [
                 {
                   "word": "und",
@@ -8689,7 +8689,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c24_l3",
               "original": "Mein Weg heisst mich nur vorwärts eilen,",
-              "literal": "My path bids me only hasten forward,",
+              "literal": "My path tells me only to hurry forward,",
               "tokens": [
                 {
                   "word": "Mein Weg",
@@ -8721,7 +8721,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c24_l4",
               "original": "und nimmer darf ich rückwärts sehn!",
-              "literal": "and never may I look backward!",
+              "literal": "and I must never look back!",
               "tokens": [
                 {
                   "word": "und",
@@ -8765,7 +8765,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c25_l1",
               "original": "Oh bleib'! Bei uns sollst du verweilen,",
-              "literal": "Oh stay! With us you shall stay,",
+              "literal": "Oh stay! You should remain with us,",
               "tokens": [
                 {
                   "word": "Oh bleib'",
@@ -8797,7 +8797,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c25_l2",
               "original": "wir lassen dich nicht von uns gehn!",
-              "literal": "we will not let you go from us!",
+              "literal": "we won't let you leave us!",
               "tokens": [
                 {
                   "word": "wir lassen",
@@ -8835,7 +8835,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c25_l3",
               "original": "Du suchtest uns, warum enteilen?",
-              "literal": "You sought us, why hasten away?",
+              "literal": "You were looking for us, why rush away",
               "tokens": [
                 {
                   "word": "Du suchtest",
@@ -8867,7 +8867,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c25_l4",
               "original": "Nach solchem kurzen Wiedersehn?",
-              "literal": "After such a brief reunion?",
+              "literal": "after such a brief reunion?",
               "tokens": [
                 {
                   "word": "Nach",
@@ -9005,7 +9005,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c29_l1",
               "original": "Elisabeth! - O Macht des Himmels,",
-              "literal": "Elisabeth! - O power of heaven,",
+              "literal": "Elisabeth!—Oh power of heaven,",
               "tokens": [
                 {
                   "word": "Elisabeth",
@@ -9037,7 +9037,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c29_l2",
               "original": "rufst du den süssen Namen mir?",
-              "literal": "do you call the sweet name to me?",
+              "literal": "are you calling that sweet name to me?",
               "tokens": [
                 {
                   "word": "rufst du",
@@ -9069,7 +9069,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c30_l1",
               "original": "Nicht sollst du Feind mich schelten,",
-              "literal": "Not shall you call me foe,",
+              "literal": "You shouldn't call me an enemy",
               "tokens": [
                 {
                   "word": "Nicht",
@@ -9107,7 +9107,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c30_l2",
               "original": "dass ich ihn genannt!",
-              "literal": "that I have spoken it!",
+              "literal": "for having spoken her name!",
               "tokens": [
                 {
                   "word": "dass",
@@ -9147,7 +9147,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c31_l1",
               "original": "Erlaubest du mir, Herr, dass ich",
-              "literal": "Do you permit me, Lord, that I",
+              "literal": "Do you permit me, my lord, to be",
               "tokens": [
                 {
                   "word": "Erlaubest du",
@@ -9179,7 +9179,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c31_l2",
               "original": "Verkünder seines Glücks ihm sei?",
-              "literal": "Be the herald of his happiness to him?",
+              "literal": "the messenger of his good fortune?",
               "tokens": [
                 {
                   "word": "Verkünder",
@@ -9217,7 +9217,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c32_l1",
               "original": "Nenn ihm den Zauber, den er ausgeübt:",
-              "literal": "Name to him the magic that he wrought:",
+              "literal": "Tell him of the spell he cast,",
               "tokens": [
                 {
                   "word": "Nenn ihm",
@@ -9249,7 +9249,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c32_l2",
               "original": "und Gott verleih ihm Tugend,",
-              "literal": "and may God grant him virtue,",
+              "literal": "and may God grant him virtue",
               "tokens": [
                 {
                   "word": "und",
@@ -9287,7 +9287,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c32_l3",
               "original": "dass würdig er ihn löse!",
-              "literal": "that worthily he may break it!",
+              "literal": "so that he may honorably fulfill it!",
               "tokens": [
                 {
                   "word": "dass",
@@ -9331,7 +9331,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c33_l1",
               "original": "Als du in kühnem Sange uns bestrittest,",
-              "literal": "When you contested us in bold song,",
+              "literal": "When you competed against us in bold song,",
               "tokens": [
                 {
                   "word": "Als",
@@ -9363,7 +9363,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c33_l2",
               "original": "bald siegreich gegen unsre Lieder sangst,",
-              "literal": "now sang victoriously against our songs,",
+              "literal": "at times singing victoriously against our songs,",
               "tokens": [
                 {
                   "word": "bald",
@@ -9395,7 +9395,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c33_l3",
               "original": "durch unsre Kunst Besiegung bald erlittest;",
-              "literal": "now through our art suffered defeat;",
+              "literal": "at times suffering defeat through our art;",
               "tokens": [
                 {
                   "word": "durch unsre Kunst",
@@ -9427,7 +9427,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c33_l4",
               "original": "ein Preis doch war's, den du allein errangst.",
-              "literal": "yet a prize it was, which you alone won.",
+              "literal": "there was one prize, though, that you alone won.",
               "tokens": [
                 {
                   "word": "ein Preis",
@@ -9465,7 +9465,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c33_l5",
               "original": "War's Zauber, war es reine Macht,",
-              "literal": "Was it magic, was it pure power,",
+              "literal": "Was it magic, or was it pure power",
               "tokens": [
                 {
                   "word": "War's",
@@ -9491,7 +9491,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c33_l6",
               "original": "durch die solch Wunder du vollbracht,",
-              "literal": "through which such a wonder you accomplished,",
+              "literal": "by which you achieved such a miracle,",
               "tokens": [
                 {
                   "word": "durch die",
@@ -9517,7 +9517,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c33_l7",
               "original": "an deinen Sang voll Wonn' und Leid",
-              "literal": "to your song full of bliss and sorrow",
+              "literal": "captivating with your song full of joy and sorrow",
               "tokens": [
                 {
                   "word": "an deinen Sang",
@@ -9549,7 +9549,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c33_l8",
               "original": "gebannt die tugendreichste Maid?",
-              "literal": "captivated the most virtuous maiden?",
+              "literal": "the most virtuous young woman?",
               "tokens": [
                 {
                   "word": "gebannt",
@@ -9575,7 +9575,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c33_l9",
               "original": "Denn ach! als du uns stolz verlassen,",
-              "literal": "For, when you proudly left us,",
+              "literal": "For ah! When you proudly left us,",
               "tokens": [
                 {
                   "word": "Denn",
@@ -9607,7 +9607,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c33_l10",
               "original": "verschloss ihr Herz unsrem Lied;",
-              "literal": "her heart closed to our song;",
+              "literal": "her heart closed itself to our song;",
               "tokens": [
                 {
                   "word": "verschloss",
@@ -9633,7 +9633,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c33_l11",
               "original": "wir sahen ihre Wang' erblassen,",
-              "literal": "we saw her cheek grow pale,",
+              "literal": "we saw her cheeks grow pale,",
               "tokens": [
                 {
                   "word": "wir sahen",
@@ -9659,7 +9659,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c33_l12",
               "original": "für immer unsern Kreis sie mied.",
-              "literal": "forever our circle she shunned.",
+              "literal": "and she avoided our company forever.",
               "tokens": [
                 {
                   "word": "für immer",
@@ -9691,7 +9691,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c33_l13",
               "original": "O kehr zurück, du kühner Sänger,",
-              "literal": "O return, you bold singer,",
+              "literal": "Oh come back, bold minstrel,",
               "tokens": [
                 {
                   "word": "O",
@@ -9717,7 +9717,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c33_l14",
               "original": "dem unsren sei dein Lied nicht fern!",
-              "literal": "from ours let your song not be distant!",
+              "literal": "let your song not stay far from ours!",
               "tokens": [
                 {
                   "word": "dem unsren",
@@ -9749,7 +9749,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c33_l15",
               "original": "Den Festen fehle sie nicht länger,",
-              "literal": "From the feasts let her be missing no longer,",
+              "literal": "Let her no longer be absent from our feasts;",
               "tokens": [
                 {
                   "word": "Den Festen",
@@ -9781,7 +9781,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c33_l16",
               "original": "aufs neue leuchte uns ihr Stern!",
-              "literal": "anew let her star shine upon us!",
+              "literal": "let her star shine on us once more!",
               "tokens": [
                 {
                   "word": "aufs neue",
@@ -9819,7 +9819,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c34_l1",
               "original": "Sei unser, Heinrich, kehr uns wieder!",
-              "literal": "Be ours, Heinrich, return to us!",
+              "literal": "Be ours, Heinrich, come back to us!",
               "tokens": [
                 {
                   "word": "Sei unser",
@@ -9845,7 +9845,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c34_l2",
               "original": "Zwietracht und Streit sei abgetan!",
-              "literal": "Discord and strife be cast aside!",
+              "literal": "Let discord and strife be put aside!",
               "tokens": [
                 {
                   "word": "Zwietracht",
@@ -9871,7 +9871,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c34_l3",
               "original": "Vereint ertönen unsre Lieder,",
-              "literal": "United our songs shall ring out,",
+              "literal": "United, our songs will ring out,",
               "tokens": [
                 {
                   "word": "Vereint",
@@ -9898,7 +9898,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c34_l4",
               "original": "und Brüder nenne uns fortan!",
-              "literal": "and call us brothers henceforth!",
+              "literal": "and call us brothers from now on!",
               "tokens": [
                 {
                   "word": "und",
@@ -9942,7 +9942,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c35_l1",
               "original": "O kehr zurück, du kühner Sänger!",
-              "literal": "O return, you bold singer!",
+              "literal": "Oh come back, bold minstrel!",
               "tokens": [
                 {
                   "word": "O",
@@ -9968,7 +9968,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c35_l2",
               "original": "O kehr zurück!",
-              "literal": "O return!",
+              "literal": "Oh come back!",
               "tokens": [
                 {
                   "word": "O",
@@ -9988,7 +9988,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c35_l3",
               "original": "Vereint ertönen unsre Lieder,",
-              "literal": "United our songs shall ring out,",
+              "literal": "United, our songs will ring out,",
               "tokens": [
                 {
                   "word": "Vereint",
@@ -10015,7 +10015,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c35_l4",
               "original": "und Brüder nenne uns fortan!",
-              "literal": "and call us brothers henceforth!",
+              "literal": "and call us brothers from now on!",
               "tokens": [
                 {
                   "word": "und",
@@ -10059,7 +10059,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c36_l1",
               "original": "O kehr zurück, du kühner Sänger!",
-              "literal": "O return, you bold singer!",
+              "literal": "Oh come back, bold minstrel!",
               "tokens": [
                 {
                   "word": "O",
@@ -10085,7 +10085,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c36_l2",
               "original": "Zwietracht und Streit sei abgetan",
-              "literal": "Discord and strife be cast aside",
+              "literal": "Let discord and strife be put aside!",
               "tokens": [
                 {
                   "word": "Zwietracht",
@@ -10182,7 +10182,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c38_l3",
               "original": "die schöne Welt, der ich entrückt!",
-              "literal": "the beautiful world, from which I was rapt away!",
+              "literal": "the beautiful world from which I was torn away!",
               "tokens": [
                 {
                   "word": "die schöne Welt",
@@ -10240,7 +10240,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c38_l5",
               "original": "die Fluren prangen reich geschmückt!",
-              "literal": "the meadows gleam richly adorned!",
+              "literal": "the meadows shine richly adorned!",
               "tokens": [
                 {
                   "word": "die Fluren",
@@ -10293,7 +10293,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c38_l7",
               "original": "mit tausend holden Klängen",
-              "literal": "with a thousand sweet sounds",
+              "literal": "with a thousand sweet sounds,",
               "tokens": [
                 {
                   "word": "mit",
@@ -10325,7 +10325,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c38_l8",
               "original": "zog jubelnd in die Seele mir!",
-              "literal": "moved jubilantly into my soul!",
+              "literal": "has entered my soul in triumph!",
               "tokens": [
                 {
                   "word": "zog",
@@ -10357,7 +10357,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c38_l9",
               "original": "In süssem, ungestümen Drängen",
-              "literal": "In sweet, impetuous urge",
+              "literal": "In sweet, impatient urgency",
               "tokens": [
                 {
                   "word": "In süssem",
@@ -10383,7 +10383,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c38_l10",
               "original": "ruft laut mein Herz:",
-              "literal": "loudly calls my heart:",
+              "literal": "my heart cries out aloud:",
               "tokens": [
                 {
                   "word": "ruft",
@@ -10464,7 +10464,7 @@ export const tannhaeuserAct1: Act = {
           "id": "a1_s4_c39",
           "speaker": "Tannhäuser",
           "stageDirection": "Während des Vorhergehenden hat sich nach und nach der ganze Jagdtross des Landgrafen mit Falkenträgern usw. auf der Bühne versammelt. Die Jäger stossen in die Hörner",
-          "stageDirectionTranslation": "During what precedes, the Landgrave's entire hunting party, with falconers etc., has gathered on stage. The hunters blow their horns.",
+          "stageDirectionTranslation": "During the preceding scene, the Landgrave's entire hunting party, with falconers and attendants, has gradually gathered on stage. The hunters blow their horns.",
           "lines": []
         },
         {
@@ -10474,7 +10474,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c40_l1",
               "original": "Er kehrt zurück, den wir verloren!",
-              "literal": "He returns, whom we had lost!",
+              "literal": "He is coming back, the one we lost!",
               "tokens": [
                 {
                   "word": "Er kehrt zurück",
@@ -10526,7 +10526,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c40_l3",
               "original": "Die ihm den Übermut beschworen,",
-              "literal": "That quelled the haughtiness in him,",
+              "literal": "She who tamed his pride—",
               "tokens": [
                 {
                   "word": "Die",
@@ -10558,7 +10558,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c40_l4",
               "original": "gepriesen sei die holde Macht!",
-              "literal": "praised be the gracious power!",
+              "literal": "praised be that gentle power!",
               "tokens": [
                 {
                   "word": "gepriesen sei",
@@ -10584,7 +10584,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c40_l5",
               "original": "Nun lausche unsern Hochgesängen",
-              "literal": "Now may listen to our songs of praise",
+              "literal": "Now let her ear listen once more",
               "tokens": [
                 {
                   "word": "Nun",
@@ -10610,7 +10610,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c40_l6",
               "original": "von neuem der Gepriesnen Ohr!",
-              "literal": "anew the ear of the praised one!",
+              "literal": "to our songs of praise!",
               "tokens": [
                 {
                   "word": "von neuem",
@@ -10636,7 +10636,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c40_l7",
               "original": "Es tön in froh belebten Klängen",
-              "literal": "Let ring forth in joyfully lively sounds",
+              "literal": "Let the song ring out in joyful, lively strains",
               "tokens": [
                 {
                   "word": "Es tön",
@@ -10662,7 +10662,7 @@ export const tannhaeuserAct1: Act = {
             {
               "id": "a1_s4_c40_l8",
               "original": "das Lied aus jeder Brust hervor!",
-              "literal": "the song forth from every breast!",
+              "literal": "from every heart!",
               "tokens": [
                 {
                   "word": "das Lied",

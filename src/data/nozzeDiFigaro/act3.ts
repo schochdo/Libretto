@@ -5662,50 +5662,13 @@ export const nozzeDiFigaroAct3: Act = {
                   "meaning": "I"
                 }
               ]
-            },
-            {
-              "id": "a3_s5_c27_l2",
-              "original": "DON CURZIO, IL CONTE e BARTOLO",
-              "literal": "DON CURZIO, THE COUNT and BARTOLO",
-              "tokens": [
-                {
-                  "word": "DON",
-                  "lemma": "don",
-                  "pos": "noun",
-                  "meaning": "Father / A title of respect to a man : sir"
-                },
-                {
-                  "word": "CURZIO",
-                  "lemma": "Curzio",
-                  "pos": "noun",
-                  "meaning": "Don Curzio (judge)"
-                },
-                {
-                  "word": "IL",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "CONTE",
-                  "lemma": "conte",
-                  "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "BARTOLO",
-                  "lemma": "Bartolo",
-                  "pos": "noun",
-                  "meaning": "Doctor Bartolo"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s5_c27_split1",
+          "speaker": "Don Curzio, Il Conte e Bartolo",
+          "lines": [
             {
               "id": "a3_s5_c27_l3",
               "original": "Chi?",
@@ -5892,44 +5855,13 @@ export const nozzeDiFigaroAct3: Act = {
                   "meaning": "mother"
                 }
               ]
-            },
-            {
-              "id": "a3_s5_c33_l2",
-              "original": "IL CONTE e DON CURZIO",
-              "literal": "THE COUNT and DON CURZIO",
-              "tokens": [
-                {
-                  "word": "IL",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "CONTE",
-                  "lemma": "conte",
-                  "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "DON",
-                  "lemma": "don",
-                  "pos": "noun",
-                  "meaning": "Father / A title of respect to a man : sir"
-                },
-                {
-                  "word": "CURZIO",
-                  "lemma": "Curzio",
-                  "pos": "noun",
-                  "meaning": "Don Curzio (judge)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s5_c33_split1",
+          "speaker": "Il Conte e Don Curzio",
+          "lines": [
             {
               "id": "a3_s5_c33_l3",
               "original": "Sua madre!",
@@ -6404,32 +6336,13 @@ export const nozzeDiFigaroAct3: Act = {
                   "meaning": "leave"
                 }
               ]
-            },
-            {
-              "id": "a3_s5_c41_l3",
-              "original": "MARCELLINA e BARTOLO",
-              "literal": "MARCELLINA and BARTOLO",
-              "tokens": [
-                {
-                  "word": "MARCELLINA",
-                  "lemma": "Marcellina",
-                  "pos": "noun",
-                  "meaning": "Marcellina (housekeeper)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "BARTOLO",
-                  "lemma": "Bartolo",
-                  "pos": "noun",
-                  "meaning": "Doctor Bartolo"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s5_c41_split1",
+          "speaker": "Marcellina e Bartolo",
+          "lines": [
             {
               "id": "a3_s5_c41_l4",
               "original": "Figlio amato!",
@@ -6617,44 +6530,13 @@ export const nozzeDiFigaroAct3: Act = {
                   "meaning": "freedom"
                 }
               ]
-            },
-            {
-              "id": "a3_s5_c43_l5",
-              "original": "IL CONTE e DON CURZIO",
-              "literal": "THE COUNT and DON CURZIO",
-              "tokens": [
-                {
-                  "word": "IL",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "CONTE",
-                  "lemma": "conte",
-                  "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "DON",
-                  "lemma": "don",
-                  "pos": "noun",
-                  "meaning": "Father / A title of respect to a man : sir"
-                },
-                {
-                  "word": "CURZIO",
-                  "lemma": "Curzio",
-                  "pos": "noun",
-                  "meaning": "Don Curzio (judge)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s5_c43_split1",
+          "speaker": "Il Conte e Don Curzio",
+          "lines": [
             {
               "id": "a3_s5_c43_l6",
               "original": "Non sappiam com'è la cosa,",
@@ -6906,38 +6788,15 @@ export const nozzeDiFigaroAct3: Act = {
                   "meaning": "this"
                 }
               ]
-            },
-            {
-              "id": "a3_s5_c46_l2",
-              "original": "MARCELLINA, BARTOLO e FIGARO",
-              "literal": "MARCELLINA, BARTOLO and FIGARO",
-              "tokens": [
-                {
-                  "word": "MARCELLINA",
-                  "lemma": "Marcellina",
-                  "pos": "noun",
-                  "meaning": "Marcellina (housekeeper)"
-                },
-                {
-                  "word": "BARTOLO",
-                  "lemma": "Bartolo",
-                  "pos": "noun",
-                  "meaning": "Doctor Bartolo"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "dà uno schiaffo a Figaro",
+          "stageDirectionTranslation": "gives Figaro a slap"
+        },
+        {
+          "id": "a3_s5_c46_split1",
+          "speaker": "Marcellina, Bartolo e Figaro",
+          "lines": [
             {
               "id": "a3_s5_c46_l3",
               "original": "È un effetto di buon core,",
@@ -7024,9 +6883,7 @@ export const nozzeDiFigaroAct3: Act = {
                 }
               ]
             }
-          ],
-          "stageDirection": "dà uno schiaffo a Figaro",
-          "stageDirectionTranslation": "gives Figaro a slap"
+          ]
         },
         {
           "id": "a3_s5_c47",
@@ -7398,56 +7255,13 @@ export const nozzeDiFigaroAct3: Act = {
                   "meaning": "mother"
                 }
               ]
-            },
-            {
-              "id": "a3_s5_c51_l2",
-              "original": "BARTOLO, IL CONTE, DON CURZIO e MARCELLINA",
-              "literal": "BARTOLO, THE COUNT, DON CURZIO and MARCELLINA",
-              "tokens": [
-                {
-                  "word": "BARTOLO",
-                  "lemma": "Bartolo",
-                  "pos": "noun",
-                  "meaning": "Doctor Bartolo"
-                },
-                {
-                  "word": "IL",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "CONTE",
-                  "lemma": "conte",
-                  "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
-                },
-                {
-                  "word": "DON",
-                  "lemma": "don",
-                  "pos": "noun",
-                  "meaning": "Father / A title of respect to a man : sir"
-                },
-                {
-                  "word": "CURZIO",
-                  "lemma": "Curzio",
-                  "pos": "noun",
-                  "meaning": "Don Curzio (judge)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "MARCELLINA",
-                  "lemma": "Marcellina",
-                  "pos": "noun",
-                  "meaning": "Marcellina (housekeeper)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s5_c51_split1",
+          "speaker": "Bartolo, Il Conte, Don Curzio e Marcellina",
+          "lines": [
             {
               "id": "a3_s5_c51_l3",
               "original": "Sua madre!",
@@ -7600,56 +7414,13 @@ export const nozzeDiFigaroAct3: Act = {
                   "meaning": "father"
                 }
               ]
-            },
-            {
-              "id": "a3_s5_c54_l2",
-              "original": "BARTOLO, IL CONTE, DON CURZIO e MARCELLINA",
-              "literal": "BARTOLO, THE COUNT, DON CURZIO and MARCELLINA",
-              "tokens": [
-                {
-                  "word": "BARTOLO",
-                  "lemma": "Bartolo",
-                  "pos": "noun",
-                  "meaning": "Doctor Bartolo"
-                },
-                {
-                  "word": "IL",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "CONTE",
-                  "lemma": "conte",
-                  "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
-                },
-                {
-                  "word": "DON",
-                  "lemma": "don",
-                  "pos": "noun",
-                  "meaning": "Father / A title of respect to a man : sir"
-                },
-                {
-                  "word": "CURZIO",
-                  "lemma": "Curzio",
-                  "pos": "noun",
-                  "meaning": "Don Curzio (judge)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "MARCELLINA",
-                  "lemma": "Marcellina",
-                  "pos": "noun",
-                  "meaning": "Marcellina (housekeeper)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s5_c54_split1",
+          "speaker": "Bartolo, Il Conte, Don Curzio e Marcellina",
+          "lines": [
             {
               "id": "a3_s5_c54_l3",
               "original": "Suo padre!",
@@ -7775,44 +7546,15 @@ export const nozzeDiFigaroAct3: Act = {
                   "meaning": "will say"
                 }
               ]
-            },
-            {
-              "id": "a3_s5_c56_l3",
-              "original": "SUSANNA, MARCELLINA, BARTOLO e FIGARO",
-              "literal": "SUSANNA, MARCELLINA, BARTOLO and FIGARO",
-              "tokens": [
-                {
-                  "word": "SUSANNA",
-                  "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
-                },
-                {
-                  "word": "MARCELLINA",
-                  "lemma": "Marcellina",
-                  "pos": "noun",
-                  "meaning": "Marcellina (housekeeper)"
-                },
-                {
-                  "word": "BARTOLO",
-                  "lemma": "Bartolo",
-                  "pos": "noun",
-                  "meaning": "Doctor Bartolo"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "a Susanna; Corrono tutti quattro ad abbracciarsi; Il Conte e Don Curzio partono.",
+          "stageDirectionTranslation": "to Susanna; All four rush to embrace each other; The Count and Don Curzio depart."
+        },
+        {
+          "id": "a3_s5_c56_split1",
+          "speaker": "Susanna, Marcellina, Bartolo e Figaro",
+          "lines": [
             {
               "id": "a3_s5_c56_l4",
               "original": "Al dolce contento",
@@ -7912,44 +7654,13 @@ export const nozzeDiFigaroAct3: Act = {
                   "meaning": "knows"
                 }
               ]
-            },
-            {
-              "id": "a3_s5_c56_l8",
-              "original": "DON CURZIO ed IL CONTE",
-              "literal": "DON CURZIO and THE COUNT",
-              "tokens": [
-                {
-                  "word": "DON",
-                  "lemma": "don",
-                  "pos": "noun",
-                  "meaning": "Father / A title of respect to a man : sir"
-                },
-                {
-                  "word": "CURZIO",
-                  "lemma": "Curzio",
-                  "pos": "noun",
-                  "meaning": "Don Curzio (judge)"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "IL",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "CONTE",
-                  "lemma": "conte",
-                  "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s5_c56_split2",
+          "speaker": "Don Curzio ed Il Conte",
+          "lines": [
             {
               "id": "a3_s5_c56_l9",
               "original": "Al fiero tormento",
@@ -8056,9 +7767,7 @@ export const nozzeDiFigaroAct3: Act = {
                 }
               ]
             }
-          ],
-          "stageDirection": "a Susanna; Corrono tutti quattro ad abbracciarsi; Il Conte e Don Curzio partono.",
-          "stageDirectionTranslation": "to Susanna; All four rush to embrace each other; The Count and Don Curzio depart."
+          ]
         }
       ]
     },
@@ -8707,38 +8416,15 @@ export const nozzeDiFigaroAct3: Act = {
                   "meaning": "happy"
                 }
               ]
-            },
-            {
-              "id": "a3_s6_c7_l4",
-              "original": "FIGARO, BARTOLO e MARCELLINA",
-              "literal": "FIGARO, BARTOLO and MARCELLINA",
-              "tokens": [
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                },
-                {
-                  "word": "BARTOLO",
-                  "lemma": "Bartolo",
-                  "pos": "noun",
-                  "meaning": "Doctor Bartolo"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "MARCELLINA",
-                  "lemma": "Marcellina",
-                  "pos": "noun",
-                  "meaning": "Marcellina (housekeeper)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "partendo abbracciati",
+          "stageDirectionTranslation": "leaving hugged"
+        },
+        {
+          "id": "a3_s6_c7_split1",
+          "speaker": "Figaro, Bartolo e Marcellina",
+          "lines": [
             {
               "id": "a3_s6_c7_l5",
               "original": "Io!",
@@ -8751,44 +8437,13 @@ export const nozzeDiFigaroAct3: Act = {
                   "meaning": "I"
                 }
               ]
-            },
-            {
-              "id": "a3_s6_c7_l6",
-              "original": "SUSANNA, MARCELLINA, BARTOLO e FIGARO",
-              "literal": "SUSANNA, MARCELLINA, BARTOLO and FIGARO",
-              "tokens": [
-                {
-                  "word": "SUSANNA",
-                  "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
-                },
-                {
-                  "word": "MARCELLINA",
-                  "lemma": "Marcellina",
-                  "pos": "noun",
-                  "meaning": "Marcellina (housekeeper)"
-                },
-                {
-                  "word": "BARTOLO",
-                  "lemma": "Bartolo",
-                  "pos": "noun",
-                  "meaning": "Doctor Bartolo"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s6_c7_split2",
+          "speaker": "Susanna, Marcellina, Bartolo e Figaro",
+          "lines": [
             {
               "id": "a3_s6_c7_l7",
               "original": "E schiatti il signor Conte al gusto mio.",
@@ -8844,9 +8499,7 @@ export const nozzeDiFigaroAct3: Act = {
                 }
               ]
             }
-          ],
-          "stageDirection": "partendo abbracciati",
-          "stageDirectionTranslation": "leaving hugged"
+          ]
         }
       ]
     },

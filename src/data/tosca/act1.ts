@@ -7196,8 +7196,6 @@ export const toscaAct1: Act = {
         {
           "id": "a1_s5_c42",
           "speaker": "Mario Cavaradossi",
-          "stageDirection": "la tiene presso di sé fissandola in viso",
-          "stageDirectionTranslation": "he holds her close to him, staring at her face",
           "lines": [
             {
               "id": "a1_s5_c42_l1",
@@ -7211,20 +7209,15 @@ export const toscaAct1: Act = {
                   "meaning": "madness, insanity, craziness, rampage, spree"
                 }
               ]
-            },
-            {
-              "id": "a1_s5_c42_l2",
-              "original": "TOSCA",
-              "literal": "TOSCA",
-              "tokens": [
-                {
-                  "word": "TOSCA",
-                  "lemma": "Tosca",
-                  "pos": "noun",
-                  "meaning": "Floria Tosca (celebrated singer)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "la tiene presso di sé fissandola in viso",
+          "stageDirectionTranslation": "he holds her close to him, staring at her face"
+        },
+        {
+          "id": "a1_s5_c42_split1",
+          "speaker": "Tosca",
+          "lines": [
             {
               "id": "a1_s5_c42_l3",
               "original": "Ah, quegli occhi!...",

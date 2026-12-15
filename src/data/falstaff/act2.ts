@@ -3936,33 +3936,13 @@ export const falstaffAct2: Act = {
                 }
               ],
               "grammarNote": "Falstaff concludes the reciprocal proverb: whoever chases the shadow finds it fleeing from them."
-            },
-            {
-              "id": "a2_s1_c70_l2",
-              "original": "FORD E FALSTAFF",
-              "literal": "Ford and Falstaff",
-              "tokens": [
-                {
-                  "word": "FORD",
-                  "lemma": "Ford",
-                  "pos": "noun",
-                  "meaning": "Ford (character name)"
-                },
-                {
-                  "word": "E",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "FALSTAFF",
-                  "lemma": "Falstaff",
-                  "pos": "noun",
-                  "meaning": "Falstaff (character name)"
-                }
-              ],
-              "grammarNote": "Score cue indicating Ford and Falstaff singing simultaneously in mock-serious lyric harmony."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a2_s1_c70_split1",
+          "speaker": "Ford e Falstaff",
+          "lines": [
             {
               "id": "a2_s1_c70_l3",
               "original": "...l'amor, l'amor!...",
@@ -4508,7 +4488,7 @@ export const falstaffAct2: Act = {
             {
               "id": "a2_s1_c79_l4",
               "original": "la bella inespugnabile dicea: «Guai se mi tocchi!»",
-              "literal": "the impregnable beauty said: «Woe if you touch me!»",
+              "literal": "the impregnable beauty said: «Watch out if you touch me!»",
               "tokens": [
                 {
                   "word": "inespugnabile",
@@ -15978,40 +15958,6 @@ export const falstaffAct2: Act = {
           ]
         },
         {
-          "id": "a2_s2_c198",
-          "speaker": "Ford",
-          "stageDirection": "Nannetta e Fenton sempre dietro il paravento, si saran fatte moine durante il frastuono",
-          "stageDirectionTranslation": "Nannetta and Fenton, still behind the screen, have been exchanging caresses during the uproar",
-          "lines": [
-            {
-              "id": "a2_s2_c198_l1",
-              "original": "NANNETTA E FENTON",
-              "literal": "NANNETTA AND FENTON",
-              "tokens": [
-                {
-                  "word": "Nannetta",
-                  "lemma": "Nannetta",
-                  "pos": "noun",
-                  "meaning": "Nannetta (proper name)"
-                },
-                {
-                  "word": "Fenton",
-                  "lemma": "Fenton",
-                  "pos": "noun",
-                  "meaning": "Fenton (proper name)"
-                },
-                {
-                  "word": "E",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                }
-              ],
-              "grammarNote": "Character cue in the libretto identifying the lovers hidden behind the screen during the dramatic hush."
-            }
-          ]
-        },
-        {
           "id": "a2_s2_c199",
           "speaker": "Ford",
           "stageDirection": "si danno un bacio sonoro nel posto del verso marcato dall'asterisco",
@@ -16376,7 +16322,7 @@ export const falstaffAct2: Act = {
             {
               "id": "a2_s2_c211_l1",
               "original": "Guai a te!",
-              "literal": "Woe to you!",
+              "literal": "Watch out!",
               "tokens": [
                 {
                   "word": "Guai",
@@ -16440,7 +16386,7 @@ export const falstaffAct2: Act = {
             {
               "id": "a2_s2_c213_l1",
               "original": "Guai se alfin con te m'azzuffo!",
-              "literal": "Woe if at last I brawl with you!",
+              "literal": "Watch out if I finally come to blows with you!",
               "tokens": [
                 {
                   "word": "Guai",
@@ -16990,38 +16936,6 @@ export const falstaffAct2: Act = {
                 }
               ],
               "grammarNote": "Bardolfo completes the proverbial mouse metaphor; 'rodere il cacio' depicts catching the adulterer in the very act of indulgence."
-            },
-            {
-              "id": "a2_s2_c224_l3",
-              "original": "QUICKLY, MEG E FALSTAFF",
-              "literal": "Quickly, Meg and Falstaff",
-              "tokens": [
-                {
-                  "word": "QUICKLY",
-                  "lemma": "Quickly",
-                  "pos": "noun",
-                  "meaning": "Quickly (character name)"
-                },
-                {
-                  "word": "MEG",
-                  "lemma": "Meg",
-                  "pos": "noun",
-                  "meaning": "Meg (character name)"
-                },
-                {
-                  "word": "E",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "FALSTAFF",
-                  "lemma": "Falstaff",
-                  "pos": "noun",
-                  "meaning": "Falstaff (character name)"
-                }
-              ],
-              "grammarNote": "Score cue indicating the simultaneous shift of dramatic focus to the laundry basket where Quickly and Meg struggle to conceal Falstaff."
             }
           ]
         },
@@ -18201,38 +18115,6 @@ export const falstaffAct2: Act = {
                 }
               ],
               "grammarNote": "The men pledge strict obedience, awaiting Ford's command before storming the screen."
-            },
-            {
-              "id": "a2_s2_c243_l3",
-              "original": "QUICKLY, MEG E FALSTAFF",
-              "literal": "Quickly, Meg and Falstaff",
-              "tokens": [
-                {
-                  "word": "QUICKLY",
-                  "lemma": "Quickly",
-                  "pos": "noun",
-                  "meaning": "Quickly (character name)"
-                },
-                {
-                  "word": "MEG",
-                  "lemma": "Meg",
-                  "pos": "noun",
-                  "meaning": "Meg (character name)"
-                },
-                {
-                  "word": "E",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "FALSTAFF",
-                  "lemma": "Falstaff",
-                  "pos": "noun",
-                  "meaning": "Falstaff (character name)"
-                }
-              ],
-              "grammarNote": "Score cue indicating the simultaneous shift of dramatic focus to the laundry basket where Quickly and Meg struggle to conceal Falstaff."
             }
           ]
         },
@@ -18440,8 +18322,6 @@ export const falstaffAct2: Act = {
         {
           "id": "a2_s2_c250",
           "speaker": "Mrs. Quickly",
-          "stageDirection": "come sopra",
-          "stageDirectionTranslation": "as above",
           "lines": [
             {
               "id": "a2_s2_c250_l1",
@@ -18462,34 +18342,10 @@ export const falstaffAct2: Act = {
                 }
               ],
               "grammarNote": "Meg punctuates Quickly's threat by bodily shoving Falstaff's head back down into the depths of the laundry basket."
-            },
-            {
-              "id": "a2_s2_c250_l2",
-              "original": "NANNETTA E FENTON",
-              "literal": "NANNETTA AND FENTON",
-              "tokens": [
-                {
-                  "word": "Nannetta",
-                  "lemma": "Nannetta",
-                  "pos": "noun",
-                  "meaning": "Nannetta (proper name)"
-                },
-                {
-                  "word": "Fenton",
-                  "lemma": "Fenton",
-                  "pos": "noun",
-                  "meaning": "Fenton (proper name)"
-                },
-                {
-                  "word": "E",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                }
-              ],
-              "grammarNote": "Character cue in the libretto identifying the lovers hidden behind the screen during the dramatic hush."
             }
-          ]
+          ],
+          "stageDirection": "come sopra",
+          "stageDirectionTranslation": "as above"
         },
         {
           "id": "a2_s2_c251",
@@ -20042,8 +19898,6 @@ export const falstaffAct2: Act = {
         {
           "id": "a2_s2_c264",
           "speaker": "Pistola",
-          "stageDirection": "a Bardolfo",
-          "stageDirectionTranslation": "to Bardolfo",
           "lines": [
             {
               "id": "a2_s2_c264_l1",
@@ -20276,34 +20130,10 @@ export const falstaffAct2: Act = {
                 }
               ],
               "grammarNote": "Idiomatic Italian 'mutare canzone' corresponds to English 'to change one's tune', foreshadowing Falstaff's screams when surprised."
-            },
-            {
-              "id": "a2_s2_c264_l9",
-              "original": "QUICKLY E MEG",
-              "literal": "QUICKLY AND MEG",
-              "tokens": [
-                {
-                  "word": "QUICKLY",
-                  "lemma": "Quickly",
-                  "pos": "noun",
-                  "meaning": "Quickly (character name)"
-                },
-                {
-                  "word": "E",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "MEG",
-                  "lemma": "Meg",
-                  "pos": "noun",
-                  "meaning": "Meg (character name)"
-                }
-              ],
-              "grammarNote": "Libretto character heading marking the duet between Meg Page and Mrs. Quickly as they stand guard over the laundry basket."
             }
-          ]
+          ],
+          "stageDirection": "a Bardolfo",
+          "stageDirectionTranslation": "to Bardolfo"
         },
         {
           "id": "a2_s2_c265",
@@ -20599,8 +20429,6 @@ export const falstaffAct2: Act = {
         {
           "id": "a2_s2_c267",
           "speaker": "Mrs. Quickly",
-          "stageDirection": "a Meg",
-          "stageDirectionTranslation": "to Meg",
           "lines": [
             {
               "id": "a2_s2_c267_l1",
@@ -20877,34 +20705,10 @@ export const falstaffAct2: Act = {
                 }
               ],
               "grammarNote": "The clitic particle 'ne' represents 'di lui' ('averne pietà' = to take pity on him). Quickly facetiously frames dumping him in the river as an act of mercy."
-            },
-            {
-              "id": "a2_s2_c267_l13",
-              "original": "NANNETTA E FENTON",
-              "literal": "NANNETTA AND FENTON",
-              "tokens": [
-                {
-                  "word": "Nannetta",
-                  "lemma": "Nannetta",
-                  "pos": "noun",
-                  "meaning": "Nannetta (proper name)"
-                },
-                {
-                  "word": "Fenton",
-                  "lemma": "Fenton",
-                  "pos": "noun",
-                  "meaning": "Fenton (proper name)"
-                },
-                {
-                  "word": "E",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                }
-              ],
-              "grammarNote": "Character cue in the libretto identifying the lovers hidden behind the screen during the dramatic hush."
             }
-          ]
+          ],
+          "stageDirection": "a Meg",
+          "stageDirectionTranslation": "to Meg"
         },
         {
           "id": "a2_s2_c268",
@@ -21563,32 +21367,6 @@ export const falstaffAct2: Act = {
                 }
               ],
               "grammarNote": "Exclamatory noun sung by all the men, capturing their utter paralysis of surprise at finding the wrong man."
-            },
-            {
-              "id": "a2_s2_c277_l2",
-              "original": "QUICKLY, MEG, ALICE E FALSTAFF",
-              "literal": "QUICKLY, MEG, ALICE AND FALSTAFF",
-              "tokens": [
-                {
-                  "word": "QUICKLY",
-                  "lemma": "Quickly",
-                  "pos": "noun",
-                  "meaning": "Quickly (character name)"
-                },
-                {
-                  "word": "ALICE",
-                  "lemma": "Alice",
-                  "pos": "noun",
-                  "meaning": "Alice (character name)"
-                },
-                {
-                  "word": "FALSTAFF",
-                  "lemma": "Falstaff",
-                  "pos": "noun",
-                  "meaning": "Falstaff (character name)"
-                }
-              ],
-              "grammarNote": "Libretto character heading refocusing attention onto the laundry basket across the room."
             }
           ]
         },
@@ -21826,32 +21604,6 @@ export const falstaffAct2: Act = {
                 }
               ],
               "grammarNote": "The women exclaim at the total pandemonium ('finimondo') unfolding as the farcical cross-purposes collide."
-            },
-            {
-              "id": "a2_s2_c286_l2",
-              "original": "NANNETTA E FENTON",
-              "literal": "NANNETTA AND FENTON",
-              "tokens": [
-                {
-                  "word": "Nannetta",
-                  "lemma": "Nannetta",
-                  "pos": "noun",
-                  "meaning": "Nannetta (proper name)"
-                },
-                {
-                  "word": "Fenton",
-                  "lemma": "Fenton",
-                  "pos": "noun",
-                  "meaning": "Fenton (proper name)"
-                },
-                {
-                  "word": "E",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                }
-              ],
-              "grammarNote": "Character cue in the libretto identifying the lovers hidden behind the screen during the dramatic hush."
             }
           ]
         },
@@ -22217,8 +21969,6 @@ export const falstaffAct2: Act = {
         {
           "id": "a2_s2_c298",
           "speaker": "Bardolfo",
-          "stageDirection": "correndo",
-          "stageDirectionTranslation": "running",
           "lines": [
             {
               "id": "a2_s2_c298_l1",
@@ -22265,33 +22015,15 @@ export const falstaffAct2: Act = {
                 }
               ],
               "grammarNote": "Ford's bloodthirsty command ('squartate' + clitic 'lo') demonstrates the extreme pitch of his manic jealousy."
-            },
-            {
-              "id": "a2_s2_c298_l3",
-              "original": "PISTOLA, BARDOLFO, DR. CAJUS, I COMPAGNI",
-              "literal": "PISTOL, BARDOLPH, DR. CAIUS, THE COMPANIONS",
-              "tokens": [
-                {
-                  "word": "PISTOLA",
-                  "lemma": "Pistola",
-                  "pos": "noun",
-                  "meaning": "Pistol (character name)"
-                },
-                {
-                  "word": "BARDOLFO",
-                  "lemma": "Bardolfo",
-                  "pos": "noun",
-                  "meaning": "Bardolph (character name)"
-                },
-                {
-                  "word": "COMPAGNI",
-                  "lemma": "compagno",
-                  "pos": "noun",
-                  "meaning": "companions / comrades (plural)"
-                }
-              ],
-              "grammarNote": "Libretto heading indicating the mob of men roaring 'A caccia!' as they charge upstairs."
-            },
+            }
+          ],
+          "stageDirection": "correndo",
+          "stageDirectionTranslation": "running"
+        },
+        {
+          "id": "a2_s2_c298_split1",
+          "speaker": "Pistola, Bardolfo, Dr. Cajus, I Compagni",
+          "lines": [
             {
               "id": "a2_s2_c298_l4",
               "original": "A caccia!",
@@ -22495,27 +22227,13 @@ export const falstaffAct2: Act = {
                 }
               ],
               "grammarNote": "Alice deliberately aims for the gathering ('crocchio') of washerwomen to maximize Falstaff's public humiliation."
-            },
-            {
-              "id": "a2_s2_c303_l5",
-              "original": "TUTTE",
-              "literal": "ALL",
-              "tokens": [
-                {
-                  "word": "TUTTE",
-                  "lemma": "tutto",
-                  "pos": "pronoun",
-                  "meaning": "all (feminine plural)"
-                },
-                {
-                  "word": "tutto",
-                  "lemma": "tutto",
-                  "pos": "adjective",
-                  "meaning": "all / whole / every"
-                }
-              ],
-              "grammarNote": "Choral heading for all four women (Alice, Meg, Quickly, Nannetta) singing in triumphant unison."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a2_s2_c303_split1",
+          "speaker": "Tutte",
+          "lines": [
             {
               "id": "a2_s2_c303_l6",
               "original": "Sì, sì, sì, sì!",
@@ -22795,33 +22513,13 @@ export const falstaffAct2: Act = {
                 }
               ],
               "grammarNote": "Nannetta notices the basket's wicker base groaning and cracking under Falstaff's tremendous bulk."
-            },
-            {
-              "id": "a2_s2_c309_l2",
-              "original": "NANNETTA, MEG E QUICKLY",
-              "literal": "NANNETTA, MEG AND QUICKLY",
-              "tokens": [
-                {
-                  "word": "NANNETTA",
-                  "lemma": "Nannetta",
-                  "pos": "noun",
-                  "meaning": "Nannetta (character name)"
-                },
-                {
-                  "word": "MEG",
-                  "lemma": "Meg",
-                  "pos": "noun",
-                  "meaning": "Meg (character name)"
-                },
-                {
-                  "word": "QUICKLY",
-                  "lemma": "Quickly",
-                  "pos": "noun",
-                  "meaning": "Quickly (character name)"
-                }
-              ],
-              "grammarNote": "Score heading indicating Nannetta, Meg, and Quickly shouting together for the final heave."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a2_s2_c309_split1",
+          "speaker": "Nannetta, Meg e Quickly",
+          "lines": [
             {
               "id": "a2_s2_c309_l3",
               "original": "Su!",
@@ -22847,8 +22545,6 @@ export const falstaffAct2: Act = {
         {
           "id": "a2_s2_c310",
           "speaker": "Alice Ford",
-          "stageDirection": "la cesta è portata in alto",
-          "stageDirectionTranslation": "the basket is lifted high",
           "lines": [
             {
               "id": "a2_s2_c310_l1",
@@ -22869,27 +22565,15 @@ export const falstaffAct2: Act = {
                 }
               ],
               "grammarNote": "Alice's exultant cry as the basket teeters on the window frame ready to plunge."
-            },
-            {
-              "id": "a2_s2_c310_l2",
-              "original": "TUTTE",
-              "literal": "ALL",
-              "tokens": [
-                {
-                  "word": "TUTTE",
-                  "lemma": "tutto",
-                  "pos": "pronoun",
-                  "meaning": "all (feminine plural)"
-                },
-                {
-                  "word": "tutto",
-                  "lemma": "tutto",
-                  "pos": "adjective",
-                  "meaning": "all / whole / every"
-                }
-              ],
-              "grammarNote": "Choral heading for all four women (Alice, Meg, Quickly, Nannetta) singing in triumphant unison."
-            },
+            }
+          ],
+          "stageDirection": "la cesta è portata in alto",
+          "stageDirectionTranslation": "the basket is lifted high"
+        },
+        {
+          "id": "a2_s2_c310_split1",
+          "speaker": "Tutte",
+          "lines": [
             {
               "id": "a2_s2_c310_l3",
               "original": "Trionfo!",
@@ -22986,30 +22670,8 @@ export const falstaffAct2: Act = {
         },
         {
           "id": "a2_s2_c313",
-          "speaker": "Nannetta",
-          "stageDirection": "la cesta, Falstaff e la biancheria capitombolano giù dalla finestra",
-          "stageDirectionTranslation": "the basket, Falstaff, and the laundry tumble down out of the window",
+          "speaker": "Tutte",
           "lines": [
-            {
-              "id": "a2_s2_c313_l1",
-              "original": "TUTTE",
-              "literal": "ALL",
-              "tokens": [
-                {
-                  "word": "TUTTE",
-                  "lemma": "tutto",
-                  "pos": "pronoun",
-                  "meaning": "all (feminine plural)"
-                },
-                {
-                  "word": "tutto",
-                  "lemma": "tutto",
-                  "pos": "adjective",
-                  "meaning": "all / whole / every"
-                }
-              ],
-              "grammarNote": "Choral heading for all four women (Alice, Meg, Quickly, Nannetta) singing in triumphant unison."
-            },
             {
               "id": "a2_s2_c313_l2",
               "original": "Patatrac!",
@@ -23030,7 +22692,9 @@ export const falstaffAct2: Act = {
               ],
               "grammarNote": "The famous comic onomatopoeic finale of Act 2, as the entire household dissolves into uncontrollable, roaring laughter."
             }
-          ]
+          ],
+          "stageDirection": "la cesta, Falstaff e la biancheria capitombolano giù dalla finestra",
+          "stageDirectionTranslation": "the basket, Falstaff, and the laundry tumble down out of the window"
         },
         {
           "id": "a2_s2_c314",

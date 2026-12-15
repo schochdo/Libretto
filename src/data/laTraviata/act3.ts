@@ -4247,26 +4247,13 @@ export const laTraviataAct3: Act = {
                   "meaning": "rendé"
                 }
               ]
-            },
-            {
-              "id": "a3_s6_c8_l3",
-              "original": "A DUE:",
-              "literal": "BOTH:",
-              "tokens": [
-                {
-                  "word": "A",
-                  "lemma": "a",
-                  "pos": "preposition",
-                  "meaning": "to / at"
-                },
-                {
-                  "word": "DUE",
-                  "lemma": "due",
-                  "pos": "noun",
-                  "meaning": "two"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s6_c8_split1",
+          "speaker": "A Due",
+          "lines": [
             {
               "id": "a3_s6_c8_l4",
               "original": "Null'uomo o demone, angelo mio,",
@@ -4939,7 +4926,7 @@ export const laTraviataAct3: Act = {
             {
               "id": "a3_s6_c14_l1",
               "original": "(Ahi, cruda sorte!)",
-              "literal": "(Alas, cruel fate!)",
+              "literal": "(Ah, cruel fate!)",
               "tokens": [
                 {
                   "word": "Ahi",
@@ -6311,7 +6298,7 @@ export const laTraviataAct3: Act = {
             {
               "id": "a3_s6_c26_l1",
               "original": "Ahimé, tardi giungeste!",
-              "literal": "Alas, you arrived too late!",
+              "literal": "Oh no, you arrived too late!",
               "tokens": [
                 {
                   "word": "Ahimé",
@@ -6978,7 +6965,7 @@ export const laTraviataAct3: Act = {
             {
               "id": "a3_s6_c30_l6",
               "original": "Se una pudica vergine",
-              "literal": "If a modest maiden",
+              "literal": "If a modest young woman",
               "tokens": [
                 {
                   "word": "Se",

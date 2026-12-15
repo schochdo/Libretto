@@ -4887,7 +4887,7 @@ export const toscaAct3: Act = {
             {
               "id": "a3_s3_c14_l4",
               "original": "e vago farà il mondo riguardare.",
-              "literal": "and will make the world lovely to behold.",
+              "literal": "and will make the world lovely to see.",
               "tokens": [
                 {
                   "word": "e",
@@ -5539,8 +5539,6 @@ export const toscaAct3: Act = {
         {
           "id": "a3_s3_c19",
           "speaker": "Mario Cavaradossi",
-          "stageDirection": "esaltandosi",
-          "stageDirectionTranslation": "exalting himself",
           "lines": [
             {
               "id": "a3_s3_c19_l1",
@@ -5572,32 +5570,15 @@ export const toscaAct3: Act = {
                   "meaning": "spread"
                 }
               ]
-            },
-            {
-              "id": "a3_s3_c19_l2",
-              "original": "TOSCA e CAVARADOSSI",
-              "literal": "TOSCA and CAVARADOSSI",
-              "tokens": [
-                {
-                  "word": "TOSCA",
-                  "lemma": "Tosca",
-                  "pos": "noun",
-                  "meaning": "Floria Tosca (celebrated singer)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "CAVARADOSSI",
-                  "lemma": "Cavaradossi",
-                  "pos": "noun",
-                  "meaning": "Mario Cavaradossi (painter)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "esaltandosi",
+          "stageDirectionTranslation": "exalting himself"
+        },
+        {
+          "id": "a3_s3_c19_split1",
+          "speaker": "Tosca e Cavaradossi",
+          "lines": [
             {
               "id": "a3_s3_c19_l3",
               "original": "Trionfal, di nova speme",
@@ -7418,8 +7399,6 @@ export const toscaAct3: Act = {
         {
           "id": "a3_s4_c18",
           "speaker": "Varie Voci",
-          "stageDirection": "più vicine",
-          "stageDirectionTranslation": "closer",
           "lines": [
             {
               "id": "a3_s4_c18_l1",
@@ -7445,50 +7424,15 @@ export const toscaAct3: Act = {
                   "meaning": "escape"
                 }
               ]
-            },
-            {
-              "id": "a3_s4_c18_l2",
-              "original": "LA VOCE DI SPOLETTA e SCIARRONE",
-              "literal": "THE VOICE OF SPOLETTA and SCIARRONE",
-              "tokens": [
-                {
-                  "word": "LA",
-                  "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
-                },
-                {
-                  "word": "VOCE",
-                  "lemma": "voce",
-                  "pos": "noun",
-                  "meaning": "voice"
-                },
-                {
-                  "word": "DI",
-                  "lemma": "di",
-                  "pos": "preposition",
-                  "meaning": "of / by"
-                },
-                {
-                  "word": "SPOLETTA",
-                  "lemma": "Spoletta",
-                  "pos": "noun",
-                  "meaning": "Spoletta (police agent)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "SCIARRONE",
-                  "lemma": "Sciarrone",
-                  "pos": "noun",
-                  "meaning": "Sciarrone (gendarme)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "più vicine",
+          "stageDirectionTranslation": "closer"
+        },
+        {
+          "id": "a3_s4_c18_split1",
+          "speaker": "La Voce di Spoletta e Sciarrone",
+          "lines": [
             {
               "id": "a3_s4_c18_l3",
               "original": "Attenti",

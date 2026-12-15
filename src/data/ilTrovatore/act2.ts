@@ -7015,7 +7015,7 @@ export const trovatoreAct2: Act = {
             {
               "id": "a2_s2_c16_l6",
               "original": "Guai per te s'io qui restassi! ...",
-              "literal": "Woe to you if I stayed here!...",
+              "literal": "You'll regret it if I stay here!...",
               "tokens": [
                 {
                   "word": "Guai",
@@ -9123,7 +9123,7 @@ export const trovatoreAct2: Act = {
       "title": "Ah! se l'error t'ingombra (Coro di suore e Leonora)",
       "titleTranslation": "Ah! if error surrounds you (Chorus of Nuns and Leonora)",
       "originalDescription": "Leonora vestita da sposa avanza verso l'altare accompagnata dai canti devoti delle monache. La fanciulla intende consacrare la vita a Dio convinta che Manrico sia perito sul campo di battaglia.",
-      "description": "Leonora dressed as a bride advances toward the altar accompanied by the devout hymns of the nuns. The maiden intends to consecrate her life to God convinced that Manrico has perished upon the battlefield.",
+      "description": "Leonora dressed as a bride advances toward the altar accompanied by the devout hymns of the nuns. The young woman intends to consecrate her life to God convinced that Manrico has perished upon the battlefield.",
       "cues": [
         {
           "id": "a2_s4_c1",
@@ -10845,7 +10845,7 @@ export const trovatoreAct2: Act = {
       "title": "E deggio e posso crederlo? (Finale Secondo)",
       "titleTranslation": "And must I and can I believe it? (Second Finale)",
       "originalDescription": "Il Conte si lancia per ghermire Leonora ma Manrico appare miracolosamente con i suoi uomini armati salvando la fanciulla sbigottita. Gli uomini di Manrico mettono in fuga i cavalieri del Conte tra le grida di trionfo.",
-      "description": "The Count rushes forward to seize Leonora but Manrico appears miraculously with his armed men rescuing the stunned maiden. Manrico's men put the Count's horsemen to flight amid shouts of triumph.",
+      "description": "The Count rushes forward to seize Leonora but Manrico appears miraculously with his armed men rescuing the stunned young woman. Manrico's men put the Count's horsemen to flight amid shouts of triumph.",
       "cues": [
         {
           "id": "a2_s5_c1",

@@ -2891,7 +2891,7 @@ export const normaAct1: Act = {
             {
               "id": "a1_s2_c13_l19",
               "original": "Io non mi trovo accanto;",
-              "literal": "The adored maiden beside me;",
+              "literal": "the adored young woman beside me;",
               "tokens": [
                 {
                   "word": "Io",
@@ -3903,7 +3903,7 @@ export const normaAct1: Act = {
             {
               "id": "a1_s2_c26_l6",
               "original": "Quella virgine celeste,",
-              "literal": "That heavenly maiden,",
+              "literal": "that heavenly young woman,",
               "tokens": [
                 {
                   "word": "Quella",
@@ -7620,7 +7620,7 @@ export const normaAct1: Act = {
       "title": "Sgombra è la sacra selva (Adalgisa sola)",
       "titleTranslation": "Clear is the sacred forest (Adalgisa alone)",
       "originalDescription": "Rimasta sola nella selva Adalgisa cade in ginocchio davanti all'altare d'Irminsul. La fanciulla implora pietà dal dio pagano lottando con disperazione contro la passione colpevole che nutre per il comandante romano.",
-      "description": "Left alone in the forest Adalgisa falls to her knees before the altar of Irminsul. The maiden implores mercy from the pagan god struggling desperately against the guilty passion that she harbors for the Roman commander.",
+      "description": "Left alone in the forest Adalgisa falls to her knees before the altar of Irminsul. The young woman implores mercy from the pagan god struggling desperately against the guilty passion that she harbors for the Roman commander.",
       "cues": [
         {
           "id": "a1_s5_c1",
@@ -8243,7 +8243,7 @@ export const normaAct1: Act = {
       "title": "Va', crudele, al dio spietato (Pollione e Adalgisa)",
       "titleTranslation": "Go, cruel man, to the pitiless god (Pollione and Adalgisa)",
       "originalDescription": "Pollione sorprende Adalgisa presso l'altare e le dichiara il suo amore invitandola a fuggire con lui verso Roma. Nonostante i tormenti della coscienza la fanciulla capitola e promette di raggiungerlo la notte seguente.",
-      "description": "Pollione surprises Adalgisa near the altar and declares his love inviting her to flee with him toward Rome. Despite the torments of conscience the maiden surrenders and promises to join him the following night.",
+      "description": "Pollione surprises Adalgisa near the altar and declares his love inviting her to flee with him toward Rome. Despite the torments of conscience the young woman surrenders and promises to join him the following night.",
       "cues": [
         {
           "id": "a1_s6_c1",
@@ -13686,7 +13686,7 @@ export const normaAct1: Act = {
             {
               "id": "a1_s8_c7_l1",
               "original": "Ahi! Sventurata!",
-              "literal": "Alas! Unfortunate girl!",
+              "literal": "Ah! Unfortunate girl!",
               "tokens": [
                 {
                   "word": "Ahi",
@@ -16835,7 +16835,7 @@ export const normaAct1: Act = {
             {
               "id": "a1_s9_c9_l2",
               "original": "Taci? T'arrestri! Ohimè!",
-              "literal": "You are silent? You draw back? Alas!",
+              "literal": "You are silent? You draw back? Oh no!",
               "tokens": [
                 {
                   "word": "Taci",
@@ -17236,7 +17236,7 @@ export const normaAct1: Act = {
             {
               "id": "a1_s9_c11_l3",
               "original": "Deh! A quest afflitta vergine",
-              "literal": "Ah! Let this afflicted maiden",
+              "literal": "Ah! Let this afflicted young woman",
               "tokens": [
                 {
                   "word": "Deh",

@@ -718,7 +718,7 @@ export const luciaDiLammermoorAct3: Act = {
             {
               "id": "a3_s2_c5_l6",
               "original": "Ahi! terribile sciagura!",
-              "literal": "Alas! Terrible calamity!",
+              "literal": "Ah! Terrible calamity!",
               "tokens": [
                 {
                   "word": "Ahi",
@@ -842,7 +842,7 @@ export const luciaDiLammermoorAct3: Act = {
             {
               "id": "a3_s2_c5_l10",
               "original": "Che fu già del trucidato!",
-              "literal": "that had belonged to the slain man!",
+              "literal": "that had belonged to the murdered man!",
               "tokens": [
                 {
                   "word": "Che",
@@ -1744,7 +1744,7 @@ export const luciaDiLammermoorAct3: Act = {
             {
               "id": "a3_s3_c2_l8",
               "original": "T'assidi alquanto ... Ahimè! ... sorge il tremendo",
-              "literal": "awhile... Alas!... the terrible",
+              "literal": "awhile... Oh no!... the terrible",
               "tokens": [
                 {
                   "word": "T",
@@ -2472,32 +2472,13 @@ export const luciaDiLammermoorAct3: Act = {
                   "meaning": "will be"
                 }
               ]
-            },
-            {
-              "id": "a3_s3_c2_l26",
-              "original": "RAIMONDO e CORO",
-              "literal": "(RAIMONDO and CHORUS)",
-              "tokens": [
-                {
-                  "word": "RAIMONDO",
-                  "lemma": "Raimondo",
-                  "pos": "noun",
-                  "meaning": "Raimondo Bidebent (chaplain)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "CORO",
-                  "lemma": "coro",
-                  "pos": "noun",
-                  "meaning": "chorus / choir"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s3_c2_split1",
+          "speaker": "Raimondo e Coro",
+          "lines": [
             {
               "id": "a3_s3_c2_l27",
               "original": "In si tremendo stato,",
@@ -2665,7 +2646,7 @@ export const luciaDiLammermoorAct3: Act = {
             {
               "id": "a3_s4_c2_l1",
               "original": "Vera, pur troppo!",
-              "literal": "True, alas!",
+              "literal": "True, unfortunately!",
               "tokens": [
                 {
                   "word": "Vera",
@@ -2742,32 +2723,13 @@ export const luciaDiLammermoorAct3: Act = {
                   "meaning": "pain / distress"
                 }
               ]
-            },
-            {
-              "id": "a3_s4_c3_l3",
-              "original": "RAIMONDO e CORO",
-              "literal": "(RAIMONDO and CHORUS)",
-              "tokens": [
-                {
-                  "word": "RAIMONDO",
-                  "lemma": "Raimondo",
-                  "pos": "noun",
-                  "meaning": "Raimondo Bidebent (chaplain)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "CORO",
-                  "lemma": "coro",
-                  "pos": "noun",
-                  "meaning": "chorus / choir"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s4_c3_split1",
+          "speaker": "Raimondo e Coro",
+          "lines": [
             {
               "id": "a3_s4_c3_l4",
               "original": "T' arresta ... Oh ciel! ...",
@@ -3665,32 +3627,13 @@ export const luciaDiLammermoorAct3: Act = {
                   "meaning": "me"
                 }
               ]
-            },
-            {
-              "id": "a3_s4_c13_l8",
-              "original": "RAIMONDO e CORO",
-              "literal": "(RAIMONDO and CHORUS)",
-              "tokens": [
-                {
-                  "word": "RAIMONDO",
-                  "lemma": "Raimondo",
-                  "pos": "noun",
-                  "meaning": "Raimondo Bidebent (chaplain)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "CORO",
-                  "lemma": "coro",
-                  "pos": "noun",
-                  "meaning": "chorus / choir"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s4_c13_split1",
+          "speaker": "Raimondo e Coro",
+          "lines": [
             {
               "id": "a3_s4_c13_l9",
               "original": "Omai frenare il pianto",
@@ -4556,7 +4499,7 @@ export const luciaDiLammermoorAct3: Act = {
             {
               "id": "a3_s5_c1_l19",
               "original": "Fin degli estinti, ahi misero!",
-              "literal": "Even the comfort of the dead, alas, wretched me!",
+              "literal": "Even the comfort of the dead, oh wretched me!",
               "tokens": [
                 {
                   "word": "Fin",

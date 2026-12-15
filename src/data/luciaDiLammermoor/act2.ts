@@ -971,7 +971,7 @@ export const luciaDiLammermoorAct2: Act = {
             {
               "id": "a2_s1_c10_l2",
               "original": "Ahi! ... la folgore piombò!",
-              "literal": "Alas!... the thunderbolt has struck!",
+              "literal": "Ah!... the thunderbolt has struck!",
               "tokens": [
                 {
                   "word": "Ahi",
@@ -1647,7 +1647,7 @@ export const luciaDiLammermoorAct2: Act = {
                   "word": "talamo",
                   "lemma": "talamo",
                   "pos": "noun",
-                  "meaning": "thalamus / receptacle"
+                  "meaning": "bridal bed / marriage bed"
                 }
               ]
             }
@@ -4094,20 +4094,13 @@ export const luciaDiLammermoorAct2: Act = {
                   "meaning": "terror / dread"
                 }
               ]
-            },
-            {
-              "id": "a2_s4_c4_l2",
-              "original": "ENRICO",
-              "literal": "(ENRICO)",
-              "tokens": [
-                {
-                  "word": "ENRICO",
-                  "lemma": "Enrico",
-                  "pos": "noun",
-                  "meaning": "Lord Enrico Ashton"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a2_s4_c4_split1",
+          "speaker": "Enrico",
+          "lines": [
             {
               "id": "a2_s4_c4_l3",
               "original": "Chi trattiene il mio furore,",
@@ -4363,7 +4356,7 @@ export const luciaDiLammermoorAct2: Act = {
             {
               "id": "a2_s4_c4_l9",
               "original": "Ahi che spegnere non posso",
-              "literal": "Alas, I cannot quench",
+              "literal": "Ah, I cannot quench",
               "tokens": [
                 {
                   "word": "Ahi",
@@ -5110,38 +5103,13 @@ export const luciaDiLammermoorAct2: Act = {
                   "meaning": "still / again"
                 }
               ]
-            },
-            {
-              "id": "a2_s4_c6_l9",
-              "original": "ARTURO, RAIMONDO e CORO",
-              "literal": "(ARTURO, RAIMONDO, and CHORUS)",
-              "tokens": [
-                {
-                  "word": "ARTURO",
-                  "lemma": "Arturo",
-                  "pos": "noun",
-                  "meaning": "Lord Arturo Bucklaw"
-                },
-                {
-                  "word": "RAIMONDO",
-                  "lemma": "Raimondo",
-                  "pos": "noun",
-                  "meaning": "Raimondo Bidebent (chaplain)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "CORO",
-                  "lemma": "coro",
-                  "pos": "noun",
-                  "meaning": "chorus / choir"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a2_s4_c6_split1",
+          "speaker": "Arturo, Raimondo e Coro",
+          "lines": [
             {
               "id": "a2_s4_c6_l10",
               "original": "Qual terribile momento!",

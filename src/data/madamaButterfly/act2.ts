@@ -5399,8 +5399,6 @@ export const butterflyAct2: Act = {
         {
           "id": "a2_s2_c45",
           "speaker": "Madama Butterfly (Cio-Cio-San)",
-          "stageDirection": "con serietà",
-          "stageDirectionTranslation": "with seriousness",
           "lines": [
             {
               "id": "a2_s2_c45_l1",
@@ -5444,32 +5442,15 @@ export const butterflyAct2: Act = {
                   "meaning": "faith"
                 }
               ]
-            },
-            {
-              "id": "a2_s2_c45_l2",
-              "original": "GORO e YAMADORI",
-              "literal": "GORO and YAMADORI",
-              "tokens": [
-                {
-                  "word": "GORO",
-                  "lemma": "Goro",
-                  "pos": "noun",
-                  "meaning": "Goro (nakodo / marriage broker)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "YAMADORI",
-                  "lemma": "Yamadori",
-                  "pos": "noun",
-                  "meaning": "Prince Yamadori"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "con serietà",
+          "stageDirectionTranslation": "with seriousness"
+        },
+        {
+          "id": "a2_s2_c45_split1",
+          "speaker": "Goro e Yamadori",
+          "lines": [
             {
               "id": "a2_s2_c45_l3",
               "original": "Maritata ancor si crede.",
@@ -13473,8 +13454,6 @@ export const butterflyAct2: Act = {
         {
           "id": "a2_s5_c29",
           "speaker": "Suzuki",
-          "stageDirection": "gettando fiori mentre colla persona seguono il ritmo con un blando ondeggiare di danza",
-          "stageDirectionTranslation": "throwing flowers while with their person they follow the rhythm with a gentle swaying dance",
           "lines": [
             {
               "id": "a2_s5_c29_l1",
@@ -13575,32 +13554,15 @@ export const butterflyAct2: Act = {
                   "meaning": "april"
                 }
               ]
-            },
-            {
-              "id": "a2_s5_c29_l5",
-              "original": "BUTTERFLY e SUZUKI",
-              "literal": "BUTTERFLY and SUZUKI",
-              "tokens": [
-                {
-                  "word": "BUTTERFLY",
-                  "lemma": "Butterfly",
-                  "pos": "noun",
-                  "meaning": "Madama Butterfly (Cio-Cio-San)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "SUZUKI",
-                  "lemma": "Suzuki",
-                  "pos": "noun",
-                  "meaning": "Suzuki (Cio-Cio-San's servant)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "gettando fiori mentre colla persona seguono il ritmo con un blando ondeggiare di danza",
+          "stageDirectionTranslation": "throwing flowers while with their person they follow the rhythm with a gentle swaying dance"
+        },
+        {
+          "id": "a2_s5_c29_split1",
+          "speaker": "Butterfly e Suzuki",
+          "lines": [
             {
               "id": "a2_s5_c29_l6",
               "original": "Gettiamo a mani piene",

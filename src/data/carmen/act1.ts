@@ -694,7 +694,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s1_c8_l2",
               "original": "Voilà !",
-              "literal": "behold!",
+              "literal": "here I am!",
               "tokens": [
                 {
                   "word": "Voilà",
@@ -3281,7 +3281,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s1_c30_l9",
               "original": "Et voilà !",
-              "literal": "And behold!",
+              "literal": "And there you have it!",
               "tokens": [
                 {
                   "word": "Et",
@@ -22407,7 +22407,7 @@ export const carmenAct1: Act = {
             {
               "id": "a1_s10_c3_l1",
               "original": "Hélas ! que deviendrai-je ? Seigneur officier, ayez pitié de moi… Vous êtes si gentil !…",
-              "literal": "Alas! what will become of me? Lord officer, have pity on me... You are so kind!...",
+              "literal": "Oh no! What will become of me? Officer, have pity on me... You are so kind!...",
               "tokens": [
                 {
                   "word": "Hélas",

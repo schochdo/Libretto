@@ -11,7 +11,7 @@ export const donPasqualeAct3: Act = {
       "title": "I diamanti, presto, presto! (Scena dei sarti e servi)",
       "titleTranslation": "The diamonds, quick, quick! (Scene of Tailors and Servants)",
       "originalDescription": "Salone ingombro di cappelliere, gioielli e sarti al servizio della nuova padrona. Don Pasquale esamina terrorizzato la montagna di fatture e conti da pagare per i lussi della moglie.",
-      "description": "A drawing room cluttered with hatboxes, jewelry, and tailors in the service of the new mistress. Don Pasquale examines terrified the mountain of bills and invoices to pay for his wife's extravagances.",
+      "description": "A grand room cluttered with hatboxes, jewelry, and tailors serving the new mistress. Terrified, Don Pasquale looks over the mountain of bills and invoices he has to pay for his wife's luxuries.",
       "cues": [
         {
           "id": "a3_s1_c1",
@@ -20,7 +20,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s1_c1_l1",
               "original": "I diamanti, presto, presto.",
-              "literal": "The diamonds, quick, quick.",
+              "literal": "The diamonds, quick, quick!",
               "tokens": [
                 {
                   "word": "I",
@@ -59,7 +59,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s1_c2_l1",
               "original": "La cuffiara.",
-              "literal": "The milliner.",
+              "literal": "The milliner is here.",
               "tokens": [
                 {
                   "word": "La",
@@ -81,12 +81,12 @@ export const donPasqualeAct3: Act = {
           "id": "a3_s1_c3",
           "speaker": "Cameriera",
           "stageDirection": "La cuffiara, portante un monte di cartoni, viene introdotta nell'appartamento di donna Norina",
-          "stageDirectionTranslation": "The bonnet, carrying a mountain of cardboard, is introduced into Donna Norina's apartment",
+          "stageDirectionTranslation": "The milliner, carrying a mountain of hatboxes, is shown into Donna Norina's apartment",
           "lines": [
             {
               "id": "a3_s1_c3_l1",
               "original": "Venga avanti.",
-              "literal": "Come forward.",
+              "literal": "Step right this way.",
               "tokens": [
                 {
                   "word": "Venga",
@@ -108,12 +108,12 @@ export const donPasqualeAct3: Act = {
           "id": "a3_s1_c4",
           "speaker": "Un altro servo",
           "stageDirection": "con pelliccia, mazzo di fiori, ecc. che consegna a un servo",
-          "stageDirectionTranslation": "with fur, bouquet of flowers, etc. which he delivers to a servant",
+          "stageDirectionTranslation": "carrying a fur wrap, a bouquet of flowers, etc., which he hands to a servant",
           "lines": [
             {
               "id": "a3_s1_c4_l1",
               "original": "In carrozza tutto questo.",
-              "literal": "All this in a carriage.",
+              "literal": "Put all of this in the carriage.",
               "tokens": [
                 {
                   "word": "In",
@@ -150,7 +150,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s1_c5_l1",
               "original": "Il ventaglio, il velo,",
-              "literal": "The fan, the veil,",
+              "literal": "Her fan, her veil,",
               "tokens": [
                 {
                   "word": "II",
@@ -181,7 +181,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s1_c5_l2",
               "original": "i guanti, presto, presto.",
-              "literal": "the gloves, quickly, quickly.",
+              "literal": "her gloves—hurry, hurry!",
               "tokens": [
                 {
                   "word": "i",
@@ -212,7 +212,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s1_c5_l3",
               "original": "I cavalli sul momento",
-              "literal": "The horses at the moment",
+              "literal": "Give the order to hitch up",
               "tokens": [
                 {
                   "word": "I",
@@ -243,7 +243,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s1_c5_l4",
               "original": "ordinate d'attaccar.",
-              "literal": "order to be harnessed.",
+              "literal": "the horses right away.",
               "tokens": [
                 {
                   "word": "ordinate",
@@ -271,12 +271,12 @@ export const donPasqualeAct3: Act = {
           "id": "a3_s1_c6",
           "speaker": "Don Pasquale",
           "stageDirection": "Corrone via tutti",
-          "stageDirectionTranslation": "Everyone runs away",
+          "stageDirectionTranslation": "Everyone rushes off",
           "lines": [
             {
               "id": "a3_s1_c6_l1",
               "original": "Che marea, che stordimento!",
-              "literal": "What a tide, what a daze!",
+              "literal": "What a stampede, what a racket!",
               "tokens": [
                 {
                   "word": "Che",
@@ -307,7 +307,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s1_c6_l2",
               "original": "È una casa da impazzar!",
-              "literal": "It's a crazy house!",
+              "literal": "This house is enough to drive a man insane!",
               "tokens": [
                 {
                   "word": "È",
@@ -347,12 +347,12 @@ export const donPasqualeAct3: Act = {
           "id": "a3_s1_c7",
           "speaker": "Don Pasquale",
           "stageDirection": "esimado le note",
-          "stageDirectionTranslation": "I consider the notes",
+          "stageDirectionTranslation": "examining the bills",
           "lines": [
             {
               "id": "a3_s1_c7_l1",
               "original": "Vediamo: alla modista",
-              "literal": "Let's see: at the milliner",
+              "literal": "Let's see: to the dressmaker,",
               "tokens": [
                 {
                   "word": "Vediamo",
@@ -377,7 +377,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s1_c7_l2",
               "original": "cento scudi, Obbligato!",
-              "literal": "one hundred crowns, Obliged!",
+              "literal": "a hundred scudi—much obliged!",
               "tokens": [
                 {
                   "word": "cento",
@@ -402,7 +402,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s1_c7_l3",
               "original": "Al carrozziere",
-              "literal": "To the coachbuilder",
+              "literal": "To the carriage-maker,",
               "tokens": [
                 {
                   "word": "Al",
@@ -421,7 +421,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s1_c7_l4",
               "original": "seicento. Poca roba!",
-              "literal": "six hundred. Little stuff!",
+              "literal": "six hundred. Pocket change!",
               "tokens": [
                 {
                   "word": "seicento",
@@ -446,7 +446,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s1_c7_l5",
               "original": "Novecento cinquanta al gioielliere.",
-              "literal": "Nine hundred and fifty to the jeweler.",
+              "literal": "Nine hundred fifty to the jeweler.",
               "tokens": [
                 {
                   "word": "Novecento",
@@ -477,7 +477,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s1_c7_l6",
               "original": "Per cavalli..,",
-              "literal": "For horses...,",
+              "literal": "For horses...",
               "tokens": [
                 {
                   "word": "Per",
@@ -496,7 +496,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s1_c7_l7",
               "original": "Al demonio i cavalli,",
-              "literal": "To the devil the horses,",
+              "literal": "To hell with the horses,",
               "tokens": [
                 {
                   "word": "Al",
@@ -527,7 +527,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s1_c7_l8",
               "original": "i mercanti e il matrimonio!",
-              "literal": "merchants and marriage!",
+              "literal": "the merchants, and marriage itself!",
               "tokens": [
                 {
                   "word": "i",
@@ -564,7 +564,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s1_c7_l9",
               "original": "Per poco che la duri in questo modo,",
-              "literal": "For a little while it lasts like this,",
+              "literal": "If this goes on like this much longer,",
               "tokens": [
                 {
                   "word": "Per",
@@ -650,7 +650,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s1_c7_l11",
               "original": "a rivederci presto all'ospedale!",
-              "literal": "see you soon at the hospital!",
+              "literal": "I'll see you soon in the hospital!",
               "tokens": [
                 {
                   "word": "a",
@@ -687,7 +687,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s1_c7_l12",
               "original": "Che cosa vorrà dir questa grangala!",
-              "literal": "What does this grand gala mean!",
+              "literal": "What on earth is all this fancy dressing up for?",
               "tokens": [
                 {
                   "word": "Che",
@@ -767,7 +767,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s1_c7_l14",
               "original": "nel primo dì di nozze?",
-              "literal": "on the first day of the wedding?",
+              "literal": "on the very first day of our marriage?",
               "tokens": [
                 {
                   "word": "nel",
@@ -804,7 +804,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s1_c7_l15",
               "original": "Debbo oppormi a ogni costo ed impedirlo.",
-              "literal": "I must oppose it at all costs and prevent it.",
+              "literal": "I have to put my foot down at all costs and stop it.",
               "tokens": [
                 {
                   "word": "Debbo",
@@ -853,7 +853,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s1_c7_l16",
               "original": "Ma... si fa presto a dirlo:",
-              "literal": "But... it's easy to say:",
+              "literal": "Though... that's easier said than done:",
               "tokens": [
                 {
                   "word": "Ma",
@@ -896,7 +896,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s1_c7_l17",
               "original": "Colei ha certi occhiacci,",
-              "literal": "She has certain dark eyes,",
+              "literal": "she has a fierce look in those eyes,",
               "tokens": [
                 {
                   "word": "Colei",
@@ -927,7 +927,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s1_c7_l18",
               "original": "certo far da sultana!...",
-              "literal": "certainly act like a sultan!...",
+              "literal": "and acts like an absolute empress!...",
               "tokens": [
                 {
                   "word": "certo",
@@ -958,7 +958,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s1_c7_l19",
               "original": "Ad ogni modo vo' provarmi.",
-              "literal": "In any case, I'm going to try.",
+              "literal": "All the same, I'm going to try.",
               "tokens": [
                 {
                   "word": "Ad",
@@ -995,7 +995,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s1_c7_l20",
               "original": "Se poi fallisce il tentativo...",
-              "literal": "If the attempt fails...",
+              "literal": "And if the attempt fails...",
               "tokens": [
                 {
                   "word": "Se",
@@ -1032,7 +1032,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s1_c7_l21",
               "original": "Eccola: a noi.",
-              "literal": "Here it is: to us.",
+              "literal": "Here she comes: wish me luck.",
               "tokens": [
                 {
                   "word": "Eccola",
@@ -1063,7 +1063,7 @@ export const donPasqualeAct3: Act = {
       "title": "Signorina, in tanta fretta (Scena e Duetto dello schiaffo)",
       "titleTranslation": "Young lady, in such a hurry (Scene and Duet of the Slap)",
       "originalDescription": "Vestita sfarzosamente per andare a teatro Norina si appresta a uscire sola nella notte. Al divieto categorico del marito Norina gli assesta un sonoro ceffone facendogli toccare il fondo della vergogna e dell'umiliazione.",
-      "description": "Splendidly attired to go to the theater Norina prepares to depart alone into the night. At her husband's categorical refusal Norina delivers him a resounding slap making him touch the depths of shame and humiliation.",
+      "description": "Dressed extravagantly for the theater, Norina gets ready to go out alone into the night. When her husband flatly forbids it, Norina gives him a resounding slap, plunging him into the depths of shame and humiliation.",
       "cues": [
         {
           "id": "a3_s2_c1",
@@ -1072,7 +1072,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c1_l1",
               "original": "Signorina, in tanta fretta,",
-              "literal": "Miss, in such a hurry,",
+              "literal": "Young lady, in such a rush,",
               "tokens": [
                 {
                   "word": "Signorina",
@@ -1103,7 +1103,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c1_l2",
               "original": "dove va, vorrebbe dirmi?",
-              "literal": "where are you going, would you like to tell me?",
+              "literal": "would you mind telling me where you're going?",
               "tokens": [
                 {
                   "word": "dove",
@@ -1140,7 +1140,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c2_l1",
               "original": "È una cosa presto detta:",
-              "literal": "It's something easy to say:",
+              "literal": "That's easy enough to answer:",
               "tokens": [
                 {
                   "word": "È",
@@ -1177,7 +1177,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c2_l2",
               "original": "al teatro a divertirmi.",
-              "literal": "to the theater to have fun.",
+              "literal": "to the theater, to enjoy myself.",
               "tokens": [
                 {
                   "word": "al",
@@ -1214,7 +1214,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c3_l1",
               "original": "Ma il marito, con sua pace,",
-              "literal": "But the husband, with his peace,",
+              "literal": "But with all due respect, a husband",
               "tokens": [
                 {
                   "word": "Ma",
@@ -1257,7 +1257,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c3_l2",
               "original": "non voler potria talvolta.",
-              "literal": "not wanting to be able to sometimes.",
+              "literal": "might sometimes say no.",
               "tokens": [
                 {
                   "word": "non",
@@ -1296,7 +1296,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c4_l1",
               "original": "Il marito vede e tace;",
-              "literal": "The husband sees and is silent;",
+              "literal": "A husband sees and keeps quiet;",
               "tokens": [
                 {
                   "word": "Il",
@@ -1333,7 +1333,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c4_l2",
               "original": "quando parla non s'ascolta...",
-              "literal": "when he speaks he doesn't listen...",
+              "literal": "when he talks, nobody listens...",
               "tokens": [
                 {
                   "word": "quando",
@@ -1378,7 +1378,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c5_l1",
               "original": "Non s'ascolta?",
-              "literal": "Are you not listening?",
+              "literal": "Nobody listens?",
               "tokens": [
                 {
                   "word": "Non",
@@ -1403,7 +1403,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c5_l2",
               "original": "A non mettermi al cimento,",
-              "literal": "Not to put myself to the test,",
+              "literal": "Not to push me too far,",
               "tokens": [
                 {
                   "word": "A",
@@ -1440,7 +1440,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c5_l3",
               "original": "signorina, la consiglio:",
-              "literal": "Miss, I advise you:",
+              "literal": "young lady, I advise you:",
               "tokens": [
                 {
                   "word": "signorina",
@@ -1465,7 +1465,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c5_l4",
               "original": "Vada in camera al momento,",
-              "literal": "Go to your room right now,",
+              "literal": "go straight to your room right now;",
               "tokens": [
                 {
                   "word": "Vada",
@@ -1502,7 +1502,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c5_l5",
               "original": "ella in casa resterà.",
-              "literal": "she will stay at home.",
+              "literal": "you are staying inside this house.",
               "tokens": [
                 {
                   "word": "ella",
@@ -1536,12 +1536,12 @@ export const donPasqualeAct3: Act = {
           "id": "a3_s2_c6",
           "speaker": "Norina",
           "stageDirection": "con aria di motteggio",
-          "stageDirectionTranslation": "with an air of mockery",
+          "stageDirectionTranslation": "in a mocking tone",
           "lines": [
             {
               "id": "a3_s2_c6_l1",
               "original": "A star cheto e non far scene",
-              "literal": "To stay calm and not make a scene",
+              "literal": "To stay quiet and not make a scene,",
               "tokens": [
                 {
                   "word": "A",
@@ -1590,7 +1590,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c6_l2",
               "original": "per mia parte la scongiuro;",
-              "literal": "for my part I beg you;",
+              "literal": "for my part, I beg you;",
               "tokens": [
                 {
                   "word": "per",
@@ -1627,7 +1627,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c6_l3",
               "original": "vada a letto, dorma bene,",
-              "literal": "go to bed, sleep well,",
+              "literal": "go to bed, get a good night's sleep,",
               "tokens": [
                 {
                   "word": "vada",
@@ -1664,7 +1664,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c6_l4",
               "original": "poi doman si parlerà.",
-              "literal": "then tomorrow we will talk.",
+              "literal": "and we'll talk tomorrow.",
               "tokens": [
                 {
                   "word": "poi",
@@ -1698,12 +1698,12 @@ export const donPasqualeAct3: Act = {
           "id": "a3_s2_c7",
           "speaker": "Don Pasquale",
           "stageDirection": "interponendosi fra lei e la porta",
-          "stageDirectionTranslation": "interposing himself between her and the door",
+          "stageDirectionTranslation": "stepping between her and the door",
           "lines": [
             {
               "id": "a3_s2_c7_l1",
               "original": "Non si sorte.",
-              "literal": "You are not going out.",
+              "literal": "You're not going out.",
               "tokens": [
                 {
                   "word": "Non",
@@ -1731,12 +1731,12 @@ export const donPasqualeAct3: Act = {
           "id": "a3_s2_c8",
           "speaker": "Norina",
           "stageDirection": "ironica",
-          "stageDirectionTranslation": "ironic",
+          "stageDirectionTranslation": "sarcastically",
           "lines": [
             {
               "id": "a3_s2_c8_l1",
               "original": "Veramente!",
-              "literal": "Truly!",
+              "literal": "Really now!",
               "tokens": [
                 {
                   "word": "Veramente",
@@ -1755,7 +1755,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c9_l1",
               "original": "Sono stanco.",
-              "literal": "I'm tired.",
+              "literal": "I've had enough.",
               "tokens": [
                 {
                   "word": "Sono",
@@ -1780,7 +1780,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c10_l1",
               "original": "Sono stufa.",
-              "literal": "I'm fed up.",
+              "literal": "I'm sick of this.",
               "tokens": [
                 {
                   "word": "Sono",
@@ -1805,7 +1805,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c11_l1",
               "original": "Non si sorte.",
-              "literal": "You are not going out.",
+              "literal": "You're not going out.",
               "tokens": [
                 {
                   "word": "Non",
@@ -1867,7 +1867,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c13_l1",
               "original": "Sono stanco.",
-              "literal": "I'm tired.",
+              "literal": "I've had enough.",
               "tokens": [
                 {
                   "word": "Sono",
@@ -1892,7 +1892,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c14_l1",
               "original": "Sono stufa.",
-              "literal": "I'm fed up.",
+              "literal": "I'm sick of this.",
               "tokens": [
                 {
                   "word": "Sono",
@@ -1917,7 +1917,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c15_l1",
               "original": "Civettella!",
-              "literal": "Flirtatious girl!",
+              "literal": "You little flirt!",
               "tokens": [
                 {
                   "word": "Civettella",
@@ -1933,12 +1933,12 @@ export const donPasqualeAct3: Act = {
           "id": "a3_s2_c16",
           "speaker": "Norina",
           "stageDirection": "con gran calore",
-          "stageDirectionTranslation": "with great heat",
+          "stageDirectionTranslation": "heatedly",
           "lines": [
             {
               "id": "a3_s2_c16_l1",
               "original": "Impertinente!",
-              "literal": "Impertinent!",
+              "literal": "How dare you!",
               "tokens": [
                 {
                   "word": "Impertinente",
@@ -1951,7 +1951,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c16_l2",
               "original": "Prendi su che ben ti sta!",
-              "literal": "Take what suits you!",
+              "literal": "Take that—you had it coming!",
               "tokens": [
                 {
                   "word": "Prendi",
@@ -2000,7 +2000,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c17_l1",
               "original": "(È finita, Don Pasquale,",
-              "literal": "(It's over, Don Pasquale,",
+              "literal": "(It's all over, Don Pasquale—",
               "tokens": [
                 {
                   "word": "È",
@@ -2032,7 +2032,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c17_l2",
               "original": "hai bel romperti la testa!",
-              "literal": "you have to break your head!",
+              "literal": "you can rack your brains all you want!",
               "tokens": [
                 {
                   "word": "hai",
@@ -2069,7 +2069,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c17_l3",
               "original": "Altro a fare non ti resta",
-              "literal": "There's nothing else left for you to do",
+              "literal": "There's nothing left for you to do",
               "tokens": [
                 {
                   "word": "Altro",
@@ -2112,7 +2112,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c17_l4",
               "original": "che d'andarti ad affogar.)",
-              "literal": "than going to drown yourself.)",
+              "literal": "except go throw yourself in the river.)",
               "tokens": [
                 {
                   "word": "che",
@@ -2157,7 +2157,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c18_l1",
               "original": "(È duretta la lezione,",
-              "literal": "(The lesson is hard,",
+              "literal": "(The lesson is a little harsh,",
               "tokens": [
                 {
                   "word": "È",
@@ -2188,7 +2188,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c18_l2",
               "original": "ma ci vuole a far l'effetto;",
-              "literal": "but it takes to have the effect;",
+              "literal": "but it's what's needed to do the trick;",
               "tokens": [
                 {
                   "word": "ma",
@@ -2237,7 +2237,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c18_l3",
               "original": "or bisogna del progetto",
-              "literal": "now we need the project",
+              "literal": "now we just have to make sure",
               "tokens": [
                 {
                   "word": "or",
@@ -2268,7 +2268,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c18_l4",
               "original": "la vittoria assicurar.)",
-              "literal": "victory assured.)",
+              "literal": "our plan ends in total victory.)",
               "tokens": [
                 {
                   "word": "la",
@@ -2293,7 +2293,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c18_l5",
               "original": "Parto adunque...",
-              "literal": "So I'm leaving...",
+              "literal": "I'm leaving then...",
               "tokens": [
                 {
                   "word": "Parto",
@@ -2318,7 +2318,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c19_l1",
               "original": "Parta pure,",
-              "literal": "Go ahead,",
+              "literal": "Go right ahead and leave,",
               "tokens": [
                 {
                   "word": "Parta",
@@ -2337,7 +2337,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c19_l2",
               "original": "ma non faccia più ritorno.",
-              "literal": "but never return.",
+              "literal": "and don't bother coming back.",
               "tokens": [
                 {
                   "word": "ma",
@@ -2380,7 +2380,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c20_l1",
               "original": "Ci vedremo al nuovo giorno.",
-              "literal": "We'll see you on the new day.",
+              "literal": "We'll see each other in the morning.",
               "tokens": [
                 {
                   "word": "Ci",
@@ -2423,7 +2423,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c21_l1",
               "original": "Porta chiusa troverà.",
-              "literal": "Closed door will find.",
+              "literal": "You'll find the door locked.",
               "tokens": [
                 {
                   "word": "Porta",
@@ -2451,12 +2451,12 @@ export const donPasqualeAct3: Act = {
           "id": "a3_s2_c22",
           "speaker": "Norina",
           "stageDirection": "vuoi partire poi ritorna",
-          "stageDirectionTranslation": "you want to leave then come back",
+          "stageDirectionTranslation": "about to leave, she turns back",
           "lines": [
             {
               "id": "a3_s2_c22_l1",
               "original": "Ah, sposo!",
-              "literal": "Ah, groom!",
+              "literal": "Ah, husband!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -2475,7 +2475,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c22_l2",
               "original": "Via, caro sposino,",
-              "literal": "Come on, dear newlywed,",
+              "literal": "Come on, dear little husband,",
               "tokens": [
                 {
                   "word": "Via",
@@ -2500,7 +2500,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c22_l3",
               "original": "non farmi il tiranno,",
-              "literal": "don't make me a tyrant,",
+              "literal": "don't play the tyrant with me;",
               "tokens": [
                 {
                   "word": "non",
@@ -2531,7 +2531,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c22_l4",
               "original": "sii dolce e bonino,",
-              "literal": "be sweet and good,",
+              "literal": "be sweet and behave yourself—",
               "tokens": [
                 {
                   "word": "sii",
@@ -2562,7 +2562,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c22_l5",
               "original": "rifletti all'età.",
-              "literal": "think about age.",
+              "literal": "think of your age.",
               "tokens": [
                 {
                   "word": "rifletti",
@@ -2587,7 +2587,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c22_l6",
               "original": "Va a letto, bel nonno,",
-              "literal": "Go to bed, handsome grandfather,",
+              "literal": "Go to bed, handsome grandpa,",
               "tokens": [
                 {
                   "word": "Va",
@@ -2624,7 +2624,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c22_l7",
               "original": "sia cheto il tuo sonno;",
-              "literal": "let your sleep be peaceful;",
+              "literal": "sleep nice and soundly;",
               "tokens": [
                 {
                   "word": "sia",
@@ -2661,7 +2661,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c22_l8",
               "original": "per tempo a svegliarti",
-              "literal": "in time to wake up",
+              "literal": "early tomorrow morning, your wife",
               "tokens": [
                 {
                   "word": "per",
@@ -2692,7 +2692,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c22_l9",
               "original": "la sposa verrà.",
-              "literal": "the bride will come.",
+              "literal": "will come wake you up.",
               "tokens": [
                 {
                   "word": "la",
@@ -2742,7 +2742,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c23_l2",
               "original": "Che letto! che sposa!",
-              "literal": "What a bed! what a bride!",
+              "literal": "What a marriage! What a wife!",
               "tokens": [
                 {
                   "word": "Che",
@@ -2773,7 +2773,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c23_l3",
               "original": "Peggiore consorzio",
-              "literal": "Worst consortium",
+              "literal": "A worse partnership",
               "tokens": [
                 {
                   "word": "Peggiore",
@@ -2792,7 +2792,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c23_l4",
               "original": "di questo non v'ha.",
-              "literal": "there is none of this.",
+              "literal": "doesn't exist anywhere.",
               "tokens": [
                 {
                   "word": "di",
@@ -2829,7 +2829,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c23_l5",
               "original": "Oh! povero sciocco!",
-              "literal": "Oh! poor fool!",
+              "literal": "Oh, you poor fool!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -2854,7 +2854,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c23_l6",
               "original": "Se duri in cervello",
-              "literal": "If you last in the brain",
+              "literal": "If you keep your sanity",
               "tokens": [
                 {
                   "word": "Se",
@@ -2885,7 +2885,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c23_l7",
               "original": "con questo martello",
-              "literal": "with this hammer",
+              "literal": "with this nonstop hammering,",
               "tokens": [
                 {
                   "word": "con",
@@ -2910,7 +2910,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c23_l8",
               "original": "miracol sarà.",
-              "literal": "it will be a miracle.",
+              "literal": "it'll be a miracle.",
               "tokens": [
                 {
                   "word": "miracol",
@@ -2929,7 +2929,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c23_l9",
               "original": "Norina parte, nell'atto di partire Norina  lascia cadere una",
-              "literal": "Norina leaves, in the act of leaving Norina drops one",
+              "literal": "Norina exits; as she leaves, Norina drops a",
               "tokens": [
                 {
                   "word": "Norina",
@@ -2996,7 +2996,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c23_l10",
               "original": "carta. Don Pasquale se ne avvede e la raccoglie.",
-              "literal": "paper. Don Pasquale notices it and picks it up.",
+              "literal": "piece of paper. Don Pasquale notices it and picks it up.",
               "tokens": [
                 {
                   "word": "carta",
@@ -3060,12 +3060,12 @@ export const donPasqualeAct3: Act = {
           "id": "a3_s2_c24",
           "speaker": "Don Pasquale",
           "stageDirection": "legge",
-          "stageDirectionTranslation": "law",
+          "stageDirectionTranslation": "reading",
           "lines": [
             {
               "id": "a3_s2_c24_l1",
               "original": "Qualche nota di cuffie e di merletti",
-              "literal": "Some notes of caps and lace",
+              "literal": "Some bill for bonnets and lace",
               "tokens": [
                 {
                   "word": "Qualche",
@@ -3114,7 +3114,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c24_l2",
               "original": "che la signora qui lasciò per casa.",
-              "literal": "that the lady here left at home.",
+              "literal": "that madam dropped around the house.",
               "tokens": [
                 {
                   "word": "che",
@@ -3163,7 +3163,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c24_l3",
               "original": "«Adorata Sofronia.»",
-              "literal": "«Dear Sophronia.»",
+              "literal": "'Adored Sofronia.'",
               "tokens": [
                 {
                   "word": "Adorata",
@@ -3182,7 +3182,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c24_l4",
               "original": "Ehi! Ehi! Che affare è questo!",
-              "literal": "Hey! Hey! What a deal this is!",
+              "literal": "Hey! Hey! What's going on here!",
               "tokens": [
                 {
                   "word": "Ehi",
@@ -3225,7 +3225,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c24_l5",
               "original": "«Fra le nove e le dieci della sera sarò dietro",
-              "literal": "«Between nine and ten in the evening I'll be behind",
+              "literal": "'Between nine and ten tonight I'll be behind",
               "tokens": [
                 {
                   "word": "Fra",
@@ -3347,7 +3347,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c24_l7",
               "original": "Per maggior precauzione fa, se puoi, d'introdurmi",
-              "literal": "As a greater precaution, if you can, let me in",
+              "literal": "To be extra careful, try to let me in",
               "tokens": [
                 {
                   "word": "Per",
@@ -3402,7 +3402,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c24_l8",
               "original": "per la porta segreta.A noi daran ricetto securo",
-              "literal": "through the secret door. They will give us safe shelter",
+              "literal": "through the secret gate. Safe shelter will be ours",
               "tokens": [
                 {
                   "word": "per",
@@ -3457,7 +3457,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c24_l9",
               "original": "l'ombre del boschetto.",
-              "literal": "the shadows of the grove.",
+              "literal": "in the shadows of the grove.",
               "tokens": [
                 {
                   "word": "l",
@@ -3488,7 +3488,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c24_l10",
               "original": "Mi scordavo di dirtiche annunzierò cantando",
-              "literal": "I forgot to tell you that I will announce by singing",
+              "literal": "I forgot to tell you that I'll announce my arrival",
               "tokens": [
                 {
                   "word": "Mi",
@@ -3531,7 +3531,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c24_l11",
               "original": "il giunger mio.",
-              "literal": "my arrival.",
+              "literal": "by singing.",
               "tokens": [
                 {
                   "word": "il",
@@ -3556,7 +3556,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c24_l12",
               "original": "Mi raccomando, Il tuo fedele.Addio.»",
-              "literal": "Please, Your faithful. Goodbye.»",
+              "literal": "Be careful. Your faithful lover. Goodbye.'",
               "tokens": [
                 {
                   "word": "Mi",
@@ -3618,7 +3618,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c24_l14",
               "original": "costei mi vuol morto arrabbiato!",
-              "literal": "she wants me dead with rage!",
+              "literal": "this woman wants me dead of rage!",
               "tokens": [
                 {
                   "word": "costei",
@@ -3655,7 +3655,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c24_l15",
               "original": "Ah! non ne posso più,",
-              "literal": "Ah! I can't take it anymore,",
+              "literal": "Ah! I can't take any more of this,",
               "tokens": [
                 {
                   "word": "Ah",
@@ -3692,7 +3692,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c24_l16",
               "original": "perdo la testa!",
-              "literal": "I lose my mind!",
+              "literal": "I'm losing my mind!",
               "tokens": [
                 {
                   "word": "perdo",
@@ -3717,7 +3717,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c24_l17",
               "original": "Si chiami Malatesta.",
-              "literal": "His name is Malatesta.",
+              "literal": "Send for Malatesta!",
               "tokens": [
                 {
                   "word": "Si",
@@ -3742,7 +3742,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c24_l18",
               "original": "Correte dal dottore,",
-              "literal": "Run to the doctor,",
+              "literal": "Run to the doctor's,",
               "tokens": [
                 {
                   "word": "Correte",
@@ -3798,7 +3798,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c24_l20",
               "original": "che venga tosto.",
-              "literal": "let it come quickly.",
+              "literal": "tell him to come at once.",
               "tokens": [
                 {
                   "word": "che",
@@ -3823,7 +3823,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s2_c24_l21",
               "original": "(O crepare o finirla ad ogni costo.)",
-              "literal": "(Either die or end it at any cost.)",
+              "literal": "(Either I drop dead or I end this at any cost.)",
               "tokens": [
                 {
                   "word": "O",
@@ -3878,7 +3878,7 @@ export const donPasqualeAct3: Act = {
       "title": "Qualche nota di furtivo amore (Scena del biglietto)",
       "titleTranslation": "Some note of furtive love (Letter Scene)",
       "originalDescription": "Uscendo Norina lascia cadere intenzionalmente un biglietto amoroso che dà appuntamento nel giardino a un misterioso amante per quella sera stessa. Disperato e furente Don Pasquale manda subito a chiamare il fidato Malatesta.",
-      "description": "Departing Norina intentionally drops a love note arranging a rendezvous in the garden with a mysterious lover for that very evening. Desperate and furious Don Pasquale immediately sends for his trusted friend Malatesta.",
+      "description": "As she leaves, Norina deliberately drops a love letter setting up a rendezvous in the garden with a mysterious lover that very night. Desperate and furious, Don Pasquale immediately sends for his trusted Malatesta.",
       "cues": [
         {
           "id": "a3_s3_c1",
@@ -3912,7 +3912,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s3_c1_l2",
               "original": "Tin tin di qua, ton ton di là.",
-              "literal": "Tin ton here, ton ton there.",
+              "literal": "Ding-dong over here, bang-bang over there.",
               "tokens": [
                 {
                   "word": "Tin",
@@ -3967,7 +3967,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s3_c1_l3",
               "original": "In pace un attimo giammai si sta.",
-              "literal": "You are never at peace for a moment.",
+              "literal": "There's never a single moment of peace.",
               "tokens": [
                 {
                   "word": "In",
@@ -4016,7 +4016,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s3_c1_l4",
               "original": "Ma... casa buona, montata in grande,",
-              "literal": "But... good house, built big,",
+              "literal": "Still... it's a fine house, run on a grand scale,",
               "tokens": [
                 {
                   "word": "Ma",
@@ -4059,7 +4059,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s3_c1_l5",
               "original": "si spende e spande, c'è da scialar.",
-              "literal": "we spend and spread, there is something to be squandered.",
+              "literal": "money flows like water—plenty to go around!",
               "tokens": [
                 {
                   "word": "si",
@@ -4120,7 +4120,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s3_c2_l1",
               "original": "Finito il pranzo, vi furon scene.",
-              "literal": "Once lunch was over, there were scenes.",
+              "literal": "Right after dinner, there was quite a scene.",
               "tokens": [
                 {
                   "word": "Finito",
@@ -4169,7 +4169,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s3_c3_l1",
               "original": "Comincian presto. Contate un po'.",
-              "literal": "They start early. Count a little.",
+              "literal": "Starting early, aren't they? Tell us all about it.",
               "tokens": [
                 {
                   "word": "Comincian",
@@ -4212,7 +4212,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s3_c4_l1",
               "original": "«Restar conviene».",
-              "literal": "«It is better to stay».",
+              "literal": "'You must stay home.'",
               "tokens": [
                 {
                   "word": "Dice",
@@ -4249,7 +4249,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s3_c4_l2",
               "original": "«Sortire io vo'».",
-              "literal": "«I want to go out».",
+              "literal": "'I'm going out.'",
               "tokens": [
                 {
                   "word": "Dice",
@@ -4286,7 +4286,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s3_c4_l3",
               "original": "Il vecchio sbuffa, segue baruffa.",
-              "literal": "The old man snorts, followed by a scuffle.",
+              "literal": "The old man huffs and puffs, and then a brawl breaks out.",
               "tokens": [
                 {
                   "word": "Il",
@@ -4329,7 +4329,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s3_c5_l1",
               "original": "Ma la sposina l'ha da spuntar.",
-              "literal": "But the bride has to succeed.",
+              "literal": "Still, the young bride is bound to get her way.",
               "tokens": [
                 {
                   "word": "Ma",
@@ -4384,7 +4384,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s3_c6_l1",
               "original": "V'è un nipotino guasta-mestieri...",
-              "literal": "There's a bad-job grandson...",
+              "literal": "There's a meddling nephew hanging around...",
               "tokens": [
                 {
                   "word": "V",
@@ -4427,7 +4427,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s3_c7_l1",
               "original": "Che tiene il vecchio sopra pensieri.",
-              "literal": "Which keeps the old man above thoughts.",
+              "literal": "who's got the old man all worried.",
               "tokens": [
                 {
                   "word": "Che",
@@ -4470,7 +4470,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s3_c7_l2",
               "original": "La padroncina è tutto foco.",
-              "literal": "The little mistress is all fire.",
+              "literal": "The young mistress is pure fire.",
               "tokens": [
                 {
                   "word": "La",
@@ -4513,7 +4513,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s3_c8_l1",
               "original": "Par che il marito lo conti poco.",
-              "literal": "It seems that her husband means little to her.",
+              "literal": "Seems she doesn't think much of her husband.",
               "tokens": [
                 {
                   "word": "Par",
@@ -4565,12 +4565,12 @@ export const donPasqualeAct3: Act = {
           "id": "a3_s3_c9",
           "speaker": "Tutti",
           "stageDirection": "escono",
-          "stageDirectionTranslation": "they go out",
+          "stageDirectionTranslation": "they exit",
           "lines": [
             {
               "id": "a3_s3_c9_l1",
               "original": "Zitti, prudenza.Alcuno viene.",
-              "literal": "Shut up, be careful. Someone is coming.",
+              "literal": "Shh, be careful. Someone's coming.",
               "tokens": [
                 {
                   "word": "Zitti",
@@ -4595,7 +4595,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s3_c9_l2",
               "original": "Si starà bene:",
-              "literal": "You'll be fine:",
+              "literal": "We're going to live well here:",
               "tokens": [
                 {
                   "word": "Si",
@@ -4620,7 +4620,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s3_c9_l3",
               "original": "c'è da scialar.",
-              "literal": "there's something to be wasted.",
+              "literal": "there's plenty to go around!",
               "tokens": [
                 {
                   "word": "c",
@@ -4657,7 +4657,7 @@ export const donPasqualeAct3: Act = {
       "title": "Che interminabile andirivieni! (Coro dei domestici)",
       "titleTranslation": "What an endless coming and going! (Servants' Chorus)",
       "originalDescription": "I servitori commentano divertiti il caos incessante e le continue contese che sconvolgono la casa. La servitù si scambia pettegolezzi sui contrasti tra il vecchio sposo e la giovane tiranna.",
-      "description": "The servants comment amused on the ceaseless chaos and continuous disputes turning the house upside down. The domestic staff exchanges gossip regarding the battles between the elderly bridegroom and the young tyrant.",
+      "description": "The servants chuckle over the nonstop chaos and constant squabbles shaking up the house. The staff trades gossip about the clashes between the elderly groom and his young tyrant.",
       "cues": [
         {
           "id": "a3_s4_c1",
@@ -4666,7 +4666,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s4_c1_l1",
               "original": "Siamo intesi.",
-              "literal": "We are understood.",
+              "literal": "We're all set on the plan.",
               "tokens": [
                 {
                   "word": "Siamo",
@@ -4688,12 +4688,12 @@ export const donPasqualeAct3: Act = {
           "id": "a3_s4_c2",
           "speaker": "Ernesto",
           "stageDirection": "sul limitae della porta",
-          "stageDirectionTranslation": "on the edge of the door",
+          "stageDirectionTranslation": "at the doorway",
           "lines": [
             {
               "id": "a3_s4_c2_l1",
               "original": "Sta bene. Ora in giardino",
-              "literal": "He's fine. Now in the garden",
+              "literal": "Very well. Now I'll head down",
               "tokens": [
                 {
                   "word": "Sta",
@@ -4730,7 +4730,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s4_c2_l2",
               "original": "scendo a far la mia parte.",
-              "literal": "I'm going down to do my part.",
+              "literal": "to the garden to play my part.",
               "tokens": [
                 {
                   "word": "scendo",
@@ -4779,7 +4779,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s4_c3_l1",
               "original": "Mentr'io fo qui la mia.",
-              "literal": "While I do mine here.",
+              "literal": "While I play mine right here.",
               "tokens": [
                 {
                   "word": "Mentr'io",
@@ -4816,7 +4816,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s4_c3_l2",
               "original": "Soprattutto che il vecchio",
-              "literal": "Especially that the old one",
+              "literal": "Above all, make sure the old man",
               "tokens": [
                 {
                   "word": "Soprattutto",
@@ -4847,7 +4847,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s4_c3_l3",
               "original": "non ti conosca!",
-              "literal": "I don't know you!",
+              "literal": "doesn't recognize you!",
               "tokens": [
                 {
                   "word": "non",
@@ -4878,7 +4878,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s4_c4_l1",
               "original": "Non temere.",
-              "literal": "Don't be afraid.",
+              "literal": "Don't worry.",
               "tokens": [
                 {
                   "word": "Non",
@@ -4903,7 +4903,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s4_c5_l1",
               "original": "Appena venir ci senti.",
-              "literal": "You'll hear us as soon as we come.",
+              "literal": "As soon as you hear us coming...",
               "tokens": [
                 {
                   "word": "Appena",
@@ -4940,7 +4940,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s4_c6_l1",
               "original": "Su il mantello e via.",
-              "literal": "Put on your cloak and go.",
+              "literal": "Up with the cloak and vanish.",
               "tokens": [
                 {
                   "word": "Su",
@@ -4983,7 +4983,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s4_c7_l1",
               "original": "Ottimamente.",
-              "literal": "Excellently.",
+              "literal": "Perfect.",
               "tokens": [
                 {
                   "word": "Ottimamente",
@@ -5002,7 +5002,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s4_c8_l1",
               "original": "A rivederci.",
-              "literal": "See you again.",
+              "literal": "See you soon.",
               "tokens": [
                 {
                   "word": "A",
@@ -5027,7 +5027,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s4_c9_l1",
               "original": "Questa",
-              "literal": "This one",
+              "literal": "This",
               "tokens": [
                 {
                   "word": "Questa",
@@ -5040,7 +5040,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s4_c9_l2",
               "original": "repentina chiamata",
-              "literal": "sudden call",
+              "literal": "sudden summons",
               "tokens": [
                 {
                   "word": "repentina",
@@ -5096,7 +5096,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s4_c9_l4",
               "original": "del convegno notturno",
-              "literal": "of the night conference",
+              "literal": "about the midnight rendezvous",
               "tokens": [
                 {
                   "word": "del",
@@ -5121,7 +5121,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s4_c9_l5",
               "original": "ha fatto effetto.",
-              "literal": "it had an effect.",
+              "literal": "did the trick.",
               "tokens": [
                 {
                   "word": "ha",
@@ -5146,7 +5146,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s4_c9_l6",
               "original": "Eccolo!...",
-              "literal": "Here it is!...",
+              "literal": "Here he comes!...",
               "tokens": [
                 {
                   "word": "Eccolo",
@@ -5159,7 +5159,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s4_c9_l7",
               "original": "Com'è pallido e dimesso!",
-              "literal": "How pale and modest he is!",
+              "literal": "How pale and beaten down he looks!",
               "tokens": [
                 {
                   "word": "Com'è",
@@ -5190,7 +5190,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s4_c9_l8",
               "original": "Non sembra più lo stesso...",
-              "literal": "It doesn't seem the same anymore...",
+              "literal": "He doesn't even look like the same man...",
               "tokens": [
                 {
                   "word": "Non",
@@ -5227,7 +5227,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s4_c9_l9",
               "original": "Me ne fa male il core...",
-              "literal": "My heart hurts...",
+              "literal": "It actually makes my heart ache for him...",
               "tokens": [
                 {
                   "word": "Me",
@@ -5270,7 +5270,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s4_c9_l10",
               "original": "Ricomponiamci un viso da dottore.",
-              "literal": "Let's put together a doctor's face.",
+              "literal": "Time to put on my serious doctor face.",
               "tokens": [
                 {
                   "word": "Ricomponiamci",
@@ -5313,7 +5313,7 @@ export const donPasqualeAct3: Act = {
       "title": "Cheti, cheti, immantinente / Aspetta, aspetta, cara sposina (Duetto buffo)",
       "titleTranslation": "Quietly, quietly, immediately / Wait, wait, dear little bride (Buffo Duet)",
       "originalDescription": "Don Pasquale confida a Malatesta la scoperta del tradimento proponendo di cogliere gli amanti sul fatto nel giardino. I due intonano il celebre duetto comico pregustando la trappola notturna che farà crollare la superbia della moglie.",
-      "description": "Don Pasquale confides to Malatesta the discovery of the infidelity proposing to catch the lovers red-handed in the garden. The two strike up the celebrated comic duet anticipating the nocturnal trap that will bring down the wife's arrogance.",
+      "description": "Don Pasquale confides in Malatesta about uncovering the affair and proposes catching the lovers red-handed in the garden. The two launch into their famous comic duet, eagerly plotting the midnight trap that will shatter his wife's arrogance.",
       "cues": [
         {
           "id": "a3_s5_c1",
@@ -5351,7 +5351,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c2_l1",
               "original": "Cognato, in me vedete",
-              "literal": "Brother-in-law, you see in me",
+              "literal": "Brother-in-law, you are looking at",
               "tokens": [
                 {
                   "word": "Cognato",
@@ -5382,7 +5382,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c2_l2",
               "original": "un morto che cammina.",
-              "literal": "a walking dead.",
+              "literal": "a dead man walking.",
               "tokens": [
                 {
                   "word": "un",
@@ -5419,7 +5419,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c3_l1",
               "original": "Non mi fate",
-              "literal": "Don't do me",
+              "literal": "Don't keep me",
               "tokens": [
                 {
                   "word": "Non",
@@ -5444,7 +5444,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c3_l2",
               "original": "languire a questo modo.",
-              "literal": "languish like this.",
+              "literal": "in suspense like this.",
               "tokens": [
                 {
                   "word": "languire",
@@ -5478,12 +5478,12 @@ export const donPasqualeAct3: Act = {
           "id": "a3_s5_c4",
           "speaker": "Don Pasquale",
           "stageDirection": "senza badargli e come parlando a sè stesso",
-          "stageDirectionTranslation": "without paying attention to him and as if talking to himself",
+          "stageDirectionTranslation": "ignoring him and speaking as if to himself",
           "lines": [
             {
               "id": "a3_s5_c4_l1",
               "original": "Pensar che per un misero puntiglio",
-              "literal": "To think that for a miserable fuss",
+              "literal": "To think that out of petty stubbornness",
               "tokens": [
                 {
                   "word": "Pensar",
@@ -5526,7 +5526,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c4_l2",
               "original": "mi son ridotto a questo!",
-              "literal": "I'm reduced to this!",
+              "literal": "I brought myself to this!",
               "tokens": [
                 {
                   "word": "mi",
@@ -5563,7 +5563,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c4_l3",
               "original": "Mille Norine avessi date a Ernesto!",
-              "literal": "If only I had given Ernesto a thousand Norinas!",
+              "literal": "I wish I had given Ernesto a thousand Norinas!",
               "tokens": [
                 {
                   "word": "Mille",
@@ -5609,7 +5609,7 @@ export const donPasqualeAct3: Act = {
           "id": "a3_s5_c5",
           "speaker": "Dottor Malatesta",
           "stageDirection": "fra sè",
-          "stageDirectionTranslation": "among himself",
+          "stageDirectionTranslation": "to himself",
           "lines": [
             {
               "id": "a3_s5_c5_l1",
@@ -5645,7 +5645,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c5_l2",
               "original": "Mi spiegherete alfin...",
-              "literal": "Will you explain to me finally...",
+              "literal": "Will you finally explain to me...",
               "tokens": [
                 {
                   "word": "Mi",
@@ -5713,7 +5713,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c6_l2",
               "original": "in cuffie e nastri consumata!",
-              "literal": "spent on bonnets and ribbons!",
+              "literal": "blown on bonnets and ribbons!",
               "tokens": [
                 {
                   "word": "in",
@@ -5750,7 +5750,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c6_l3",
               "original": "Ma questo è nulla.",
-              "literal": "But this is nothing.",
+              "literal": "And that's the least of it.",
               "tokens": [
                 {
                   "word": "Ma",
@@ -5787,7 +5787,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c7_l1",
               "original": "E poi?",
-              "literal": "And then?",
+              "literal": "And what else?",
               "tokens": [
                 {
                   "word": "E",
@@ -5812,7 +5812,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c8_l1",
               "original": "La signorina",
-              "literal": "Miss",
+              "literal": "Madam",
               "tokens": [
                 {
                   "word": "La",
@@ -5862,7 +5862,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c8_l3",
               "original": "M'oppongo colle buone, non intende ragione,",
-              "literal": "I oppose the good ones, he doesn't understand reason,",
+              "literal": "I object politely, she won't listen to reason,",
               "tokens": [
                 {
                   "word": "M",
@@ -5911,7 +5911,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c8_l4",
               "original": "e son deriso. Comando...e colla man mi dà sul viso.",
-              "literal": "and I am laughed at. I command... and he gives me a hand on my face.",
+              "literal": "and I get laughed at. I order her to stay... and she slaps me across the face!",
               "tokens": [
                 {
                   "word": "e",
@@ -6043,12 +6043,12 @@ export const donPasqualeAct3: Act = {
           "id": "a3_s5_c11",
           "speaker": "Dottor Malatesta",
           "stageDirection": "fra sè",
-          "stageDirectionTranslation": "among himself",
+          "stageDirectionTranslation": "to himself",
           "lines": [
             {
               "id": "a3_s5_c11_l1",
               "original": "(Coraggio.)",
-              "literal": "(Courage.)",
+              "literal": "(Keep a straight face.)",
               "tokens": [
                 {
                   "word": "Coraggio",
@@ -6061,7 +6061,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c11_l2",
               "original": "Voi mentite:",
-              "literal": "You lie:",
+              "literal": "You're lying:",
               "tokens": [
                 {
                   "word": "Voi",
@@ -6080,7 +6080,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c11_l3",
               "original": "Sofronia è donna tale, che non può,",
-              "literal": "Sophronia is such a woman, who cannot,",
+              "literal": "Sofronia is the kind of woman who couldn't,",
               "tokens": [
                 {
                   "word": "Sofronia",
@@ -6129,7 +6129,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c11_l4",
               "original": "che non sa, ne vuoi far male:",
-              "literal": "who doesn't know, you want to hurt him:",
+              "literal": "wouldn't know how, and wouldn't ever want to hurt anyone:",
               "tokens": [
                 {
                   "word": "che",
@@ -6178,7 +6178,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c11_l5",
               "original": "pretesti per cacciarla via di casa,",
-              "literal": "excuses to chase her away from home,",
+              "literal": "these are excuses to kick her out of the house,",
               "tokens": [
                 {
                   "word": "pretesti",
@@ -6221,7 +6221,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c11_l6",
               "original": "fandonie che inventate. Mia sorella",
-              "literal": "nonsense you make up. My sister",
+              "literal": "tall tales you're making up. My sister",
               "tokens": [
                 {
                   "word": "fandonie",
@@ -6258,7 +6258,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c11_l7",
               "original": "capace a voi di perdere il rispetto!",
-              "literal": "capable of losing respect for you!",
+              "literal": "capable of showing you disrespect? Never!",
               "tokens": [
                 {
                   "word": "capace",
@@ -6313,7 +6313,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c12_l1",
               "original": "La guancia è testimonio:",
-              "literal": "The cheek is testimony:",
+              "literal": "My cheek is my witness:",
               "tokens": [
                 {
                   "word": "La",
@@ -6344,7 +6344,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c12_l2",
               "original": "il tutto è detto.",
-              "literal": "everything is said.",
+              "literal": "that says it all.",
               "tokens": [
                 {
                   "word": "il",
@@ -6381,7 +6381,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c13_l1",
               "original": "Non è vero.",
-              "literal": "It's not true.",
+              "literal": "That's not true.",
               "tokens": [
                 {
                   "word": "Non",
@@ -6412,7 +6412,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c14_l1",
               "original": "È verissimo.",
-              "literal": "It's very true.",
+              "literal": "It's completely true.",
               "tokens": [
                 {
                   "word": "È",
@@ -6437,7 +6437,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c15_l1",
               "original": "Signore, gridar cotanto parmi inconvenienza.",
-              "literal": "Lord, shouting so much seems inappropriate to me.",
+              "literal": "Sir, shouting like this seems uncalled for.",
               "tokens": [
                 {
                   "word": "Signore",
@@ -6480,7 +6480,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c16_l1",
               "original": "Ma se voi fate perder la pazienza!",
-              "literal": "But if you make me lose my patience!",
+              "literal": "Well, you're making me lose my patience!",
               "tokens": [
                 {
                   "word": "Ma",
@@ -6535,7 +6535,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c17_l1",
               "original": "Parlate dunque.",
-              "literal": "So speak.",
+              "literal": "Speak then.",
               "tokens": [
                 {
                   "word": "Parlate",
@@ -6554,7 +6554,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c17_l2",
               "original": "(Faccia mia, coraggio.)",
-              "literal": "(My face, courage.)",
+              "literal": "(Poker face, hold steady.)",
               "tokens": [
                 {
                   "word": "Faccia",
@@ -6582,12 +6582,12 @@ export const donPasqualeAct3: Act = {
           "id": "a3_s5_c18",
           "speaker": "Don Pasquale",
           "stageDirection": "gli dà la lettera. Il dottore fa segni di sorpresa fino all'orrore",
-          "stageDirectionTranslation": "gives him the letter. The doctor makes signs of surprise to the point of horror",
+          "stageDirectionTranslation": "hands him the letter. The doctor shows surprise turning to horror",
           "lines": [
             {
               "id": "a3_s5_c18_l1",
               "original": "Lo schiaffo è nulla,",
-              "literal": "The slap is nothing,",
+              "literal": "The slap is nothing—",
               "tokens": [
                 {
                   "word": "Lo",
@@ -6618,7 +6618,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c18_l2",
               "original": "v'è di peggio ancora: Leggete.",
-              "literal": "there is even worse: Read.",
+              "literal": "there's worse yet. Read this.",
               "tokens": [
                 {
                   "word": "v",
@@ -6667,7 +6667,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c19_l1",
               "original": "Io son di sasso.",
-              "literal": "I am turned to stone.",
+              "literal": "I'm stunned.",
               "tokens": [
                 {
                   "word": "lo",
@@ -6698,7 +6698,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c19_l2",
               "original": "(Secondiamo.) Ma come! Mia sorella",
-              "literal": "(We second.) But how! My sister",
+              "literal": "(Let's play along.) What! My sister,",
               "tokens": [
                 {
                   "word": "Secondiamo",
@@ -6735,7 +6735,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c19_l3",
               "original": "sì saggia, buona e bella...",
-              "literal": "yes wise, good and beautiful...",
+              "literal": "so modest, good, and lovely...",
               "tokens": [
                 {
                   "word": "sì",
@@ -6778,7 +6778,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c20_l1",
               "original": "Sarà buona per voi,",
-              "literal": "It will be good for you,",
+              "literal": "She may be good to you,",
               "tokens": [
                 {
                   "word": "Sarà",
@@ -6809,7 +6809,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c20_l2",
               "original": "per me non certo.",
-              "literal": "certainly not for me.",
+              "literal": "but she sure isn't to me.",
               "tokens": [
                 {
                   "word": "per",
@@ -6846,7 +6846,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c21_l1",
               "original": "Che sia colpevol",
-              "literal": "That he is guilty",
+              "literal": "That she's actually guilty",
               "tokens": [
                 {
                   "word": "Che",
@@ -6871,7 +6871,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c21_l2",
               "original": "son ancora incerto.",
-              "literal": "I'm still uncertain.",
+              "literal": "I'm still not convinced.",
               "tokens": [
                 {
                   "word": "son",
@@ -6902,7 +6902,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c22_l1",
               "original": "Io son così sicuro del delitto,",
-              "literal": "I'm so sure of the crime,",
+              "literal": "I'm so certain of the crime",
               "tokens": [
                 {
                   "word": "lo",
@@ -6945,7 +6945,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c22_l2",
               "original": "che v'ho fatto chiamare espressamente",
-              "literal": "which I specifically had you call",
+              "literal": "that I had you summoned specifically",
               "tokens": [
                 {
                   "word": "che",
@@ -7031,7 +7031,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c23_l1",
               "original": "Va ben.., ma riflettete...",
-              "literal": "Okay... but think about it...",
+              "literal": "All right... but think it over...",
               "tokens": [
                 {
                   "word": "Va",
@@ -7068,7 +7068,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c24_l1",
               "original": "Ho tutto preveduto...",
-              "literal": "I have foreseen everything...",
+              "literal": "I've thought of everything...",
               "tokens": [
                 {
                   "word": "Ho",
@@ -7093,7 +7093,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c24_l2",
               "original": "ma aspettate. Sediamo.",
-              "literal": "but wait. Let's sit.",
+              "literal": "but wait. Let's sit down.",
               "tokens": [
                 {
                   "word": "ma",
@@ -7124,7 +7124,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c25_l1",
               "original": "Sediam pure. Ma parlate!",
-              "literal": "Let's sit down. But speak!",
+              "literal": "Let's sit down then. Now tell me!",
               "tokens": [
                 {
                   "word": "Sediam",
@@ -7158,12 +7158,12 @@ export const donPasqualeAct3: Act = {
           "id": "a3_s5_c26",
           "speaker": "Don Pasquale",
           "stageDirection": "dà segni d'inquietudine",
-          "stageDirectionTranslation": "shows signs of restlessness",
+          "stageDirectionTranslation": "showing signs of agitation",
           "lines": [
             {
               "id": "a3_s5_c26_l1",
               "original": "Cheti, cheti, immantinente",
-              "literal": "Quietly, quietly, immediately",
+              "literal": "Quietly, quietly, right away,",
               "tokens": [
                 {
                   "word": "Cheti",
@@ -7189,7 +7189,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c26_l2",
               "original": "nel giardino discendiamo;",
-              "literal": "we descend into the garden;",
+              "literal": "we'll slip down into the garden;",
               "tokens": [
                 {
                   "word": "nel",
@@ -7214,7 +7214,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c26_l3",
               "original": "prendo meco la mia gente,",
-              "literal": "I take my people with me,",
+              "literal": "I'll bring my servants with me,",
               "tokens": [
                 {
                   "word": "prendo",
@@ -7251,7 +7251,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c26_l4",
               "original": "il boschetto circondiamo;",
-              "literal": "we surround the grove;",
+              "literal": "we'll surround the grove;",
               "tokens": [
                 {
                   "word": "il",
@@ -7276,7 +7276,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c26_l5",
               "original": "e la coppia sciagurata",
-              "literal": "and the unfortunate couple",
+              "literal": "and at my signal, the wretched pair",
               "tokens": [
                 {
                   "word": "e",
@@ -7307,7 +7307,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c26_l6",
               "original": "a un mio cenno imprigionata,",
-              "literal": "imprisoned at my nod,",
+              "literal": "will be trapped on the spot,",
               "tokens": [
                 {
                   "word": "a",
@@ -7344,7 +7344,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c26_l7",
               "original": "senza perdere",
-              "literal": "without losing",
+              "literal": "and without wasting",
               "tokens": [
                 {
                   "word": "senza",
@@ -7363,7 +7363,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c26_l8",
               "original": "un momento conduciani dal podestà.",
-              "literal": "a moment lead us to the mayor.",
+              "literal": "a single second, we'll haul them before the magistrate!",
               "tokens": [
                 {
                   "word": "un",
@@ -7406,7 +7406,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c27_l1",
               "original": "Io direi..., sentite un poco.",
-              "literal": "I would say..., listen a little.",
+              "literal": "I'd suggest... hear me out for a second.",
               "tokens": [
                 {
                   "word": "lo",
@@ -7443,7 +7443,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c27_l2",
               "original": "Noi due soli andiam sul loco;",
-              "literal": "Just the two of us go there;",
+              "literal": "Let just the two of us go to the spot;",
               "tokens": [
                 {
                   "word": "Noi",
@@ -7486,7 +7486,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c27_l3",
               "original": "nel boschetto ci appostiamo,",
-              "literal": "we lurk in the grove,",
+              "literal": "we'll hide out in the grove",
               "tokens": [
                 {
                   "word": "nel",
@@ -7517,7 +7517,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c27_l4",
               "original": "ed a tempo ci mostriamo.",
-              "literal": "and we show ourselves in time.",
+              "literal": "and step out at the right moment.",
               "tokens": [
                 {
                   "word": "ed",
@@ -7554,7 +7554,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c27_l5",
               "original": "E tra preghi, tra minacce",
-              "literal": "And between prayers, between threats",
+              "literal": "And between pleading and threatening",
               "tokens": [
                 {
                   "word": "E",
@@ -7591,7 +7591,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c27_l6",
               "original": "d'avvertir l'autorità,",
-              "literal": "to warn the authorities,",
+              "literal": "to call in the police,",
               "tokens": [
                 {
                   "word": "d",
@@ -7622,7 +7622,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c27_l7",
               "original": "ci facciam dai due prometter",
-              "literal": "Let's make the two promise us",
+              "literal": "we'll make the two of them promise",
               "tokens": [
                 {
                   "word": "ci",
@@ -7659,7 +7659,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c27_l8",
               "original": "che la cosa resti là.",
-              "literal": "let the thing stay there.",
+              "literal": "to keep the whole affair quiet.",
               "tokens": [
                 {
                   "word": "che",
@@ -7702,7 +7702,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c28_l1",
               "original": "È sì fatto scioglimento",
-              "literal": "It has indeed been dissolved",
+              "literal": "An ending like that is",
               "tokens": [
                 {
                   "word": "È",
@@ -7733,7 +7733,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c28_l2",
               "original": "poco pena al tradimento.",
-              "literal": "little punishment for betrayal.",
+              "literal": "hardly enough punishment for such betrayal.",
               "tokens": [
                 {
                   "word": "poco",
@@ -7770,7 +7770,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c29_l1",
               "original": "Riflettete, è mia sorella.",
-              "literal": "Think about it, she's my sister.",
+              "literal": "Think about it—she's my sister.",
               "tokens": [
                 {
                   "word": "Riflettete",
@@ -7807,7 +7807,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c30_l1",
               "original": "Vada fuor di casa mia,",
-              "literal": "Go out of my house,",
+              "literal": "Let her get out of my house,",
               "tokens": [
                 {
                   "word": "Vada",
@@ -7844,7 +7844,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c30_l2",
               "original": "altri patti non vo' far.",
-              "literal": "I don't want to make other deals.",
+              "literal": "I won't agree to any other terms.",
               "tokens": [
                 {
                   "word": "altri",
@@ -7887,7 +7887,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c31_l1",
               "original": "È un affare delicato,",
-              "literal": "It's a delicate matter,",
+              "literal": "It's a delicate business,",
               "tokens": [
                 {
                   "word": "È",
@@ -7918,7 +7918,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c31_l2",
               "original": "vuoi ben esser ponderato.",
-              "literal": "you want to be well thought out.",
+              "literal": "it needs to be weighed carefully.",
               "tokens": [
                 {
                   "word": "vuoi",
@@ -7955,7 +7955,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c32_l1",
               "original": "Ponderate,",
-              "literal": "Consider,",
+              "literal": "Weigh it,",
               "tokens": [
                 {
                   "word": "Ponderate",
@@ -7968,7 +7968,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c32_l2",
               "original": "esaminate,",
-              "literal": "examined,",
+              "literal": "analyze it,",
               "tokens": [
                 {
                   "word": "esaminate",
@@ -7981,7 +7981,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c32_l3",
               "original": "ma in mia casa non la vo'.",
-              "literal": "but I don't want it in my house.",
+              "literal": "but I don't want her in my house.",
               "tokens": [
                 {
                   "word": "ma",
@@ -8036,7 +8036,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c33_l1",
               "original": "Uno scandalo farete,",
-              "literal": "You will cause a scandal,",
+              "literal": "You'll cause a huge scandal,",
               "tokens": [
                 {
                   "word": "Uno",
@@ -8061,7 +8061,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c33_l2",
               "original": "e vergogna poi ne avrete.",
-              "literal": "and then you will be ashamed.",
+              "literal": "and you'll only bring shame on yourself.",
               "tokens": [
                 {
                   "word": "e",
@@ -8104,7 +8104,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c34_l1",
               "original": "Non importa.",
-              "literal": "It doesn't matter.",
+              "literal": "I don't care.",
               "tokens": [
                 {
                   "word": "Non",
@@ -8126,12 +8126,12 @@ export const donPasqualeAct3: Act = {
           "id": "a3_s5_c35",
           "speaker": "Dottor Malatesta",
           "stageDirection": "riflette intanto",
-          "stageDirectionTranslation": "he reflects in the meantime",
+          "stageDirectionTranslation": "thinking it over meanwhile",
           "lines": [
             {
               "id": "a3_s5_c35_l1",
               "original": "Non conviene, non sta bene:",
-              "literal": "It's not worth it, it's not good:",
+              "literal": "It's unseemly, it's improper:",
               "tokens": [
                 {
                   "word": "Non",
@@ -8168,7 +8168,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c35_l2",
               "original": "altro modo cercherò.",
-              "literal": "I'll try another way.",
+              "literal": "I'll figure out another way.",
               "tokens": [
                 {
                   "word": "altro",
@@ -8201,7 +8201,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c36_l1",
               "original": "Non sta bene, non conviene...",
-              "literal": "It's not good, it's not worth it...",
+              "literal": "'It's improper, it's unseemly...'",
               "tokens": [
                 {
                   "word": "Non",
@@ -8238,7 +8238,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c36_l2",
               "original": "Ma lo schiaffo qui restò.",
-              "literal": "But the slap remained here.",
+              "literal": "Yet the sting of that slap is still right here!",
               "tokens": [
                 {
                   "word": "Ma",
@@ -8275,7 +8275,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c36_l3",
               "original": "(pensano tutti e due)",
-              "literal": "(they both think)",
+              "literal": "(both of them think)",
               "tokens": [
                 {
                   "word": "pensano",
@@ -8306,7 +8306,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c36_l4",
               "original": "Io direi...",
-              "literal": "I would say...",
+              "literal": "I'd say...",
               "tokens": [
                 {
                   "word": "lo",
@@ -8328,12 +8328,12 @@ export const donPasqualeAct3: Act = {
           "id": "a3_s5_c37",
           "speaker": "Dottor Malatesta",
           "stageDirection": "come inspirato",
-          "stageDirectionTranslation": "as inspired",
+          "stageDirectionTranslation": "as if struck by inspiration",
           "lines": [
             {
               "id": "a3_s5_c37_l1",
               "original": "L'ho trovata!",
-              "literal": "I found it!",
+              "literal": "I've got it!",
               "tokens": [
                 {
                   "word": "L",
@@ -8364,7 +8364,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c38_l1",
               "original": "Benedetto! Dite presto.",
-              "literal": "Blessed! Say quickly.",
+              "literal": "Bless you! Tell me quick.",
               "tokens": [
                 {
                   "word": "Benedetto",
@@ -8395,7 +8395,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c39_l1",
               "original": "Nel boschetto quatti quatti ci appostiamo,",
-              "literal": "In the grove we hide quietly,",
+              "literal": "We'll hide quietly in the grove,",
               "tokens": [
                 {
                   "word": "Nel",
@@ -8438,7 +8438,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c39_l2",
               "original": "di là tutto udir possiamo.",
-              "literal": "from there we can hear everything.",
+              "literal": "and from there we can hear everything.",
               "tokens": [
                 {
                   "word": "di",
@@ -8475,7 +8475,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c39_l3",
               "original": "S'è costante il tradimento",
-              "literal": "The betrayal was constant",
+              "literal": "If the betrayal is proven beyond doubt,",
               "tokens": [
                 {
                   "word": "S",
@@ -8512,7 +8512,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c39_l4",
               "original": "la cacciate su due pie'!",
-              "literal": "you throw it out on the spot!",
+              "literal": "you throw her out on the spot!",
               "tokens": [
                 {
                   "word": "la",
@@ -8555,7 +8555,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c40_l1",
               "original": "Bravo, bravo, va benone,",
-              "literal": "Well done, well done, that's fine,",
+              "literal": "Bravo, bravo, that's brilliant,",
               "tokens": [
                 {
                   "word": "Bravo",
@@ -8586,7 +8586,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c40_l2",
               "original": "son contento, bravo, bravo.",
-              "literal": "I'm happy, good, good.",
+              "literal": "I'm satisfied, bravo, bravo!",
               "tokens": [
                 {
                   "word": "son",
@@ -8617,7 +8617,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c40_l3",
               "original": "(Aspetta, aspetta, cara sposina:",
-              "literal": "(Wait, wait, dear bride:",
+              "literal": "(Just you wait, just you wait, dear little bride:",
               "tokens": [
                 {
                   "word": "Aspetta",
@@ -8649,7 +8649,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c40_l4",
               "original": "la mia vendetta già s'avvicina,",
-              "literal": "my revenge is already approaching,",
+              "literal": "my revenge is closing in,",
               "tokens": [
                 {
                   "word": "la",
@@ -8692,7 +8692,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c40_l5",
               "original": "già, già ti preme,",
-              "literal": "already, already pressing you,",
+              "literal": "it's already pressing down on you,",
               "tokens": [
                 {
                   "word": "già",
@@ -8723,7 +8723,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c40_l6",
               "original": "già t'ha raggiunto,",
-              "literal": "it has already reached you,",
+              "literal": "it has already caught up with you—",
               "tokens": [
                 {
                   "word": "già",
@@ -8754,7 +8754,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c40_l7",
               "original": "tutte in un punto",
-              "literal": "all in one place",
+              "literal": "all at once",
               "tokens": [
                 {
                   "word": "tutte",
@@ -8785,7 +8785,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c40_l8",
               "original": "l'hai da scontar.",
-              "literal": "you have to pay for it.",
+              "literal": "you're going to pay for everything.",
               "tokens": [
                 {
                   "word": "l",
@@ -8816,7 +8816,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c40_l9",
               "original": "Vedrai se giovino",
-              "literal": "You'll see if it helps",
+              "literal": "You'll see whether your",
               "tokens": [
                 {
                   "word": "Vedrai",
@@ -8841,7 +8841,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c40_l10",
               "original": "raggiri e cabale,",
-              "literal": "scams and cabals,",
+              "literal": "tricks and schemes do you any good,",
               "tokens": [
                 {
                   "word": "raggiri",
@@ -8866,7 +8866,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c40_l11",
               "original": "sorrisi teneri,sospiri e lagrime:",
-              "literal": "tender smiles, sighs and tears:",
+              "literal": "or your tender smiles, sighs, and tears:",
               "tokens": [
                 {
                   "word": "sorrisi",
@@ -8897,7 +8897,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c40_l12",
               "original": "or voglio prendere",
-              "literal": "now I want to take",
+              "literal": "now I'm going to take",
               "tokens": [
                 {
                   "word": "or",
@@ -8922,7 +8922,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c40_l13",
               "original": "la mia rivincita;",
-              "literal": "my revenge;",
+              "literal": "my sweet revenge;",
               "tokens": [
                 {
                   "word": "la",
@@ -8947,7 +8947,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c40_l14",
               "original": "sei nella trappola",
-              "literal": "you are in the trap",
+              "literal": "you're caught in the trap",
               "tokens": [
                 {
                   "word": "sei",
@@ -8972,7 +8972,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c40_l15",
               "original": "v'hai da restar.)",
-              "literal": "you have to stay.)",
+              "literal": "and there you'll stay!)",
               "tokens": [
                 {
                   "word": "v",
@@ -9006,12 +9006,12 @@ export const donPasqualeAct3: Act = {
           "id": "a3_s5_c41",
           "speaker": "Dottor Malatesta",
           "stageDirection": "escono insieme",
-          "stageDirectionTranslation": "they go out together",
+          "stageDirectionTranslation": "they exit together",
           "lines": [
             {
               "id": "a3_s5_c41_l1",
               "original": "(Il poverino sogna vendetta,",
-              "literal": "(The poor guy dreams of revenge,",
+              "literal": "(The poor guy is dreaming of revenge,",
               "tokens": [
                 {
                   "word": "Il",
@@ -9042,7 +9042,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c41_l2",
               "original": "non sa il meschino quel che l'aspetta:",
-              "literal": "The mean man does not know what awaits him:",
+              "literal": "the poor fool has no idea what's waiting for him:",
               "tokens": [
                 {
                   "word": "non",
@@ -9097,7 +9097,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c41_l3",
               "original": "invano freme, invan s'arrabbia,",
-              "literal": "he shudders in vain, gets angry in vain,",
+              "literal": "he fumes in vain, rages in vain—",
               "tokens": [
                 {
                   "word": "invano",
@@ -9134,7 +9134,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c41_l4",
               "original": "è chiuso in gabbia,",
-              "literal": "he's locked in a cage,",
+              "literal": "he's locked in a cage",
               "tokens": [
                 {
                   "word": "è",
@@ -9165,7 +9165,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c41_l5",
               "original": "non può scappar.",
-              "literal": "he can't escape.",
+              "literal": "and can't escape.",
               "tokens": [
                 {
                   "word": "non",
@@ -9190,7 +9190,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c41_l6",
               "original": "Invano accumula progetti e calcoli,",
-              "literal": "In vain he accumulates plans and calculations,",
+              "literal": "In vain he piles up plans and calculations;",
               "tokens": [
                 {
                   "word": "Invano",
@@ -9227,7 +9227,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c41_l7",
               "original": "non sa che fabbrica",
-              "literal": "he doesn't know which factory",
+              "literal": "he doesn't realize he's building",
               "tokens": [
                 {
                   "word": "non",
@@ -9283,7 +9283,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c41_l9",
               "original": "non vede, il semplice,",
-              "literal": "does not see, the simple,",
+              "literal": "the simpleton can't see",
               "tokens": [
                 {
                   "word": "non",
@@ -9314,7 +9314,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c41_l10",
               "original": "che nella trappola",
-              "literal": "than in the trap",
+              "literal": "that into the trap",
               "tokens": [
                 {
                   "word": "che",
@@ -9339,7 +9339,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c41_l11",
               "original": "da sè medesimo",
-              "literal": "by himself",
+              "literal": "all by himself",
               "tokens": [
                 {
                   "word": "da",
@@ -9364,7 +9364,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s5_c41_l12",
               "original": "si va a gettar.)",
-              "literal": "it's going to be thrown away.)",
+              "literal": "he's walking straight in!)",
               "tokens": [
                 {
                   "word": "si",
@@ -9401,18 +9401,18 @@ export const donPasqualeAct3: Act = {
       "title": "Com'è gentil la notte a mezzo april (Serenata di Ernesto)",
       "titleTranslation": "How lovely is the night in mid-April (Serenade of Ernesto)",
       "originalDescription": "Notte nel giardino di Don Pasquale illuminato dalla luna. Nascosto tra gli alberi Ernesto intona una celebre e dolcissima serenata alla sua amata attendendone l'arrivo.",
-      "description": "Night in Don Pasquale's garden illuminated by the moon. Hidden among the trees Ernesto sings a celebrated and sweet serenade to his beloved awaiting her arrival.",
+      "description": "Night in Don Pasquale's moonlit garden. Hidden among the trees, Ernesto sings a famous, tender serenade to his beloved while waiting for her to arrive.",
       "cues": [
         {
           "id": "a3_s6_c1",
           "speaker": "Ernesto",
           "stageDirection": "di dentro",
-          "stageDirectionTranslation": "from inside",
+          "stageDirectionTranslation": "from offstage",
           "lines": [
             {
               "id": "a3_s6_c1_l1",
               "original": "Com'è gentil a notte",
-              "literal": "How gentle he is at night",
+              "literal": "How lovely the night is",
               "tokens": [
                 {
                   "word": "Com'è",
@@ -9443,7 +9443,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s6_c1_l2",
               "original": "a mezzo aprii!",
-              "literal": "I opened it halfway!",
+              "literal": "in mid-April!",
               "tokens": [
                 {
                   "word": "a",
@@ -9468,7 +9468,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s6_c1_l3",
               "original": "È azzurro il ciel,",
-              "literal": "The sky is blue,",
+              "literal": "The sky is deep blue,",
               "tokens": [
                 {
                   "word": "È",
@@ -9499,7 +9499,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s6_c1_l4",
               "original": "la luna è senza vel:",
-              "literal": "the moon is without a veil:",
+              "literal": "the moon has no veil of clouds;",
               "tokens": [
                 {
                   "word": "la",
@@ -9536,7 +9536,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s6_c1_l5",
               "original": "tutt' è languor, pace,",
-              "literal": "everything is languor, peace,",
+              "literal": "everything is tenderness, peace,",
               "tokens": [
                 {
                   "word": "tutt",
@@ -9567,7 +9567,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s6_c1_l6",
               "original": "mistero, amor!",
-              "literal": "mystery, love!",
+              "literal": "mystery, and love!",
               "tokens": [
                 {
                   "word": "mistero",
@@ -9586,7 +9586,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s6_c1_l7",
               "original": "Ben mio, perchè ancor non vieni a me?",
-              "literal": "My dear, why don't you come to me yet?",
+              "literal": "My love, why haven't you come out to me yet?",
               "tokens": [
                 {
                   "word": "Ben",
@@ -9641,7 +9641,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s6_c1_l8",
               "original": "Formano l'aure d'amore attenti,",
-              "literal": "They form the auras of attentive love,",
+              "literal": "The breezes carry whispers of love,",
               "tokens": [
                 {
                   "word": "Formano",
@@ -9684,7 +9684,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s6_c1_l9",
               "original": "del rio nel murmure sospiri senti,",
-              "literal": "you hear sighs in the murmur of the stream,",
+              "literal": "in the murmur of the stream you can hear sighs;",
               "tokens": [
                 {
                   "word": "del",
@@ -9727,7 +9727,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s6_c1_l10",
               "original": "ben mio, perché ancor non vieni a me?",
-              "literal": "my dear, why don't you come to me yet?",
+              "literal": "my love, why haven't you come out to me yet?",
               "tokens": [
                 {
                   "word": "ben",
@@ -9813,7 +9813,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s6_c1_l12",
               "original": "ma richiamarmi in vita non potrai.",
-              "literal": "but you won't be able to bring me back to life.",
+              "literal": "but you won't be able to call me back to life.",
               "tokens": [
                 {
                   "word": "ma",
@@ -9856,7 +9856,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s6_c1_l13",
               "original": "Norina esce con precauzione della porta del belvedere, e va",
-              "literal": "Norina carefully exits the lookout door and goes",
+              "literal": "Norina cautiously slips out of the summerhouse door and goes",
               "tokens": [
                 {
                   "word": "Norina",
@@ -9923,7 +9923,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s6_c1_l14",
               "original": "ad aprire a Ernesto, che si mostra dietro il cancello. Ernesto è",
-              "literal": "to open to Ernesto, who shows himself behind the gate. Ernesto is",
+              "literal": "to unlock the gate for Ernesto, who appears behind it. Ernesto is",
               "tokens": [
                 {
                   "word": "ad",
@@ -10002,7 +10002,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s6_c1_l15",
               "original": "avvolto in un mantello che lascierà cadere.",
-              "literal": "wrapped in a cloak that he will let fall.",
+              "literal": "wrapped in a cloak, which he lets drop.",
               "tokens": [
                 {
                   "word": "avvolto",
@@ -10138,7 +10138,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s6_c2_l3",
               "original": "quando tuo ben mi chiami",
-              "literal": "when your beloved calls me",
+              "literal": "whenever you call me your love,",
               "tokens": [
                 {
                   "word": "quando",
@@ -10175,7 +10175,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s6_c2_l4",
               "original": "la vita addoppi in me.",
-              "literal": "life doubles in me.",
+              "literal": "you double the life inside me.",
               "tokens": [
                 {
                   "word": "la",
@@ -10212,7 +10212,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s6_c2_l5",
               "original": "La voce tua sì cara",
-              "literal": "Your voice is dear",
+              "literal": "Your voice, so dear to me,",
               "tokens": [
                 {
                   "word": "La",
@@ -10249,7 +10249,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s6_c2_l6",
               "original": "rinfranca il core oppresso;",
-              "literal": "strengthens the oppressed heart;",
+              "literal": "revives my heavy heart;",
               "tokens": [
                 {
                   "word": "rinfranca",
@@ -10280,7 +10280,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s6_c2_l7",
               "original": "sicuro/sicura a te dappresso,",
-              "literal": "safe/safe around you,",
+              "literal": "safe right here beside you,",
               "tokens": [
                 {
                   "word": "sicuro/sicura",
@@ -10311,7 +10311,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s6_c2_l8",
               "original": "tremo lontan da te.",
-              "literal": "I tremble far from you.",
+              "literal": "I tremble when I'm far from you.",
               "tokens": [
                 {
                   "word": "tremo",
@@ -10342,7 +10342,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s6_c2_l9",
               "original": "Si vedono Don Pasquale e il Dottore muniti di lanterne chiece entrar",
-              "literal": "Don Pasquale and the Doctor are seen equipped with lanterns and are asking to enter",
+              "literal": "Don Pasquale and the Doctor are seen carrying dark lanterns as they slip",
               "tokens": [
                 {
                   "word": "Si",
@@ -10421,7 +10421,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s6_c2_l10",
               "original": "pian piano dal cancello, si perdon dietro agli alberi per ricomparire a",
-              "literal": "slowly from the gate, they disappear behind the trees to reappear again",
+              "literal": "quietly through the gate, disappearing behind the trees to reappear",
               "tokens": [
                 {
                   "word": "pian",
@@ -10500,7 +10500,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s6_c2_l11",
               "original": "suo tempo.",
-              "literal": "its time.",
+              "literal": "at the right moment.",
               "tokens": [
                 {
                   "word": "suo",
@@ -10525,7 +10525,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s6_c3_l1",
               "original": "Eccoli; attenti ben...",
-              "literal": "Here they are; be careful...",
+              "literal": "There they are; watch closely...",
               "tokens": [
                 {
                   "word": "Eccoli",
@@ -10556,7 +10556,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s6_c4_l1",
               "original": "Mi raccomando.",
-              "literal": "Listen to me.",
+              "literal": "Careful now.",
               "tokens": [
                 {
                   "word": "Mi",
@@ -10581,18 +10581,18 @@ export const donPasqualeAct3: Act = {
       "title": "Tornami a dir che m'ami (Notturno a due voci)",
       "titleTranslation": "Tell me again that you love me (Nocturne for Two Voices)",
       "originalDescription": "Norina raggiunge Ernesto nel boschetto scambiandosi tenere rassicurazioni d'amore eterno nell'incanto della notte. L'idillio viene interrotto dall'improvviso sopraggiungere di Pasquale e Malatesta armati di lanterne.",
-      "description": "Norina joins Ernesto in the grove exchanging tender reassurances of eternal love amid the enchantment of the night. The idyll is interrupted by the sudden arrival of Pasquale and Malatesta armed with lanterns.",
+      "description": "Norina meets Ernesto in the grove, and the two exchange tender promises of eternal love in the magic of the night. Their romantic moment is cut short when Pasquale and Malatesta suddenly burst in with lanterns.",
       "cues": [
         {
           "id": "a3_s7_c1",
           "speaker": "Don Pasquale",
           "stageDirection": "sbarrando la lanterna in faccia a Norina",
-          "stageDirectionTranslation": "blocking the lantern in Norina's face",
+          "stageDirectionTranslation": "shining the lantern straight into Norina's face",
           "lines": [
             {
               "id": "a3_s7_c1_l1",
               "original": "Alto là!",
-              "literal": "High there!",
+              "literal": "Halt right there!",
               "tokens": [
                 {
                   "word": "Alto",
@@ -10617,7 +10617,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c2_l1",
               "original": "Ladri, aiuto!",
-              "literal": "Thieves, help!",
+              "literal": "Thieves! Help!",
               "tokens": [
                 {
                   "word": "Ladri",
@@ -10642,7 +10642,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c3_l1",
               "original": "Zitta! ov'è il drudo?",
-              "literal": "Quiet! where is the lover?",
+              "literal": "Quiet! Where is your lover?",
               "tokens": [
                 {
                   "word": "Zitta",
@@ -10698,7 +10698,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c5_l1",
               "original": "Colui che stava qui",
-              "literal": "The one who was here",
+              "literal": "The man who was standing right here",
               "tokens": [
                 {
                   "word": "Colui",
@@ -10729,7 +10729,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c5_l2",
               "original": "con voi amoreggiando.",
-              "literal": "flirting with you.",
+              "literal": "flirting with you!",
               "tokens": [
                 {
                   "word": "con",
@@ -10757,12 +10757,12 @@ export const donPasqualeAct3: Act = {
           "id": "a3_s7_c6",
           "speaker": "Norina",
           "stageDirection": "con risentimento",
-          "stageDirectionTranslation": "with resentment",
+          "stageDirectionTranslation": "indignantly",
           "lines": [
             {
               "id": "a3_s7_c6_l1",
               "original": "Signor mio, mi meraviglio,",
-              "literal": "My lord, I marvel,",
+              "literal": "My dear sir, I'm shocked—",
               "tokens": [
                 {
                   "word": "Signor",
@@ -10793,7 +10793,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c6_l2",
               "original": "qui non v'era alcuno.",
-              "literal": "there was no one here.",
+              "literal": "there was nobody here.",
               "tokens": [
                 {
                   "word": "qui",
@@ -10836,7 +10836,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c7_l1",
               "original": "(Che faccia costa!)",
-              "literal": "(What shamelessness!)",
+              "literal": "(What nerve she has!)",
               "tokens": [
                 {
                   "word": "Che",
@@ -10867,7 +10867,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c8_l1",
               "original": "Che mentir sfacciato!",
-              "literal": "What a brazen lie!",
+              "literal": "What shameless lying!",
               "tokens": [
                 {
                   "word": "Che",
@@ -10892,7 +10892,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c8_l2",
               "original": "Saprò ben io trovarlo.",
-              "literal": "I'll know how to find it.",
+              "literal": "I'll find him myself, you'll see.",
               "tokens": [
                 {
                   "word": "Saprò",
@@ -10923,7 +10923,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c8_l3",
               "original": "Don Pasquale e il Dottore fanno indagini nel boschetto;",
-              "literal": "Don Pasquale and the Doctor investigate the grove;",
+              "literal": "Don Pasquale and the Doctor search through the grove;",
               "tokens": [
                 {
                   "word": "Don",
@@ -10984,7 +10984,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c8_l4",
               "original": "Ernesto entra pian piano in casa",
-              "literal": "Ernesto slowly enters the house",
+              "literal": "Ernesto slips quietly back into the house.",
               "tokens": [
                 {
                   "word": "Ernesto",
@@ -11033,7 +11033,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c9_l1",
               "original": "Vi ripeto che qui non v'era alcun,",
-              "literal": "I repeat to you that there was none here,",
+              "literal": "I tell you again, there wasn't a soul here—",
               "tokens": [
                 {
                   "word": "Vi",
@@ -11088,7 +11088,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c9_l2",
               "original": "che voi sognate.",
-              "literal": "that you dream of.",
+              "literal": "you're dreaming.",
               "tokens": [
                 {
                   "word": "che",
@@ -11119,7 +11119,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c10_l1",
               "original": "A quest'ora in giardin",
-              "literal": "At this time in the garden",
+              "literal": "Out in the garden at this hour,",
               "tokens": [
                 {
                   "word": "A",
@@ -11215,12 +11215,12 @@ export const donPasqualeAct3: Act = {
           "id": "a3_s7_c12",
           "speaker": "Don Pasquale",
           "stageDirection": "con esplosione",
-          "stageDirectionTranslation": "with explosion",
+          "stageDirectionTranslation": "exploding with rage",
           "lines": [
             {
               "id": "a3_s7_c12_l1",
               "original": "Il fresco! Ah! donna indegna!",
-              "literal": "The fresh! Ah! unworthy woman!",
+              "literal": "Fresh air! Ah, you shameless woman!",
               "tokens": [
                 {
                   "word": "Il",
@@ -11257,7 +11257,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c12_l2",
               "original": "Fuori di casa mia, o ch'io...",
-              "literal": "Get out of my house, or I...",
+              "literal": "Get out of my house, or I'll...",
               "tokens": [
                 {
                   "word": "Fuori",
@@ -11343,7 +11343,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c13_l2",
               "original": "su che tuon la prendete?",
-              "literal": "what thunder do you take it on?",
+              "literal": "what kind of tone are you taking with me?",
               "tokens": [
                 {
                   "word": "su",
@@ -11386,7 +11386,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c14_l1",
               "original": "Uscite, e presto.",
-              "literal": "Get out, and quickly.",
+              "literal": "Get out, and fast.",
               "tokens": [
                 {
                   "word": "Uscite",
@@ -11417,7 +11417,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c15_l1",
               "original": "Nemmen per sogno.",
-              "literal": "Not even in a dream.",
+              "literal": "Not in your wildest dreams.",
               "tokens": [
                 {
                   "word": "Nemmen",
@@ -11442,7 +11442,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c15_l2",
               "original": "È casa mia, vi resto.",
-              "literal": "It's my house, I'm staying there.",
+              "literal": "This is my house, and I'm staying right here.",
               "tokens": [
                 {
                   "word": "È",
@@ -11485,7 +11485,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c16_l1",
               "original": "Corpo di mille bombe!",
-              "literal": "Body of a thousand bombs!",
+              "literal": "By a thousand bombshells!",
               "tokens": [
                 {
                   "word": "Corpo",
@@ -11541,7 +11541,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c17_l2",
               "original": "lasciate fare a me;",
-              "literal": "leave it to me;",
+              "literal": "let me handle this;",
               "tokens": [
                 {
                   "word": "lasciate",
@@ -11572,7 +11572,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c17_l3",
               "original": "solo badate a non smentirmi;",
-              "literal": "just be careful not to prove me wrong;",
+              "literal": "just make sure you don't contradict me;",
               "tokens": [
                 {
                   "word": "solo",
@@ -11609,7 +11609,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c17_l4",
               "original": "ho carta bianca...)",
-              "literal": "I have carte blanche...)",
+              "literal": "do I have a free hand?...)",
               "tokens": [
                 {
                   "word": "ho",
@@ -11640,7 +11640,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c18_l1",
               "original": "(È inteso.)",
-              "literal": "(It is understood.)",
+              "literal": "(Agreed.)",
               "tokens": [
                 {
                   "word": "È",
@@ -11665,7 +11665,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c19_l1",
               "original": "(Il bello adesso viene!)",
-              "literal": "(The best part comes now!)",
+              "literal": "(Now the best part is coming!)",
               "tokens": [
                 {
                   "word": "Il",
@@ -11704,7 +11704,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c20_l1",
               "original": "(Stupor misto di sdegno;",
-              "literal": "(Stupor mixed with indignation;",
+              "literal": "(Shock mixed with outrage;",
               "tokens": [
                 {
                   "word": "Stupor",
@@ -11735,7 +11735,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c20_l2",
               "original": "attenta bene.)",
-              "literal": "be careful.)",
+              "literal": "pay close attention.)",
               "tokens": [
                 {
                   "word": "attenta",
@@ -11754,7 +11754,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c20_l3",
               "original": "Sorella, udite, io parlo per vostro ben;",
-              "literal": "Sister, listen, I speak for your good;",
+              "literal": "Sister, listen to me, I'm speaking for your own good;",
               "tokens": [
                 {
                   "word": "Sorella",
@@ -11803,7 +11803,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c20_l4",
               "original": "vorrei risparmiarvi uno sfregio.",
-              "literal": "I would like to spare you an insult.",
+              "literal": "I want to spare you a terrible insult.",
               "tokens": [
                 {
                   "word": "vorrei",
@@ -11837,12 +11837,12 @@ export const donPasqualeAct3: Act = {
           "id": "a3_s7_c21",
           "speaker": "Norina",
           "stageDirection": "Don Pasquale tien dietro al dialogo con grande interesse",
-          "stageDirectionTranslation": "Don Pasquale follows the dialogue with great interest",
+          "stageDirectionTranslation": "Don Pasquale follows the conversation with keen interest",
           "lines": [
             {
               "id": "a3_s7_c21_l1",
               "original": "A me uno sfregio!",
-              "literal": "A disgrace to me!",
+              "literal": "An insult to me!",
               "tokens": [
                 {
                   "word": "A",
@@ -11879,7 +11879,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c22_l1",
               "original": "(Benissimo.)",
-              "literal": "(Very good.)",
+              "literal": "(Splendid.)",
               "tokens": [
                 {
                   "word": "Benissimo",
@@ -11892,7 +11892,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c22_l2",
               "original": "Domani in questa casa",
-              "literal": "Tomorrow in this house",
+              "literal": "Tomorrow, into this very house,",
               "tokens": [
                 {
                   "word": "Domani",
@@ -11923,7 +11923,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c22_l3",
               "original": "entra la nuova sposa...",
-              "literal": "the new bride enters...",
+              "literal": "comes the new bride...",
               "tokens": [
                 {
                   "word": "entra",
@@ -11985,7 +11985,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c23_l2",
               "original": "A me un'ingiuria?",
-              "literal": "An insult to me?",
+              "literal": "Such an outrage to me?",
               "tokens": [
                 {
                   "word": "A",
@@ -12022,7 +12022,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c24_l1",
               "original": "(Ecco il momento",
-              "literal": "(Here's the moment",
+              "literal": "(Now's your cue",
               "tokens": [
                 {
                   "word": "Ecco",
@@ -12047,7 +12047,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c24_l2",
               "original": "di montare in furia.)",
-              "literal": "to go into a rage.)",
+              "literal": "to fly into a rage.)",
               "tokens": [
                 {
                   "word": "di",
@@ -12115,7 +12115,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c26_l1",
               "original": "D'Ernesto, la Norina.",
-              "literal": "Ernesto's, Norina.",
+              "literal": "Ernesto's—that Norina.",
               "tokens": [
                 {
                   "word": "D",
@@ -12152,7 +12152,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c27_l1",
               "original": "Quella vedova scaltra e civettina!",
-              "literal": "That shrewd and flirtatious widow!",
+              "literal": "That sly, flirtatious widow!",
               "tokens": [
                 {
                   "word": "Quella",
@@ -12192,12 +12192,12 @@ export const donPasqualeAct3: Act = {
           "id": "a3_s7_c28",
           "speaker": "Don Pasquale",
           "stageDirection": "a Malatesta",
-          "stageDirectionTranslation": "in Malatesta",
+          "stageDirectionTranslation": "to Malatesta",
           "lines": [
             {
               "id": "a3_s7_c28_l1",
               "original": "Bravo, dottore!",
-              "literal": "Well done, doctor!",
+              "literal": "Bravo, Doctor!",
               "tokens": [
                 {
                   "word": "Bravo",
@@ -12222,7 +12222,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c29_l1",
               "original": "Siamo a cavallo.",
-              "literal": "We're on horseback.",
+              "literal": "We're home free.",
               "tokens": [
                 {
                   "word": "Siamo",
@@ -12250,12 +12250,12 @@ export const donPasqualeAct3: Act = {
           "id": "a3_s7_c30",
           "speaker": "Norina",
           "stageDirection": "con forza",
-          "stageDirectionTranslation": "with force",
+          "stageDirectionTranslation": "forcefully",
           "lines": [
             {
               "id": "a3_s7_c30_l1",
               "original": "Colei qui, a mio dispetto!",
-              "literal": "She here, in spite of me!",
+              "literal": "That woman here, right under my nose!",
               "tokens": [
                 {
                   "word": "Colei",
@@ -12292,7 +12292,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c30_l2",
               "original": "Norina ed io sotto l'istesso tetto!",
-              "literal": "Norina and I under the same roof!",
+              "literal": "Norina and I under the very same roof!",
               "tokens": [
                 {
                   "word": "Norina",
@@ -12341,7 +12341,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c30_l3",
               "original": "Giammai! Parto piuttosto.",
-              "literal": "Never! I'm leaving instead.",
+              "literal": "Never! I'd rather leave right now.",
               "tokens": [
                 {
                   "word": "Giammai",
@@ -12372,7 +12372,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c31_l1",
               "original": "(Ah! lo volesse il ciel!)",
-              "literal": "(Ah! Heaven would have it!)",
+              "literal": "(Ah! If only heaven would grant it!)",
               "tokens": [
                 {
                   "word": "Ah",
@@ -12412,12 +12412,12 @@ export const donPasqualeAct3: Act = {
           "id": "a3_s7_c32",
           "speaker": "Norina",
           "stageDirection": "cambianda modo",
-          "stageDirectionTranslation": "changing way",
+          "stageDirectionTranslation": "changing her tone",
           "lines": [
             {
               "id": "a3_s7_c32_l1",
               "original": "Ma... piano un poco.",
-              "literal": "But... slow down a little.",
+              "literal": "Wait... hold on a minute.",
               "tokens": [
                 {
                   "word": "Ma",
@@ -12448,7 +12448,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c32_l2",
               "original": "Se queste nozze poi fossero un gioco!",
-              "literal": "If only this wedding were a game!",
+              "literal": "What if this wedding turns out to be a bluff!",
               "tokens": [
                 {
                   "word": "Se",
@@ -12497,7 +12497,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c32_l3",
               "original": "Vo' sincerarmi pria.",
-              "literal": "I want to make sure first.",
+              "literal": "I want to see it with my own eyes first.",
               "tokens": [
                 {
                   "word": "Vo",
@@ -12530,7 +12530,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c33_l1",
               "original": "È giusto.",
-              "literal": "That's right.",
+              "literal": "That's fair.",
               "tokens": [
                 {
                   "word": "È",
@@ -12549,7 +12549,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c33_l2",
               "original": "(Don Pasquale, non c'è via;",
-              "literal": "(Don Pasquale, there is no way;",
+              "literal": "(Don Pasquale, there's no way around it;",
               "tokens": [
                 {
                   "word": "Don",
@@ -12592,7 +12592,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c33_l3",
               "original": "qui bisogna sposar que' due davvero,",
-              "literal": "here we really need to marry those two,",
+              "literal": "we really have to marry those two off for real,",
               "tokens": [
                 {
                   "word": "qui",
@@ -12635,7 +12635,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c33_l4",
               "original": "se no costei non va.)",
-              "literal": "otherwise she won't go.)",
+              "literal": "or she'll never leave.)",
               "tokens": [
                 {
                   "word": "se",
@@ -12678,7 +12678,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c34_l1",
               "original": "(Non mi par vero.)",
-              "literal": "(I can't believe it.)",
+              "literal": "(I can hardly believe my luck.)",
               "tokens": [
                 {
                   "word": "Non",
@@ -12711,7 +12711,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s7_c35_l1",
               "original": "Ehi! di casa, qualcuno.",
-              "literal": "Hey! at home, someone.",
+              "literal": "Hey! Inside the house, somebody!",
               "tokens": [
                 {
                   "word": "Ehi",
@@ -12761,7 +12761,7 @@ export const donPasqualeAct3: Act = {
       "title": "La morale in tutto questo (Rondò finale)",
       "titleTranslation": "The moral in all of this (Final Rondo)",
       "originalDescription": "Svelato l'intero inganno Don Pasquale accoglie con immenso sollievo la notizia di non essere veramente sposato. Il vecchio perdona tutti e benedice commosso le nozze tra Norina ed Ernesto mentre la sposa canta la morale della commedia.",
-      "description": "The entire trick being unveiled Don Pasquale receives with immense relief the news that he is not truly married. The old man forgives everyone and warmly blesses the marriage between Norina and Ernesto while the bride sings the moral of the comedy.",
+      "description": "Once the whole trick is revealed, Don Pasquale receives the news that he isn't really married with immense relief. The old man forgives everyone and warmly blesses the marriage of Norina and Ernesto, while the bride sings the moral of the comedy.",
       "cues": [
         {
           "id": "a3_s8_c1",
@@ -12826,7 +12826,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c2_l2",
               "original": "la mano di Norina, e un annuo assegno",
-              "literal": "Norina's hand, and an annual allowance",
+              "literal": "Norina's hand in marriage, and an annual allowance",
               "tokens": [
                 {
                   "word": "la",
@@ -12912,7 +12912,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c3_l1",
               "original": "Ah! caro zio!",
-              "literal": "Ah! dear uncle!",
+              "literal": "Ah! Dear uncle!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -12937,7 +12937,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c3_l2",
               "original": "E fia ver?",
-              "literal": "Is it true?",
+              "literal": "Can this really be true?",
               "tokens": [
                 {
                   "word": "E",
@@ -12970,7 +12970,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c4_l1",
               "original": "(D'esitar non è più tempo,",
-              "literal": "(There is no more time to hesitate,",
+              "literal": "(There's no time left to hesitate—",
               "tokens": [
                 {
                   "word": "D",
@@ -13066,12 +13066,12 @@ export const donPasqualeAct3: Act = {
           "id": "a3_s8_c6",
           "speaker": "Don Pasquale",
           "stageDirection": "ad un tratto",
-          "stageDirectionTranslation": "suddenly",
+          "stageDirectionTranslation": "all at once",
           "lines": [
             {
               "id": "a3_s8_c6_l1",
               "original": "Ed io consento.",
-              "literal": "And I agree.",
+              "literal": "And I consent!",
               "tokens": [
                 {
                   "word": "Ed",
@@ -13096,7 +13096,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c6_l2",
               "original": "Corri a prender Norina,",
-              "literal": "Run and get Norina,",
+              "literal": "Run and fetch Norina,",
               "tokens": [
                 {
                   "word": "Corri",
@@ -13127,7 +13127,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c6_l3",
               "original": "recala, e vi fo sposi sul momento.",
-              "literal": "bring it, and I'll get you married on the spot.",
+              "literal": "bring her here, and I'll marry you two on the spot.",
               "tokens": [
                 {
                   "word": "recala",
@@ -13182,7 +13182,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c7_l1",
               "original": "Senz'andar lungi la sposa è presta.",
-              "literal": "Without going far the bride is ready.",
+              "literal": "No need to go far—the bride is right here.",
               "tokens": [
                 {
                   "word": "Senz'andar",
@@ -13231,7 +13231,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c8_l1",
               "original": "Come? Spiegatevi...",
-              "literal": "How? Explain yourself...",
+              "literal": "What? Explain yourself...",
               "tokens": [
                 {
                   "word": "Come",
@@ -13256,7 +13256,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c9_l1",
               "original": "Norina è questa.",
-              "literal": "Norina is this.",
+              "literal": "This is Norina.",
               "tokens": [
                 {
                   "word": "Norina",
@@ -13287,7 +13287,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c10_l1",
               "original": "Quella Norina? Che tradimento!",
-              "literal": "That Norina? What a betrayal!",
+              "literal": "That's Norina? What a betrayal!",
               "tokens": [
                 {
                   "word": "Quella",
@@ -13318,7 +13318,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c10_l2",
               "original": "Dunque Sofronia?...",
-              "literal": "So Sofronia?...",
+              "literal": "Then what about Sofronia?...",
               "tokens": [
                 {
                   "word": "Dunque",
@@ -13343,7 +13343,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c11_l1",
               "original": "Dura in convento.",
-              "literal": "Lasts in the convent.",
+              "literal": "Still back at the convent.",
               "tokens": [
                 {
                   "word": "Dura",
@@ -13405,7 +13405,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c13_l1",
               "original": "Fu mio pensiero",
-              "literal": "It was my thought",
+              "literal": "It was my idea",
               "tokens": [
                 {
                   "word": "Fu",
@@ -13430,7 +13430,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c13_l2",
               "original": "il modo a togliervi",
-              "literal": "the way to remove you",
+              "literal": "to keep you",
               "tokens": [
                 {
                   "word": "il",
@@ -13461,7 +13461,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c13_l3",
               "original": "di farne un vero,",
-              "literal": "to make a real one,",
+              "literal": "from entering a real one,",
               "tokens": [
                 {
                   "word": "di",
@@ -13492,7 +13492,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c13_l4",
               "original": "in nodo stringervi",
-              "literal": "tie you in a knot",
+              "literal": "by tying you up in a knot",
               "tokens": [
                 {
                   "word": "in",
@@ -13517,7 +13517,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c13_l5",
               "original": "di nullo effetto.",
-              "literal": "of no effect.",
+              "literal": "that wasn't legally binding at all.",
               "tokens": [
                 {
                   "word": "di",
@@ -13548,7 +13548,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c14_l1",
               "original": "Ah, bricconissimi!...",
-              "literal": "Ah, you rascals!...",
+              "literal": "Ah, you total rascals!...",
               "tokens": [
                 {
                   "word": "Ah",
@@ -13567,7 +13567,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c14_l2",
               "original": "(Vero non parmi!)",
-              "literal": "(I don't think it's true!)",
+              "literal": "(It seems too good to be true!)",
               "tokens": [
                 {
                   "word": "Vero",
@@ -13592,7 +13592,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c14_l3",
               "original": "Ah, bricconissimi!...",
-              "literal": "Ah, you rascals!...",
+              "literal": "Ah, you total rascals!...",
               "tokens": [
                 {
                   "word": "Ah",
@@ -13611,7 +13611,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c14_l4",
               "original": "(Ciel ti ringrazio!)",
-              "literal": "(Heaven thank you!)",
+              "literal": "(Thank heaven!)",
               "tokens": [
                 {
                   "word": "Ciel",
@@ -13644,7 +13644,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c15_l1",
               "original": "Grazia, perdono!",
-              "literal": "Grace, forgiveness!",
+              "literal": "Mercy, forgive us!",
               "tokens": [
                 {
                   "word": "Grazia",
@@ -13669,7 +13669,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c16_l1",
               "original": "Via siate buono.",
-              "literal": "Go be good.",
+              "literal": "Come on, be kind.",
               "tokens": [
                 {
                   "word": "Via",
@@ -13700,7 +13700,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c17_l1",
               "original": "Tutto dimentico, siate felici;",
-              "literal": "I forget everything, be happy;",
+              "literal": "I forget everything—be happy together;",
               "tokens": [
                 {
                   "word": "Tutto",
@@ -13731,7 +13731,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c17_l2",
               "original": "Com'io v'unisco, v'unisca il ciel!",
-              "literal": "As I unite you, may heaven unite you!",
+              "literal": "just as I join you, may heaven bless your union!",
               "tokens": [
                 {
                   "word": "Com'io",
@@ -13786,7 +13786,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c18_l1",
               "original": "Bravo, bravo, Don Pasquale!",
-              "literal": "Well done, well done, Don Pasquale!",
+              "literal": "Bravo, bravo, Don Pasquale!",
               "tokens": [
                 {
                   "word": "Bravo",
@@ -13823,7 +13823,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c19_l1",
               "original": "La morale in tutto questo",
-              "literal": "The moral in all this",
+              "literal": "The moral in all of this",
               "tokens": [
                 {
                   "word": "La",
@@ -13861,7 +13861,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c19_l2",
               "original": "è assai facil trovarsi:",
-              "literal": "it is very easy to find:",
+              "literal": "is very easy to find:",
               "tokens": [
                 {
                   "word": "è",
@@ -13892,7 +13892,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c19_l3",
               "original": "Ve la dico presto presto",
-              "literal": "I'll tell you soon",
+              "literal": "I'll tell it to you nice and quick",
               "tokens": [
                 {
                   "word": "Ve",
@@ -13929,7 +13929,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c19_l4",
               "original": "se vi piace d'ascoltar.",
-              "literal": "if you like to listen.",
+              "literal": "if you care to listen.",
               "tokens": [
                 {
                   "word": "se",
@@ -14003,7 +14003,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c19_l6",
               "original": "chi s'ammoglia in vecchia età:",
-              "literal": "who marries at an old age:",
+              "literal": "who gets married in old age:",
               "tokens": [
                 {
                   "word": "chi",
@@ -14046,7 +14046,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c19_l7",
               "original": "va a cercar col campanello",
-              "literal": "he goes looking with the bell",
+              "literal": "he goes out ringing a bell to invite",
               "tokens": [
                 {
                   "word": "va",
@@ -14083,7 +14083,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c19_l8",
               "original": "noie e doglie in quantità.",
-              "literal": "troubles and pangs galore.",
+              "literal": "troubles and heartaches by the ton.",
               "tokens": [
                 {
                   "word": "noie",
@@ -14126,7 +14126,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c20_l1",
               "original": "La morale è molto bella,",
-              "literal": "The moral is very beautiful,",
+              "literal": "The moral is very fine indeed,",
               "tokens": [
                 {
                   "word": "La",
@@ -14163,7 +14163,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c20_l2",
               "original": "applicarla a me si sta.",
-              "literal": "apply it to me yes.",
+              "literal": "and it's up to me to take it to heart.",
               "tokens": [
                 {
                   "word": "applicarla",
@@ -14200,7 +14200,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c20_l3",
               "original": "Sei pur fina, bricconcella,",
-              "literal": "You're so fine, little rascal,",
+              "literal": "You really are clever, you little rascal—",
               "tokens": [
                 {
                   "word": "Sei",
@@ -14231,7 +14231,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c20_l4",
               "original": "m'hai servito come va.",
-              "literal": "you served me as it goes.",
+              "literal": "you gave me just what I deserved.",
               "tokens": [
                 {
                   "word": "m",
@@ -14274,7 +14274,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c21_l1",
               "original": "La morale è molto bella,",
-              "literal": "The moral is very beautiful,",
+              "literal": "The moral is very fine indeed,",
               "tokens": [
                 {
                   "word": "La",
@@ -14311,7 +14311,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c21_l2",
               "original": "Don Pasqual l'applicherà.",
-              "literal": "Don Pasqual will apply it.",
+              "literal": "and Don Pasquale will take it to heart.",
               "tokens": [
                 {
                   "word": "Don",
@@ -14342,7 +14342,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c21_l3",
               "original": "Quella cara bricconcella",
-              "literal": "That dear rascal",
+              "literal": "That clever little rascal",
               "tokens": [
                 {
                   "word": "Quella",
@@ -14367,7 +14367,7 @@ export const donPasqualeAct3: Act = {
             {
               "id": "a3_s8_c21_l4",
               "original": "lunga più di noi la sa.",
-              "literal": "knows far more about it than we do.",
+              "literal": "knows a trick or two more than all of us!",
               "tokens": [
                 {
                   "word": "lunga",

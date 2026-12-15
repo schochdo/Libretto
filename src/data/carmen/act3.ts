@@ -1659,7 +1659,7 @@ export const carmenAct3: Act = {
             {
               "id": "a3_s1_c14_l1",
               "original": "Et moi, qui rêvais que j’allais pouvoir dormir… C’était un rêve, hélas, c’était un rêve !…",
-              "literal": "And I, who was dreaming that I was going to be able to sleep... It was a dream, alas, it was a dream!...",
+              "literal": "And I, who was dreaming that I might get some sleep... It was a dream, unfortunately, it was a dream!...",
               "tokens": [
                 {
                   "word": "Et",

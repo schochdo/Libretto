@@ -706,7 +706,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c3_l2",
               "original": "Vergin, che geme sull' urna recente",
-              "literal": "maiden, mourning at the fresh tomb",
+              "literal": "young woman, mourning at the fresh tomb",
               "tokens": [
                 {
                   "word": "Vergin",
@@ -3431,8 +3431,6 @@ export const luciaDiLammermoorAct1: Act = {
         {
           "id": "a1_s3_c11",
           "speaker": "Raimondo Bidebent",
-          "stageDirection": "Enrico parte, tutti lo seguono",
-          "stageDirectionTranslation": "Enrico leaves, everyone follows him",
           "lines": [
             {
               "id": "a1_s3_c11_l1",
@@ -3495,32 +3493,15 @@ export const luciaDiLammermoorAct1: Act = {
                   "meaning": "surrounded"
                 }
               ]
-            },
-            {
-              "id": "a1_s3_c11_l3",
-              "original": "NORMANNO e CORO",
-              "literal": "(NORMANNO and CHORUS)",
-              "tokens": [
-                {
-                  "word": "NORMANNO",
-                  "lemma": "Normanno",
-                  "pos": "noun",
-                  "meaning": "Normanno (captain of the guard)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "CORO",
-                  "lemma": "coro",
-                  "pos": "noun",
-                  "meaning": "chorus / choir"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "Enrico parte, tutti lo seguono",
+          "stageDirectionTranslation": "Enrico leaves, everyone follows him"
+        },
+        {
+          "id": "a1_s3_c11_split1",
+          "speaker": "Normanno e Coro",
+          "lines": [
             {
               "id": "a1_s3_c11_l4",
               "original": "Quell' indegno al nuovo albore",
@@ -6133,20 +6114,13 @@ export const luciaDiLammermoorAct1: Act = {
                   "meaning": "abhors"
                 }
               ]
-            },
-            {
-              "id": "a1_s5_c7_l10",
-              "original": "LUCIA",
-              "literal": "(LUCIA)",
-              "tokens": [
-                {
-                  "word": "LUCIA",
-                  "lemma": "Lucia",
-                  "pos": "noun",
-                  "meaning": "Lucia"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s5_c7_split1",
+          "speaker": "Lucia",
+          "lines": [
             {
               "id": "a1_s5_c7_l11",
               "original": "Calma, o ciel! quell' ira estrema.",

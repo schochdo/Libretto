@@ -4,25 +4,25 @@ export const aidaAct4: Act = {
   "actNumber": 4,
   "title": "Atto 4",
   "originalSetting": "Sala nel palazzo del Re; a sinistra una gran porta che mette alla sala sotterranea delle sentenze. Un andito a destra mette alla prigione di Radamès.",
-  "setting": "Hall in the King's palace; on the left a large door leading to the subterranean hall of sentences. A passage on the right leads to Radamès's prison cell.",
+  "setting": "Hall in the King's palace; on the left, a large door leading to the underground hall of judgment. A passage on the right leads to Radamès's prison cell.",
   "scenes": [
     {
       "sceneNumber": 1,
       "title": "L'abborrita rivale a me sfuggia / Sacerdoti, compiste un delitto! (Il giudizio di Radamès)",
       "titleTranslation": "The abhorred rival has escaped me / Priests, you have committed a crime! (The Judgment of Radamès)",
       "originalDescription": "Sala sotterranea nel palazzo reale attigua al tribunale dei sacerdoti. Amneris scongiura Radamès di difendersi e gli offre la salvezza e il regno se rinuncerà ad Aida ma il guerriero preferisce la morte al disonore. Condannato dai sacerdoti a essere sepolto vivo in una tomba di pietra Amneris prorompe in disperate maledizioni contro i giudici spietati.",
-      "description": "Subterranean hall in the royal palace adjoining the tribunal of priests. Amneris implores Radamès to defend himself offering him salvation and the realm if he will renounce Aida but the warrior prefers death to dishonor. Condemned by the priests to be buried alive in a stone crypt Amneris bursts into desperate curses against the pitiless judges.",
+      "description": "An underground hall in the royal palace adjoining the priests' tribunal. Amneris begs Radamès to defend himself and offers him safety and the kingdom if he gives up Aida, but the warrior chooses death over dishonor. When the priests condemn him to be buried alive in a stone tomb, Amneris erupts in desperate curses against the pitiless judges.",
       "cues": [
         {
           "id": "a4_s1_c1",
           "speaker": "Amneris",
           "stageDirection": "mestamente appoggiata davanti la porta del sotterraneo",
-          "stageDirectionTranslation": "sadly leaning in front of the basement door",
+          "stageDirectionTranslation": "leaning sadly against the door to the underground chamber",
           "lines": [
             {
               "id": "a4_s1_c1_l1",
               "original": "L'aborrita rivale a me sfuggia...",
-              "literal": "The abhorred rival escapes me...",
+              "literal": "My hated rival escaped me...",
               "tokens": [
                 {
                   "word": "L",
@@ -65,7 +65,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c1_l2",
               "original": "Dai Sacerdoti Radamès attende",
-              "literal": "Radamès awaits from the Priests",
+              "literal": "From the Priests, Radamès awaits",
               "tokens": [
                 {
                   "word": "Dai",
@@ -96,7 +96,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c1_l3",
               "original": "Dei traditor la pena.--Traditore",
-              "literal": "The punishment of traitors.--Traitor",
+              "literal": "a traitor's punishment.—A traitor",
               "tokens": [
                 {
                   "word": "Dei",
@@ -127,7 +127,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c1_l4",
               "original": "Egli non è... Pur rivelò di guerra",
-              "literal": "He is not... Although he revealed war",
+              "literal": "he is not... Yet he revealed the supreme secret",
               "tokens": [
                 {
                   "word": "Egli",
@@ -176,7 +176,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c1_l5",
               "original": "L'alto segreto... egli fuggir volea...",
-              "literal": "The high secret... he wanted to escape...",
+              "literal": "of war... he wanted to flee...",
               "tokens": [
                 {
                   "word": "L",
@@ -220,7 +220,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c1_l6",
               "original": "Con lei fuggire... Traditori tutti!",
-              "literal": "Flee with her... Traitors all!",
+              "literal": "to flee with her... All of them are traitors!",
               "tokens": [
                 {
                   "word": "Con",
@@ -257,7 +257,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c1_l7",
               "original": "A morte! A morte!... Oh! che mai parlo? Io l'amo,",
-              "literal": "To death! To death!... Oh! what am I saying? I love him,",
+              "literal": "To death! To death!... Oh, what am I saying? I love him,",
               "tokens": [
                 {
                   "word": "A",
@@ -330,7 +330,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c1_l8",
               "original": "Io l'amo sempre... Disperato, insano",
-              "literal": "I always love him... Desperate, insane",
+              "literal": "I still love him... Desperate and mad",
               "tokens": [
                 {
                   "word": "Io",
@@ -373,7 +373,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c1_l9",
               "original": "è quest'amor che la mia vita strugge.",
-              "literal": "is this love that consumes my life.",
+              "literal": "is this love that destroys my life.",
               "tokens": [
                 {
                   "word": "è",
@@ -428,7 +428,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c1_l10",
               "original": "Oh! s'ei potesse amarmi!",
-              "literal": "Oh! if he could love me!",
+              "literal": "Oh, if only he could love me!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -465,7 +465,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c1_l11",
               "original": "Vorrei salvarlo. E come?",
-              "literal": "I would like to save him. And how?",
+              "literal": "I want to save him. But how?",
               "tokens": [
                 {
                   "word": "Vorrei",
@@ -496,7 +496,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c1_l12",
               "original": "Si tenti! Guardie: Radamès qui venga.",
-              "literal": "Try it! Guards: Radamès come here.",
+              "literal": "Let me try! Guards: bring Radamès here.",
               "tokens": [
                 {
                   "word": "Si",
@@ -545,7 +545,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c2_l1",
               "original": "Già i Sacerdoti adunansi",
-              "literal": "The Priests are already gathering",
+              "literal": "Already the Priests are gathering,",
               "tokens": [
                 {
                   "word": "Già",
@@ -576,7 +576,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c2_l2",
               "original": "Arbitri del tuo fato;",
-              "literal": "Arbiters of your fate;",
+              "literal": "the judges of your fate;",
               "tokens": [
                 {
                   "word": "Arbitri",
@@ -607,7 +607,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c2_l3",
               "original": "Pur dell'accusa orribile",
-              "literal": "Despite the horrible accusation",
+              "literal": "yet you still have a chance",
               "tokens": [
                 {
                   "word": "Pur",
@@ -638,7 +638,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c2_l4",
               "original": "Scolparti ancor t'è dato;",
-              "literal": "Clearing yourself is still granted to you;",
+              "literal": "to clear yourself of this terrible charge;",
               "tokens": [
                 {
                   "word": "Scolparti",
@@ -675,7 +675,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c2_l5",
               "original": "Ti scolpa e la tua grazia Io pregherò dal trono,",
-              "literal": "Clear yourself and I will beg for your pardon from the throne,",
+              "literal": "clear yourself, and I will plead for your pardon from the throne,",
               "tokens": [
                 {
                   "word": "Ti",
@@ -742,7 +742,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c2_l6",
               "original": "E nunzia di perdono,",
-              "literal": "And a harbinger of forgiveness,",
+              "literal": "and I will be a messenger of forgiveness",
               "tokens": [
                 {
                   "word": "E",
@@ -773,7 +773,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c2_l7",
               "original": "Di vita te sarò.",
-              "literal": "Of life to you I will be.",
+              "literal": "and life for you.",
               "tokens": [
                 {
                   "word": "Di",
@@ -810,7 +810,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c3_l1",
               "original": "Di mie discolpe i giudici",
-              "literal": "Of my excuses the judges",
+              "literal": "The judges will never hear",
               "tokens": [
                 {
                   "word": "Di",
@@ -847,7 +847,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c3_l2",
               "original": "Mai non udran l'accento;",
-              "literal": "Never shall they hear the word;",
+              "literal": "a word of defense from me;",
               "tokens": [
                 {
                   "word": "Mai",
@@ -884,7 +884,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c3_l3",
               "original": "Dinanzi ai Numi, agl'uomini,",
-              "literal": "Before the Gods, before men,",
+              "literal": "before the gods and before men,",
               "tokens": [
                 {
                   "word": "Dinanzi",
@@ -958,7 +958,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c3_l5",
               "original": "Profferse il labbro incauto",
-              "literal": "The incautious lip uttered",
+              "literal": "My careless lips spoke",
               "tokens": [
                 {
                   "word": "Profferse",
@@ -989,7 +989,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c3_l6",
               "original": "Fatal segreto, è vero,",
-              "literal": "Fatal secret, it's true,",
+              "literal": "a fatal secret, it's true,",
               "tokens": [
                 {
                   "word": "Fatal",
@@ -1020,7 +1020,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c3_l7",
               "original": "Ma puro il mio pensiero",
-              "literal": "But my thoughts are pure",
+              "literal": "but my intentions",
               "tokens": [
                 {
                   "word": "Ma",
@@ -1057,7 +1057,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c3_l8",
               "original": "E l'onor mio restò.",
-              "literal": "And my honor remained.",
+              "literal": "and my honor remained pure.",
               "tokens": [
                 {
                   "word": "E",
@@ -1100,7 +1100,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c4_l1",
               "original": "Salvati dunque e scolpati.",
-              "literal": "Save yourself therefore and clear yourself.",
+              "literal": "Save yourself, then, and clear your name.",
               "tokens": [
                 {
                   "word": "Salvati",
@@ -1181,7 +1181,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c7_l1",
               "original": "La vita",
-              "literal": "Life",
+              "literal": "I despise",
               "tokens": [
                 {
                   "word": "La",
@@ -1200,7 +1200,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c7_l2",
               "original": "Aborro; d'ogni gaudio",
-              "literal": "I abhor; of every joy",
+              "literal": "life; the source of every joy",
               "tokens": [
                 {
                   "word": "Aborro",
@@ -1231,7 +1231,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c7_l3",
               "original": "La fonte inaridita,",
-              "literal": "The dried-up spring,",
+              "literal": "has dried up;",
               "tokens": [
                 {
                   "word": "La",
@@ -1256,7 +1256,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c7_l4",
               "original": "Svanita ogni speranza,",
-              "literal": "All hope is gone,",
+              "literal": "every hope has vanished,",
               "tokens": [
                 {
                   "word": "Svanita",
@@ -1355,7 +1355,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c8_l2",
               "original": "Sì, all'amor mio vivrai;",
-              "literal": "Yes, to my love you will live;",
+              "literal": "Yes, you will live for my love;",
               "tokens": [
                 {
                   "word": "Sì",
@@ -1392,7 +1392,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c8_l3",
               "original": "Per te le angosce orribili",
-              "literal": "For you the horrible anguish",
+              "literal": "for you, I have already suffered",
               "tokens": [
                 {
                   "word": "Per",
@@ -1429,7 +1429,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c8_l4",
               "original": "Di morte io già provai;",
-              "literal": "I have already experienced death;",
+              "literal": "the terrible agonies of death;",
               "tokens": [
                 {
                   "word": "Di",
@@ -1497,7 +1497,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c8_l6",
               "original": "Vegliai le notti in pianto...",
-              "literal": "I watched the nights in tears...",
+              "literal": "I stayed awake all night in tears...",
               "tokens": [
                 {
                   "word": "Vegliai",
@@ -1534,7 +1534,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c8_l7",
               "original": "E patria, e trono, e vita",
-              "literal": "And homeland, and throne, and life",
+              "literal": "and homeland, and throne, and life—",
               "tokens": [
                 {
                   "word": "E",
@@ -1614,7 +1614,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c9_l1",
               "original": "Per essa anch'io la patria",
-              "literal": "For her I too the homeland",
+              "literal": "For her, I too betrayed",
               "tokens": [
                 {
                   "word": "Per",
@@ -1651,7 +1651,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c9_l2",
               "original": "E l'onor mio tradia...",
-              "literal": "And my honor betrayed...",
+              "literal": "my country and my honor...",
               "tokens": [
                 {
                   "word": "E",
@@ -1694,7 +1694,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c10_l1",
               "original": "Di lei non più!",
-              "literal": "No more of her!",
+              "literal": "No more about her!",
               "tokens": [
                 {
                   "word": "Di",
@@ -1731,7 +1731,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c11_l1",
               "original": "L'infamia",
-              "literal": "The infamy",
+              "literal": "Disgrace",
               "tokens": [
                 {
                   "word": "L",
@@ -1750,7 +1750,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c11_l2",
               "original": "M'attende e vuoi ch'io viva?",
-              "literal": "Awaits me and you want me to live?",
+              "literal": "awaits me, and you want me to live?",
               "tokens": [
                 {
                   "word": "M",
@@ -1799,7 +1799,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c11_l3",
               "original": "Misero appien mi festi,",
-              "literal": "Miserable you completely made me,",
+              "literal": "You made me completely wretched,",
               "tokens": [
                 {
                   "word": "Misero",
@@ -1830,7 +1830,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c11_l4",
               "original": "Aida a me togliesti,",
-              "literal": "You took Aida away from me,",
+              "literal": "you took Aida away from me—",
               "tokens": [
                 {
                   "word": "Aida",
@@ -1861,7 +1861,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c11_l5",
               "original": "Spenta l'hai forse e in dono",
-              "literal": "You have perhaps killed her and as a gift",
+              "literal": "perhaps you killed her, and as a gift",
               "tokens": [
                 {
                   "word": "Spenta",
@@ -1910,7 +1910,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c11_l6",
               "original": "Offri la vita a me?",
-              "literal": "Do you offer your life to me?",
+              "literal": "you offer me life?",
               "tokens": [
                 {
                   "word": "Offri",
@@ -1953,7 +1953,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c12_l1",
               "original": "Io, di sua morte origine!",
-              "literal": "I, the cause of her death!",
+              "literal": "Me, the cause of her death!",
               "tokens": [
                 {
                   "word": "Io",
@@ -1990,7 +1990,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c12_l2",
               "original": "No! Vive Aida!",
-              "literal": "No! Aida lives!",
+              "literal": "No! Aida is alive!",
               "tokens": [
                 {
                   "word": "No",
@@ -2021,7 +2021,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c13_l1",
               "original": "Vive!",
-              "literal": "She lives!",
+              "literal": "She's alive!",
               "tokens": [
                 {
                   "word": "Vive",
@@ -2040,7 +2040,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c14_l1",
               "original": "Nel disperato anelito",
-              "literal": "In the desperate struggle",
+              "literal": "In the desperate rout",
               "tokens": [
                 {
                   "word": "Nei",
@@ -2065,7 +2065,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c14_l2",
               "original": "Dell'orde fuggitive",
-              "literal": "Of the fugitive hordes",
+              "literal": "of the fleeing hordes,",
               "tokens": [
                 {
                   "word": "Dell",
@@ -2090,7 +2090,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c14_l3",
               "original": "Sol cadde il padre.",
-              "literal": "Only her father fell.",
+              "literal": "only her father fell.",
               "tokens": [
                 {
                   "word": "Sol",
@@ -2127,7 +2127,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c15_l1",
               "original": "Ed ella?",
-              "literal": "And her?",
+              "literal": "And she?",
               "tokens": [
                 {
                   "word": "Ed",
@@ -2152,7 +2152,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c16_l1",
               "original": "Sparve, né più novella",
-              "literal": "She disappeared, nor any more news",
+              "literal": "She vanished, and no news of her",
               "tokens": [
                 {
                   "word": "Sparve",
@@ -2183,7 +2183,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c16_l2",
               "original": "S'ebbe...",
-              "literal": "If there was...",
+              "literal": "has been heard...",
               "tokens": [
                 {
                   "word": "S",
@@ -2208,7 +2208,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c17_l1",
               "original": "Gli Dei l'adducano",
-              "literal": "May the Gods lead her",
+              "literal": "May the gods lead her",
               "tokens": [
                 {
                   "word": "Gli",
@@ -2239,7 +2239,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c17_l2",
               "original": "Salva alle patrie mura,",
-              "literal": "Safe to her homeland walls,",
+              "literal": "safely back to her homeland's walls,",
               "tokens": [
                 {
                   "word": "Salva",
@@ -2270,7 +2270,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c17_l3",
               "original": "E ignori la sventura",
-              "literal": "And ignore the misfortune",
+              "literal": "and may she never know the tragic fate",
               "tokens": [
                 {
                   "word": "E",
@@ -2301,7 +2301,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c17_l4",
               "original": "Di chi per lei morrà!",
-              "literal": "Of those who will die for her!",
+              "literal": "of the man who will die for her!",
               "tokens": [
                 {
                   "word": "Di",
@@ -2387,7 +2387,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c18_l2",
               "original": "Che più non la vedrai.",
-              "literal": "That you won't see her again.",
+              "literal": "that you will never see her again.",
               "tokens": [
                 {
                   "word": "Che",
@@ -2430,7 +2430,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c19_l1",
               "original": "Nol posso!",
-              "literal": "I can't!",
+              "literal": "I cannot!",
               "tokens": [
                 {
                   "word": "Nol",
@@ -2455,7 +2455,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c20_l1",
               "original": "A lei rinunzia",
-              "literal": "Renounce her",
+              "literal": "Give her up",
               "tokens": [
                 {
                   "word": "A",
@@ -2480,7 +2480,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c20_l2",
               "original": "Per sempre... e tu vivrai!",
-              "literal": "Forever... and you will live!",
+              "literal": "forever... and you will live!",
               "tokens": [
                 {
                   "word": "Per",
@@ -2523,7 +2523,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c21_l1",
               "original": "Nol posso!",
-              "literal": "I can't!",
+              "literal": "I cannot!",
               "tokens": [
                 {
                   "word": "Nol",
@@ -2548,7 +2548,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c22_l1",
               "original": "Ancor una volta:",
-              "literal": "Once again:",
+              "literal": "One more time:",
               "tokens": [
                 {
                   "word": "Ancor",
@@ -2573,7 +2573,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c22_l2",
               "original": "A lei rinunzia.",
-              "literal": "Renounce her.",
+              "literal": "give her up.",
               "tokens": [
                 {
                   "word": "A",
@@ -2604,7 +2604,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c23_l1",
               "original": "È vano.",
-              "literal": "It's in vain.",
+              "literal": "It is useless.",
               "tokens": [
                 {
                   "word": "È",
@@ -2629,7 +2629,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c24_l1",
               "original": "Morir vuoi dunque, insano?",
-              "literal": "So do you want to die, insane man?",
+              "literal": "You want to die, then, madman?",
               "tokens": [
                 {
                   "word": "Morir",
@@ -2666,7 +2666,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c25_l1",
               "original": "Pronto a morir son già!",
-              "literal": "I'm already ready to die!",
+              "literal": "I am already ready to die!",
               "tokens": [
                 {
                   "word": "Pronto",
@@ -2709,7 +2709,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c26_l1",
               "original": "Chi ti salva, sciagurato,",
-              "literal": "Who saves you, wretch,",
+              "literal": "Who can save you, you fool,",
               "tokens": [
                 {
                   "word": "Chi",
@@ -2740,7 +2740,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c26_l2",
               "original": "Dalla sorte che t'aspetta?",
-              "literal": "From the fate that awaits you?",
+              "literal": "from the fate that awaits you?",
               "tokens": [
                 {
                   "word": "Dalla",
@@ -2777,7 +2777,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c26_l3",
               "original": "In furore hai tu cangiato",
-              "literal": "You have changed into fury",
+              "literal": "You have turned into fury",
               "tokens": [
                 {
                   "word": "In",
@@ -2814,7 +2814,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c26_l4",
               "original": "Un amor ch'egual non ha.",
-              "literal": "A love that has no equal.",
+              "literal": "a love that has no equal.",
               "tokens": [
                 {
                   "word": "Un",
@@ -2857,7 +2857,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c26_l5",
               "original": "De' miei pianti la vendetta",
-              "literal": "Revenge of my tears",
+              "literal": "Heaven will now carry out",
               "tokens": [
                 {
                   "word": "De",
@@ -2894,7 +2894,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c26_l6",
               "original": "Or dal ciel si compirà.",
-              "literal": "Now it will be fulfilled from heaven.",
+              "literal": "vengeance for my tears.",
               "tokens": [
                 {
                   "word": "Or",
@@ -2937,7 +2937,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c27_l1",
               "original": "È la morte un ben supremo",
-              "literal": "Death is a supreme good",
+              "literal": "Death is a supreme blessing",
               "tokens": [
                 {
                   "word": "È",
@@ -2980,7 +2980,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c27_l2",
               "original": "Se per lei morir m'è dato;",
-              "literal": "If I was given to die for her;",
+              "literal": "if I am allowed to die for her;",
               "tokens": [
                 {
                   "word": "Se",
@@ -3029,7 +3029,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c27_l3",
               "original": "Nel subir l'estremo fato",
-              "literal": "In suffering the extreme fate",
+              "literal": "in suffering my final fate,",
               "tokens": [
                 {
                   "word": "Nel",
@@ -3066,7 +3066,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c27_l4",
               "original": "Gaudii immensi il cor avrà;",
-              "literal": "The heart will have immense joy;",
+              "literal": "my heart will feel boundless joy;",
               "tokens": [
                 {
                   "word": "Gaudii",
@@ -3103,7 +3103,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c27_l5",
               "original": "L'ira umana più non temo,",
-              "literal": "I no longer fear human wrath,",
+              "literal": "I no longer fear human wrath—",
               "tokens": [
                 {
                   "word": "L",
@@ -3146,7 +3146,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c27_l6",
               "original": "Temo sol la tua pietà.",
-              "literal": "I only fear your pity.",
+              "literal": "I fear only your pity.",
               "tokens": [
                 {
                   "word": "Temo",
@@ -3186,12 +3186,12 @@ export const aidaAct4: Act = {
           "id": "a4_s1_c28",
           "speaker": "Amneris",
           "stageDirection": "Radamès parte circondato dalle Guardie",
-          "stageDirectionTranslation": "Radamès leaves surrounded by the Guards",
+          "stageDirectionTranslation": "Radamès leaves, surrounded by the Guards",
           "lines": [
             {
               "id": "a4_s1_c28_l1",
               "original": "Ah! chi ti salva?",
-              "literal": "Ah! who saves you?",
+              "literal": "Ah! Who can save you?",
               "tokens": [
                 {
                   "word": "Ah",
@@ -3222,7 +3222,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c28_l2",
               "original": "De' miei pianti la vendetta",
-              "literal": "Revenge of my tears",
+              "literal": "Heaven will now carry out",
               "tokens": [
                 {
                   "word": "De",
@@ -3259,7 +3259,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c28_l3",
               "original": "Or dal ciel si compirà.",
-              "literal": "Now it will be fulfilled from heaven.",
+              "literal": "vengeance for my tears.",
               "tokens": [
                 {
                   "word": "Or",
@@ -3299,12 +3299,12 @@ export const aidaAct4: Act = {
           "id": "a4_s1_c29",
           "speaker": "Amneris",
           "stageDirection": "cade desolata su di un sedile",
-          "stageDirectionTranslation": "she falls desolately onto a seat",
+          "stageDirectionTranslation": "she slumps in despair onto a seat",
           "lines": [
             {
               "id": "a4_s1_c29_l1",
               "original": "Ohimè!... morir mi sento! Oh! chi lo salva?",
-              "literal": "Oh no!... I feel like dying! Oh! who saves him?",
+              "literal": "Oh no!... I feel like I'm dying! Oh, who can save him?",
               "tokens": [
                 {
                   "word": "Ohimè",
@@ -3359,7 +3359,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c29_l2",
               "original": "E in poter di costoro",
-              "literal": "And in the power of these",
+              "literal": "And into the hands of those men",
               "tokens": [
                 {
                   "word": "E",
@@ -3396,7 +3396,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c29_l3",
               "original": "Io stessa lo gettai! Ora a te impreco.",
-              "literal": "I threw it away myself! Now I curse you.",
+              "literal": "I myself threw him! Now I curse you,",
               "tokens": [
                 {
                   "word": "Io",
@@ -3451,7 +3451,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c29_l4",
               "original": "Atroce gelosia, che la sua morte",
-              "literal": "Atrocious jealousy, that his death",
+              "literal": "cruel jealousy, you who sealed his death",
               "tokens": [
                 {
                   "word": "Atroce",
@@ -3494,7 +3494,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c29_l5",
               "original": "E il lutto eterno del mio cor segnasti!",
-              "literal": "And you marked the eternal mourning of my heart!",
+              "literal": "and the eternal grief of my heart!",
               "tokens": [
                 {
                   "word": "E",
@@ -3549,7 +3549,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c29_l6",
               "original": "Ecco i fatali,",
-              "literal": "Here are the fatal ones,",
+              "literal": "Here come the fatal,",
               "tokens": [
                 {
                   "word": "Ecco",
@@ -3574,7 +3574,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c29_l7",
               "original": "Gl'inesorati ministri di morte!",
-              "literal": "The inexorable ministers of death!",
+              "literal": "merciless ministers of death!",
               "tokens": [
                 {
                   "word": "Gl'inesorati",
@@ -3605,7 +3605,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c29_l8",
               "original": "Oh! ch'io non vegga quelle bianche larve!",
-              "literal": "Oh! may I not see those white phantoms!",
+              "literal": "Oh, let me not see those white ghosts!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -3660,7 +3660,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c29_l9",
               "original": "E in poter di costoro",
-              "literal": "And in the power of these",
+              "literal": "And into the hands of those men",
               "tokens": [
                 {
                   "word": "E",
@@ -3697,7 +3697,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c29_l10",
               "original": "Io stessa lo gettai!",
-              "literal": "I threw it away myself!",
+              "literal": "I myself threw him!",
               "tokens": [
                 {
                   "word": "Io",
@@ -3731,12 +3731,12 @@ export const aidaAct4: Act = {
           "id": "a4_s1_c30",
           "speaker": "Ramfis, Sacerdoti",
           "stageDirection": "nel sotterraneo",
-          "stageDirectionTranslation": "in the basement",
+          "stageDirectionTranslation": "in the underground chamber",
           "lines": [
             {
               "id": "a4_s1_c30_l1",
               "original": "Spirto del Nume, sovra noi discendi!",
-              "literal": "Spirit of the God, descend upon us!",
+              "literal": "Spirit of the god, descend upon us!",
               "tokens": [
                 {
                   "word": "Spirto",
@@ -3779,7 +3779,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c30_l2",
               "original": "Ne avviva al raggio dell'eterna luce;",
-              "literal": "It lives in the ray of eternal light;",
+              "literal": "Quicken us with the ray of eternal light;",
               "tokens": [
                 {
                   "word": "Ne",
@@ -3828,7 +3828,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c30_l3",
               "original": "Pel labbro nostro tua giustizia apprendi.",
-              "literal": "Through our lips learn your justice.",
+              "literal": "let your justice speak through our lips.",
               "tokens": [
                 {
                   "word": "Pel",
@@ -3874,12 +3874,12 @@ export const aidaAct4: Act = {
           "id": "a4_s1_c31",
           "speaker": "Amneris",
           "stageDirection": "Radamès fra le Guardie attraversa la scena e scende nel sotteraneo. Amneris, al vederlo, mette un grido",
-          "stageDirectionTranslation": "Radamès among the Guards crosses the scene and goes down into the basement. Amneris, upon seeing him, lets out a cry",
+          "stageDirectionTranslation": "Radamès, among the Guards, crosses the stage and descends into the underground chamber. Seeing him, Amneris lets out a cry",
           "lines": [
             {
               "id": "a4_s1_c31_l1",
               "original": "Numi, pietà del mio straziato core.",
-              "literal": "Gods, have mercy on my tormented heart.",
+              "literal": "Gods, have mercy on my torn heart!",
               "tokens": [
                 {
                   "word": "Numi",
@@ -3922,7 +3922,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c31_l2",
               "original": "Egli è innocente, lo salvate, o Numi!",
-              "literal": "He is innocent, save him, O Gods!",
+              "literal": "He is innocent—save him, gods!",
               "tokens": [
                 {
                   "word": "Egli",
@@ -4020,7 +4020,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c32_l1",
               "original": "Spirto del Nume, sovra noi discendi!",
-              "literal": "Spirit of the God, descend upon us!",
+              "literal": "Spirit of the god, descend upon us!",
               "tokens": [
                 {
                   "word": "Spirto",
@@ -4069,7 +4069,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c33_l1",
               "original": "Oh! chi lo salva!",
-              "literal": "Oh! who saves him!",
+              "literal": "Oh! Who can save him!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -4137,7 +4137,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c34_l1",
               "original": "Radamès! Radamès! Radamès! Tu rivelasti",
-              "literal": "Radames! Radames! Radames! You revealed",
+              "literal": "Radamès! Radamès! Radamès! You revealed",
               "tokens": [
                 {
                   "word": "Radamès",
@@ -4174,7 +4174,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c34_l2",
               "original": "Della patria i segreti allo straniero!",
-              "literal": "The homeland's secrets to the foreigner!",
+              "literal": "our country's secrets to the foreigner!",
               "tokens": [
                 {
                   "word": "Della",
@@ -4217,7 +4217,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c34_l3",
               "original": "Discolpati.",
-              "literal": "Clear yourself.",
+              "literal": "Defend yourself.",
               "tokens": [
                 {
                   "word": "Discolpati",
@@ -4236,7 +4236,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c35_l1",
               "original": "Discolpati.",
-              "literal": "Clear yourself.",
+              "literal": "Defend yourself.",
               "tokens": [
                 {
                   "word": "Discolpati",
@@ -4255,7 +4255,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c36_l1",
               "original": "Egli tace.",
-              "literal": "He is silent.",
+              "literal": "He stays silent.",
               "tokens": [
                 {
                   "word": "Egli",
@@ -4299,7 +4299,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c38_l1",
               "original": "Ah, pietà!  Egli è innocente! Numi, pietà!",
-              "literal": "Ah, mercy! He is innocent! Gods, have mercy!",
+              "literal": "Ah, mercy! He is innocent! Gods, mercy!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -4354,7 +4354,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c39_l1",
               "original": "Radamès! Radamès! Radamès! Tu disertasti",
-              "literal": "Radames! Radames! Radames! You deserted",
+              "literal": "Radamès! Radamès! Radamès! You deserted",
               "tokens": [
                 {
                   "word": "Radamès",
@@ -4391,7 +4391,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c39_l2",
               "original": "Dal campo il dì che precedea la pugna.",
-              "literal": "From the field the day before the battle.",
+              "literal": "the camp on the day before the battle.",
               "tokens": [
                 {
                   "word": "Dal",
@@ -4446,7 +4446,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c39_l3",
               "original": "Discolpati.",
-              "literal": "Clear yourself.",
+              "literal": "Defend yourself.",
               "tokens": [
                 {
                   "word": "Discolpati",
@@ -4465,7 +4465,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c40_l1",
               "original": "Discolpati.",
-              "literal": "Clear yourself.",
+              "literal": "Defend yourself.",
               "tokens": [
                 {
                   "word": "Discolpati",
@@ -4484,7 +4484,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c41_l1",
               "original": "Egli tace.",
-              "literal": "He is silent.",
+              "literal": "He stays silent.",
               "tokens": [
                 {
                   "word": "Egli",
@@ -4528,7 +4528,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c43_l1",
               "original": "Ah, pietà! Ah! lo salvate! Numi, pietà!",
-              "literal": "Ah, mercy! Ah! save him! Gods, have mercy!",
+              "literal": "Ah, mercy! Ah, save him! Gods, mercy!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -4583,7 +4583,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c44_l1",
               "original": "Radamès! Radamès! Radamès! Tu fè violasti",
-              "literal": "Radames! Radames! Radames! You did violate",
+              "literal": "Radamès! Radamès! Radamès! You broke your oath,",
               "tokens": [
                 {
                   "word": "Radamès",
@@ -4626,7 +4626,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c44_l2",
               "original": "Alla patria spergiuro, al Re, all'onore.",
-              "literal": "To the perjured country, to the King, to honor.",
+              "literal": "a perjurer against your country, your King, and your honor.",
               "tokens": [
                 {
                   "word": "Alla",
@@ -4675,7 +4675,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c44_l3",
               "original": "Discolpati.",
-              "literal": "Clear yourself.",
+              "literal": "Defend yourself.",
               "tokens": [
                 {
                   "word": "Discolpati",
@@ -4694,7 +4694,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c45_l1",
               "original": "Discolpati.",
-              "literal": "Clear yourself.",
+              "literal": "Defend yourself.",
               "tokens": [
                 {
                   "word": "Discolpati",
@@ -4713,7 +4713,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c46_l1",
               "original": "Egli tace.",
-              "literal": "He is silent.",
+              "literal": "He stays silent.",
               "tokens": [
                 {
                   "word": "Egli",
@@ -4757,7 +4757,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c48_l1",
               "original": "Ah, pietà! Ah, lo salvate, Numi, pietà!",
-              "literal": "Ah, mercy! Ah, you save him, Gods, have mercy!",
+              "literal": "Ah, mercy! Ah, save him, gods, mercy!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -4855,7 +4855,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c49_l2",
               "original": "Degli infami la morte tu avrai;",
-              "literal": "You will have the death of the infamous;",
+              "literal": "you will die the death of traitors;",
               "tokens": [
                 {
                   "word": "Degli",
@@ -4898,7 +4898,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c49_l3",
               "original": "Sotto l'ara del Nume sdegnato",
-              "literal": "Under the altar of the indignant God",
+              "literal": "beneath the altar of the angered god,",
               "tokens": [
                 {
                   "word": "Sotto",
@@ -4941,7 +4941,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c49_l4",
               "original": "A te vivo fia schiuso l'avel.",
-              "literal": "To you alive the tomb will be opened.",
+              "literal": "the tomb will be opened for you while you are still alive.",
               "tokens": [
                 {
                   "word": "A",
@@ -4996,7 +4996,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c50_l1",
               "original": "A lui vivo la tomba... Oh, gl'infami!",
-              "literal": "For him alive, the tomb... Oh, the infamous ones!",
+              "literal": "Buried alive in a tomb... Oh, those monsters!",
               "tokens": [
                 {
                   "word": "A",
@@ -5094,7 +5094,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c50_l3",
               "original": "E si chiaman ministri del ciel!",
-              "literal": "And they are called ministers of heaven!",
+              "literal": "and they call themselves ministers of heaven!",
               "tokens": [
                 {
                   "word": "E",
@@ -5171,12 +5171,12 @@ export const aidaAct4: Act = {
           "id": "a4_s1_c52",
           "speaker": "Amneris",
           "stageDirection": "investendo i Sacerdoti che escono dal sotterraneo",
-          "stageDirectionTranslation": "running over the Priests who come out of the underground",
+          "stageDirectionTranslation": "confronting the Priests as they emerge from the underground chamber",
           "lines": [
             {
               "id": "a4_s1_c52_l1",
               "original": "Sacerdoti: compiste un delitto!",
-              "literal": "Priests: you committed a crime!",
+              "literal": "Priests: you have committed a crime!",
               "tokens": [
                 {
                   "word": "Sacerdoti",
@@ -5207,7 +5207,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c52_l2",
               "original": "Tigri infami di sangue assetate,",
-              "literal": "Infamous tigers thirsty for blood,",
+              "literal": "Vile tigers thirsting for blood,",
               "tokens": [
                 {
                   "word": "Tigri",
@@ -5244,7 +5244,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c52_l3",
               "original": "Voi la terra ed i Numi oltraggiate...",
-              "literal": "You outrage the earth and the Gods...",
+              "literal": "you outrage the earth and the gods...",
               "tokens": [
                 {
                   "word": "Voi",
@@ -5293,7 +5293,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c52_l4",
               "original": "Voi punite chi colpe non ha!",
-              "literal": "You punish those who are not guilty!",
+              "literal": "you punish a man who is guiltless!",
               "tokens": [
                 {
                   "word": "Voi",
@@ -5342,7 +5342,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c53_l1",
               "original": "È traditor!",
-              "literal": "He's a traitor!",
+              "literal": "He is a traitor!",
               "tokens": [
                 {
                   "word": "È",
@@ -5367,7 +5367,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c54_l1",
               "original": "È traditor!",
-              "literal": "He's a traitor!",
+              "literal": "He is a traitor!",
               "tokens": [
                 {
                   "word": "È",
@@ -5408,12 +5408,12 @@ export const aidaAct4: Act = {
           "id": "a4_s1_c56",
           "speaker": "Amneris",
           "stageDirection": "a Ramfis",
-          "stageDirectionTranslation": "in Ramfis",
+          "stageDirectionTranslation": "to Ramfis",
           "lines": [
             {
               "id": "a4_s1_c56_l1",
               "original": "Sacerdote: quest'uomo che uccidi.",
-              "literal": "Priest: This man you kill.",
+              "literal": "Priest: this man whom you are killing,",
               "tokens": [
                 {
                   "word": "Sacerdote",
@@ -5450,7 +5450,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c56_l2",
               "original": "Tu lo sai, da me un giorno fu amato.",
-              "literal": "You know, one day he was loved by me.",
+              "literal": "you know it, was once loved by me.",
               "tokens": [
                 {
                   "word": "Tu",
@@ -5511,7 +5511,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c56_l3",
               "original": "L'anatema d'un core straziato",
-              "literal": "The anathema of a torn heart",
+              "literal": "The curse of a broken heart",
               "tokens": [
                 {
                   "word": "L",
@@ -5554,7 +5554,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c56_l4",
               "original": "Col suo sangue su te ricadrà!",
-              "literal": "With his blood it will fall on you!",
+              "literal": "will fall back upon you along with his blood!",
               "tokens": [
                 {
                   "word": "Col",
@@ -5603,7 +5603,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c57_l1",
               "original": "È traditor!",
-              "literal": "He's a traitor!",
+              "literal": "He is a traitor!",
               "tokens": [
                 {
                   "word": "È",
@@ -5628,7 +5628,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c58_l1",
               "original": "È traditor!",
-              "literal": "He's a traitor!",
+              "literal": "He is a traitor!",
               "tokens": [
                 {
                   "word": "È",
@@ -5672,7 +5672,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c60_l1",
               "original": "Voi la terra ed i Numi oltraggiate,",
-              "literal": "You outrage the earth and the Gods,",
+              "literal": "You outrage the earth and the gods,",
               "tokens": [
                 {
                   "word": "Voi",
@@ -5721,7 +5721,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c60_l2",
               "original": "Voi punite chi colpe non ha.",
-              "literal": "You punish those who are not guilty.",
+              "literal": "you punish a man who is guiltless.",
               "tokens": [
                 {
                   "word": "Voi",
@@ -5764,7 +5764,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c60_l3",
               "original": "Ah no, non è traditor, pietà!",
-              "literal": "Ah no, he's not a traitor, have mercy!",
+              "literal": "Ah no, he is not a traitor—mercy!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -5828,7 +5828,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c61_l2",
               "original": "È traditor! Morrà!",
-              "literal": "He's a traitor! He will die!",
+              "literal": "He is a traitor! He will die!",
               "tokens": [
                 {
                   "word": "È",
@@ -5881,12 +5881,12 @@ export const aidaAct4: Act = {
           "id": "a4_s1_c62",
           "speaker": "Amneris",
           "stageDirection": "Esce disperata",
-          "stageDirectionTranslation": "She leaves desperate",
+          "stageDirectionTranslation": "She exits in despair",
           "lines": [
             {
               "id": "a4_s1_c62_l1",
               "original": "Empia razza! Anatema su voi!",
-              "literal": "Wicked race! Anathema upon you!",
+              "literal": "Wicked breed! A curse upon you!",
               "tokens": [
                 {
                   "word": "Empia",
@@ -5923,7 +5923,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c62_l2",
               "original": "La vendetta del ciel scenderà!",
-              "literal": "Heaven's vengeance will descend!",
+              "literal": "Heaven's vengeance will come down!",
               "tokens": [
                 {
                   "word": "La",
@@ -5960,7 +5960,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c62_l3",
               "original": "Anatema su voi!",
-              "literal": "Anathema upon you!",
+              "literal": "A curse upon you!",
               "tokens": [
                 {
                   "word": "Anatema",
@@ -5991,7 +5991,7 @@ export const aidaAct4: Act = {
       "title": "La fatal pietra sovra me si chiuse / O terra, addio; addio, valle di pianti (La tomba sotterranea)",
       "titleTranslation": "The fatal stone has closed over me / O earth, farewell; farewell, valley of tears (The Subterranean Tomb)",
       "originalDescription": "La cripta sepolcrale del tempio di Vulcano chiusa dall'alto con un masso di pietra. Radamès scopre nell'oscurità che Aida si è introdotta nella tomba per morire insieme a lui nel loro ultimo abbraccio. Mentre i due amanti intonano l'addio sereno alla terra terrena Amneris prega piangendo sul pavimento del tempio invocando la pace eterna.",
-      "description": "The sepulchral crypt of the temple of Vulcan sealed from above by a stone slab. Radamès discovers in the darkness that Aida crept into the tomb to die together with him in their final embrace. While the two lovers sing their serene farewell to earthly life Amneris weeps in prayer upon the floor of the temple invoking eternal peace.",
+      "description": "The burial crypt of the temple of Vulcan, sealed from above with a heavy stone slab. Radamès discovers in the darkness that Aida slipped into the tomb to die beside him in one final embrace. While the two lovers sing their peaceful farewell to earthly life, Amneris weeps in prayer on the temple floor, pleading for eternal peace.",
       "cues": [
         {
           "id": "a4_s2_c1",
@@ -6000,7 +6000,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c1_l1",
               "original": "La fatal pietra sovra me si chiuse...",
-              "literal": "The fatal stone closed over me...",
+              "literal": "The fatal stone has closed above me...",
               "tokens": [
                 {
                   "word": "La",
@@ -6050,7 +6050,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c1_l2",
               "original": "Ecco la tomba mia. Del dì la luce",
-              "literal": "Here is my tomb. The light of the day",
+              "literal": "Here is my tomb. I will never see",
               "tokens": [
                 {
                   "word": "Ecco",
@@ -6105,7 +6105,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c1_l3",
               "original": "Più non vedrò... Non rivedrò più Aida.",
-              "literal": "I will never see again... I will never see Aida again.",
+              "literal": "the light of day again... I will never see Aida again.",
               "tokens": [
                 {
                   "word": "Più",
@@ -6203,7 +6203,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c1_l5",
               "original": "Viver felice e la mia sorte orrenda",
-              "literal": "Live happily and my horrendous fate",
+              "literal": "live happily, and never know",
               "tokens": [
                 {
                   "word": "Viver",
@@ -6252,7 +6252,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c1_l6",
               "original": "Sempre ignorar! Qual gemito!... Una larva...",
-              "literal": "Forever remain ignorant of! What a moan!... A phantom...",
+              "literal": "my horrible fate! What groan was that!... A ghost...",
               "tokens": [
                 {
                   "word": "Sempre",
@@ -6295,7 +6295,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c1_l7",
               "original": "Una vision... No! forma umana è questa.",
-              "literal": "A vision... No! this is a human form.",
+              "literal": "a vision... No! This is a human figure.",
               "tokens": [
                 {
                   "word": "Una",
@@ -6344,7 +6344,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c1_l8",
               "original": "Ciel! Aida!",
-              "literal": "Heavens! Aida!",
+              "literal": "Heaven! Aida!",
               "tokens": [
                 {
                   "word": "Ciel",
@@ -6431,7 +6431,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c4_l1",
               "original": "Presago il core della tua condanna,",
-              "literal": "My heart foreboding your condemnation,",
+              "literal": "My heart sensed your sentence beforehand,",
               "tokens": [
                 {
                   "word": "Presago",
@@ -6474,7 +6474,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c4_l2",
               "original": "In questa tomba che per te s'apriva",
-              "literal": "In this tomb that opened for you",
+              "literal": "into this tomb that was opening for you",
               "tokens": [
                 {
                   "word": "In",
@@ -6529,7 +6529,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c4_l3",
               "original": "Io penetrai furtiva...",
-              "literal": "I entered stealthily...",
+              "literal": "I slipped in secretly...",
               "tokens": [
                 {
                   "word": "Io",
@@ -6554,7 +6554,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c4_l4",
               "original": "E qui lontana da ogni umano sguardo",
-              "literal": "And here far from every human gaze",
+              "literal": "and here, far from every human eye,",
               "tokens": [
                 {
                   "word": "E",
@@ -6603,7 +6603,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c4_l5",
               "original": "Nelle tue braccia desiai morire.",
-              "literal": "In your arms I desire to die.",
+              "literal": "I longed to die in your arms.",
               "tokens": [
                 {
                   "word": "Nelle",
@@ -6646,7 +6646,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c5_l1",
               "original": "Morir! sì pura e bella!",
-              "literal": "To die! so pure and beautiful!",
+              "literal": "To die! So pure and beautiful!",
               "tokens": [
                 {
                   "word": "Morir",
@@ -6683,7 +6683,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c5_l2",
               "original": "Morir per me d'amore...",
-              "literal": "Dying for me of love...",
+              "literal": "To die of love for me...",
               "tokens": [
                 {
                   "word": "Morir",
@@ -6720,7 +6720,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c5_l3",
               "original": "Degli anni tuoi nel fiore",
-              "literal": "Of your prime years",
+              "literal": "in the prime of your youth,",
               "tokens": [
                 {
                   "word": "Degli",
@@ -6757,7 +6757,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c5_l4",
               "original": "Fuggir la vita!",
-              "literal": "Flee life!",
+              "literal": "to leave life behind!",
               "tokens": [
                 {
                   "word": "Fuggir",
@@ -6838,7 +6838,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c5_l6",
               "original": "Ed io t'uccido per averti amata!",
-              "literal": "And I'll kill you for loving you!",
+              "literal": "and I am killing you just for loving you!",
               "tokens": [
                 {
                   "word": "Ed",
@@ -6887,7 +6887,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c5_l7",
               "original": "No, non morrai!",
-              "literal": "No, you won't die!",
+              "literal": "No, you will not die!",
               "tokens": [
                 {
                   "word": "No",
@@ -6965,12 +6965,12 @@ export const aidaAct4: Act = {
           "id": "a4_s2_c6",
           "speaker": "Aida",
           "stageDirection": "vaneggiando",
-          "stageDirectionTranslation": "raving",
+          "stageDirectionTranslation": "in delirium",
           "lines": [
             {
               "id": "a4_s2_c6_l1",
               "original": "Vedi?... di morte l'angelo",
-              "literal": "See?... the angel of death",
+              "literal": "Do you see?... The angel of death",
               "tokens": [
                 {
                   "word": "Vedi",
@@ -7007,7 +7007,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c6_l2",
               "original": "Radiante a noi s'appressa,",
-              "literal": "He approaches us radiantly,",
+              "literal": "approaches us, radiant,",
               "tokens": [
                 {
                   "word": "Radiante",
@@ -7044,7 +7044,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c6_l3",
               "original": "Ne adduce eterni gaudii",
-              "literal": "Brings us eternal joys",
+              "literal": "and brings us eternal joy",
               "tokens": [
                 {
                   "word": "Ne",
@@ -7075,7 +7075,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c6_l4",
               "original": "Sovra i suoi vanni d'or.",
-              "literal": "Upon his golden wings.",
+              "literal": "upon its golden wings.",
               "tokens": [
                 {
                   "word": "Sovra",
@@ -7118,7 +7118,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c6_l5",
               "original": "Già veggo il ciel dischiudersi,",
-              "literal": "I already see the sky opening up,",
+              "literal": "Already I see heaven opening;",
               "tokens": [
                 {
                   "word": "Già",
@@ -7155,7 +7155,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c6_l6",
               "original": "Ivi ogni affanno cessa,",
-              "literal": "There every worry ceases,",
+              "literal": "there every sorrow ends,",
               "tokens": [
                 {
                   "word": "Ivi",
@@ -7186,7 +7186,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c6_l7",
               "original": "Ivi comincia l'estasi",
-              "literal": "There the ecstasy begins",
+              "literal": "there begins the ecstasy",
               "tokens": [
                 {
                   "word": "Ivi",
@@ -7217,7 +7217,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c6_l8",
               "original": "D'un immortale amor.",
-              "literal": "Of an immortal love.",
+              "literal": "of an immortal love.",
               "tokens": [
                 {
                   "word": "D",
@@ -7256,7 +7256,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c7_l1",
               "original": "Immenso Fthà, del mondo",
-              "literal": "Immense Ftha, of the world",
+              "literal": "Boundless Ptah, animating spirit",
               "tokens": [
                 {
                   "word": "Immenso",
@@ -7287,7 +7287,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c7_l2",
               "original": "Spirito animator...",
-              "literal": "Animating spirit...",
+              "literal": "of the world...",
               "tokens": [
                 {
                   "word": "Spirito",
@@ -7358,7 +7358,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c10_l1",
               "original": "Il tripudio",
-              "literal": "The jubilation",
+              "literal": "The triumphal chant",
               "tokens": [
                 {
                   "word": "Il",
@@ -7377,7 +7377,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c10_l2",
               "original": "Dei Sacerdoti.",
-              "literal": "Of the Priests.",
+              "literal": "of the Priests.",
               "tokens": [
                 {
                   "word": "Dei",
@@ -7402,7 +7402,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c11_l1",
               "original": "Il nostro inno di morte.",
-              "literal": "Our death anthem.",
+              "literal": "Our hymn of death.",
               "tokens": [
                 {
                   "word": "Il",
@@ -7442,12 +7442,12 @@ export const aidaAct4: Act = {
           "id": "a4_s2_c12",
           "speaker": "Radamès",
           "stageDirection": "cercando di smuovere la pietra del sotterraneo",
-          "stageDirectionTranslation": "trying to move the stone in the basement",
+          "stageDirectionTranslation": "trying to move the stone sealing the underground chamber",
           "lines": [
             {
               "id": "a4_s2_c12_l1",
               "original": "Né le mie forti braccia",
-              "literal": "Nor my strong arms",
+              "literal": "Not even my strong arms",
               "tokens": [
                 {
                   "word": "Né",
@@ -7484,7 +7484,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c12_l2",
               "original": "Smuoverti potranno, o fatal pietra!",
-              "literal": "They will be able to move you, O fatal stone!",
+              "literal": "can move you, fatal stone!",
               "tokens": [
                 {
                   "word": "Smuoverti",
@@ -7527,7 +7527,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c13_l1",
               "original": "Ah! Noi t'invochiamo, t'invochiam.",
-              "literal": "Ah! We invoke you, we invoke you.",
+              "literal": "Ah! We call upon you, we call upon you.",
               "tokens": [
                 {
                   "word": "Ah",
@@ -7576,7 +7576,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c14_l1",
               "original": "Invan!... tutto è finito",
-              "literal": "In vain!... everything is over",
+              "literal": "In vain!... Everything is over",
               "tokens": [
                 {
                   "word": "Invan",
@@ -7607,7 +7607,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c14_l2",
               "original": "Sulla terra per noi.",
-              "literal": "On earth for us.",
+              "literal": "on earth for us.",
               "tokens": [
                 {
                   "word": "Sulla",
@@ -7641,12 +7641,12 @@ export const aidaAct4: Act = {
           "id": "a4_s2_c15",
           "speaker": "Radamès",
           "stageDirection": "Si avvicina ad Aida e la sorregge",
-          "stageDirectionTranslation": "He approaches Aida and holds her up",
+          "stageDirectionTranslation": "He approaches Aida and supports her",
           "lines": [
             {
               "id": "a4_s2_c15_l1",
               "original": "È vero! È vero!",
-              "literal": "It's true! It is true!",
+              "literal": "It's true! It's true!",
               "tokens": [
                 {
                   "word": "È",
@@ -7683,7 +7683,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c16_l1",
               "original": "O terra, addio; addio, valle di pianti...",
-              "literal": "O earth, farewell; goodbye, valley of tears...",
+              "literal": "Farewell, earth; farewell, valley of tears...",
               "tokens": [
                 {
                   "word": "O",
@@ -7733,7 +7733,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c16_l2",
               "original": "Sogno di gaudio che in dolor svanì.",
-              "literal": "Dream of joy that vanished in pain.",
+              "literal": "dream of joy that faded into sorrow.",
               "tokens": [
                 {
                   "word": "Sogno",
@@ -7782,7 +7782,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c16_l3",
               "original": "A noi si schiude il ciel e l'alme erranti",
-              "literal": "The heavens and the wandering souls open up to us",
+              "literal": "Heaven opens to us, and our wandering souls",
               "tokens": [
                 {
                   "word": "A",
@@ -7849,7 +7849,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c16_l4",
               "original": "Volano al raggio dell'eterno dì.",
-              "literal": "They fly to the ray of the eternal day.",
+              "literal": "fly toward the light of eternal day.",
               "tokens": [
                 {
                   "word": "Volano",
@@ -7898,7 +7898,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c17_l1",
               "original": "Immenso Fthà, noi t'invochiam!",
-              "literal": "Immense Ftha, we call upon you!",
+              "literal": "Boundless Ptah, we call upon you!",
               "tokens": [
                 {
                   "word": "Immenso",
@@ -7941,7 +7941,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c18_l1",
               "original": "Ah! si schiude il ciel.",
-              "literal": "Ah! the sky opens.",
+              "literal": "Ah! Heaven opens.",
               "tokens": [
                 {
                   "word": "Ah",
@@ -7978,7 +7978,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c18_l2",
               "original": "O terra, addio; addio, valli di pianti...",
-              "literal": "O earth, farewell; goodbye, valleys of tears...",
+              "literal": "Farewell, earth; farewell, valleys of tears...",
               "tokens": [
                 {
                   "word": "O",
@@ -8030,12 +8030,12 @@ export const aidaAct4: Act = {
           "id": "a4_s2_c19",
           "speaker": "Amneris",
           "stageDirection": "in abito di lutto appare nel tempio e va a prostrarsi sulla pietra che chiude il sotterraneo",
-          "stageDirectionTranslation": "dressed in mourning he appears in the temple and goes to prostrate himself on the stone that closes the cellar",
+          "stageDirectionTranslation": "dressed in mourning, she appears in the temple and kneels prostrate on the stone sealing the underground chamber",
           "lines": [
             {
               "id": "a4_s2_c19_l1",
               "original": "Pace t'imploro...",
-              "literal": "Peace I implore you...",
+              "literal": "I beg for peace for you...",
               "tokens": [
                 {
                   "word": "Pace",
@@ -8066,7 +8066,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c20_l1",
               "original": "Sogno di gaudio che in dolor svanì.",
-              "literal": "Dream of joy that vanished in pain.",
+              "literal": "dream of joy that faded into sorrow.",
               "tokens": [
                 {
                   "word": "Sogno",
@@ -8121,7 +8121,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c21_l1",
               "original": "... salma adorata;",
-              "literal": "... adored body;",
+              "literal": "... adored remains;",
               "tokens": [
                 {
                   "word": "salma",
@@ -8146,7 +8146,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c22_l1",
               "original": "A noi si schiude il ciel...",
-              "literal": "The sky opens up to us...",
+              "literal": "Heaven opens to us...",
               "tokens": [
                 {
                   "word": "A",
@@ -8195,7 +8195,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c23_l1",
               "original": "Isi placata...",
-              "literal": "Isis appeased...",
+              "literal": "May Isis, appeased...",
               "tokens": [
                 {
                   "word": "Isi",
@@ -8220,7 +8220,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c24_l1",
               "original": "... si schiude il ciel e l'alme erranti...",
-              "literal": "... the heavens and the wandering souls open up...",
+              "literal": "... heaven opens, and our wandering souls...",
               "tokens": [
                 {
                   "word": "si",
@@ -8281,7 +8281,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c25_l1",
               "original": "Isi placata ti schiuda il ciel!",
-              "literal": "Isis appeased, may she open heaven for you!",
+              "literal": "May Isis, appeased, open heaven to you!",
               "tokens": [
                 {
                   "word": "Isi",
@@ -8330,7 +8330,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c26_l1",
               "original": "Volano al raggio dell'eterno dì.",
-              "literal": "They fly in the ray of the eternal day.",
+              "literal": "fly toward the light of eternal day.",
               "tokens": [
                 {
                   "word": "Volano",
@@ -8410,7 +8410,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c28_l1",
               "original": "... il ciel...",
-              "literal": "... the sky...",
+              "literal": "... heaven...",
               "tokens": [
                 {
                   "word": "il",
@@ -8435,7 +8435,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c29_l1",
               "original": "... immenso Fthà!",
-              "literal": "... immense Ftha!",
+              "literal": "... boundless Ptah!",
               "tokens": [
                 {
                   "word": "immenso",
@@ -8457,12 +8457,12 @@ export const aidaAct4: Act = {
           "id": "a4_s2_c30",
           "speaker": "Aida E Radamès",
           "stageDirection": "Aida cade e muore nelle braccia di Radamès",
-          "stageDirectionTranslation": "Aida falls and dies in Radamès' arms",
+          "stageDirectionTranslation": "Aida collapses and dies in Radamès's arms",
           "lines": [
             {
               "id": "a4_s2_c30_l1",
               "original": "... si schiude il ciel!",
-              "literal": "...the sky opens up!",
+              "literal": "... heaven opens!",
               "tokens": [
                 {
                   "word": "si",
@@ -8499,7 +8499,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c31_l1",
               "original": "Pace t'imploro,",
-              "literal": "Peace I implore you,",
+              "literal": "I beg for peace for you,",
               "tokens": [
                 {
                   "word": "Pace",
@@ -8524,7 +8524,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c31_l2",
               "original": "... pace, pace...",
-              "literal": "...peace, peace...",
+              "literal": "... peace, peace...",
               "tokens": [
                 {
                   "word": "pace",
@@ -8543,7 +8543,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c31_l3",
               "original": "... pace!",
-              "literal": "...peace!",
+              "literal": "... peace!",
               "tokens": [
                 {
                   "word": "pace",
@@ -8562,7 +8562,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s2_c32_l1",
               "original": "Immenso Fthà!",
-              "literal": "Immense Ptah!",
+              "literal": "Boundless Ptah!",
               "tokens": [
                 {
                   "word": "Immenso",

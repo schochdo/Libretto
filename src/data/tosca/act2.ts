@@ -2335,8 +2335,6 @@ export const toscaAct2: Act = {
         {
           "id": "a2_s2_c12",
           "speaker": "Spoletta",
-          "stageDirection": "accenna all'anticamera",
-          "stageDirectionTranslation": "he points to the antechamber",
           "lines": [
             {
               "id": "a2_s2_c12_l1",
@@ -2362,38 +2360,15 @@ export const toscaAct2: Act = {
                   "meaning": "there"
                 }
               ]
-            },
-            {
-              "id": "a2_s2_c12_l2",
-              "original": "TOSCA e CORO INTERNO",
-              "literal": "TOSCA and OFFSTAGE CHORUS",
-              "tokens": [
-                {
-                  "word": "TOSCA",
-                  "lemma": "Tosca",
-                  "pos": "noun",
-                  "meaning": "Floria Tosca (celebrated singer)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "CORO",
-                  "lemma": "coro",
-                  "pos": "noun",
-                  "meaning": "chorus / choir"
-                },
-                {
-                  "word": "INTERNO",
-                  "lemma": "interno",
-                  "pos": "adjective",
-                  "meaning": "inside, indoor; internal, interior, inner"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "accenna all'anticamera",
+          "stageDirectionTranslation": "he points to the antechamber"
+        },
+        {
+          "id": "a2_s2_c12_split1",
+          "speaker": "Tosca e Coro Interno",
+          "lines": [
             {
               "id": "a2_s2_c12_l3",
               "original": "Sale, ascende l'uman cantico,",

@@ -3761,7 +3761,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c46_l2",
               "original": "Ohimé!",
-              "literal": "Alas!",
+              "literal": "Oh no!",
               "tokens": [
                 {
                   "word": "Ohimé",

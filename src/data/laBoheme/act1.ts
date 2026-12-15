@@ -8162,32 +8162,15 @@ export const laBohemeAct1: Act = {
                   "meaning": "loot"
                 }
               ]
-            },
-            {
-              "id": "a1_s3_c65_l2",
-              "original": "RODOLFO e SCHAUNARD",
-              "literal": "RODOLFO and SCHAUNARD",
-              "tokens": [
-                {
-                  "word": "RODOLFO",
-                  "lemma": "Rodolfo",
-                  "pos": "noun",
-                  "meaning": "Rodolfo (poet, tenor protagonist)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "SCHAUNARD",
-                  "lemma": "Schaunard",
-                  "pos": "noun",
-                  "meaning": "Schaunard (musician, baritone)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "Si dividono gli scudi rimasti sul tavolo.",
+          "stageDirectionTranslation": "They divide the remaining coins on the table."
+        },
+        {
+          "id": "a1_s3_c65_split1",
+          "speaker": "Rodolfo e Schaunard",
+          "lines": [
             {
               "id": "a1_s3_c65_l3",
               "original": "Dividiam !",
@@ -8201,9 +8184,7 @@ export const laBohemeAct1: Act = {
                 }
               ]
             }
-          ],
-          "stageDirection": "Si dividono gli scudi rimasti sul tavolo.",
-          "stageDirectionTranslation": "They divide the remaining coins on the table."
+          ]
         },
         {
           "id": "a1_s3_c66",

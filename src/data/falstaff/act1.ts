@@ -3135,8 +3135,6 @@ export const falstaffAct1: Act = {
         {
           "id": "a1_s1_c75",
           "speaker": "Sir John Falstaff",
-          "stageDirection": "toccandosi e guardandosi l'addome",
-          "stageDirectionTranslation": "touching and looking at his belly",
           "lines": [
             {
               "id": "a1_s1_c75_l1",
@@ -3195,33 +3193,15 @@ export const falstaffAct1: Act = {
                 }
               ],
               "grammarNote": "Falstaff vows to make his belly even bigger, but since they are broke, he must sharpen his wits to raise cash. Plays cleverly on 'assottigliare' (he refuses to let his body grow thin, but resolves to sharpen his intellect via the idiom 'assottigliar l'ingegno')."
-            },
-            {
-              "id": "a1_s1_c75_l3",
-              "original": "PISTOLA E BARDOLFO",
-              "literal": "Pistola and Bardolfo",
-              "tokens": [
-                {
-                  "word": "PISTOLA",
-                  "lemma": "Pistola",
-                  "pos": "noun",
-                  "meaning": "Pistol (character name)"
-                },
-                {
-                  "word": "E",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "BARDOLFO",
-                  "lemma": "Bardolfo",
-                  "pos": "noun",
-                  "meaning": "Bardolph (character name)"
-                }
-              ],
-              "grammarNote": "Score cue indicating that Falstaff's two ruffian followers, Pistola and Bardolfo, speak in unison."
-            },
+            }
+          ],
+          "stageDirection": "toccandosi e guardandosi l'addome",
+          "stageDirectionTranslation": "touching and looking at his belly"
+        },
+        {
+          "id": "a1_s1_c75_split1",
+          "speaker": "Pistola e Bardolfo",
+          "lines": [
             {
               "id": "a1_s1_c75_l4",
               "original": "Assottigliam.",
@@ -6186,8 +6166,6 @@ export const falstaffAct1: Act = {
         {
           "id": "a1_s2_c22",
           "speaker": "Alice Ford",
-          "stageDirection": "cerca in tasca",
-          "stageDirectionTranslation": "searches in his pocket",
           "lines": [
             {
               "id": "a1_s2_c22_l1",
@@ -6208,33 +6186,15 @@ export const falstaffAct1: Act = {
                 }
               ],
               "grammarNote": "Meg cuts in with dry, comic timing to reveal she received the exact same offer."
-            },
-            {
-              "id": "a1_s2_c22_l2",
-              "original": "NANNETTA E QUICKLY",
-              "literal": "NANNETTA AND QUICKLY",
-              "tokens": [
-                {
-                  "word": "NANNETTA",
-                  "lemma": "Nannetta",
-                  "pos": "noun",
-                  "meaning": "Nannetta (proper name)"
-                },
-                {
-                  "word": "E",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "QUICKLY",
-                  "lemma": "Quickly",
-                  "pos": "noun",
-                  "meaning": "Quickly (proper name)"
-                }
-              ],
-              "grammarNote": "Speaker heading indicating that Nannetta and Mrs. Quickly gasp together in unison."
-            },
+            }
+          ],
+          "stageDirection": "cerca in tasca",
+          "stageDirectionTranslation": "searches in his pocket"
+        },
+        {
+          "id": "a1_s2_c22_split1",
+          "speaker": "Nannetta e Quickly",
+          "lines": [
             {
               "id": "a1_s2_c22_l3",
               "original": "Oh!",
@@ -7140,27 +7100,13 @@ export const falstaffAct1: Act = {
                 }
               ],
               "grammarNote": "Alice suspends the sentence on the word 'd'uomo', leaving the outrageous final adjective for all to shout together."
-            },
-            {
-              "id": "a1_s2_c44_l3",
-              "original": "TUTTE",
-              "literal": "ALL",
-              "tokens": [
-                {
-                  "word": "TUTTE",
-                  "lemma": "tutto",
-                  "pos": "pronoun",
-                  "meaning": "all (feminine plural)"
-                },
-                {
-                  "word": "tutto",
-                  "lemma": "tutto",
-                  "pos": "adjective",
-                  "meaning": "all / whole / every"
-                }
-              ],
-              "grammarNote": "Choral heading for all four women (Alice, Meg, Quickly, Nannetta) singing in triumphant unison."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s2_c44_split1",
+          "speaker": "Tutte",
+          "lines": [
             {
               "id": "a1_s2_c44_l4",
               "original": "«appariscente»",
@@ -7256,26 +7202,6 @@ export const falstaffAct1: Act = {
                 }
               ],
               "grammarNote": "Boito's brilliant double-entendre: Falstaff means the vast sea of his love, but the women hear an exact description of his immense, cosmic girth."
-            },
-            {
-              "id": "a1_s2_c45_l3",
-              "original": "TUTTE",
-              "literal": "ALL",
-              "tokens": [
-                {
-                  "word": "TUTTE",
-                  "lemma": "tutto",
-                  "pos": "pronoun",
-                  "meaning": "all (feminine plural)"
-                },
-                {
-                  "word": "tutto",
-                  "lemma": "tutto",
-                  "pos": "adjective",
-                  "meaning": "all / whole / every"
-                }
-              ],
-              "grammarNote": "Choral heading for all four women (Alice, Meg, Quickly, Nannetta) singing in triumphant unison."
             }
           ]
         },
@@ -17829,27 +17755,13 @@ export const falstaffAct1: Act = {
                 }
               ],
               "grammarNote": "Alice quotes Falstaff's ridiculous love letter back at him in a glorious, mocking operatic parody: 'Ma il viso mio su lui risplenderà'. Verdi gives her a soaring bel canto phrase."
-            },
-            {
-              "id": "a1_s2_c205_l2",
-              "original": "TUTTE",
-              "literal": "ALL",
-              "tokens": [
-                {
-                  "word": "TUTTE",
-                  "lemma": "tutto",
-                  "pos": "pronoun",
-                  "meaning": "all (feminine plural)"
-                },
-                {
-                  "word": "tutto",
-                  "lemma": "tutto",
-                  "pos": "adjective",
-                  "meaning": "all / whole / every"
-                }
-              ],
-              "grammarNote": "Choral heading for all four women (Alice, Meg, Quickly, Nannetta) singing in triumphant unison."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s2_c205_split1",
+          "speaker": "Tutte",
+          "lines": [
             {
               "id": "a1_s2_c205_l3",
               "original": "...«come una stella sull'immensità.»",

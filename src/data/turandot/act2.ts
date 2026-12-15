@@ -3566,7 +3566,7 @@ export const turandotAct2: Act = {
                   "word": "talamo",
                   "lemma": "talamo",
                   "pos": "noun",
-                  "meaning": "thalamus / receptacle"
+                  "meaning": "bridal bed / marriage bed"
                 },
                 {
                   "word": "le",

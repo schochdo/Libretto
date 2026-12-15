@@ -316,32 +316,13 @@ export const nozzeDiFigaroAct1: Act = {
                   "meaning": "you"
                 }
               ]
-            },
-            {
-              "id": "a1_s1_c3_l3",
-              "original": "SUSANNA e FIGARO",
-              "literal": "SUSANNA and FIGARO",
-              "tokens": [
-                {
-                  "word": "SUSANNA",
-                  "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s1_c3_split1",
+          "speaker": "Susanna e Figaro",
+          "lines": [
             {
               "id": "a1_s1_c3_l4",
               "original": "Ah, il mattino alle nozze vicino",
@@ -6577,32 +6558,15 @@ export const nozzeDiFigaroAct1: Act = {
                   "meaning": "her"
                 }
               ]
-            },
-            {
-              "id": "a1_s4_c11_l2",
-              "original": "SUSANNA e MARCELLINA",
-              "literal": "SUSANNA and MARCELLINA",
-              "tokens": [
-                {
-                  "word": "SUSANNA",
-                  "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "MARCELLINA",
-                  "lemma": "Marcellina",
-                  "pos": "noun",
-                  "meaning": "Marcellina (housekeeper)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "riverenza; riverenze",
+          "stageDirectionTranslation": "curtsey; curtseys"
+        },
+        {
+          "id": "a1_s4_c11_split1",
+          "speaker": "Susanna e Marcellina",
+          "lines": [
             {
               "id": "a1_s4_c11_l3",
               "original": "Io so i dover miei,",
@@ -6665,9 +6629,7 @@ export const nozzeDiFigaroAct1: Act = {
                 }
               ]
             }
-          ],
-          "stageDirection": "riverenza; riverenze",
-          "stageDirectionTranslation": "curtsey; curtseys"
+          ]
         },
         {
           "id": "a1_s4_c12",
@@ -10790,7 +10752,7 @@ export const nozzeDiFigaroAct1: Act = {
             {
               "id": "a1_s6_c21_l1",
               "original": "Oimè! Che fate?",
-              "literal": "Alas! What are you doing?",
+              "literal": "Oh no! What are you doing?",
               "tokens": [
                 {
                   "word": "Oimè",
@@ -12934,38 +12896,15 @@ export const nozzeDiFigaroAct1: Act = {
                   "meaning": "ache, pain / sorrow, grief"
                 }
               ]
-            },
-            {
-              "id": "a1_s7_c22_l3",
-              "original": "BASILIO ed IL CONTE",
-              "literal": "BASILIO and THE COUNT",
-              "tokens": [
-                {
-                  "word": "BASILIO",
-                  "lemma": "Basilio",
-                  "pos": "noun",
-                  "meaning": "Don Basilio (music teacher)"
-                },
-                {
-                  "word": "ed",
-                  "lemma": "ed",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "IL",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "CONTE",
-                  "lemma": "conte",
-                  "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "quasi svenuta; sostenendola",
+          "stageDirectionTranslation": "almost fainting; supporting her"
+        },
+        {
+          "id": "a1_s7_c22_split1",
+          "speaker": "Basilio ed Il Conte",
+          "lines": [
             {
               "id": "a1_s7_c22_l4",
               "original": "Ah già svien la poverina!",
@@ -13052,9 +12991,7 @@ export const nozzeDiFigaroAct1: Act = {
                 }
               ]
             }
-          ],
-          "stageDirection": "quasi svenuta; sostenendola",
-          "stageDirectionTranslation": "almost fainting; supporting her"
+          ]
         },
         {
           "id": "a1_s7_c23",
@@ -13528,32 +13465,13 @@ export const nozzeDiFigaroAct1: Act = {
                   "meaning": "gallant, dandy, fop"
                 }
               ]
-            },
-            {
-              "id": "a1_s7_c29_l2",
-              "original": "SUSANNA e BASILIO",
-              "literal": "SUSANNA and BASILIO",
-              "tokens": [
-                {
-                  "word": "SUSANNA",
-                  "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "BASILIO",
-                  "lemma": "Basilio",
-                  "pos": "noun",
-                  "meaning": "Don Basilio (music teacher)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s7_c29_split1",
+          "speaker": "Susanna e Basilio",
+          "lines": [
             {
               "id": "a1_s7_c29_l3",
               "original": "Poverino!",
@@ -13622,32 +13540,13 @@ export const nozzeDiFigaroAct1: Act = {
                   "meaning": "still / again"
                 }
               ]
-            },
-            {
-              "id": "a1_s7_c30_l3",
-              "original": "SUSANNA e BASILIO",
-              "literal": "SUSANNA and BASILIO",
-              "tokens": [
-                {
-                  "word": "SUSANNA",
-                  "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "BASILIO",
-                  "lemma": "Basilio",
-                  "pos": "noun",
-                  "meaning": "Don Basilio (music teacher)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s7_c30_split1",
+          "speaker": "Susanna e Basilio",
+          "lines": [
             {
               "id": "a1_s7_c30_l4",
               "original": "Come! Che!",
@@ -16955,38 +16854,15 @@ export const nozzeDiFigaroAct1: Act = {
                   "meaning": "white / candor , candour"
                 }
               ]
-            },
-            {
-              "id": "a1_s8_c13_l9",
-              "original": "FIGARO, SUSANNA e BASILIO",
-              "literal": "FIGARO, SUSANNA and BASILIO",
-              "tokens": [
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                },
-                {
-                  "word": "SUSANNA",
-                  "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "BASILIO",
-                  "lemma": "Basilio",
-                  "pos": "noun",
-                  "meaning": "Don Basilio (music teacher)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "partono",
+          "stageDirectionTranslation": "they leave"
+        },
+        {
+          "id": "a1_s8_c13_split1",
+          "speaker": "Figaro, Susanna e Basilio",
+          "lines": [
             {
               "id": "a1_s8_c13_l10",
               "original": "Evviva!",
@@ -17000,9 +16876,7 @@ export const nozzeDiFigaroAct1: Act = {
                 }
               ]
             }
-          ],
-          "stageDirection": "partono",
-          "stageDirectionTranslation": "they leave"
+          ]
         },
         {
           "id": "a1_s8_c14",
@@ -17632,32 +17506,15 @@ export const nozzeDiFigaroAct1: Act = {
                   "meaning": "farewell / goodbye"
                 }
               ]
-            },
-            {
-              "id": "a1_s8_c24_l5",
-              "original": "SUSANNA e FIGARO",
-              "literal": "SUSANNA and FIGARO",
-              "tokens": [
-                {
-                  "word": "SUSANNA",
-                  "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "FIGARO",
-                  "lemma": "Figaro",
-                  "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "lo alza; Il Conte vuol partire, Susanna e Figaro l'arrestano.",
+          "stageDirectionTranslation": "lifts it; The Count turns to leave, Susanna and Figaro restrain him."
+        },
+        {
+          "id": "a1_s8_c24_split1",
+          "speaker": "Susanna e Figaro",
+          "lines": [
             {
               "id": "a1_s8_c24_l6",
               "original": "Ah, fin domani sol ...",
@@ -17689,9 +17546,7 @@ export const nozzeDiFigaroAct1: Act = {
                 }
               ]
             }
-          ],
-          "stageDirection": "lo alza; Il Conte vuol partire, Susanna e Figaro l'arrestano.",
-          "stageDirectionTranslation": "lifts it; The Count turns to leave, Susanna and Figaro restrain him."
+          ]
         },
         {
           "id": "a1_s8_c25",

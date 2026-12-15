@@ -347,32 +347,13 @@ export const cosiFanTutteAct1: Act = {
                   "meaning": "here"
                 }
               ]
-            },
-            {
-              "id": "a1_s1_c3_l5",
-              "original": "FERRANDO e GUGLIELMO",
-              "literal": "FERRANDO and GUGLIELMO",
-              "tokens": [
-                {
-                  "word": "FERRANDO",
-                  "lemma": "Ferrando",
-                  "pos": "noun",
-                  "meaning": "Ferrando (officer)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "GUGLIELMO",
-                  "lemma": "Guglielmo",
-                  "pos": "noun",
-                  "meaning": "Guglielmo (officer)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s1_c3_split1",
+          "speaker": "Ferrando e Guglielmo",
+          "lines": [
             {
               "id": "a1_s1_c3_l6",
               "original": "No, detto ci avete",
@@ -515,32 +496,15 @@ export const cosiFanTutteAct1: Act = {
                   "meaning": "let's leave"
                 }
               ]
-            },
-            {
-              "id": "a1_s1_c4_l2",
-              "original": "FERRANDO e GUGLIELMO",
-              "literal": "FERRANDO and GUGLIELMO",
-              "tokens": [
-                {
-                  "word": "FERRANDO",
-                  "lemma": "Ferrando",
-                  "pos": "noun",
-                  "meaning": "Ferrando (officer)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "GUGLIELMO",
-                  "lemma": "Guglielmo",
-                  "pos": "noun",
-                  "meaning": "Guglielmo (officer)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "Metton mano alla spada; fra sé",
+          "stageDirectionTranslation": "They put their hands to their swords; to himself"
+        },
+        {
+          "id": "a1_s1_c4_split1",
+          "speaker": "Ferrando e Guglielmo",
+          "lines": [
             {
               "id": "a1_s1_c4_l3",
               "original": "No, no, le vogliamo:",
@@ -627,32 +591,13 @@ export const cosiFanTutteAct1: Act = {
                   "meaning": "friendship"
                 }
               ]
-            },
-            {
-              "id": "a1_s1_c4_l6",
-              "original": "FERRANDO e GUGLIELMO",
-              "literal": "FERRANDO and GUGLIELMO",
-              "tokens": [
-                {
-                  "word": "FERRANDO",
-                  "lemma": "Ferrando",
-                  "pos": "noun",
-                  "meaning": "Ferrando (officer)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "GUGLIELMO",
-                  "lemma": "Guglielmo",
-                  "pos": "noun",
-                  "meaning": "Guglielmo (officer)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s1_c4_split2",
+          "speaker": "Ferrando e Guglielmo",
+          "lines": [
             {
               "id": "a1_s1_c4_l7",
               "original": "Sul vivo mi tocca",
@@ -771,9 +716,7 @@ export const cosiFanTutteAct1: Act = {
                 }
               ]
             }
-          ],
-          "stageDirection": "Metton mano alla spada; fra sé",
-          "stageDirectionTranslation": "They put their hands to their swords; to himself"
+          ]
         },
         {
           "id": "a1_s1_c5",
@@ -884,32 +827,15 @@ export const cosiFanTutteAct1: Act = {
                   "meaning": "does / makes"
                 }
               ]
-            },
-            {
-              "id": "a1_s1_c5_l5",
-              "original": "FERRANDO e GUGLIELMO",
-              "literal": "FERRANDO and GUGLIELMO",
-              "tokens": [
-                {
-                  "word": "FERRANDO",
-                  "lemma": "Ferrando",
-                  "pos": "noun",
-                  "meaning": "Ferrando (officer)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "GUGLIELMO",
-                  "lemma": "Guglielmo",
-                  "pos": "noun",
-                  "meaning": "Guglielmo (officer)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "fra sé",
+          "stageDirectionTranslation": "among himself"
+        },
+        {
+          "id": "a1_s1_c5_split1",
+          "speaker": "Ferrando e Guglielmo",
+          "lines": [
             {
               "id": "a1_s1_c5_l6",
               "original": "Fuor la spada! Scegliete",
@@ -984,9 +910,7 @@ export const cosiFanTutteAct1: Act = {
                 }
               ]
             }
-          ],
-          "stageDirection": "fra sé",
-          "stageDirectionTranslation": "among himself"
+          ]
         },
         {
           "id": "a1_s1_c6",
@@ -1596,32 +1520,13 @@ export const cosiFanTutteAct1: Act = {
                   "meaning": "am / are"
                 }
               ]
-            },
-            {
-              "id": "a1_s1_c10_l9",
-              "original": "FERRANDO e GUGLIELMO",
-              "literal": "FERRANDO and GUGLIELMO",
-              "tokens": [
-                {
-                  "word": "FERRANDO",
-                  "lemma": "Ferrando",
-                  "pos": "noun",
-                  "meaning": "Ferrando (officer)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "GUGLIELMO",
-                  "lemma": "Guglielmo",
-                  "pos": "noun",
-                  "meaning": "Guglielmo (officer)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a1_s1_c10_split1",
+          "speaker": "Ferrando e Guglielmo",
+          "lines": [
             {
               "id": "a1_s1_c10_l10",
               "original": "Son donne,",
@@ -10756,44 +10661,15 @@ export const cosiFanTutteAct1: Act = {
                   "meaning": "friends"
                 }
               ]
-            },
-            {
-              "id": "a1_s6_c9_l2",
-              "original": "FIORDILIGI, DORABELLA e DON ALFONSO",
-              "literal": "FIORDILIGI, DORABELLA and DON ALFONSO",
-              "tokens": [
-                {
-                  "word": "FIORDILIGI",
-                  "lemma": "Fiordiligi",
-                  "pos": "noun",
-                  "meaning": "Fiordiligi (lady of Ferrara)"
-                },
-                {
-                  "word": "DORABELLA",
-                  "lemma": "Dorabella",
-                  "pos": "noun",
-                  "meaning": "Dorabella (sister of Fiordiligi)"
-                },
-                {
-                  "word": "e",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "DON",
-                  "lemma": "don",
-                  "pos": "noun",
-                  "meaning": "Father / A title of respect to a man : sir"
-                },
-                {
-                  "word": "ALFONSO",
-                  "lemma": "Don Alfonso",
-                  "pos": "noun",
-                  "meaning": "Don Alfonso (philosopher)"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "partono le due donne",
+          "stageDirectionTranslation": "the two women leave"
+        },
+        {
+          "id": "a1_s6_c9_split1",
+          "speaker": "Fiordiligi, Dorabella e Don Alfonso",
+          "lines": [
             {
               "id": "a1_s6_c9_l3",
               "original": "Soave sia il vento,",
@@ -10926,9 +10802,7 @@ export const cosiFanTutteAct1: Act = {
                 }
               ]
             }
-          ],
-          "stageDirection": "partono le due donne",
-          "stageDirectionTranslation": "the two women leave"
+          ]
         }
       ]
     },
@@ -12739,7 +12613,7 @@ export const cosiFanTutteAct1: Act = {
             {
               "id": "a1_s9_c9_l4",
               "original": "Più non cessate",
-              "literal": "nevermore cease",
+              "literal": "never stop",
               "tokens": [
                 {
                   "word": "Più",

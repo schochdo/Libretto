@@ -11231,7 +11231,7 @@ export const cosiFanTutteAct2: Act = {
       "title": "Barbara! perché fuggi? (Recitativo)",
       "titleTranslation": "Cruel woman! Why do you flee? (Recitative)",
       "originalDescription": "Ferrando incalza Fiordiligi con appassionate preghiere amorose ma la fanciulla resiste disperata. Fiordiligi scappa sconvolta dal tumulto dei propri sentimenti.",
-      "description": "Ferrando presses Fiordiligi with passionate romantic entreaties but the maiden desperately resists. Fiordiligi flees shaken by the turmoil of her own feelings.",
+      "description": "Ferrando presses Fiordiligi with passionate romantic entreaties but the young woman desperately resists. Fiordiligi flees shaken by the turmoil of her own feelings.",
       "cues": [
         {
           "id": "a2_s6_c1",
@@ -25724,7 +25724,7 @@ export const cosiFanTutteAct2: Act = {
       "title": "Fra gli amplessi in pochi istanti (Duetto)",
       "titleTranslation": "In the embraces in a few moments (Duet)",
       "originalDescription": "Fiordiligi decide di fuggire al fronte vestita da soldato per raggiungere l'amato Guglielmo. Ferrando interviene con disperazione e la fanciulla cede finalmente al suo ardente abbraccio.",
-      "description": "Fiordiligi resolves to flee to the front dressed as a soldier to join her beloved Guglielmo. Ferrando desperately intervenes and the maiden finally yields to his ardent embrace.",
+      "description": "Fiordiligi resolves to flee to the front dressed as a soldier to join her beloved Guglielmo. Ferrando desperately intervenes and the young woman finally yields to his ardent embrace.",
       "cues": [
         {
           "id": "a2_s13_c1",
@@ -27876,44 +27876,13 @@ export const cosiFanTutteAct2: Act = {
                   "meaning": "all (fem.)"
                 }
               ]
-            },
-            {
-              "id": "a2_s13_c21_l9",
-              "original": "FERRANDO, GUGLIELMO E DON ALFONSO",
-              "literal": "FERRANDO, GUGLIELMO and DON ALFONSO",
-              "tokens": [
-                {
-                  "word": "FERRANDO",
-                  "lemma": "Ferrando",
-                  "pos": "noun",
-                  "meaning": "Ferrando (officer)"
-                },
-                {
-                  "word": "GUGLlELMO",
-                  "lemma": "Gugllelmo",
-                  "pos": "noun",
-                  "meaning": "WILLIAM"
-                },
-                {
-                  "word": "E",
-                  "lemma": "e",
-                  "pos": "noun",
-                  "meaning": "and"
-                },
-                {
-                  "word": "DON",
-                  "lemma": "don",
-                  "pos": "noun",
-                  "meaning": "Father / A title of respect to a man : sir"
-                },
-                {
-                  "word": "ALFONSO",
-                  "lemma": "Don Alfonso",
-                  "pos": "noun",
-                  "meaning": "Don Alfonso (philosopher)"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a2_s13_c21_split1",
+          "speaker": "Ferrando, Guglielmo e Don Alfonso",
+          "lines": [
             {
               "id": "a2_s13_c21_l10",
               "original": "Così fan tutte!",

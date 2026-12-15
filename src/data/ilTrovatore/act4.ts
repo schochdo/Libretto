@@ -7328,7 +7328,7 @@ export const trovatoreAct4: Act = {
             {
               "id": "a4_s4_c12_l1",
               "original": "Guai se tardi!",
-              "literal": "Woe if you delay!",
+              "literal": "Watch out if you delay!",
               "tokens": [
                 {
                   "word": "Guai",

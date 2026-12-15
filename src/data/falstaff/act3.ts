@@ -1280,24 +1280,8 @@ export const falstaffAct3: Act = {
         },
         {
           "id": "a3_s1_c12",
-          "speaker": "Sir John Falstaff",
-          "stageDirection": "Alice, Meg, Nannetta, mr. Ford, Dr. Cajus, Fenton sbucano dietro una casa, or l'uno or l'altro spiando, non visti da Falstaff e poi si nascondono, poi tornano a spiare",
-          "stageDirectionTranslation": "Alice, Meg, Nannetta, Mr. Ford, Dr. Caius, and Fenton emerge from behind a house, one or the other peeking out, unseen by Falstaff, then they hide, then resume spying",
+          "speaker": "Quickly",
           "lines": [
-            {
-              "id": "a3_s1_c12_l1",
-              "original": "QUICKLY",
-              "literal": "QUICKLY",
-              "tokens": [
-                {
-                  "word": "QUICKL",
-                  "lemma": "Quickly",
-                  "pos": "noun",
-                  "meaning": "Quickly (truncated character heading in libretto source)"
-                }
-              ],
-              "grammarNote": "Libretto speaker label abbreviation representing Mrs. Quickly attempting to speak."
-            },
             {
               "id": "a3_s1_c12_l2",
               "original": "Essa è innocente.",
@@ -1338,7 +1322,9 @@ export const falstaffAct3: Act = {
               ],
               "grammarNote": "Idiomatic expression 'prendere un abbaglio' (to make a blunder / to be under an illusion); Quickly tells Falstaff he has misjudged Alice."
             }
-          ]
+          ],
+          "stageDirection": "Alice, Meg, Nannetta, mr. Ford, Dr. Cajus, Fenton sbucano dietro una casa, or l'uno or l'altro spiando, non visti da Falstaff e poi si nascondono, poi tornano a spiare",
+          "stageDirectionTranslation": "Alice, Meg, Nannetta, Mr. Ford, Dr. Caius, and Fenton emerge from behind a house, one or the other peeking out, unseen by Falstaff, then they hide, then resume spying"
         },
         {
           "id": "a3_s1_c13",
@@ -2692,7 +2678,7 @@ export const falstaffAct3: Act = {
             {
               "id": "a3_s1_c36_l1",
               "original": "Ma guai se ancor ti coglie",
-              "literal": "But woe if there still catches you",
+              "literal": "But watch out if he still catches you",
               "tokens": [
                 {
                   "word": "guai",
@@ -7215,24 +7201,8 @@ export const falstaffAct3: Act = {
         },
         {
           "id": "a3_s2_c47",
-          "speaker": "Nannetta",
-          "stageDirection": "tutte si inoltrano con precauzione",
-          "stageDirectionTranslation": "all advance cautiously",
+          "speaker": "Fate",
           "lines": [
-            {
-              "id": "a3_s2_c47_l1",
-              "original": "FATE",
-              "literal": "FAIRIES",
-              "tokens": [
-                {
-                  "word": "FATE",
-                  "lemma": "fata",
-                  "pos": "noun",
-                  "meaning": "fairies (chorus heading)"
-                }
-              ],
-              "grammarNote": "Choral heading designating the chorus of Fairies joining the whispered commentary."
-            },
             {
               "id": "a3_s2_c47_l2",
               "original": "Si nasconde!",
@@ -7253,7 +7223,9 @@ export const falstaffAct3: Act = {
               ],
               "grammarNote": "The fairies whisper in amused excitement at seeing the gigantic knight attempting in vain to hide."
             }
-          ]
+          ],
+          "stageDirection": "tutte si inoltrano con precauzione",
+          "stageDirectionTranslation": "all advance cautiously"
         },
         {
           "id": "a3_s2_c48",
@@ -7278,21 +7250,13 @@ export const falstaffAct3: Act = {
                 }
               ],
               "grammarNote": "Alice frantically hushes the conspirators to suppress their bubbling laughter and preserve the supernatural illusion."
-            },
-            {
-              "id": "a3_s2_c48_l2",
-              "original": "FATE",
-              "literal": "FAIRIES",
-              "tokens": [
-                {
-                  "word": "FATE",
-                  "lemma": "fata",
-                  "pos": "noun",
-                  "meaning": "fairies (chorus heading)"
-                }
-              ],
-              "grammarNote": "Choral heading designating the chorus of Fairies joining the whispered commentary."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s2_c48_split1",
+          "speaker": "Fate",
+          "lines": [
             {
               "id": "a3_s2_c48_l3",
               "original": "Non ridiam!",
@@ -7318,8 +7282,6 @@ export const falstaffAct3: Act = {
         {
           "id": "a3_s2_c49",
           "speaker": "Nannetta",
-          "stageDirection": "indicando alle fate il loro posto, mentre Alice parte rapidamente da sinistra",
-          "stageDirectionTranslation": "showing the fairies their places, while Alice leaves quickly from the left",
           "lines": [
             {
               "id": "a3_s2_c49_l1",
@@ -7366,21 +7328,15 @@ export const falstaffAct3: Act = {
                 }
               ],
               "grammarNote": "Nannetta signals the start of the ritual summoning song."
-            },
-            {
-              "id": "a3_s2_c49_l3",
-              "original": "FATE",
-              "literal": "FAIRIES",
-              "tokens": [
-                {
-                  "word": "FATE",
-                  "lemma": "fata",
-                  "pos": "noun",
-                  "meaning": "fairies (chorus heading)"
-                }
-              ],
-              "grammarNote": "Choral heading designating the chorus of Fairies joining the whispered commentary."
-            },
+            }
+          ],
+          "stageDirection": "indicando alle fate il loro posto, mentre Alice parte rapidamente da sinistra",
+          "stageDirectionTranslation": "showing the fairies their places, while Alice leaves quickly from the left"
+        },
+        {
+          "id": "a3_s2_c49_split1",
+          "speaker": "Fate",
+          "lines": [
             {
               "id": "a3_s2_c49_l4",
               "original": "Tocca a te.",
@@ -7740,8 +7696,6 @@ export const falstaffAct3: Act = {
         {
           "id": "a3_s2_c52",
           "speaker": "Nannetta",
-          "stageDirection": "la regina delle fate",
-          "stageDirectionTranslation": "the Fairy Queen",
           "lines": [
             {
               "id": "a3_s2_c52_l1",
@@ -8054,22 +8008,10 @@ export const falstaffAct3: Act = {
                 }
               ],
               "grammarNote": "Idiomatic construction 'avere per cifre' (to possess as secret signs or letters). 'Fior' is the poetic truncated plural for 'fiori', acting as direct object."
-            },
-            {
-              "id": "a3_s2_c52_l13",
-              "original": "FATE",
-              "literal": "FAIRIES",
-              "tokens": [
-                {
-                  "word": "FATE",
-                  "lemma": "fata",
-                  "pos": "noun",
-                  "meaning": "fairies (chorus heading)"
-                }
-              ],
-              "grammarNote": "Choral heading designating the chorus of Fairies joining the whispered commentary."
             }
-          ]
+          ],
+          "stageDirection": "la regina delle fate",
+          "stageDirectionTranslation": "the Fairy Queen"
         },
         {
           "id": "a3_s2_c53",
@@ -8251,8 +8193,6 @@ export const falstaffAct3: Act = {
         {
           "id": "a3_s2_c58",
           "speaker": "Mrs. Quickly",
-          "stageDirection": "toccando Falstaff col bastone",
-          "stageDirectionTranslation": "poking Falstaff with the cane",
           "lines": [
             {
               "id": "a3_s2_c58_l1",
@@ -8273,39 +8213,15 @@ export const falstaffAct3: Act = {
                 }
               ],
               "grammarNote": "Mrs. Quickly draws mock-horrified attention to the fallen intruder, using the existential 'c'è' and the poetic shortening 'uom'."
-            },
-            {
-              "id": "a3_s2_c58_l2",
-              "original": "ALICE, MEG E NANNETTA",
-              "literal": "Alice, Meg and Nannetta",
-              "tokens": [
-                {
-                  "word": "ALICE",
-                  "lemma": "Alice",
-                  "pos": "noun",
-                  "meaning": "Alice (proper name)"
-                },
-                {
-                  "word": "MEG",
-                  "lemma": "Meg",
-                  "pos": "noun",
-                  "meaning": "Meg (proper name)"
-                },
-                {
-                  "word": "E",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "NANNETTA",
-                  "lemma": "Nannetta",
-                  "pos": "noun",
-                  "meaning": "Nannetta (proper name)"
-                }
-              ],
-              "grammarNote": "Libretto character heading marking the three Windsor women speaking and singing together in the masquerade."
-            },
+            }
+          ],
+          "stageDirection": "toccando Falstaff col bastone",
+          "stageDirectionTranslation": "poking Falstaff with the cane"
+        },
+        {
+          "id": "a3_s2_c58_split1",
+          "speaker": "Alice, Meg e Nannetta",
+          "lines": [
             {
               "id": "a3_s2_c58_l3",
               "original": "C'è un uom!",
@@ -8423,26 +8339,6 @@ export const falstaffAct3: Act = {
                 }
               ],
               "grammarNote": "Bardolfo completes the triad of similes with a naval metaphor, comparing Falstaff's colossal bulk to a galleon."
-            },
-            {
-              "id": "a3_s2_c61_l2",
-              "original": "PISTOLA, BARDOLFO",
-              "literal": "Pistola, Bardolfo",
-              "tokens": [
-                {
-                  "word": "PISTOLA",
-                  "lemma": "Pistola",
-                  "pos": "noun",
-                  "meaning": "Pistola (proper name)"
-                },
-                {
-                  "word": "BARDOLFO",
-                  "lemma": "Bardolfo",
-                  "pos": "noun",
-                  "meaning": "Bardolfo (proper name)"
-                }
-              ],
-              "grammarNote": "Libretto character heading indicating Falstaff's two treacherous ex-followers taking command of the interrogation."
             }
           ]
         },
@@ -8565,21 +8461,13 @@ export const falstaffAct3: Act = {
                 }
               ],
               "grammarNote": "Quickly initiates the mock-religious catechism, pronouncing Falstaff spiritually defiled."
-            },
-            {
-              "id": "a3_s2_c65_l2",
-              "original": "FATE",
-              "literal": "FAIRIES",
-              "tokens": [
-                {
-                  "word": "FATE",
-                  "lemma": "fata",
-                  "pos": "noun",
-                  "meaning": "fairies (chorus heading)"
-                }
-              ],
-              "grammarNote": "Choral heading designating the chorus of Fairies joining the whispered commentary."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s2_c65_split1",
+          "speaker": "Fate",
+          "lines": [
             {
               "id": "a3_s2_c65_l3",
               "original": "È corrotto!",
@@ -9031,8 +8919,6 @@ export const falstaffAct3: Act = {
         {
           "id": "a3_s2_c75",
           "speaker": "Sir John Falstaff",
-          "stageDirection": "a Bardolfo",
-          "stageDirectionTranslation": "to Bardolfo",
           "lines": [
             {
               "id": "a3_s2_c75_l1",
@@ -9079,34 +8965,10 @@ export const falstaffAct3: Act = {
                 }
               ],
               "grammarNote": "Simile playing etymologically on 'puzzi / puzzola'. Falstaff instinctively identifies the 'demon' towering over him as his drunken henchman."
-            },
-            {
-              "id": "a3_s2_c75_l3",
-              "original": "FOLLETTI E DIAVOLI",
-              "literal": "Goblins and devils",
-              "tokens": [
-                {
-                  "word": "FOLLETTI",
-                  "lemma": "folletto",
-                  "pos": "noun",
-                  "meaning": "goblins / elves"
-                },
-                {
-                  "word": "E",
-                  "lemma": "e",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "DIAVOLI",
-                  "lemma": "diavolo",
-                  "pos": "noun",
-                  "meaning": "devils / demons"
-                }
-              ],
-              "grammarNote": "Choral heading for the masked children and adults launching their kinetic assault on Sir John."
             }
-          ]
+          ],
+          "stageDirection": "a Bardolfo",
+          "stageDirectionTranslation": "to Bardolfo"
         },
         {
           "id": "a3_s2_c76",
@@ -9247,27 +9109,13 @@ export const falstaffAct3: Act = {
                 }
               ],
               "grammarNote": "Falstaff's four-beat comic yelps, puncturing the fairy chorus with genuine physical anguish."
-            },
-            {
-              "id": "a3_s2_c78_l2",
-              "original": "FOLLETTI, DIAVOLI",
-              "literal": "Goblins, devils",
-              "tokens": [
-                {
-                  "word": "FOLLETTI",
-                  "lemma": "folletto",
-                  "pos": "noun",
-                  "meaning": "goblins / elves"
-                },
-                {
-                  "word": "DIAVOLI",
-                  "lemma": "diavolo",
-                  "pos": "noun",
-                  "meaning": "devils / demons"
-                }
-              ],
-              "grammarNote": "Character heading marking the full goblin ensemble taking up noisy percussion and dances."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s2_c78_split1",
+          "speaker": "Folletti, Diavoli",
+          "lines": [
             {
               "id": "a3_s2_c78_l3",
               "original": "Scrolliam crepitacoli,",
@@ -9663,39 +9511,13 @@ export const falstaffAct3: Act = {
                 }
               ],
               "grammarNote": "Falstaff's four-beat comic yelps, puncturing the fairy chorus with genuine physical anguish."
-            },
-            {
-              "id": "a3_s2_c80_l2",
-              "original": "ALICE, MEG, QUICKLY E FATE",
-              "literal": "Alice, Meg, Quickly and Fairies",
-              "tokens": [
-                {
-                  "word": "ALICE",
-                  "lemma": "Alice",
-                  "pos": "noun",
-                  "meaning": "Alice (proper name)"
-                },
-                {
-                  "word": "MEG",
-                  "lemma": "Meg",
-                  "pos": "noun",
-                  "meaning": "Meg (proper name)"
-                },
-                {
-                  "word": "QUICKLY",
-                  "lemma": "Quickly",
-                  "pos": "noun",
-                  "meaning": "Quickly (proper name)"
-                },
-                {
-                  "word": "FATE",
-                  "lemma": "fata",
-                  "pos": "noun",
-                  "meaning": "fairies"
-                }
-              ],
-              "grammarNote": "Character heading indicating the female ensemble intensifying the rhythmic incantation."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s2_c80_split1",
+          "speaker": "Alice, Meg, Quickly e Fate",
+          "lines": [
             {
               "id": "a3_s2_c80_l3",
               "original": "Cozzalo, aizzalo",
@@ -9832,36 +9654,8 @@ export const falstaffAct3: Act = {
         },
         {
           "id": "a3_s2_c81",
-          "speaker": "Sir John Falstaff",
-          "stageDirection": "fanno ruzzolare Falstaff verso il proscenio",
-          "stageDirectionTranslation": "they roll Falstaff toward the front of the stage",
+          "speaker": "Dr. Caius e Ford",
           "lines": [
-            {
-              "id": "a3_s2_c81_l1",
-              "original": "DR. CAJUS E FORD",
-              "literal": "Dr. Caius and Ford",
-              "tokens": [
-                {
-                  "word": "DR",
-                  "lemma": "dottore",
-                  "pos": "noun",
-                  "meaning": "Doctor (title abbreviation)"
-                },
-                {
-                  "word": "CAJUS",
-                  "lemma": "Cajus",
-                  "pos": "noun",
-                  "meaning": "Caius (proper name)"
-                },
-                {
-                  "word": "FORD",
-                  "lemma": "Ford",
-                  "pos": "noun",
-                  "meaning": "Ford (proper name)"
-                }
-              ],
-              "grammarNote": "Character heading for Dr. Caius and Master Ford stepping up to lead the rhythmic masculine litany of insults."
-            },
             {
               "id": "a3_s2_c81_l2",
               "original": "Cialtron!",
@@ -9876,7 +9670,9 @@ export const falstaffAct3: Act = {
               ],
               "grammarNote": "Truncated insult ('Cialtron' for 'cialtrone'). Boito begins a dazzling chain of masculine augmentative nouns in -on hurled like hammer blows."
             }
-          ]
+          ],
+          "stageDirection": "fanno ruzzolare Falstaff verso il proscenio",
+          "stageDirectionTranslation": "they roll Falstaff toward the front of the stage"
         },
         {
           "id": "a3_s2_c82",
@@ -9909,27 +9705,13 @@ export const falstaffAct3: Act = {
                 }
               ],
               "grammarNote": "Insult targeting Sir John's bottomless gluttony ('Ghiotton' for 'ghiottone')."
-            },
-            {
-              "id": "a3_s2_c82_l3",
-              "original": "TUTTI GLI UOMINI",
-              "literal": "All the men",
-              "tokens": [
-                {
-                  "word": "TUTTI",
-                  "lemma": "tutto",
-                  "pos": "adjective",
-                  "meaning": "all (masculine plural)"
-                },
-                {
-                  "word": "UOMINI",
-                  "lemma": "uomo",
-                  "pos": "noun",
-                  "meaning": "men"
-                }
-              ],
-              "grammarNote": "Choral heading marking the full male chorus joining the barrage of rhythmic insults."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s2_c82_split1",
+          "speaker": "Tutti Gli Uomini",
+          "lines": [
             {
               "id": "a3_s2_c82_l4",
               "original": "Pancion!",
@@ -10221,27 +10003,13 @@ export const falstaffAct3: Act = {
                 }
               ],
               "grammarNote": "Falstaff eagerly repeats 'mi pento' between yelps of pain, desperate to stop the pinching."
-            },
-            {
-              "id": "a3_s2_c93_l2",
-              "original": "TUTTI GLI UOMINI",
-              "literal": "All the men",
-              "tokens": [
-                {
-                  "word": "TUTTI",
-                  "lemma": "tutto",
-                  "pos": "adjective",
-                  "meaning": "all (masculine plural)"
-                },
-                {
-                  "word": "UOMINI",
-                  "lemma": "uomo",
-                  "pos": "noun",
-                  "meaning": "men"
-                }
-              ],
-              "grammarNote": "Choral heading marking the full male chorus joining the barrage of rhythmic insults."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s2_c93_split1",
+          "speaker": "Tutti Gli Uomini",
+          "lines": [
             {
               "id": "a3_s2_c93_l3",
               "original": "Uom frodolento!",
@@ -10287,27 +10055,13 @@ export const falstaffAct3: Act = {
                 }
               ],
               "grammarNote": "Falstaff eagerly repeats 'mi pento' between yelps of pain, desperate to stop the pinching."
-            },
-            {
-              "id": "a3_s2_c94_l2",
-              "original": "GLI UOMINI",
-              "literal": "The men",
-              "tokens": [
-                {
-                  "word": "GLI",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the (masculine plural article)"
-                },
-                {
-                  "word": "UOMINI",
-                  "lemma": "uomo",
-                  "pos": "noun",
-                  "meaning": "men"
-                }
-              ],
-              "grammarNote": "Libretto character heading marking the male chorus continuing their rhythmic catechism."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s2_c94_split1",
+          "speaker": "Gli Uomini",
+          "lines": [
             {
               "id": "a3_s2_c94_l3",
               "original": "Uom turbolento!",
@@ -10353,27 +10107,13 @@ export const falstaffAct3: Act = {
                 }
               ],
               "grammarNote": "Falstaff eagerly repeats 'mi pento' between yelps of pain, desperate to stop the pinching."
-            },
-            {
-              "id": "a3_s2_c95_l2",
-              "original": "GLI UOMINI",
-              "literal": "The men",
-              "tokens": [
-                {
-                  "word": "GLI",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the (masculine plural article)"
-                },
-                {
-                  "word": "UOMINI",
-                  "lemma": "uomo",
-                  "pos": "noun",
-                  "meaning": "men"
-                }
-              ],
-              "grammarNote": "Libretto character heading marking the male chorus continuing their rhythmic catechism."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s2_c95_split1",
+          "speaker": "Gli Uomini",
+          "lines": [
             {
               "id": "a3_s2_c95_l3",
               "original": "Capron!",
@@ -10501,27 +10241,13 @@ export const falstaffAct3: Act = {
                 }
               ],
               "grammarNote": "Falstaff unmasks Bardolfo by his breath alone. The verb 'putire' (to stink) governs the preposition 'di' ('d'acquavita'), rhyming hilariously with 'vita'."
-            },
-            {
-              "id": "a3_s2_c98_l2",
-              "original": "LE DONNE",
-              "literal": "The women",
-              "tokens": [
-                {
-                  "word": "LE",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the (feminine plural article)"
-                },
-                {
-                  "word": "DONNE",
-                  "lemma": "donna",
-                  "pos": "noun",
-                  "meaning": "women"
-                }
-              ],
-              "grammarNote": "Choral heading for the women taking up the mock-liturgical litany over Falstaff."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s2_c98_split1",
+          "speaker": "Le Donne",
+          "lines": [
             {
               "id": "a3_s2_c98_l3",
               "original": "Domine fallo casto!",
@@ -10579,27 +10305,13 @@ export const falstaffAct3: Act = {
                 }
               ],
               "grammarNote": "Boito's celebrated comedic invention: creating a pseudo-Latinized noun 'addomine' (from addome, abdomen/belly) to rhyme with liturgical 'Domine'."
-            },
-            {
-              "id": "a3_s2_c99_l2",
-              "original": "LE DONNE",
-              "literal": "The women",
-              "tokens": [
-                {
-                  "word": "LE",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the (feminine plural article)"
-                },
-                {
-                  "word": "DONNE",
-                  "lemma": "donna",
-                  "pos": "noun",
-                  "meaning": "women"
-                }
-              ],
-              "grammarNote": "Choral heading for the women taking up the mock-liturgical litany over Falstaff."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s2_c99_split1",
+          "speaker": "Le Donne",
+          "lines": [
             {
               "id": "a3_s2_c99_l3",
               "original": "Domine fallo guasto!",
@@ -10657,27 +10369,13 @@ export const falstaffAct3: Act = {
                 }
               ],
               "grammarNote": "Boito's celebrated comedic invention: creating a pseudo-Latinized noun 'addomine' (from addome, abdomen/belly) to rhyme with liturgical 'Domine'."
-            },
-            {
-              "id": "a3_s2_c100_l2",
-              "original": "LE DONNE",
-              "literal": "The women",
-              "tokens": [
-                {
-                  "word": "LE",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the (feminine plural article)"
-                },
-                {
-                  "word": "DONNE",
-                  "lemma": "donna",
-                  "pos": "noun",
-                  "meaning": "women"
-                }
-              ],
-              "grammarNote": "Choral heading for the women taking up the mock-liturgical litany over Falstaff."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s2_c100_split1",
+          "speaker": "Le Donne",
+          "lines": [
             {
               "id": "a3_s2_c100_l3",
               "original": "Fallo punito domine!",
@@ -10735,27 +10433,13 @@ export const falstaffAct3: Act = {
                 }
               ],
               "grammarNote": "Boito's celebrated comedic invention: creating a pseudo-Latinized noun 'addomine' (from addome, abdomen/belly) to rhyme with liturgical 'Domine'."
-            },
-            {
-              "id": "a3_s2_c101_l2",
-              "original": "LE DONNE",
-              "literal": "The women",
-              "tokens": [
-                {
-                  "word": "LE",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the (feminine plural article)"
-                },
-                {
-                  "word": "DONNE",
-                  "lemma": "donna",
-                  "pos": "noun",
-                  "meaning": "women"
-                }
-              ],
-              "grammarNote": "Choral heading for the women taking up the mock-liturgical litany over Falstaff."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s2_c101_split1",
+          "speaker": "Le Donne",
+          "lines": [
             {
               "id": "a3_s2_c101_l3",
               "original": "Fallo pentito domine!",
@@ -13252,26 +12936,6 @@ export const falstaffAct3: Act = {
                 }
               ],
               "grammarNote": "Ford gasps in dismay as he realizes he has been completely outwitted and duped into marrying his daughter to Fenton."
-            },
-            {
-              "id": "a3_s2_c157_l2",
-              "original": "GLI ALTRI",
-              "literal": "THE OTHERS",
-              "tokens": [
-                {
-                  "word": "GLI ALTRI",
-                  "lemma": "gli altri",
-                  "pos": "pronoun",
-                  "meaning": "the others (chorus / rest of the company)"
-                },
-                {
-                  "word": "ALTRI",
-                  "lemma": "altro",
-                  "pos": "pronoun",
-                  "meaning": "others"
-                }
-              ],
-              "grammarNote": "Score and libretto rubric indicating the chorus ('THE OTHERS') shouting in response."
             }
           ]
         },
@@ -13396,27 +13060,13 @@ export const falstaffAct3: Act = {
                 }
               ],
               "grammarNote": "Dr. Caius recoils in horror upon seeing that his 'bride' beneath the veil is the drunken, red-nosed Bardolfo."
-            },
-            {
-              "id": "a3_s2_c162_l2",
-              "original": "LE DONNE",
-              "literal": "The women",
-              "tokens": [
-                {
-                  "word": "LE",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the (feminine plural article)"
-                },
-                {
-                  "word": "DONNE",
-                  "lemma": "donna",
-                  "pos": "noun",
-                  "meaning": "women"
-                }
-              ],
-              "grammarNote": "Choral heading for the women taking up the mock-liturgical litany over Falstaff."
-            },
+            }
+          ]
+        },
+        {
+          "id": "a3_s2_c162_split1",
+          "speaker": "Le Donne",
+          "lines": [
             {
               "id": "a3_s2_c162_l3",
               "original": "Vittoria!",

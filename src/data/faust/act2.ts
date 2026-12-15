@@ -5817,8 +5817,6 @@ export const faustAct2: Act = {
         {
           "id": "a2_s2_c14",
           "speaker": "Valentin",
-          "stageDirection": "il arrache le verre des mains de Méphistophélès et enjette le contenu qui s'enflamme en tombant à terre.",
-          "stageDirectionTranslation": "he snatches the glass from Mephistopheles' hands and throws out the contents which ignite as they fall to the ground.",
           "lines": [
             {
               "id": "a2_s2_c14_l1",
@@ -5918,38 +5916,15 @@ export const faustAct2: Act = {
                   "meaning": "die"
                 }
               ]
-            },
-            {
-              "id": "a2_s2_c14_l4",
-              "original": "WAGNER ET LE CHŒUR",
-              "literal": "WAGNER AND THE CHORUS",
-              "tokens": [
-                {
-                  "word": "WAGNER",
-                  "lemma": "Wagner",
-                  "pos": "noun",
-                  "meaning": "Wagner (student)"
-                },
-                {
-                  "word": "ET",
-                  "lemma": "et",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "LE",
-                  "lemma": "le",
-                  "pos": "particle",
-                  "meaning": "the (masc. sg.)"
-                },
-                {
-                  "word": "CHŒUR",
-                  "lemma": "chœur",
-                  "pos": "noun",
-                  "meaning": "choir / chorus"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "il arrache le verre des mains de Méphistophélès et enjette le contenu qui s'enflamme en tombant à terre.",
+          "stageDirectionTranslation": "he snatches the glass from Mephistopheles' hands and throws out the contents which ignite as they fall to the ground."
+        },
+        {
+          "id": "a2_s2_c14_split1",
+          "speaker": "Wagner et le Chœur",
+          "lines": [
             {
               "id": "a2_s2_c14_l5",
               "original": "Holà!…",
@@ -6019,8 +5994,6 @@ export const faustAct2: Act = {
         {
           "id": "a2_s2_c16",
           "speaker": "Valentin",
-          "stageDirection": "Tous s'élancent sur Méphistophélès s'arrêtent comme devant une barrière invisible. L'épée de Valentin se brise.",
-          "stageDirectionTranslation": "Everyone rushes towards Mephistopheles, stopping as if in front of an invisible barrier. Valentine's sword breaks.",
           "lines": [
             {
               "id": "a2_s2_c16_l1",
@@ -6089,38 +6062,15 @@ export const faustAct2: Act = {
                   "meaning": "to break / to shatter (1st/3rd sg. pres.)"
                 }
               ]
-            },
-            {
-              "id": "a2_s2_c16_l3",
-              "original": "SIEBEL, VALENTIN, WAGNER, CHŒUR",
-              "literal": "SIEBEL, VALENTIN, WAGNER, CHORUS",
-              "tokens": [
-                {
-                  "word": "SIEBEL",
-                  "lemma": "Siébel",
-                  "pos": "noun",
-                  "meaning": "Siébel (youth in love with Marguerite)"
-                },
-                {
-                  "word": "VALENTIN",
-                  "lemma": "Valentin",
-                  "pos": "noun",
-                  "meaning": "Valentin (soldier / Marguerite's brother)"
-                },
-                {
-                  "word": "WAGNER",
-                  "lemma": "Wagner",
-                  "pos": "noun",
-                  "meaning": "Wagner (student)"
-                },
-                {
-                  "word": "CHŒUR",
-                  "lemma": "chœur",
-                  "pos": "noun",
-                  "meaning": "choir / chorus"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "Tous s'élancent sur Méphistophélès s'arrêtent comme devant une barrière invisible. L'épée de Valentin se brise.",
+          "stageDirectionTranslation": "Everyone rushes towards Mephistopheles, stopping as if in front of an invisible barrier. Valentine's sword breaks."
+        },
+        {
+          "id": "a2_s2_c16_split1",
+          "speaker": "Siebel, Valentin, Wagner, Chœur",
+          "lines": [
             {
               "id": "a2_s2_c16_l4",
               "original": "De",
@@ -8019,7 +7969,7 @@ export const faustAct2: Act = {
       "title": "Ne permettrez-vous pas, ma belle demoiselle (La première rencontre)",
       "titleTranslation": "Will you not permit me, my fair young lady (The First Encounter)",
       "originalDescription": "Marguerite traverse la place pour rentrer chez elle et Faust s'avance avec galanterie en lui offrant son bras. Avec une grâce pudique la jeune fille refuse son hommage laissant le docteur plus épris que jamais.",
-      "description": "Marguerite crosses the square on her way home and Faust gallantly steps forward offering her his arm. With modest grace the maiden declines his escort leaving the doctor more infatuated than ever.",
+      "description": "Marguerite crosses the square on her way home and Faust gallantly steps forward offering her his arm. With modest grace the young woman declines his escort leaving the doctor more infatuated than ever.",
       "cues": [
         {
           "id": "a2_s5_c1",

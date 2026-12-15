@@ -6273,7 +6273,7 @@ export const normaAct2: Act = {
             {
               "id": "a2_s5_c12_l1",
               "original": "Guai per Roma allor che il segno",
-              "literal": "Woe to Rome when the sacred altar",
+              "literal": "Doom to Rome when the sacred altar",
               "tokens": [
                 {
                   "word": "Guai",
@@ -6463,7 +6463,7 @@ export const normaAct2: Act = {
             {
               "id": "a2_s5_c12_l5",
               "original": "Guai per Roma, allor che il segno",
-              "literal": "Woe to Rome when the sacred altar",
+              "literal": "Doom to Rome when the sacred altar",
               "tokens": [
                 {
                   "word": "Guai",
@@ -6765,7 +6765,7 @@ export const normaAct2: Act = {
       "title": "Ei tornerà! (Norma e Clotilde)",
       "titleTranslation": "He will return! (Norma and Clotilde)",
       "originalDescription": "Presso il tempio d'Irminsul Norma attende ansiosamente il ritorno di Adalgisa confidando nella riconciliazione con Pollione. Clotilde giunge improvvisamente per avvertire che il romano ha respinto ogni preghiera minacciando di rapire la fanciulla dall'altare.",
-      "description": "Near the temple of Irminsul Norma anxiously awaits Adalgisa's return trusting in a reconciliation with Pollione. Clotilde suddenly arrives to warn that the Roman has rejected every entreaty threatening to abduct the maiden from the altar.",
+      "description": "Near the temple of Irminsul Norma anxiously awaits Adalgisa's return trusting in a reconciliation with Pollione. Clotilde suddenly arrives to warn that the Roman has rejected every entreaty threatening to abduct the young woman from the altar.",
       "cues": [
         {
           "id": "a2_s6_c1",
@@ -7185,7 +7185,7 @@ export const normaAct2: Act = {
             {
               "id": "a2_s6_c4_l1",
               "original": "Lassa!",
-              "literal": "Alas!",
+              "literal": "Oh, wretched me!",
               "tokens": [
                 {
                   "word": "Lassa",
@@ -8694,7 +8694,7 @@ export const normaAct2: Act = {
             {
               "id": "a2_s7_c5_l14",
               "original": "Abbattuta ecco l'aquila al suol!",
-              "literal": "Behold the eagle struck down to the ground!",
+              "literal": "Look, the eagle struck down to the ground!",
               "tokens": [
                 {
                   "word": "Abbattuta",
@@ -8737,7 +8737,7 @@ export const normaAct2: Act = {
             {
               "id": "a2_s7_c5_l15",
               "original": "A mirare il trionfo de' figli",
-              "literal": "To behold the triumph of his children,",
+              "literal": "To see the triumph of his children,",
               "tokens": [
                 {
                   "word": "A",
@@ -8780,7 +8780,7 @@ export const normaAct2: Act = {
             {
               "id": "a2_s7_c5_l16",
               "original": "Ecco il Dio sovra un raggio di sol!",
-              "literal": "Behold the God upon a ray of sun!",
+              "literal": "Look, the God upon a ray of sun!",
               "tokens": [
                 {
                   "word": "Ecco",
@@ -11445,7 +11445,7 @@ export const normaAct2: Act = {
             {
               "id": "a2_s10_c18_l1",
               "original": "Ahimè!",
-              "literal": "Alas!",
+              "literal": "Oh no!",
               "tokens": [
                 {
                   "word": "Ahimè",

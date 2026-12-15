@@ -2189,32 +2189,13 @@ export const faustAct4: Act = {
                   "meaning": "all / everyone (masc. pl.)"
                 }
               ]
-            },
-            {
-              "id": "a4_s1_c17_l4",
-              "original": "CHŒUR DE DÉMONS",
-              "literal": "CHORUS OF DEMONS",
-              "tokens": [
-                {
-                  "word": "CHŒUR",
-                  "lemma": "chœur",
-                  "pos": "noun",
-                  "meaning": "choir / chorus"
-                },
-                {
-                  "word": "DE",
-                  "lemma": "de",
-                  "pos": "preposition",
-                  "meaning": "of / from / by"
-                },
-                {
-                  "word": "DÉMONS",
-                  "lemma": "démon",
-                  "pos": "noun",
-                  "meaning": "DEMONS"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a4_s1_c17_split1",
+          "speaker": "Chœur De Démons",
+          "lines": [
             {
               "id": "a4_s1_c17_l5",
               "original": "Marguerite!",
@@ -2258,32 +2239,13 @@ export const faustAct4: Act = {
                   "meaning": "calls / call / name"
                 }
               ]
-            },
-            {
-              "id": "a4_s1_c18_l2",
-              "original": "CHŒUR DE DÉMONS",
-              "literal": "CHORUS OF DEMONS",
-              "tokens": [
-                {
-                  "word": "CHŒUR",
-                  "lemma": "chœur",
-                  "pos": "noun",
-                  "meaning": "choir / chorus"
-                },
-                {
-                  "word": "DE",
-                  "lemma": "de",
-                  "pos": "preposition",
-                  "meaning": "of / from / by"
-                },
-                {
-                  "word": "DÉMONS",
-                  "lemma": "démon",
-                  "pos": "noun",
-                  "meaning": "DEMONS"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a4_s1_c18_split1",
+          "speaker": "Chœur De Démons",
+          "lines": [
             {
               "id": "a4_s1_c18_l3",
               "original": "Marguerite!",
@@ -2787,8 +2749,6 @@ export const faustAct4: Act = {
         {
           "id": "a4_s1_c23",
           "speaker": "Méphistophélès",
-          "stageDirection": "Il disparait.",
-          "stageDirectionTranslation": "He disappears.",
           "lines": [
             {
               "id": "a4_s1_c23_l1",
@@ -2866,7 +2826,7 @@ export const faustAct4: Act = {
             {
               "id": "a4_s1_c23_l2",
               "original": "A toi malheur! ... à toi l'enfer!",
-              "literal": "Woe to you!... Hell to you!",
+              "literal": "Doom upon you!... Hell awaits you!",
               "tokens": [
                 {
                   "word": "A",
@@ -2911,44 +2871,15 @@ export const faustAct4: Act = {
                   "meaning": "Hell / hell"
                 }
               ]
-            },
-            {
-              "id": "a4_s1_c23_l3",
-              "original": "MARGUERITE ET LE CHŒUR RELIGIEUX",
-              "literal": "MARGUERITE AND THE RELIGIOUS CHORUS",
-              "tokens": [
-                {
-                  "word": "MARGUERITE",
-                  "lemma": "Marguerite",
-                  "pos": "noun",
-                  "meaning": "Marguerite (young maiden)"
-                },
-                {
-                  "word": "ET",
-                  "lemma": "et",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "LE",
-                  "lemma": "le",
-                  "pos": "particle",
-                  "meaning": "the (masc. sg.)"
-                },
-                {
-                  "word": "CHŒUR",
-                  "lemma": "chœur",
-                  "pos": "noun",
-                  "meaning": "choir / chorus"
-                },
-                {
-                  "word": "RELIGIEUX",
-                  "lemma": "religieux",
-                  "pos": "adjective",
-                  "meaning": "religious"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "Il disparait.",
+          "stageDirectionTranslation": "He disappears."
+        },
+        {
+          "id": "a4_s1_c23_split1",
+          "speaker": "Marguerite et le Chœur Religieux",
+          "lines": [
             {
               "id": "a4_s1_c23_l4",
               "original": "Seigneur, accueillez la prière,",
@@ -3779,26 +3710,13 @@ export const faustAct4: Act = {
                   "meaning": "fights / combats (pl.)"
                 }
               ]
-            },
-            {
-              "id": "a4_s1_c32_l4",
-              "original": "LE CHŒUR",
-              "literal": "THE CHORUS",
-              "tokens": [
-                {
-                  "word": "LE",
-                  "lemma": "le",
-                  "pos": "particle",
-                  "meaning": "the (masc. sg.)"
-                },
-                {
-                  "word": "CHŒUR",
-                  "lemma": "chœur",
-                  "pos": "noun",
-                  "meaning": "choir / chorus"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "a4_s1_c32_split1",
+          "speaker": "Le Chœur",
+          "lines": [
             {
               "id": "a4_s1_c32_l5",
               "original": "Oui, c'est plaisir, dans les familles,",
@@ -6757,8 +6675,6 @@ export const faustAct4: Act = {
         {
           "id": "a4_s4_c18",
           "speaker": "Valentin",
-          "stageDirection": "se soulevant, soutenu par eux qui l'entourent.",
-          "stageDirectionTranslation": "rising, supported by them surrounding him.",
           "lines": [
             {
               "id": "a4_s4_c18_l1",
@@ -7399,44 +7315,15 @@ export const faustAct4: Act = {
                   "meaning": "down here, here below / yonder"
                 }
               ]
-            },
-            {
-              "id": "a4_s4_c18_l17",
-              "original": "SIEBEL, MARTHE ET LE CHŒUR",
-              "literal": "SIEBEL, MARTHE, AND THE CHORUS",
-              "tokens": [
-                {
-                  "word": "SIEBEL",
-                  "lemma": "Siébel",
-                  "pos": "noun",
-                  "meaning": "Siébel (youth in love with Marguerite)"
-                },
-                {
-                  "word": "MARTHE",
-                  "lemma": "Marthe",
-                  "pos": "noun",
-                  "meaning": "Dame Marthe Schwerlein"
-                },
-                {
-                  "word": "ET",
-                  "lemma": "et",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
-                  "word": "LE",
-                  "lemma": "le",
-                  "pos": "particle",
-                  "meaning": "the (masc. sg.)"
-                },
-                {
-                  "word": "CHŒUR",
-                  "lemma": "chœur",
-                  "pos": "noun",
-                  "meaning": "choir / chorus"
-                }
-              ]
-            },
+            }
+          ],
+          "stageDirection": "se soulevant, soutenu par eux qui l'entourent.",
+          "stageDirectionTranslation": "rising, supported by them surrounding him."
+        },
+        {
+          "id": "a4_s4_c18_split1",
+          "speaker": "Siebel, Marthe et le Chœur",
+          "lines": [
             {
               "id": "a4_s4_c18_l18",
               "original": "O terreur, ô blasphème,",
