@@ -103,7 +103,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s1_c2_l1",
               "original": "Es wird wohl nichts Wichtiges sein,",
-              "literal": "It will probably nothing important be,",
+              "literal": "It will probably be nothing important,",
               "tokens": [
                 {
                   "word": "wird",
@@ -324,7 +324,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s1_c6_l2",
               "original": "verstopf' ich mir vollends das Ohr.",
-              "literal": "plug I for myself completely the ear.",
+              "literal": "I will completely plug my ears.",
               "tokens": [
                 {
                   "word": "verstopf'",
@@ -356,7 +356,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s1_c6_l3",
               "original": "So hab' ich denn nimmermehr Ruh',",
-              "literal": "So have I then nevermore peace,",
+              "literal": "So I nevermore have peace,",
               "tokens": [
                 {
                   "word": "denn",
@@ -381,7 +381,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s1_c6_l4",
               "original": "so rede, so rede nur zu.",
-              "literal": "so speak, so speak just on.",
+              "literal": "so speak, just speak on.",
               "tokens": [
                 {
                   "word": "rede... zu",
@@ -533,7 +533,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s1_c9_l1",
               "original": "Und wenn mir dein Jawort nicht fehlet,",
-              "literal": "And if to me your consent not lacks,",
+              "literal": "And if your consent is not lacking to me,",
               "tokens": [
                 {
                   "word": "Jawort",
@@ -721,7 +721,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s1_c14_l1",
               "original": "So bin ich doch endlich befreit!",
-              "literal": "So am I though at-last freed!",
+              "literal": "So I am finally freed after all!",
               "tokens": [
                 {
                   "word": "endlich",
@@ -789,7 +789,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s1_c15_l1",
               "original": "Ich weiß, daß der Arme sich quälet,",
-              "literal": "I know, that the poor-one himself torments,",
+              "literal": "I know that the poor man torments himself,",
               "tokens": [
                 {
                   "word": "weiß",
@@ -835,7 +835,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s1_c15_l3",
               "original": "Fidelio hab' ich gewählet,",
-              "literal": "Fidelio have I chosen,",
+              "literal": "I have chosen Fidelio,",
               "tokens": [
                 {
                   "word": "Fidelio",
@@ -855,7 +855,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s1_c15_l4",
               "original": "ihn lieben ist süßer Gewinn.",
-              "literal": "him to-love is sweet gain.",
+              "literal": "to love him is sweet gain.",
               "tokens": [
                 {
                   "word": "lieben",
@@ -910,7 +910,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s1_c17_l1",
               "original": "Da ist er – er fängt wieder an!!",
-              "literal": "There is he – he begins again on!!",
+              "literal": "There he is – he is starting up again!!",
               "tokens": [
                 {
                   "word": "fängt... an",
@@ -931,7 +931,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s1_c18_l1",
               "original": "Wann wirst du das Jawort mir geben?",
-              "literal": "When will you the consent to me give?",
+              "literal": "When will you give me your consent?",
               "tokens": [
                 {
                   "word": "wirst",
@@ -951,7 +951,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s1_c18_l2",
               "original": "Es könnte ja heute noch sein.",
-              "literal": "It could indeed today still be.",
+              "literal": "It could still be today, you know.",
               "tokens": [
                 {
                   "word": "könnte",
@@ -1087,7 +1087,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s1_c22_l1",
               "original": "Ich muß ja so hart mit ihm sein,",
-              "literal": "I must indeed so hard with him be,",
+              "literal": "I really must be so hard with him,",
               "tokens": [
                 {
                   "word": "hart",
@@ -1126,7 +1126,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s1_c23_l1",
               "original": "So wirst du dich nimmer bekehren?",
-              "literal": "So will you yourself never convert?",
+              "literal": "So will you never change your mind?",
               "tokens": [
                 {
                   "word": "nimmer",
@@ -1205,7 +1205,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s1_c25_l2",
               "original": "Dich anzusehen, willst du mir wehren?",
-              "literal": "You to-look-at, want you from me to-forbid?",
+              "literal": "Do you want to forbid me from looking at you?",
               "tokens": [
                 {
                   "word": "anzusehen",
@@ -1266,7 +1266,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s1_c27_l1",
               "original": "Du hast mir so oft doch versprochen ...",
-              "literal": "You have to me so often though promised ...",
+              "literal": "You have promised me so often, though ...",
               "tokens": [
                 {
                   "word": "versprochen",
@@ -1354,7 +1354,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s1_c30_l1",
               "original": "So bin ich doch endlich befreit!",
-              "literal": "So am I though at-last freed!",
+              "literal": "So I am finally freed after all!",
               "tokens": [
                 {
                   "word": "endlich",
@@ -1419,7 +1419,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s1_c31_l1",
               "original": "Es ward ihr im Ernste schon bang,",
-              "literal": "It was to her in earnest already fearful,",
+              "literal": "She was already frightened in earnest,",
               "tokens": [
                 {
                   "word": "ward",
@@ -1439,7 +1439,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s1_c31_l2",
               "original": "wer weiß, ob es mir gelang.",
-              "literal": "who knows, whether it to me succeeded.",
+              "literal": "who knows whether I succeeded.",
               "tokens": [
                 {
                   "word": "gelang",
@@ -1680,7 +1680,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s2_c1_l3",
               "original": "Ein Mädchen darf ja, was es meint,",
-              "literal": "A maiden is-permitted indeed, what she feels,",
+              "literal": "A maiden is indeed permitted, what she feels,",
               "tokens": [
                 {
                   "word": "Mädchen",
@@ -1706,7 +1706,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s2_c1_l4",
               "original": "zur Hälfte nur bekennen.",
-              "literal": "to the half only to-confess.",
+              "literal": "to confess only by half.",
               "tokens": [
                 {
                   "word": "zur Hälfte",
@@ -1725,7 +1725,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s2_c1_l5",
               "original": "Doch wenn ich nicht erröten muß,",
-              "literal": "Yet if I not to blush must,",
+              "literal": "Yet if I do not have to blush,",
               "tokens": [
                 {
                   "word": "Doch",
@@ -1901,7 +1901,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s2_c2_l3",
               "original": "wie glücklich will ich werden!",
-              "literal": "how happy want I to become!",
+              "literal": "how happy I will become!",
               "tokens": [
                 {
                   "word": "wie",
@@ -1938,7 +1938,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s2_c2_l4",
               "original": "In Ruhe stiller Häuslichkeit",
-              "literal": "In tranquility of-quiet domesticity",
+              "literal": "In the tranquility of quiet domesticity",
               "tokens": [
                 {
                   "word": "Ruhe",
@@ -2087,7 +2087,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s2_c2_l9",
               "original": "dann schleicht die holde Nacht heran,",
-              "literal": "then creeps the gracious night near / on,",
+              "literal": "then the gracious night steals near,",
               "tokens": [
                 {
                   "word": "dann",
@@ -2229,7 +2229,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s2_c2_l13",
               "original": "wie glücklich will ich werden!",
-              "literal": "how happy want I to become!",
+              "literal": "how happy I will become!",
               "tokens": [
                 {
                   "word": "wie",
@@ -2347,7 +2347,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s2_c6_l1",
               "original": "Armer Fidelio, diesmal hast du zuviel dir aufgeladen.",
-              "literal": "Poor Fidelio, this-time have you too-much upon-yourself loaded.",
+              "literal": "Poor Fidelio, this time you have loaded too much upon yourself.",
               "tokens": [
                 {
                   "word": "aufgeladen",
@@ -2848,7 +2848,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s2_c15_l1",
               "original": "Still! Meinst du, ich könne dir nicht ins Herz sehen?",
-              "literal": "Hush! Think you, I could to you into the heart see?",
+              "literal": "Hush! Do you think I cannot see into your heart?",
               "tokens": [
                 {
                   "word": "könne",
@@ -2886,7 +2886,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s3_c1_l1",
               "original": "Mir ist so wunderbar,",
-              "literal": "To me is so wonderful,",
+              "literal": "I feel so wondrous,",
               "tokens": [
                 {
                   "word": "Mir",
@@ -2906,7 +2906,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s3_c1_l2",
               "original": "es engt das Herz mir ein;",
-              "literal": "it constricts the heart to me in;",
+              "literal": "it constricts my heart;",
               "tokens": [
                 {
                   "word": "engt... ein",
@@ -2951,7 +2951,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s3_c1_l4",
               "original": "ich werde glücklich sein!",
-              "literal": "I will happy be!",
+              "literal": "I will be happy!",
               "tokens": [
                 {
                   "word": "werde",
@@ -3126,7 +3126,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s3_c3_l2",
               "original": "ja, Mädchen, er wird dein!",
-              "literal": "yes, maiden, he will-become yours!",
+              "literal": "yes, maiden, he will become yours!",
               "tokens": [
                 {
                   "word": "wird",
@@ -3517,7 +3517,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s4_c1_l1",
               "original": "Hat man nicht auch Gold beineben,",
-              "literal": "Has one not also gold at-hand,",
+              "literal": "If one does not also have gold at hand,",
               "tokens": [
                 {
                   "word": "Gold",
@@ -3538,7 +3538,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s4_c1_l2",
               "original": "kann man nicht ganz glücklich sein;",
-              "literal": "can one not quite happy be;",
+              "literal": "one cannot be quite happy;",
               "tokens": [
                 {
                   "word": "ganz",
@@ -3551,7 +3551,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s4_c1_l3",
               "original": "traurig schleppt sich fort das Leben,",
-              "literal": "sorrowfully drags itself along the life,",
+              "literal": "life drags itself sorrowfully along,",
               "tokens": [
                 {
                   "word": "schleppt... fort",
@@ -5310,7 +5310,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s5_c1_l1",
               "original": "Gut, Söhnchen, gut,",
-              "literal": "Good, little-son, good,",
+              "literal": "Good, my dear boy, good,",
               "tokens": [
                 {
                   "word": "Söhnchen",
@@ -5336,7 +5336,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s5_c1_l3",
               "original": "dann wird's dir auch gelingen;",
-              "literal": "then will-it to you also succeed;",
+              "literal": "then you will succeed as well;",
               "tokens": [
                 {
                   "word": "gelingen",
@@ -5457,7 +5457,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s5_c2_l3",
               "original": "will ich hinab mich wagen;",
-              "literal": "want I downward me to dare;",
+              "literal": "I will dare to go down there;",
               "tokens": [
                 {
                   "word": "will",
@@ -7165,7 +7165,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s7_c1_l4",
               "original": "In seinem Herzen wühlen,",
-              "literal": "In his heart to-burrow,",
+              "literal": "To burrow into his heart,",
               "tokens": [
                 {
                   "word": "wühlen",
@@ -7278,7 +7278,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s7_c1_l9",
               "original": "Nun ist es mir geworden,",
-              "literal": "Now is it to me become,",
+              "literal": "Now it has fallen to me,",
               "tokens": [
                 {
                   "word": "Nun",
@@ -7622,7 +7622,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s7_c3_l2",
               "original": "Die Rache werd' ich kühlen,",
-              "literal": "The vengeance will I cool [slake],",
+              "literal": "I will slake my vengeance,",
               "tokens": [
                 {
                   "word": "Rache",
@@ -7642,7 +7642,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s7_c3_l3",
               "original": "ha! Nun ist es mir geworden,",
-              "literal": "ha! now is it to me become,",
+              "literal": "ha! Now it has fallen to me,",
               "tokens": [
                 {
                   "word": "Nun",
@@ -7830,7 +7830,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s7_c5_l2",
               "original": "Die Rache werd' ich kühlen,",
-              "literal": "The vengeance will I cool [slake],",
+              "literal": "I will slake my vengeance,",
               "tokens": [
                 {
                   "word": "Rache",
@@ -8164,7 +8164,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s8_c1_l3",
               "original": "du wirst ein reicher Mann;",
-              "literal": "you will-become a rich man;",
+              "literal": "you will become a rich man;",
               "tokens": [
                 {
                   "word": "reicher Mann",
@@ -8554,7 +8554,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s8_c8_l6",
               "original": "schnell aus dem Weg zu räumen.",
-              "literal": "quickly out of the way to clear [to remove him quickly].",
+              "literal": "to clear him quickly out of the way.",
               "tokens": [
                 {
                   "word": "schnell",
@@ -8815,7 +8815,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s8_c12_l3",
               "original": "Ich nehm' ihm nicht das Leben,",
-              "literal": "I take from-him not the life,",
+              "literal": "I will not take his life,",
               "tokens": [
                 {
                   "word": "ihm",
@@ -8930,7 +8930,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s8_c13_l1",
               "original": "Ich will mich selbst bequemen,",
-              "literal": "I want me myself to deign / condescend,",
+              "literal": "I will condescend to do it myself,",
               "tokens": [
                 {
                   "word": "Ich",
@@ -8967,7 +8967,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s8_c13_l2",
               "original": "wenn dir's an Mut gebricht.",
-              "literal": "if to you's at courage lacks.",
+              "literal": "if you lack the courage.",
               "tokens": [
                 {
                   "word": "wenn",
@@ -10122,7 +10122,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s9_c1_l1",
               "original": "Abscheulicher! Wo eilst du hin?",
-              "literal": "Abominable-one! Where hurry you to?",
+              "literal": "Abominable one! Where are you hurrying to?",
               "tokens": [
                 {
                   "word": "Abscheulicher",
@@ -10218,7 +10218,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s9_c1_l5",
               "original": "Doch toben auch wie Meereswogen",
-              "literal": "Yet rage though like ocean-billows",
+              "literal": "Yet though like ocean billows",
               "tokens": [
                 {
                   "word": "toben",
@@ -10237,7 +10237,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s9_c1_l6",
               "original": "dir in der Seele Zorn und Wut,",
-              "literal": "to you in the soul anger and rage,",
+              "literal": "anger and rage storm in your soul,",
               "tokens": [
                 {
                   "word": "in der Seele",
@@ -10256,7 +10256,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s9_c1_l7",
               "original": "so leuchtet mir ein Farbenbogen,",
-              "literal": "so shines to me a rainbow,",
+              "literal": "a rainbow shines for me,",
               "tokens": [
                 {
                   "word": "leuchtet",
@@ -10401,7 +10401,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s9_c1_l13",
               "original": "der Müden nicht erbleichen!",
-              "literal": "of the weary-one not turn-pale!",
+              "literal": "not grow pale for the weary one!",
               "tokens": [
                 {
                   "word": "der Müden",
@@ -10452,7 +10452,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s9_c1_l16",
               "original": "die Liebe wird's erreichen.",
-              "literal": "the love will-it achieve.",
+              "literal": "love will achieve it.",
               "tokens": [
                 {
                   "word": "erreichen",
@@ -10604,7 +10604,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s9_c1_l24",
               "original": "und süßen Trost dir bringen!",
-              "literal": "and sweet consolation to you bring!",
+              "literal": "and bring sweet consolation to you!",
               "tokens": [
                 {
                   "word": "süßen Trost",
@@ -11397,7 +11397,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s10_c4_l1",
               "original": "Sprecht leise, haltet euch zurück!",
-              "literal": "Speak softly, hold you back!",
+              "literal": "Speak softly, hold yourselves back!",
               "tokens": [
                 {
                   "word": "Sprecht",
@@ -11460,7 +11460,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s10_c5_l1",
               "original": "Sprecht leise, haltet euch zurück!",
-              "literal": "Speak softly, hold you back!",
+              "literal": "Speak softly, hold yourselves back!",
               "tokens": [
                 {
                   "word": "Sprecht",
@@ -11566,7 +11566,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s10_c5_l5",
               "original": "den Atem leicht zu heben!",
-              "literal": "the breath lightly to heave [draw]!",
+              "literal": "to draw breath lightly!",
               "tokens": [
                 {
                   "word": "Atem",
@@ -11642,7 +11642,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s10_c5_l8",
               "original": "Sprecht leise, haltet euch zurück!",
-              "literal": "Speak softly, hold you back!",
+              "literal": "Speak softly, hold yourselves back!",
               "tokens": [
                 {
                   "word": "Sprecht",
@@ -11795,7 +11795,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s10_c8_l3",
               "original": "und trug ihm alles vor,",
-              "literal": "and carried to him everything before,",
+              "literal": "and presented everything to him,",
               "tokens": [
                 {
                   "word": "und",
@@ -12120,7 +12120,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s10_c11_l1",
               "original": "Wohin?",
-              "literal": "Whither [where to]?",
+              "literal": "Where to?",
               "tokens": [
                 {
                   "word": "Wohin",
@@ -13124,7 +13124,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s10_c26_l2",
               "original": "doch wird es mir allein zu schwer,",
-              "literal": "yet becomes it to me alone too heavy,",
+              "literal": "yet it is too heavy for me alone,",
               "tokens": [
                 {
                   "word": "doch",
@@ -13517,7 +13517,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s10_c34_l1",
               "original": "Was hast du denn?",
-              "literal": "What have you then [what is the matter]?",
+              "literal": "What is the matter with you then?",
               "tokens": [
                 {
                   "word": "Was hast du denn",
@@ -13577,7 +13577,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s10_c37_l1",
               "original": "Voll Zorn folgt mir Pizarro nach,",
-              "literal": "Full wrath follows to me Pizarro after,",
+              "literal": "Full of wrath, Pizarro is following after me,",
               "tokens": [
                 {
                   "word": "Voll",
@@ -13634,7 +13634,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s10_c38_l1",
               "original": "Gemach, gemach!",
-              "literal": "Gently, gently [easy now]!",
+              "literal": "Gently, gently, easy now!",
               "tokens": [
                 {
                   "word": "Gemach",
@@ -14205,7 +14205,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s10_c50_l1",
               "original": "Wohlan!",
-              "literal": "Well then! [Speak up!]",
+              "literal": "Well then! Speak up!",
               "tokens": [
                 {
                   "word": "Wohlan",
@@ -14551,7 +14551,7 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s10_c54_l2",
               "original": "hier will ich stille Ruhe haben.",
-              "literal": "here want I quiet peace to have.",
+              "literal": "here I want to have quiet peace.",
               "tokens": [
                 {
                   "word": "hier",

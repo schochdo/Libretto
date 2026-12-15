@@ -29,7 +29,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c2_l1",
               "original": "Ihr, in dem Weisheitstempel eingeweihten Diener der großen Göttin Osiris und Isis!",
-              "literal": "You, in the temple-of-wisdom initiated servants of the great deities Osiris and Isis!",
+              "literal": "You servants of the great deities Osiris and Isis, initiated in the temple of wisdom!",
               "tokens": [
                 {
                   "word": "Ihr",
@@ -73,7 +73,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c2_l2",
               "original": "Mit reiner Seele erklär ich euch, daß unsre heutige Versammlung eine der wichtigsten unsrer Zeit ist.",
-              "literal": "With pure soul declare I to you, that our today's assembly one of the most-important of our time is.",
+              "literal": "With a pure soul I declare to you that our assembly today is one of the most important of our time.",
               "tokens": [
                 {
                   "word": "reiner Seele",
@@ -111,7 +111,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c3_l1",
               "original": "Tamino, ein Königssohn, 20 Jahre seines Alters, wandelt an der nördlichen Pforte unsers Tempels,",
-              "literal": "Tamino, a king's-son, 20 years of-his age, wanders at the northern gate of our temple,",
+              "literal": "Tamino, a king's son, twenty years of age, wanders at the northern gate of our temple,",
               "tokens": [
                 {
                   "word": "Königssohn",
@@ -143,7 +143,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c3_l2",
               "original": "und seufzt mit tugendvollem Herzen nach einem Gegenstande, den wir alle mit Mühe und Fleiß erringen müssen.",
-              "literal": "and sighs with virtuous heart after an object [Wisdom/Truth], which we all with toil and diligence attain must.",
+              "literal": "and sighs with a virtuous heart for an object which we all must attain with toil and diligence.",
               "tokens": [
                 {
                   "word": "seufzt",
@@ -187,7 +187,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c4_l1",
               "original": "Kurz, dieser Jüngling will seinen nächtlichen Schleyer von sich reißen, und ins Heiligthum des größten Lichtes blicken.",
-              "literal": "In short, this youth [Tamino] wants his nocturnal veil from himself to-tear, and into the sanctuary of the greatest light to-gaze.",
+              "literal": "In short, this youth wants to tear his nocturnal veil from himself and gaze into the sanctuary of the greatest light.",
               "tokens": [
                 {
                   "word": "Kurz",
@@ -231,7 +231,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c4_l2",
               "original": "Diesen Tugendhaften zu bewachen, ihm freundschaftlich die Hand zu bieten, sey heute eine unsrer wichtigsten Pflichten.",
-              "literal": "To this virtuous-one [Tamino] watch-over, to him [Tamino] friendly the hand to offer, be today one of our most-important duties.",
+              "literal": "To watch over this virtuous youth, to offer him a friendly hand, be one of our most important duties today.",
               "tokens": [
                 {
                   "word": "Tugendhaften",
@@ -283,7 +283,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c5_l1",
               "original": "Er besitzt Tugend?",
-              "literal": "Possesses he [Tamino] virtue?",
+              "literal": "Does he possess virtue?",
               "tokens": [
                 {
                   "word": "Er besitzt",
@@ -328,7 +328,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c7_l1",
               "original": "Auch Verschwiegenheit?",
-              "literal": "Also discretion [the ability to keep silence]?",
+              "literal": "Also discretion?",
               "tokens": [
                 {
                   "word": "Auch",
@@ -354,7 +354,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c8_l1",
               "original": "Verschwiegenheit!",
-              "literal": "Discretion [secrecy]!",
+              "literal": "Discretion!",
               "tokens": [
                 {
                   "word": "Verschwiegenheit",
@@ -373,7 +373,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c9_l1",
               "original": "Ist wohlthätig?",
-              "literal": "Is [he] charitable [benevolent]?",
+              "literal": "Is he charitable?",
               "tokens": [
                 {
                   "word": "Ist",
@@ -399,7 +399,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c10_l1",
               "original": "Wohlthätig! – haltet ihr ihn für würdig, so folgt meinem Beyspiele.",
-              "literal": "Charitable [benevolent]! – Hold you him [Tamino] for worthy, so follow my example.",
+              "literal": "Charitable! – If you hold him worthy, then follow my example.",
               "tokens": [
                 {
                   "word": "Wohlthätig",
@@ -450,7 +450,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c12_l1",
               "original": "Gerührt über die Einigkeit eurer Herzen, dankt Sarastro euch im Namen der Menschheit.",
-              "literal": "Moved by the unity of-your hearts, thanks Sarastro you in the name of humanity.",
+              "literal": "Moved by the unity of your hearts, Sarastro thanks you in the name of humanity.",
               "tokens": [
                 {
                   "word": "Gerührt",
@@ -489,7 +489,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c12_l2",
               "original": "Mag immer das Vorurtheil seinen Tadel über uns Eingeweihte auslassen! – Weisheit und Vernunft zerstückt es gleich dem Spinnengewebe. – Unsere Säulen erschüttern sie nie.",
-              "literal": "May ever prejudice its censure upon us initiates vent! – Wisdom and reason shatter it like a cobweb. – Our pillars shake they [prejudices] never.",
+              "literal": "Let prejudice vent its censure upon us initiates! – Wisdom and reason shatter it like a cobweb. – They will never shake our pillars.",
               "tokens": [
                 {
                   "word": "Mag immer",
@@ -557,7 +557,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c13_l1",
               "original": "Jedoch, das böse Vorurtheil soll schwinden; und es wird schwinden, so bald Tamino selbst die Größe unserer schweren Kunst besitzen wird.",
-              "literal": "However, evil prejudice shall vanish; and it will vanish, as soon as Tamino himself the greatness of our arduous art possess will.",
+              "literal": "However, evil prejudice shall vanish; and it will vanish as soon as Tamino himself possesses the greatness of our arduous art.",
               "tokens": [
                 {
                   "word": "Jedoch",
@@ -595,7 +595,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c13_l2",
               "original": "Pamina, das sanfte, tugendhafte Mädchen haben die Götter dem holden Jünglinge bestimmt; dies ist der Grundstein, warum ich sie der stolzen Mutter entriß.",
-              "literal": "Pamina, the gentle, virtuous maiden have the gods for-the lovely youth [Tamino] destined; this is the cornerstone, why I her [Pamina] from the proud mother [the Queen of the Night] tore.",
+              "literal": "The gods have destined Pamina, the gentle, virtuous maiden, for the lovely youth; this is the cornerstone of why I tore her from her proud mother.",
               "tokens": [
                 {
                   "word": "sanfte",
@@ -645,7 +645,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c14_l1",
               "original": "Das Weib dünkt sich groß zu seyn; hofft durch Blendwerk und Aberglauben das Volk zu berücken, und unsern festen Tempelbau zu zerstören.",
-              "literal": "The woman [the Queen of the Night] deems herself great to be; hopes through delusion and superstition the people to beguile, and our firm temple-structure to destroy.",
+              "literal": "The woman deems herself great; she hopes to beguile the people through delusion and superstition, and to destroy our firm temple structure.",
               "tokens": [
                 {
                   "word": "Das Weib",
@@ -695,7 +695,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c15_l1",
               "original": "Allein, das soll sie nicht; Tamino, der holde Jüngling selbst, soll ihn mit uns befestigen, und als Eingeweihter der Tugend Lohn, dem Laster aber Strafe seyn.",
-              "literal": "However, that shall she [the Queen of the Night] not; Tamino, the lovely youth himself, shall it [the temple] with us strengthen, and as initiate of-virtue reward, to-vice however punishment be.",
+              "literal": "However, she shall not do that; Tamino, the lovely youth himself, shall strengthen it with us, and as an initiate be the reward of virtue, yet punishment to vice.",
               "tokens": [
                 {
                   "word": "Allein",
@@ -760,7 +760,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c17_l1",
               "original": "Großer Sarastro, deine weisheitsvollen Reden erkennen und bewundern wir; allein, wird Tamino auch die harten Prüfungen, so seiner warten, bekämpfen?",
-              "literal": "Great Sarastro, your wisdom-filled speeches recognize and admire we; yet, will Tamino also the harsh trials, which of-him await, overcome?",
+              "literal": "Great Sarastro, we recognize and admire your wisdom-filled speeches; yet will Tamino also overcome the harsh trials that await him?",
               "tokens": [
                 {
                   "word": "Großer Sarastro",
@@ -810,7 +810,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c18_l1",
               "original": "Verzeih, daß ich so frey bin, dir meinen Zweifel zu eröfnen! mich bangt es um den Jüngling.",
-              "literal": "Forgive, that I so free am, to you my doubt to open! Me alarms it for the youth [Tamino].",
+              "literal": "Forgive me for being so free as to open my doubt to you! I am anxious for the youth.",
               "tokens": [
                 {
                   "word": "Verzeih",
@@ -842,7 +842,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c18_l2",
               "original": "Wenn nun im Schmerz dahin gesunken sein Geist ihn verließe, und er dem harten Kampfe unterläge. – Er ist Prinz! –",
-              "literal": "If now in pain sink-away his spirit him [Tamino] should-leave, and he to the harsh battle succumbed. – He [Tamino] is a prince! –",
+              "literal": "What if, sinking down in pain, his spirit should leave him, and he succumbed to the harsh battle? – He is a prince! –",
               "tokens": [
                 {
                   "word": "dahin gesunken",
@@ -880,7 +880,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c19_l1",
               "original": "Noch mehr – Er ist Mensch!",
-              "literal": "Still more – He [Tamino] is a human-being!",
+              "literal": "Still more – He is a human being!",
               "tokens": [
                 {
                   "word": "Noch mehr",
@@ -906,7 +906,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c20_l1",
               "original": "Wenn er nun aber in seiner frühen Jugend leblos erblaßte?",
-              "literal": "If he [Tamino] now however in his early youth lifeless grew-pale [died]?",
+              "literal": "What if he should grow pale and lifeless in his early youth?",
               "tokens": [
                 {
                   "word": "frühen Jugend",
@@ -938,7 +938,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c21_l1",
               "original": "Dann ist er Osiris und Isis gegeben, und wird der Götter Freuden früher fühlen, als wir.",
-              "literal": "Then is he [Tamino] to-Osiris and Isis given, and will of the gods joys earlier feel, than we.",
+              "literal": "Then he is given to Osiris and Isis, and will feel the joys of the gods earlier than we.",
               "tokens": [
                 {
                   "word": "gegeben",
@@ -1016,7 +1016,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c23_l2",
               "original": "vollziehe dein heiliges Amt, und lehre durch deine Weisheit beyde, was Pflicht der Menschheit sey, lehre sie die Macht der Götter erkennen.",
-              "literal": "fulfill your holy office, and teach through your wisdom both [Tamino and Papageno], what duty of-mankind be, teach them the power of the gods to-recognize.",
+              "literal": "fulfill your holy office, and teach both through your wisdom what the duty of mankind is; teach them to recognize the power of the gods.",
               "tokens": [
                 {
                   "word": "vollziehe",
@@ -1094,7 +1094,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c25_l2",
               "original": "der Weisheit Geist dem neuen Paar!",
-              "literal": "the wisdom's spirit upon-the new pair!",
+              "literal": "the spirit of wisdom upon the new pair!",
               "tokens": [
                 {
                   "word": "der Weisheit",
@@ -1120,7 +1120,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c25_l3",
               "original": "Die ihr Schritte der Wand'rer lenket,",
-              "literal": "You who steps of the wanderers guide,",
+              "literal": "You who guide the steps of wanderers,",
               "tokens": [
                 {
                   "word": "Die ihr",
@@ -1152,7 +1152,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c25_l4",
               "original": "stärkt mit Geduld sie in Gefahr.",
-              "literal": "strengthen with patience them in danger.",
+              "literal": "strengthen them with patience in danger.",
               "tokens": [
                 {
                   "word": "stärkt",
@@ -1184,7 +1184,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c26_l1",
               "original": "Stärkt mit Geduld sie in Gefahr.",
-              "literal": "Strengthen with patience them in danger."
+              "literal": "Strengthen them with patience in danger."
             }
           ]
         },
@@ -1196,7 +1196,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c27_l1",
               "original": "Laßt sie der Prüfung Früchte sehen,",
-              "literal": "Let them of the trial fruits see [the fruits of their testing],",
+              "literal": "Let them see the fruits of the trial,",
               "tokens": [
                 {
                   "word": "der Prüfung Früchte",
@@ -1209,7 +1209,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c27_l2",
               "original": "doch sollten sie zu Grabe gehen,",
-              "literal": "yet should they to grave go [if they should perish],",
+              "literal": "yet should they go to the grave,",
               "tokens": [
                 {
                   "word": "sollten sie",
@@ -1248,7 +1248,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c27_l4",
               "original": "nehmt sie in euren Wohnsitz auf!",
-              "literal": "take them into your dwelling in [admit them to your heavenly abode]!",
+              "literal": "receive them into your dwelling!",
               "tokens": [
                 {
                   "word": "aufnehmen in",
@@ -1274,7 +1274,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c28_l1",
               "original": "Nehmt sie in euren Wohnsitz auf!",
-              "literal": "Take them into your dwelling in!"
+              "literal": "Receive them into your dwelling!"
             }
           ]
         }
@@ -1371,7 +1371,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c5_l1",
               "original": "Wo denkst du, daß wir uns nun befinden?",
-              "literal": "Where think you, that we ourselves now find [where do you think we are]?",
+              "literal": "Where do you think we are now?",
               "tokens": [
                 {
                   "word": "Wo",
@@ -1405,7 +1405,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c6_l1",
               "original": "Wo? Ja wenns nicht finster wäre, wollt' ich dirs schon sagen – aber so –",
-              "literal": "Where? Yes if-it not dark were, would I to you-it surely tell – but like-this –",
+              "literal": "Where? Yes, if it weren't dark, I would surely tell you – but like this –",
               "tokens": [
                 {
                   "word": "finster",
@@ -1591,7 +1591,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c11_l1",
               "original": "Was solls?",
-              "literal": "What shall-it [what is the matter]?",
+              "literal": "What is the matter?",
               "tokens": [
                 {
                   "word": "Was solls",
@@ -1610,7 +1610,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c12_l1",
               "original": "Ich glaube, ich bekomme ein kleines Fieber.",
-              "literal": "I believe, I am-getting a small fever.",
+              "literal": "I believe I am getting a slight fever.",
               "tokens": [
                 {
                   "word": "Ich glaube",
@@ -1733,7 +1733,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c16_l1",
               "original": "Ihr Fremdlinge, was sucht oder fordert ihr von uns? Was treibt euch an, in unsre Mauern zu dringen?",
-              "literal": "You strangers, what seek or demand you from us? What impels you on, into our walls to press?",
+              "literal": "You strangers, what do you seek or demand from us? What impels you to press inside our walls?",
               "tokens": [
                 {
                   "word": "Fremdlinge",
@@ -1797,7 +1797,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c18_l1",
               "original": "Bist du bereit, es mit deinem Leben zu erkämpfen?",
-              "literal": "Are you ready, it [friendship and love] with your life to fight-for?",
+              "literal": "Are you ready to fight for it with your life?",
               "tokens": [
                 {
                   "word": "Bist du bereit",
@@ -1847,7 +1847,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c20_l1",
               "original": "Auch wenn Tod dein Loos wäre?",
-              "literal": "Even if death your lot were?",
+              "literal": "Even if death were your lot?",
               "tokens": [
                 {
                   "word": "Auch wenn",
@@ -1941,7 +1941,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c23_l1",
               "original": "Weisheitslehre sey mein Sieg; Pamina, das holde Mädchen mein Lohn.",
-              "literal": "Doctrine-of-wisdom be my victory; Pamina, the lovely maiden my reward.",
+              "literal": "The doctrine of wisdom be my victory; Pamina, the lovely maiden, my reward.",
               "tokens": [
                 {
                   "word": "Weisheitslehre",
@@ -1978,7 +1978,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c24_l1",
               "original": "Du unterziehst jeder Prüfung dich?",
-              "literal": "You subject to every trial yourself?",
+              "literal": "Do you subject yourself to every trial?",
               "tokens": [
                 {
                   "word": "unterziehst... dich",
@@ -2004,7 +2004,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c25_l1",
               "original": "Jeder!",
-              "literal": "To every [trial]!",
+              "literal": "To every one!",
               "tokens": [
                 {
                   "word": "Jeder",
@@ -2057,7 +2057,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c27_l1",
               "original": "Ehe du weiter sprichst, erlaube mir ein Paar Worte mit diesem Fremdlinge zu sprechen. – – Willst auch du dir Weisheitsliebe erkämpfen?",
-              "literal": "Before you further speak, allow to me a couple-of words with this stranger [Papageno] to speak. – – Want also you for-yourself love-of-wisdom to-win-by-struggle?",
+              "literal": "Before you speak further, allow me to speak a couple of words with this stranger. – – Do you also want to win love of wisdom by struggle?",
               "tokens": [
                 {
                   "word": "Ehe",
@@ -2138,7 +2138,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c28_l2",
               "original": "Ich bin so ein Natursmensch, der sich mit Schlaf, Speise und Trank begnügt; – und wenn es ja seyn könnte, daß ich mir einmahl ein schönes Weibchen fange.",
-              "literal": "I am such a child-of-nature, who himself with sleep, food and drink contents; – and if it indeed be could, that I for myself once a beautiful little wife catch.",
+              "literal": "I am such a child of nature, who contents himself with sleep, food, and drink; – and if it could indeed be, that I might catch a pretty little wife for myself one day.",
               "tokens": [
                 {
                   "word": "Natursmensch",
@@ -2176,7 +2176,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c29_l1",
               "original": "Die wirst du nie erhalten, wenn du dich nicht unsern Prüfungen unterziehst.",
-              "literal": "That [a wife] will you never obtain, if you yourself not to-our trials subject.",
+              "literal": "You will never obtain one if you do not subject yourself to our trials.",
               "tokens": [
                 {
                   "word": "Die",
@@ -2238,7 +2238,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c31_l1",
               "original": "Dich allen unsern Gesetzen unterwerfen, selbst den Tod nicht scheuen.",
-              "literal": "Yourself to-all our laws subject, even death not shun.",
+              "literal": "To subject yourself to all our laws, not even to shun death.",
               "tokens": [
                 {
                   "word": "unterwerfen",
@@ -2275,7 +2275,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c32_l1",
               "original": "Ich bleibe ledig!",
-              "literal": "I remain single [a bachelor]!",
+              "literal": "I'll remain single!",
               "tokens": [
                 {
                   "word": "Ich bleibe",
@@ -2300,7 +2300,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c33_l1",
               "original": "Aber wenn du dir ein tugendhaftes, schönes Mädchen erwerben könntest?",
-              "literal": "But if you for-yourself a virtuous, beautiful maiden win could?",
+              "literal": "But what if you could win a virtuous, beautiful maiden for yourself?",
               "tokens": [
                 {
                   "word": "tugendhaftes",
@@ -2356,7 +2356,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c35_l1",
               "original": "Wenn nun aber Sarastro dir ein Mädchen aufbewahrt hätte, das an Farbe und Kleidung dir ganz gleich wäre? –",
-              "literal": "If now however Sarastro for you a maiden preserved had, who in color and dress to you entirely like were? –",
+              "literal": "What if Sarastro had kept a maiden for you who was entirely like you in color and dress? –",
               "tokens": [
                 {
                   "word": "aufbewahrt hätte",
@@ -2432,7 +2432,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c38_l1",
               "original": "Und heißt?",
-              "literal": "And is-named?",
+              "literal": "And is named?",
               "tokens": [
                 {
                   "word": "Und heißt",
@@ -2514,7 +2514,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c42_l1",
               "original": "Papagena? – Die möcht' ich aus bloßer Neugierde sehen.",
-              "literal": "Papagena? – Her [Papagena] would like I out of sheer curiosity to-see.",
+              "literal": "Papagena? – I would like to see her out of sheer curiosity.",
               "tokens": [
                 {
                   "word": "Die",
@@ -2551,7 +2551,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c43_l1",
               "original": "Sehen kannst du sie! – –",
-              "literal": "See can you her [Papagena]! – –",
+              "literal": "You can see her! – –",
               "tokens": [
                 {
                   "word": "Sehen kannst du",
@@ -2577,7 +2577,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c44_l1",
               "original": "Aber wenn ich sie gesehen habe, hernach muß ich sterben?",
-              "literal": "But when I her [Papagena] seen have, afterwards must I die?",
+              "literal": "But once I have seen her, must I die afterwards?",
               "tokens": [
                 {
                   "word": "gesehen habe",
@@ -2703,7 +2703,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c49_l1",
               "original": "Deine Hand! du sollst sie sehen.",
-              "literal": "Your hand! You shall her [Papagena] see.",
+              "literal": "Your hand! You shall see her.",
               "tokens": [
                 {
                   "word": "Deine Hand",
@@ -2728,7 +2728,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c50_l1",
               "original": "Auch dir, Prinz, legen die Götter ein heilsames Stillschweigen auf; ohne diesem seyd ihr beyde verlohren.",
-              "literal": "Also on-you, prince [Tamino], lay the gods a wholesome silence upon; without this are you both lost.",
+              "literal": "On you too, prince, the gods impose a wholesome silence; without this you are both lost.",
               "tokens": [
                 {
                   "word": "legen... auf",
@@ -2761,7 +2761,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c50_l2",
               "original": "Du wirst Pamina sehen – aber nie sie sprechen dürfen; dieß ist der Anfang eurer Prüfungszeit. –",
-              "literal": "You will Pamina see – but never her [Pamina] speak-to be-permitted; this is the beginning of-your probationary-period. –",
+              "literal": "You will see Pamina – but never be permitted to speak to her; this is the beginning of your probationary period. –",
               "tokens": [
                 {
                   "word": "sprechen dürfen",
@@ -2800,7 +2800,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c51_l1",
               "original": "Bewahret euch vor Weibertücken,",
-              "literal": "Guard yourselves against women's-wiles,",
+              "literal": "Guard yourselves against women's wiles,",
               "tokens": [
                 {
                   "word": "Bewahret euch",
@@ -2819,7 +2819,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c51_l2",
               "original": "dies ist des Bundes erste Pflicht;",
-              "literal": "this is of the brotherhood first duty;",
+              "literal": "this is the brotherhood's first duty;",
               "tokens": [
                 {
                   "word": "des Bundes",
@@ -2838,7 +2838,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c51_l3",
               "original": "manch weiser Mann ließ sich berücken,",
-              "literal": "many a wise man let himself be-beguiled,",
+              "literal": "many a wise man let himself be beguiled,",
               "tokens": [
                 {
                   "word": "manch weiser Mann",
@@ -2858,7 +2858,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c51_l4",
               "original": "er fehlte und versah sich's nicht.",
-              "literal": "he erred and foresaw it not [was caught unawares].",
+              "literal": "he erred and was caught unawares.",
               "tokens": [
                 {
                   "word": "fehlte",
@@ -2878,7 +2878,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c51_l5",
               "original": "Verlassen sah er sich am Ende,",
-              "literal": "Abandoned saw he himself in the end,",
+              "literal": "Abandoned he saw himself in the end,",
               "tokens": [
                 {
                   "word": "Verlassen",
@@ -3005,7 +3005,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c2_l2",
               "original": "Das ist doch wunderlich, so oft einen die Herrn verlassen, so sieht man mit offenen Augen Nichts.",
-              "literal": "That is indeed strange, as often as one [a person] the gentlemen leave, so sees one with open eyes nothing.",
+              "literal": "That is indeed strange: whenever the gentlemen leave one, one sees nothing with open eyes.",
               "tokens": [
                 {
                   "word": "wunderlich",
@@ -3055,7 +3055,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c3_l1",
               "original": "Ertrag es mit Geduld, und denke, es ist der Götter Wille.",
-              "literal": "Bear it with patience, and think, it is of the gods will.",
+              "literal": "Bear it with patience, and think that it is the will of the gods.",
               "tokens": [
                 {
                   "word": "Ertrag",
@@ -3094,7 +3094,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c4_l1",
               "original": "Wie? wie? wie? ihr an diesem Schreckensort?",
-              "literal": "How? How? How? You at this place-of-terror?",
+              "literal": "What? What? What? You in this place of terror?",
               "tokens": [
                 {
                   "word": "Schreckensort",
@@ -3107,7 +3107,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c4_l2",
               "original": "Nie! nie! nie! kommt ihr wieder glücklich fort!",
-              "literal": "Never! Never! Never! come you again happily away [will you escape safely]!",
+              "literal": "Never! Never! Never will you escape safely again!",
               "tokens": [
                 {
                   "word": "fortkommen",
@@ -3146,7 +3146,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c4_l4",
               "original": "Du Papageno! bist verloren!",
-              "literal": "You Papageno! Are lost [doomed]!",
+              "literal": "You, Papageno, are lost!",
               "tokens": [
                 {
                   "word": "verloren",
@@ -3206,7 +3206,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c6_l2",
               "original": "Willst du dein Gelübde brechen,",
-              "literal": "Will you your vow break,",
+              "literal": "Will you break your vow",
               "tokens": [
                 {
                   "word": "Gelübde",
@@ -3225,7 +3225,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c6_l3",
               "original": "nichts mit Weibern hier zu sprechen?",
-              "literal": "nothing with women here to speak?",
+              "literal": "to speak nothing with women here?",
               "tokens": [
                 {
                   "word": "mit Weibern",
@@ -3300,7 +3300,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c10_l2",
               "original": "sie drang in Tempel heimlich ein! –",
-              "literal": "she penetrated into [the] temple secretly in! –"
+              "literal": "she has secretly entered the temple! –"
             }
           ]
         },
@@ -3312,7 +3312,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c11_l1",
               "original": "Wie? was? sie soll im Tempel sein?",
-              "literal": "How? What? She is-said in the temple to-be?",
+              "literal": "What? She is said to be in the temple?",
               "tokens": [
                 {
                   "word": "sie soll ... sein",
@@ -3338,7 +3338,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c12_l2",
               "original": "Wirst du immer so vermessen",
-              "literal": "Will you always so presumptuous",
+              "literal": "Will you always so presumptuously",
               "tokens": [
                 {
                   "word": "vermessen",
@@ -3351,7 +3351,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c12_l3",
               "original": "deine Eidespflicht vergessen? –",
-              "literal": "your oath-duty forgotten? –",
+              "literal": "forget your sworn duty? –",
               "tokens": [
                 {
                   "word": "Eidespflicht",
@@ -3389,7 +3389,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c13_l3",
               "original": "Man zischelt viel sich in die Ohren",
-              "literal": "One whispers much to-oneself into the ears",
+              "literal": "People whisper much into each other's ears",
               "tokens": [
                 {
                   "word": "zischelt",
@@ -3402,7 +3402,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c13_l4",
               "original": "von dieser Priester falschem Sinn!",
-              "literal": "of these priests' false mind [treachery]!",
+              "literal": "of these priests' false minds!",
               "tokens": [
                 {
                   "word": "dieser Priester",
@@ -3430,7 +3430,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c14_l1",
               "original": "Ein Weiser prüft und achtet nicht,",
-              "literal": "A wise-man examines and heeds not,",
+              "literal": "A wise man examines and does not heed",
               "tokens": [
                 {
                   "word": "prüft",
@@ -3469,7 +3469,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c15_l1",
               "original": "Man zischelt viel sich in die Ohren",
-              "literal": "One whispers much to-oneself into the ears",
+              "literal": "People whisper much into each other's ears",
               "tokens": [
                 {
                   "word": "zischelt",
@@ -3482,7 +3482,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c15_l2",
               "original": "von dieser Priester falschem Sinn!",
-              "literal": "of these priests' false mind [treachery]!",
+              "literal": "of these priests' false minds!",
               "tokens": [
                 {
                   "word": "dieser Priester",
@@ -3501,12 +3501,12 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c15_l3",
               "original": "Man sagt, wer ihrem Bunde schwört,",
-              "literal": "One says, whoever to-their brotherhood swears,"
+              "literal": "People say whoever swears to their brotherhood"
             },
             {
               "id": "a2_s3_c15_l4",
               "original": "der fährt zur Höll' mit Haut und Haar.",
-              "literal": "he goes to hell with skin and hair [completely]."
+              "literal": "goes to hell skin and hair."
             }
           ]
         },
@@ -3580,7 +3580,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c19_l1",
               "original": "Sie ist ein Weib, hat Weibersinn!",
-              "literal": "She is a woman, has woman's-nature!",
+              "literal": "She is a woman, has a woman's mind!",
               "tokens": [
                 {
                   "word": "Weibersinn",
@@ -3606,7 +3606,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c19_l3",
               "original": "denk deiner Pflicht, und handle klug.",
-              "literal": "think of-your duty, and act prudently."
+              "literal": "think of your duty, and act prudently."
             }
           ]
         },
@@ -3633,7 +3633,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c20_l2",
               "original": "Auch Papageno schweigt – so rede!",
-              "literal": "Also Papageno remains-silent – so speak!"
+              "literal": "Papageno also remains silent – so speak!"
             }
           ]
         },
@@ -3669,7 +3669,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c23_l1",
               "original": "Ihr seht, daß ich nicht soll! –",
-              "literal": "You see, that I not should [am not allowed to]! –"
+              "literal": "You see that I am not allowed to! –"
             }
           ]
         },
@@ -3693,7 +3693,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c25_l1",
               "original": "Daß ich nicht kann das Plaudern lassen,",
-              "literal": "That I not can the chattering leave [stop],"
+              "literal": "That I cannot stop chattering"
             },
             {
               "id": "a2_s3_c25_l2",
@@ -3710,7 +3710,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c26_l1",
               "original": "Daß du nicht kannst das Plaudern lassen,",
-              "literal": "That you not can the chattering leave [stop],",
+              "literal": "That you cannot stop chattering",
               "tokens": [
                 {
                   "word": "Plaudern",
@@ -3749,7 +3749,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c27_l1",
               "original": "Wir müssen sie mit Scham verlassen,",
-              "literal": "We must them with shame leave,",
+              "literal": "We must leave them in shame,",
               "tokens": [
                 {
                   "word": "Scham",
@@ -3762,7 +3762,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c27_l2",
               "original": "es plaudert keiner sicherlich.",
-              "literal": "there chatters none surely.",
+              "literal": "surely none of them will chatter.",
               "tokens": [
                 {
                   "word": "keiner",
@@ -3782,12 +3782,12 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c28_l1",
               "original": "Sie müssen uns mit Scham verlassen,",
-              "literal": "They must us with shame leave,"
+              "literal": "They must leave us in shame,"
             },
             {
               "id": "a2_s3_c28_l2",
               "original": "es plaudert keiner sicherlich!",
-              "literal": "there chatters none surely!"
+              "literal": "surely none of us will chatter!"
             }
           ]
         },
@@ -3812,7 +3812,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c29_l2",
               "original": "er denket, was er sprechen kann!",
-              "literal": "he thinks, what he speak can [weighs what he may utter]!",
+              "literal": "he weighs what he may speak!",
               "tokens": [
                 {
                   "word": "denket",
@@ -3912,7 +3912,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c35_l1",
               "original": "Heil dir, Jüngling! dein standhaft männliches Betragen hat gesiegt.",
-              "literal": "Hail to you, youth [Tamino]! Your steadfast manly conduct has triumphed.",
+              "literal": "Hail to you, youth! Your steadfast, manly conduct has triumphed.",
               "tokens": [
                 {
                   "word": "Heil dir",
@@ -3950,7 +3950,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c35_l2",
               "original": "Zwar hast du noch manch rauhen und gefährlichen Weg zu wandern, den du aber durch Hülfe der Götter glücklich endigen wirst.",
-              "literal": "True have you still many-a rough and perilous path to wander, which you however through help of the gods happily end will.",
+              "literal": "True, you still have many a rough and perilous path to wander, which you will happily end, however, with the help of the gods.",
               "tokens": [
                 {
                   "word": "Zwar",
@@ -3994,7 +3994,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c35_l3",
               "original": "Wir wollen also mit reinem Herzen unsere Wanderschaft weiter fortsetzen.",
-              "literal": "We will therefore with pure heart our journey further continue.",
+              "literal": "Let us therefore continue our journey further with a pure heart.",
               "tokens": [
                 {
                   "word": "reinem Herzen",
@@ -4154,7 +4154,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c40_l1",
               "original": "Aber sagt mir nur meine lieben Herren, warum muß ich denn alle die Qualen und Schrecken empfinden? –",
-              "literal": "But tell to me only my dear gentlemen, why must I then all the torments and terrors feel? –",
+              "literal": "But just tell me, my dear gentlemen, why must I feel all these torments and terrors? –",
               "tokens": [
                 {
                   "word": "sagt mir",
@@ -4185,7 +4185,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c40_l2",
               "original": "Wenn mir ja die Götter eine Papagena bestimmten, warum denn mit so vielen Gefahren sie erringen?",
-              "literal": "If for me indeed the gods a Papagena destined, why then with so many dangers her [Papagena] win?",
+              "literal": "If the gods have indeed destined a Papagena for me, why win her through so many dangers?",
               "tokens": [
                 {
                   "word": "Wenn",
@@ -4231,7 +4231,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c41_l1",
               "original": "Diese neugierige Frage mag deine Vernunft dir beantworten. Komm! meine Pflicht heischt dich weiter zu führen.",
-              "literal": "This inquisitive question may your reason to you answer. Come! My duty requires you further to lead.",
+              "literal": "Let your reason answer this inquisitive question for you. Come! My duty requires me to lead you further.",
               "tokens": [
                 {
                   "word": "neugierige Frage",
@@ -4337,7 +4337,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s4_c2_l1",
               "original": "Ha, da find' ich ja die spröde Schöne! – Und um so einer geringen Pflanze wegen wollte man meine Fußsohlen behämmern?",
-              "literal": "Ha, there find I indeed the aloof beauty [Pamina]! – And for such a minor plant's sake wanted they my soles-of the-feet to-hammer [bastinado]?",
+              "literal": "Ha, there I find the aloof beauty! – And for the sake of such a minor plant they wanted to hammer the soles of my feet?",
               "tokens": [
                 {
                   "word": "spröde Schöne",
@@ -4419,7 +4419,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s4_c3_l1",
               "original": "Hm! – Was war denn eigentlich mein Verbrechen? – daß ich mich in eine Blume vergaste, die auf fremden Boden versetzt war?",
-              "literal": "Hm! – What was then actually my crime? – That I myself in a flower delighted, which upon strange soil transplanted was?",
+              "literal": "Hm! – What was my crime, actually? – That I delighted in a flower that had been transplanted to foreign soil?",
               "tokens": [
                 {
                   "word": "Verbrechen",
@@ -4457,7 +4457,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s4_c3_l2",
               "original": "Und welcher Mensch, wenn er auch von gelinderm Himmelstrich daher wanderte, würde bey so einem Anblick kalt und unempfindlich bleiben?",
-              "literal": "And which human-being, even if he also from milder clime hither wandered, would at such a sight cold and insensible remain?",
+              "literal": "And what human being, even if he wandered here from a milder clime, would remain cold and insensible at such a sight?",
               "tokens": [
                 {
                   "word": "welcher Mensch",
@@ -4527,7 +4527,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s4_c4_l2",
               "original": "Das Feuer, das in mir glimmt, wird mich noch verzehren.",
-              "literal": "The fire, that in me smolders, will me yet consume.",
+              "literal": "The fire that smolders in me will yet consume me.",
               "tokens": [
                 {
                   "word": "Feuer",
@@ -4657,7 +4657,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s4_c7_l1",
               "original": "Alles fühlt der Liebe Freuden,",
-              "literal": "Everything feels of-love joys [all feel the joys of love],",
+              "literal": "Everything feels the joys of love,",
               "tokens": [
                 {
                   "word": "Alles",
@@ -4681,12 +4681,12 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s4_c7_l3",
               "original": "und ich soll die Liebe meiden,",
-              "literal": "and I shall love avoid,"
+              "literal": "and I am to avoid love,"
             },
             {
               "id": "a2_s4_c7_l4",
               "original": "weil ein Schwarzer häßlich ist!",
-              "literal": "because a black [man] ugly is!",
+              "literal": "because a black man is ugly!",
               "tokens": [
                 {
                   "word": "ein Schwarzer",
@@ -4716,12 +4716,12 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s4_c7_l7",
               "original": "Immer ohne Weibchen leben",
-              "literal": "Always without a-female live"
+              "literal": "Always to live without a mate"
             },
             {
               "id": "a2_s4_c7_l8",
               "original": "wäre wahrlich Höllenglut.",
-              "literal": "would be truly hell-fire."
+              "literal": "would truly be hellfire."
             },
             {
               "id": "a2_s4_c7_l9",
@@ -4745,7 +4745,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s4_c7_l10",
               "original": "schnäbeln, küssen, zärtlich sein! –",
-              "literal": "bill, kiss, tender be! –"
+              "literal": "bill, kiss, be tender! –"
             },
             {
               "id": "a2_s4_c7_l11",
@@ -4755,12 +4755,12 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s4_c7_l12",
               "original": "eine Weiße nahm mich ein!",
-              "literal": "a white [maiden] captivated me!"
+              "literal": "a white maiden captivated me!"
             },
             {
               "id": "a2_s4_c7_l13",
               "original": "Weiß ist schön – ich muß sie küssen.",
-              "literal": "White is beautiful – I must her kiss."
+              "literal": "White is beautiful – I must kiss her."
             },
             {
               "id": "a2_s4_c7_l14",
@@ -4770,7 +4770,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s4_c7_l15",
               "original": "Sollt' es dich zu sehr verdrießen,",
-              "literal": "Should it you too much displease,",
+              "literal": "Should it displease you too much,",
               "tokens": [
                 {
                   "word": "verdrießen",
@@ -4784,7 +4784,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s4_c7_l16",
               "original": "o, so mach die Augen zu.",
-              "literal": "o, so shut the eyes to [close your eyes].",
+              "literal": "oh, then shut your eyes.",
               "tokens": [
                 {
                   "word": "zumachen",
@@ -4862,7 +4862,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c4_l1",
               "original": "O weh! – das ist – wo ich nicht irre, die Göttin der Nacht.",
-              "literal": "O woe! – That is – where I not err, the goddess of the night.",
+              "literal": "O woe! – That is – if I am not mistaken, the goddess of the night.",
               "tokens": [
                 {
                   "word": "O weh",
@@ -4922,7 +4922,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c6_l1",
               "original": "Mutter? hm! das muß man von weitem belauschen.",
-              "literal": "Mother? Hm! That must one from afar eavesdrop-on.",
+              "literal": "Mother? Hm! I must eavesdrop on that from afar.",
               "tokens": [
                 {
                   "word": "Mutter",
@@ -4959,7 +4959,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c7_l1",
               "original": "Verdank es der Gewalt, mit der man dich mir entriß, daß ich noch deine Mutter mich nenne. –",
-              "literal": "Thank it to the violence, with which one you [Pamina] from me tore, that I still your mother myself call. –",
+              "literal": "Thank the violence with which they tore you from me that I still call myself your mother. –",
               "tokens": [
                 {
                   "word": "Verdank es",
@@ -4991,7 +4991,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c7_l2",
               "original": "Wo ist der Jüngling, den ich an dich sandte?",
-              "literal": "Where is the youth [Tamino], whom I to you [Pamina] sent?",
+              "literal": "Where is the youth whom I sent to you?",
               "tokens": [
                 {
                   "word": "Jüngling",
@@ -5016,7 +5016,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c8_l1",
               "original": "Ach Mutter, der ist der Welt und den Menschen auf ewig entzogen. – Er hat sich den Eingeweihten gewidmet.",
-              "literal": "Ah mother [Queen of the Night], he [Tamino] is from the world and from-mankind forever withdrawn. – He [Tamino] has himself to the initiates dedicated.",
+              "literal": "Ah mother, he is withdrawn forever from the world and from mankind. – He has dedicated himself to the initiates.",
               "tokens": [
                 {
                   "word": "Ach Mutter",
@@ -5053,7 +5053,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c9_l1",
               "original": "Den Eingeweihten? – Unglückliche Tochter, nun bist du auf ewig mir entrissen. –",
-              "literal": "To the initiates? – Unhappy daughter [Pamina], now are you forever from me torn. –",
+              "literal": "To the initiates? – Unhappy daughter, now you are torn from me forever. –",
               "tokens": [
                 {
                   "word": "Den Eingeweihten",
@@ -5090,7 +5090,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c10_l1",
               "original": "Entrissen? – O fliehen wir liebe Mutter! unter deinem Schutz trotz ich jeder Gefahr.",
-              "literal": "Torn away? – O let-us-flee, dear mother! Under your protection defy I every danger.",
+              "literal": "Torn away? – O let us flee, dear mother! Under your protection I defy every danger.",
               "tokens": [
                 {
                   "word": "fliehen wir",
@@ -5127,7 +5127,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c11_l1",
               "original": "Schutz? Liebes Kind, deine Mutter kann dich nicht mehr schützen. – Mit deines Vaters Tod gieng meine Macht zu Grabe.",
-              "literal": "Protection? Dear child [Pamina], your mother can you not more protect. – With your father's death went my power to [the] grave.",
+              "literal": "Protection? Dear child, your mother can no longer protect you. – With your father's death my power went to the grave.",
               "tokens": [
                 {
                   "word": "Liebes Kind",
@@ -5190,7 +5190,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c13_l1",
               "original": "Übergab freywillig den siebenfachen Sonnenkreis den Eingeweihten; diesen mächtigen Sonnenkreis trägt Sarastro auf seiner Brust.",
-              "literal": "[He] surrendered voluntarily the sevenfold sun-circle to the initiates; this mighty sun-circle wears Sarastro upon his breast.",
+              "literal": "He voluntarily surrendered the sevenfold sun-circle to the initiates; Sarastro wears this mighty sun-circle upon his breast.",
               "tokens": [
                 {
                   "word": "Übergab",
@@ -5240,7 +5240,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c14_l1",
               "original": "Als ich ihn darüber beredete, so sprach er mit gefalteter Stirne: Weib! meine letzte Stunde ist da – alle Schätze, so ich allein besaß, sind dein und deiner Tochter.",
-              "literal": "When I with-him [Pamina's father] thereover remonstrated, thus spoke he with furrowed brow: Woman! My final hour is here – all treasures, which I alone possessed, are yours and your daughter's [Pamina's].",
+              "literal": "When I remonstrated with him over it, he spoke with furrowed brow: Woman! My final hour is here – all the treasures that I alone possessed are yours and your daughter's.",
               "tokens": [
                 {
                   "word": "beredete",
@@ -5333,7 +5333,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c16_l1",
               "original": "Und nun kein Wort weiter; forsche nicht nach Wesen, die dem weiblichen Geiste unbegreiflich sind. – Deine Pflicht ist, dich und deine Tochter, der Führung weiser Männer zu überlassen.",
-              "literal": "And now no word further; inquire not after matters, which to the female mind incomprehensible are. – Your duty is, yourself and your daughter [Pamina], to the guidance of-wise men to-surrender.",
+              "literal": "And now not a word further; do not inquire into matters that are incomprehensible to the female mind. – Your duty is to surrender yourself and your daughter to the guidance of wise men.",
               "tokens": [
                 {
                   "word": "kein Wort weiter",
@@ -5389,7 +5389,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c17_l1",
               "original": "Liebe Mutter, nach allem dem zu schließen, ist wohl auch der Jüngling auf immer für mich verloren.",
-              "literal": "Dear mother [Queen of the Night], by all that to conclude, is probably also the youth [Tamino] forever for me lost.",
+              "literal": "Dear mother, to judge by all that, the youth is probably lost to me forever as well.",
               "tokens": [
                 {
                   "word": "nach allem dem zu schließen",
@@ -5433,7 +5433,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c18_l1",
               "original": "Verloren, wenn du nicht, eh' die Sonne die Erde färbt, ihn durch diese unterirdische Gewölber zu fliehen beredest.",
-              "literal": "Lost, if you not, before the sun the earth colors, him [Tamino] through these subterranean vaults to flee persuade.",
+              "literal": "Lost, unless before the sun colors the earth you persuade him to flee through these subterranean vaults.",
               "tokens": [
                 {
                   "word": "eh'",
@@ -5465,7 +5465,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c18_l2",
               "original": "Der erste Schimmer des Tages entscheidet, ob er ganz Dir oder den Eingeweihten gegeben sey.",
-              "literal": "The first glimmer of the day decides, whether he [Tamino] wholly to you [Pamina] or to the initiates given be.",
+              "literal": "The first glimmer of day decides whether he is given wholly to you or to the initiates.",
               "tokens": [
                 {
                   "word": "erste Schimmer",
@@ -5508,7 +5508,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c19_l1",
               "original": "Liebe Mutter, dürft ich den Jüngling als Eingeweihten denn nicht auch eben so zärtlich lieben, wie ich ihn jetzt liebe?",
-              "literal": "Dear mother, might I the youth [Tamino] as initiate then not also just as tenderly love, as I him [Tamino] now love?",
+              "literal": "Dear mother, might I not love the youth as an initiate just as tenderly as I love him now?",
               "tokens": [
                 {
                   "word": "dürft ich",
@@ -5533,7 +5533,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c19_l2",
               "original": "Mein Vater selbst war ja mit diesen weisen Männern verbunden; er sprach jederzeit mit Entzücken von ihnen, preißte ihre Güte – ihren Verstand – ihre Tugend. – Sarastro ist nicht weniger tugendhaft. –",
-              "literal": "My father himself was indeed with these wise men connected; he spoke at-all-times with delight of them, praised their goodness – their intellect – their virtue. – Sarastro is no less virtuous. –",
+              "literal": "My father himself was connected with these wise men; he spoke at all times with delight of them, praised their goodness – their intellect – their virtue. – Sarastro is no less virtuous. –",
               "tokens": [
                 {
                   "word": "verbunden",
@@ -5589,7 +5589,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c20_l1",
               "original": "Was hör ich! – Du meine Tochter könntest die schändlichen Gründe dieser Barbaren vertheidigen?",
-              "literal": "What hear I! – You my daughter [Pamina] could the shameful arguments of-these barbarians defend?",
+              "literal": "What do I hear! – You, my daughter, could defend the shameful arguments of these barbarians?",
               "tokens": [
                 {
                   "word": "Was hör ich",
@@ -5626,7 +5626,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c20_l2",
               "original": "So einen Mann lieben, der mit meinem Todfeinde verbunden, mit jedem Augenblick mir meinen Sturz bereiten würde?",
-              "literal": "Such a man love, who with my mortal-enemy [Sarastro] allied, with every moment for me my downfall prepare would?",
+              "literal": "Love such a man who, allied with my mortal enemy, would prepare my downfall at any moment?",
               "tokens": [
                 {
                   "word": "Todfeinde",
@@ -5657,7 +5657,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c21_l1",
               "original": "Siehst du hier diesen Stahl? – Er ist für Sarastro geschliffen. –",
-              "literal": "See you here this steel [dagger]? – It is for Sarastro sharpened. –",
+              "literal": "Do you see this steel here? – It is sharpened for Sarastro. –",
               "tokens": [
                 {
                   "word": "Stahl",
@@ -5677,7 +5677,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c21_l2",
               "original": "Du wirst ihn todten, und den mächtigen Sonnenkreis mir überliefern.",
-              "literal": "You will him [Sarastro] kill, and the mighty sun-circle to me deliver.",
+              "literal": "You will kill him and deliver the mighty sun-circle to me.",
               "tokens": [
                 {
                   "word": "wirst ihn todten",
@@ -5709,7 +5709,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c22_l1",
               "original": "Aber liebste Mutter! –",
-              "literal": "But dearest mother [Queen of the Night]! –",
+              "literal": "But dearest mother! –",
               "tokens": [
                 {
                   "word": "Aber",
@@ -5755,7 +5755,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c24_l1",
               "original": "Der Hölle Rache kocht in meinem Herzen,",
-              "literal": "Of hell vengeance boils in my heart [hell's vengeance seethes in my heart],",
+              "literal": "Hell's vengeance boils in my heart,",
               "tokens": [
                 {
                   "word": "Der Hölle Rache",
@@ -5781,7 +5781,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c24_l2",
               "original": "Tod und Verzweiflung flammet um mich her!",
-              "literal": "Death and despair blazes around me about!",
+              "literal": "Death and despair blaze all around me!",
               "tokens": [
                 {
                   "word": "flammet",
@@ -5800,7 +5800,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c24_l3",
               "original": "Fühlt nicht durch dich Sarastro Todesschmerzen,",
-              "literal": "Feels not through you Sarastro death-pains [if Sarastro does not feel the pangs of death through you],",
+              "literal": "If Sarastro does not feel the pangs of death through you,",
               "tokens": [
                 {
                   "word": "Fühlt nicht",
@@ -5825,7 +5825,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c24_l5",
               "original": "Verstoßen sei auf ewig, verlassen sei auf ewig,",
-              "literal": "Cast off be [you] forever, abandoned be forever,",
+              "literal": "Be cast off forever, be abandoned forever,",
               "tokens": [
                 {
                   "word": "Verstoßen sei",
@@ -5870,7 +5870,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c24_l7",
               "original": "wenn nicht durch dich Sarastro wird erblassen! –",
-              "literal": "if not through you Sarastro will perish! –"
+              "literal": "if Sarastro does not perish through you! –"
             },
             {
               "id": "a2_s5_c24_l8",
@@ -5950,7 +5950,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c4_l1",
               "original": "Sarastros Sonnenkreis hat also auch seine Wirkung? – Und diesen zu erhalten, soll das schöne Mädchen ihn morden?",
-              "literal": "Sarastro's sun-circle has thus also its effect? – And this [sun-circle] to obtain, shall the beautiful maiden [Pamina] him [Sarastro] murder?",
+              "literal": "So Sarastro's sun-circle has its effect too? – And to obtain it, the beautiful maiden is to murder him?",
               "tokens": [
                 {
                   "word": "Sarastros Sonnenkreis",
@@ -5987,7 +5987,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c4_l2",
               "original": "Das ist Salz in meine Suppe!",
-              "literal": "That's just what I needed! [Just what the doctor ordered!]",
+              "literal": "That's just what I needed!",
               "tokens": [
                 {
                   "word": "Salz in meine Suppe",
@@ -6007,7 +6007,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c5_l1",
               "original": "Aber schwur sie nicht bey allen Göttern, mich zu verstossen, wenn ich den Dolch nicht gegen Sarastro kehre? – Götter! – Was soll ich nun?",
-              "literal": "But swore she [the Queen of the Night] not by all gods, me to cast-out, if I the dagger not against Sarastro turn? – Gods! – What shall I now [do]?",
+              "literal": "But did she not swear by all the gods to cast me out if I do not turn the dagger against Sarastro? – Gods! – What shall I do now?",
               "tokens": [
                 {
                   "word": "schwur sie nicht",
@@ -6059,7 +6059,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c6_l1",
               "original": "Dich mir anvertrauen!",
-              "literal": "Yourself to me entrust!",
+              "literal": "Entrust yourself to me!",
               "tokens": [
                 {
                   "word": "Dich mir anvertrauen",
@@ -6183,7 +6183,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c10_l2",
               "original": "Ein einziges Wort sprech ich zu Sarastro, und deine Mutter wird in diesem Gewölbe in eben dem Wasser, das die Eingeweihten reinigen soll, wie man sagt, ersäufft.",
-              "literal": "A single word speak I to Sarastro, and your mother [Queen of the Night] will in this vault in the very water, that the initiates purify shall, as one says, be-drowned.",
+              "literal": "I speak a single word to Sarastro, and your mother will be drowned in this vault in the very water that is said to purify the initiates.",
               "tokens": [
                 {
                   "word": "Ein einziges Wort",
@@ -6258,7 +6258,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c11_l1",
               "original": "Der wäre?",
-              "literal": "Which would be [what would that be]?",
+              "literal": "Which would be?",
               "tokens": [
                 {
                   "word": "Der wäre",
@@ -6277,7 +6277,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c12_l1",
               "original": "Mich zu lieben.",
-              "literal": "Me to love.",
+              "literal": "To love me.",
               "tokens": [
                 {
                   "word": "Mich zu lieben",
@@ -6319,7 +6319,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c14_l1",
               "original": "Das junge Bäumchen jagt der Sturm auf meine Seite. – Nun Mädchen! – Ja, oder nein!",
-              "literal": "The young little-tree drives the storm upon my side. – Now maiden [Pamina]! – Yes, or no!",
+              "literal": "The storm drives the young little tree to my side. – Now, maiden! – Yes or no!",
               "tokens": [
                 {
                   "word": "Bäumchen",
@@ -6380,7 +6380,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c16_l1",
               "original": "Nein? und warum? weil ich die Farbe eines schwarzen Gespensts trage? – Nicht? – Ha so stirb!",
-              "literal": "No? And why? Because I the color of-a black phantom wear? – Not [so]? – Ha then die!",
+              "literal": "No? And why? Because I wear the color of a black phantom? – Not so? – Ha, then die!",
               "tokens": [
                 {
                   "word": "schwarzen Gespensts",
@@ -6482,7 +6482,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c19_l1",
               "original": "Mein Herz hab ich dem Jüngling geopfert.",
-              "literal": "My heart have I to the youth [Tamino] sacrificed [pledged].",
+              "literal": "I have pledged my heart to the youth.",
               "tokens": [
                 {
                   "word": "Mein Herz",
@@ -6581,7 +6581,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c23_l2",
               "original": "Herr, mein Unternehmen ist nicht strafbar; man hat deinen Tod geschworen, darum wollt ich dich rächen.",
-              "literal": "Lord [Sarastro], my undertaking is not punishable; one has your death sworn, therefore wanted I you to-avenge.",
+              "literal": "Lord, my undertaking is not punishable; they swore your death, so I wanted to avenge you.",
               "tokens": [
                 {
                   "word": "Herr",
@@ -6625,7 +6625,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c24_l1",
               "original": "Ich weis nur allzuviel. – Weiß, daß deine Seele eben so schwarz als dein Gesicht ist.",
-              "literal": "I know only all-too-much. – [I] know, that your soul just as black as your face is.",
+              "literal": "I know only too much. – I know that your soul is just as black as your face.",
               "tokens": [
                 {
                   "word": "weis",
@@ -6669,7 +6669,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c25_l1",
               "original": "Auch würde ich dies schwarze Unternehmen mit höchster Strenge an dir bestrafen, wenn nicht ein böses Weib, das zwar eine sehr gute Tochter hat, den Dolch dazu geschmiedet hätte.",
-              "literal": "Also would I this dark undertaking with highest severity upon you [Monostatos] punish, if not an evil woman [the Queen of the Night], who indeed a very good daughter [Pamina] has, the dagger for-it forged had.",
+              "literal": "I would also punish this dark undertaking upon you with the highest severity, if an evil woman, who indeed has a very good daughter, had not forged the dagger for it.",
               "tokens": [
                 {
                   "word": "höchster Strenge",
@@ -6713,7 +6713,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c25_l2",
               "original": "Verdank es der bösen Handlung des Weibes, daß du ungestraft davon ziehst. – Geh! –",
-              "literal": "Thank it to the evil action of the woman [the Queen of the Night], that you unpunished off pull [get away with]. – Go! –",
+              "literal": "Thank the woman's evil deed that you get away unpunished. – Go! –",
               "tokens": [
                 {
                   "word": "Verdank es",
@@ -6758,7 +6758,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c26_l1",
               "original": "Jetzt such' ich die Mutter auf, weil die Tochter mir nicht beschieden ist.",
-              "literal": "Now seek I the mother [the Queen of the Night] out, because the daughter [Pamina] to me not granted is.",
+              "literal": "Now I will seek out the mother, since the daughter is not granted to me.",
               "tokens": [
                 {
                   "word": "such'... auf",
@@ -6803,7 +6803,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c28_l1",
               "original": "Herr, strafe meine Mutter nicht, der Schmerz über meine Abwesenheit.",
-              "literal": "Lord [Sarastro], punish my mother [Queen of the Night] not, the grief over my absence [drove her to this].",
+              "literal": "Lord, do not punish my mother; the grief over my absence...",
               "tokens": [
                 {
                   "word": "Herr",
@@ -6847,7 +6847,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c29_l1",
               "original": "Ich weis alles. – Weis, daß sie in unterirdischen Gemächern des Tempels herumirrt, und Rache über mich und die Menschheit kocht;",
-              "literal": "I know everything. – [I] know, that she [the Queen] in subterranean chambers of the temple wanders-about, and revenge against me and humanity brews;",
+              "literal": "I know everything. – I know that she wanders about in subterranean chambers of the temple and brews vengeance against me and humanity;",
               "tokens": [
                 {
                   "word": "weis alles",
@@ -6884,7 +6884,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c30_l1",
               "original": "Allein, du sollst sehen, wie ich mich an deiner Mutter räche.",
-              "literal": "However, you shall see, how I myself upon your mother avenge.",
+              "literal": "However, you shall see how I avenge myself upon your mother.",
               "tokens": [
                 {
                   "word": "Allein",
@@ -6910,7 +6910,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c30_l2",
               "original": "Der Himmel schenke nur dem holdem Jüngling Muth und Standhaftigkeit in seinem frommen Vorsatz, denn bist du mit ihm glücklich, und deine Mutter soll beschämt nach ihrer Burg zurücke kehren.",
-              "literal": "May heaven grant only to the lovely youth [Tamino] courage and steadfastness in his pious resolve, then are you with him happy, and your mother shall ashamed to her castle return.",
+              "literal": "May heaven only grant the lovely youth courage and steadfastness in his pious resolve; then you will be happy with him, and your mother shall return ashamed to her castle.",
               "tokens": [
                 {
                   "word": "schenke",
@@ -6987,7 +6987,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c31_l2",
               "original": "kennt man die Rache nicht!",
-              "literal": "knows one vengeance not [vengeance is unknown]!",
+              "literal": "vengeance is unknown!",
               "tokens": [
                 {
                   "word": "kennt man ... nicht",
@@ -7001,7 +7001,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c31_l3",
               "original": "Und ist ein Mensch gefallen,",
-              "literal": "And has a man fallen [if a person has stumbled],",
+              "literal": "And if a person has fallen,",
               "tokens": [
                 {
                   "word": "gefallen",
@@ -7034,7 +7034,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c31_l5",
               "original": "Dann wandelt er an Freundes Hand",
-              "literal": "Then walks he at a-friend's hand",
+              "literal": "Then he walks by a friend's hand",
               "tokens": [
                 {
                   "word": "wandelt",
@@ -7071,7 +7071,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c31_l8",
               "original": "wo Mensch den Menschen liebt –",
-              "literal": "where man mankind loves –"
+              "literal": "where man loves mankind –"
             },
             {
               "id": "a2_s6_c31_l9",
@@ -7095,7 +7095,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c31_l10",
               "original": "weil man dem Feind vergibt.",
-              "literal": "because one the enemy forgives.",
+              "literal": "because one forgives the enemy.",
               "tokens": [
                 {
                   "word": "dem Feind",
@@ -7115,12 +7115,12 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c31_l11",
               "original": "Wen solche Lehren nicht erfreu'n,",
-              "literal": "Whomever such teachings not delight,"
+              "literal": "Whomever such teachings do not delight,"
             },
             {
               "id": "a2_s6_c31_l12",
               "original": "verdienet nicht ein Mensch zu sein.",
-              "literal": "deserves not a human-being to be.",
+              "literal": "does not deserve to be a human being.",
               "tokens": [
                 {
                   "word": "verdienet",
@@ -7157,7 +7157,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c1_l1",
               "original": "Hier seyd ihr euch beyde allein überlassen.",
-              "literal": "Here are you two [Tamino and Papageno] left to-yourselves alone.",
+              "literal": "Here you two are left alone to yourselves.",
               "tokens": [
                 {
                   "word": "Hier",
@@ -7209,7 +7209,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c1_l2",
               "original": "Sobald die röchelnde Posaune tönt, dann nehmt ihr euren Weg dahin.",
-              "literal": "As soon as the rattling trombone sounds, then take you [Tamino and Papageno] your way thither.",
+              "literal": "As soon as the rattling trombone sounds, make your way there.",
               "tokens": [
                 {
                   "word": "Sobald",
@@ -7291,7 +7291,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c2_l1",
               "original": "Prinz, lebt wohl! Wir sehen uns, eh' ihr ganz am Ziele seyd.",
-              "literal": "Prince [Tamino], fare well! We [the Priests] see each-other, before you are entirely at the goal.",
+              "literal": "Prince, fare well! We will see each other again before you are quite at the goal.",
               "tokens": [
                 {
                   "word": "Prinz",
@@ -7361,7 +7361,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c2_l2",
               "original": "Noch einmal, vergeßt das Wort nicht: Schweigen.",
-              "literal": "Once more, forget [Tamino and Papageno] the word not: Silence.",
+              "literal": "Once more, do not forget the word: Silence.",
               "tokens": [
                 {
                   "word": "Noch einmal",
@@ -7406,7 +7406,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c3_l1",
               "original": "Papageno, wer an diesem Ort sein Stillschweigen bricht, den strafen die Götter durch Donner und Blitz.",
-              "literal": "Papageno, whoever in this place his silence breaks, him punish the gods by thunder and lightning.",
+              "literal": "Papageno, whoever breaks his silence in this place, the gods punish with thunder and lightning.",
               "tokens": [
                 {
                   "word": "Papageno",
@@ -7695,7 +7695,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c8_l1",
               "original": "Mit mir selbst werd' ich wohl sprechen dürfen;",
-              "literal": "With myself will I surely be-allowed to-speak;",
+              "literal": "Surely I will be allowed to speak with myself;",
               "tokens": [
                 {
                   "word": "Mit mir selbst",
@@ -7739,7 +7739,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c8_l2",
               "original": "und auch wir zwey können zusammen sprechen, wir sind ja Männer.",
-              "literal": "and also we two [Tamino and Papageno] can together speak, we are after all men.",
+              "literal": "and we two can speak together too; we are men, after all.",
               "tokens": [
                 {
                   "word": "und",
@@ -7849,7 +7849,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c10_l2",
               "original": "Nicht einmal einen Tropfen Wasser bekommt man bey diesen Leuten; viel weniger sonst was. –",
-              "literal": "Not even a drop of-water gets one from these people; much less anything else. –",
+              "literal": "One doesn't even get a drop of water from these people, much less anything else. –",
               "tokens": [
                 {
                   "word": "Nicht einmal",
@@ -7913,7 +7913,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c11_l1",
               "original": "Ist das für mich?",
-              "literal": "Is that for me [Papageno]?",
+              "literal": "Is that for me?",
               "tokens": [
                 {
                   "word": "Ist",
@@ -7996,7 +7996,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c13_l2",
               "original": "Sag du mir, du unbekannte Schöne! werden alle fremde Gäste auf diese Art bewirthet?",
-              "literal": "Tell [you] me, you unknown beauty! Are all foreign guests entertained in this manner?",
+              "literal": "Tell me, you unknown beauty! Are all foreign guests entertained in this manner?",
               "tokens": [
                 {
                   "word": "Sag",
@@ -8085,7 +8085,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c15_l1",
               "original": "So, so! – Auf die Art werden die Fremden auch nicht gar zu häufig kommen. –",
-              "literal": "So, so! – In that manner will the foreigners also not all too frequently come. –",
+              "literal": "So, so! – In that manner, foreigners won't come all too frequently either. –",
               "tokens": [
                 {
                   "word": "So, so",
@@ -8159,7 +8159,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c17_l1",
               "original": "Kann mirs denken. – Geh Alte, setze dich her zu mir, mir ist die Zeit verdammt lange. –",
-              "literal": "[I] can imagine it to-myself. – Come old-woman [Papagena], sit [yourself] down here by me, to me is the time damnably long. –",
+              "literal": "I can well imagine. – Come, old woman, sit down here by me; time is dragging damnably for me. –",
               "tokens": [
                 {
                   "word": "Kann mirs denken",
@@ -8203,7 +8203,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c17_l2",
               "original": "Sag du mir, wie alt bist du denn?",
-              "literal": "Tell [you] me, how old are you [the Old Woman] then?",
+              "literal": "Tell me, how old are you, then?",
               "tokens": [
                 {
                   "word": "Sag",
@@ -8379,7 +8379,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c23_l1",
               "original": "Ha ha ha! – Ey du junger Engel! Hast du auch einen Geliebten?",
-              "literal": "Ha ha ha! – Hey you young angel! Have you [the Old Woman] also a lover?",
+              "literal": "Ha ha ha! – Hey, you young angel! Do you have a lover too?",
               "tokens": [
                 {
                   "word": "Ha ha ha",
@@ -8456,7 +8456,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c25_l1",
               "original": "Ist er auch so jung wie du?",
-              "literal": "Is he [her lover] also as young as you?",
+              "literal": "Is he as young as you too?",
               "tokens": [
                 {
                   "word": "Ist",
@@ -8493,7 +8493,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c26_l1",
               "original": "Nicht gar, er ist um 10. Jahre älter. –",
-              "literal": "Not quite, he [her lover] is by 10 years older. –",
+              "literal": "Not quite, he is ten years older. –",
               "tokens": [
                 {
                   "word": "Nicht gar",
@@ -8536,7 +8536,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c27_l1",
               "original": "Um 10. Jahr ist er älter als du? – Das muß eine Liebe seyn! –",
-              "literal": "By 10 years is he [her lover] older than you? – That must a love be! –",
+              "literal": "He is ten years older than you? – That must be some love! –",
               "tokens": [
                 {
                   "word": "Um 10. Jahr",
@@ -8592,7 +8592,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c27_l2",
               "original": "Wie nennt sich denn dein Liebhaber?",
-              "literal": "How calls himself then your lover?",
+              "literal": "What is your lover called, then?",
               "tokens": [
                 {
                   "word": "Wie",
@@ -8699,7 +8699,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c30_l1",
               "original": "Da sitzt er mein Engel!",
-              "literal": "There sits he [Papageno], my angel!",
+              "literal": "There he sits, my angel!",
               "tokens": [
                 {
                   "word": "Da",
@@ -8736,7 +8736,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c31_l1",
               "original": "Ich wär dein Geliebter?",
-              "literal": "I [Papageno] would be your lover?",
+              "literal": "I would be your lover?",
               "tokens": [
                 {
                   "word": "Ich",
@@ -8796,7 +8796,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c33_l1",
               "original": "Sag du mir, wie heißt du denn?",
-              "literal": "Tell [you] me, what are you named then?",
+              "literal": "Tell me, what are you named, then?",
               "tokens": [
                 {
                   "word": "Sag",
@@ -8944,7 +8944,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c37_l1",
               "original": "Seid uns zum zweiten Mal willkommen,",
-              "literal": "Be to us for-the second time welcome,",
+              "literal": "Be welcome to us for the second time,",
               "tokens": [
                 {
                   "word": "Seid",
@@ -8974,7 +8974,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c37_l3",
               "original": "Er schickt, was man euch abgenommen,",
-              "literal": "He sends, what one from-you took away,",
+              "literal": "He sends what was taken away from you,",
               "tokens": [
                 {
                   "word": "abgenommen",
@@ -8988,7 +8988,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c37_l4",
               "original": "die Flöte und die Glöckchen euch.",
-              "literal": "the flute and the little-bells to you.",
+              "literal": "the flute and the little bells to you.",
               "tokens": [
                 {
                   "word": "die Flöte",
@@ -9016,7 +9016,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c38_l1",
               "original": "Wollt ihr Speisen nicht verschmähen,",
-              "literal": "If-you-want your foods not to-spurn,",
+              "literal": "If you do not wish to spurn food,",
               "tokens": [
                 {
                   "word": "verschmähen",
@@ -9042,7 +9042,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c38_l3",
               "original": "Wenn wir zum dritten Mal uns sehen,",
-              "literal": "When we for-the third time each-other see,"
+              "literal": "When we see each other for the third time,"
             },
             {
               "id": "a2_s7_c38_l4",
@@ -9101,7 +9101,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s8_c1_l1",
               "original": "Tamino, wollen wir nicht speisen? – –",
-              "literal": "Tamino, want we not to-dine? – –",
+              "literal": "Tamino, shall we not dine? – –",
               "tokens": [
                 {
                   "word": "Tamino",
@@ -9234,7 +9234,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s8_c2_l3",
               "original": "Auf die Art, ja da will ich schon schweigen, wenn ich immer solche gute Bissen bekomme.",
-              "literal": "In that way, yes then will I happily keep-silent, if I always such good morsels receive.",
+              "literal": "In that way, yes, then I will happily keep silent, if I always receive such good morsels.",
               "tokens": [
                 {
                   "word": "Auf die Art",
@@ -9377,7 +9377,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s8_c3_l2",
               "original": "Ha! – Das ist Götterwein! –",
-              "literal": "Ha! – That is wine-of the-gods! –",
+              "literal": "Ha! – That is wine of the gods! –",
               "tokens": [
                 {
                   "word": "Ha",
@@ -9416,7 +9416,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s8_c4_l1",
               "original": "Du hier? – Gütige Götter! Dank euch, daß ihr mich diesen Weg führtet. –",
-              "literal": "You [Tamino] here? – Kind gods! Thanks to you, that you led me along this way. –",
+              "literal": "You here? – Kind gods! Thanks to you that you led me along this way. –",
               "tokens": [
                 {
                   "word": "Du",
@@ -9478,7 +9478,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s8_c4_l2",
               "original": "Ich hörte deine Flöte – und so lief ich pfeilschnell dem Tone nach. –",
-              "literal": "I heard your flute – and so ran I swift-as-an-arrow after the tone. –",
+              "literal": "I heard your flute – and so I ran swift as an arrow after the sound. –",
               "tokens": [
                 {
                   "word": "Ich",
@@ -9540,7 +9540,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s8_c4_l3",
               "original": "Aber du bist traurig? – Sprichst nicht eine Silbe mit deiner Pamina?",
-              "literal": "But you [Tamino] are sorrowful? – Speak not a syllable with your Pamina?",
+              "literal": "But you are sorrowful? – You do not speak a syllable with your Pamina?",
               "tokens": [
                 {
                   "word": "Aber",
@@ -9622,7 +9622,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s8_c6_l1",
               "original": "Wie? ich soll dich meiden? liebst du mich nicht mehr?",
-              "literal": "How? I [Pamina] am-to avoid you [Tamino]? Love you me no more?",
+              "literal": "What? I am to avoid you? Do you love me no more?",
               "tokens": [
                 {
                   "word": "Wie",
@@ -9710,7 +9710,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s8_c8_l1",
               "original": "Ich soll fliehen, ohne zu wissen, warum. –",
-              "literal": "I am-to flee, without knowing why. –",
+              "literal": "I am to flee without knowing why. –",
               "tokens": [
                 {
                   "word": "Ich",
@@ -9748,7 +9748,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s8_c8_l2",
               "original": "Tamino, holder Jüngling! hab ich dich beleidigt? – O kränke mein Herz nicht noch mehr. –",
-              "literal": "Tamino, noble youth! Have I offended you? – O wound my heart not still more. –",
+              "literal": "Tamino, noble youth! Have I offended you? – O do not wound my heart still more. –",
               "tokens": [
                 {
                   "word": "Tamino",
@@ -9815,7 +9815,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s8_c8_l3",
               "original": "Bey dir such ich Trost – Hülfe – und du kannst mein liebevolles Herz noch mehr kränken? – Liebst du mich nicht mehr?",
-              "literal": "With you seek I comfort – help – and you can wound my loving heart even more? – Love you me no more?",
+              "literal": "With you I seek comfort – help – and you can wound my loving heart even more? – Do you love me no more?",
               "tokens": [
                 {
                   "word": "Bey dir",
@@ -9922,7 +9922,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s8_c9_l1",
               "original": "Papageno, sage du mir, sag, was ist meinem Freund?",
-              "literal": "Papageno, tell you me, say, what is [wrong with] my friend [Tamino]?",
+              "literal": "Papageno, tell me, say, what is wrong with my friend?",
               "tokens": [
                 {
                   "word": "Papageno",
@@ -9980,7 +9980,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s8_c10_l1",
               "original": "Wie? auch du? – Erkläre mir wenigstens die Ursache eures Stillschweigens. – –",
-              "literal": "How? Also you [Papageno]? – Explain to me at least the cause of-your silence. – –",
+              "literal": "What? You too? – Explain to me at least the cause of your silence. – –",
               "tokens": [
                 {
                   "word": "Wie",
@@ -10153,17 +10153,17 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s8_c13_l2",
               "original": "ewig hin der Liebe Glück! –",
-              "literal": "forever gone [is] love's happiness! –"
+              "literal": "forever gone is love's happiness! –"
             },
             {
               "id": "a2_s8_c13_l3",
               "original": "Nimmer kommt ihr Wonnestunden",
-              "literal": "Never come you hours-of-bliss"
+              "literal": "Never more will you hours of bliss"
             },
             {
               "id": "a2_s8_c13_l4",
               "original": "meinem Herzen mehr zurück!",
-              "literal": "to-my heart more back!",
+              "literal": "return to my heart!",
               "tokens": [
                 {
                   "word": "zurückkommen",
@@ -10211,7 +10211,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s8_c13_l8",
               "original": "so wird Ruh' im Tode sein! –",
-              "literal": "so will peace in death be! –",
+              "literal": "then peace will be in death! –",
               "tokens": [
                 {
                   "word": "Ruh'",
@@ -10247,7 +10247,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s9_c1_l1",
               "original": "Nicht wahr Tamino, ich kann auch schweigen, wenns seyn muß. –",
-              "literal": "Is it not true, Tamino, I can also keep-silent, when it must be. –",
+              "literal": "Isn't it true, Tamino, I can also keep silent when it must be. –",
               "tokens": [
                 {
                   "word": "Nicht wahr",
@@ -10362,7 +10362,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s9_c2_l1",
               "original": "Der Herr Koch, und der Herr Kellermeister sollen leben. –",
-              "literal": "Lord Cook and Lord Cellar-Master shall live [Long live the cook and cellarer]. –",
+              "literal": "Long live Lord Cook and Lord Cellar-Master! –",
               "tokens": [
                 {
                   "word": "Der Herr Koch",
@@ -10408,7 +10408,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s9_c3_l1",
               "original": "Gehe du nur voraus, ich komm schon nach.",
-              "literal": "Go you [Tamino] just ahead, I [Papageno] come surely after.",
+              "literal": "Just go ahead; I'll surely come after.",
               "tokens": [
                 {
                   "word": "Gehe",
@@ -10471,7 +10471,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s9_c4_l1",
               "original": "Der Stärkere bleibt da!",
-              "literal": "The stronger [man] stays here!",
+              "literal": "The stronger man stays here!",
               "tokens": [
                 {
                   "word": "Der Stärkere",
@@ -10550,7 +10550,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s9_c5_l2",
               "original": "Da ich in meinem besten Appetit bin, soll ich gehen. – Das lass' ich wohl bleiben. –",
-              "literal": "Since I am in my best appetite, shall I go. – That leave I well alone [Not a chance]. –",
+              "literal": "Since I have my best appetite, I'm supposed to leave? – Not a chance! –",
               "tokens": [
                 {
                   "word": "Da",
@@ -10766,7 +10766,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s9_c7_l1",
               "original": "Ich gehe schon! heiß du mich einen Schelmen, wenn ich dir nicht in allem folge.",
-              "literal": "I go already! Call you me a rogue, if I follow you [Tamino] not in everything.",
+              "literal": "I'm coming already! Call me a rogue if I don't follow you in everything.",
               "tokens": [
                 {
                   "word": "Ich",
@@ -11006,7 +11006,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s9_c10_l1",
               "original": "Ja, die könnten uns freylich mehr sagen, als wir wissen!",
-              "literal": "Yes, they [the gods] could tell us certainly more than we know!",
+              "literal": "Yes, they could certainly tell us more than we know!",
               "tokens": [
                 {
                   "word": "Ja",
@@ -11083,7 +11083,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s9_c11_l1",
               "original": "Eile nur nicht so, wir kommen noch immer zeitlich genug, um uns braten zu lassen.",
-              "literal": "Hurry just not so, we come still always in-good-time enough to let ourselves be-roasted.",
+              "literal": "Just don't hurry so; we'll still get there in plenty of time to let ourselves be roasted.",
               "tokens": [
                 {
                   "word": "Eile",
@@ -11202,7 +11202,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s9_c12_l4",
               "original": "bald ist er unser'm Dienste ganz gegeben.",
-              "literal": "soon is he to-our service completely given."
+              "literal": "soon he is given completely to our service."
             },
             {
               "id": "a2_s9_c12_l5",
@@ -11220,7 +11220,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s9_c12_l6",
               "original": "bald wird er unser würdig sein.",
-              "literal": "soon will he of-us worthy be.",
+              "literal": "soon he will be worthy of us.",
               "tokens": [
                 {
                   "word": "unser",
@@ -11257,7 +11257,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c1_l1",
               "original": "Prinz, dein Betragen war bis hieher männlich und gelassen; nun hast du noch zwey gefährliche Wege zu wandern. –",
-              "literal": "Prince [Tamino], your conduct was up to-here manly and composed; now have you still two dangerous paths to wander. –",
+              "literal": "Prince, your conduct up to here has been manly and composed; now you still have two dangerous paths to wander. –",
               "tokens": [
                 {
                   "word": "Prinz",
@@ -11352,7 +11352,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c1_l2",
               "original": "Schlägt dein Herz noch eben so warm für Pamina – und wünschest du einst als ein weiser Fürst zu regieren, so mögen die Götter dich ferner begleiten. – –",
-              "literal": "Beats your heart still just as warm for Pamina – and wish you one-day as a wise prince to reign, so may the gods accompany you further. – –",
+              "literal": "If your heart still beats just as warmly for Pamina – and you wish one day to reign as a wise prince, then may the gods accompany you further. – –",
               "tokens": [
                 {
                   "word": "Schlägt",
@@ -11548,7 +11548,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c3_l2",
               "original": "Saget, wo ist mein Jüngling? –",
-              "literal": "Say, where is my youth [Tamino]? –",
+              "literal": "Say, where is my youth? –",
               "tokens": [
                 {
                   "word": "Saget",
@@ -11586,7 +11586,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c4_l1",
               "original": "Er wartet deiner, um dir das letzte Lebewohl zu sagen.",
-              "literal": "He [Tamino] awaits you [Pamina], to say to you the last farewell.",
+              "literal": "He awaits you to say the last farewell to you.",
               "tokens": [
                 {
                   "word": "Er",
@@ -11637,7 +11637,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c5_l1",
               "original": "Das letzte Lebewohl! – wo ist er? – Führe mich zu ihm! –",
-              "literal": "The last farewell! – Where is he [Tamino]? – Lead me to him! –",
+              "literal": "The last farewell! – Where is he? – Lead me to him! –",
               "tokens": [
                 {
                   "word": "Das letzte Lebewohl",
@@ -11751,7 +11751,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c9_l1",
               "original": "Soll ich dich, Teurer, nicht mehr seh'n? –",
-              "literal": "Shall I you, dear-one, no more see? –",
+              "literal": "Shall I see you no more, dear one? –",
               "tokens": [
                 {
                   "word": "Teurer",
@@ -11777,7 +11777,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c10_l1",
               "original": "Ihr werdet froh euch wiederseh'n! –",
-              "literal": "You will joyfully each-other see again! –"
+              "literal": "You will joyfully see each other again! –"
             }
           ]
         },
@@ -11822,7 +11822,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c12_l1",
               "original": "Die Götter mögen mich bewahren!",
-              "literal": "The gods may me preserve!"
+              "literal": "May the gods preserve me!"
             }
           ]
         },
@@ -11846,7 +11846,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c14_l1",
               "original": "Die Götter mögen mich bewahren!",
-              "literal": "The gods may me preserve!"
+              "literal": "May the gods preserve me!"
             }
           ]
         },
@@ -11858,7 +11858,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c15_l1",
               "original": "Die Götter mögen ihn bewahren!",
-              "literal": "The gods may him preserve!"
+              "literal": "May the gods preserve him!"
             }
           ]
         },
@@ -11870,12 +11870,12 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c16_l1",
               "original": "Du wirst dem Tode nicht entgehen,",
-              "literal": "You will death not escape,"
+              "literal": "You will not escape death,"
             },
             {
               "id": "a2_s10_c16_l2",
               "original": "mir flüstert dieses Ahnung ein!",
-              "literal": "to me whispers this foreboding in [my intuition whispers this to me]!",
+              "literal": "foreboding whispers this to me!",
               "tokens": [
                 {
                   "word": "einflüstern",
@@ -11900,7 +11900,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c17_l2",
               "original": "ihr Wink soll mir Gesetze sein!",
-              "literal": "their command shall to me law be!",
+              "literal": "their command shall be law to me!",
               "tokens": [
                 {
                   "word": "Gesetze",
@@ -11925,7 +11925,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c18_l2",
               "original": "ihr Wink soll ihm Gesetze sein.",
-              "literal": "their command shall to him law be."
+              "literal": "their command shall be law to him."
             }
           ]
         },
@@ -11937,7 +11937,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c19_l1",
               "original": "O liebtest du, wie ich dich liebe,",
-              "literal": "O loved you [if you loved], as I you love,",
+              "literal": "O if you loved as I love you,",
               "tokens": [
                 {
                   "word": "liebtest du",
@@ -11950,7 +11950,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c19_l2",
               "original": "du würdest nicht so ruhig sein.",
-              "literal": "you would not so calm be.",
+              "literal": "you would not be so calm.",
               "tokens": [
                 {
                   "word": "ruhig",
@@ -11970,7 +11970,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c20_l1",
               "original": "Glaub mir, ich fühle gleiche Triebe,",
-              "literal": "Believe to me, I feel identical impulses,",
+              "literal": "Believe me, I feel the same impulses,",
               "tokens": [
                 {
                   "word": "gleiche Triebe",
@@ -11983,7 +11983,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c20_l2",
               "original": "werd' ewig dein Getreuer sein.",
-              "literal": "[I] will forever your faithful-one be.",
+              "literal": "I will forever be your faithful one.",
               "tokens": [
                 {
                   "word": "Getreuer",
@@ -12003,12 +12003,12 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c21_l1",
               "original": "Glaub mir, er fühlet gleiche Triebe,",
-              "literal": "Believe to me, he feels identical impulses,"
+              "literal": "Believe me, he feels the same impulses,"
             },
             {
               "id": "a2_s10_c21_l2",
               "original": "wird ewig dein Getreuer sein.",
-              "literal": "will forever your faithful-one be."
+              "literal": "he will forever be your faithful one."
             },
             {
               "id": "a2_s10_c21_l3",
@@ -12033,7 +12033,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c22_l1",
               "original": "Wie bitter sind der Trennung Leiden!",
-              "literal": "How bitter are of-separation sufferings [the pains of parting]!",
+              "literal": "How bitter are the sufferings of separation!",
               "tokens": [
                 {
                   "word": "der Trennung Leiden",
@@ -12109,7 +12109,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c24_l2",
               "original": "Wie bitter sind der Trennung Leiden!",
-              "literal": "How bitter are of-separation sufferings [the pains of parting]!",
+              "literal": "How bitter are the sufferings of separation!",
               "tokens": [
                 {
                   "word": "der Trennung Leiden",
@@ -12188,7 +12188,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c28_l1",
               "original": "Nun eile fort! dich ruft dein Wort!",
-              "literal": "Now hurry away! You calls your word [your promised word summons you]!",
+              "literal": "Now hurry away! Your word summons you!",
               "tokens": [
                 {
                   "word": "dich ruft dein Wort",
@@ -12201,7 +12201,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c28_l2",
               "original": "Die Stunde schlägt! Wir seh'n uns wieder!",
-              "literal": "The hour strikes! We see each-other again!"
+              "literal": "The hour strikes! We will see each other again!"
             }
           ]
         },
@@ -12254,7 +12254,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c1_l1",
               "original": "Tamino! Tamino! willst du mich denn gänzlich verlassen?",
-              "literal": "Tamino! Tamino! Will you [Tamino] then utterly abandon me [Papageno]?",
+              "literal": "Tamino! Tamino! Will you utterly abandon me, then?",
               "tokens": [
                 {
                   "word": "Tamino",
@@ -12353,7 +12353,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c1_l3",
               "original": "So lang' ich lebe, bleib' ich nicht mehr von dir – – nur dießmal verlaß mich armen Reisgefährten nicht!",
-              "literal": "As long as I live, stay I no more away from you [Tamino] – – only this-time abandon me, poor traveling-companion, not!",
+              "literal": "As long as I live, I will never stay away from you again – – only this time do not abandon me, your poor traveling companion!",
               "tokens": [
                 {
                   "word": "So lang'",
@@ -12594,7 +12594,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c5_l2",
               "original": "Muß vieleicht am Ende gar verhungern. – Schon recht! – Warum bin ich mitgereist.",
-              "literal": "[I] must perhaps in the end even starve. – Serves me right! – Why did I travel-along.",
+              "literal": "Perhaps I'll even have to starve in the end. – Serves me right! – Why did I travel along?",
               "tokens": [
                 {
                   "word": "Muß",
@@ -12842,7 +12842,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c7_l2",
               "original": "Mir wäre jetzt ein gut Glas Wein das größte Vergnügen.",
-              "literal": "To me would be now a good glass of-wine the greatest pleasure.",
+              "literal": "A good glass of wine would be the greatest pleasure to me now.",
               "tokens": [
                 {
                   "word": "Mir",
@@ -12951,7 +12951,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c10_l1",
               "original": "Man wird dich damit bedienen! –",
-              "literal": "One will serve you with-that! –",
+              "literal": "You shall be served with that! –",
               "tokens": [
                 {
                   "word": "Man",
@@ -12996,7 +12996,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c11_l1",
               "original": "Juchhe! da ist er ja schon! –",
-              "literal": "Hurrah! There is it [the cup of wine] already! –",
+              "literal": "Hurrah! There it is already! –",
               "tokens": [
                 {
                   "word": "Juchhe",
@@ -13220,7 +13220,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c13_l1",
               "original": "Ein Mädchen oder Weibchen",
-              "literal": "A maiden or a-little wife",
+              "literal": "A maiden or a little wife",
               "tokens": [
                 {
                   "word": "Mädchen",
@@ -13239,7 +13239,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c13_l2",
               "original": "wünscht Papageno sich!",
-              "literal": "wishes Papageno for-himself!",
+              "literal": "Papageno wishes for himself!",
               "tokens": [
                 {
                   "word": "wünscht ... sich",
@@ -13266,7 +13266,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c13_l4",
               "original": "wär' Seligkeit für mich!",
-              "literal": "would be heavenly-bliss for me!",
+              "literal": "would be heavenly bliss for me!",
               "tokens": [
                 {
                   "word": "Seligkeit",
@@ -13299,7 +13299,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c13_l6",
               "original": "dann könnt' ich mit Fürsten mich messen,",
-              "literal": "then could I with princes myself measure [compete with princes],",
+              "literal": "then I could compete with princes,",
               "tokens": [
                 {
                   "word": "mich messen mit",
@@ -13318,12 +13318,12 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c13_l7",
               "original": "des Lebens als Weiser mich freu'n,",
-              "literal": "in-life as a sage myself rejoice,"
+              "literal": "rejoice in life as a sage,"
             },
             {
               "id": "a2_s11_c13_l8",
               "original": "und wie im Elysium sein!",
-              "literal": "and as if in Elysium be!",
+              "literal": "and be as if in Elysium!",
               "tokens": [
                 {
                   "word": "Elysium",
@@ -13336,12 +13336,12 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c13_l9",
               "original": "Ein Mädchen, usw.",
-              "literal": "A maiden, etc. [refrain]"
+              "literal": "A maiden, etc."
             },
             {
               "id": "a2_s11_c13_l10",
               "original": "Ach, kann ich denn keiner von allen",
-              "literal": "Ah, can I then to-none of all",
+              "literal": "Ah, can I please none of all",
               "tokens": [
                 {
                   "word": "keiner",
@@ -13354,7 +13354,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c13_l11",
               "original": "den reizenden Mädchen gefallen?",
-              "literal": "the charming maidens please?",
+              "literal": "the charming maidens?",
               "tokens": [
                 {
                   "word": "reizenden",
@@ -13374,12 +13374,12 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c13_l12",
               "original": "Helf' eine mir nur aus der Not,",
-              "literal": "Help one [of them] to me only out of the distress,"
+              "literal": "If only one of them would help me out of my distress,"
             },
             {
               "id": "a2_s11_c13_l13",
               "original": "sonst gräm' ich mich wahrlich zu Tod.",
-              "literal": "otherwise grieve I myself truly to death.",
+              "literal": "otherwise I will truly grieve myself to death.",
               "tokens": [
                 {
                   "word": "gräm' ich mich",
@@ -13398,12 +13398,12 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c13_l14",
               "original": "Ein Mädchen, usw.",
-              "literal": "A maiden, etc. [refrain]"
+              "literal": "A maiden, etc."
             },
             {
               "id": "a2_s11_c13_l15",
               "original": "Wird keine mir Liebe gewähren,",
-              "literal": "Will none to me love grant,",
+              "literal": "If none will grant me love,",
               "tokens": [
                 {
                   "word": "gewähren",
@@ -13417,7 +13417,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c13_l16",
               "original": "so muß mich die Flamme verzehren,",
-              "literal": "so must me the flame consume,"
+              "literal": "then the flame must consume me,"
             },
             {
               "id": "a2_s11_c13_l17",
@@ -13491,7 +13491,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c15_l1",
               "original": "Du hast dich meiner erbarmt?",
-              "literal": "You [the Old Woman] have had-mercy upon-me?",
+              "literal": "Have you had mercy upon me?",
               "tokens": [
                 {
                   "word": "Du",
@@ -13561,7 +13561,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c17_l1",
               "original": "Das ist ein Glück!",
-              "literal": "That is a stroke-of-luck!",
+              "literal": "That is a stroke of luck!",
               "tokens": [
                 {
                   "word": "Das",
@@ -13702,7 +13702,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c19_l1",
               "original": "Ey du zärtliches Närrchen!",
-              "literal": "Hey you tender little-fool!",
+              "literal": "Hey, you tender little fool!",
               "tokens": [
                 {
                   "word": "Ey",
@@ -13834,7 +13834,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c22_l1",
               "original": "Komm, reiche mir zum Pfand unsers Bundes deine Hand.",
-              "literal": "Come, reach to me as-a pledge of our union your hand.",
+              "literal": "Come, reach me your hand as a pledge of our union.",
               "tokens": [
                 {
                   "word": "Komm",
@@ -14085,7 +14085,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c26_l2",
               "original": "Ohne Freund, ohne Freundinn mußt du leben, und der Welt auf immer entsagen. –",
-              "literal": "Without friend, without female-friend must you live, and renounce the world forever. –",
+              "literal": "Without friend, without female friend you must live, and renounce the world forever. –",
               "tokens": [
                 {
                   "word": "Ohne Freund",
@@ -14154,7 +14154,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c27_l1",
               "original": "Wasser trinken? – Der Welt entsagen? – Nein, da will ich doch lieber eine Alte nehmen, als gar keine. –",
-              "literal": "Drink water? – Renounce the world? – No, then will I rather take an old-woman [Papagena], than none at-all. –",
+              "literal": "Drink water? – Renounce the world? – No, then I would rather take an old woman than none at all. –",
               "tokens": [
                 {
                   "word": "Wasser trinken",
@@ -14309,7 +14309,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c28_l1",
               "original": "so lang' ich keine schönere sehe.",
-              "literal": "so long as I see no prettier [woman].",
+              "literal": "so long as I see no prettier woman.",
               "tokens": [
                 {
                   "word": "so lang'",
@@ -14439,7 +14439,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c32_l1",
               "original": "Fort mit dir, junges Weib! er ist deiner noch nicht würdig.",
-              "literal": "Away with you, young woman! He [Papageno] is not yet worthy of-you [Papagena].",
+              "literal": "Away with you, young woman! He is not yet worthy of you.",
               "tokens": [
                 {
                   "word": "Fort mit dir",
@@ -14634,7 +14634,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c1_l1",
               "original": "Bald prangt, den Morgen zu verkünden,",
-              "literal": "Soon shines, the morning to announce,",
+              "literal": "Soon shines, to announce the morning,",
               "tokens": [
                 {
                   "word": "prangt",
@@ -14749,7 +14749,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c1_l7",
               "original": "dann ist die Erd' ein Himmelreich,",
-              "literal": "then is the earth a kingdom-of-heaven,",
+              "literal": "then the earth is a kingdom of heaven,",
               "tokens": [
                 {
                   "word": "Himmelreich",
@@ -14762,7 +14762,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c1_l8",
               "original": "und Sterbliche den Göttern gleich.",
-              "literal": "and mortals to the gods equal.",
+              "literal": "and mortals are equal to the gods.",
               "tokens": [
                 {
                   "word": "Sterbliche",
@@ -14838,7 +14838,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c4_l1",
               "original": "Sie ist von Sinnen! –",
-              "literal": "She is out of senses [insane with grief]! –",
+              "literal": "She is out of her senses! –",
               "tokens": [
                 {
                   "word": "von Sinnen",
@@ -14859,7 +14859,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c5_l1",
               "original": "Sie quält verschmähter Liebe Leiden,",
-              "literal": "Her torments spurned love's suffering [the pain of unrequited love],",
+              "literal": "The suffering of spurned love torments her,",
               "tokens": [
                 {
                   "word": "verschmähter Liebe",
@@ -14879,7 +14879,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c5_l2",
               "original": "laßt uns der Armen Trost bereiten! –",
-              "literal": "let us for-the poor-one comfort prepare!",
+              "literal": "let us prepare comfort for the poor girl!",
               "tokens": [
                 {
                   "word": "der Armen",
@@ -14924,7 +14924,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c5_l4",
               "original": "O wäre nur ihr Jüngling da! –",
-              "literal": "O were only her youth here [if only Tamino were here]! –",
+              "literal": "O if only her youth were here! –",
               "tokens": [
                 {
                   "word": "wäre nur",
@@ -14937,7 +14937,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c5_l5",
               "original": "Sie kommt, laßt uns beiseite geh'n,",
-              "literal": "She comes, let us aside go,",
+              "literal": "She comes, let us step aside,",
               "tokens": [
                 {
                   "word": "beiseite",
@@ -14950,7 +14950,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c5_l6",
               "original": "damit wir, was sie mache, seh'n.",
-              "literal": "so that we, what she does, see.",
+              "literal": "so that we may see what she does.",
               "tokens": [
                 {
                   "word": "damit",
@@ -14991,7 +14991,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c7_l1",
               "original": "Du also bist mein Bräutigam –",
-              "literal": "You thus are my bridegroom [addressing the dagger] –",
+              "literal": "You, then, are my bridegroom –",
               "tokens": [
                 {
                   "word": "Bräutigam",
@@ -15045,7 +15045,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c8_l2",
               "original": "Die Arme ist dem Wahnsinn nah! –",
-              "literal": "The poor-girl is to madness near!",
+              "literal": "The poor girl is near madness!",
               "tokens": [
                 {
                   "word": "dem Wahnsinn nah",
@@ -15084,7 +15084,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c9_l2",
               "original": "bald werden wir vermählet sein!",
-              "literal": "soon will we wedded be!",
+              "literal": "soon we will be wedded!",
               "tokens": [
                 {
                   "word": "vermählet sein",
@@ -15104,7 +15104,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c10_l1",
               "original": "Wahnsinn tobt ihr im Gehirne –",
-              "literal": "Madness rages to her in the brain [madness rages in her mind] –",
+              "literal": "Madness rages in her brain –",
               "tokens": [
                 {
                   "word": "Wahnsinn",
@@ -15164,7 +15164,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c11_l1",
               "original": "Holdes Mädchen, sieh uns an!",
-              "literal": "Gracious maiden, look-at us!",
+              "literal": "Gracious maiden, look at us!",
               "tokens": [
                 {
                   "word": "sieh ... an",
@@ -15197,7 +15197,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c12_l2",
               "original": "den ich nimmermehr kann hassen,",
-              "literal": "whom I nevermore can hate,",
+              "literal": "whom I can nevermore hate,",
               "tokens": [
                 {
                   "word": "den",
@@ -15216,7 +15216,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c12_l3",
               "original": "seine Traute kann verlassen! –",
-              "literal": "his betrothed can abandon! –",
+              "literal": "can abandon his betrothed! –",
               "tokens": [
                 {
                   "word": "seine Traute",
@@ -15244,7 +15244,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c13_l1",
               "original": "Dies gab meine Mutter mir –",
-              "literal": "This gave my mother to me [referring to the dagger] –",
+              "literal": "My mother gave me this –",
               "tokens": [
                 {
                   "word": "Dies gab",
@@ -15264,7 +15264,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c14_l1",
               "original": "Selbstmord strafet Gott an dir! –",
-              "literal": "Suicide punishes God on you [God will punish suicide in you]! –",
+              "literal": "God punishes suicide in you! –",
               "tokens": [
                 {
                   "word": "strafet ... an",
@@ -15284,7 +15284,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c15_l1",
               "original": "Lieber durch dies Eisen sterben,",
-              "literal": "Rather through this iron die,",
+              "literal": "Rather die by this iron,",
               "tokens": [
                 {
                   "word": "Lieber",
@@ -15303,7 +15303,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c15_l2",
               "original": "als durch Liebesgram verderben. –",
-              "literal": "than through love's-grief perish. –",
+              "literal": "than perish from love's grief. –",
               "tokens": [
                 {
                   "word": "Liebesgram",
@@ -15361,7 +15361,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c16_l1",
               "original": "Mädchen! willst du mit uns geh'n?",
-              "literal": "Maiden! Will you with us go?"
+              "literal": "Maiden! Will you go with us?"
             }
           ]
         },
@@ -15443,12 +15443,12 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c19_l1",
               "original": "Ha! Unglückliche, halt ein!",
-              "literal": "Ha! Unhappy-girl, stop!"
+              "literal": "Ha! Unhappy girl, stop!"
             },
             {
               "id": "a2_s12_c19_l2",
               "original": "Sollte dies dein Jüngling sehen,",
-              "literal": "Should this your youth see [if your youth were to see this],",
+              "literal": "If your youth were to see this,",
               "tokens": [
                 {
                   "word": "Sollte ... sehen",
@@ -15461,7 +15461,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c19_l3",
               "original": "würde er vor Gram vergehen,",
-              "literal": "would he from grief perish,",
+              "literal": "he would perish from grief,",
               "tokens": [
                 {
                   "word": "vor Gram vergehen",
@@ -15496,7 +15496,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c20_l1",
               "original": "Was? er fühlte Gegenliebe?",
-              "literal": "What? He felt mutual-love [reciprocal love]?",
+              "literal": "What? He felt mutual love?",
               "tokens": [
                 {
                   "word": "Gegenliebe",
@@ -15509,7 +15509,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c20_l2",
               "original": "und verbarg mir seine Triebe –",
-              "literal": "and hid from me his impulses [concealed his feelings from me] –",
+              "literal": "and hid his feelings from me –",
               "tokens": [
                 {
                   "word": "verbarg",
@@ -15547,7 +15547,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c21_l1",
               "original": "Dieses müssen wir verschweigen,",
-              "literal": "This must we keep-silent [about],",
+              "literal": "We must keep silent about this,",
               "tokens": [
                 {
                   "word": "verschweigen",
@@ -15561,7 +15561,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c21_l2",
               "original": "doch wir wollen ihn dir zeigen,",
-              "literal": "yet we will him to you show,",
+              "literal": "yet we will show him to you,",
               "tokens": [
                 {
                   "word": "dir zeigen",
@@ -15574,7 +15574,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c21_l3",
               "original": "und du wirst mit Staunen seh'n,",
-              "literal": "and you will with astonishment see,",
+              "literal": "and you will see with astonishment",
               "tokens": [
                 {
                   "word": "mit Staunen",
@@ -15587,7 +15587,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c21_l4",
               "original": "daß er dir sein Herz geweiht,",
-              "literal": "that he to you his heart consecrated [has consecrated],",
+              "literal": "that he has consecrated his heart to you,",
               "tokens": [
                 {
                   "word": "geweiht",
@@ -15600,7 +15600,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c21_l5",
               "original": "und den Tod für dich nicht scheut!",
-              "literal": "and death for you not dreads!",
+              "literal": "and does not dread death for you!",
               "tokens": [
                 {
                   "word": "scheut",
@@ -15613,7 +15613,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c21_l6",
               "original": "Komm, wir wollen zu ihm geh'n.",
-              "literal": "Come, we will to him go."
+              "literal": "Come, we will go to him."
             }
           ]
         },
@@ -15625,7 +15625,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c22_l1",
               "original": "Führt mich hin, ich möcht' ihn seh'n.",
-              "literal": "Lead me thither, I would like him to-see.",
+              "literal": "Lead me there, I would like to see him.",
               "tokens": [
                 {
                   "word": "möcht' ihn seh'n",
@@ -15645,7 +15645,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c23_l1",
               "original": "Zwei Herzen, die von Liebe brennen,",
-              "literal": "Two hearts, which with love burn,",
+              "literal": "Two hearts that burn with love",
               "tokens": [
                 {
                   "word": "brennen von",
@@ -15658,12 +15658,12 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c23_l2",
               "original": "kann Menschenohnmacht niemals trennen. –",
-              "literal": "can human-weakness never separate. –"
+              "literal": "human weakness can never separate. –"
             },
             {
               "id": "a2_s12_c23_l3",
               "original": "Verloren ist der Feinde Müh',",
-              "literal": "Lost [wasted] is the enemies' labor,",
+              "literal": "Wasted is the enemies' labor,",
               "tokens": [
                 {
                   "word": "der Feinde Müh'",
@@ -15707,7 +15707,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c1_l1",
               "original": "Der, welcher wandert diese Straße voll Beschwerden,",
-              "literal": "He, who wanders this path full of-hardships,",
+              "literal": "He who wanders this path full of hardships",
               "tokens": [
                 {
                   "word": "Der, welcher",
@@ -15738,7 +15738,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c1_l3",
               "original": "Wenn er des Todes Schrecken überwinden kann,",
-              "literal": "If he of-death terror overcome can,"
+              "literal": "If he can overcome the terror of death,"
             },
             {
               "id": "a2_s13_c1_l4",
@@ -15748,7 +15748,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c1_l5",
               "original": "Erleuchtet wird er dann im Stande sein,",
-              "literal": "Enlightened will he then capable be,",
+              "literal": "Enlightened, he will then be capable",
               "tokens": [
                 {
                   "word": "Erleuchtet",
@@ -15768,7 +15768,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c1_l6",
               "original": "sich den Mysterien der Isis ganz zu weih'n.",
-              "literal": "himself to the mysteries of Isis entirely to consecrate.",
+              "literal": "of consecrating himself entirely to the mysteries of Isis.",
               "tokens": [
                 {
                   "word": "Mysterien",
@@ -15794,7 +15794,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c2_l1",
               "original": "Mich schreckt kein Tod, als Mann zu handeln,",
-              "literal": "Me frightens no death, as a-man to act,",
+              "literal": "No death frightens me from acting as a man,",
               "tokens": [
                 {
                   "word": "Mich schreckt kein Tod",
@@ -15807,12 +15807,12 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c2_l2",
               "original": "den Weg der Tugend fortzuwandeln! –",
-              "literal": "the path of virtue onward-to-traverse! –"
+              "literal": "from traversing onward the path of virtue! –"
             },
             {
               "id": "a2_s13_c2_l3",
               "original": "Schließt mir des Schreckens Pforte auf –",
-              "literal": "Unlock for me terror's portal up –",
+              "literal": "Unlock terror's portal for me –",
               "tokens": [
                 {
                   "word": "des Schreckens Pforte",
@@ -15847,7 +15847,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c4_l1",
               "original": "Tamino halt! ich muß dich sehn!",
-              "literal": "Tamino halt! I must you see!"
+              "literal": "Tamino, halt! I must see you!"
             }
           ]
         },
@@ -15892,7 +15892,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c7_l1",
               "original": "Wohl mir, nun kann sie mit mir geh'n!",
-              "literal": "Well to me, now can she with me go [joy to me, now she can accompany me]!",
+              "literal": "Joy to me, now she can go with me!",
               "tokens": [
                 {
                   "word": "Wohl mir",
@@ -15906,7 +15906,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c7_l2",
               "original": "Nun trennet uns kein Schicksal mehr,",
-              "literal": "Now separates us no fate more [no fate can part us anymore],",
+              "literal": "Now no fate separates us anymore,",
               "tokens": [
                 {
                   "word": "trennet",
@@ -15925,7 +15925,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c7_l3",
               "original": "wenn auch der Tod beschieden wär'.",
-              "literal": "even if death decreed were."
+              "literal": "even if death were decreed."
             }
           ]
         },
@@ -15937,7 +15937,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c8_l1",
               "original": "Wohl dir, nun kann sie mit dir geh'n!",
-              "literal": "Joy to you, now can she with you go!",
+              "literal": "Joy to you, now she can go with you!",
               "tokens": [
                 {
                   "word": "Wohl dir",
@@ -15955,7 +15955,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c8_l3",
               "original": "wenn auch der Tod beschieden wär'.",
-              "literal": "even if death decreed were."
+              "literal": "even if death were decreed."
             }
           ]
         },
@@ -15967,7 +15967,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c9_l1",
               "original": "Ist mir erlaubt mit ihr zu sprechen? –",
-              "literal": "Is to me permitted with her to speak? –"
+              "literal": "Am I permitted to speak with her? –"
             }
           ]
         },
@@ -15991,17 +15991,17 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c11_l1",
               "original": "Welch Glück, wenn wir uns wiederseh'n,",
-              "literal": "What happiness, when we each-other see again,"
+              "literal": "What happiness when we see each other again,"
             },
             {
               "id": "a2_s13_c11_l2",
               "original": "froh Hand in Hand in Tempel geh'n.",
-              "literal": "joyfully hand in hand into [the] temple go."
+              "literal": "joyfully go hand in hand into the temple."
             },
             {
               "id": "a2_s13_c11_l3",
               "original": "Ein Weib, das Nacht und Tod nicht scheut,",
-              "literal": "A woman, who night and death not dreads,",
+              "literal": "A woman who does not dread night and death",
               "tokens": [
                 {
                   "word": "scheut",
@@ -16026,17 +16026,17 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c12_l1",
               "original": "Welch Glück, wenn wir euch wiederseh'n,",
-              "literal": "What happiness, when we you see again,"
+              "literal": "What happiness when we see you again,"
             },
             {
               "id": "a2_s13_c12_l2",
               "original": "froh Hand in Hand in Tempel geh'n.",
-              "literal": "joyfully hand in hand into [the] temple go."
+              "literal": "joyfully go hand in hand into the temple."
             },
             {
               "id": "a2_s13_c12_l3",
               "original": "Ein Weib, das Nacht und Tod nicht scheut,",
-              "literal": "A woman, who night and death not dreads,",
+              "literal": "A woman who does not dread night and death",
               "tokens": [
                 {
                   "word": "scheut",
@@ -16086,7 +16086,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c15_l2",
               "original": "Hier sind die Schreckenspforten,",
-              "literal": "Here are the portals-of-terror,",
+              "literal": "Here are the portals of terror",
               "tokens": [
                 {
                   "word": "Schreckenspforten",
@@ -16099,7 +16099,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c15_l3",
               "original": "die Not und Tod mir dräu'n.",
-              "literal": "which peril and death to me threaten.",
+              "literal": "that threaten me with peril and death.",
               "tokens": [
                 {
                   "word": "dräu'n",
@@ -16119,7 +16119,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c16_l1",
               "original": "Ich werde aller Orten",
-              "literal": "I will at-all places [everywhere]",
+              "literal": "I will everywhere",
               "tokens": [
                 {
                   "word": "aller Orten",
@@ -16133,7 +16133,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c16_l2",
               "original": "an deiner Seite sein. –",
-              "literal": "at your side be. –"
+              "literal": "be at your side. –"
             },
             {
               "id": "a2_s13_c16_l3",
@@ -16165,7 +16165,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c17_l1",
               "original": "Sie mag den Weg mit Rosen streu'n,",
-              "literal": "She may the path with roses strew,",
+              "literal": "She may strew the path with roses,",
               "tokens": [
                 {
                   "word": "mit Rosen streu'n",
@@ -16178,7 +16178,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c17_l2",
               "original": "weil Rosen stets bei Dornen sein.",
-              "literal": "because roses always with thorns are.",
+              "literal": "because roses are always with thorns.",
               "tokens": [
                 {
                   "word": "stets bei Dornen",
@@ -16198,7 +16198,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c17_l3",
               "original": "Spiel du die Zauberflöte an,",
-              "literal": "Play you the magic-flute on [begin playing],",
+              "literal": "Begin playing the magic flute,",
               "tokens": [
                 {
                   "word": "anspielen",
@@ -16224,7 +16224,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c17_l5",
               "original": "Es schnitt in einer Zauberstunde",
-              "literal": "There carved in a magic-hour",
+              "literal": "In a magic hour my father",
               "tokens": [
                 {
                   "word": "schnitt",
@@ -16243,7 +16243,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c17_l6",
               "original": "mein Vater sie aus tiefstem Grunde",
-              "literal": "my father it [the flute] out of deepest ground",
+              "literal": "carved it out of the deepest heart",
               "tokens": [
                 {
                   "word": "aus tiefstem Grunde",
@@ -16256,7 +16256,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c17_l7",
               "original": "der tausendjähr'gen Eiche aus",
-              "literal": "of the thousand-year-old oak out"
+              "literal": "of the thousand-year-old oak"
             },
             {
               "id": "a2_s13_c17_l8",
@@ -16266,7 +16266,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c17_l9",
               "original": "Nun komm und spiel die Flöte an!",
-              "literal": "Now come and play the flute on!"
+              "literal": "Now come and play the flute!"
             },
             {
               "id": "a2_s13_c17_l10",
@@ -16283,7 +16283,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c18_l1",
               "original": "Wir wandeln durch des Tones Macht",
-              "literal": "We walk through of the tone power [through the power of music]",
+              "literal": "We walk through the power of music",
               "tokens": [
                 {
                   "word": "des Tones Macht",
@@ -16297,7 +16297,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c18_l2",
               "original": "froh durch des Todes düst're Nacht.",
-              "literal": "joyfully through of-death gloomy night.",
+              "literal": "joyfully through death's gloomy night.",
               "tokens": [
                 {
                   "word": "des Todes düst're Nacht",
@@ -16317,12 +16317,12 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c19_l1",
               "original": "Ihr wandelt durch des Tones Macht",
-              "literal": "You walk through of the tone power"
+              "literal": "You walk through the power of music"
             },
             {
               "id": "a2_s13_c19_l2",
               "original": "froh durch des Todes düst're Nacht.",
-              "literal": "joyfully through of-death gloomy night.",
+              "literal": "joyfully through death's gloomy night.",
               "tokens": [
                 {
                   "word": "des Todes düst're Nacht",
@@ -16350,7 +16350,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c21_l1",
               "original": "Wir wandelten durch Feuergluten,",
-              "literal": "We walked through fire-glows [flames of fire],",
+              "literal": "We walked through glowing flames of fire,",
               "tokens": [
                 {
                   "word": "wandelten",
@@ -16374,7 +16374,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c21_l3",
               "original": "dein Ton sei Schutz in Wasserfluten,",
-              "literal": "may your sound be protection in floods-of-water,",
+              "literal": "may your sound be protection in floods of water,",
               "tokens": [
                 {
                   "word": "sei Schutz",
@@ -16387,7 +16387,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c21_l4",
               "original": "so wie er es im Feuer war.",
-              "literal": "just as it it in fire was."
+              "literal": "just as it was in the fire."
             }
           ]
         },
@@ -16444,7 +16444,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c24_l3",
               "original": "Der Isis Weihe ist nun dein!",
-              "literal": "Of Isis consecration is now yours!",
+              "literal": "Isis's consecration is now yours!",
               "tokens": [
                 {
                   "word": "Der Isis Weihe",
@@ -16457,7 +16457,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c24_l4",
               "original": "Kommt, kommt, tretet in den Tempel ein.",
-              "literal": "Come, come, enter into the temple in."
+              "literal": "Come, come, enter into the temple."
             }
           ]
         },
@@ -16500,7 +16500,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c2_l1",
               "original": "Weibchen! Täubchen! meine Schöne! –",
-              "literal": "Little wife! Little dove! My fair-one! –"
+              "literal": "Little wife! Little dove! My fair one! –"
             },
             {
               "id": "a2_s14_c2_l2",
@@ -16538,7 +16538,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c2_l7",
               "original": "seit ich das schöne Weibchen sah,",
-              "literal": "since I the beautiful little-woman saw,",
+              "literal": "since I saw the beautiful little woman,",
               "tokens": [
                 {
                   "word": "sah",
@@ -16551,7 +16551,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c2_l8",
               "original": "so brennt's im Herzenskämmerlein,",
-              "literal": "so burns it in the little-chamber-of the-heart,",
+              "literal": "it burns in the little chamber of my heart,",
               "tokens": [
                 {
                   "word": "Herzenskämmerlein",
@@ -16577,7 +16577,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c2_l10",
               "original": "Papagena! Herzensweibchen!",
-              "literal": "Papagena! Little wife-of my-heart!"
+              "literal": "Papagena! Little wife of my heart!"
             },
             {
               "id": "a2_s14_c2_l11",
@@ -16597,7 +16597,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c2_l14",
               "original": "Sterben macht der Lieb' ein End,",
-              "literal": "Dying makes of-love an end [death puts an end to love],",
+              "literal": "Dying puts an end to love,",
               "tokens": [
                 {
                   "word": "Sterben",
@@ -16616,7 +16616,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c2_l15",
               "original": "wenn's im Herzen noch so brennt.",
-              "literal": "even if it in the heart ever so burns.",
+              "literal": "even if it burns ever so much in the heart.",
               "tokens": [
                 {
                   "word": "noch so",
@@ -16638,7 +16638,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c3_l1",
               "original": "Diesen Baum da will ich zieren,",
-              "literal": "This tree there will I adorn [by hanging from it],",
+              "literal": "This tree there I will adorn,",
               "tokens": [
                 {
                   "word": "zieren",
@@ -16652,7 +16652,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c3_l2",
               "original": "mir an ihm den Hals zuschnüren,",
-              "literal": "for myself on it the neck to-throttle [hang myself from it],",
+              "literal": "tie my neck to it,",
               "tokens": [
                 {
                   "word": "zuschnüren",
@@ -16665,7 +16665,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c3_l3",
               "original": "weil das Leben mir mißfällt,",
-              "literal": "because life to me displeases,"
+              "literal": "because life displeases me,"
             },
             {
               "id": "a2_s14_c3_l4",
@@ -16688,7 +16688,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c3_l6",
               "original": "mir kein schönes Kind zubandelst,",
-              "literal": "to me no pretty child tie-up-with [grant me no pretty lass],",
+              "literal": "grant me no pretty lass,",
               "tokens": [
                 {
                   "word": "zubandeln",
@@ -16712,7 +16712,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c3_l9",
               "original": "Will sich eine um mich Armen,",
-              "literal": "Will one [of you] on me poor-fellow,",
+              "literal": "Will one of you have mercy on me, poor fellow,",
               "tokens": [
                 {
                   "word": "um mich Armen",
@@ -16750,7 +16750,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c3_l11",
               "original": "wohl, so laß ich's diesmal sein!",
-              "literal": "well, then let I it this-time be [I'll skip it this time]!",
+              "literal": "well, then I'll skip it this time!",
               "tokens": [
                 {
                   "word": "sein lassen",
@@ -16803,7 +16803,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c3_l15",
               "original": "Papageno frisch hinauf,",
-              "literal": "Papageno briskly up [onto the branch],",
+              "literal": "Papageno, briskly up,",
               "tokens": [
                 {
                   "word": "frisch hinauf",
@@ -16816,7 +16816,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c3_l16",
               "original": "ende deinen Lebenslauf.",
-              "literal": "end your course-of-life."
+              "literal": "end your course of life."
             },
             {
               "id": "a2_s14_c3_l17",
@@ -16845,7 +16845,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c4_l2",
               "original": "Nun wohlan! es bleibt dabei!",
-              "literal": "Now well-then! It stays as agreed!"
+              "literal": "Now well then! It stays as agreed!"
             },
             {
               "id": "a2_s14_c4_l3",
@@ -16918,7 +16918,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c8_l1",
               "original": "So lasse deine Glöckchen klingen,",
-              "literal": "So let your little-bells chime,",
+              "literal": "So let your little bells chime,",
               "tokens": [
                 {
                   "word": "lasse ... klingen",
@@ -16931,7 +16931,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c8_l2",
               "original": "dies wird dein Weibchen zu dir bringen.",
-              "literal": "this will your little wife to you bring."
+              "literal": "this will bring your little wife to you."
             }
           ]
         },
@@ -16943,7 +16943,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c9_l1",
               "original": "Ich Narr vergaß der Zauberdinge!",
-              "literal": "I fool forgot the magic-things!",
+              "literal": "I fool forgot the magic things!",
               "tokens": [
                 {
                   "word": "Ich Narr",
@@ -16977,7 +16977,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c10_l2",
               "original": "ich muß mein liebes Mädchen seh'n!",
-              "literal": "I must my dear girl see!"
+              "literal": "I must see my dear girl!"
             }
           ]
         },
@@ -16991,7 +16991,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c11_l1",
               "original": "Klinget, Glöckchen, klinget,",
-              "literal": "Chime, little-bells, chime,"
+              "literal": "Chime, little bells, chime,"
             },
             {
               "id": "a2_s14_c11_l2",
@@ -17009,7 +17009,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c11_l3",
               "original": "Klinget, Glöckchen, klinget,",
-              "literal": "Chime, little-bells, chime,"
+              "literal": "Chime, little bells, chime,"
             },
             {
               "id": "a2_s14_c11_l4",
@@ -17019,7 +17019,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c11_l5",
               "original": "Klinget, Glöckchen, klinget,",
-              "literal": "Chime, little-bells, chime,"
+              "literal": "Chime, little bells, chime,"
             },
             {
               "id": "a2_s14_c11_l6",
@@ -17046,7 +17046,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c12_l1",
               "original": "Nun Papageno, sieh dich um!",
-              "literal": "Now Papageno, look yourself around [turn around]!",
+              "literal": "Now Papageno, look around!",
               "tokens": [
                 {
                   "word": "sieh dich um",
@@ -17143,7 +17143,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c19_l1",
               "original": "Nun so sei mein Herzenstäubchen!",
-              "literal": "Now then be my heart's-little dove!"
+              "literal": "Now then be my heart's little dove!"
             }
           ]
         },
@@ -17168,7 +17168,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c20_l2",
               "original": "wenn die Götter uns bedenken,",
-              "literal": "if the gods us remember [bless us],",
+              "literal": "when the gods bless us,",
               "tokens": [
                 {
                   "word": "bedenken",
@@ -17181,7 +17181,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c20_l3",
               "original": "uns'rer Liebe Kinder schenken,",
-              "literal": "to-our love children bestow,",
+              "literal": "bestow children upon our love,",
               "tokens": [
                 {
                   "word": "uns'rer Liebe",
@@ -17300,7 +17300,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c27_l1",
               "original": "Es ist das höchste der Gefühle,",
-              "literal": "It is the highest of feelings [supreme bliss],",
+              "literal": "It is the highest of feelings,",
               "tokens": [
                 {
                   "word": "höchste der Gefühle",
@@ -17327,7 +17327,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c27_l3",
               "original": "der Eltern Segen werden sein!",
-              "literal": "the parents' blessing will be!"
+              "literal": "will be the parents' blessing!"
             }
           ]
         },
@@ -17361,7 +17361,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s15_c1_l2",
               "original": "bald dringen wir im Tempel ein!",
-              "literal": "soon force we [our way] in [the] temple in!"
+              "literal": "soon we will force our way into the temple!"
             }
           ]
         },
@@ -17378,7 +17378,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s15_c2_l2",
               "original": "bald dringen wir in Tempel ein!",
-              "literal": "soon force we into [the] temple in!"
+              "literal": "soon we will force our way into the temple!"
             }
           ]
         },
@@ -17390,12 +17390,12 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s15_c3_l1",
               "original": "Doch Fürstin! halte Wort! erfülle!",
-              "literal": "Yet sovereign-lady! Keep word! Fulfill!"
+              "literal": "Yet sovereign lady! Keep your word! Fulfill it!"
             },
             {
               "id": "a2_s15_c3_l2",
               "original": "Dein Kind muß meine Gattin sein! –",
-              "literal": "Your child must my spouse be! –"
+              "literal": "Your child must be my spouse! –"
             }
           ]
         },
@@ -17412,7 +17412,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s15_c4_l2",
               "original": "mein Kind soll deine Gattin sein!",
-              "literal": "my child shall your spouse be!"
+              "literal": "my child shall be your spouse!"
             }
           ]
         },
@@ -17424,7 +17424,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s15_c5_l1",
               "original": "Ihr Kind soll deine Gattin sein!",
-              "literal": "Her child shall your spouse be!"
+              "literal": "Her child shall be your spouse!"
             }
           ]
         },
@@ -17444,7 +17444,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s15_c7_l1",
               "original": "Doch still, ich höre schrecklich Rauschen,",
-              "literal": "Yet quiet, I hear a-terrible rushing-noise,",
+              "literal": "Yet quiet, I hear a terrible rushing noise,",
               "tokens": [
                 {
                   "word": "schrecklich Rauschen",
@@ -17457,7 +17457,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s15_c7_l2",
               "original": "wie Donnerton und Wasserfall. –",
-              "literal": "like thunder-sound and waterfall. –"
+              "literal": "like thunder and a waterfall. –"
             }
           ]
         },
@@ -17469,7 +17469,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s15_c8_l1",
               "original": "Ja, fürchterlich ist dieses Rauschen,",
-              "literal": "Yes, terrifying is this rushing-sound,",
+              "literal": "Yes, terrifying is this rushing sound,",
               "tokens": [
                 {
                   "word": "fürchterlich",
@@ -17494,7 +17494,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s15_c9_l1",
               "original": "Nun sind sie in des Tempels Hallen.",
-              "literal": "Now are they in of the temple halls [in the halls of the temple].",
+              "literal": "Now they are in the halls of the temple.",
               "tokens": [
                 {
                   "word": "des Tempels Hallen",
@@ -17514,7 +17514,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s15_c10_l1",
               "original": "Dort wollen wir sie überfallen,",
-              "literal": "There want we them to-ambush,",
+              "literal": "There we want to ambush them,",
               "tokens": [
                 {
                   "word": "überfallen",
@@ -17527,7 +17527,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s15_c10_l2",
               "original": "die Frömmler tilgen von der Erd'",
-              "literal": "the hypocrites/bigots eradicate from the earth",
+              "literal": "eradicate the hypocrites from the earth",
               "tokens": [
                 {
                   "word": "Frömmler",
@@ -17546,7 +17546,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s15_c10_l3",
               "original": "mit Feuersglut und mächt'gem Schwert!",
-              "literal": "with fire's-glow and mighty sword!"
+              "literal": "with fire's glow and mighty sword!"
             }
           ]
         },
@@ -17573,7 +17573,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s15_c11_l2",
               "original": "sei uns'rer Rache Opfer gebracht!",
-              "literal": "be to-our vengeance sacrifice brought!"
+              "literal": "be our vengeance's sacrifice brought!"
             }
           ]
         },
@@ -17640,7 +17640,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s15_c14_l4",
               "original": "erschlichene Macht!",
-              "literal": "sneakily-gained power!"
+              "literal": "sneakily gained power!"
             }
           ]
         },
