@@ -397,6 +397,36 @@ export const getBestVoiceForLanguage = (language: SupportedLanguage, requestedGe
   return scored[0]?.voice || matchingVoices[0];
 };
 
+const MUTE_STORAGE_KEY = 'libretto_muted';
+
+export const getMuted = (): boolean => {
+  if (typeof window === 'undefined') return false;
+  try {
+    return localStorage.getItem(MUTE_STORAGE_KEY) === 'true';
+  } catch {
+    return false;
+  }
+};
+
+export const stopSpeech = (): void => {
+  if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+    window.speechSynthesis.cancel();
+  }
+};
+
+export const setMuted = (muted: boolean): void => {
+  if (typeof window !== 'undefined') {
+    try {
+      localStorage.setItem(MUTE_STORAGE_KEY, muted ? 'true' : 'false');
+    } catch {
+      // ignore storage errors
+    }
+  }
+  if (muted) {
+    stopSpeech();
+  }
+};
+
 export const speakText = (
   text: string, 
   language: SupportedLanguage, 
@@ -405,6 +435,9 @@ export const speakText = (
   fallbackPhoneticText?: string,
   gender?: 'male' | 'female'
 ): boolean => {
+  if (getMuted()) {
+    return false;
+  }
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
     console.warn('[Libretto TTS] Speech synthesis not supported');
     return false;

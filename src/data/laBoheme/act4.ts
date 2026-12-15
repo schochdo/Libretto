@@ -919,7 +919,7 @@ export const laBohemeAct4: Act = {
             {
               "id": "a4_s1_c14_l9",
               "original": "vien sul mio cuor!",
-              "literal": "come upon my heart!",
+              "literal": "come to my heart!",
               "tokens": [
                 {
                   "word": "vien",
@@ -950,7 +950,7 @@ export const laBohemeAct4: Act = {
             {
               "id": "a4_s1_c14_l10",
               "original": "Sul mio cuor morto, poich'è morto amor.)",
-              "literal": "Upon my dead heart, since love is dead.)",
+              "literal": "On my dead heart, since love is dead.)",
               "tokens": [
                 {
                   "word": "Sul",
@@ -2507,7 +2507,7 @@ export const laBohemeAct4: Act = {
             {
               "id": "a4_s2_c20_l1",
               "original": "Porgimi il nappo.",
-              "literal": "Hand me the goblet.",
+              "literal": "Hand me the cup.",
               "tokens": [
                 {
                   "word": "Porgimi",
@@ -3206,7 +3206,7 @@ export const laBohemeAct4: Act = {
             {
               "id": "a4_s2_c41_l1",
               "original": "Vezzosa damigella...",
-              "literal": "Charming damsel...",
+              "literal": "Charming young lady...",
               "tokens": [
                 {
                   "word": "Vezzosa",
@@ -3865,7 +3865,7 @@ export const laBohemeAct4: Act = {
       "title": "C'è Mimì!",
       "titleTranslation": "Mimì is here!",
       "originalDescription": "La porta si spalanca: Musetta annuncia concitata che Mimì, stremata e morente, non ha la forza di salire le scale. Rodolfo e Marcello accorrono e la adagiano amorevolmente sul letto.",
-      "description": "The door bursts open: Musetta frantically announces that Mimì, exhausted and dying, does not have the strength to climb the stairs. Rodolfo and Marcello rush out and tenderly lay her upon the bed.",
+      "description": "The door bursts open: Musetta frantically announces that Mimì, exhausted and dying, does not have the strength to climb the stairs. Rodolfo and Marcello rush out and tenderly lay her on the bed.",
       "cues": [
         {
           "id": "a4_s3_c1",
@@ -5463,7 +5463,7 @@ export const laBohemeAct4: Act = {
             {
               "id": "a4_s3_c22_l6",
               "original": "sorridenti a Mimì.",
-              "literal": "smiling upon Mimì.",
+              "literal": "smiling at Mimì.",
               "tokens": [
                 {
                   "word": "sorridenti",
@@ -5487,7 +5487,7 @@ export const laBohemeAct4: Act = {
             }
           ],
           "stageDirection": "Vedendo gli amici di Rodolfo, li chiama per nome: essi accorrono premurosi presso di lei.; sorridendo",
-          "stageDirectionTranslation": "Seeing Rodolfo's friends, calls them by name: they hasten solicitously to her; smiling"
+          "stageDirectionTranslation": "Seeing Rodolfo's friends, she calls them by name: they hurry eagerly to her; smiling"
         },
         {
           "id": "a4_s3_c23",
@@ -7266,7 +7266,7 @@ export const laBohemeAct4: Act = {
             }
           ],
           "stageDirection": "intenerito e carezzevole; Si leva di dove l'aveva riposta, sul cuore, la cuffietta di Mimì e gliela porge.",
-          "stageDirectionTranslation": "tender and caressing; Takes from where he had kept it upon his heart Mimì's little bonnet and offers it to her."
+          "stageDirectionTranslation": "tender and caressing; Takes Mimì's little bonnet from where he had kept it over his heart and offers it to her."
         },
         {
           "id": "a4_s5_c7",
@@ -7386,7 +7386,7 @@ export const laBohemeAct4: Act = {
             }
           ],
           "stageDirection": "gaiamente; Tende a Rodolfo la testa, questi le mette la cuffietta. Mimì fa sedere presso a lei Rodolfo e rimane colla testa appoggiata sul petto di lui.",
-          "stageDirectionTranslation": "cheerfully; Holds out her head to Rodolfo, who puts the bonnet on her. Mimì makes Rodolfo sit beside her and remains with her head resting upon his chest."
+          "stageDirectionTranslation": "cheerfully; Holds out her head to Rodolfo, who puts the bonnet on her. Mimì has Rodolfo sit beside her and rests her head on his chest."
         },
         {
           "id": "a4_s5_c8",
@@ -8682,7 +8682,7 @@ export const laBohemeAct4: Act = {
             }
           ],
           "stageDirection": "Stende una mano a Rodolfo .; Rodolfo scoppia in pianto.; Mette le mani nel manicotto, si assopisce inclinando graziosamente la testa sul manicotto in atto di dormire.; Silenzio .",
-          "stageDirectionTranslation": "Reaches out a hand to Rodolfo; Rodolfo bursts into tears; Puts her hands into the muff, dozes off gracefully inclining her head upon the muff as if asleep; Silence."
+          "stageDirectionTranslation": "Reaches out a hand to Rodolfo; Rodolfo bursts into tears; Puts her hands into the muff, dozes off gently resting her head on the muff as if asleep; Silence."
         },
         {
           "id": "a4_s5_c29",
@@ -9424,7 +9424,7 @@ export const laBohemeAct4: Act = {
             }
           ],
           "stageDirection": "Si precipita al letto di Mimi, la solleva e scotendola grida colla massima disperazione: piangendo; Si getta sul corpo esanime di Mimì Musetta, spaventata corre al letto, getta un grido angoscioso, buttandosi ginocchioni e piangente ai piedi di Mimì dalla parte opposta di Rodolfo. Schaunard si abbandona accasciato su di una sedia a sinistra della scena. Colline va ai piedi del letto, rimanendo atterrito per la rapidità della catastrofe. Marcello singhiozza, volgendo le spalle al proscenio.",
-          "stageDirectionTranslation": "Rushes to Mimì's bed, lifts her up and shaking her cries out in the deepest despair; weeping; Throws himself upon Mimì's lifeless body. Musetta, terrified, runs to the bed with an anguished cry, throwing herself on her knees weeping at Mimì's feet on the opposite side from Rodolfo. Schaunard sinks overwhelmed into a chair on the left of the stage. Colline stands at the foot of the bed, stunned by the swiftness of the catastrophe. Marcello sobs, turning his back to the footlights."
+          "stageDirectionTranslation": "Rushes to Mimì's bed, lifts her up and shaking her cries out in the deepest despair; weeping; Throws himself onto Mimì's lifeless body. Musetta, terrified, runs to the bed with an anguished cry, dropping to her knees weeping at Mimì's feet on the opposite side from Rodolfo. Schaunard sinks overwhelmed into a chair on the left of the stage. Colline stands at the foot of the bed, stunned by how suddenly the tragedy struck. Marcello sobs, turning his back to the footlights."
         }
       ]
     }

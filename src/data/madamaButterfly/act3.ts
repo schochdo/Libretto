@@ -11,7 +11,7 @@ export const butterflyAct3: Act = {
       "title": "Oh eh! oh eh! / Dormi, amor mio (Il risveglio all'alba)",
       "titleTranslation": "Oh eh! oh eh! / Sleep, my love (Awakening at Dawn)",
       "originalDescription": "Dalla baia giungono all'alba i canti lontani dei marinai mentre Suzuki e il bimbo dormono esausti sul pavimento. Butterfly culla teneramente il figlio addormentato e lo porta nella stanza interna per farlo riposare.",
-      "description": "From the bay at dawn echo the distant songs of the sailors while Suzuki and the child sleep exhausted upon the floor. Butterfly tenderly cradles the sleeping boy and carries him to the inner chamber to rest.",
+      "description": "From the bay at dawn echo the distant songs of the sailors while Suzuki and the child sleep exhausted on the floor. Butterfly tenderly cradles the sleeping boy and carries him to the inner room to rest.",
       "cues": [
         {
           "id": "a3_s1_c1",
@@ -20,7 +20,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s1_c1_l1",
               "original": "Oh eh! oh eh!",
-              "literal": "Oh hey! Oh hey!",
+              "literal": "Ho, heave! Ho, heave!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -45,7 +45,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s1_c2_l1",
               "original": "Già il sole! Cio-cio-san...",
-              "literal": "Already the sun! Cio-cio-san...",
+              "literal": "Already the sun! Cio-Cio-San...",
               "tokens": [
                 {
                   "word": "Già",
@@ -130,7 +130,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c1_l1",
               "original": "Verrà, verrà, vedrai.",
-              "literal": "It will come, it will come, you'll see.",
+              "literal": "He will come, he will come, you'll see.",
               "tokens": [
                 {
                   "word": "Verrà",
@@ -161,7 +161,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c2_l1",
               "original": "Salite a riposare, affranta siete",
-              "literal": "Come up and rest, you are heartbroken",
+              "literal": "Go upstairs to rest, you are exhausted;",
               "tokens": [
                 {
                   "word": "Salite",
@@ -243,7 +243,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c3_l1",
               "original": "Dormi amor mio, dormi sul mio cor.",
-              "literal": "Sleep my love, sleep on my heart.",
+              "literal": "Sleep, my love, sleep upon my heart.",
               "tokens": [
                 {
                   "word": "Dormi",
@@ -292,7 +292,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c3_l2",
               "original": "Tu sei con Dio ed io col mio dolor...",
-              "literal": "You are with God and I with my pain...",
+              "literal": "You are with God, and I with my sorrow...",
               "tokens": [
                 {
                   "word": "Tu",
@@ -353,7 +353,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c3_l3",
               "original": "A te i rai degli astri d'or.",
-              "literal": "To you the rays of the golden stars.",
+              "literal": "For you, the rays of the golden stars.",
               "tokens": [
                 {
                   "word": "A",
@@ -402,7 +402,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c3_l4",
               "original": "Bimbo mio dormi!",
-              "literal": "My child, sleep!",
+              "literal": "My baby, sleep!",
               "tokens": [
                 {
                   "word": "Bimbo",
@@ -462,7 +462,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c5_l1",
               "original": "Dormi amor mio, dormi sul mio cor.",
-              "literal": "Sleep my love, sleep on my heart.",
+              "literal": "Sleep, my love, sleep upon my heart.",
               "tokens": [
                 {
                   "word": "Dormi",
@@ -511,7 +511,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c5_l2",
               "original": "Tu sei con Dio ed io col mio dolor.",
-              "literal": "You are with God and I with my pain.",
+              "literal": "You are with God, and I with my sorrow.",
               "tokens": [
                 {
                   "word": "Tu",
@@ -607,7 +607,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c7_l1",
               "original": "Chi sia?",
-              "literal": "Who is he?",
+              "literal": "Who could it be?",
               "tokens": [
                 {
                   "word": "Chi",
@@ -655,7 +655,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c9_l1",
               "original": "Stz!",
-              "literal": "Stz!",
+              "literal": "Shh!",
               "tokens": [
                 {
                   "word": "Stz",
@@ -676,7 +676,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c10_l1",
               "original": "Zitta! zitta!",
-              "literal": "Shut up! shut up!",
+              "literal": "Quiet! Quiet!",
               "tokens": [
                 {
                   "word": "Zitta",
@@ -703,7 +703,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c11_l1",
               "original": "Zitta! zitta!",
-              "literal": "Shut up! shut up!",
+              "literal": "Quiet! Quiet!",
               "tokens": [
                 {
                   "word": "Zitta",
@@ -730,7 +730,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c12_l1",
               "original": "Non la destar.",
-              "literal": "Don't wake her up.",
+              "literal": "Don't wake her.",
               "tokens": [
                 {
                   "word": "Non",
@@ -761,7 +761,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c13_l1",
               "original": "Era stanca sì tanto!",
-              "literal": "She was so tired!",
+              "literal": "She was so very tired!",
               "tokens": [
                 {
                   "word": "Era",
@@ -792,7 +792,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c13_l2",
               "original": "Vi stette ad aspettare tutta la notte col bimbo.",
-              "literal": "She waited there for you all night with the child.",
+              "literal": "She stayed up waiting for you all night with the child.",
               "tokens": [
                 {
                   "word": "Vi",
@@ -884,7 +884,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c15_l1",
               "original": "Non giunge da tre anni una nave nel porto,",
-              "literal": "Not a ship has arrived in the port for three years,",
+              "literal": "Not a ship has arrived in the harbor for three years",
               "tokens": [
                 {
                   "word": "Non",
@@ -945,7 +945,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c15_l2",
               "original": "che da lunge Butterfly",
-              "literal": "that from far away Butterfly",
+              "literal": "without Butterfly from afar",
               "tokens": [
                 {
                   "word": "che",
@@ -976,7 +976,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c15_l3",
               "original": "non ne scruti il color, la bandiera.",
-              "literal": "don't look at the color, the flag.",
+              "literal": "studying its colors, its flag.",
               "tokens": [
                 {
                   "word": "non",
@@ -1033,7 +1033,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c16_l1",
               "original": "Ve lo dissi?",
-              "literal": "Did I tell you?",
+              "literal": "Didn't I tell you?",
               "tokens": [
                 {
                   "word": "Ve",
@@ -1126,7 +1126,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c19_l1",
               "original": "Lo vedete,",
-              "literal": "You see it,",
+              "literal": "You see,",
               "tokens": [
                 {
                   "word": "Lo",
@@ -1145,7 +1145,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c19_l2",
               "original": "ier sera, la stanza volle sparger di fiori.",
-              "literal": "last night, the room wanted to scatter flowers.",
+              "literal": "last night, she insisted on scattering the room with flowers.",
               "tokens": [
                 {
                   "word": "ier",
@@ -1202,7 +1202,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c20_l1",
               "original": "Ve lo dissi?",
-              "literal": "Did I tell you?",
+              "literal": "Didn't I tell you?",
               "tokens": [
                 {
                   "word": "Ve",
@@ -1235,7 +1235,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c21_l1",
               "original": "Che pena!",
-              "literal": "How sad!",
+              "literal": "What agony!",
               "tokens": [
                 {
                   "word": "Che",
@@ -1260,7 +1260,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c22_l1",
               "original": "Chi c'è là fuori nel giardino?",
-              "literal": "Who's out there in the garden?",
+              "literal": "Who is out there in the garden?",
               "tokens": [
                 {
                   "word": "Chi",
@@ -1336,7 +1336,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c23_l1",
               "original": "Zitta!",
-              "literal": "Shut up!",
+              "literal": "Quiet!",
               "tokens": [
                 {
                   "word": "Zitta",
@@ -1357,7 +1357,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c24_l1",
               "original": "Chi è? chi è?",
-              "literal": "Who is she? who is she?",
+              "literal": "Who is she? Who is she?",
               "tokens": [
                 {
                   "word": "Chi",
@@ -1394,7 +1394,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c25_l1",
               "original": "Meglio dirle ogni cosa...",
-              "literal": "Better tell her everything...",
+              "literal": "Better to tell her everything...",
               "tokens": [
                 {
                   "word": "Meglio",
@@ -1433,7 +1433,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c26_l1",
               "original": "Chi è? chi è?",
-              "literal": "Who is she? who is she?",
+              "literal": "Who is she? Who is she?",
               "tokens": [
                 {
                   "word": "Chi",
@@ -1509,7 +1509,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c28_l1",
               "original": "Chi è? chi è?",
-              "literal": "Who is she? who is she?",
+              "literal": "Who is she? Who is she?",
               "tokens": [
                 {
                   "word": "Chi",
@@ -1548,7 +1548,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c29_l1",
               "original": "È sua moglie!",
-              "literal": "It's his wife!",
+              "literal": "She is his wife!",
               "tokens": [
                 {
                   "word": "È",
@@ -1581,7 +1581,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c30_l1",
               "original": "Anime sante degli avi!",
-              "literal": "Holy souls of the ancestors!",
+              "literal": "Blessed souls of the ancestors!",
               "tokens": [
                 {
                   "word": "Anime",
@@ -1612,7 +1612,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c30_l2",
               "original": "Alla piccina s'è spento il sol,",
-              "literal": "The sun has gone out for the little girl,",
+              "literal": "For the little one, the sun has gone out,",
               "tokens": [
                 {
                   "word": "Alla",
@@ -1706,7 +1706,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c31_l1",
               "original": "Scegliemmo quest'ora mattutina",
-              "literal": "We chose this early hour",
+              "literal": "We chose this morning hour",
               "tokens": [
                 {
                   "word": "Scegliemmo",
@@ -1737,7 +1737,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c31_l2",
               "original": "per ritrovarti sola, Suzuki,",
-              "literal": "to find yourself alone, Suzuki,",
+              "literal": "to find you alone, Suzuki,",
               "tokens": [
                 {
                   "word": "per",
@@ -1768,7 +1768,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c31_l3",
               "original": "e alla gran prova un aiuto, un sostegno",
-              "literal": "and in the great test a help, a support",
+              "literal": "and in this great ordeal to seek help and support",
               "tokens": [
                 {
                   "word": "e",
@@ -1823,7 +1823,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c31_l4",
               "original": "cercar con te.",
-              "literal": "search with you.",
+              "literal": "with you.",
               "tokens": [
                 {
                   "word": "cercar",
@@ -1856,7 +1856,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c32_l1",
               "original": "Che giova? Che giova?",
-              "literal": "What good is it? What good is it?",
+              "literal": "What's the use? What's the use?",
               "tokens": [
                 {
                   "word": "Che",
@@ -1895,7 +1895,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c33_l1",
               "original": "Io so che alle sue pene",
-              "literal": "I know his pains",
+              "literal": "I know that for her sorrow",
               "tokens": [
                 {
                   "word": "Io",
@@ -1938,7 +1938,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c33_l2",
               "original": "non ci sono conforti!",
-              "literal": "there are no comforts!",
+              "literal": "there is no comfort!",
               "tokens": [
                 {
                   "word": "non",
@@ -1969,7 +1969,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c33_l3",
               "original": "Ma del bimbo conviene",
-              "literal": "But it's better for the child",
+              "literal": "But for the child, we must",
               "tokens": [
                 {
                   "word": "Ma",
@@ -2000,7 +2000,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c33_l4",
               "original": "assicurar le sorti!",
-              "literal": "secure your fate!",
+              "literal": "secure his future!",
               "tokens": [
                 {
                   "word": "assicurar",
@@ -2025,7 +2025,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c33_l5",
               "original": "La pietosa",
-              "literal": "The pitiful one",
+              "literal": "That compassionate woman,",
               "tokens": [
                 {
                   "word": "La",
@@ -2044,7 +2044,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c33_l6",
               "original": "che entrar non osa",
-              "literal": "who dare not enter",
+              "literal": "who dares not come in,",
               "tokens": [
                 {
                   "word": "che",
@@ -2075,7 +2075,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c33_l7",
               "original": "materna cura del bimbo avrà.",
-              "literal": "will have maternal care of the child.",
+              "literal": "will give the child a mother's care.",
               "tokens": [
                 {
                   "word": "materna",
@@ -2118,7 +2118,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c34_l1",
               "original": "Oh, l'amara fragranza di questi fior,",
-              "literal": "Oh, the bitter fragrance of these flowers,",
+              "literal": "Oh, the bitter fragrance of these flowers",
               "tokens": [
                 {
                   "word": "Oh",
@@ -2167,7 +2167,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c34_l2",
               "original": "velenosa al cor mi va.",
-              "literal": "poisonous to my heart.",
+              "literal": "goes like poison to my heart.",
               "tokens": [
                 {
                   "word": "velenosa",
@@ -2204,7 +2204,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c34_l3",
               "original": "Immutata è la stanza",
-              "literal": "The room is unchanged",
+              "literal": "Unchanged is the room",
               "tokens": [
                 {
                   "word": "Immutata",
@@ -2235,7 +2235,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c34_l4",
               "original": "dei nostri amor.",
-              "literal": "of our loves.",
+              "literal": "of our love.",
               "tokens": [
                 {
                   "word": "dei",
@@ -2266,7 +2266,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c35_l1",
               "original": "O, me trista! E volete",
-              "literal": "Oh, sad me! And you want",
+              "literal": "Oh, wretched me! And you want",
               "tokens": [
                 {
                   "word": "O",
@@ -2303,7 +2303,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c35_l2",
               "original": "ch'io chieda ad una madre...",
-              "literal": "let me ask a mother...",
+              "literal": "me to ask a mother...",
               "tokens": [
                 {
                   "word": "ch",
@@ -2371,7 +2371,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c36_l2",
               "original": "suvvia, parla con quella pia",
-              "literal": "come on, talk to that pious one",
+              "literal": "come on, speak with that kind woman",
               "tokens": [
                 {
                   "word": "suvvia",
@@ -2408,7 +2408,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c36_l3",
               "original": "e conducila qui",
-              "literal": "and bring her here",
+              "literal": "and bring her here;",
               "tokens": [
                 {
                   "word": "e",
@@ -2433,7 +2433,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c36_l4",
               "original": "s'anche la veda Butterfly, non importa.",
-              "literal": "Even if Butterfly sees it, it doesn't matter.",
+              "literal": "even if Butterfly sees her, it doesn't matter.",
               "tokens": [
                 {
                   "word": "s",
@@ -2482,7 +2482,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c36_l5",
               "original": "Anzi, meglio se accorta del vero",
-              "literal": "In fact, it's better if you realize the truth",
+              "literal": "In fact, better if she realizes the truth",
               "tokens": [
                 {
                   "word": "Anzi",
@@ -2525,7 +2525,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c36_l6",
               "original": "si facesse alla sua vista.",
-              "literal": "it was done in his sight.",
+              "literal": "at the sight of her.",
               "tokens": [
                 {
                   "word": "si",
@@ -2562,7 +2562,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c36_l7",
               "original": "Suvvia, parla con quella pia,",
-              "literal": "Come on, talk to that pious one,",
+              "literal": "Come on, speak with that kind woman,",
               "tokens": [
                 {
                   "word": "Suvvia",
@@ -2651,7 +2651,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c37_l1",
               "original": "E volete ch'io chieda ad una madre",
-              "literal": "And you want me to ask a mother",
+              "literal": "And you want me to ask a mother...",
               "tokens": [
                 {
                   "word": "E",
@@ -2706,7 +2706,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c37_l2",
               "original": "Oh! me trista! Oh! me trista!",
-              "literal": "Oh! I'm sad! Oh! I'm sad!",
+              "literal": "Oh, wretched me! Oh, wretched me!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -2749,7 +2749,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c37_l3",
               "original": "Anime sante degli avi!",
-              "literal": "Holy souls of the ancestors!",
+              "literal": "Blessed souls of the ancestors!",
               "tokens": [
                 {
                   "word": "Anime",
@@ -2780,7 +2780,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c37_l4",
               "original": "Alla piccina s'è spento il sol!",
-              "literal": "The sun has gone out for the little girl!",
+              "literal": "For the little one, the sun has gone out!",
               "tokens": [
                 {
                   "word": "Alla",
@@ -2829,7 +2829,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c37_l5",
               "original": "Oh! me trista!",
-              "literal": "Oh! I'm sad!",
+              "literal": "Oh, wretched me!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -2854,7 +2854,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c37_l6",
               "original": "Anime sante degli avi!",
-              "literal": "Holy souls of the ancestors!",
+              "literal": "Blessed souls of the ancestors!",
               "tokens": [
                 {
                   "word": "Anime",
@@ -2885,7 +2885,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c37_l7",
               "original": "Alla piccina s'è spento il sol!",
-              "literal": "The sun has gone out for the little girl!",
+              "literal": "For the little one, the sun has gone out!",
               "tokens": [
                 {
                   "word": "Alla",
@@ -2942,7 +2942,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c38_l1",
               "original": "Ma un gel di morte vi sta.",
-              "literal": "But there is a gel of death.",
+              "literal": "But a chill of death hangs over it.",
               "tokens": [
                 {
                   "word": "Ma",
@@ -2991,7 +2991,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c38_l2",
               "original": "Il mio ritratto",
-              "literal": "My portrait",
+              "literal": "My portrait!",
               "tokens": [
                 {
                   "word": "Il",
@@ -3078,7 +3078,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c38_l5",
               "original": "tre anni son passati",
-              "literal": "three years have passed",
+              "literal": "three years have passed,",
               "tokens": [
                 {
                   "word": "tre",
@@ -3109,7 +3109,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c38_l6",
               "original": "e noveratin' ha i giorni e l'ore,",
-              "literal": "and noveratin' has the days and the hours,",
+              "literal": "and she has counted the days and the hours,",
               "tokens": [
                 {
                   "word": "e",
@@ -3242,7 +3242,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c40_l1",
               "original": "Non posso rimaner,",
-              "literal": "I can't stay,",
+              "literal": "I cannot stay,",
               "tokens": [
                 {
                   "word": "Non",
@@ -3275,7 +3275,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c41_l1",
               "original": "Oh! me trista!",
-              "literal": "Oh! I'm sad!",
+              "literal": "Oh, wretched me!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -3306,7 +3306,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c42_l1",
               "original": "Sharpless, v'aspetto per via.",
-              "literal": "Sharpless, I'll wait for you on the way.",
+              "literal": "Sharpless, I'll wait for you down the road.",
               "tokens": [
                 {
                   "word": "Sharpless",
@@ -3423,7 +3423,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c44_l2",
               "original": "mi struggo dal rimorso,",
-              "literal": "I'm tormented by remorse,",
+              "literal": "I am consumed with remorse,",
               "tokens": [
                 {
                   "word": "mi",
@@ -3454,7 +3454,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c44_l3",
               "original": "mi struggo dal rimorso.",
-              "literal": "I am tormented by remorse.",
+              "literal": "I am consumed with remorse.",
               "tokens": [
                 {
                   "word": "mi",
@@ -3491,7 +3491,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c45_l1",
               "original": "Vel dissi? vi ricorda?",
-              "literal": "Vel I said? does it remind you?",
+              "literal": "Didn't I tell you? Do you remember?",
               "tokens": [
                 {
                   "word": "Vel",
@@ -3522,7 +3522,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c45_l2",
               "original": "quando la man vi diede:",
-              "literal": "when the hand gave you:",
+              "literal": "when she gave you her hand:",
               "tokens": [
                 {
                   "word": "quando",
@@ -3559,7 +3559,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c45_l3",
               "original": "\"badate! Ella ci crede\"",
-              "literal": "\"be careful! She believes it\"",
+              "literal": "\"Be careful! She believes it,\"",
               "tokens": [
                 {
                   "word": "badate",
@@ -3646,7 +3646,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c45_l6",
               "original": "sorda ai dubbi, vilipesa",
-              "literal": "deaf to doubts, vilified",
+              "literal": "deaf to doubts, scorned,",
               "tokens": [
                 {
                   "word": "sorda",
@@ -3677,7 +3677,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c45_l7",
               "original": "nell'ostinata attesa",
-              "literal": "in the stubborn wait",
+              "literal": "in stubborn waiting",
               "tokens": [
                 {
                   "word": "nell",
@@ -3702,7 +3702,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c45_l8",
               "original": "raccolse il cor.",
-              "literal": "he picked up the heart.",
+              "literal": "she gathered her heart.",
               "tokens": [
                 {
                   "word": "raccolse",
@@ -3770,7 +3770,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c46_l2",
               "original": "io vedo il fallo mio",
-              "literal": "I see my fault",
+              "literal": "I see my crime,",
               "tokens": [
                 {
                   "word": "io",
@@ -3807,7 +3807,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c46_l3",
               "original": "e sento che di questo tormento",
-              "literal": "and I feel that this torment",
+              "literal": "and I feel that from this torment",
               "tokens": [
                 {
                   "word": "e",
@@ -3850,7 +3850,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c46_l4",
               "original": "tregua mai non avrò,",
-              "literal": "I will never have respite,",
+              "literal": "I shall never have respite,",
               "tokens": [
                 {
                   "word": "tregua",
@@ -3881,7 +3881,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c46_l5",
               "original": "mai non avrò! no!",
-              "literal": "I will never have! No!",
+              "literal": "never have respite! No!",
               "tokens": [
                 {
                   "word": "mai",
@@ -3918,7 +3918,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c47_l1",
               "original": "Andate: il triste vero da sola apprenderà.",
-              "literal": "Go: the sad truth will learn alone.",
+              "literal": "Go: she will learn the sad truth on her own.",
               "tokens": [
                 {
                   "word": "Andate",
@@ -3975,7 +3975,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c48_l1",
               "original": "Addio fiorito asil,",
-              "literal": "Goodbye flowery asil,",
+              "literal": "Farewell, flowery refuge",
               "tokens": [
                 {
                   "word": "Addio",
@@ -4037,7 +4037,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c48_l3",
               "original": "Sempre il mite suo sembiante",
-              "literal": "Always his gentle countenance",
+              "literal": "Forever her gentle face",
               "tokens": [
                 {
                   "word": "Sempre",
@@ -4074,7 +4074,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c48_l4",
               "original": "con strazio atroce vedrò.",
-              "literal": "with atrocious torment I will see.",
+              "literal": "I shall see with atrocious torment.",
               "tokens": [
                 {
                   "word": "con",
@@ -4111,7 +4111,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s2_c49_l1",
               "original": "Ma or quel sincero pressago è già.",
-              "literal": "But now that sincere pressure is already there.",
+              "literal": "But now that sincere foreboding has come true.",
               "tokens": [
                 {
                   "word": "Ma",
@@ -4166,7 +4166,7 @@ export const butterflyAct3: Act = {
       "title": "Addio, fiorito asil (Il rimorso di Pinkerton)",
       "titleTranslation": "Farewell, flowery refuge (Pinkerton's Remorse)",
       "originalDescription": "Sopraffatto dal rimorso per il dolore inflitto a Butterfly e incapace di sostenerne lo sguardo Pinkerton fugge precipitosamente dalla dimora. Sharpless lo rimprovera duramente per la sua immaturità mentre l'ufficiale si allontana piangendo.",
-      "description": "Overwhelmed by remorse for the suffering inflicted upon Butterfly and incapable of enduring her gaze Pinkerton flees hurriedly from the home. Sharpless sternly rebukes him for his callousness while the officer departs weeping.",
+      "description": "Overwhelmed by remorse for the suffering inflicted on Butterfly and incapable of enduring her gaze, Pinkerton flees hurriedly from the house. Sharpless sternly rebukes him for his callousness while the officer leaves weeping.",
       "cues": [
         {
           "id": "a3_s3_c1",
@@ -4175,7 +4175,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s3_c1_l1",
               "original": "Vel dissi, vi ricorda?",
-              "literal": "Vel I said, do you remember?",
+              "literal": "Didn't I tell you, do you remember?",
               "tokens": [
                 {
                   "word": "Vel",
@@ -4206,7 +4206,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s3_c1_l2",
               "original": "e fui profeta allor.",
-              "literal": "and I was a prophet then.",
+              "literal": "And I was a prophet then.",
               "tokens": [
                 {
                   "word": "e",
@@ -4243,7 +4243,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s3_c2_l1",
               "original": "non reggo al tuo squallor,",
-              "literal": "I can't stand your squalor,",
+              "literal": "I cannot bear your desolation,",
               "tokens": [
                 {
                   "word": "non",
@@ -4280,7 +4280,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s3_c2_l2",
               "original": "ah, non reggo al tuo squallor.",
-              "literal": "ah, I can't stand your squalor.",
+              "literal": "ah, I cannot bear your desolation.",
               "tokens": [
                 {
                   "word": "ah",
@@ -4323,7 +4323,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s3_c2_l3",
               "original": "Fuggo, fuggo: son vil!",
-              "literal": "I flee, I flee: I am vile!",
+              "literal": "I flee, I flee: I am a coward!",
               "tokens": [
                 {
                   "word": "Fuggo",
@@ -4354,7 +4354,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s3_c2_l4",
               "original": "Addio, non reggo al tuo squallor,",
-              "literal": "Goodbye, I can't stand your squalor,",
+              "literal": "Farewell, I cannot bear your desolation,",
               "tokens": [
                 {
                   "word": "Addio",
@@ -4397,7 +4397,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s3_c2_l5",
               "original": "ah! son vil, ah! son vil!",
-              "literal": "ah! I'm vile, ah! I'm cowardly!",
+              "literal": "ah! I am a coward, ah! I am a coward!",
               "tokens": [
                 {
                   "word": "ah",
@@ -4446,7 +4446,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s3_c3_l1",
               "original": "Andate, il triste vero apprenderà.",
-              "literal": "Go, the sad truth will learn.",
+              "literal": "Go, she will learn the sad truth.",
               "tokens": [
                 {
                   "word": "Andate",
@@ -4483,7 +4483,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s3_c3_l2",
               "original": "Pinkerton strette le mani al Console, esce rapidamente dal fondo: Sharpless crolla tristamente il capo.",
-              "literal": "Pinkerton, pressing the Consul's hands, quickly exits from the rear; Sharpless sadly bows his head.",
+              "literal": "Pinkerton, having shaken the Consul's hands, exits quickly at the back; Sharpless shakes his head sadly.",
               "tokens": [
                 {
                   "word": "Pinkerton",
@@ -4616,7 +4616,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c2_l1",
               "original": "E le darai consiglio d'affidarmi?",
-              "literal": "And will you advise her to trust me?",
+              "literal": "And you will advise her to entrust him to me?",
               "tokens": [
                 {
                   "word": "E",
@@ -4684,7 +4684,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c4_l1",
               "original": "Lo terrò come un figlio.",
-              "literal": "I will keep him like a son.",
+              "literal": "I will care for him like my own son.",
               "tokens": [
                 {
                   "word": "Lo",
@@ -4727,7 +4727,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c5_l1",
               "original": "Vi credo. Ma bisogna ch'io le sia sola accanto.",
-              "literal": "I believe you. But I have to be alone by her side.",
+              "literal": "I believe you. But I must be alone beside her.",
               "tokens": [
                 {
                   "word": "Vi",
@@ -4825,7 +4825,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c5_l3",
               "original": "Piangerà tanto tanto!",
-              "literal": "He will cry a lot!",
+              "literal": "She will weep so, so much!",
               "tokens": [
                 {
                   "word": "Piangerà",
@@ -4850,7 +4850,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c5_l4",
               "original": "piangerà tanto!",
-              "literal": "he will cry a lot!",
+              "literal": "She will weep so much!",
               "tokens": [
                 {
                   "word": "piangerà",
@@ -4961,7 +4961,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c7_l2",
               "original": "e rimettevo a posto. No...",
-              "literal": "and I put it back. No...",
+              "literal": "and tidying up. No...",
               "tokens": [
                 {
                   "word": "e",
@@ -5082,7 +5082,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c9_l1",
               "original": "È qui, è qui... dov'è nascosto?",
-              "literal": "It's here, it's here... where is it hidden?",
+              "literal": "He's here, he's here... where is he hiding?",
               "tokens": [
                 {
                   "word": "È",
@@ -5125,7 +5125,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c9_l2",
               "original": "è qui, è qui...",
-              "literal": "it's here, it's here...",
+              "literal": "He's here, he's here...",
               "tokens": [
                 {
                   "word": "è",
@@ -5181,7 +5181,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c9_l4",
               "original": "e dove? dove?",
-              "literal": "and where? Where?",
+              "literal": "And where? Where?",
               "tokens": [
                 {
                   "word": "e",
@@ -5206,7 +5206,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c9_l5",
               "original": "Non c'è!",
-              "literal": "There isn't!",
+              "literal": "He's not here!",
               "tokens": [
                 {
                   "word": "Non",
@@ -5258,7 +5258,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c10_l2",
               "original": "Che vuol da me?",
-              "literal": "What does he want from me?",
+              "literal": "What does she want from me?",
               "tokens": [
                 {
                   "word": "Che",
@@ -5289,7 +5289,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c10_l3",
               "original": "Niuno parla...",
-              "literal": "Nobody speaks...",
+              "literal": "No one speaks...",
               "tokens": [
                 {
                   "word": "Niuno",
@@ -5380,7 +5380,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c12_l2",
               "original": "forse potrei cader morta sull'attimo...",
-              "literal": "Maybe I could drop dead on the spot...",
+              "literal": "perhaps I could drop dead on the spot...",
               "tokens": [
                 {
                   "word": "forse",
@@ -5515,7 +5515,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c12_l5",
               "original": "un Si, un No, di' piano: Vive?",
-              "literal": "a Yes, a No, say slowly: Does he live?",
+              "literal": "a Yes, a No, say it softly: Is he alive?",
               "tokens": [
                 {
                   "word": "un",
@@ -5593,7 +5593,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c14_l1",
               "original": "Ma non viene più.",
-              "literal": "But he doesn't come anymore.",
+              "literal": "But he's not coming anymore.",
               "tokens": [
                 {
                   "word": "Ma",
@@ -5733,7 +5733,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c17_l1",
               "original": "Ma è giunto ieri?",
-              "literal": "But did it arrive yesterday?",
+              "literal": "But he arrived yesterday?",
               "tokens": [
                 {
                   "word": "Ma",
@@ -5789,7 +5789,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c17_l3",
               "original": "mi fa tanta paura! tanta paura!",
-              "literal": "It scares me so much! so scared!",
+              "literal": "frightens me so! frightens me so!",
               "tokens": [
                 {
                   "word": "mi",
@@ -5838,7 +5838,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c18_l1",
               "original": "È la causa innocente d'ogni vostra sciagura.",
-              "literal": "It is the innocent cause of all your misfortunes.",
+              "literal": "She is the innocent cause of all your misfortune.",
               "tokens": [
                 {
                   "word": "È",
@@ -5893,7 +5893,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c18_l2",
               "original": "Perdonatele.",
-              "literal": "Forgive them.",
+              "literal": "Forgive her.",
               "tokens": [
                 {
                   "word": "Perdonatele",
@@ -5914,7 +5914,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c19_l1",
               "original": "Ah! è sua moglie!",
-              "literal": "Ah! she's his wife!",
+              "literal": "Ah! she is his wife!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -5982,7 +5982,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c19_l3",
               "original": "tutto è finito! Ah!",
-              "literal": "everything is over! Ah!",
+              "literal": "Everything is over! Ah!",
               "tokens": [
                 {
                   "word": "tutto",
@@ -6096,7 +6096,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c22_l1",
               "original": "Fatelo pel suo bene il sacrifizio...",
-              "literal": "Make the sacrifice for his good...",
+              "literal": "Make the sacrifice for his sake...",
               "tokens": [
                 {
                   "word": "Fatelo",
@@ -6184,7 +6184,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c23_l2",
               "original": "Abbandonar mio figlio!",
-              "literal": "Abandon my son!",
+              "literal": "To abandon my son!",
               "tokens": [
                 {
                   "word": "Abbandonar",
@@ -6209,7 +6209,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c23_l3",
               "original": "E sia!",
-              "literal": "And so be it!",
+              "literal": "So be it!",
               "tokens": [
                 {
                   "word": "E",
@@ -6298,7 +6298,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c25_l1",
               "original": "Sotto il gran ponte del cielo",
-              "literal": "Under the great sky bridge",
+              "literal": "Beneath the great bridge of heaven",
               "tokens": [
                 {
                   "word": "Sotto",
@@ -6396,7 +6396,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c25_l3",
               "original": "Siatelo sempre; non v'attristate per me.",
-              "literal": "Always be so; don't be sad for me.",
+              "literal": "May you always be so; do not grieve for me.",
               "tokens": [
                 {
                   "word": "Siatelo",
@@ -6480,7 +6480,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c27_l1",
               "original": "È un immensa pietà!",
-              "literal": "It's an immense pity!",
+              "literal": "It is an immense pity!",
               "tokens": [
                 {
                   "word": "È",
@@ -6517,7 +6517,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c28_l1",
               "original": "E il figlio lo darà?",
-              "literal": "And will the son give it?",
+              "literal": "And will she give up the child?",
               "tokens": [
                 {
                   "word": "E",
@@ -6562,7 +6562,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c29_l1",
               "original": "A lui lo potrò dare",
-              "literal": "I will be able to give it to him",
+              "literal": "To him I can give him,",
               "tokens": [
                 {
                   "word": "Alui",
@@ -6593,7 +6593,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c29_l2",
               "original": "se lo verrà a cercare.",
-              "literal": "if he will come looking for it.",
+              "literal": "if he comes to fetch him.",
               "tokens": [
                 {
                   "word": "se",
@@ -6630,7 +6630,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c29_l3",
               "original": "Fra mezz'ora salite la collina.",
-              "literal": "In half an hour go up the hill.",
+              "literal": "In half an hour, come up the hill.",
               "tokens": [
                 {
                   "word": "Fra",
@@ -6675,7 +6675,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c30_l1",
               "original": "Come una mosca prigioniera",
-              "literal": "Like a prisoner fly",
+              "literal": "Like a trapped fly,",
               "tokens": [
                 {
                   "word": "Come",
@@ -6706,7 +6706,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c30_l2",
               "original": "l'ali batte il piccolo cuor!",
-              "literal": "the wings beat the little heart!",
+              "literal": "her little heart beats its wings!",
               "tokens": [
                 {
                   "word": "l",
@@ -6755,7 +6755,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c31_l1",
               "original": "Troppa luce è di fuor,",
-              "literal": "Too much light is outside,",
+              "literal": "There is too much light outside,",
               "tokens": [
                 {
                   "word": "Troppa",
@@ -6811,7 +6811,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c31_l3",
               "original": "Chiudi.",
-              "literal": "Close.",
+              "literal": "Close it.",
               "tokens": [
                 {
                   "word": "Chiudi",
@@ -6824,7 +6824,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c31_l4",
               "original": "Suzuki va a chiudere lo shosi, in modo che la camera rimane quasi in completa oscurità.",
-              "literal": "Suzuki goes to close the shoji, so that the room remains in almost complete darkness.",
+              "literal": "Suzuki goes to close the shoji, so that the room remains almost in complete darkness.",
               "tokens": [
                 {
                   "word": "Suzuki",
@@ -6933,7 +6933,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c32_l1",
               "original": "Il bimbo ove sia?",
-              "literal": "Where is the baby?",
+              "literal": "Where is the child?",
               "tokens": [
                 {
                   "word": "Il",
@@ -6970,7 +6970,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c33_l1",
               "original": "Giuoca... Lo chiamo?",
-              "literal": "Play... Shall I call him?",
+              "literal": "He's playing... Shall I call him?",
               "tokens": [
                 {
                   "word": "Giuoca",
@@ -7034,7 +7034,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c34_l2",
               "original": "Va a fargli compagnia.",
-              "literal": "Go and keep him company.",
+              "literal": "Go keep him company.",
               "tokens": [
                 {
                   "word": "Va",
@@ -7073,7 +7073,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c35_l1",
               "original": "Resto con voi.",
-              "literal": "I'm staying with you.",
+              "literal": "I'll stay with you.",
               "tokens": [
                 {
                   "word": "Resto",
@@ -7106,7 +7106,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s4_c36_l1",
               "original": "Va, va. Te lo comando.",
-              "literal": "Go, go. I command you.",
+              "literal": "Go, go. I order you.",
               "tokens": [
                 {
                   "word": "Va",
@@ -7163,7 +7163,7 @@ export const butterflyAct3: Act = {
       "title": "Tu, tu, piccolo iddio! / Con onor muore chi non può serbar vita con onore (Catastrofe finale)",
       "titleTranslation": "You, you, my little god! / To die with honor when one cannot live with honor (Final Catastrophe)",
       "originalDescription": "Rimasta sola nella stanza Butterfly bendagli gli occhi al figlioletto e gli mette tra le mani una bandierina americana. Ritiratasi dietro il paravento la donna impugna il sacro pugnale paterno trafiggendosi il petto mentre Pinkerton irrompe disperato gridando invano il suo nome.",
-      "description": "Left alone in the chamber Butterfly blindfolds the eyes of her little boy and places an American flag into his hands. Withdrawing behind the screen the woman seizes her father's sacred dagger plunging it into her breast while Pinkerton rushes in desperate shouting in vain her name.",
+      "description": "Left alone in the room, Butterfly blindfolds her little boy and places an American flag in his hands. Withdrawing behind the screen, she seizes her father's sacred dagger and plunges it into her chest while Pinkerton rushes in desperately, shouting her name in vain.",
       "cues": [
         {
           "id": "a3_s5_c1",
@@ -7260,7 +7260,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s5_c1_l3",
               "original": "fior di giglio e di rosa.",
-              "literal": "lily and rose flowers.",
+              "literal": "flower of lily and of rose.",
               "tokens": [
                 {
                   "word": "fior",
@@ -7303,7 +7303,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s5_c1_l4",
               "original": "Non saperlo mai per te,",
-              "literal": "Never know for yourself,",
+              "literal": "May you never know that for you,",
               "tokens": [
                 {
                   "word": "Non",
@@ -7390,7 +7390,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s5_c1_l7",
               "original": "perché tu possa andar",
-              "literal": "so that you can go",
+              "literal": "so that you may go",
               "tokens": [
                 {
                   "word": "perché",
@@ -7421,7 +7421,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s5_c1_l8",
               "original": "di là dal mare",
-              "literal": "beyond the sea",
+              "literal": "across the sea",
               "tokens": [
                 {
                   "word": "di",
@@ -7452,7 +7452,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s5_c1_l9",
               "original": "senza che ti rimorda",
-              "literal": "without it reminding you",
+              "literal": "without being stung by remorse",
               "tokens": [
                 {
                   "word": "senza",
@@ -7483,7 +7483,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s5_c1_l10",
               "original": "ai dì maturi, il materno abbandono.",
-              "literal": "in your mature days, the maternal abandonment.",
+              "literal": "in your mature years for your mother's abandonment.",
               "tokens": [
                 {
                   "word": "ai",
@@ -7526,7 +7526,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s5_c1_l11",
               "original": "O a me, sceso dal trono",
-              "literal": "Or to me, descended from the throne",
+              "literal": "O you who came down to me from the throne",
               "tokens": [
                 {
                   "word": "O",
@@ -7569,7 +7569,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s5_c1_l12",
               "original": "dell'alto Paradiso,",
-              "literal": "of the high Paradise,",
+              "literal": "of high Paradise,",
               "tokens": [
                 {
                   "word": "dell",
@@ -7594,7 +7594,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s5_c1_l13",
               "original": "guarda ben fiso, fiso di tua madre la faccia!",
-              "literal": "look closely, carefully at your mother's face!",
+              "literal": "look hard, hard at your mother's face!",
               "tokens": [
                 {
                   "word": "guarda",
@@ -7655,7 +7655,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s5_c1_l14",
               "original": "che ten resti una traccia, guarda ben!",
-              "literal": "that there remains a trace, look closely!",
+              "literal": "so that a trace of it remains with you, look well!",
               "tokens": [
                 {
                   "word": "che",
@@ -7704,7 +7704,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s5_c1_l15",
               "original": "Amore, addio! addio! piccolo amor!",
-              "literal": "Love, goodbye! Goodbye! little love!",
+              "literal": "Love, farewell! farewell! little love!",
               "tokens": [
                 {
                   "word": "Amore",
@@ -7766,7 +7766,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s5_c1_l17",
               "original": "Butterfly prende il bambino, lo posa su di una stuoia col viso voltato verso sinistra, gli dà nelle mani la banderuola americana ed una pupattola e lo invita a trastullarsene, mentre delicatamente gli benda gli occhi. Poi afferra il coltello e, collo sguardo sempre fisso sul bambino, va dietro il paravento.",
-              "literal": "Butterfly takes the child, places him on a mat with his face turned toward the left, puts the American flag and a doll into his hands and invites him to play with them, while gently blindfolding his eyes. Then she seizes the knife and, with her gaze always fixed on the child, goes behind the screen.",
+              "literal": "Butterfly takes the child, sets him on a mat with his face turned to the left, puts the little American flag and a doll in his hands, and invites him to play with them while gently blindfolding his eyes. Then she seizes the dagger and, her gaze still fixed on the child, goes behind the screen.",
               "tokens": [
                 {
                   "word": "Butterfly",
@@ -8079,7 +8079,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s5_c1_l18",
               "original": "Qui si ode cadere a terra il coltello, e il gran velo bianco scompare dietro al paravento.",
-              "literal": "Here the knife is heard falling to the ground, and the great white veil disappears behind the screen.",
+              "literal": "Here the dagger is heard falling to the floor, and the great white veil disappears behind the screen.",
               "tokens": [
                 {
                   "word": "Qui",
@@ -8221,7 +8221,7 @@ export const butterflyAct3: Act = {
             {
               "id": "a3_s5_c2_l2",
               "original": "La porta di destra è violentemente aperta. Pinkerton e Sharpless si precipitano nella stanza, accorrendo presso Butterfly che con debole gesto indica il bambino e muore. Pinkerton si inginocchia, mentre Sharpless prende il bimbo e lo bacia singhiozzando.",
-              "literal": "The right door is violently pushed open. Pinkerton and Sharpless rush into the room, running to Butterfly who with a faint gesture points to the child and dies. Pinkerton kneels, while Sharpless takes the child and kisses him weeping.",
+              "literal": "The door on the right is violently thrown open. Pinkerton and Sharpless rush into the room, hurrying to Butterfly, who with a weak gesture points to the child and dies. Pinkerton kneels, while Sharpless takes the child and kisses him, sobbing.",
               "tokens": [
                 {
                   "word": "La",

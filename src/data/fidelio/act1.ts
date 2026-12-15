@@ -11,7 +11,7 @@ export const fidelioAct1: Act = {
       "title": "Jetzt, Schätzchen, jetzt sind wir allein (Duett)",
       "titleTranslation": "Now, darling, now we are alone (Duet)",
       "originalDescription": "Jaquino wirbt vergeblich um Marzelline, während an der Festungspforte immer wieder geklopft wird.",
-      "description": "Jaquino tries to press his suit with Marzelline, but is repeatedly interrupted by knocking at the fortress gate.",
+      "description": "Jaquino tries to court Marzelline, but is repeatedly interrupted by knocking at the fortress gate.",
       "cues": [
         {
           "id": "a1_s1_c1",

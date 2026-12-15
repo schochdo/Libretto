@@ -20,7 +20,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c1_l1",
               "original": "Andate là, che siete",
-              "literal": "Go there, you are",
+              "literal": "Go on with you, for you are",
               "tokens": [
                 {
                   "word": "Andate",
@@ -51,7 +51,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c1_l2",
               "original": "Due bizzarre ragazze!",
-              "literal": "Two bizarre girls!",
+              "literal": "two strange girls!",
               "tokens": [
                 {
                   "word": "Due",
@@ -83,7 +83,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c2_l1",
               "original": "Oh, cospettaccio!",
-              "literal": "Oh, damn it!",
+              "literal": "Oh, good grief!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -127,7 +127,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c3_l1",
               "original": "Per me nulla.",
-              "literal": "Nothing for me.",
+              "literal": "For me, nothing.",
               "tokens": [
                 {
                   "word": "Per",
@@ -258,7 +258,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c7_l2",
               "original": "Siete voi donne, o no?",
-              "literal": "Are you women, or not?",
+              "literal": "are you women, or not?",
               "tokens": [
                 {
                   "word": "Siete",
@@ -301,7 +301,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c8_l1",
               "original": "E per questo?",
-              "literal": "And for this?",
+              "literal": "And because of that?",
               "tokens": [
                 {
                   "word": "E",
@@ -332,7 +332,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c9_l1",
               "original": "E per questo",
-              "literal": "And for this",
+              "literal": "And because of that",
               "tokens": [
                 {
                   "word": "E",
@@ -357,7 +357,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c9_l2",
               "original": "Dovete far da donne.",
-              "literal": "You have to act like women.",
+              "literal": "you must act like women.",
               "tokens": [
                 {
                   "word": "Dovete",
@@ -394,7 +394,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c10_l1",
               "original": "Cioè?",
-              "literal": "That is?",
+              "literal": "Meaning?",
               "tokens": [
                 {
                   "word": "Cioè",
@@ -413,7 +413,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c11_l1",
               "original": "Trattar l'amore en bagatelle;",
-              "literal": "Treat love en bagatelle;",
+              "literal": "Treat love as a trifle;",
               "tokens": [
                 {
                   "word": "Trattar",
@@ -450,7 +450,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c11_l2",
               "original": "Le occasioni belle",
-              "literal": "The beautiful occasions",
+              "literal": "fine opportunities",
               "tokens": [
                 {
                   "word": "Le",
@@ -475,7 +475,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c11_l3",
               "original": "Non negliger giammai; cangiar a tempo,",
-              "literal": "Never neglect; change in time,",
+              "literal": "never neglect; change in good time,",
               "tokens": [
                 {
                   "word": "Non",
@@ -518,7 +518,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c11_l4",
               "original": "A tempo esser costanti;",
-              "literal": "Be constant in time;",
+              "literal": "in good time be constant;",
               "tokens": [
                 {
                   "word": "A",
@@ -549,7 +549,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c11_l5",
               "original": "Coquettizzar con grazia;",
-              "literal": "Coquettize with grace;",
+              "literal": "flirt with grace;",
               "tokens": [
                 {
                   "word": "Coquettizzar",
@@ -574,7 +574,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c11_l6",
               "original": "Prevenir la disgrazia, sì comune",
-              "literal": "Prevent misfortune, yes common",
+              "literal": "forestall the misfortune, so common",
               "tokens": [
                 {
                   "word": "Prevenir",
@@ -611,7 +611,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c11_l7",
               "original": "A chi si fida in uomo;",
-              "literal": "To those who trust in man;",
+              "literal": "to whoever trusts in a man;",
               "tokens": [
                 {
                   "word": "A",
@@ -654,7 +654,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c11_l8",
               "original": "Mangiar il fico e non gittare il pomo.",
-              "literal": "Eat the fig and don't throw away the apple.",
+              "literal": "eat the fig and do not throw away the apple.",
               "tokens": [
                 {
                   "word": "Mangiar",
@@ -715,7 +715,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c12_l1",
               "original": "Che diavolo!",
-              "literal": "What the hell!",
+              "literal": "What the devil!",
               "tokens": [
                 {
                   "word": "Che",
@@ -753,7 +753,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c12_l3",
               "original": "Falle tu, se n'hai voglia.",
-              "literal": "Do it yourself if you feel like it.",
+              "literal": "do them yourself, if you feel like it.",
               "tokens": [
                 {
                   "word": "Falle",
@@ -835,7 +835,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c13_l2",
               "original": "Ma vorrei che anche voi",
-              "literal": "But I would like you too",
+              "literal": "But I would like that you too,",
               "tokens": [
                 {
                   "word": "Ma",
@@ -872,7 +872,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c13_l3",
               "original": "Per gloria del bel sesso,",
-              "literal": "For the glory of the beautiful sex,",
+              "literal": "for the glory of the fair sex,",
               "tokens": [
                 {
                   "word": "Per",
@@ -909,7 +909,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c13_l4",
               "original": "Faceste un po' lo stesso. Per esemplo,",
-              "literal": "You did a bit the same. For example,",
+              "literal": "did a bit the same. For example,",
               "tokens": [
                 {
                   "word": "Faceste",
@@ -958,7 +958,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c13_l5",
               "original": "I vostri Ganimedi",
-              "literal": "Your Ganymedes",
+              "literal": "your Ganymedes",
               "tokens": [
                 {
                   "word": "I",
@@ -983,7 +983,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c13_l6",
               "original": "Son andati alla guerra? Infin che tornano",
-              "literal": "Did they go to war? Until they return",
+              "literal": "have gone to war? Until they return",
               "tokens": [
                 {
                   "word": "Son",
@@ -1032,7 +1032,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c13_l7",
               "original": "Fate alla militare: reclutate.",
-              "literal": "Do it like the military: recruit.",
+              "literal": "do it the military way: recruit.",
               "tokens": [
                 {
                   "word": "Fate",
@@ -1112,7 +1112,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c15_l1",
               "original": "Eh, che noi siamo in terra, e non in cielo!",
-              "literal": "Ah, we are on earth, and not in heaven!",
+              "literal": "Eh, we are on earth, and not in heaven!",
               "tokens": [
                 {
                   "word": "Eh",
@@ -1179,7 +1179,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c15_l2",
               "original": "Fidatevi al mio zelo: già ché questi",
-              "literal": "Trust my zeal: since these",
+              "literal": "Trust in my zeal: since these",
               "tokens": [
                 {
                   "word": "Fidatevi",
@@ -1228,7 +1228,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c15_l3",
               "original": "Forastieri v'adorano,",
-              "literal": "Foreigners adore you,",
+              "literal": "foreigners adore you,",
               "tokens": [
                 {
                   "word": "Forastieri",
@@ -1253,7 +1253,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c15_l4",
               "original": "Lasciatevi adorar. Son ricchi, belli,",
-              "literal": "Let yourself be adored. They are rich, beautiful,",
+              "literal": "let yourselves be adored. They are rich, handsome,",
               "tokens": [
                 {
                   "word": "Lasciatevi",
@@ -1290,7 +1290,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c15_l5",
               "original": "Nobili, generosi, come fede",
-              "literal": "Noble, generous, like faith",
+              "literal": "noble, generous, as Don Alfonso",
               "tokens": [
                 {
                   "word": "Nobili",
@@ -1321,7 +1321,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c15_l6",
               "original": "Fece a voi Don Alfonso; avean coraggio",
-              "literal": "Don Alfonso did it to you; they had courage",
+              "literal": "vouched to you; they had the courage",
               "tokens": [
                 {
                   "word": "Fece",
@@ -1419,7 +1419,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c15_l8",
               "original": "Che sprezzar non si denno",
-              "literal": "They cannot be despised",
+              "literal": "that ought not to be despised",
               "tokens": [
                 {
                   "word": "Che",
@@ -1456,7 +1456,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c15_l9",
               "original": "Da giovani qual voi belle e galanti,",
-              "literal": "As young people like you, beautiful and gallant,",
+              "literal": "by young women like you, beautiful and gallant,",
               "tokens": [
                 {
                   "word": "Da",
@@ -1505,7 +1505,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c15_l10",
               "original": "Che pon star senza amor, non senza amanti.",
-              "literal": "Who can live without love, not without lovers.",
+              "literal": "who can do without love, not without lovers.",
               "tokens": [
                 {
                   "word": "Che",
@@ -1560,7 +1560,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c15_l11",
               "original": "Par che ci trovin gusto.",
-              "literal": "They seem to enjoy it.",
+              "literal": "It seems they take pleasure in it.",
               "tokens": [
                 {
                   "word": "Par",
@@ -1605,7 +1605,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c16_l1",
               "original": "Per Bacco, ci faresti",
-              "literal": "By Bacchus, you would",
+              "literal": "By Bacchus, you would make us",
               "tokens": [
                 {
                   "word": "Per",
@@ -1636,7 +1636,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c16_l2",
               "original": "Far delle belle cose!",
-              "literal": "Do beautiful things!",
+              "literal": "do some fine things!",
               "tokens": [
                 {
                   "word": "Far",
@@ -1667,7 +1667,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c16_l3",
               "original": "Credi tu che vogliamo",
-              "literal": "Do you believe what we want",
+              "literal": "Do you think that we want",
               "tokens": [
                 {
                   "word": "Credi",
@@ -1698,7 +1698,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c16_l4",
               "original": "Favola diventar degli oziosi?",
-              "literal": "Become the gossip of the idle?",
+              "literal": "to become the talk of idlers?",
               "tokens": [
                 {
                   "word": "Favola",
@@ -1729,7 +1729,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c16_l5",
               "original": "Ai nostri cari sposi",
-              "literal": "To our dear spouses",
+              "literal": "To our dear betrothed",
               "tokens": [
                 {
                   "word": "Ai",
@@ -1760,7 +1760,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c16_l6",
               "original": "Credi tu che vogliam dar tal tormento?",
-              "literal": "Do you think we want to cause such torment?",
+              "literal": "do you think we want to give such torment?",
               "tokens": [
                 {
                   "word": "Credi",
@@ -1815,7 +1815,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c17_l1",
               "original": "E chi dice che abbiate",
-              "literal": "And who says you have",
+              "literal": "And who says that you have",
               "tokens": [
                 {
                   "word": "E",
@@ -1852,7 +1852,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c17_l2",
               "original": "A far loro alcun torto?",
-              "literal": "To do them any wrong?",
+              "literal": "to do them any wrong?",
               "tokens": [
                 {
                   "word": "A",
@@ -1928,7 +1928,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c18_l1",
               "original": "Non ti pare che sia torto bastante",
-              "literal": "You don't think it's wrong enough",
+              "literal": "Does it not seem to you that it would be wrong enough",
               "tokens": [
                 {
                   "word": "Non",
@@ -1977,7 +1977,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c18_l2",
               "original": "Se noto si facesse",
-              "literal": "If known, it would be done",
+              "literal": "if it became known",
               "tokens": [
                 {
                   "word": "Se",
@@ -2008,7 +2008,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c18_l3",
               "original": "Che trattiamo costor?",
-              "literal": "What are we dealing with?",
+              "literal": "that we entertain these fellows?",
               "tokens": [
                 {
                   "word": "Che",
@@ -2039,7 +2039,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c19_l1",
               "original": "Anche per questo",
-              "literal": "Also for this reason",
+              "literal": "For this too",
               "tokens": [
                 {
                   "word": "Anche",
@@ -2064,7 +2064,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c19_l2",
               "original": "C'è un mezzo sicurissimo:",
-              "literal": "There is a very safe way:",
+              "literal": "there is a most sure means:",
               "tokens": [
                 {
                   "word": "C",
@@ -2101,7 +2101,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c19_l3",
               "original": "Io voglio sparger fama",
-              "literal": "I want to spread fame",
+              "literal": "I will spread the word",
               "tokens": [
                 {
                   "word": "Io",
@@ -2132,7 +2132,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c19_l4",
               "original": "Che vengono da me.",
-              "literal": "Which come to me.",
+              "literal": "that they are coming for me.",
               "tokens": [
                 {
                   "word": "Che",
@@ -2169,7 +2169,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c20_l1",
               "original": "Chi vuoi che il creda?",
-              "literal": "Who do you want to believe that?",
+              "literal": "Who do you expect will believe it?",
               "tokens": [
                 {
                   "word": "Chi",
@@ -2212,7 +2212,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c21_l1",
               "original": "Oh bella! Non ha forse",
-              "literal": "Oh, that's a good one! Hasn't perhaps",
+              "literal": "Oh, that's rich! Does a maid",
               "tokens": [
                 {
                   "word": "Oh",
@@ -2249,7 +2249,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c21_l2",
               "original": "Merto una cameriera",
-              "literal": "A maid the merit",
+              "literal": "not perhaps deserve",
               "tokens": [
                 {
                   "word": "Merto",
@@ -2274,7 +2274,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c21_l3",
               "original": "D'aver due cicisbei? Di me fidatevi.",
-              "literal": "Of having two gallants? Trust me.",
+              "literal": "to have two beaux? Trust me.",
               "tokens": [
                 {
                   "word": "D",
@@ -2366,7 +2366,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c22_l2",
               "original": "Questi tuoi forastieri.",
-              "literal": "These foreigners of yours.",
+              "literal": "these foreigners of yours.",
               "tokens": [
                 {
                   "word": "Questi",
@@ -2391,7 +2391,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c22_l3",
               "original": "Non ebber la baldanza",
-              "literal": "Didn't they have the boldness",
+              "literal": "Did they not have the audacity",
               "tokens": [
                 {
                   "word": "Non",
@@ -2422,7 +2422,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c22_l4",
               "original": "Fin di chieder dei baci?",
-              "literal": "Even to ask for kisses?",
+              "literal": "even to ask for kisses?",
               "tokens": [
                 {
                   "word": "Fin",
@@ -2509,7 +2509,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c23_l3",
               "original": "Che le cose che han fatto",
-              "literal": "That the things they did",
+              "literal": "that the things they did",
               "tokens": [
                 {
                   "word": "Che",
@@ -2552,7 +2552,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c23_l4",
               "original": "Furo effetti del tossico che han preso:",
-              "literal": "It was the effects of the drug they took:",
+              "literal": "were effects of the poison they took:",
               "tokens": [
                 {
                   "word": "Furo",
@@ -2601,7 +2601,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c23_l5",
               "original": "Convulsioni, deliri,",
-              "literal": "Convulsions, delusions,",
+              "literal": "convulsions, deliriums,",
               "tokens": [
                 {
                   "word": "Convulsioni",
@@ -2620,7 +2620,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c23_l6",
               "original": "Follie, vaneggiamenti.",
-              "literal": "Follies, ravings.",
+              "literal": "follies, ravings.",
               "tokens": [
                 {
                   "word": "Follie",
@@ -2682,7 +2682,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c23_l8",
               "original": "Manierosi, modesti e mansueti.",
-              "literal": "Mannerous, modest and docile.",
+              "literal": "well-mannered, modest, and gentle.",
               "tokens": [
                 {
                   "word": "Manierosi",
@@ -2784,7 +2784,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c25_l2",
               "original": "Caspita, fate voi!",
-              "literal": "Wow, you do it!",
+              "literal": "Goodness, you decide!",
               "tokens": [
                 {
                   "word": "Caspita",
@@ -2809,7 +2809,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c25_l3",
               "original": "L'ho detto che cadrebbero.",
-              "literal": "I told you they would fall.",
+              "literal": "I said they would fall.",
               "tokens": [
                 {
                   "word": "L",
@@ -2854,7 +2854,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c26_l1",
               "original": "Cosa dobbiamo far?",
-              "literal": "What should we do?",
+              "literal": "What must we do?",
               "tokens": [
                 {
                   "word": "Cosa",
@@ -2885,7 +2885,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c27_l1",
               "original": "Quel che volete:",
-              "literal": "What you want:",
+              "literal": "Whatever you want:",
               "tokens": [
                 {
                   "word": "Quel",
@@ -2910,7 +2910,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c27_l2",
               "original": "Siete d'ossa e di carne, o cosa siete?",
-              "literal": "Are you of bone and flesh, or what are you?",
+              "literal": "are you made of flesh and bone, or what are you?",
               "tokens": [
                 {
                   "word": "Siete",
@@ -2977,7 +2977,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c28_l1",
               "original": "Una donna a quindici anni",
-              "literal": "A woman at fifteen",
+              "literal": "A woman at fifteen years",
               "tokens": [
                 {
                   "word": "Una",
@@ -3015,7 +3015,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c28_l2",
               "original": "Dèe saper ogni gran moda,",
-              "literal": "She must know every great fashion,",
+              "literal": "must know every great fashion,",
               "tokens": [
                 {
                   "word": "Dèe",
@@ -3052,7 +3052,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c28_l3",
               "original": "Dove il diavolo ha la coda,",
-              "literal": "Where the devil has his tail,",
+              "literal": "where the devil has his tail,",
               "tokens": [
                 {
                   "word": "Dove",
@@ -3095,7 +3095,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c28_l4",
               "original": "Cosa è bene e mal cos'è.",
-              "literal": "What is good and what is bad.",
+              "literal": "what is good and what is bad.",
               "tokens": [
                 {
                   "word": "Cosa",
@@ -3169,7 +3169,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c28_l6",
               "original": "Che innamorano gli amanti,",
-              "literal": "Who make lovers fall in love,",
+              "literal": "that make lovers fall in love,",
               "tokens": [
                 {
                   "word": "Che",
@@ -3200,7 +3200,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c28_l7",
               "original": "Finger riso, finger pianti,",
-              "literal": "Feign laughter, feign tears,",
+              "literal": "feign laughter, feign tears,",
               "tokens": [
                 {
                   "word": "Finger",
@@ -3231,7 +3231,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c28_l8",
               "original": "Inventar i bei perché.",
-              "literal": "Inventing the good whys.",
+              "literal": "invent fine excuses.",
               "tokens": [
                 {
                   "word": "Inventar",
@@ -3293,7 +3293,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c28_l10",
               "original": "Dar retta a cento;",
-              "literal": "Listen to a hundred;",
+              "literal": "pay heed to a hundred;",
               "tokens": [
                 {
                   "word": "Dar",
@@ -3324,7 +3324,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c28_l11",
               "original": "Colle pupille",
-              "literal": "With the pupils",
+              "literal": "with her eyes",
               "tokens": [
                 {
                   "word": "Colle",
@@ -3343,7 +3343,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c28_l12",
               "original": "Parlar con mille;",
-              "literal": "Talk to a thousand;",
+              "literal": "speak to a thousand;",
               "tokens": [
                 {
                   "word": "Parlar",
@@ -3368,7 +3368,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c28_l13",
               "original": "Dar speme a tutti,",
-              "literal": "Give hope to everyone,",
+              "literal": "give hope to all,",
               "tokens": [
                 {
                   "word": "Dar",
@@ -3399,7 +3399,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c28_l14",
               "original": "Sien belli o brutti;",
-              "literal": "Whether beautiful or ugly;",
+              "literal": "be they handsome or ugly;",
               "tokens": [
                 {
                   "word": "Sien",
@@ -3430,7 +3430,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c28_l15",
               "original": "Saper nascondersi",
-              "literal": "Knowing how to hide",
+              "literal": "know how to hide",
               "tokens": [
                 {
                   "word": "Saper",
@@ -3449,7 +3449,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c28_l16",
               "original": "Senza confondersi;",
-              "literal": "Without getting confused;",
+              "literal": "without getting flustered;",
               "tokens": [
                 {
                   "word": "Senza",
@@ -3468,7 +3468,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c28_l17",
               "original": "Senza arrossire",
-              "literal": "Without blushing",
+              "literal": "without blushing",
               "tokens": [
                 {
                   "word": "Senza",
@@ -3487,7 +3487,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c28_l18",
               "original": "Saper mentire;",
-              "literal": "Knowing how to lie;",
+              "literal": "know how to lie;",
               "tokens": [
                 {
                   "word": "Saper",
@@ -3506,7 +3506,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c28_l19",
               "original": "E, qual regina",
-              "literal": "And, like a queen",
+              "literal": "and, like a queen",
               "tokens": [
                 {
                   "word": "E",
@@ -3531,7 +3531,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c28_l20",
               "original": "Dall'alto soglio,",
-              "literal": "From the high throne,",
+              "literal": "from her high throne,",
               "tokens": [
                 {
                   "word": "Dall",
@@ -3556,7 +3556,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c28_l21",
               "original": "Col «posso e voglio»",
-              "literal": "With \"I can and I want\"",
+              "literal": "with \"I can and I will\"",
               "tokens": [
                 {
                   "word": "Col",
@@ -3587,7 +3587,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c28_l22",
               "original": "Farsi ubbidir.",
-              "literal": "Be obeyed.",
+              "literal": "make herself obeyed.",
               "tokens": [
                 {
                   "word": "Farsi",
@@ -3606,7 +3606,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c28_l23",
               "original": "Par ch'abbian gusto",
-              "literal": "They seem to have taste",
+              "literal": "It seems they take pleasure",
               "tokens": [
                 {
                   "word": "Par",
@@ -3637,7 +3637,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c28_l24",
               "original": "Di tal dottrina.",
-              "literal": "Of this doctrine.",
+              "literal": "in such doctrine.",
               "tokens": [
                 {
                   "word": "Di",
@@ -3681,7 +3681,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s1_c28_l26",
               "original": "Che sa servir!",
-              "literal": "Who knows how to serve!",
+              "literal": "who knows how to serve!",
               "tokens": [
                 {
                   "word": "Che",
@@ -3755,7 +3755,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c2_l1",
               "original": "Io son stordita",
-              "literal": "I'm stunned",
+              "literal": "I am stunned",
               "tokens": [
                 {
                   "word": "Io",
@@ -3780,7 +3780,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c2_l2",
               "original": "Dallo spirto infernal di tal ragazza.",
-              "literal": "From the infernal spirit of this girl.",
+              "literal": "by the infernal spirit of that girl.",
               "tokens": [
                 {
                   "word": "Dallo",
@@ -3829,7 +3829,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c3_l1",
               "original": "Ma credimi, è una pazza.",
-              "literal": "But believe me, she's crazy.",
+              "literal": "But believe me, she is mad.",
               "tokens": [
                 {
                   "word": "Ma",
@@ -3866,7 +3866,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c3_l2",
               "original": "Ti par che siamo in caso",
-              "literal": "It seems to you that we are in the right place",
+              "literal": "Does it seem to you that we are in a position",
               "tokens": [
                 {
                   "word": "Ti",
@@ -3909,7 +3909,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c3_l3",
               "original": "Di seguir suoi consigli?",
-              "literal": "To follow her advice?",
+              "literal": "to follow her advice?",
               "tokens": [
                 {
                   "word": "Di",
@@ -3946,7 +3946,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c4_l1",
               "original": "Oh, certo, se tu pigli",
-              "literal": "Oh, sure, if you take it",
+              "literal": "Oh, certainly, if you take",
               "tokens": [
                 {
                   "word": "Oh",
@@ -3983,7 +3983,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c4_l2",
               "original": "Pel rovescio il negozio.",
-              "literal": "The matter the wrong way around.",
+              "literal": "the matter the wrong way.",
               "tokens": [
                 {
                   "word": "Pel",
@@ -4020,7 +4020,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c5_l1",
               "original": "Anzi, io lo piglio",
-              "literal": "In fact, I'll take it",
+              "literal": "On the contrary, I take it",
               "tokens": [
                 {
                   "word": "Anzi",
@@ -4051,7 +4051,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c5_l2",
               "original": "Per il suo verso dritto:",
-              "literal": "For its obverse:",
+              "literal": "the right way:",
               "tokens": [
                 {
                   "word": "Per",
@@ -4088,7 +4088,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c5_l3",
               "original": "Non credi tu delitto,",
-              "literal": "You don't believe it's a crime,",
+              "literal": "do you not think it a crime,",
               "tokens": [
                 {
                   "word": "Non",
@@ -4119,7 +4119,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c5_l4",
               "original": "Per due giovani omai promesse spose,",
-              "literal": "For two young people now betrothed,",
+              "literal": "for two young women already promised brides,",
               "tokens": [
                 {
                   "word": "Per",
@@ -4162,7 +4162,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c5_l5",
               "original": "Il far di queste cose?",
-              "literal": "The doing of these things?",
+              "literal": "to do such things?",
               "tokens": [
                 {
                   "word": "Il",
@@ -4205,7 +4205,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c6_l1",
               "original": "Ella non dice",
-              "literal": "She doesn't say",
+              "literal": "She does not say",
               "tokens": [
                 {
                   "word": "Ella",
@@ -4230,7 +4230,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c6_l2",
               "original": "Che facciamo alcun mal.",
-              "literal": "That we do no harm.",
+              "literal": "that we should do any wrong.",
               "tokens": [
                 {
                   "word": "Che",
@@ -4267,7 +4267,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c7_l1",
               "original": "È mal che basta",
-              "literal": "It's harm enough",
+              "literal": "It is wrong enough",
               "tokens": [
                 {
                   "word": "È",
@@ -4298,7 +4298,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c7_l2",
               "original": "Il far parlar di noi.",
-              "literal": "Making people talk about us.",
+              "literal": "to make people talk about us.",
               "tokens": [
                 {
                   "word": "Il",
@@ -4341,7 +4341,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c8_l1",
               "original": "Quando si dice",
-              "literal": "When it's said",
+              "literal": "When it is said",
               "tokens": [
                 {
                   "word": "Quando",
@@ -4366,7 +4366,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c8_l2",
               "original": "Che vengon per Despina!",
-              "literal": "Who come for Despina!",
+              "literal": "that they come for Despina!",
               "tokens": [
                 {
                   "word": "Che",
@@ -4403,7 +4403,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c9_l1",
               "original": "Oh, tu sei troppo",
-              "literal": "Oh, you are too much",
+              "literal": "Oh, you have too",
               "tokens": [
                 {
                   "word": "Oh",
@@ -4434,7 +4434,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c9_l2",
               "original": "larga di coscienza! E che diran",
-              "literal": "broad conscience! And what will they say",
+              "literal": "broad a conscience! And what will",
               "tokens": [
                 {
                   "word": "larga",
@@ -4477,7 +4477,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c9_l3",
               "original": "Gli sposi nostri?",
-              "literal": "Our spouses?",
+              "literal": "our betrothed say?",
               "tokens": [
                 {
                   "word": "Gli",
@@ -4521,7 +4521,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c10_l2",
               "original": "O non sapran l'affare,",
-              "literal": "Or they won't know the deal,",
+              "literal": "either they will not know about the affair,",
               "tokens": [
                 {
                   "word": "O",
@@ -4558,7 +4558,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c10_l3",
               "original": "Ed è tutto finito;",
-              "literal": "And it's all over;",
+              "literal": "and it is all over;",
               "tokens": [
                 {
                   "word": "Ed",
@@ -4589,7 +4589,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c10_l4",
               "original": "O sapran qualche cosa, e allor diremo",
-              "literal": "Or they will know something, and then we will say",
+              "literal": "or they will know something, and then we will say",
               "tokens": [
                 {
                   "word": "O",
@@ -4638,7 +4638,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c10_l5",
               "original": "Che vennero per lei.",
-              "literal": "Who came for her.",
+              "literal": "that they came for her.",
               "tokens": [
                 {
                   "word": "Che",
@@ -4743,7 +4743,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c12_l2",
               "original": "Per divertirsi un poco, e non morire",
-              "literal": "To have a little fun, and not die",
+              "literal": "by amusing oneself a little, and not dying",
               "tokens": [
                 {
                   "word": "Per",
@@ -4792,7 +4792,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c12_l3",
               "original": "Dalla malinconia",
-              "literal": "From melancholy",
+              "literal": "of melancholy,",
               "tokens": [
                 {
                   "word": "Dalla",
@@ -4811,7 +4811,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c12_l4",
               "original": "Non si manca di fè, sorella mia.",
-              "literal": "There is no lack of faith, my sister.",
+              "literal": "one does not break faith, my sister.",
               "tokens": [
                 {
                   "word": "Non",
@@ -4866,7 +4866,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c13_l1",
               "original": "Questo è ver.",
-              "literal": "This is true.",
+              "literal": "That is true.",
               "tokens": [
                 {
                   "word": "Questo",
@@ -4916,7 +4916,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c15_l1",
               "original": "Dunque,",
-              "literal": "Therefore,",
+              "literal": "So,",
               "tokens": [
                 {
                   "word": "Dunque",
@@ -4929,7 +4929,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c15_l2",
               "original": "Fa un po' tu: ma non voglio",
-              "literal": "Do as you like: but I don't want",
+              "literal": "you go ahead: but I do not want",
               "tokens": [
                 {
                   "word": "Fa",
@@ -4978,7 +4978,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c15_l3",
               "original": "Aver la colpa se poi nasce un imbroglio.",
-              "literal": "To be to blame if a mess arises.",
+              "literal": "to take the blame if a mess arises.",
               "tokens": [
                 {
                   "word": "Aver",
@@ -5039,7 +5039,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c16_l1",
               "original": "Che imbroglio nascer deve",
-              "literal": "What a mess must arise",
+              "literal": "What mess could arise",
               "tokens": [
                 {
                   "word": "Che",
@@ -5070,7 +5070,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c16_l2",
               "original": "Con tanta precauzion? Per altro ascolta:",
-              "literal": "With so much precaution? For more, listen:",
+              "literal": "with so much precaution? Besides, listen:",
               "tokens": [
                 {
                   "word": "Con",
@@ -5113,7 +5113,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c16_l3",
               "original": "Per intenderci bene,",
-              "literal": "To be clear,",
+              "literal": "so we understand each other well,",
               "tokens": [
                 {
                   "word": "Per",
@@ -5138,7 +5138,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c16_l4",
               "original": "Qual vuoi sceglier per te de' due Narcisi?",
-              "literal": "Which of the two Narcissuses do you want to choose for yourself?",
+              "literal": "which of the two Narcissuses do you want to choose for yourself?",
               "tokens": [
                 {
                   "word": "Qual",
@@ -5230,7 +5230,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c18_l1",
               "original": "Io già decisi.",
-              "literal": "I already decided.",
+              "literal": "I have already decided.",
               "tokens": [
                 {
                   "word": "Io",
@@ -5261,7 +5261,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c19_l1",
               "original": "Prenderò quel brunettino,",
-              "literal": "I'll take that little brunette,",
+              "literal": "I will take that dark-haired one,",
               "tokens": [
                 {
                   "word": "Prenderò",
@@ -5286,7 +5286,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c19_l2",
               "original": "Che più lepido mi par.",
-              "literal": "Who seems more witty to me.",
+              "literal": "who seems more charming to me.",
               "tokens": [
                 {
                   "word": "Che",
@@ -5329,7 +5329,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c20_l1",
               "original": "Ed intanto io col biondino",
-              "literal": "And in the meantime, me with the blonde",
+              "literal": "And meanwhile I with the blond one",
               "tokens": [
                 {
                   "word": "Ed",
@@ -5366,7 +5366,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c20_l2",
               "original": "Vo' un po' ridere e burlar.",
-              "literal": "I want to laugh and joke a little.",
+              "literal": "want to laugh and joke a little.",
               "tokens": [
                 {
                   "word": "Vo",
@@ -5415,7 +5415,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c21_l1",
               "original": "Scherzosetta ai dolci detti",
-              "literal": "Joke about sweet sayings",
+              "literal": "Playfully to the sweet words",
               "tokens": [
                 {
                   "word": "Scherzosetta",
@@ -5446,7 +5446,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c21_l2",
               "original": "Io di quel risponderò.",
-              "literal": "I will answer for that.",
+              "literal": "of that one I will reply.",
               "tokens": [
                 {
                   "word": "Io",
@@ -5508,7 +5508,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c22_l2",
               "original": "Io dell'altro imiterò.",
-              "literal": "I will imitate the other.",
+              "literal": "of the other I will imitate.",
               "tokens": [
                 {
                   "word": "Io",
@@ -5545,7 +5545,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c23_l1",
               "original": "Mi dirà: «Ben mio, mi moro».",
-              "literal": "He will tell me: \"My dear, I'm dying.\"",
+              "literal": "He will say to me: \"My beloved, I am dying.\"",
               "tokens": [
                 {
                   "word": "Mi",
@@ -5594,7 +5594,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c24_l1",
               "original": "Mi dirà: «Mio bel tesoro».",
-              "literal": "He will say to me: \"My beautiful darling.\"",
+              "literal": "He will say to me: \"My lovely treasure.\"",
               "tokens": [
                 {
                   "word": "Mi",
@@ -5637,7 +5637,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c25_l1",
               "original": "Ed intanto che diletto,",
-              "literal": "And meanwhile what a delight,",
+              "literal": "And meanwhile what delight,",
               "tokens": [
                 {
                   "word": "Ed",
@@ -5668,7 +5668,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s2_c25_l2",
               "original": "Che spassetto io proverò!",
-              "literal": "What fun I'll have!",
+              "literal": "what fun I will have!",
               "tokens": [
                 {
                   "word": "Che",
@@ -5747,7 +5747,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s3_c1_l2",
               "original": "Le mie care ragazze! che allegria!",
-              "literal": "My dear girls! what joy!",
+              "literal": "my dear girls! What merriment!",
               "tokens": [
                 {
                   "word": "Le",
@@ -5790,7 +5790,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s3_c1_l3",
               "original": "Che musica! che canto!",
-              "literal": "What music! what a song!",
+              "literal": "What music! What singing!",
               "tokens": [
                 {
                   "word": "Che",
@@ -5821,7 +5821,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s3_c1_l4",
               "original": "Che brillante spettacolo! che incanto!",
-              "literal": "What a brilliant show! what a charm!",
+              "literal": "What a brilliant spectacle! What enchantment!",
               "tokens": [
                 {
                   "word": "Che",
@@ -5889,7 +5889,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s3_c2_l1",
               "original": "Che diamine esser può?",
-              "literal": "What the heck could it be?",
+              "literal": "What the devil can it be?",
               "tokens": [
                 {
                   "word": "Che",
@@ -5962,7 +5962,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c1_l1",
               "original": "Secondate, aurette amiche,",
-              "literal": "Favor, friendly breezes,",
+              "literal": "Second, friendly breezes,",
               "tokens": [
                 {
                   "word": "Secondate",
@@ -5988,7 +5988,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c1_l2",
               "original": "Secondate i miei desiri,",
-              "literal": "Grant my desires,",
+              "literal": "second my desires,",
               "tokens": [
                 {
                   "word": "Secondate",
@@ -6019,7 +6019,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c1_l3",
               "original": "E portate i miei sospiri",
-              "literal": "And bring my sighs",
+              "literal": "and carry my sighs",
               "tokens": [
                 {
                   "word": "E",
@@ -6056,7 +6056,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c1_l4",
               "original": "Alla Dea di questo cor.",
-              "literal": "To the Goddess of this heart.",
+              "literal": "to the Goddess of this heart.",
               "tokens": [
                 {
                   "word": "Alla",
@@ -6130,7 +6130,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c1_l6",
               "original": "Il tenor delle mie pene,",
-              "literal": "The tenor of my pains,",
+              "literal": "the tenor of my sorrows,",
               "tokens": [
                 {
                   "word": "Il",
@@ -6167,7 +6167,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c1_l7",
               "original": "Ripetete al caro bene",
-              "literal": "Repeat to the dear good",
+              "literal": "repeat to my dear beloved",
               "tokens": [
                 {
                   "word": "Ripetete",
@@ -6198,7 +6198,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c1_l8",
               "original": "Tutto quel che udiste allor.",
-              "literal": "Everything you heard then.",
+              "literal": "all that you heard then.",
               "tokens": [
                 {
                   "word": "Tutto",
@@ -6242,7 +6242,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c2_l1",
               "original": "Secondate, aurette amiche,",
-              "literal": "Favor, friendly breezes,",
+              "literal": "Second, friendly breezes,",
               "tokens": [
                 {
                   "word": "Secondate",
@@ -6268,7 +6268,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c2_l2",
               "original": "Il desir di sì bei cor.",
-              "literal": "The desire of such beautiful hearts.",
+              "literal": "the desire of such lovely hearts.",
               "tokens": [
                 {
                   "word": "Il",
@@ -6319,7 +6319,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c3_l1",
               "original": "Il tutto deponete",
-              "literal": "You lay it all down",
+              "literal": "Set everything down",
               "tokens": [
                 {
                   "word": "Il",
@@ -6344,7 +6344,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c3_l2",
               "original": "Sopra quei tavolini, e nella barca",
-              "literal": "Above those tables, and in the boat",
+              "literal": "on those little tables, and into the boat",
               "tokens": [
                 {
                   "word": "Sopra",
@@ -6387,7 +6387,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c3_l3",
               "original": "Ritiratevi, amici.",
-              "literal": "Retreat, friends.",
+              "literal": "retire, friends.",
               "tokens": [
                 {
                   "word": "Ritiratevi",
@@ -6445,7 +6445,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c5_l1",
               "original": "Animo, via, coraggio: avete perso",
-              "literal": "Cheer up, go away, courage: you have lost",
+              "literal": "Come on, now, courage: have you lost",
               "tokens": [
                 {
                   "word": "Animo",
@@ -6482,7 +6482,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c5_l2",
               "original": "L'uso della favella?",
-              "literal": "The use of speech?",
+              "literal": "the use of speech?",
               "tokens": [
                 {
                   "word": "L",
@@ -6552,7 +6552,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c6_l2",
               "original": "Dalla testa alle piante.",
-              "literal": "From head to soles.",
+              "literal": "from head to toe.",
               "tokens": [
                 {
                   "word": "Dalla",
@@ -6644,7 +6644,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c8_l1",
               "original": "Da brave, incoraggiateli.",
-              "literal": "Being brave, encourage them.",
+              "literal": "Come on, encourage them.",
               "tokens": [
                 {
                   "word": "Da",
@@ -6698,7 +6698,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c10_l1",
               "original": "Liberi dite pur quel che bramate.",
-              "literal": "Free, say whatever you want.",
+              "literal": "Freely say whatever you desire.",
               "tokens": [
                 {
                   "word": "Liberi",
@@ -6749,7 +6749,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c11_l1",
               "original": "Madama...",
-              "literal": "Madame...",
+              "literal": "Madam...",
               "tokens": [
                 {
                   "word": "Madama",
@@ -6768,7 +6768,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c12_l1",
               "original": "Anzi, madame...",
-              "literal": "Indeed, madame...",
+              "literal": "Rather, madams...",
               "tokens": [
                 {
                   "word": "Anzi",
@@ -6793,7 +6793,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c13_l1",
               "original": "Parla pur tu.",
-              "literal": "Speak up yourself.",
+              "literal": "You speak.",
               "tokens": [
                 {
                   "word": "Parla",
@@ -6826,7 +6826,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c14_l1",
               "original": "No, no, parla pur tu.",
-              "literal": "No, no, just talk.",
+              "literal": "No, no, you speak.",
               "tokens": [
                 {
                   "word": "No",
@@ -6871,7 +6871,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c15_l1",
               "original": "Oh cospetto del diavolo,",
-              "literal": "Oh damn the devil,",
+              "literal": "Oh, for heaven's sake,",
               "tokens": [
                 {
                   "word": "Oh",
@@ -6902,7 +6902,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c15_l2",
               "original": "Lasciate tali smorfie",
-              "literal": "Leave such grimaces",
+              "literal": "leave off such affectations",
               "tokens": [
                 {
                   "word": "Lasciate",
@@ -6927,7 +6927,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c15_l3",
               "original": "Del secolo passato. Despinetta,",
-              "literal": "Of the past century. Despinetta,",
+              "literal": "of the last century. Despinetta,",
               "tokens": [
                 {
                   "word": "Del",
@@ -6958,7 +6958,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c15_l4",
               "original": "Terminiam questa festa,",
-              "literal": "Let's end this party,",
+              "literal": "let us end this ceremony,",
               "tokens": [
                 {
                   "word": "Terminiam",
@@ -6983,7 +6983,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c15_l5",
               "original": "Fa' tu con lei quel ch'io farò con questa.",
-              "literal": "You do with her what I will do with this one.",
+              "literal": "you do with her what I will do with this one.",
               "tokens": [
                 {
                   "word": "Fa",
@@ -7093,7 +7093,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c16_l2",
               "original": "Movetevi un po'.",
-              "literal": "Move around a bit.",
+              "literal": "stir yourselves a little.",
               "tokens": [
                 {
                   "word": "Movetevi",
@@ -7118,7 +7118,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c16_l3",
               "original": "Se voi non parlate,",
-              "literal": "If you don't speak,",
+              "literal": "If you do not speak,",
               "tokens": [
                 {
                   "word": "Se",
@@ -7174,7 +7174,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c16_l5",
               "original": "Perdono vi chiede",
-              "literal": "He asks your forgiveness",
+              "literal": "Pardon asks of you",
               "tokens": [
                 {
                   "word": "Perdono",
@@ -7199,7 +7199,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c16_l6",
               "original": "Un schiavo tremante;",
-              "literal": "A trembling slave;",
+              "literal": "a trembling slave;",
               "tokens": [
                 {
                   "word": "Un",
@@ -7224,7 +7224,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c16_l7",
               "original": "V'offese, lo vede,",
-              "literal": "He offended you, you see,",
+              "literal": "he offended you, he sees it,",
               "tokens": [
                 {
                   "word": "V",
@@ -7255,7 +7255,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c16_l8",
               "original": "Ma solo un istante.",
-              "literal": "But only for a moment.",
+              "literal": "but only for an instant.",
               "tokens": [
                 {
                   "word": "Ma",
@@ -7325,7 +7325,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c17_l1",
               "original": "...Tace...",
-              "literal": "...Be silent...",
+              "literal": "...is silent...",
               "tokens": [
                 {
                   "word": "Tace",
@@ -7346,7 +7346,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c18_l1",
               "original": "Or lasciavi in pace...",
-              "literal": "Now leave us in peace...",
+              "literal": "Now he leaves you in peace...",
               "tokens": [
                 {
                   "word": "Or",
@@ -7383,7 +7383,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c19_l1",
               "original": "...In pace...",
-              "literal": "...In peace...",
+              "literal": "...in peace...",
               "tokens": [
                 {
                   "word": "In",
@@ -7410,7 +7410,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c20_l1",
               "original": "Non può quel che vuole,",
-              "literal": "He can't do what he wants,",
+              "literal": "He cannot have what he wants,",
               "tokens": [
                 {
                   "word": "Non",
@@ -7447,7 +7447,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c20_l2",
               "original": "Vorrà quel che può.",
-              "literal": "He will want what he can get.",
+              "literal": "he will want what he can have.",
               "tokens": [
                 {
                   "word": "Vorrà",
@@ -7484,7 +7484,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c21_l1",
               "original": "Non può quel che vuole,",
-              "literal": "He can't do what he wants,",
+              "literal": "He cannot have what he wants,",
               "tokens": [
                 {
                   "word": "Non",
@@ -7521,7 +7521,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c21_l2",
               "original": "Vorrà quel che può.",
-              "literal": "He will want what he can get.",
+              "literal": "he will want what he can have.",
               "tokens": [
                 {
                   "word": "Vorrà",
@@ -7585,7 +7585,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c22_l2",
               "original": "Guardate e ridete?",
-              "literal": "Do you look and laugh?",
+              "literal": "you look and laugh?",
               "tokens": [
                 {
                   "word": "Guardate",
@@ -7717,7 +7717,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c23_l4",
               "original": "Scordiamci del passato.",
-              "literal": "Let's forget about the past.",
+              "literal": "let us forget the past.",
               "tokens": [
                 {
                   "word": "Scordiamci",
@@ -7742,7 +7742,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c23_l5",
               "original": "Rompasi omai quel laccio,",
-              "literal": "Let that bond be broken now,",
+              "literal": "Let that bond now be broken,",
               "tokens": [
                 {
                   "word": "Rompasi",
@@ -7773,7 +7773,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c23_l6",
               "original": "Segno di servitù.",
-              "literal": "Sign of servitude.",
+              "literal": "a sign of servitude.",
               "tokens": [
                 {
                   "word": "Segno",
@@ -7798,7 +7798,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c23_l7",
               "original": "A me porgete il braccio,",
-              "literal": "Give me your arm,",
+              "literal": "Offer me your arm,",
               "tokens": [
                 {
                   "word": "A",
@@ -7835,7 +7835,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c23_l8",
               "original": "Né sospirate più.",
-              "literal": "Nor sigh any more.",
+              "literal": "and sigh no more.",
               "tokens": [
                 {
                   "word": "Né",
@@ -7868,7 +7868,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c24_l1",
               "original": "Per carità, partiamo:",
-              "literal": "For goodness' sake, let's leave:",
+              "literal": "For charity's sake, let us leave:",
               "tokens": [
                 {
                   "word": "Per",
@@ -7893,7 +7893,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c24_l2",
               "original": "Quel che san far veggiamo;",
-              "literal": "Let's see what they can do;",
+              "literal": "let us see what they know how to do;",
               "tokens": [
                 {
                   "word": "Quel",
@@ -7930,7 +7930,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c24_l3",
               "original": "Le stimo più del diavolo",
-              "literal": "I respect them more than the devil",
+              "literal": "I rate them smarter than the devil",
               "tokens": [
                 {
                   "word": "Le",
@@ -7967,7 +7967,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s4_c24_l4",
               "original": "S'ora non cascan giù.",
-              "literal": "If now they don't fall down.",
+              "literal": "if they do not fall right now.",
               "tokens": [
                 {
                   "word": "S",
@@ -8021,7 +8021,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c1_l1",
               "original": "Oh che bella giornata!",
-              "literal": "Oh what a beautiful day!",
+              "literal": "Oh, what a lovely day!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -8059,7 +8059,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c2_l1",
               "original": "Caldetta anzi che no.",
-              "literal": "Rather warm than not.",
+              "literal": "Rather warm, in fact.",
               "tokens": [
                 {
                   "word": "Caldetta",
@@ -8127,7 +8127,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c4_l1",
               "original": "Certo, certo: son belli,",
-              "literal": "Of course, of course: they are beautiful,",
+              "literal": "Certainly, certainly: they are lovely,",
               "tokens": [
                 {
                   "word": "Certo",
@@ -8158,7 +8158,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c4_l2",
               "original": "Han più foglie che frutti.",
-              "literal": "They have more leaves than fruit.",
+              "literal": "they have more leaves than fruit.",
               "tokens": [
                 {
                   "word": "Han",
@@ -8201,7 +8201,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c5_l1",
               "original": "Quei viali",
-              "literal": "Those avenues",
+              "literal": "Those paths,",
               "tokens": [
                 {
                   "word": "Quei",
@@ -8220,7 +8220,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c5_l2",
               "original": "Come son leggiadri.",
-              "literal": "How graceful they are.",
+              "literal": "how graceful they are.",
               "tokens": [
                 {
                   "word": "Come",
@@ -8245,7 +8245,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c5_l3",
               "original": "Volete passeggiar?",
-              "literal": "Do you want to go for a walk?",
+              "literal": "Would you like to stroll?",
               "tokens": [
                 {
                   "word": "Volete",
@@ -8270,7 +8270,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c6_l1",
               "original": "Son pronto, o cara,",
-              "literal": "I'm ready, oh dear,",
+              "literal": "I am ready, oh dear,",
               "tokens": [
                 {
                   "word": "Son",
@@ -8301,7 +8301,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c6_l2",
               "original": "Ad ogni vostro cenno.",
-              "literal": "At your every nod.",
+              "literal": "at your every nod.",
               "tokens": [
                 {
                   "word": "Ad",
@@ -8338,7 +8338,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c7_l1",
               "original": "Troppa grazia!",
-              "literal": "Too much grace!",
+              "literal": "Too kind!",
               "tokens": [
                 {
                   "word": "Troppa",
@@ -8402,7 +8402,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c9_l1",
               "original": "Cosa gli avete detto?",
-              "literal": "What did you tell him?",
+              "literal": "What did you say to him?",
               "tokens": [
                 {
                   "word": "Cosa",
@@ -8439,7 +8439,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c10_l1",
               "original": "Eh, gli raccomandai",
-              "literal": "Oh, I recommended it to him",
+              "literal": "Eh, I advised him",
               "tokens": [
                 {
                   "word": "Eh",
@@ -8464,7 +8464,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c10_l2",
               "original": "Di divertirla bene.",
-              "literal": "To entertain her well.",
+              "literal": "to entertain her well.",
               "tokens": [
                 {
                   "word": "Di",
@@ -8495,7 +8495,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c11_l1",
               "original": "Passeggiamo anche noi.",
-              "literal": "We walk too.",
+              "literal": "Let us stroll too.",
               "tokens": [
                 {
                   "word": "Passeggiamo",
@@ -8528,7 +8528,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c12_l1",
               "original": "Come vi piace.",
-              "literal": "As you like it.",
+              "literal": "As you please.",
               "tokens": [
                 {
                   "word": "Come",
@@ -8553,7 +8553,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c12_l2",
               "original": "Ahimè!",
-              "literal": "Alas!",
+              "literal": "Oh no!",
               "tokens": [
                 {
                   "word": "Ahimè",
@@ -8574,7 +8574,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c13_l1",
               "original": "Che cosa avete?",
-              "literal": "What do you have?",
+              "literal": "What is the matter with you?",
               "tokens": [
                 {
                   "word": "Che",
@@ -8607,7 +8607,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c14_l1",
               "original": "Io mi sento sì male,",
-              "literal": "I feel so bad,",
+              "literal": "I feel so ill,",
               "tokens": [
                 {
                   "word": "Io",
@@ -8644,7 +8644,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c14_l2",
               "original": "Sì male, anima mia,",
-              "literal": "Yes bad, my soul,",
+              "literal": "so ill, my soul,",
               "tokens": [
                 {
                   "word": "Sì",
@@ -8675,7 +8675,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c14_l3",
               "original": "Che mi par di morire.",
-              "literal": "I feel like I'm dying.",
+              "literal": "that I feel I am dying.",
               "tokens": [
                 {
                   "word": "Che",
@@ -8718,7 +8718,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c15_l1",
               "original": "Non otterrà nientissimo.",
-              "literal": "He won't get anything at all.",
+              "literal": "He will get nothing at all.",
               "tokens": [
                 {
                   "word": "Non",
@@ -8743,7 +8743,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c15_l2",
               "original": "Saranno rimasugli",
-              "literal": "They will be leftovers",
+              "literal": "It must be the remains",
               "tokens": [
                 {
                   "word": "Saranno",
@@ -8762,7 +8762,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c15_l3",
               "original": "Del velen che beveste.",
-              "literal": "Of the poison you drank.",
+              "literal": "of the poison you drank.",
               "tokens": [
                 {
                   "word": "Del",
@@ -8801,7 +8801,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c16_l1",
               "original": "Ah, che un veleno assai più forte io bevo",
-              "literal": "Ah, what a much stronger poison I drink",
+              "literal": "Ah, a far stronger poison I drink",
               "tokens": [
                 {
                   "word": "Ah",
@@ -8862,7 +8862,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c16_l2",
               "original": "In que' crudi e focosi",
-              "literal": "In those raw and fiery ones",
+              "literal": "in those cruel and fiery",
               "tokens": [
                 {
                   "word": "In",
@@ -8899,7 +8899,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c16_l3",
               "original": "Mongibelli amorosi!",
-              "literal": "Mongibelli amorous!",
+              "literal": "amorous Mount Etnas!",
               "tokens": [
                 {
                   "word": "Mongibelli",
@@ -8926,7 +8926,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c17_l1",
               "original": "Sarà veleno calido:",
-              "literal": "It will be hot poison:",
+              "literal": "It must be a hot poison:",
               "tokens": [
                 {
                   "word": "Sarà",
@@ -8951,7 +8951,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c17_l2",
               "original": "Fatevi un poco fresco.",
-              "literal": "Make yourself a little fresh.",
+              "literal": "fan yourself a little.",
               "tokens": [
                 {
                   "word": "Fatevi",
@@ -8990,7 +8990,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c18_l1",
               "original": "Ingrata, voi burlate",
-              "literal": "Ungrateful, you are joking",
+              "literal": "Ungrateful one, you joke",
               "tokens": [
                 {
                   "word": "Ingrata",
@@ -9015,7 +9015,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c18_l2",
               "original": "Ed intanto io mi moro!",
-              "literal": "And in the meantime I'm dying!",
+              "literal": "and meanwhile I am dying!",
               "tokens": [
                 {
                   "word": "Ed",
@@ -9052,7 +9052,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c18_l3",
               "original": "Son spariti:",
-              "literal": "They have disappeared:",
+              "literal": "They have vanished:",
               "tokens": [
                 {
                   "word": "Son",
@@ -9071,7 +9071,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c18_l4",
               "original": "Dove diamin son iti?",
-              "literal": "Where the hell did they go?",
+              "literal": "where the devil have they gone?",
               "tokens": [
                 {
                   "word": "Dove",
@@ -9110,7 +9110,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c19_l1",
               "original": "Eh, via, non fate...",
-              "literal": "Oh, come on, don't do it...",
+              "literal": "Eh, come now, do not...",
               "tokens": [
                 {
                   "word": "Eh",
@@ -9147,7 +9147,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c20_l1",
               "original": "Io mi moro, crudele, e voi burlate?",
-              "literal": "I'm dying, cruel one, and you're making fun of me?",
+              "literal": "I am dying, cruel one, and you joke?",
               "tokens": [
                 {
                   "word": "Io",
@@ -9202,7 +9202,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c21_l1",
               "original": "Io burlo? io burlo?",
-              "literal": "Am I joking? am I joking?",
+              "literal": "I joke? I joke?",
               "tokens": [
                 {
                   "word": "Io",
@@ -9239,7 +9239,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c22_l1",
               "original": "Dunque",
-              "literal": "So",
+              "literal": "Then",
               "tokens": [
                 {
                   "word": "Dunque",
@@ -9252,7 +9252,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c22_l2",
               "original": "Datemi qualche segno, anima bella,",
-              "literal": "Give me some sign, beautiful soul,",
+              "literal": "give me some sign, lovely soul,",
               "tokens": [
                 {
                   "word": "Datemi",
@@ -9289,7 +9289,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c22_l3",
               "original": "Della vostra pietà.",
-              "literal": "Of your mercy.",
+              "literal": "of your pity.",
               "tokens": [
                 {
                   "word": "Della",
@@ -9345,7 +9345,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c23_l2",
               "original": "Dite quel che far deggio, e lo vedrete.",
-              "literal": "Say what I should do, and you will see it.",
+              "literal": "say what I must do, and you will see.",
               "tokens": [
                 {
                   "word": "Dite",
@@ -9406,7 +9406,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c24_l1",
               "original": "Scherza, o dice davvero?",
-              "literal": "Are you joking, or are you serious?",
+              "literal": "Is she joking, or speaking in earnest?",
               "tokens": [
                 {
                   "word": "Scherza",
@@ -9462,7 +9462,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c24_l3",
               "original": "D'accettare degnatevi.",
-              "literal": "Please deign to accept.",
+              "literal": "deign to accept.",
               "tokens": [
                 {
                   "word": "D",
@@ -9520,7 +9520,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c26_l1",
               "original": "Un core: è simbolo di quello",
-              "literal": "A heart: it is a symbol of that",
+              "literal": "A heart: it is a symbol of the one",
               "tokens": [
                 {
                   "word": "Un",
@@ -9563,7 +9563,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c26_l2",
               "original": "Ch'arde, languisce e spasima per voi.",
-              "literal": "It burns, languishes and longs for you.",
+              "literal": "that burns, languishes, and aches for you.",
               "tokens": [
                 {
                   "word": "Ch",
@@ -9676,7 +9676,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c29_l1",
               "original": "Crudele!",
-              "literal": "Cruel!",
+              "literal": "Cruel one!",
               "tokens": [
                 {
                   "word": "Crudele",
@@ -9689,7 +9689,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c29_l2",
               "original": "Di sedur non tentate un cor fedele.",
-              "literal": "Don't try to seduce a faithful heart.",
+              "literal": "Do not try to seduce a faithful heart.",
               "tokens": [
                 {
                   "word": "Di",
@@ -9744,7 +9744,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c30_l1",
               "original": "La montagna vacilla.",
-              "literal": "The mountain is shaking.",
+              "literal": "The mountain is tottering.",
               "tokens": [
                 {
                   "word": "La",
@@ -9769,7 +9769,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c30_l2",
               "original": "Mi spiace; ma impegnato",
-              "literal": "I'm sorry; but pledged",
+              "literal": "I am sorry; but engaged",
               "tokens": [
                 {
                   "word": "Mi",
@@ -9800,7 +9800,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c30_l3",
               "original": "È l'onor di soldato.",
-              "literal": "It is the honor of a soldier.",
+              "literal": "is a soldier's honor.",
               "tokens": [
                 {
                   "word": "È",
@@ -9889,7 +9889,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c32_l1",
               "original": "Son tutto vostro!",
-              "literal": "I'm all yours!",
+              "literal": "I am all yours!",
               "tokens": [
                 {
                   "word": "Son",
@@ -9920,7 +9920,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c33_l1",
               "original": "Oh, Dei!",
-              "literal": "Oh, Gods!",
+              "literal": "O Gods!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -9945,7 +9945,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c34_l1",
               "original": "Cedete, o cara!",
-              "literal": "Give in, oh dear!",
+              "literal": "Yield, oh dear!",
               "tokens": [
                 {
                   "word": "Cedete",
@@ -10007,7 +10007,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c36_l1",
               "original": "Morremo insieme,",
-              "literal": "We will die together,",
+              "literal": "We shall die together,",
               "tokens": [
                 {
                   "word": "Morremo",
@@ -10026,7 +10026,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c36_l2",
               "original": "Amorosa mia speme.",
-              "literal": "My loving hope.",
+              "literal": "my loving hope.",
               "tokens": [
                 {
                   "word": "Amorosa",
@@ -10122,7 +10122,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c38_l2",
               "original": "O che diletto!",
-              "literal": "Oh what a delight!",
+              "literal": "Oh, what delight!",
               "tokens": [
                 {
                   "word": "O",
@@ -10187,7 +10187,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c39_l2",
               "original": "Bell'idolo mio;",
-              "literal": "My beautiful idol;",
+              "literal": "my lovely idol;",
               "tokens": [
                 {
                   "word": "Bell'idolo",
@@ -10206,7 +10206,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c39_l3",
               "original": "Ma il vostro vo' anch'io,",
-              "literal": "But I want yours too,",
+              "literal": "but I want yours too,",
               "tokens": [
                 {
                   "word": "Ma",
@@ -10243,7 +10243,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c39_l4",
               "original": "Via, datelo a me.",
-              "literal": "Come on, give it to me.",
+              "literal": "come, give it to me.",
               "tokens": [
                 {
                   "word": "Via",
@@ -10311,7 +10311,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c40_l2",
               "original": "Ma il mio non vi rendo:",
-              "literal": "But I don't give you mine:",
+              "literal": "but mine I do not give you:",
               "tokens": [
                 {
                   "word": "Ma",
@@ -10354,7 +10354,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c40_l3",
               "original": "Invan mel chiedete,",
-              "literal": "You ask me in vain,",
+              "literal": "in vain you ask me for it,",
               "tokens": [
                 {
                   "word": "Invan",
@@ -10379,7 +10379,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c40_l4",
               "original": "Più meco ei non è.",
-              "literal": "It's not with me anymore.",
+              "literal": "it is no longer with me.",
               "tokens": [
                 {
                   "word": "Più",
@@ -10422,7 +10422,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c41_l1",
               "original": "Se teco non l'hai,",
-              "literal": "If you don't have it with you,",
+              "literal": "If you do not have it with you,",
               "tokens": [
                 {
                   "word": "Se",
@@ -10459,7 +10459,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c41_l2",
               "original": "Perché batte qui?",
-              "literal": "Why does it beat here?",
+              "literal": "why does it beat here?",
               "tokens": [
                 {
                   "word": "Perché",
@@ -10490,7 +10490,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c42_l1",
               "original": "Se a me tu lo dai,",
-              "literal": "If you give it to me,",
+              "literal": "If you give yours to me,",
               "tokens": [
                 {
                   "word": "Se",
@@ -10533,7 +10533,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c42_l2",
               "original": "Che mai balza lì?",
-              "literal": "What ever jumps there?",
+              "literal": "what is pounding there?",
               "tokens": [
                 {
                   "word": "Che",
@@ -10570,7 +10570,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c43_l1",
               "original": "È il mio coricino",
-              "literal": "It's my little heart",
+              "literal": "It is my little heart",
               "tokens": [
                 {
                   "word": "È",
@@ -10601,7 +10601,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c43_l2",
               "original": "Che più non è meco:",
-              "literal": "Which is no longer with me:",
+              "literal": "that is no longer with me:",
               "tokens": [
                 {
                   "word": "Che",
@@ -10638,7 +10638,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c43_l3",
               "original": "Ei venne a star teco,",
-              "literal": "It came to stay with you,",
+              "literal": "it came to stay with you,",
               "tokens": [
                 {
                   "word": "Ei",
@@ -10675,7 +10675,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c43_l4",
               "original": "Ei batte così.",
-              "literal": "It beats like this.",
+              "literal": "it beats like this.",
               "tokens": [
                 {
                   "word": "Ei",
@@ -10706,7 +10706,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c44_l1",
               "original": "Qui lascia che il metta.",
-              "literal": "Here let me put it.",
+              "literal": "Here, let me put it.",
               "tokens": [
                 {
                   "word": "Qui",
@@ -10751,7 +10751,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c45_l1",
               "original": "Ei qui non può star.",
-              "literal": "It can't stay here.",
+              "literal": "It cannot stay here.",
               "tokens": [
                 {
                   "word": "Ei",
@@ -10794,7 +10794,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c46_l1",
               "original": "T'intendo, furbetta.",
-              "literal": "I understand you, smart girl.",
+              "literal": "I understand you, little minx.",
               "tokens": [
                 {
                   "word": "T",
@@ -10850,7 +10850,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c48_l1",
               "original": "Non guardar.",
-              "literal": "Don't look.",
+              "literal": "Do not look.",
               "tokens": [
                 {
                   "word": "Non",
@@ -10877,7 +10877,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c49_l1",
               "original": "Nel petto un Vesuvio",
-              "literal": "In the chest a Vesuvius",
+              "literal": "In my breast a Vesuvius",
               "tokens": [
                 {
                   "word": "Nel",
@@ -10908,7 +10908,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c49_l2",
               "original": "D'avere mi par.",
-              "literal": "I think I have.",
+              "literal": "I seem to have.",
               "tokens": [
                 {
                   "word": "D",
@@ -10966,7 +10966,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c50_l2",
               "original": "Possibil non par.",
-              "literal": "It doesn't seem possible.",
+              "literal": "It does not seem possible.",
               "tokens": [
                 {
                   "word": "Possibil",
@@ -10991,7 +10991,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c50_l3",
               "original": "L'occhietto a me gira.",
-              "literal": "Turn your little eye to me.",
+              "literal": "She turns her little eye to me.",
               "tokens": [
                 {
                   "word": "L",
@@ -11036,7 +11036,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c51_l1",
               "original": "Che brami?",
-              "literal": "What do you crave?",
+              "literal": "What do you desire?",
               "tokens": [
                 {
                   "word": "Che",
@@ -11061,7 +11061,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c52_l1",
               "original": "Rimira",
-              "literal": "Look again",
+              "literal": "Look",
               "tokens": [
                 {
                   "word": "Rimira",
@@ -11074,7 +11074,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c52_l2",
               "original": "Se meglio può andar.",
-              "literal": "If it gets better.",
+              "literal": "if it could go any better.",
               "tokens": [
                 {
                   "word": "Se",
@@ -11111,7 +11111,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c53_l1",
               "original": "Oh cambio felice",
-              "literal": "Oh happy change",
+              "literal": "Oh happy exchange",
               "tokens": [
                 {
                   "word": "Oh",
@@ -11136,7 +11136,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c53_l2",
               "original": "Di cori e d'affetti!",
-              "literal": "Of hearts and affections!",
+              "literal": "of hearts and of affections!",
               "tokens": [
                 {
                   "word": "Di",
@@ -11198,7 +11198,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s5_c53_l4",
               "original": "Che dolce penar!",
-              "literal": "What sweet suffering!",
+              "literal": "what sweet suffering!",
               "tokens": [
                 {
                   "word": "Che",
@@ -11240,7 +11240,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s6_c1_l1",
               "original": "Barbara! Perché fuggi?",
-              "literal": "Cruel one! Why do you flee?",
+              "literal": "Cruel woman! Why do you flee?",
               "tokens": [
                 {
                   "word": "Barbara",
@@ -11272,7 +11272,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s6_c2_l1",
               "original": "Ho visto un aspide,",
-              "literal": "I saw an asp,",
+              "literal": "I have seen an asp,",
               "tokens": [
                 {
                   "word": "Ho",
@@ -11303,7 +11303,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s6_c2_l2",
               "original": "Un'idra, un basilisco!",
-              "literal": "A hydra, a basilisk!",
+              "literal": "a hydra, a basilisk!",
               "tokens": [
                 {
                   "word": "Un",
@@ -11426,7 +11426,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s6_c3_l3",
               "original": "I libici deserti han di più fiero,",
-              "literal": "The Libyan deserts have of fiercest,",
+              "literal": "the Libyan deserts have most fierce,",
               "tokens": [
                 {
                   "word": "I",
@@ -11475,7 +11475,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s6_c3_l4",
               "original": "In me solo tu vedi.",
-              "literal": "In me only you see.",
+              "literal": "in me alone you see.",
               "tokens": [
                 {
                   "word": "In",
@@ -11518,7 +11518,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s6_c4_l1",
               "original": "È vero, è vero!",
-              "literal": "It's true, it's true!",
+              "literal": "It is true, it is true!",
               "tokens": [
                 {
                   "word": "È",
@@ -11549,7 +11549,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s6_c4_l2",
               "original": "Tu vuoi tormi la pace.",
-              "literal": "You want to take away my peace.",
+              "literal": "You want to rob me of my peace.",
               "tokens": [
                 {
                   "word": "Tu",
@@ -11592,7 +11592,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s6_c5_l1",
               "original": "Ma per farti felice.",
-              "literal": "But to make you happy.",
+              "literal": "Only to make you happy.",
               "tokens": [
                 {
                   "word": "Ma",
@@ -11629,7 +11629,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s6_c6_l1",
               "original": "Cessa di molestarmi.",
-              "literal": "Stop harassing me.",
+              "literal": "Stop bothering me.",
               "tokens": [
                 {
                   "word": "Cessa",
@@ -11660,7 +11660,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s6_c7_l1",
               "original": "Non ti chiedo che un guardo.",
-              "literal": "All I ask of you is a look.",
+              "literal": "I ask you for nothing but a glance.",
               "tokens": [
                 {
                   "word": "Non",
@@ -11728,7 +11728,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s6_c9_l1",
               "original": "Non sperarlo",
-              "literal": "Don't hope so",
+              "literal": "Do not hope for it",
               "tokens": [
                 {
                   "word": "Non",
@@ -11747,7 +11747,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s6_c9_l2",
               "original": "Se pria gli occhi men fieri a me non giri.",
-              "literal": "If first your less fierce eyes you do not turn to me.",
+              "literal": "unless first you turn less fierce eyes to me.",
               "tokens": [
                 {
                   "word": "Se",
@@ -11814,7 +11814,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s6_c9_l3",
               "original": "O ciel! Ma tu mi guardi, e poi sospiri?",
-              "literal": "O heaven! But you look at me, and then sigh?",
+              "literal": "O heaven! You look at me, and then you sigh?",
               "tokens": [
                 {
                   "word": "O",
@@ -11881,7 +11881,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s6_c10_l1",
               "original": "Ah, lo veggio, quell'anima bella",
-              "literal": "Ah, I see it, that beautiful soul",
+              "literal": "Ah, I see it, that lovely soul",
               "tokens": [
                 {
                   "word": "Ah",
@@ -11924,7 +11924,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s6_c10_l2",
               "original": "Al mio pianto resister non sa;",
-              "literal": "She cannot resist my tears;",
+              "literal": "cannot resist my weeping;",
               "tokens": [
                 {
                   "word": "Al",
@@ -11967,7 +11967,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s6_c10_l3",
               "original": "Non è fatta per esser rubella",
-              "literal": "She's not meant to be rebellious",
+              "literal": "she is not made to be a rebel",
               "tokens": [
                 {
                   "word": "Non",
@@ -12010,7 +12010,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s6_c10_l4",
               "original": "Agli affetti di amica pietà.",
-              "literal": "To the feelings of gentle pity.",
+              "literal": "against the feelings of friendly pity.",
               "tokens": [
                 {
                   "word": "Agli",
@@ -12047,7 +12047,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s6_c10_l5",
               "original": "In quel guardo, in quei cari sospiri",
-              "literal": "In that look, in those dear sighs",
+              "literal": "In that glance, in those dear sighs",
               "tokens": [
                 {
                   "word": "In",
@@ -12096,7 +12096,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s6_c10_l6",
               "original": "Dolce raggio lampeggia al mio cor:",
-              "literal": "Sweet ray flashes at my heart:",
+              "literal": "a sweet ray flashes to my heart:",
               "tokens": [
                 {
                   "word": "Dolce",
@@ -12139,7 +12139,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s6_c10_l7",
               "original": "Già rispondi a' miei caldi desiri,",
-              "literal": "Already respond to my warm desires,",
+              "literal": "already you answer my ardent desires,",
               "tokens": [
                 {
                   "word": "Già",
@@ -12182,7 +12182,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s6_c10_l8",
               "original": "Già tu cedi al più tenero amor.",
-              "literal": "Already you give in to the most tender love.",
+              "literal": "already you yield to the tenderest love.",
               "tokens": [
                 {
                   "word": "Già",
@@ -12231,7 +12231,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s6_c10_l9",
               "original": "Ma tu fuggi, spietata, tu taci",
-              "literal": "But you run away, merciless, you are silent",
+              "literal": "But you flee, pitiless one, you are silent",
               "tokens": [
                 {
                   "word": "Ma",
@@ -12274,7 +12274,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s6_c10_l10",
               "original": "Ed invano mi senti languir?",
-              "literal": "And in vain do you hear me languishing?",
+              "literal": "and in vain you hear me languish?",
               "tokens": [
                 {
                   "word": "Ed",
@@ -12311,7 +12311,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s6_c10_l11",
               "original": "Ah, cessate, speranze fallaci:",
-              "literal": "Ah, cease, false hopes:",
+              "literal": "Ah, cease, deceitful hopes:",
               "tokens": [
                 {
                   "word": "Ah",
@@ -12342,7 +12342,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s6_c10_l12",
               "original": "La crudel mi condanna a morir.",
-              "literal": "The cruel one condemns me to die.",
+              "literal": "the cruel one condemns me to die.",
               "tokens": [
                 {
                   "word": "La",
@@ -12402,7 +12402,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s7_c1_l1",
               "original": "Ei parte... senti... ah no... partir si lasci,",
-              "literal": "He's leaving... listen... ah no... let him leave,",
+              "literal": "He leaves... listen... ah no... let him leave,",
               "tokens": [
                 {
                   "word": "Ei",
@@ -12457,7 +12457,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s7_c1_l2",
               "original": "Si tolga ai sguardi miei l'infausto oggetto",
-              "literal": "Let the unfortunate object be removed from my gaze",
+              "literal": "let the fatal object of my weakness",
               "tokens": [
                 {
                   "word": "Si",
@@ -12512,7 +12512,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s7_c1_l3",
               "original": "Della mia debolezza. A qual cimento",
-              "literal": "Of my weakness. To what challenge",
+              "literal": "be removed from my sight. To what a test",
               "tokens": [
                 {
                   "word": "Della",
@@ -12555,7 +12555,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s7_c1_l4",
               "original": "Il barbaro mi pose!... Un premio è questo",
-              "literal": "The barbarian placed me!... This is a prize",
+              "literal": "the cruel man put me!... A reward is this",
               "tokens": [
                 {
                   "word": "Il",
@@ -12610,7 +12610,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s7_c1_l5",
               "original": "Ben dovuto a mie colpe!... In tale istante",
-              "literal": "Well due to my faults!... In such an instant",
+              "literal": "well deserved by my faults!... At such a moment",
               "tokens": [
                 {
                   "word": "Ben",
@@ -12665,7 +12665,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s7_c1_l6",
               "original": "Dovea di nuovo amante",
-              "literal": "Should I have of a new lover",
+              "literal": "ought I to a new lover's",
               "tokens": [
                 {
                   "word": "Dovea",
@@ -12696,7 +12696,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s7_c1_l7",
               "original": "I sospiri ascoltar? L'altrui querele",
-              "literal": "Listen to sighs? The complaints of others",
+              "literal": "sighs have listened? Another's plaints",
               "tokens": [
                 {
                   "word": "I",
@@ -12739,7 +12739,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s7_c1_l8",
               "original": "Dovea volger in gioco? Ah, questo core",
-              "literal": "Should I turn into a jest? Ah, this heart",
+              "literal": "ought I to have turned into a game? Ah, this heart",
               "tokens": [
                 {
                   "word": "Dovea",
@@ -12788,7 +12788,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s7_c1_l9",
               "original": "A ragione condanni, o giusto amore!",
-              "literal": "Rightly condemn, O just love!",
+              "literal": "rightly you condemn, oh just love!",
               "tokens": [
                 {
                   "word": "A",
@@ -12831,7 +12831,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s7_c1_l10",
               "original": "Io ardo, e l'ardor mio non è più effetto",
-              "literal": "I burn, and my ardor is no longer effective",
+              "literal": "I burn, and my ardor is no longer the effect",
               "tokens": [
                 {
                   "word": "Io",
@@ -12898,7 +12898,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s7_c1_l11",
               "original": "D'un amor virtuoso: è smania, affanno,",
-              "literal": "Of a virtuous love: it is eagerness, anxiety,",
+              "literal": "of a virtuous love: it is frenzy, anguish,",
               "tokens": [
                 {
                   "word": "D",
@@ -12947,7 +12947,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s7_c1_l12",
               "original": "Rimorso, pentimento,",
-              "literal": "Remorse, repentance,",
+              "literal": "remorse, repentance,",
               "tokens": [
                 {
                   "word": "Rimorso",
@@ -12966,7 +12966,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s7_c1_l13",
               "original": "Leggerezza, perfidia e tradimento!",
-              "literal": "Lightness, treachery and betrayal!",
+              "literal": "levity, perfidy, and betrayal!",
               "tokens": [
                 {
                   "word": "Leggerezza",
@@ -13083,7 +13083,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s7_c1_l16",
               "original": "ahimè! tu mi detesti,",
-              "literal": "alas! you hate me,",
+              "literal": "oh no! you detest me,",
               "tokens": [
                 {
                   "word": "ahimè",
@@ -13169,7 +13169,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s7_c1_l18",
               "original": "minaccioso, sdegnato; io sento",
-              "literal": "threatening, disdainful; I feel",
+              "literal": "threatening, indignant; I hear",
               "tokens": [
                 {
                   "word": "minaccioso",
@@ -13200,7 +13200,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s7_c1_l19",
               "original": "i rimproveri amari, e il tuo tormento.)",
-              "literal": "the bitter reproaches, and your torment.)",
+              "literal": "your bitter reproaches, and your torment.)",
               "tokens": [
                 {
                   "word": "i",
@@ -13256,7 +13256,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s7_c2_l1",
               "original": "Per pietà, ben mio, perdona",
-              "literal": "For pity's sake, my dear, forgive me",
+              "literal": "For pity's sake, my beloved, forgive",
               "tokens": [
                 {
                   "word": "Per",
@@ -13294,7 +13294,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s7_c2_l2",
               "original": "All'error di un'alma amante;",
-              "literal": "To the error of a soul lover;",
+              "literal": "the error of a loving soul;",
               "tokens": [
                 {
                   "word": "All",
@@ -13337,7 +13337,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s7_c2_l3",
               "original": "Fra quest'ombre e queste piante",
-              "literal": "Between these shadows and these plants",
+              "literal": "among these shadows and these trees",
               "tokens": [
                 {
                   "word": "Fra",
@@ -13380,7 +13380,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s7_c2_l4",
               "original": "Sempre ascoso, oh Dio, sarà!",
-              "literal": "Always hidden, oh God, it will be!",
+              "literal": "forever hidden, oh God, it shall be!",
               "tokens": [
                 {
                   "word": "Sempre",
@@ -13417,7 +13417,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s7_c2_l5",
               "original": "Svenerà quest'empia voglia",
-              "literal": "It will slay this wicked desire",
+              "literal": "This wicked desire shall be vanquished by",
               "tokens": [
                 {
                   "word": "Svenerà",
@@ -13448,7 +13448,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s7_c2_l6",
               "original": "L'ardir mio, la mia costanza;",
-              "literal": "My courage, my constancy;",
+              "literal": "my courage, my constancy;",
               "tokens": [
                 {
                   "word": "L",
@@ -13491,7 +13491,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s7_c2_l7",
               "original": "Perderà la rimembranza",
-              "literal": "It will lose the memory",
+              "literal": "I will lose the memory",
               "tokens": [
                 {
                   "word": "Perderà",
@@ -13516,7 +13516,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s7_c2_l8",
               "original": "Che vergogna e orror mi fa.",
-              "literal": "What shame and horror it makes me.",
+              "literal": "that causes me shame and horror.",
               "tokens": [
                 {
                   "word": "Che",
@@ -13559,7 +13559,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s7_c2_l9",
               "original": "A chi mai mancò di fede",
-              "literal": "Who ever lacked faith",
+              "literal": "To whom did it ever break faith,",
               "tokens": [
                 {
                   "word": "A",
@@ -13602,7 +13602,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s7_c2_l10",
               "original": "Questo vano ingrato cor!",
-              "literal": "This vain thankless heart!",
+              "literal": "this vain, ungrateful heart!",
               "tokens": [
                 {
                   "word": "Questo",
@@ -13633,7 +13633,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s7_c2_l11",
               "original": "Si dovea miglior mercede,",
-              "literal": "A better reward was due,",
+              "literal": "A better reward was owed,",
               "tokens": [
                 {
                   "word": "Si",
@@ -13664,7 +13664,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s7_c2_l12",
               "original": "Caro bene, al tuo candor.",
-              "literal": "Dear good, to your candor.",
+              "literal": "dear beloved, to your candor.",
               "tokens": [
                 {
                   "word": "Caro",
@@ -13718,7 +13718,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c1_l1",
               "original": "Amico, abbiamo vinto!",
-              "literal": "Man, we won!",
+              "literal": "Friend, we have won!",
               "tokens": [
                 {
                   "word": "Amico",
@@ -13752,7 +13752,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c2_l1",
               "original": "Un ambo o un terno?",
-              "literal": "A pair or a trio?",
+              "literal": "A double or a triple?",
               "tokens": [
                 {
                   "word": "Un",
@@ -13795,7 +13795,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c3_l1",
               "original": "Una cinquina, amico: Fiordiligi",
-              "literal": "Five, friend: Fiordiligi",
+              "literal": "A five-number jackpot, friend: Fiordiligi",
               "tokens": [
                 {
                   "word": "Una",
@@ -13826,7 +13826,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c3_l2",
               "original": "È la modestia in carne.",
-              "literal": "It is modesty in the flesh.",
+              "literal": "is modesty in the flesh.",
               "tokens": [
                 {
                   "word": "È",
@@ -13894,7 +13894,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c5_l1",
               "original": "Nientissimo. Sta' attento",
-              "literal": "Nothing at all. Be careful",
+              "literal": "Nothing less at all. Pay attention",
               "tokens": [
                 {
                   "word": "Nientissimo",
@@ -13919,7 +13919,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c5_l2",
               "original": "E ascolta come fu.",
-              "literal": "And listen to how it was.",
+              "literal": "and listen to how it happened.",
               "tokens": [
                 {
                   "word": "E",
@@ -13956,7 +13956,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c6_l1",
               "original": "T'ascolto: di' pur su.",
-              "literal": "I'm listening to you: just say it.",
+              "literal": "I am listening: speak up then.",
               "tokens": [
                 {
                   "word": "T",
@@ -13999,7 +13999,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c7_l1",
               "original": "Pel giardinetto,",
-              "literal": "For the little garden,",
+              "literal": "Through the little garden,",
               "tokens": [
                 {
                   "word": "Pel",
@@ -14018,7 +14018,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c7_l2",
               "original": "Come eravam d'accordo,",
-              "literal": "As we agreed,",
+              "literal": "as we had agreed,",
               "tokens": [
                 {
                   "word": "Come",
@@ -14049,7 +14049,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c7_l3",
               "original": "A passeggiar mi metto;",
-              "literal": "I go for a walk;",
+              "literal": "I set out to stroll;",
               "tokens": [
                 {
                   "word": "A",
@@ -14123,7 +14123,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c7_l5",
               "original": "Di mille cose differenti; alfine",
-              "literal": "Of a thousand different things; finally",
+              "literal": "of a thousand different things; at last",
               "tokens": [
                 {
                   "word": "Di",
@@ -14160,7 +14160,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c7_l6",
               "original": "Viensi all'amor.",
-              "literal": "Come to love.",
+              "literal": "it comes to love.",
               "tokens": [
                 {
                   "word": "Viensi",
@@ -14191,7 +14191,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c8_l1",
               "original": "Avanti.",
-              "literal": "Go ahead.",
+              "literal": "Go on.",
               "tokens": [
                 {
                   "word": "Avanti",
@@ -14210,7 +14210,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c9_l1",
               "original": "Fingo labbra tremanti,",
-              "literal": "I pretend trembling lips,",
+              "literal": "I feign trembling lips,",
               "tokens": [
                 {
                   "word": "Fingo",
@@ -14235,7 +14235,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c9_l2",
               "original": "Fingo di pianger, fingo",
-              "literal": "I pretend to cry, I pretend",
+              "literal": "I pretend to weep, I pretend",
               "tokens": [
                 {
                   "word": "Fingo",
@@ -14266,7 +14266,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c9_l3",
               "original": "Di morir al suo piè...",
-              "literal": "To die at his foot...",
+              "literal": "to die at her feet...",
               "tokens": [
                 {
                   "word": "Di",
@@ -14309,7 +14309,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c10_l1",
               "original": "Bravo assai, per mia fè.",
-              "literal": "Very good, by my faith.",
+              "literal": "Very well done, by my faith.",
               "tokens": [
                 {
                   "word": "Bravo",
@@ -14346,7 +14346,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c10_l2",
               "original": "Ed ella?",
-              "literal": "And her?",
+              "literal": "And she?",
               "tokens": [
                 {
                   "word": "Ed",
@@ -14371,7 +14371,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c11_l1",
               "original": "Ella da prima",
-              "literal": "She first",
+              "literal": "She at first",
               "tokens": [
                 {
                   "word": "Ella",
@@ -14396,7 +14396,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c11_l2",
               "original": "Ride, scherza, mi burla...",
-              "literal": "He laughs, jokes, mocks me...",
+              "literal": "laughs, jokes, mocks me...",
               "tokens": [
                 {
                   "word": "Ride",
@@ -14477,7 +14477,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c13_l2",
               "original": "Finge d'impietosirsi...",
-              "literal": "He pretends to take pity...",
+              "literal": "she pretends to take pity...",
               "tokens": [
                 {
                   "word": "Finge",
@@ -14508,7 +14508,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c14_l1",
               "original": "O cospettaccio!",
-              "literal": "Oh, damn it!",
+              "literal": "Oh, good grief!",
               "tokens": [
                 {
                   "word": "O",
@@ -14533,7 +14533,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c15_l1",
               "original": "Alfin scoppia la bomba:",
-              "literal": "Finally the bomb explodes:",
+              "literal": "At last the bomb explodes:",
               "tokens": [
                 {
                   "word": "Alfin",
@@ -14564,7 +14564,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c15_l2",
               "original": "Pura come colomba",
-              "literal": "Pure as a dove",
+              "literal": "pure as a dove",
               "tokens": [
                 {
                   "word": "Pura",
@@ -14589,7 +14589,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c15_l3",
               "original": "Al suo caro Guglielmo ella si serba;",
-              "literal": "She holds on to her dear Guglielmo;",
+              "literal": "to her dear Guglielmo she keeps herself;",
               "tokens": [
                 {
                   "word": "Al",
@@ -14638,7 +14638,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c15_l4",
               "original": "Mi discaccia superba,",
-              "literal": "He pushes me away proudly,",
+              "literal": "she drives me away haughtily,",
               "tokens": [
                 {
                   "word": "Mi",
@@ -14663,7 +14663,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c15_l5",
               "original": "Mi maltratta, mi fugge,",
-              "literal": "He mistreats me, he runs away from me,",
+              "literal": "mistreats me, flees from me,",
               "tokens": [
                 {
                   "word": "Mi",
@@ -14694,7 +14694,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c15_l6",
               "original": "Testimonio rendendomi e messaggio",
-              "literal": "I testify by making myself and message",
+              "literal": "making me witness and messenger",
               "tokens": [
                 {
                   "word": "Testimonio",
@@ -14725,7 +14725,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c15_l7",
               "original": "Che una femmina ell'è senza paraggio.",
-              "literal": "That a female is beyond compare.",
+              "literal": "that she is a woman without equal.",
               "tokens": [
                 {
                   "word": "Che",
@@ -14774,7 +14774,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c16_l1",
               "original": "Bravo tu, bravo io,",
-              "literal": "Well done you, well done me,",
+              "literal": "Bravo you, bravo me,",
               "tokens": [
                 {
                   "word": "Bravo",
@@ -14805,7 +14805,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c16_l2",
               "original": "Brava la mia Penelope!",
-              "literal": "Well done my Penelope!",
+              "literal": "brava my Penelope!",
               "tokens": [
                 {
                   "word": "Brava",
@@ -14836,7 +14836,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c16_l3",
               "original": "Lascia un po' ch'io ti abbracci",
-              "literal": "Let me hug you for a while",
+              "literal": "Let me embrace you a little",
               "tokens": [
                 {
                   "word": "Lascia",
@@ -14885,7 +14885,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c16_l4",
               "original": "Per sì felice augurio,",
-              "literal": "For such happy wishes,",
+              "literal": "for such a happy omen,",
               "tokens": [
                 {
                   "word": "Per",
@@ -14916,7 +14916,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c16_l5",
               "original": "O mio fido Mercurio!",
-              "literal": "O my faithful Mercury!",
+              "literal": "oh my faithful Mercury!",
               "tokens": [
                 {
                   "word": "O",
@@ -15017,7 +15017,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c17_l3",
               "original": "Ah, non ci ho neppur dubbio! assai conosco",
-              "literal": "Ah, I don't even doubt it! I know very well",
+              "literal": "Ah, I have not even a doubt! Well I know",
               "tokens": [
                 {
                   "word": "Ah",
@@ -15072,7 +15072,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c17_l4",
               "original": "Quella sensibil alma.",
-              "literal": "That sensitive soul.",
+              "literal": "that sensitive soul.",
               "tokens": [
                 {
                   "word": "Quella",
@@ -15105,7 +15105,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c18_l1",
               "original": "Eppur un dubbio,",
-              "literal": "Yet a doubt,",
+              "literal": "And yet a doubt,",
               "tokens": [
                 {
                   "word": "Eppur",
@@ -15130,7 +15130,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c18_l2",
               "original": "Parlandoti a quattr'occhi,",
-              "literal": "Talking to you face to face,",
+              "literal": "speaking to you man to man,",
               "tokens": [
                 {
                   "word": "Parlandoti",
@@ -15155,7 +15155,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c18_l3",
               "original": "Non saria mal, se tu l'avessi.",
-              "literal": "It wouldn't be bad if you had it.",
+              "literal": "would not be a bad thing, if you had one.",
               "tokens": [
                 {
                   "word": "Non",
@@ -15210,7 +15210,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c19_l1",
               "original": "Come?",
-              "literal": "How?",
+              "literal": "What?",
               "tokens": [
                 {
                   "word": "Come",
@@ -15229,7 +15229,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c20_l1",
               "original": "Dico così per dir!",
-              "literal": "I'm just saying that!",
+              "literal": "I just say it to say it!",
               "tokens": [
                 {
                   "word": "Dico",
@@ -15260,7 +15260,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c20_l2",
               "original": "Avrei piacere d'indorargli la pillola.",
-              "literal": "I would like to sweeten the pill for him.",
+              "literal": "I would like to sugarcoat the pill for him.",
               "tokens": [
                 {
                   "word": "Avrei",
@@ -15311,7 +15311,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c21_l1",
               "original": "Stelle! Cesse ella forse",
-              "literal": "Stars! Maybe she would stop",
+              "literal": "Heavens! Did she perhaps yield",
               "tokens": [
                 {
                   "word": "Stelle",
@@ -15342,7 +15342,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c21_l2",
               "original": "Alle lusinghe tue? Ah, s'io potessi",
-              "literal": "To your flattery? Ah, if I could",
+              "literal": "to your flatteries? Ah, if I could",
               "tokens": [
                 {
                   "word": "Alle",
@@ -15391,7 +15391,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c21_l3",
               "original": "Sospettarlo soltanto!...",
-              "literal": "Just suspect it!...",
+              "literal": "only suspect it!...",
               "tokens": [
                 {
                   "word": "Sospettarlo",
@@ -15416,7 +15416,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c22_l1",
               "original": "È sempre bene",
-              "literal": "It's always good",
+              "literal": "It is always good",
               "tokens": [
                 {
                   "word": "È",
@@ -15441,7 +15441,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c22_l2",
               "original": "Il sospettare un poco in questo mondo.",
-              "literal": "Suspicion a little in this world.",
+              "literal": "to suspect a little in this world.",
               "tokens": [
                 {
                   "word": "Il",
@@ -15496,7 +15496,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c23_l1",
               "original": "Eterni Dei! favella: a foco lento",
-              "literal": "Eternal Gods! speech: slow-burning",
+              "literal": "Eternal Gods! Speak: over a slow fire",
               "tokens": [
                 {
                   "word": "Eterni",
@@ -15539,7 +15539,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c23_l2",
               "original": "Non mi far qui morir... ma no, tu vuoi",
-              "literal": "Don't let me die here... but no, you want it",
+              "literal": "do not make me die here... but no, you want",
               "tokens": [
                 {
                   "word": "Non",
@@ -15600,7 +15600,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c23_l3",
               "original": "Prenderti meco spasso: ella non ama,",
-              "literal": "Take you for a walk: she doesn't love,",
+              "literal": "to have fun with me: she loves,",
               "tokens": [
                 {
                   "word": "Prenderti",
@@ -15643,7 +15643,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c23_l4",
               "original": "Non adora che me.",
-              "literal": "He adores nothing but me.",
+              "literal": "she adores no one but me.",
               "tokens": [
                 {
                   "word": "Non",
@@ -15680,7 +15680,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c24_l1",
               "original": "Certo! Anzi in prova",
-              "literal": "Of course! Actually on trial",
+              "literal": "Of course! Indeed, in proof",
               "tokens": [
                 {
                   "word": "Certo",
@@ -15711,7 +15711,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c24_l2",
               "original": "Di suo amor, di sua fede,",
-              "literal": "Of his love, of his faith,",
+              "literal": "of her love, of her faith,",
               "tokens": [
                 {
                   "word": "Di",
@@ -15754,7 +15754,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c24_l3",
               "original": "Questo bel ritrattino ella mi diede.",
-              "literal": "This beautiful little portrait she gave me.",
+              "literal": "this lovely little portrait she gave me.",
               "tokens": [
                 {
                   "word": "Questo",
@@ -15830,7 +15830,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c25_l2",
               "original": "Ah, perfida!",
-              "literal": "Ah, wicked one!",
+              "literal": "Ah, faithless woman!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -15882,7 +15882,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c27_l1",
               "original": "A trarle il cor dal scellerato petto",
-              "literal": "To draw her heart from her wicked chest",
+              "literal": "To tear the heart from her wicked breast",
               "tokens": [
                 {
                   "word": "A",
@@ -15931,7 +15931,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c27_l2",
               "original": "E a vendicar il mio tradito affetto.",
-              "literal": "And to avenge my betrayed affection.",
+              "literal": "and to avenge my betrayed affection.",
               "tokens": [
                 {
                   "word": "E",
@@ -16007,7 +16007,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c29_l1",
               "original": "No, mi lascia!",
-              "literal": "No, leave me!",
+              "literal": "No, let me go!",
               "tokens": [
                 {
                   "word": "No",
@@ -16040,7 +16040,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c30_l1",
               "original": "Sei tu pazzo? Vuoi tu precipitarti",
-              "literal": "Are you crazy? Do you want to rush",
+              "literal": "Are you mad? Do you want to ruin yourself",
               "tokens": [
                 {
                   "word": "Sei",
@@ -16083,7 +16083,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c30_l2",
               "original": "Per una donna che non val due soldi?",
-              "literal": "For a woman who isn't worth two cents?",
+              "literal": "for a woman who is not worth two cents?",
               "tokens": [
                 {
                   "word": "Per",
@@ -16138,7 +16138,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c30_l3",
               "original": "Non vorrei che facesse",
-              "literal": "I wouldn't want him to",
+              "literal": "I would not want him to do",
               "tokens": [
                 {
                   "word": "Non",
@@ -16169,7 +16169,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c30_l4",
               "original": "Qualche corbelleria.",
-              "literal": "Some nonsense.",
+              "literal": "some foolishness.",
               "tokens": [
                 {
                   "word": "Qualche",
@@ -16221,7 +16221,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c31_l2",
               "original": "E lagrime, e sospiri, e giuramenti,",
-              "literal": "And tears, and sighs, and oaths,",
+              "literal": "and tears, and sighs, and oaths,",
               "tokens": [
                 {
                   "word": "E",
@@ -16264,7 +16264,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c31_l3",
               "original": "In sì pochi momenti",
-              "literal": "In so few moments",
+              "literal": "in so few moments",
               "tokens": [
                 {
                   "word": "In",
@@ -16295,7 +16295,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c31_l4",
               "original": "Come l'empia obliò?",
-              "literal": "How did the wicked forget?",
+              "literal": "how did the wicked woman forget?",
               "tokens": [
                 {
                   "word": "Come",
@@ -16332,7 +16332,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c32_l1",
               "original": "Perbacco, io non lo so.",
-              "literal": "Gosh, I don't know.",
+              "literal": "By Bacchus, I do not know.",
               "tokens": [
                 {
                   "word": "Perbacco",
@@ -16375,7 +16375,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c33_l1",
               "original": "Che fare or deggio?",
-              "literal": "What to do now?",
+              "literal": "What must I do now?",
               "tokens": [
                 {
                   "word": "Che",
@@ -16406,7 +16406,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c33_l2",
               "original": "A qual partito, a qual idea m'appiglio?",
-              "literal": "Which party, which idea do I hold on to?",
+              "literal": "To what course, to what idea do I cling?",
               "tokens": [
                 {
                   "word": "A",
@@ -16461,7 +16461,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c33_l3",
               "original": "Abbi di me pietà, dammi consiglio.",
-              "literal": "Have mercy on me, give me advice.",
+              "literal": "Have pity on me, give me advice.",
               "tokens": [
                 {
                   "word": "Abbi",
@@ -16510,7 +16510,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c34_l1",
               "original": "Amico, non saprei",
-              "literal": "Man, I don't know",
+              "literal": "Friend, I would not know",
               "tokens": [
                 {
                   "word": "Amico",
@@ -16535,7 +16535,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c34_l2",
               "original": "Qual consiglio a te dar.",
-              "literal": "What advice should I give you?",
+              "literal": "what advice to give you.",
               "tokens": [
                 {
                   "word": "Qual",
@@ -16578,7 +16578,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c35_l1",
               "original": "Barbara! Ingrata!",
-              "literal": "Cruel one! Ungrateful!",
+              "literal": "Cruel! Ungrateful!",
               "tokens": [
                 {
                   "word": "Barbara",
@@ -16597,7 +16597,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c35_l2",
               "original": "In un giorno!... In poche ore!...",
-              "literal": "In a day!... In a few hours!...",
+              "literal": "In one day!... In a few hours!...",
               "tokens": [
                 {
                   "word": "In",
@@ -16646,7 +16646,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c36_l1",
               "original": "Certo, un caso quest'è da far stupore.",
-              "literal": "Of course, this is a surprising case.",
+              "literal": "Certainly, this is a case to cause astonishment.",
               "tokens": [
                 {
                   "word": "Certo",
@@ -16707,7 +16707,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c37_l1",
               "original": "Donne mie, la fate a tanti,",
-              "literal": "My women, you do it to many,",
+              "literal": "My ladies, you play this trick on so many,",
               "tokens": [
                 {
                   "word": "Donne",
@@ -16750,7 +16750,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c37_l2",
               "original": "Che, se il ver vi deggio dir,",
-              "literal": "That, if I must tell you the truth,",
+              "literal": "that, if I must tell you the truth,",
               "tokens": [
                 {
                   "word": "Che",
@@ -16799,7 +16799,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c37_l3",
               "original": "Se si lagnano gli amanti",
-              "literal": "If lovers complain",
+              "literal": "if lovers complain,",
               "tokens": [
                 {
                   "word": "Se",
@@ -16836,7 +16836,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c37_l4",
               "original": "Li comincio a compatir.",
-              "literal": "I'm starting to pity them.",
+              "literal": "I begin to sympathize with them.",
               "tokens": [
                 {
                   "word": "Li",
@@ -16867,7 +16867,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c37_l5",
               "original": "Io vo' bene al sesso vostro,",
-              "literal": "I am fond of your sex,",
+              "literal": "I wish your sex well,",
               "tokens": [
                 {
                   "word": "Io",
@@ -16910,7 +16910,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c37_l6",
               "original": "Lo sapete, ognun lo sa:",
-              "literal": "You know it, everyone knows it:",
+              "literal": "you know it, everyone knows it:",
               "tokens": [
                 {
                   "word": "Lo",
@@ -16947,7 +16947,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c37_l7",
               "original": "Ogni giorno ve lo mostro,",
-              "literal": "Every day I show it to you,",
+              "literal": "every day I show it to you,",
               "tokens": [
                 {
                   "word": "Ogni",
@@ -16984,7 +16984,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c37_l8",
               "original": "Vi dò segno d'amistà;",
-              "literal": "I give you a sign of friendship;",
+              "literal": "I give you signs of friendship;",
               "tokens": [
                 {
                   "word": "Vi",
@@ -17021,7 +17021,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c37_l9",
               "original": "Ma quel farla a tanti e tanti",
-              "literal": "But that doing it to many and many",
+              "literal": "but that playing it on so many and so many",
               "tokens": [
                 {
                   "word": "Ma",
@@ -17070,7 +17070,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c37_l10",
               "original": "M'avvilisce in verità.",
-              "literal": "It actually disheartens me.",
+              "literal": "disheartens me in truth.",
               "tokens": [
                 {
                   "word": "M",
@@ -17101,7 +17101,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c37_l11",
               "original": "Mille volte il brando presi",
-              "literal": "I took up the sword a thousand times",
+              "literal": "A thousand times I took up the sword",
               "tokens": [
                 {
                   "word": "Mille",
@@ -17138,7 +17138,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c37_l12",
               "original": "Per salvar il vostro onor,",
-              "literal": "To save your honor,",
+              "literal": "to save your honor,",
               "tokens": [
                 {
                   "word": "Per",
@@ -17175,7 +17175,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c37_l13",
               "original": "Mille volte vi difesi",
-              "literal": "I defended you a thousand times",
+              "literal": "a thousand times I defended you",
               "tokens": [
                 {
                   "word": "Mille",
@@ -17206,7 +17206,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c37_l14",
               "original": "Colla bocca, e più col cor.",
-              "literal": "With the mouth, and more so with the heart.",
+              "literal": "with my mouth, and more with my heart.",
               "tokens": [
                 {
                   "word": "Colla",
@@ -17249,7 +17249,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c37_l15",
               "original": "Ma quel farla a tanti e tanti",
-              "literal": "But that doing it to many and many",
+              "literal": "But that playing it on so many and so many",
               "tokens": [
                 {
                   "word": "Ma",
@@ -17298,7 +17298,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c37_l16",
               "original": "È un vizietto seccator.",
-              "literal": "It's a annoying little vice.",
+              "literal": "is an annoying little vice.",
               "tokens": [
                 {
                   "word": "È",
@@ -17329,7 +17329,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c37_l17",
               "original": "Siete vaghe, siete amabili,",
-              "literal": "You are lovely, you are lovable,",
+              "literal": "You are charming, you are lovable,",
               "tokens": [
                 {
                   "word": "Siete",
@@ -17360,7 +17360,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c37_l18",
               "original": "Più tesori il ciel vi diè,",
-              "literal": "More treasures heaven gave you,",
+              "literal": "many treasures heaven gave you,",
               "tokens": [
                 {
                   "word": "Più",
@@ -17403,7 +17403,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c37_l19",
               "original": "E le grazie vi circondano",
-              "literal": "And graces surround you",
+              "literal": "and the graces surround you",
               "tokens": [
                 {
                   "word": "E",
@@ -17440,7 +17440,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c37_l20",
               "original": "Dalla testa sin ai piè;",
-              "literal": "From head to toe;",
+              "literal": "from head to foot;",
               "tokens": [
                 {
                   "word": "Dalla",
@@ -17477,7 +17477,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c37_l21",
               "original": "Ma la fate a tanti e tanti,",
-              "literal": "But you do it to many and many,",
+              "literal": "but you play it on so many and so many,",
               "tokens": [
                 {
                   "word": "Ma",
@@ -17526,7 +17526,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c37_l22",
               "original": "Che credibile non è.",
-              "literal": "Which is not credible.",
+              "literal": "that it is unbelievable.",
               "tokens": [
                 {
                   "word": "Che",
@@ -17557,7 +17557,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c37_l23",
               "original": "Che, se gridano gli amanti,",
-              "literal": "That, if lovers cry out,",
+              "literal": "So if lovers cry out,",
               "tokens": [
                 {
                   "word": "Che",
@@ -17594,7 +17594,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s8_c37_l24",
               "original": "Hanno certo un gran perché.",
-              "literal": "They certainly have a great reason.",
+              "literal": "they certainly have a great reason why.",
               "tokens": [
                 {
                   "word": "Hanno",
@@ -17648,7 +17648,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c1_l1",
               "original": "In qual fiero contrasto, in qual disordine",
-              "literal": "In what fierce contrast, in what disorder",
+              "literal": "In what fierce conflict, in what disorder",
               "tokens": [
                 {
                   "word": "In",
@@ -17697,7 +17697,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c1_l2",
               "original": "Di pensieri e di affetti io mi ritrovo?",
-              "literal": "Of thoughts and affections do I find myself?",
+              "literal": "of thoughts and feelings do I find myself?",
               "tokens": [
                 {
                   "word": "Di",
@@ -17752,7 +17752,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c1_l3",
               "original": "Tanto insolito e novo è il caso mio,",
-              "literal": "My case is so unusual and new,",
+              "literal": "So unusual and strange is my case,",
               "tokens": [
                 {
                   "word": "Tanto",
@@ -17807,7 +17807,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c1_l4",
               "original": "Che non altri, non io",
-              "literal": "That not others, not me",
+              "literal": "that neither others nor I",
               "tokens": [
                 {
                   "word": "Che",
@@ -17844,7 +17844,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c1_l5",
               "original": "Basto per consigliarmi... Alfonso, Alfonso,",
-              "literal": "Enough to advise me... Alfonso, Alfonso,",
+              "literal": "am enough to advise myself... Alfonso, Alfonso,",
               "tokens": [
                 {
                   "word": "Basto",
@@ -17881,7 +17881,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c1_l6",
               "original": "Quanto rider vorrai",
-              "literal": "How much you will want to laugh",
+              "literal": "how much you will want to laugh",
               "tokens": [
                 {
                   "word": "Quanto",
@@ -17906,7 +17906,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c1_l7",
               "original": "Della mia stupidezza!",
-              "literal": "Of my stupidity!",
+              "literal": "at my stupidity!",
               "tokens": [
                 {
                   "word": "Della",
@@ -17974,7 +17974,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c1_l9",
               "original": "Cancellar quell'iniqua... cancellarla?",
-              "literal": "To erase that wicked woman... erase her?",
+              "literal": "to erase that wicked woman... erase her?",
               "tokens": [
                 {
                   "word": "Cancellar",
@@ -18089,7 +18089,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c2_l2",
               "original": "Dal perfido cor,",
-              "literal": "From the perfidious heart,",
+              "literal": "by that faithless heart,",
               "tokens": [
                 {
                   "word": "Dal",
@@ -18145,7 +18145,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c2_l4",
               "original": "Quest'alma l'adora,",
-              "literal": "This soul adores her,",
+              "literal": "this soul adores her,",
               "tokens": [
                 {
                   "word": "Quest",
@@ -18207,7 +18207,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c2_l6",
               "original": "Le voci d'amor.",
-              "literal": "The voices of love.",
+              "literal": "the voices of love.",
               "tokens": [
                 {
                   "word": "Le",
@@ -18244,7 +18244,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c3_l1",
               "original": "Bravo, questa è costanza!",
-              "literal": "Well done, this is consistency!",
+              "literal": "Bravo, that is constancy!",
               "tokens": [
                 {
                   "word": "Bravo",
@@ -18283,7 +18283,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c4_l1",
               "original": "Andate, o barbaro!",
-              "literal": "Go, O barbarian!",
+              "literal": "Go away, oh cruel man!",
               "tokens": [
                 {
                   "word": "Andate",
@@ -18308,7 +18308,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c4_l2",
               "original": "Per voi misero sono.",
-              "literal": "For you I am miserable.",
+              "literal": "Because of you I am wretched.",
               "tokens": [
                 {
                   "word": "Per",
@@ -18345,7 +18345,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c5_l1",
               "original": "Via, se sarete buono",
-              "literal": "Go, if you are good",
+              "literal": "Come, if you are good",
               "tokens": [
                 {
                   "word": "Via",
@@ -18376,7 +18376,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c5_l2",
               "original": "Vi tornerò l'antica calma. Udite:",
-              "literal": "I will return the ancient calm to you. Hear:",
+              "literal": "I will restore your former calm. Listen:",
               "tokens": [
                 {
                   "word": "Vi",
@@ -18444,7 +18444,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c5_l4",
               "original": "Si conserva fedel, e Dorabella",
-              "literal": "Remains faithful, and Dorabella",
+              "literal": "keeps herself faithful, and Dorabella",
               "tokens": [
                 {
                   "word": "Si",
@@ -18481,7 +18481,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c5_l5",
               "original": "Infedel a voi fu.",
-              "literal": "She was unfaithful to you.",
+              "literal": "was unfaithful to you.",
               "tokens": [
                 {
                   "word": "Infedel",
@@ -18551,7 +18551,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c7_l1",
               "original": "Caro amico, bisogna",
-              "literal": "Dear friend, we must",
+              "literal": "Dear friend, one must",
               "tokens": [
                 {
                   "word": "Caro",
@@ -18576,7 +18576,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c7_l2",
               "original": "Far delle differenza in ogni cosa.",
-              "literal": "Make a difference in everything.",
+              "literal": "make distinctions in everything.",
               "tokens": [
                 {
                   "word": "Far",
@@ -18619,7 +18619,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c7_l3",
               "original": "Ti pare che una sposa",
-              "literal": "You think she's a bride",
+              "literal": "Does it seem to you that a bride",
               "tokens": [
                 {
                   "word": "Ti",
@@ -18656,7 +18656,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c7_l4",
               "original": "Mancar possa a un Guglielmo? Un picciuol calcolo,",
-              "literal": "Could a Guglielmo miss it? A little calculation,",
+              "literal": "could fail a Guglielmo? A little calculation,",
               "tokens": [
                 {
                   "word": "Mancar",
@@ -18711,7 +18711,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c7_l5",
               "original": "Non parlo per lodarmi,",
-              "literal": "I don't speak to praise myself,",
+              "literal": "I do not speak to praise myself,",
               "tokens": [
                 {
                   "word": "Non",
@@ -18742,7 +18742,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c7_l6",
               "original": "Se facciamo tra noi... Tu vedi, amico,",
-              "literal": "If we do between us... You see, friend,",
+              "literal": "if we make between us... You see, friend,",
               "tokens": [
                 {
                   "word": "Se",
@@ -18791,7 +18791,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c7_l7",
               "original": "Che un poco più di merto...",
-              "literal": "What a little more merit...",
+              "literal": "that a little more merit...",
               "tokens": [
                 {
                   "word": "Che",
@@ -18840,7 +18840,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c8_l1",
               "original": "Eh, anch'io lo dico.",
-              "literal": "Oh, I say that too.",
+              "literal": "Eh, I say so too.",
               "tokens": [
                 {
                   "word": "Eh",
@@ -18877,7 +18877,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c9_l1",
               "original": "Intanto mi darete",
-              "literal": "In the meantime you will give me",
+              "literal": "Meanwhile you will give me",
               "tokens": [
                 {
                   "word": "Intanto",
@@ -18902,7 +18902,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c9_l2",
               "original": "Cinquanta zecchinetti.",
-              "literal": "Fifty gold coins.",
+              "literal": "fifty little zecchini.",
               "tokens": [
                 {
                   "word": "Cinquanta",
@@ -18927,7 +18927,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c10_l1",
               "original": "Volentieri.",
-              "literal": "I'd love that.",
+              "literal": "Gladly.",
               "tokens": [
                 {
                   "word": "Volentieri",
@@ -18940,7 +18940,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c10_l2",
               "original": "Pria però di pagar, vo' che facciamo",
-              "literal": "But before paying, I want what we do",
+              "literal": "Before paying, however, I want us to make",
               "tokens": [
                 {
                   "word": "Pria",
@@ -18989,7 +18989,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c10_l3",
               "original": "Qualche altra esperienza.",
-              "literal": "Some other experiences.",
+              "literal": "one more test.",
               "tokens": [
                 {
                   "word": "Qualche",
@@ -19020,7 +19020,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c11_l1",
               "original": "Come!",
-              "literal": "How!",
+              "literal": "What!",
               "tokens": [
                 {
                   "word": "Come",
@@ -19039,7 +19039,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c12_l1",
               "original": "Abbiate pazienza; infin domani",
-              "literal": "Be patient; until tomorrow",
+              "literal": "Have patience; until tomorrow",
               "tokens": [
                 {
                   "word": "Abbiate",
@@ -19070,7 +19070,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c12_l2",
               "original": "Siete entrambi miei schiavi, a me voi deste",
-              "literal": "You are both my slaves, you gave me",
+              "literal": "you are both my slaves, to me you gave",
               "tokens": [
                 {
                   "word": "Siete",
@@ -19125,7 +19125,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c12_l3",
               "original": "Parola da soldati",
-              "literal": "Word from soldiers",
+              "literal": "your word as soldiers",
               "tokens": [
                 {
                   "word": "Parola",
@@ -19150,7 +19150,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c12_l4",
               "original": "Di far quel ch'io dirò. Venite, io spero",
-              "literal": "To do what I say. Come, I hope",
+              "literal": "to do what I say. Come, I hope",
               "tokens": [
                 {
                   "word": "Di",
@@ -19211,7 +19211,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c12_l5",
               "original": "Mostrarvi ben che folle è quel cervello",
-              "literal": "Show you how crazy that brain is",
+              "literal": "to show you clearly that foolish is the brain",
               "tokens": [
                 {
                   "word": "Mostrarvi",
@@ -19260,7 +19260,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s9_c12_l6",
               "original": "Che sulla frasca ancor vende l'uccello.",
-              "literal": "Who still sells the bird on the branch.",
+              "literal": "that sells the bird while it is still on the branch.",
               "tokens": [
                 {
                   "word": "Che",
@@ -19326,7 +19326,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c1_l1",
               "original": "Ora vedo che siete",
-              "literal": "Now I see who you are",
+              "literal": "Now I see that you are",
               "tokens": [
                 {
                   "word": "Ora",
@@ -19357,7 +19357,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c1_l2",
               "original": "Una donna di garbo.",
-              "literal": "A woman of grace.",
+              "literal": "a woman of spirit.",
               "tokens": [
                 {
                   "word": "Una",
@@ -19451,7 +19451,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c2_l3",
               "original": "Ha un artifizio, un'eloquenza, un tratto",
-              "literal": "He has an artifice, an eloquence, a trait",
+              "literal": "has an artifice, an eloquence, a manner",
               "tokens": [
                 {
                   "word": "Ha",
@@ -19500,7 +19500,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c2_l4",
               "original": "Che ti fa cader giù se sei di sasso.",
-              "literal": "Which makes you fall down even if you're made of stone.",
+              "literal": "that makes you fall even if you are made of stone.",
               "tokens": [
                 {
                   "word": "Che",
@@ -19567,7 +19567,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c3_l1",
               "original": "Corpo di Satanasso!",
-              "literal": "By the body of Satan!",
+              "literal": "Body of Satan!",
               "tokens": [
                 {
                   "word": "Corpo",
@@ -19592,7 +19592,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c3_l2",
               "original": "Questo vuol dir saper! Tanto di raro",
-              "literal": "This is what knowing means! So rare",
+              "literal": "That's what I call knowing how! So rarely",
               "tokens": [
                 {
                   "word": "Questo",
@@ -19641,7 +19641,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c3_l3",
               "original": "Noi povere ragazze",
-              "literal": "Us poor girls",
+              "literal": "do we poor girls",
               "tokens": [
                 {
                   "word": "Noi",
@@ -19666,7 +19666,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c3_l4",
               "original": "Abbiamo un po' di bene,",
-              "literal": "We have some good,",
+              "literal": "have a bit of good fortune,",
               "tokens": [
                 {
                   "word": "Abbiamo",
@@ -19703,7 +19703,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c3_l5",
               "original": "Che bisogna pigliarlo allor ch'ei viene.",
-              "literal": "That we must take it when it comes.",
+              "literal": "that we must seize it when it comes.",
               "tokens": [
                 {
                   "word": "Che",
@@ -19752,7 +19752,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c3_l6",
               "original": "Ma ecco la sorella.",
-              "literal": "But here's the sister.",
+              "literal": "But here is your sister.",
               "tokens": [
                 {
                   "word": "Ma",
@@ -19823,7 +19823,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c4_l2",
               "original": "Ecco per colpa vostra",
-              "literal": "This is your fault",
+              "literal": "Look, through your fault,",
               "tokens": [
                 {
                   "word": "Ecco",
@@ -19854,7 +19854,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c4_l3",
               "original": "In che stato mi trovo!",
-              "literal": "What a state I'm in!",
+              "literal": "in what a state I find myself!",
               "tokens": [
                 {
                   "word": "In",
@@ -19922,7 +19922,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c5_l2",
               "original": "Cara madamigella?",
-              "literal": "Dear Mademoiselle?",
+              "literal": "dear young lady?",
               "tokens": [
                 {
                   "word": "Cara",
@@ -19947,7 +19947,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c6_l1",
               "original": "Hai qualche mal, sorella?",
-              "literal": "Do you have any ailments, sister?",
+              "literal": "Is something wrong, sister?",
               "tokens": [
                 {
                   "word": "Hai",
@@ -19984,7 +19984,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c7_l1",
               "original": "Ho il diavolo che porti",
-              "literal": "I have the devil you bring",
+              "literal": "May the devil take",
               "tokens": [
                 {
                   "word": "Ho",
@@ -20021,7 +20021,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c7_l2",
               "original": "Me, te, lei, Don Alfonso, i forestieri",
-              "literal": "Me, you, her, Don Alfonso, the strangers",
+              "literal": "me, you, her, Don Alfonso, the foreigners,",
               "tokens": [
                 {
                   "word": "Me",
@@ -20070,7 +20070,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c7_l3",
               "original": "E quanti pazzi ha il mondo.",
-              "literal": "And how many crazy people does the world have.",
+              "literal": "and all the madmen in the world.",
               "tokens": [
                 {
                   "word": "E",
@@ -20119,7 +20119,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c8_l1",
               "original": "Hai perduto il giudizio?",
-              "literal": "Have you lost your judgement?",
+              "literal": "Have you lost your senses?",
               "tokens": [
                 {
                   "word": "Hai",
@@ -20224,7 +20224,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c9_l3",
               "original": "Non è sol per Guglielmo.",
-              "literal": "It's not just for Guglielmo.",
+              "literal": "is not only for Guglielmo.",
               "tokens": [
                 {
                   "word": "Non",
@@ -20292,7 +20292,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c11_l1",
               "original": "E che forse anche tu se' innamorata",
-              "literal": "And that maybe you're in love too",
+              "literal": "And are you perhaps also in love",
               "tokens": [
                 {
                   "word": "E",
@@ -20341,7 +20341,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c11_l2",
               "original": "Del galante biondino?",
-              "literal": "Of the gallant blond?",
+              "literal": "with the gallant blond one?",
               "tokens": [
                 {
                   "word": "Del",
@@ -20372,7 +20372,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c12_l1",
               "original": "Ah, purtroppo per noi.",
-              "literal": "Ah, unfortunately for us.",
+              "literal": "Ah, how terrible for us.",
               "tokens": [
                 {
                   "word": "Ah",
@@ -20411,7 +20411,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c13_l1",
               "original": "Mo' brava!",
-              "literal": "Well done!",
+              "literal": "Now bravo!",
               "tokens": [
                 {
                   "word": "Mo",
@@ -20436,7 +20436,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c14_l1",
               "original": "Tieni",
-              "literal": "Here",
+              "literal": "Take",
               "tokens": [
                 {
                   "word": "Tieni",
@@ -20449,7 +20449,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c14_l2",
               "original": "Settantamila baci:",
-              "literal": "Seventy thousand kisses:",
+              "literal": "seventy thousand kisses:",
               "tokens": [
                 {
                   "word": "Settantamila",
@@ -20468,7 +20468,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c14_l3",
               "original": "Tu il biondino, io il brunetto,",
-              "literal": "You take the blond one, I take the dark one,",
+              "literal": "you the blond one, I the dark one,",
               "tokens": [
                 {
                   "word": "Tu",
@@ -20511,7 +20511,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c14_l4",
               "original": "Eccoci entrambe spose!",
-              "literal": "Here we are both brides!",
+              "literal": "here we are both brides!",
               "tokens": [
                 {
                   "word": "Eccoci",
@@ -20542,7 +20542,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c15_l1",
               "original": "Cosa dici?",
-              "literal": "What do you say?",
+              "literal": "What are you saying?",
               "tokens": [
                 {
                   "word": "Cosa",
@@ -20561,7 +20561,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c15_l2",
               "original": "Non pensi agli infelici",
-              "literal": "You don't think about the unhappy",
+              "literal": "Do you not think of the unhappy men",
               "tokens": [
                 {
                   "word": "Non",
@@ -20592,7 +20592,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c15_l3",
               "original": "Che stamane partir? Ai loro pianti,",
-              "literal": "Who left this morning? To their tears,",
+              "literal": "who left this morning? Of their tears,",
               "tokens": [
                 {
                   "word": "Che",
@@ -20635,7 +20635,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c15_l4",
               "original": "Alla lor fedeltà tu più non pensi?",
-              "literal": "Do you no longer think about their loyalty?",
+              "literal": "of their fidelity do you think no more?",
               "tokens": [
                 {
                   "word": "Alla",
@@ -20684,7 +20684,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c15_l5",
               "original": "Così barbari sensi",
-              "literal": "Such barbaric senses",
+              "literal": "Such barbarous sentiments",
               "tokens": [
                 {
                   "word": "Così",
@@ -20709,7 +20709,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c15_l6",
               "original": "Dove, dove apprendesti?",
-              "literal": "Where, where did you learn?",
+              "literal": "where, where did you learn?",
               "tokens": [
                 {
                   "word": "Dove",
@@ -20734,7 +20734,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c15_l7",
               "original": "Sì diversa da te come ti festi?",
-              "literal": "So different from yourself, how did you become?",
+              "literal": "So different from yourself how did you become?",
               "tokens": [
                 {
                   "word": "Sì",
@@ -20789,7 +20789,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c16_l1",
               "original": "Odimi: sei tu certa",
-              "literal": "Hear me: you are certain",
+              "literal": "Listen to me: are you sure",
               "tokens": [
                 {
                   "word": "Odimi",
@@ -20820,7 +20820,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c16_l2",
               "original": "Che non muoiano in guerra",
-              "literal": "May they not die in war",
+              "literal": "that they will not die in war,",
               "tokens": [
                 {
                   "word": "Che",
@@ -20857,7 +20857,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c16_l3",
               "original": "I nostri vecchi amanti? E allora entrambe",
-              "literal": "Our old lovers? And then both",
+              "literal": "our old lovers? And then both of us",
               "tokens": [
                 {
                   "word": "I",
@@ -20906,7 +20906,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c16_l4",
               "original": "Resterem colle man piene di mosche.",
-              "literal": "We will remain with our hands full of flies.",
+              "literal": "will be left with our hands full of flies.",
               "tokens": [
                 {
                   "word": "Resterem",
@@ -20949,7 +20949,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c16_l5",
               "original": "Tra un ben certo e un incerto",
-              "literal": "Between a very certain and an uncertain one",
+              "literal": "Between a certain good and an uncertain one",
               "tokens": [
                 {
                   "word": "Tra",
@@ -20998,7 +20998,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c16_l6",
               "original": "C'è sempre gran divario!",
-              "literal": "There is always a big gap!",
+              "literal": "there is always a great difference!",
               "tokens": [
                 {
                   "word": "C",
@@ -21041,7 +21041,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c17_l1",
               "original": "E se poi torneranno?",
-              "literal": "And what if they come back?",
+              "literal": "And if they return later?",
               "tokens": [
                 {
                   "word": "E",
@@ -21078,7 +21078,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c18_l1",
               "original": "Se torneran, lor danno!",
-              "literal": "If they come back, too bad for them!",
+              "literal": "If they return, their loss!",
               "tokens": [
                 {
                   "word": "Se",
@@ -21152,7 +21152,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c18_l3",
               "original": "Lontane mille miglia.",
-              "literal": "A thousand miles away.",
+              "literal": "a thousand miles away.",
               "tokens": [
                 {
                   "word": "Lontane",
@@ -21183,7 +21183,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c19_l1",
               "original": "Ma non so come mai",
-              "literal": "But I don't know why",
+              "literal": "But I do not know how ever",
               "tokens": [
                 {
                   "word": "Ma",
@@ -21220,7 +21220,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c19_l2",
               "original": "Si può cangiar in un sol giorno un core.",
-              "literal": "A heart can be changed in a single day.",
+              "literal": "a heart can change in a single day.",
               "tokens": [
                 {
                   "word": "Si",
@@ -21324,7 +21324,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c20_l2",
               "original": "E poi, tu com'hai fatto?",
-              "literal": "And then, how did you do it?",
+              "literal": "And besides, how did you manage it?",
               "tokens": [
                 {
                   "word": "E",
@@ -21367,7 +21367,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c21_l1",
               "original": "Io saprò vincermi.",
-              "literal": "I will know how to overcome myself.",
+              "literal": "I will know how to conquer myself.",
               "tokens": [
                 {
                   "word": "Io",
@@ -21398,7 +21398,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c22_l1",
               "original": "Voi non saprete nulla.",
-              "literal": "You won't know anything.",
+              "literal": "You will know nothing of the sort.",
               "tokens": [
                 {
                   "word": "Voi",
@@ -21435,7 +21435,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c23_l1",
               "original": "Farò che tu lo veda.",
-              "literal": "I'll let you see it.",
+              "literal": "I will make you see it.",
               "tokens": [
                 {
                   "word": "Farò",
@@ -21478,7 +21478,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c24_l1",
               "original": "Credi, sorella, è meglio che tu ceda.",
-              "literal": "Believe me, sister, you better give in.",
+              "literal": "Believe me, sister, it is better that you yield.",
               "tokens": [
                 {
                   "word": "Credi",
@@ -21564,7 +21564,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c25_l2",
               "original": "Un serpentello è amor;",
-              "literal": "A little snake is love;",
+              "literal": "a little serpent is love;",
               "tokens": [
                 {
                   "word": "Un",
@@ -21595,7 +21595,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c25_l3",
               "original": "Ei toglie e dà la pace,",
-              "literal": "He takes away and gives peace,",
+              "literal": "it takes away and gives peace,",
               "tokens": [
                 {
                   "word": "Ei",
@@ -21638,7 +21638,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c25_l4",
               "original": "Come gli piace, ai cor.",
-              "literal": "As it pleases him, to hearts.",
+              "literal": "as it pleases, to hearts.",
               "tokens": [
                 {
                   "word": "Come",
@@ -21675,7 +21675,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c25_l5",
               "original": "Per gli occhi al seno appena",
-              "literal": "Through the eyes to the breast barely",
+              "literal": "Through the eyes into the breast scarcely",
               "tokens": [
                 {
                   "word": "Per",
@@ -21718,7 +21718,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c25_l6",
               "original": "Un varco aprir si fa,",
-              "literal": "A passage is opened,",
+              "literal": "does it make an opening for itself,",
               "tokens": [
                 {
                   "word": "Un",
@@ -21755,7 +21755,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c25_l7",
               "original": "Che l'anima incatena",
-              "literal": "That chains the soul",
+              "literal": "than it chains the soul",
               "tokens": [
                 {
                   "word": "Che",
@@ -21786,7 +21786,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c25_l8",
               "original": "E toglie libertà.",
-              "literal": "And it takes away freedom.",
+              "literal": "and takes away freedom.",
               "tokens": [
                 {
                   "word": "E",
@@ -21811,7 +21811,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c25_l9",
               "original": "Porta dolcezza e gusto",
-              "literal": "Brings sweetness and taste",
+              "literal": "It brings sweetness and pleasure",
               "tokens": [
                 {
                   "word": "Porta",
@@ -21842,7 +21842,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c25_l10",
               "original": "Se tu lo lasci far,",
-              "literal": "If you let him,",
+              "literal": "if you let it have its way,",
               "tokens": [
                 {
                   "word": "Se",
@@ -21879,7 +21879,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c25_l11",
               "original": "Ma t'empie di disgusto",
-              "literal": "But it fills you with disgust",
+              "literal": "but it fills you with disgust",
               "tokens": [
                 {
                   "word": "Ma",
@@ -21916,7 +21916,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c25_l12",
               "original": "Se tenti di pugnar.",
-              "literal": "If you try to fight.",
+              "literal": "if you try to fight.",
               "tokens": [
                 {
                   "word": "Se",
@@ -21947,7 +21947,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c25_l13",
               "original": "Se nel tuo petto ei siede,",
-              "literal": "If he sits in your chest,",
+              "literal": "If in your breast it sits,",
               "tokens": [
                 {
                   "word": "Se",
@@ -21990,7 +21990,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c25_l14",
               "original": "S'egli ti becca qui,",
-              "literal": "If he catches you here,",
+              "literal": "if it pecks you here,",
               "tokens": [
                 {
                   "word": "S",
@@ -22027,7 +22027,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c25_l15",
               "original": "Fa' tutto quel ch'ei chiede,",
-              "literal": "Do everything he asks,",
+              "literal": "do everything that it asks,",
               "tokens": [
                 {
                   "word": "Fa",
@@ -22070,7 +22070,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s10_c25_l16",
               "original": "Che anch'io farò così",
-              "literal": "That I will do the same",
+              "literal": "for I too will do so.",
               "tokens": [
                 {
                   "word": "Che",
@@ -22118,7 +22118,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c1_l1",
               "original": "Come tutto congiura",
-              "literal": "How everything fits together",
+              "literal": "How everything conspires",
               "tokens": [
                 {
                   "word": "Come",
@@ -22143,7 +22143,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c1_l2",
               "original": "A sedurre il mio cor! Ma no... si mora",
-              "literal": "To seduce my heart! But no... we die",
+              "literal": "to seduce my heart! But no... let one die",
               "tokens": [
                 {
                   "word": "A",
@@ -22204,7 +22204,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c1_l3",
               "original": "E non si ceda... errai quando alla suora",
-              "literal": "And don't give in... I was wrong when to the nun",
+              "literal": "and not yield... I erred when to my sister",
               "tokens": [
                 {
                   "word": "E",
@@ -22259,7 +22259,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c1_l4",
               "original": "Io mi scopersi, ed alla serva mia.",
-              "literal": "I uncovered myself, and my servant.",
+              "literal": "I revealed myself, and to my maid.",
               "tokens": [
                 {
                   "word": "Io",
@@ -22308,7 +22308,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c1_l5",
               "original": "Esse a lui diran tutto, ed ei più audace,",
-              "literal": "They will tell him everything, and he is the most daring,",
+              "literal": "They will tell him everything, and he, bolder,",
               "tokens": [
                 {
                   "word": "Esse",
@@ -22369,7 +22369,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c1_l6",
               "original": "Fia di tutto capace... agli occhi miei",
-              "literal": "She's capable of anything... in my eyes",
+              "literal": "will be capable of anything... before my eyes",
               "tokens": [
                 {
                   "word": "Fia",
@@ -22418,7 +22418,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c1_l7",
               "original": "Mai più non comparisca... a tutti i servi",
-              "literal": "May he never appear again... to all the servants",
+              "literal": "let him never appear again... all the servants",
               "tokens": [
                 {
                   "word": "Mai",
@@ -22473,7 +22473,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c1_l8",
               "original": "Minaccerò il congedo.",
-              "literal": "I will threaten discharge.",
+              "literal": "I will threaten with dismissal",
               "tokens": [
                 {
                   "word": "Minaccerò",
@@ -22498,7 +22498,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c1_l9",
               "original": "Se lo lascian passar... veder nol voglio,",
-              "literal": "If they let him pass... I don't want to see him,",
+              "literal": "if they let him pass... I do not want to see him,",
               "tokens": [
                 {
                   "word": "Se",
@@ -22548,7 +22548,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c1_l10",
               "original": "Quel seduttor.",
-              "literal": "That seducer.",
+              "literal": "that seducer.",
               "tokens": [
                 {
                   "word": "Quel",
@@ -22575,7 +22575,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c2_l1",
               "original": "Bravissima!",
-              "literal": "Very good!",
+              "literal": "Bravissima!",
               "tokens": [
                 {
                   "word": "Bravissima",
@@ -22588,7 +22588,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c2_l2",
               "original": "La mia casta Artemisia! La sentite?",
-              "literal": "My chaste Artemisia! Do you hear it?",
+              "literal": "My chaste Artemisia! Do you hear her?",
               "tokens": [
                 {
                   "word": "La",
@@ -22639,7 +22639,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c3_l1",
               "original": "Ma potria Dorabella,",
-              "literal": "But could Dorabella,",
+              "literal": "But Dorabella might,",
               "tokens": [
                 {
                   "word": "Ma",
@@ -22664,7 +22664,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c3_l2",
               "original": "Senza saputa mia... Piano... un pensiero",
-              "literal": "Without my knowledge... Slowly... a thought",
+              "literal": "without my knowledge... Wait... a thought",
               "tokens": [
                 {
                   "word": "Senza",
@@ -22707,7 +22707,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c3_l3",
               "original": "Per la mente mi passa: in casa mia",
-              "literal": "It crosses my mind: in my house",
+              "literal": "passes through my mind: in my house",
               "tokens": [
                 {
                   "word": "Per",
@@ -22762,7 +22762,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c3_l4",
               "original": "Restar molte uniformi",
-              "literal": "Remain many uniforms",
+              "literal": "many uniforms remained",
               "tokens": [
                 {
                   "word": "Restar",
@@ -22787,7 +22787,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c3_l5",
               "original": "Di Guglielmo e di Ferrando... ardir!...",
-              "literal": "Of Guglielmo and Ferrando... dare!...",
+              "literal": "of Guglielmo and of Ferrando... courage!...",
               "tokens": [
                 {
                   "word": "Di",
@@ -22888,7 +22888,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c5_l1",
               "original": "Tieni un po' questa chiave, e senza replica,",
-              "literal": "Hold this key for a while, and without reply,",
+              "literal": "Take this key, and without reply,",
               "tokens": [
                 {
                   "word": "Tieni",
@@ -22943,7 +22943,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c5_l2",
               "original": "Senza replica alcuna,",
-              "literal": "Without any reply,",
+              "literal": "without any reply,",
               "tokens": [
                 {
                   "word": "Senza",
@@ -22968,7 +22968,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c5_l3",
               "original": "Prendi nel guardaroba e qui mi porta",
-              "literal": "Get in the wardrobe and bring me here",
+              "literal": "take from the wardrobe and bring me here",
               "tokens": [
                 {
                   "word": "Prendi",
@@ -23017,7 +23017,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c5_l4",
               "original": "Due spade, due cappelli e due vestiti",
-              "literal": "Two swords, two hats and two dresses",
+              "literal": "two swords, two hats, and two coats",
               "tokens": [
                 {
                   "word": "Due",
@@ -23066,7 +23066,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c5_l5",
               "original": "De' nostri sposi.",
-              "literal": "Of our spouses.",
+              "literal": "of our betrothed.",
               "tokens": [
                 {
                   "word": "De",
@@ -23134,7 +23134,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c7_l1",
               "original": "Vanne, non replicare.",
-              "literal": "Go away, don't reply.",
+              "literal": "Go, do not talk back.",
               "tokens": [
                 {
                   "word": "Vanne",
@@ -23165,7 +23165,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c8_l1",
               "original": "Comanda in abrégé donna Arroganza!",
-              "literal": "Command in abrégé woman Arrogance!",
+              "literal": "She commands in shorthand, Lady Arrogance!",
               "tokens": [
                 {
                   "word": "Comanda",
@@ -23210,7 +23210,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c9_l1",
               "original": "Non c'è altro, ho speranza",
-              "literal": "There's nothing else, I have hope",
+              "literal": "There is nothing else, I have hope",
               "tokens": [
                 {
                   "word": "Non",
@@ -23253,7 +23253,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c9_l2",
               "original": "Che Dorabella stessa",
-              "literal": "That Dorabella herself",
+              "literal": "that Dorabella herself",
               "tokens": [
                 {
                   "word": "Che",
@@ -23278,7 +23278,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c9_l3",
               "original": "Seguirà il bell'esempio. Al campo, al campo:",
-              "literal": "He will follow the good example. To the field, to the field:",
+              "literal": "will follow the fine example. To the camp, to the camp:",
               "tokens": [
                 {
                   "word": "Seguirà",
@@ -23327,7 +23327,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c9_l4",
               "original": "Altra strada non resta",
-              "literal": "There is no other path left",
+              "literal": "no other road remains",
               "tokens": [
                 {
                   "word": "Altra",
@@ -23358,7 +23358,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c9_l5",
               "original": "Per serbarci innocenti.",
-              "literal": "To keep us innocent.",
+              "literal": "to keep ourselves innocent.",
               "tokens": [
                 {
                   "word": "Per",
@@ -23389,7 +23389,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c10_l1",
               "original": "Ho capito abbastanza.",
-              "literal": "I understood enough.",
+              "literal": "I have understood enough.",
               "tokens": [
                 {
                   "word": "Ho",
@@ -23414,7 +23414,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c10_l2",
               "original": "Vanne pur, non temer.",
-              "literal": "Go ahead, don't be afraid.",
+              "literal": "Go ahead, do not fear.",
               "tokens": [
                 {
                   "word": "Vanne",
@@ -23487,7 +23487,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c12_l2",
               "original": "Sei cavalli di posta",
-              "literal": "Six post horses",
+              "literal": "Six post-horses",
               "tokens": [
                 {
                   "word": "Sei",
@@ -23518,7 +23518,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c12_l3",
               "original": "Voli un servo a ordinar... di' a Dorabella",
-              "literal": "Want a servant to order... tell Dorabella",
+              "literal": "let a servant fly to order... tell Dorabella",
               "tokens": [
                 {
                   "word": "Voli",
@@ -23573,7 +23573,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c12_l4",
               "original": "Che parlar le vorrei...",
-              "literal": "I would like to talk to you...",
+              "literal": "that I would like to speak to her...",
               "tokens": [
                 {
                   "word": "Che",
@@ -23610,7 +23610,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c13_l1",
               "original": "Sarà servita.",
-              "literal": "It will be served.",
+              "literal": "You shall be served.",
               "tokens": [
                 {
                   "word": "Sarà",
@@ -23629,7 +23629,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s11_c13_l2",
               "original": "Questa donna mi par di senno uscita.",
-              "literal": "This woman seems to me to be out of her mind.",
+              "literal": "This woman seems to me out of her mind.",
               "tokens": [
                 {
                   "word": "Questa",
@@ -23695,7 +23695,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c1_l1",
               "original": "L'abito di Ferrando",
-              "literal": "Ferrando's dress",
+              "literal": "Ferrando's coat",
               "tokens": [
                 {
                   "word": "L",
@@ -23726,7 +23726,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c1_l2",
               "original": "Sarà buono per me; può Dorabella",
-              "literal": "It will be good for me; can Dorabella",
+              "literal": "will be good for me; Dorabella can",
               "tokens": [
                 {
                   "word": "Sarà",
@@ -23769,7 +23769,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c1_l3",
               "original": "Prender quel di Guglielmo. In questi arnesi",
-              "literal": "Take Guglielmo's. In these tools",
+              "literal": "take Guglielmo's. In this gear",
               "tokens": [
                 {
                   "word": "Prender",
@@ -23818,7 +23818,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c1_l4",
               "original": "Raggiungerem gli sposi nostri, al loro",
-              "literal": "We will join our spouses, at theirs",
+              "literal": "we will reach our betrothed, at their",
               "tokens": [
                 {
                   "word": "Raggiungerem",
@@ -23861,7 +23861,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c1_l5",
               "original": "Fianco pugnar potremo",
-              "literal": "We can fight next to each other",
+              "literal": "side we will be able to fight",
               "tokens": [
                 {
                   "word": "Fianco",
@@ -23886,7 +23886,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c1_l6",
               "original": "E morir se fa d'uopo. Ite in malora,",
-              "literal": "And die if necessary. Ite down the drain,",
+              "literal": "and die if need be. Go to the devil,",
               "tokens": [
                 {
                   "word": "E",
@@ -23947,7 +23947,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c1_l7",
               "original": "Ornamenti fatali!... Io vi detesto.",
-              "literal": "Fatal ornaments!... I detest you.",
+              "literal": "fatal ornaments!... I detest you.",
               "tokens": [
                 {
                   "word": "Ornamenti",
@@ -23993,7 +23993,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c2_l1",
               "original": "Si può dar un amor simile a questo?",
-              "literal": "Can you give a love like this?",
+              "literal": "Can there be a love like this?",
               "tokens": [
                 {
                   "word": "Si",
@@ -24056,7 +24056,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c3_l1",
               "original": "Di tornar non sperate alla mia fronte",
-              "literal": "Don't hope to return to my forehead",
+              "literal": "Do not hope to return to my brow",
               "tokens": [
                 {
                   "word": "Di",
@@ -24105,7 +24105,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c3_l2",
               "original": "Pria ch'io qui torni col mio ben; in vostro",
-              "literal": "Before I return here with my belongings; in yours",
+              "literal": "before I return here with my beloved; in your",
               "tokens": [
                 {
                   "word": "Pria",
@@ -24172,7 +24172,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c3_l3",
               "original": "Loco porrò questo cappello... oh, come",
-              "literal": "Loco I will put this hat on... oh, how",
+              "literal": "place I will put this hat... oh, how",
               "tokens": [
                 {
                   "word": "Loco",
@@ -24215,7 +24215,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c3_l4",
               "original": "Ei mi trasforma le sembianze e il viso!",
-              "literal": "He transforms my appearance and my face!",
+              "literal": "it transforms my features and my face!",
               "tokens": [
                 {
                   "word": "Ei",
@@ -24270,7 +24270,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c3_l5",
               "original": "Come appena io medesma or mi ravviso!",
-              "literal": "As soon as I recognize myself now!",
+              "literal": "How scarcely I myself now recognize myself!",
               "tokens": [
                 {
                   "word": "Come",
@@ -24325,7 +24325,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c4_l1",
               "original": "Fra gli amplessi in pochi istanti",
-              "literal": "Between embraces in a few moments",
+              "literal": "Into the embraces in a few moments",
               "tokens": [
                 {
                   "word": "Fra",
@@ -24368,7 +24368,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c4_l2",
               "original": "Giungerò del fido sposo,",
-              "literal": "I will come to the faithful husband,",
+              "literal": "I will arrive of my faithful bridegroom,",
               "tokens": [
                 {
                   "word": "Giungerò",
@@ -24399,7 +24399,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c4_l3",
               "original": "Sconosciuta a lui davanti",
-              "literal": "Unknown to him in front",
+              "literal": "unknown before him",
               "tokens": [
                 {
                   "word": "Sconosciuta",
@@ -24430,7 +24430,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c4_l4",
               "original": "In quest'abito verrò.",
-              "literal": "In this dress I will come.",
+              "literal": "in this attire I will come.",
               "tokens": [
                 {
                   "word": "In",
@@ -24461,7 +24461,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c4_l5",
               "original": "Oh, che gioia il suo bel core",
-              "literal": "Oh, what joy his beautiful heart",
+              "literal": "Oh, what joy his lovely heart",
               "tokens": [
                 {
                   "word": "Oh",
@@ -24510,7 +24510,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c4_l6",
               "original": "Proverà nel ravvisarmi!",
-              "literal": "It will feel upon recognizing me!",
+              "literal": "will feel in recognizing me!",
               "tokens": [
                 {
                   "word": "Proverà",
@@ -24541,7 +24541,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c5_l1",
               "original": "Ed intanto di dolore",
-              "literal": "And meanwhile of pain",
+              "literal": "And meanwhile of grief,",
               "tokens": [
                 {
                   "word": "Ed",
@@ -24572,7 +24572,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c5_l2",
               "original": "Meschinello io mi morrò.",
-              "literal": "Poor wretch, I shall die.",
+              "literal": "poor wretch, I shall die.",
               "tokens": [
                 {
                   "word": "Meschinello",
@@ -24611,7 +24611,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c6_l1",
               "original": "Cosa veggio! Son tradita.",
-              "literal": "What do I see! I'm betrayed.",
+              "literal": "What do I see! I am betrayed.",
               "tokens": [
                 {
                   "word": "Cosa",
@@ -24642,7 +24642,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c6_l2",
               "original": "Deh, partite!",
-              "literal": "Ah, go!",
+              "literal": "Ah, leave!",
               "tokens": [
                 {
                   "word": "Deh",
@@ -24698,7 +24698,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c7_l2",
               "original": "Con quel ferro di tua mano",
-              "literal": "With that iron of your hand",
+              "literal": "With that sword by your own hand",
               "tokens": [
                 {
                   "word": "Con",
@@ -24741,7 +24741,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c7_l3",
               "original": "Questo cor tu ferirai,",
-              "literal": "You will hurt this heart,",
+              "literal": "this heart you will pierce,",
               "tokens": [
                 {
                   "word": "Questo",
@@ -24772,7 +24772,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c7_l4",
               "original": "E se forza oddio non hai",
-              "literal": "And if strength, oh God, you do not have",
+              "literal": "and if strength, oh God, you do not have,",
               "tokens": [
                 {
                   "word": "E",
@@ -24815,7 +24815,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c7_l5",
               "original": "Io la man ti reggerò.",
-              "literal": "I will steady your hand.",
+              "literal": "I will guide your hand.",
               "tokens": [
                 {
                   "word": "Io",
@@ -24860,7 +24860,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c8_l1",
               "original": "Taci, ahimè! Son abbastanza",
-              "literal": "Be silent, alas! I'm enough",
+              "literal": "Be quiet, oh no! I am already enough",
               "tokens": [
                 {
                   "word": "Taci",
@@ -24891,7 +24891,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c8_l2",
               "original": "Tormentata ed infelice!",
-              "literal": "Tormented and unhappy!",
+              "literal": "tormented and unhappy!",
               "tokens": [
                 {
                   "word": "Tormentata",
@@ -24922,7 +24922,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c9_l1",
               "original": "Ah, che omai la mia/sua costanza",
-              "literal": "Ah, what now is my/his constancy",
+              "literal": "Ah, now my/her constancy",
               "tokens": [
                 {
                   "word": "Ah",
@@ -24965,7 +24965,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c9_l2",
               "original": "A quei sguardi, a quel che dice,",
-              "literal": "At those looks, at what he says,",
+              "literal": "at those glances, at what he says,",
               "tokens": [
                 {
                   "word": "A",
@@ -25014,7 +25014,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c9_l3",
               "original": "Incomincia a vacillar!",
-              "literal": "It's starting to falter!",
+              "literal": "begins to waver!",
               "tokens": [
                 {
                   "word": "Incomincia",
@@ -25070,7 +25070,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c11_l1",
               "original": "Invan lo credi.",
-              "literal": "In vain do you believe it.",
+              "literal": "In vain you believe it.",
               "tokens": [
                 {
                   "word": "Invan",
@@ -25205,7 +25205,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c14_l1",
               "original": "Ah, non son, non son più forte...",
-              "literal": "Ah, I am no longer strong...",
+              "literal": "Ah, I am not, I am no longer strong...",
               "tokens": [
                 {
                   "word": "Ah",
@@ -25260,7 +25260,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c15_l1",
               "original": "Cedi, cara!",
-              "literal": "Give in, dear!",
+              "literal": "Yield, dear!",
               "tokens": [
                 {
                   "word": "Cedi",
@@ -25287,7 +25287,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c16_l1",
               "original": "Dei, consiglio!",
-              "literal": "Gods, advice!",
+              "literal": "Gods, counsel me!",
               "tokens": [
                 {
                   "word": "Dei",
@@ -25312,7 +25312,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c17_l1",
               "original": "Volgi a me pietoso il ciglio:",
-              "literal": "Turn your brows mercifully towards me:",
+              "literal": "Turn to me pitifully your gaze:",
               "tokens": [
                 {
                   "word": "Volgi",
@@ -25355,7 +25355,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c17_l2",
               "original": "In me sol trovar tu puoi",
-              "literal": "In me only you can find",
+              "literal": "in me alone you can find",
               "tokens": [
                 {
                   "word": "In",
@@ -25398,7 +25398,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c17_l3",
               "original": "Sposo, amante, e più se vuoi.",
-              "literal": "Groom, lover, and more if you want.",
+              "literal": "husband, lover, and more if you wish.",
               "tokens": [
                 {
                   "word": "Sposo",
@@ -25441,7 +25441,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c17_l4",
               "original": "Idol mio, più non tardar.",
-              "literal": "My idol, don't delay any longer.",
+              "literal": "My idol, delay no longer.",
               "tokens": [
                 {
                   "word": "Idol",
@@ -25486,7 +25486,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c18_l1",
               "original": "Giusto ciel!... Crudel... hai vinto,",
-              "literal": "Right heaven!... Cruel... you have won,",
+              "literal": "Just heaven!... Cruel one... you have won,",
               "tokens": [
                 {
                   "word": "Giusto",
@@ -25523,7 +25523,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c18_l2",
               "original": "Fa' di me quel che ti par.",
-              "literal": "Do with me what you like.",
+              "literal": "do with me what you please.",
               "tokens": [
                 {
                   "word": "Fa",
@@ -25611,7 +25611,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c19_l2",
               "original": "E un conforto a tante pene",
-              "literal": "And a comfort to many sorrows",
+              "literal": "and a comfort to so many sorrows",
               "tokens": [
                 {
                   "word": "E",
@@ -25654,7 +25654,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c19_l3",
               "original": "Sia languir di dolce affetto,",
-              "literal": "Be it to languish with sweet affection,",
+              "literal": "be to languish with sweet affection,",
               "tokens": [
                 {
                   "word": "Sia",
@@ -25691,7 +25691,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s12_c19_l4",
               "original": "Di diletto sospirar!",
-              "literal": "Sigh with delight!",
+              "literal": "to sigh with delight!",
               "tokens": [
                 {
                   "word": "Di",
@@ -25733,7 +25733,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c1_l1",
               "original": "Oh poveretto me! cosa ho veduto,",
-              "literal": "Oh poor me! what I saw,",
+              "literal": "Oh poor me! What have I seen,",
               "tokens": [
                 {
                   "word": "Oh",
@@ -25776,7 +25776,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c1_l2",
               "original": "Cosa ho sentito mai!",
-              "literal": "What have I ever heard!",
+              "literal": "what have I ever heard!",
               "tokens": [
                 {
                   "word": "Cosa",
@@ -25814,7 +25814,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c2_l1",
               "original": "Per carità, silenzio!",
-              "literal": "For goodness' sake, silence!",
+              "literal": "For charity's sake, silence!",
               "tokens": [
                 {
                   "word": "Per",
@@ -25845,7 +25845,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c3_l1",
               "original": "Mi pelerei la barba,",
-              "literal": "I would shave my beard,",
+              "literal": "I would tear out my beard,",
               "tokens": [
                 {
                   "word": "Mi",
@@ -25907,7 +25907,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c3_l3",
               "original": "E darei colle corna entro le stelle!",
-              "literal": "And I would give with my horns to the stars!",
+              "literal": "and I would butt my horns against the stars!",
               "tokens": [
                 {
                   "word": "E",
@@ -25956,7 +25956,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c3_l4",
               "original": "Fu quella Fiordiligi! la Penelope,",
-              "literal": "It was that Fiordiligi! Penelope,",
+              "literal": "That was Fiordiligi! The Penelope,",
               "tokens": [
                 {
                   "word": "Fu",
@@ -25993,7 +25993,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c3_l5",
               "original": "L'Artemisia del secolo! Briccona!",
-              "literal": "The Artemisia of the century! Rascal!",
+              "literal": "the Artemisia of the century! Rogue!",
               "tokens": [
                 {
                   "word": "L",
@@ -26030,7 +26030,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c3_l6",
               "original": "Assassina... furfante... ladra... cagna...",
-              "literal": "Murderer... scoundrel... thief... bitch...",
+              "literal": "Murderess... scoundrel... thief... bitch...",
               "tokens": [
                 {
                   "word": "Assassina",
@@ -26067,7 +26067,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c4_l1",
               "original": "Lasciamolo sfogar.",
-              "literal": "Let's let him vent.",
+              "literal": "Let him vent.",
               "tokens": [
                 {
                   "word": "Lasciamolo",
@@ -26094,7 +26094,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c5_l1",
               "original": "Ebben!",
-              "literal": "Well!",
+              "literal": "Well then!",
               "tokens": [
                 {
                   "word": "Ebben",
@@ -26171,7 +26171,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c8_l1",
               "original": "La mia Fior... fior di diavolo, che strozzi",
-              "literal": "My Fior... devil's flower, may it choke",
+              "literal": "My Fior... flower of the devil, may she choke,",
               "tokens": [
                 {
                   "word": "La",
@@ -26226,7 +26226,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c8_l2",
               "original": "Lei prima e dopo me!",
-              "literal": "She before and after me!",
+              "literal": "her first and me after!",
               "tokens": [
                 {
                   "word": "Lei",
@@ -26269,7 +26269,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c9_l1",
               "original": "Tu vedi bene:",
-              "literal": "You see well:",
+              "literal": "You see clearly:",
               "tokens": [
                 {
                   "word": "Tu",
@@ -26294,7 +26294,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c9_l2",
               "original": "V'han delle differenze in ogni cosa...",
-              "literal": "There are differences in everything...",
+              "literal": "there are differences in everything...",
               "tokens": [
                 {
                   "word": "V",
@@ -26343,7 +26343,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c9_l3",
               "original": "Un poco di più merto...",
-              "literal": "A little more merit...",
+              "literal": "a little more merit...",
               "tokens": [
                 {
                   "word": "Un",
@@ -26388,7 +26388,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c10_l1",
               "original": "Ah, cessa amico,",
-              "literal": "Ah, stop friend,",
+              "literal": "Ah, stop, friend,",
               "tokens": [
                 {
                   "word": "Ah",
@@ -26413,7 +26413,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c10_l2",
               "original": "Cessa di tormentarmi",
-              "literal": "Stop tormenting me",
+              "literal": "stop tormenting me,",
               "tokens": [
                 {
                   "word": "Cessa",
@@ -26438,7 +26438,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c10_l3",
               "original": "Ed una via piuttosto",
-              "literal": "And a way rather",
+              "literal": "and rather a way",
               "tokens": [
                 {
                   "word": "Ed",
@@ -26469,7 +26469,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c10_l4",
               "original": "Studiam di castigarle",
-              "literal": "Let's try to punish them",
+              "literal": "let us study to punish them",
               "tokens": [
                 {
                   "word": "Studiam",
@@ -26494,7 +26494,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c10_l5",
               "original": "Sonoramente.",
-              "literal": "Soundly.",
+              "literal": "soundly.",
               "tokens": [
                 {
                   "word": "Sonoramente",
@@ -26556,7 +26556,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c12_l1",
               "original": "Vorrei sposar piuttosto",
-              "literal": "I would rather get married",
+              "literal": "I would rather marry",
               "tokens": [
                 {
                   "word": "Vorrei",
@@ -26618,7 +26618,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c13_l1",
               "original": "La grotta di Vulcano.",
-              "literal": "The Vulcan cave.",
+              "literal": "Vulcan's cave.",
               "tokens": [
                 {
                   "word": "La",
@@ -26692,7 +26692,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c15_l1",
               "original": "Dunque, restate celibi in eterno.",
-              "literal": "Therefore, remain celibate forever.",
+              "literal": "Then remain bachelors forever.",
               "tokens": [
                 {
                   "word": "Dunque",
@@ -26735,7 +26735,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c16_l1",
               "original": "Mancheran forse donne",
-              "literal": "Perhaps there will be a lack of women",
+              "literal": "Will women perhaps be lacking",
               "tokens": [
                 {
                   "word": "Mancheran",
@@ -26760,7 +26760,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c16_l2",
               "original": "Ad uomin come noi?",
-              "literal": "To men like us?",
+              "literal": "for men like us?",
               "tokens": [
                 {
                   "word": "Ad",
@@ -26797,7 +26797,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c17_l1",
               "original": "Non c'è abbondanza d'altro.",
-              "literal": "There isn't an abundance of anything else.",
+              "literal": "There is no abundance of anything else.",
               "tokens": [
                 {
                   "word": "Non",
@@ -26901,7 +26901,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c17_l3",
               "original": "In fondo, voi le amate",
-              "literal": "Deep down, you love them",
+              "literal": "Deep down, you love them,",
               "tokens": [
                 {
                   "word": "In",
@@ -26938,7 +26938,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c17_l4",
               "original": "Queste vostre cornacchie spennacchiate.",
-              "literal": "These plucked crows of yours.",
+              "literal": "these plucked crows of yours.",
               "tokens": [
                 {
                   "word": "Queste",
@@ -26975,7 +26975,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c18_l1",
               "original": "Ah pur troppo!",
-              "literal": "Alas, all too true!",
+              "literal": "Ah, all too true!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -27031,7 +27031,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c20_l1",
               "original": "Ebben pigliatele",
-              "literal": "Well, take them",
+              "literal": "Well then, take them",
               "tokens": [
                 {
                   "word": "Ebben",
@@ -27050,7 +27050,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c20_l2",
               "original": "Com'elle son. Natura non potea",
-              "literal": "As they are. Nature couldn't",
+              "literal": "as they are. Nature could not",
               "tokens": [
                 {
                   "word": "Com'elle",
@@ -27087,7 +27087,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c20_l3",
               "original": "Fare l'eccezione, il privilegio",
-              "literal": "Make the exception, the privilege",
+              "literal": "make the exception, the privilege",
               "tokens": [
                 {
                   "word": "Fare",
@@ -27124,7 +27124,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c20_l4",
               "original": "Di creare due donne d'altra pasta",
-              "literal": "To create two women of another kind",
+              "literal": "of creating two women of another dough",
               "tokens": [
                 {
                   "word": "Di",
@@ -27173,7 +27173,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c20_l5",
               "original": "Per i vostri bei musi; in ogni cosa",
-              "literal": "For your beautiful faces; in everything",
+              "literal": "for your handsome faces; in everything",
               "tokens": [
                 {
                   "word": "Per",
@@ -27228,7 +27228,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c20_l6",
               "original": "Ci vuol filosofia. Venite meco;",
-              "literal": "Philosophy is needed. Come with me;",
+              "literal": "one needs philosophy. Come with me;",
               "tokens": [
                 {
                   "word": "Ci",
@@ -27265,7 +27265,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c20_l7",
               "original": "Di combinar la cosa",
-              "literal": "To put things together",
+              "literal": "to arrange the matter",
               "tokens": [
                 {
                   "word": "Di",
@@ -27296,7 +27296,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c20_l8",
               "original": "Studierem la maniera.",
-              "literal": "We will study the way.",
+              "literal": "we will study the way.",
               "tokens": [
                 {
                   "word": "Studierem",
@@ -27321,7 +27321,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c20_l9",
               "original": "Vo' che ancor questa sera",
-              "literal": "I want it again this evening",
+              "literal": "I want even this very evening",
               "tokens": [
                 {
                   "word": "Vo",
@@ -27358,7 +27358,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c20_l10",
               "original": "Doppie nozze si facciano. Frattanto",
-              "literal": "Let's have a double wedding. Meanwhile",
+              "literal": "a double wedding to be held. Meanwhile",
               "tokens": [
                 {
                   "word": "Doppie",
@@ -27395,7 +27395,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c20_l11",
               "original": "Un'ottava ascoltate:",
-              "literal": "Listen to an ottava:",
+              "literal": "listen to an octave:",
               "tokens": [
                 {
                   "word": "Un",
@@ -27420,7 +27420,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c20_l12",
               "original": "Felicissimi voi, se la imparate.",
-              "literal": "You are very happy if you learn it.",
+              "literal": "most happy you, if you learn it.",
               "tokens": [
                 {
                   "word": "Felicissimi",
@@ -27463,7 +27463,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c21_l1",
               "original": "Tutti accusan le donne, ed io le scuso",
-              "literal": "Everyone blames women, and I excuse them",
+              "literal": "Everyone accuses women, and I excuse them",
               "tokens": [
                 {
                   "word": "Tutti",
@@ -27519,7 +27519,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c21_l2",
               "original": "Se mille volte al dì cangiano amore;",
-              "literal": "If love changes a thousand times a day;",
+              "literal": "if a thousand times a day they change love;",
               "tokens": [
                 {
                   "word": "Se",
@@ -27568,7 +27568,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c21_l3",
               "original": "Altri un vizio lo chiama ed altri un uso,",
-              "literal": "Others call it a vice and others a use,",
+              "literal": "some call it a vice and others a habit,",
               "tokens": [
                 {
                   "word": "Altri",
@@ -27629,7 +27629,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c21_l4",
               "original": "Ed a me par necessità del core.",
-              "literal": "And to me it seems like a necessity of the heart.",
+              "literal": "and to me it seems a necessity of the heart.",
               "tokens": [
                 {
                   "word": "Ed",
@@ -27678,7 +27678,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c21_l5",
               "original": "L'amante che si trova alfin deluso",
-              "literal": "The lover who finds himself ultimately disappointed",
+              "literal": "The lover who finds himself at last deceived",
               "tokens": [
                 {
                   "word": "L",
@@ -27727,7 +27727,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c21_l6",
               "original": "Non condanni l'altrui, ma il proprio errore;",
-              "literal": "Let him not condemn another's, but his own error;",
+              "literal": "should not condemn another's, but his own error;",
               "tokens": [
                 {
                   "word": "Non",
@@ -27782,7 +27782,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c21_l7",
               "original": "Già che giovani, vecchie, e belle e brutte,",
-              "literal": "Since young, old, beautiful and ugly,",
+              "literal": "since young, old, and fair and plain,",
               "tokens": [
                 {
                   "word": "Già",
@@ -27837,7 +27837,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c21_l8",
               "original": "Ripetetel con me: «Così fan tutte!»",
-              "literal": "Repeat it with me: \"Così fan tutte!\"",
+              "literal": "repeat it with me: \"Thus do they all!\"",
               "tokens": [
                 {
                   "word": "Ripetetel",
@@ -27880,7 +27880,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c21_l9",
               "original": "FERRANDO, GUGLIELMO E DON ALFONSO",
-              "literal": "FERRANDO, GUGLIELMO AND DON ALFONSO",
+              "literal": "FERRANDO, GUGLIELMO and DON ALFONSO",
               "tokens": [
                 {
                   "word": "FERRANDO",
@@ -27917,7 +27917,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s13_c21_l10",
               "original": "Così fan tutte!",
-              "literal": "That's what they all do!",
+              "literal": "Thus do they all!",
               "tokens": [
                 {
                   "word": "Così",
@@ -27957,7 +27957,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s14_c1_l1",
               "original": "Vittoria, padroncini!",
-              "literal": "Victory, masters!",
+              "literal": "Victory, young masters!",
               "tokens": [
                 {
                   "word": "Vittoria",
@@ -27976,7 +27976,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s14_c1_l2",
               "original": "A sposarvi disposte",
-              "literal": "To get married willing",
+              "literal": "To marry you are disposed",
               "tokens": [
                 {
                   "word": "A",
@@ -28001,7 +28001,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s14_c1_l3",
               "original": "Son le care madame; a nome vostro",
-              "literal": "They are the dear madams; on your behalf",
+              "literal": "the dear ladies; in your name",
               "tokens": [
                 {
                   "word": "Son",
@@ -28105,7 +28105,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s14_c1_l5",
               "original": "Partiranno con voi. L'ordin mi diero",
-              "literal": "They will leave with you. They gave me the order",
+              "literal": "they will leave with you. They gave me orders",
               "tokens": [
                 {
                   "word": "Partiranno",
@@ -28154,7 +28154,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s14_c1_l6",
               "original": "Di trovar un notaio",
-              "literal": "To find a notary",
+              "literal": "to find a notary",
               "tokens": [
                 {
                   "word": "Di",
@@ -28185,7 +28185,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s14_c1_l7",
               "original": "Che stipuli il contratto; alla lor camera",
-              "literal": "Who stipulates the contract; to their room",
+              "literal": "to draw up the contract; in their room",
               "tokens": [
                 {
                   "word": "Che",
@@ -28234,7 +28234,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s14_c1_l8",
               "original": "Attendendo vi stanno.",
-              "literal": "They are waiting for you.",
+              "literal": "they are waiting for you.",
               "tokens": [
                 {
                   "word": "Attendendo",
@@ -28259,7 +28259,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s14_c1_l9",
               "original": "Siete così contenti?",
-              "literal": "Are you so happy?",
+              "literal": "Are you happy with this?",
               "tokens": [
                 {
                   "word": "Siete",
@@ -28292,7 +28292,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s14_c2_l1",
               "original": "Contentissimi.",
-              "literal": "Very happy.",
+              "literal": "Most happy.",
               "tokens": [
                 {
                   "word": "Contentissimi",
@@ -28348,7 +28348,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s14_c3_l2",
               "original": "Quand'entra la Despina in un progetto.",
-              "literal": "When Despina enters a project.",
+              "literal": "when Despina enters into a plan.",
               "tokens": [
                 {
                   "word": "Quand'entra",
@@ -28408,7 +28408,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s15_c1_l1",
               "original": "Fate presto, o cari amici,",
-              "literal": "Hurry, dear friends,",
+              "literal": "Hurry up, oh dear friends,",
               "tokens": [
                 {
                   "word": "Fate",
@@ -28445,7 +28445,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s15_c1_l2",
               "original": "Alle faci il fuoco date",
-              "literal": "Set fire to the torches",
+              "literal": "light the torches",
               "tokens": [
                 {
                   "word": "Alle",
@@ -28482,7 +28482,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s15_c1_l3",
               "original": "E la mensa preparate",
-              "literal": "And prepare the table",
+              "literal": "and prepare the table",
               "tokens": [
                 {
                   "word": "E",
@@ -28513,7 +28513,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s15_c1_l4",
               "original": "Con ricchezza e nobiltà.",
-              "literal": "With wealth and nobility.",
+              "literal": "with richness and nobility.",
               "tokens": [
                 {
                   "word": "Con",
@@ -28544,7 +28544,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s15_c1_l5",
               "original": "Delle nostre padroncine",
-              "literal": "Of our mistresses",
+              "literal": "Of our young mistresses",
               "tokens": [
                 {
                   "word": "Delle",
@@ -28569,7 +28569,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s15_c1_l6",
               "original": "Gli imenei son già disposti.",
-              "literal": "The weddings are already arranged.",
+              "literal": "the weddings are already arranged.",
               "tokens": [
                 {
                   "word": "Gli",
@@ -28649,7 +28649,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s15_c1_l8",
               "original": "Finché i sposi vengon qua.",
-              "literal": "Until the bridegrooms come here.",
+              "literal": "until the bridegrooms come here.",
               "tokens": [
                 {
                   "word": "Finché",
@@ -28695,7 +28695,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s15_c2_l1",
               "original": "Facciam presto, o cari amici,",
-              "literal": "Let us hurry, dear friends,",
+              "literal": "Let us hurry, oh dear friends,",
               "tokens": [
                 {
                   "word": "Facciam",
@@ -28732,7 +28732,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s15_c2_l2",
               "original": "Alle faci il fuoco diamo",
-              "literal": "Let us light the torches",
+              "literal": "let us light the torches",
               "tokens": [
                 {
                   "word": "Alle",
@@ -28769,7 +28769,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s15_c2_l3",
               "original": "E la mensa prepariamo",
-              "literal": "And we prepare the table",
+              "literal": "and let us prepare the table",
               "tokens": [
                 {
                   "word": "E",
@@ -28800,7 +28800,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s15_c2_l4",
               "original": "Con ricchezza e nobiltà.",
-              "literal": "With wealth and nobility.",
+              "literal": "with richness and nobility.",
               "tokens": [
                 {
                   "word": "Con",
@@ -28837,7 +28837,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s15_c3_l1",
               "original": "Bravi, bravi! Ottimamente!",
-              "literal": "Well done, well done! Excellently!",
+              "literal": "Bravo, bravo! Excellently done!",
               "tokens": [
                 {
                   "word": "Bravi",
@@ -28862,7 +28862,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s15_c3_l2",
               "original": "Che abbondanza! che eleganza!",
-              "literal": "What an abundance! what elegance!",
+              "literal": "What abundance! What elegance!",
               "tokens": [
                 {
                   "word": "Che",
@@ -28893,7 +28893,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s15_c3_l3",
               "original": "Una mancia conveniente",
-              "literal": "A suitable tip",
+              "literal": "A fitting tip",
               "tokens": [
                 {
                   "word": "Una",
@@ -28918,7 +28918,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s15_c3_l4",
               "original": "L'un e l'altro a voi darà.",
-              "literal": "Both of them will give to you.",
+              "literal": "both one and the other will give you.",
               "tokens": [
                 {
                   "word": "L",
@@ -28973,7 +28973,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s15_c3_l5",
               "original": "Le due coppie omai si avanzano,",
-              "literal": "The two couples are now moving forward,",
+              "literal": "The two couples are now advancing,",
               "tokens": [
                 {
                   "word": "Le",
@@ -29016,7 +29016,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s15_c3_l6",
               "original": "Fate plauso al loro arrivo,",
-              "literal": "Applaud their arrival,",
+              "literal": "applaud their arrival,",
               "tokens": [
                 {
                   "word": "Fate",
@@ -29053,7 +29053,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s15_c3_l7",
               "original": "Lieto canto e suon giulivo",
-              "literal": "Happy singing and joyful sound",
+              "literal": "happy singing and joyful music",
               "tokens": [
                 {
                   "word": "Lieto",
@@ -29090,7 +29090,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s15_c3_l8",
               "original": "Empia il ciel d'ilarità.",
-              "literal": "Fill the sky with hilarity.",
+              "literal": "fill the sky with mirth.",
               "tokens": [
                 {
                   "word": "Empia",
@@ -29135,7 +29135,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s15_c4_l1",
               "original": "No, più bella commediola",
-              "literal": "No, more beautiful comedy",
+              "literal": "No, a finer little comedy",
               "tokens": [
                 {
                   "word": "No",
@@ -29166,7 +29166,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s15_c4_l2",
               "original": "Non s'è vista, o si vedrà!",
-              "literal": "It hasn't been seen, or it will be seen!",
+              "literal": "has never been seen, or will be seen!",
               "tokens": [
                 {
                   "word": "Non",
@@ -29232,7 +29232,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s16_c1_l1",
               "original": "Benedetti i doppi coniugi",
-              "literal": "Blessed are double spouses",
+              "literal": "Blessed be the double couples",
               "tokens": [
                 {
                   "word": "Benedetti",
@@ -29263,7 +29263,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s16_c1_l2",
               "original": "E le amabili sposine!",
-              "literal": "And the lovely brides!",
+              "literal": "and the lovely little brides!",
               "tokens": [
                 {
                   "word": "E",
@@ -29294,7 +29294,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s16_c1_l3",
               "original": "Splenda lor il ciel benefico",
-              "literal": "May the beneficial sky shine upon them",
+              "literal": "May beneficent heaven shine on them",
               "tokens": [
                 {
                   "word": "Splenda",
@@ -29331,7 +29331,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s16_c1_l4",
               "original": "Ed a guisa di galline",
-              "literal": "And like chickens",
+              "literal": "and like hens",
               "tokens": [
                 {
                   "word": "Ed",
@@ -29368,7 +29368,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s16_c1_l5",
               "original": "Sien di figli ognor prolifiche,",
-              "literal": "May they be ever prolific with children,",
+              "literal": "may they be ever prolific in children,",
               "tokens": [
                 {
                   "word": "Sien",
@@ -29405,7 +29405,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s16_c1_l6",
               "original": "Che le agguaglino in beltà.",
-              "literal": "May they match them in beauty.",
+              "literal": "who equal them in beauty.",
               "tokens": [
                 {
                   "word": "Che",
@@ -29448,7 +29448,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s16_c2_l1",
               "original": "Benedetti i doppi coniugi",
-              "literal": "Blessed are double spouses",
+              "literal": "Blessed be the double couples",
               "tokens": [
                 {
                   "word": "Benedetti",
@@ -29479,7 +29479,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s16_c2_l2",
               "original": "E le amabili sposine!",
-              "literal": "And the lovely brides!",
+              "literal": "and the lovely little brides!",
               "tokens": [
                 {
                   "word": "E",
@@ -29510,7 +29510,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s16_c2_l3",
               "original": "Splenda lor il ciel benefico",
-              "literal": "May the beneficial sky shine upon them",
+              "literal": "May beneficent heaven shine on them",
               "tokens": [
                 {
                   "word": "Splenda",
@@ -29547,7 +29547,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s16_c2_l4",
               "original": "Ed a guisa di galline",
-              "literal": "And like chickens",
+              "literal": "and like hens",
               "tokens": [
                 {
                   "word": "Ed",
@@ -29584,7 +29584,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s16_c2_l5",
               "original": "Sien di figli ognor prolifiche,",
-              "literal": "Sien of ever prolific children,",
+              "literal": "may they be ever prolific in children,",
               "tokens": [
                 {
                   "word": "Sien",
@@ -29621,7 +29621,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s16_c2_l6",
               "original": "Che le agguaglino in beltà.",
-              "literal": "May they match them in beauty.",
+              "literal": "who equal them in beauty.",
               "tokens": [
                 {
                   "word": "Che",
@@ -29703,7 +29703,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s16_c3_l2",
               "original": "Al mio fuoco or ben risponde.",
-              "literal": "Now it responds well to my fire.",
+              "literal": "now answers well to my fire.",
               "tokens": [
                 {
                   "word": "Al",
@@ -29752,7 +29752,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s16_c4_l1",
               "original": "Pel mio sangue l'allegria",
-              "literal": "For my blood the joy",
+              "literal": "Through my blood the joy",
               "tokens": [
                 {
                   "word": "Pel",
@@ -29789,7 +29789,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s16_c4_l2",
               "original": "Cresce, cresce e si diffonde.",
-              "literal": "It grows, grows and spreads.",
+              "literal": "grows, grows, and spreads.",
               "tokens": [
                 {
                   "word": "Cresce",
@@ -29832,7 +29832,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s16_c5_l1",
               "original": "Sei pur bella!",
-              "literal": "You are so beautiful!",
+              "literal": "How beautiful you are!",
               "tokens": [
                 {
                   "word": "Sei",
@@ -29863,7 +29863,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s16_c6_l1",
               "original": "Sei pur vago!",
-              "literal": "You're so vague!",
+              "literal": "How handsome you are!",
               "tokens": [
                 {
                   "word": "Sei",
@@ -29894,7 +29894,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s16_c7_l1",
               "original": "Che bei rai!",
-              "literal": "What beautiful rays!",
+              "literal": "What lovely eyes!",
               "tokens": [
                 {
                   "word": "Che",
@@ -29925,7 +29925,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s16_c8_l1",
               "original": "Che bella bocca!",
-              "literal": "What a beautiful mouth!",
+              "literal": "What a lovely mouth!",
               "tokens": [
                 {
                   "word": "Che",
@@ -29956,7 +29956,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s16_c9_l1",
               "original": "Tocca e bevi!",
-              "literal": "Tap and drink!",
+              "literal": "Clink and drink!",
               "tokens": [
                 {
                   "word": "Tocca",
@@ -29989,7 +29989,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s16_c10_l1",
               "original": "Bevi e tocca!",
-              "literal": "Drink and touch!",
+              "literal": "Drink and clink!",
               "tokens": [
                 {
                   "word": "Bevi",
@@ -30063,7 +30063,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s16_c11_l2",
               "original": "Si sommerga ogni pensiero.",
-              "literal": "Let every thought submerge.",
+              "literal": "let every care be drowned.",
               "tokens": [
                 {
                   "word": "Si",
@@ -30094,7 +30094,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s16_c11_l3",
               "original": "E non resti più memoria",
-              "literal": "And no more memory remains",
+              "literal": "And let no memory remain",
               "tokens": [
                 {
                   "word": "E",
@@ -30131,7 +30131,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s16_c11_l4",
               "original": "Del passato ai nostri cor.",
-              "literal": "From the past to our hearts.",
+              "literal": "of the past in our hearts.",
               "tokens": [
                 {
                   "word": "Del",
@@ -30176,7 +30176,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s16_c12_l1",
               "original": "Ah, bevessero del tossico,",
-              "literal": "Ah, if they drank some poison,",
+              "literal": "Ah, would that they drank poison,",
               "tokens": [
                 {
                   "word": "Ah",
@@ -30207,7 +30207,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s16_c12_l2",
               "original": "Queste volpi senza onor!",
-              "literal": "These foxes without honor!",
+              "literal": "these foxes without honor!",
               "tokens": [
                 {
                   "word": "Queste",
@@ -30255,7 +30255,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c1_l1",
               "original": "Miei signori, tutto è fatto.",
-              "literal": "My lords, everything is done.",
+              "literal": "My lords, all is done.",
               "tokens": [
                 {
                   "word": "Miei",
@@ -30292,7 +30292,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c1_l2",
               "original": "Col contratto nuziale",
-              "literal": "With the wedding contract",
+              "literal": "With the marriage contract",
               "tokens": [
                 {
                   "word": "Col",
@@ -30317,7 +30317,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c1_l3",
               "original": "Il notaio è sulle scale",
-              "literal": "The notary is on the stairs",
+              "literal": "the notary is on the stairs",
               "tokens": [
                 {
                   "word": "Il",
@@ -30354,7 +30354,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c1_l4",
               "original": "E ipso facto qui verrà.",
-              "literal": "And ipso facto he will come here.",
+              "literal": "and immediately will come here.",
               "tokens": [
                 {
                   "word": "E",
@@ -30399,7 +30399,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c2_l1",
               "original": "Vo a chiamarlo: eccolo qua.",
-              "literal": "I'm going to call him: here he is.",
+              "literal": "I will go call him: here he is.",
               "tokens": [
                 {
                   "word": "Vo",
@@ -30442,7 +30442,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c3_l1",
               "original": "Augurandovi ogni bene",
-              "literal": "Wishing you all the best",
+              "literal": "Wishing you every good,",
               "tokens": [
                 {
                   "word": "Augurandovi",
@@ -30467,7 +30467,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c3_l2",
               "original": "Il notaio Beccavivi",
-              "literal": "The notary Beccavivi",
+              "literal": "the notary Beccavivi",
               "tokens": [
                 {
                   "word": "Il",
@@ -30492,7 +30492,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c3_l3",
               "original": "Coll'usata a voi sen viene",
-              "literal": "With the used one it comes to you",
+              "literal": "comes to you with his accustomed",
               "tokens": [
                 {
                   "word": "Coll",
@@ -30535,7 +30535,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c3_l4",
               "original": "Notarile dignità.",
-              "literal": "Notarial dignity.",
+              "literal": "notarial dignity.",
               "tokens": [
                 {
                   "word": "Notarile",
@@ -30554,7 +30554,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c3_l5",
               "original": "E il contratto stipulato",
-              "literal": "And the contract stipulated",
+              "literal": "And the contract drawn up",
               "tokens": [
                 {
                   "word": "E",
@@ -30585,7 +30585,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c3_l6",
               "original": "Colle regole ordinarie",
-              "literal": "With ordinary rules",
+              "literal": "with the ordinary rules",
               "tokens": [
                 {
                   "word": "Colle",
@@ -30610,7 +30610,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c3_l7",
               "original": "Nelle forme giudiziarie,",
-              "literal": "In judicial forms,",
+              "literal": "in judicial form,",
               "tokens": [
                 {
                   "word": "Nelle",
@@ -30635,7 +30635,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c3_l8",
               "original": "Pria tossendo, poi sedendo,",
-              "literal": "First coughing, then sitting,",
+              "literal": "first coughing, then sitting,",
               "tokens": [
                 {
                   "word": "Pria",
@@ -30666,7 +30666,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c3_l9",
               "original": "Clara voce leggerà.",
-              "literal": "Clara voice will read.",
+              "literal": "in a clear voice he will read.",
               "tokens": [
                 {
                   "word": "Clara",
@@ -30736,7 +30736,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c4_l2",
               "original": "Si congiunge in matrimonio",
-              "literal": "He joins in marriage",
+              "literal": "are joined in matrimony",
               "tokens": [
                 {
                   "word": "Si",
@@ -30792,7 +30792,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c4_l4",
               "original": "E con Tizio Dorabella",
-              "literal": "And with Tizio Dorabella",
+              "literal": "and with Tizio, Dorabella",
               "tokens": [
                 {
                   "word": "E",
@@ -30823,7 +30823,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c4_l5",
               "original": "Sua legittima sorella,",
-              "literal": "His legitimate sister,",
+              "literal": "her legitimate sister,",
               "tokens": [
                 {
                   "word": "Sua",
@@ -30848,7 +30848,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c4_l6",
               "original": "Quelle, dame ferraresi,",
-              "literal": "Those, Ferrarese ladies,",
+              "literal": "those, ladies of Ferrara,",
               "tokens": [
                 {
                   "word": "Quelle",
@@ -30873,7 +30873,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c4_l7",
               "original": "Questi, nobili albanesi.",
-              "literal": "These, Albanian nobles.",
+              "literal": "these, Albanian noblemen.",
               "tokens": [
                 {
                   "word": "Questi",
@@ -30898,7 +30898,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c4_l8",
               "original": "E, per dote e contradote...",
-              "literal": "And, for dowry and dowry...",
+              "literal": "And, for dowry and counter-dowry...",
               "tokens": [
                 {
                   "word": "E",
@@ -30941,7 +30941,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c5_l1",
               "original": "Bravi, bravi in verità!",
-              "literal": "Well done, well done indeed!",
+              "literal": "Bravo, bravo indeed!",
               "tokens": [
                 {
                   "word": "Bravi",
@@ -30980,7 +30980,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c6_l1",
               "original": "Bella vita militar!",
-              "literal": "Beautiful military life!",
+              "literal": "Lovely military life!",
               "tokens": [
                 {
                   "word": "Bella",
@@ -31005,7 +31005,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c6_l2",
               "original": "Ogni dì si cangia loco,",
-              "literal": "Every day the location changes,",
+              "literal": "Every day one changes place,",
               "tokens": [
                 {
                   "word": "Ogni",
@@ -31042,7 +31042,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c6_l3",
               "original": "Oggi molto e doman poco,",
-              "literal": "Much today and little tomorrow,",
+              "literal": "today much and tomorrow little,",
               "tokens": [
                 {
                   "word": "Oggi",
@@ -31079,7 +31079,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c6_l4",
               "original": "Ora in terra ed or sul mar.",
-              "literal": "Now on land and now on the sea.",
+              "literal": "now on land and now on sea.",
               "tokens": [
                 {
                   "word": "Ora",
@@ -31136,7 +31136,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c7_l1",
               "original": "State cheti; io vo a guardar.",
-              "literal": "Be quiet; I'm going to look.",
+              "literal": "Be quiet; I will go look.",
               "tokens": [
                 {
                   "word": "State",
@@ -31217,7 +31217,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c7_l4",
               "original": "Che caso orribile!",
-              "literal": "What a horrible case!",
+              "literal": "What a horrible event!",
               "tokens": [
                 {
                   "word": "Che",
@@ -31273,7 +31273,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c7_l6",
               "original": "Gli sposi vostri...",
-              "literal": "Your spouses...",
+              "literal": "Your betrothed...",
               "tokens": [
                 {
                   "word": "Gli",
@@ -31306,7 +31306,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c8_l1",
               "original": "Lo sposo mio...",
-              "literal": "My husband...",
+              "literal": "My betrothed...",
               "tokens": [
                 {
                   "word": "Lo",
@@ -31337,7 +31337,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c9_l1",
               "original": "In questo istante",
-              "literal": "In this instant",
+              "literal": "At this very moment",
               "tokens": [
                 {
                   "word": "In",
@@ -31362,7 +31362,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c9_l2",
               "original": "Tornaro, oddio!",
-              "literal": "I'll be back, oh God!",
+              "literal": "they have returned, oh God!",
               "tokens": [
                 {
                   "word": "Tornaro",
@@ -31381,7 +31381,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c9_l3",
               "original": "Ed alla riva",
-              "literal": "And to the shore",
+              "literal": "And at the shore",
               "tokens": [
                 {
                   "word": "Ed",
@@ -31406,7 +31406,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c9_l4",
               "original": "Sbarcano già!",
-              "literal": "They're already landing!",
+              "literal": "they are already landing!",
               "tokens": [
                 {
                   "word": "Sbarcano",
@@ -31431,7 +31431,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c10_l1",
               "original": "Presto partite!",
-              "literal": "Let's go soon!",
+              "literal": "Quickly leave!",
               "tokens": [
                 {
                   "word": "Presto",
@@ -31458,7 +31458,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c11_l1",
               "original": "Presto fuggite!",
-              "literal": "Quickly escape!",
+              "literal": "Quickly flee!",
               "tokens": [
                 {
                   "word": "Presto",
@@ -31508,7 +31508,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c12_l2",
               "original": "Per carità!",
-              "literal": "For goodness sake!",
+              "literal": "for charity's sake!",
               "tokens": [
                 {
                   "word": "Per",
@@ -31554,7 +31554,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c13_l1",
               "original": "Rasserenatevi...",
-              "literal": "Relax...",
+              "literal": "Calm yourselves...",
               "tokens": [
                 {
                   "word": "Rasserenatevi",
@@ -31573,7 +31573,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c14_l1",
               "original": "Numi, consiglio!",
-              "literal": "Gods, advice!",
+              "literal": "Gods, counsel!",
               "tokens": [
                 {
                   "word": "Numi",
@@ -31598,7 +31598,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c15_l1",
               "original": "Ritranquillatevi...",
-              "literal": "Calm down...",
+              "literal": "Compose yourselves...",
               "tokens": [
                 {
                   "word": "Ritranquillatevi",
@@ -31617,7 +31617,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c16_l1",
               "original": "Chi dal periglio",
-              "literal": "Who from danger",
+              "literal": "Who from the danger",
               "tokens": [
                 {
                   "word": "Chi",
@@ -31642,7 +31642,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c16_l2",
               "original": "Ci salverà?",
-              "literal": "Will he save us?",
+              "literal": "will save us?",
               "tokens": [
                 {
                   "word": "Ci",
@@ -31694,7 +31694,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c17_l2",
               "original": "Ben tutto andrà.",
-              "literal": "Everything will be fine.",
+              "literal": "all will go well.",
               "tokens": [
                 {
                   "word": "Ben",
@@ -31725,7 +31725,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c18_l1",
               "original": "Mille barbari pensieri",
-              "literal": "A thousand barbaric thoughts",
+              "literal": "A thousand cruel thoughts",
               "tokens": [
                 {
                   "word": "Mille",
@@ -31750,7 +31750,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c18_l2",
               "original": "Tormentando il cor mi vanno.",
-              "literal": "Tormenting my heart they go.",
+              "literal": "are tormenting my heart.",
               "tokens": [
                 {
                   "word": "Tormentando",
@@ -31818,7 +31818,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s17_c18_l4",
               "original": "Ah di noi che mai sarà?",
-              "literal": "Ah, what will happen to us?",
+              "literal": "ah, what will ever become of us?",
               "tokens": [
                 {
                   "word": "Ah",
@@ -31876,7 +31876,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c1_l1",
               "original": "Sani e salvi, agli amplessi amorosi",
-              "literal": "Safe and sound, to amorous embraces",
+              "literal": "Safe and sound, to the loving embraces",
               "tokens": [
                 {
                   "word": "Sani",
@@ -31919,7 +31919,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c1_l2",
               "original": "Delle nostre fidissime amanti",
-              "literal": "Of our most faithful lovers",
+              "literal": "of our most faithful sweethearts",
               "tokens": [
                 {
                   "word": "Delle",
@@ -31950,7 +31950,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c1_l3",
               "original": "Ritorniamo, di gioia esultanti,",
-              "literal": "We return, exultant with joy,",
+              "literal": "we return, exulting with joy,",
               "tokens": [
                 {
                   "word": "Ritorniamo",
@@ -31981,7 +31981,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c1_l4",
               "original": "Per dar premio alla lor fedeltà.",
-              "literal": "To reward their loyalty.",
+              "literal": "to reward their fidelity.",
               "tokens": [
                 {
                   "word": "Per",
@@ -32030,7 +32030,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c2_l1",
               "original": "Giusti numi, Guglielmo! Ferrando!",
-              "literal": "Righteous gods, William! Ferrando!",
+              "literal": "Just gods, Guglielmo! Ferrando!",
               "tokens": [
                 {
                   "word": "Giusti",
@@ -32116,7 +32116,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c3_l1",
               "original": "Richiamati da regio contrordine,",
-              "literal": "Recalled by royal counter-order,",
+              "literal": "Recalled by a royal counter-order,",
               "tokens": [
                 {
                   "word": "Richiamati",
@@ -32147,7 +32147,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c3_l2",
               "original": "Pieno il cor di contento e di giolito,",
-              "literal": "My heart is full of contentment and joy,",
+              "literal": "with hearts full of contentment and gladness,",
               "tokens": [
                 {
                   "word": "Pieno",
@@ -32202,7 +32202,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c3_l3",
               "original": "Ritorniamo alle spose adorabili,",
-              "literal": "Let's go back to the lovely brides,",
+              "literal": "we return to our adorable brides,",
               "tokens": [
                 {
                   "word": "Ritorniamo",
@@ -32233,7 +32233,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c3_l4",
               "original": "Ritorniamo alla vostra amistà.",
-              "literal": "Let's return to your friendship.",
+              "literal": "we return to your friendship.",
               "tokens": [
                 {
                   "word": "Ritorniamo",
@@ -32321,7 +32321,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c5_l1",
               "original": "L'idol mio perché mesto si sta?",
-              "literal": "Why is my idol so sad?",
+              "literal": "Why does my idol stand so sad?",
               "tokens": [
                 {
                   "word": "L",
@@ -32378,7 +32378,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c6_l1",
               "original": "Dal diletto confuse ed attonite",
-              "literal": "Confused and astonished by delight",
+              "literal": "By delight confused and astonished,",
               "tokens": [
                 {
                   "word": "Dal",
@@ -32415,7 +32415,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c6_l2",
               "original": "Mute mute si restano là.",
-              "literal": "Silently they remain there.",
+              "literal": "mute, mute they remain there.",
               "tokens": [
                 {
                   "word": "Mute",
@@ -32458,7 +32458,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c7_l1",
               "original": "Ah, che al labbro le voci mi mancano,",
-              "literal": "Ah, the voices are missing from my lips,",
+              "literal": "Ah, on my lips words fail me,",
               "tokens": [
                 {
                   "word": "Ah",
@@ -32513,7 +32513,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c7_l2",
               "original": "Se non moro un prodigio sarà.",
-              "literal": "If I don't die it will be a miracle.",
+              "literal": "if I do not die it will be a miracle.",
               "tokens": [
                 {
                   "word": "Se",
@@ -32564,7 +32564,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c8_l1",
               "original": "Permettete che sia posto",
-              "literal": "Allow it to be placed",
+              "literal": "Allow to be placed",
               "tokens": [
                 {
                   "word": "Permettete",
@@ -32595,7 +32595,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c8_l2",
               "original": "Quel baul in quella stanza.",
-              "literal": "That trunk in that room.",
+              "literal": "that trunk in that room.",
               "tokens": [
                 {
                   "word": "Quel",
@@ -32632,7 +32632,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c8_l3",
               "original": "Dei, che veggio! Un uom nascosto?",
-              "literal": "Gods, what I see! A hidden man?",
+              "literal": "Gods, what do I see! A man hidden?",
               "tokens": [
                 {
                   "word": "Dei",
@@ -32720,7 +32720,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c9_l1",
               "original": "No, signor, non è un notaio;",
-              "literal": "No, sir, he is not a notary;",
+              "literal": "No, sir, it is not a notary;",
               "tokens": [
                 {
                   "word": "No",
@@ -32763,7 +32763,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c9_l2",
               "original": "È Despina mascherata",
-              "literal": "It's Despina in disguise",
+              "literal": "it is Despina in disguise",
               "tokens": [
                 {
                   "word": "È",
@@ -32788,7 +32788,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c9_l3",
               "original": "Che dal ballo or è tornata",
-              "literal": "Who has now returned from the ball",
+              "literal": "who has just returned from the ball",
               "tokens": [
                 {
                   "word": "Che",
@@ -32831,7 +32831,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c9_l4",
               "original": "E a spogliarsi or venne qua.",
-              "literal": "And now he came here to undress.",
+              "literal": "and came here to undress.",
               "tokens": [
                 {
                   "word": "E",
@@ -32882,7 +32882,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c10_l1",
               "original": "Una furba uguale a questa",
-              "literal": "A crafty one like this one",
+              "literal": "A sly one equal to this",
               "tokens": [
                 {
                   "word": "Una",
@@ -32919,7 +32919,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c10_l2",
               "original": "Dove mai si troverà?",
-              "literal": "Where on earth will it be found?",
+              "literal": "where will she ever be found?",
               "tokens": [
                 {
                   "word": "Dove",
@@ -32958,7 +32958,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c11_l1",
               "original": "Una furba che m'agguagli",
-              "literal": "A clever one who matches me",
+              "literal": "A sly one who equals me",
               "tokens": [
                 {
                   "word": "Una",
@@ -32995,7 +32995,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c11_l2",
               "original": "Dove mai si troverà?",
-              "literal": "Where on earth will it be found?",
+              "literal": "where will she ever be found?",
               "tokens": [
                 {
                   "word": "Dove",
@@ -33065,7 +33065,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c12_l2",
               "original": "Non capisco come va.",
-              "literal": "I don't understand how it's going.",
+              "literal": "I do not understand how this goes.",
               "tokens": [
                 {
                   "word": "Non",
@@ -33102,7 +33102,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c13_l1",
               "original": "Già cader lasciai le carte,",
-              "literal": "I already let the papers fall,",
+              "literal": "I have already let the papers fall,",
               "tokens": [
                 {
                   "word": "Già",
@@ -33139,7 +33139,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c13_l2",
               "original": "Raccoglietele con arte.",
-              "literal": "Collect them artfully.",
+              "literal": "pick them up cleverly.",
               "tokens": [
                 {
                   "word": "Raccoglietele",
@@ -33217,7 +33217,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c15_l1",
               "original": "Un contratto nuziale?",
-              "literal": "A wedding contract?",
+              "literal": "A marriage contract?",
               "tokens": [
                 {
                   "word": "Un",
@@ -33248,7 +33248,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c16_l1",
               "original": "Giusto ciel! Voi qui scriveste;",
-              "literal": "Right heaven! You wrote here;",
+              "literal": "Just heaven! You signed here;",
               "tokens": [
                 {
                   "word": "Giusto",
@@ -33285,7 +33285,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c16_l2",
               "original": "Contradirci omai non vale:",
-              "literal": "Contradicting us is no longer worth it:",
+              "literal": "contradicting us now is of no use:",
               "tokens": [
                 {
                   "word": "Contradirci",
@@ -33316,7 +33316,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c16_l3",
               "original": "Tradimento, tradimento!",
-              "literal": "Betrayal, betrayal!",
+              "literal": "betrayal, betrayal!",
               "tokens": [
                 {
                   "word": "Tradimento",
@@ -33372,7 +33372,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c16_l5",
               "original": "E a torrenti, a fiumi, a mari",
-              "literal": "And in streams, in rivers, in seas",
+              "literal": "and in torrents, in rivers, in seas",
               "tokens": [
                 {
                   "word": "E",
@@ -33421,7 +33421,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c16_l6",
               "original": "Indi il sangue scorrerà!",
-              "literal": "Then the blood will flow!",
+              "literal": "then the blood shall flow!",
               "tokens": [
                 {
                   "word": "Indi",
@@ -33503,7 +33503,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c17_l2",
               "original": "E la morte io sol vi chiedo.",
-              "literal": "And I only ask you for death.",
+              "literal": "and death alone I ask of you.",
               "tokens": [
                 {
                   "word": "E",
@@ -33589,7 +33589,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c17_l4",
               "original": "Con quel ferro un sen ferite",
-              "literal": "With that steel pierce a breast",
+              "literal": "with that sword pierce a breast",
               "tokens": [
                 {
                   "word": "Con",
@@ -33632,7 +33632,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c17_l5",
               "original": "Che non merita pietà!",
-              "literal": "Who deserves no pity!",
+              "literal": "that deserves no pity!",
               "tokens": [
                 {
                   "word": "Che",
@@ -33669,7 +33669,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c18_l1",
               "original": "Cosa fu?",
-              "literal": "What was it?",
+              "literal": "What happened?",
               "tokens": [
                 {
                   "word": "Cosa",
@@ -33694,7 +33694,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c19_l1",
               "original": "Per noi favelli",
-              "literal": "Let speak for us",
+              "literal": "For us let them speak,",
               "tokens": [
                 {
                   "word": "Per",
@@ -33719,7 +33719,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c19_l2",
               "original": "Il crudel, la seduttrice!",
-              "literal": "The cruel, the seductress!",
+              "literal": "the cruel man, the seductress!",
               "tokens": [
                 {
                   "word": "Il",
@@ -33758,7 +33758,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c20_l1",
               "original": "Troppo vero è quel che dice,",
-              "literal": "What he says is too true,",
+              "literal": "All too true is what he says,",
               "tokens": [
                 {
                   "word": "Troppo",
@@ -33801,7 +33801,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c20_l2",
               "original": "E la prova è chiusa lì.",
-              "literal": "And the test ends there.",
+              "literal": "and the proof is locked in there.",
               "tokens": [
                 {
                   "word": "E",
@@ -33852,7 +33852,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c21_l1",
               "original": "Dal timor io gelo, io palpito;",
-              "literal": "From fear I freeze, I throb;",
+              "literal": "With fear I freeze, I tremble;",
               "tokens": [
                 {
                   "word": "Dal",
@@ -33895,7 +33895,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c21_l2",
               "original": "Perché mai li discoprì!",
-              "literal": "Why did he ever discover them!",
+              "literal": "why ever did he discover them!",
               "tokens": [
                 {
                   "word": "Perché",
@@ -33934,7 +33934,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c22_l1",
               "original": "A voi s'inchina,",
-              "literal": "He bows to you,",
+              "literal": "To you bows,",
               "tokens": [
                 {
                   "word": "A",
@@ -33965,7 +33965,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c22_l2",
               "original": "Bella damina,",
-              "literal": "Beautiful lady,",
+              "literal": "lovely little lady,",
               "tokens": [
                 {
                   "word": "Bella",
@@ -33984,7 +33984,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c22_l3",
               "original": "Il cavaliere",
-              "literal": "The knight",
+              "literal": "the knight",
               "tokens": [
                 {
                   "word": "Il",
@@ -34003,7 +34003,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c22_l4",
               "original": "Dell'Albania!",
-              "literal": "Of Albania!",
+              "literal": "of Albania!",
               "tokens": [
                 {
                   "word": "Dell",
@@ -34049,7 +34049,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c23_l2",
               "original": "Pel coricino",
-              "literal": "For the little heart",
+              "literal": "for the little heart",
               "tokens": [
                 {
                   "word": "Pel",
@@ -34068,7 +34068,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c23_l3",
               "original": "Ecco io le rendo,",
-              "literal": "Here I give them back,",
+              "literal": "here I return to you,",
               "tokens": [
                 {
                   "word": "Ecco",
@@ -34099,7 +34099,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c23_l4",
               "original": "Signora mia.",
-              "literal": "My lady.",
+              "literal": "my lady.",
               "tokens": [
                 {
                   "word": "Signora",
@@ -34151,7 +34151,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c24_l2",
               "original": "Signor dottore",
-              "literal": "Mr doctor",
+              "literal": "doctor, sir,",
               "tokens": [
                 {
                   "word": "Signor",
@@ -34195,7 +34195,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c24_l4",
               "original": "Che meritò!",
-              "literal": "What he deserved!",
+              "literal": "that he deserved!",
               "tokens": [
                 {
                   "word": "Che",
@@ -34222,7 +34222,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c25_l1",
               "original": "Stelle, che veggo!",
-              "literal": "Stars, what do I see!",
+              "literal": "Heavens, what do I see!",
               "tokens": [
                 {
                   "word": "Stelle",
@@ -34253,7 +34253,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c26_l1",
               "original": "Son stupefatte!",
-              "literal": "They are amazed!",
+              "literal": "They are stunned!",
               "tokens": [
                 {
                   "word": "Son",
@@ -34278,7 +34278,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c27_l1",
               "original": "Al duol non reggo!",
-              "literal": "I can't stand the pain!",
+              "literal": "I cannot bear the grief!",
               "tokens": [
                 {
                   "word": "Al",
@@ -34315,7 +34315,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c28_l1",
               "original": "Son mezze matte.",
-              "literal": "They're half crazy.",
+              "literal": "They are half mad.",
               "tokens": [
                 {
                   "word": "Son",
@@ -34346,7 +34346,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c29_l1",
               "original": "Ecco là il barbaro",
-              "literal": "Here is the barbarian",
+              "literal": "There is the cruel man",
               "tokens": [
                 {
                   "word": "Ecco",
@@ -34377,7 +34377,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c29_l2",
               "original": "Che c'ingannò.",
-              "literal": "Which deceived us.",
+              "literal": "who deceived us.",
               "tokens": [
                 {
                   "word": "Che",
@@ -34410,7 +34410,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c30_l1",
               "original": "V'ingannai, ma fu l'inganno",
-              "literal": "I deceived you, but it was the deception",
+              "literal": "I deceived you, but the deception was",
               "tokens": [
                 {
                   "word": "V",
@@ -34453,7 +34453,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c30_l2",
               "original": "Disinganno ai vostri amanti,",
-              "literal": "Disillusionment to your lovers,",
+              "literal": "disillusionment for your lovers,",
               "tokens": [
                 {
                   "word": "Disinganno",
@@ -34484,7 +34484,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c30_l3",
               "original": "Che più saggi omai saranno,",
-              "literal": "That they will be wiser by now,",
+              "literal": "who will be wiser from now on,",
               "tokens": [
                 {
                   "word": "Che",
@@ -34521,7 +34521,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c30_l4",
               "original": "Che faran quel ch'io vorrò.",
-              "literal": "They will do what I want.",
+              "literal": "who will do what I want.",
               "tokens": [
                 {
                   "word": "Che",
@@ -34564,7 +34564,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c30_l5",
               "original": "Qua le destre, siete sposi.",
-              "literal": "Here, your right hands, you are spouses.",
+              "literal": "Here with your right hands, you are wed.",
               "tokens": [
                 {
                   "word": "Qua",
@@ -34601,7 +34601,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c30_l6",
               "original": "Abbracciatevi e tacete.",
-              "literal": "Hug each other and be silent.",
+              "literal": "Embrace and be silent.",
               "tokens": [
                 {
                   "word": "Abbracciatevi",
@@ -34626,7 +34626,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c30_l7",
               "original": "Tutti quattro ora ridete,",
-              "literal": "All four of you are laughing now,",
+              "literal": "All four of you now laugh,",
               "tokens": [
                 {
                   "word": "Tutti",
@@ -34657,7 +34657,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c30_l8",
               "original": "Ch'io già risi e riderò.",
-              "literal": "Because I have already laughed and will laugh.",
+              "literal": "for I already laughed and will laugh.",
               "tokens": [
                 {
                   "word": "Ch",
@@ -34751,7 +34751,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c31_l2",
               "original": "Colla fede e coll'amore",
-              "literal": "With faith and love",
+              "literal": "with faith and with love",
               "tokens": [
                 {
                   "word": "Colla",
@@ -34788,7 +34788,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c31_l3",
               "original": "Compensar saprò il tuo core,",
-              "literal": "I will know how to compensate your heart,",
+              "literal": "I will know how to reward your heart,",
               "tokens": [
                 {
                   "word": "Compensar",
@@ -34825,7 +34825,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c31_l4",
               "original": "Adorarti ognor saprò.",
-              "literal": "I'll know how to adore you.",
+              "literal": "I will know how to adore you always.",
               "tokens": [
                 {
                   "word": "Adorarti",
@@ -34856,7 +34856,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c32_l1",
               "original": "Te lo credo, gioia bella,",
-              "literal": "I believe you, beautiful joy,",
+              "literal": "I believe you, lovely joy,",
               "tokens": [
                 {
                   "word": "Te",
@@ -34893,7 +34893,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c32_l2",
               "original": "Ma la prova io far non vo'.",
-              "literal": "But I don't want to do the test.",
+              "literal": "but I do not want to make the test.",
               "tokens": [
                 {
                   "word": "Ma",
@@ -34948,7 +34948,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c33_l1",
               "original": "Io non so se veglio o sogno,",
-              "literal": "I don't know if I'm awake or dreaming,",
+              "literal": "I do not know if I am awake or dreaming,",
               "tokens": [
                 {
                   "word": "Io",
@@ -34997,7 +34997,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c33_l2",
               "original": "Mi confondo, mi vergogno.",
-              "literal": "I'm confused, I'm ashamed.",
+              "literal": "I am confused, I am ashamed.",
               "tokens": [
                 {
                   "word": "Mi",
@@ -35028,7 +35028,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c33_l3",
               "original": "Manco mal, se a me l'han fatta,",
-              "literal": "Not bad if they did it to me,",
+              "literal": "No matter, if they played it on me,",
               "tokens": [
                 {
                   "word": "Manco",
@@ -35083,7 +35083,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c33_l4",
               "original": "Che a molt'altri anch'io la fo.",
-              "literal": "Which I also do to many others.",
+              "literal": "for to many others I also play it.",
               "tokens": [
                 {
                   "word": "Che",
@@ -35132,7 +35132,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c34_l1",
               "original": "Fortunato l'uom che prende",
-              "literal": "Lucky is the man who takes",
+              "literal": "Fortunate the man who takes",
               "tokens": [
                 {
                   "word": "Fortunato",
@@ -35170,7 +35170,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c34_l2",
               "original": "Ogni cosa pel buon verso,",
-              "literal": "Everything in the right direction,",
+              "literal": "everything on the good side,",
               "tokens": [
                 {
                   "word": "Ogni",
@@ -35207,7 +35207,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c34_l3",
               "original": "E tra i casi e le vicende",
-              "literal": "And between cases and events",
+              "literal": "and amid chances and vicissitudes",
               "tokens": [
                 {
                   "word": "E",
@@ -35256,7 +35256,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c34_l4",
               "original": "Da ragion guidar si fa.",
-              "literal": "Lets himself be guided by reason.",
+              "literal": "lets himself be guided by reason.",
               "tokens": [
                 {
                   "word": "Da",
@@ -35293,7 +35293,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c34_l5",
               "original": "Quel che suole altrui far piangere",
-              "literal": "What usually makes others cry",
+              "literal": "What usually makes others weep",
               "tokens": [
                 {
                   "word": "Quel",
@@ -35336,7 +35336,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c34_l6",
               "original": "Fia per lui cagion di riso,",
-              "literal": "Be a cause of laughter for him,",
+              "literal": "will be for him a cause of laughter,",
               "tokens": [
                 {
                   "word": "Fia",
@@ -35379,7 +35379,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c34_l7",
               "original": "E del mondo in mezzo ai turbini",
-              "literal": "And of the world in the midst of the whirlwinds",
+              "literal": "and in the midst of the world's whirlwinds",
               "tokens": [
                 {
                   "word": "E",
@@ -35428,7 +35428,7 @@ export const cosiFanTutteAct2: Act = {
             {
               "id": "a2_s18_c34_l8",
               "original": "Bella calma proverà.",
-              "literal": "Will experience beautiful calm.",
+              "literal": "he will feel a fine calm.",
               "tokens": [
                 {
                   "word": "Bella",

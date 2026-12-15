@@ -566,7 +566,7 @@ export const falstaffAct2: Act = {
             {
               "id": "a2_s1_c16_l1",
               "original": "Ahimè! Povera donna!",
-              "literal": "Alas! Poor woman!",
+              "literal": "Oh! Poor woman!",
               "tokens": [
                 {
                   "word": "Ahimè",
@@ -3692,7 +3692,7 @@ export const falstaffAct2: Act = {
             {
               "id": "a2_s1_c66_l5",
               "original": "Ahimè! tutto fu vano! Rimasi sulle scale,",
-              "literal": "Alas! all was in vain! I remained on the stairs,",
+              "literal": "Oh! It was all in vain! I was left on the stairs,",
               "tokens": [
                 {
                   "word": "Ahimè",

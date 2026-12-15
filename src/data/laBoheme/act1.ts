@@ -69,7 +69,7 @@ export const laBohemeAct1: Act = {
             {
               "id": "a1_s1_c1_l2",
               "original": "come se addosso - mi piovesse in stille.",
-              "literal": "as if down upon me it were raining in drops.",
+              "literal": "as if it were dripping down on me.",
               "tokens": [
                 {
                   "word": "come",
@@ -1748,7 +1748,7 @@ export const laBohemeAct1: Act = {
             {
               "id": "a1_s1_c24_l4",
               "original": "E Roma in periglio...",
-              "literal": "And Rome is in peril...",
+              "literal": "And Rome is in danger...",
               "tokens": [
                 {
                   "word": "E",
@@ -10332,7 +10332,7 @@ export const laBohemeAct1: Act = {
             }
           ],
           "stageDirection": "Avanzandosi a tentoni, incontra il tavolo e vi depone il suo candeliere.",
-          "stageDirectionTranslation": "Advancing gropingly, encounters the table and sets her candlestick upon it."
+          "stageDirectionTranslation": "Feeling her way forward, she finds the table and sets her candlestick on it."
         },
         {
           "id": "a1_s4_c32",
@@ -11877,7 +11877,7 @@ export const laBohemeAct1: Act = {
             }
           ],
           "stageDirection": "tenendo la mano di Mimì, con voce piena di emozione!; Mimì tace: Rodolfo lascia la mano di Mimì, la quale indietreggiando trova una sedia sulla quale si lascia quasi cadere affranta dall'emozione.",
-          "stageDirectionTranslation": "holding Mimì's hand, his voice full of emotion; Mimì is silent: Rodolfo releases her hand; stepping back she finds a chair and nearly collapses upon it, overwhelmed by emotion.",
+          "stageDirectionTranslation": "holding Mimì's hand, his voice full of emotion; Mimì is silent: Rodolfo lets go of her hand; stepping back she finds a chair and nearly collapses onto it, overwhelmed by emotion.",
           "pieceTitle": "Che gelida manina (Rodolfo's Aria)"
         },
         {
@@ -12974,7 +12974,7 @@ export const laBohemeAct1: Act = {
             {
               "id": "a1_s5_c4_l17",
               "original": "Ma i fior ch'io faccio, ahimè! non hanno odore.",
-              "literal": "Yet the flowers that I make, alas! have no scent.",
+              "literal": "Yet the flowers that I make, sadly, have no scent.",
               "tokens": [
                 {
                   "word": "Ma",
@@ -13307,7 +13307,7 @@ export const laBohemeAct1: Act = {
             {
               "id": "a1_s5_c9_l2",
               "original": "al pigro!",
-              "literal": "upon the lazy sluggard!",
+              "literal": "on the lazy sluggard!",
               "tokens": [
                 {
                   "word": "al",
@@ -13755,7 +13755,7 @@ export const laBohemeAct1: Act = {
             }
           ],
           "stageDirection": "allontanandosi; Mimì si è avvicinata ancor più alla finestra per modo che i raggi lunari la illuminano: Rodolfo, volgendosi, scorge Mimì avvolta come da un nimbo di luce, e la contempla, quasi estatico.",
-          "stageDirectionTranslation": "moving away; Mimì draws still nearer to the window so that the moonbeams shine full upon her: Rodolfo turns and beholds Mimì bathed as if in a halo of light, and contemplates her, almost ecstatic."
+          "stageDirectionTranslation": "moving away; Mimì steps even closer to the window so that the moonlight shines full on her: Rodolfo turns and sees Mimì bathed as if in a halo of light, and gazes at her, almost ecstatic."
         },
         {
           "id": "a1_s5_c17",
@@ -14500,7 +14500,7 @@ export const laBohemeAct1: Act = {
             {
               "id": "a1_s5_c26_l1",
               "original": "E al ritorno?",
-              "literal": "And upon returning?",
+              "literal": "And when we get back?",
               "tokens": [
                 {
                   "word": "E",

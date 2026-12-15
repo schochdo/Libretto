@@ -20,7 +20,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c1_l1",
               "original": "Porgi, amor, qualche ristoro",
-              "literal": "Offer, love, some refreshment",
+              "literal": "Grant, O love, some relief",
               "tokens": [
                 {
                   "word": "Porgi",
@@ -52,7 +52,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c1_l2",
               "original": "al mio duolo, a' miei sospir.",
-              "literal": "to my pain, to my sighs.",
+              "literal": "to my sorrow, to my sighs.",
               "tokens": [
                 {
                   "word": "al",
@@ -95,7 +95,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c1_l3",
               "original": "O mi rendi il mio tesoro,",
-              "literal": "Or you make me my darling,",
+              "literal": "Either give me back my treasure,",
               "tokens": [
                 {
                   "word": "O",
@@ -207,7 +207,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c2_l2",
               "original": "finiscimi l'istoria!",
-              "literal": "finish the story for me!",
+              "literal": "finish telling me the story!",
               "tokens": [
                 {
                   "word": "finiscimi",
@@ -238,7 +238,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c3_l1",
               "original": "È già finita.",
-              "literal": "It's already over.",
+              "literal": "It's already finished.",
               "tokens": [
                 {
                   "word": "È",
@@ -271,7 +271,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c4_l1",
               "original": "Dunque volle sedurti?",
-              "literal": "So he wanted to seduce you?",
+              "literal": "So he tried to seduce you?",
               "tokens": [
                 {
                   "word": "Dunque",
@@ -302,7 +302,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c5_l1",
               "original": "Oh, il signor Conte",
-              "literal": "Oh, Mr. Conte",
+              "literal": "Oh, the Count",
               "tokens": [
                 {
                   "word": "Oh",
@@ -333,7 +333,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c5_l2",
               "original": "non fa tai complimenti",
-              "literal": "he doesn't give such compliments",
+              "literal": "doesn't waste such compliments",
               "tokens": [
                 {
                   "word": "non",
@@ -364,7 +364,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c5_l3",
               "original": "colle donne mie pari;",
-              "literal": "with women my equals;",
+              "literal": "on women of my station;",
               "tokens": [
                 {
                   "word": "colle",
@@ -395,7 +395,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c5_l4",
               "original": "egli venne a contratto di danari.",
-              "literal": "he came to a contract of money.",
+              "literal": "he came straight to a cash contract.",
               "tokens": [
                 {
                   "word": "egli",
@@ -444,7 +444,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c6_l1",
               "original": "Ah, il crudel più non m'ama!",
-              "literal": "Ah, the cruel one no longer loves me!",
+              "literal": "Ah, the cruel man loves me no more!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -561,7 +561,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c8_l1",
               "original": "Come lo sono",
-              "literal": "As they are",
+              "literal": "Just like",
               "tokens": [
                 {
                   "word": "Come",
@@ -586,7 +586,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c8_l2",
               "original": "i moderni mariti: per sistema",
-              "literal": "modern husbands: by system",
+              "literal": "modern husbands: on principle",
               "tokens": [
                 {
                   "word": "i",
@@ -623,7 +623,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c8_l3",
               "original": "infedeli, per genio capricciosi,",
-              "literal": "unfaithful, capricious by genius,",
+              "literal": "unfaithful, by temperament capricious,",
               "tokens": [
                 {
                   "word": "infedeli",
@@ -654,7 +654,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c8_l4",
               "original": "e per orgoglio poi tutti gelosi.",
-              "literal": "and then everyone is jealous out of pride.",
+              "literal": "and out of pride, all of them jealous.",
               "tokens": [
                 {
                   "word": "e",
@@ -697,7 +697,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c8_l5",
               "original": "Ma se Figaro t'ama ... ei sol potria ...",
-              "literal": "But if Figaro loves you... he could only...",
+              "literal": "But if Figaro loves you... he alone could...",
               "tokens": [
                 {
                   "word": "Ma",
@@ -791,7 +791,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c10_l1",
               "original": "Eccolo: vieni, amico.",
-              "literal": "Here it is: come, friend.",
+              "literal": "Here he is: come, my friend.",
               "tokens": [
                 {
                   "word": "Eccolo",
@@ -816,7 +816,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c10_l2",
               "original": "Madama impaziente ...",
-              "literal": "Impatient madam...",
+              "literal": "My lady is impatient...",
               "tokens": [
                 {
                   "word": "Madama",
@@ -841,7 +841,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c11_l1",
               "original": "A voi non tocca",
-              "literal": "It's not up to you",
+              "literal": "It's not for you",
               "tokens": [
                 {
                   "word": "A",
@@ -872,7 +872,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c11_l2",
               "original": "stare in pena per questo.",
-              "literal": "feel sorry for it.",
+              "literal": "to worry about this.",
               "tokens": [
                 {
                   "word": "stare",
@@ -909,7 +909,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c11_l3",
               "original": "Alfin di che si tratta? Al signor Conte",
-              "literal": "After all, what is it about? To Mr. Conte",
+              "literal": "After all, what is it about? The Count",
               "tokens": [
                 {
                   "word": "Alfin",
@@ -964,7 +964,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c11_l4",
               "original": "piace la sposa mia,",
-              "literal": "my wife likes it,",
+              "literal": "likes my bride,",
               "tokens": [
                 {
                   "word": "piace",
@@ -995,7 +995,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c11_l5",
               "original": "indi segretamente",
-              "literal": "then secretly",
+              "literal": "so secretly",
               "tokens": [
                 {
                   "word": "indi",
@@ -1014,7 +1014,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c11_l6",
               "original": "ricuperar vorria",
-              "literal": "I would like to recover",
+              "literal": "he would like to recover",
               "tokens": [
                 {
                   "word": "ricuperar",
@@ -1033,7 +1033,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c11_l7",
               "original": "il diritto feudale.",
-              "literal": "feudal law.",
+              "literal": "the feudal right.",
               "tokens": [
                 {
                   "word": "il",
@@ -1058,7 +1058,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c11_l8",
               "original": "Possibile è la cosa, e naturale.",
-              "literal": "This is possible, and natural.",
+              "literal": "The thing is possible, and natural.",
               "tokens": [
                 {
                   "word": "Possibile",
@@ -1145,7 +1145,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c14_l1",
               "original": "Naturalissima.",
-              "literal": "Very natural.",
+              "literal": "Most natural.",
               "tokens": [
                 {
                   "word": "Naturalissima",
@@ -1158,7 +1158,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c14_l2",
               "original": "E se Susanna vuol possibilissima.",
-              "literal": "And if Susanna wants it, it's very possible.",
+              "literal": "And if Susanna agrees, most possible.",
               "tokens": [
                 {
                   "word": "E",
@@ -1201,7 +1201,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c15_l1",
               "original": "Finiscila una volta.",
-              "literal": "Finish it once.",
+              "literal": "Stop it once and for all.",
               "tokens": [
                 {
                   "word": "Finiscila",
@@ -1232,7 +1232,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c16_l1",
               "original": "Ho già finito.",
-              "literal": "I'm already done.",
+              "literal": "I've already stopped.",
               "tokens": [
                 {
                   "word": "Ho",
@@ -1257,7 +1257,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c16_l2",
               "original": "Quindi prese il partito",
-              "literal": "So he took the party",
+              "literal": "So he decided",
               "tokens": [
                 {
                   "word": "Quindi",
@@ -1288,7 +1288,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c16_l3",
               "original": "di sceglier me corriero, e la Susanna",
-              "literal": "to choose me courier, and Susanna",
+              "literal": "to choose me as courier, and Susanna",
               "tokens": [
                 {
                   "word": "di",
@@ -1337,7 +1337,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c16_l4",
               "original": "consigliera segreta d'ambasciata.",
-              "literal": "secret embassy advisor.",
+              "literal": "as secret embassy counselor.",
               "tokens": [
                 {
                   "word": "consigliera",
@@ -1405,7 +1405,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c16_l6",
               "original": "il diploma d'onor ch'ei le destina",
-              "literal": "the diploma of honor that he gives her",
+              "literal": "the diploma of honor he intends for her,",
               "tokens": [
                 {
                   "word": "il",
@@ -1460,7 +1460,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c16_l7",
               "original": "minaccia di protegger Marcellina.",
-              "literal": "threatens to protect Marcellina.",
+              "literal": "he threatens to back Marcellina.",
               "tokens": [
                 {
                   "word": "minaccia",
@@ -1491,7 +1491,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c16_l8",
               "original": "Questo è tutto l'affare.",
-              "literal": "That's the whole deal.",
+              "literal": "That's the whole business.",
               "tokens": [
                 {
                   "word": "Questo",
@@ -1534,7 +1534,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c17_l1",
               "original": "Ed hai coraggio di trattar scherzando",
-              "literal": "And you have the courage to joke about it",
+              "literal": "And you have the nerve to treat as a joke",
               "tokens": [
                 {
                   "word": "Ed",
@@ -1577,7 +1577,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c17_l2",
               "original": "un negozio sì serio?",
-              "literal": "such a serious matter?",
+              "literal": "so serious a matter?",
               "tokens": [
                 {
                   "word": "un",
@@ -1614,7 +1614,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c18_l1",
               "original": "Non vi basta",
-              "literal": "It's not enough for you",
+              "literal": "Isn't it enough for you",
               "tokens": [
                 {
                   "word": "Non",
@@ -1639,7 +1639,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c18_l2",
               "original": "che scherzando io ci pensi? Ecco il progetto:",
-              "literal": "Are you kidding me? Here is the project:",
+              "literal": "that I'm thinking about it while joking? Here's the plan:",
               "tokens": [
                 {
                   "word": "che",
@@ -1694,7 +1694,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c18_l3",
               "original": "per Basilio un biglietto",
-              "literal": "a ticket for Basilio",
+              "literal": "through Basilio I'll have a note",
               "tokens": [
                 {
                   "word": "per",
@@ -1725,7 +1725,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c18_l4",
               "original": "io gli fo capitar che l'avvertisca",
-              "literal": "I'll let him know",
+              "literal": "delivered to him warning him",
               "tokens": [
                 {
                   "word": "io",
@@ -1774,7 +1774,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c18_l5",
               "original": "di certo appuntamento",
-              "literal": "of course an appointment",
+              "literal": "of a certain rendezvous",
               "tokens": [
                 {
                   "word": "di",
@@ -1799,7 +1799,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c18_l6",
               "original": "che per l'ora del ballo",
-              "literal": "than for dance time",
+              "literal": "that for the hour of the ball",
               "tokens": [
                 {
                   "word": "che",
@@ -1842,7 +1842,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c18_l7",
               "original": "a un amante voi deste ...",
-              "literal": "to a lover you gave...",
+              "literal": "you gave to a lover...",
               "tokens": [
                 {
                   "word": "a",
@@ -1887,7 +1887,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c19_l1",
               "original": "O ciel! Che sento!",
-              "literal": "O heaven! What do I feel!",
+              "literal": "O heaven! What do I hear!",
               "tokens": [
                 {
                   "word": "O",
@@ -1918,7 +1918,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c19_l2",
               "original": "Ad un uom sì geloso! ...",
-              "literal": "To such a jealous man! ...",
+              "literal": "To so jealous a man!...",
               "tokens": [
                 {
                   "word": "Ad",
@@ -1980,7 +1980,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c20_l2",
               "original": "Così potrem più presto imbarazzarlo,",
-              "literal": "So we can embarrass him more quickly,",
+              "literal": "That way we can more quickly embarrass him,",
               "tokens": [
                 {
                   "word": "Così",
@@ -2017,7 +2017,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c20_l3",
               "original": "confonderlo, imbrogliarlo,",
-              "literal": "confuse him, cheat him,",
+              "literal": "confuse him, tangle him up,",
               "tokens": [
                 {
                   "word": "confonderlo",
@@ -2061,7 +2061,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c20_l5",
               "original": "empierlo di sospetti, e porgli in testa",
-              "literal": "fill him with suspicions, and put them in his head",
+              "literal": "fill him with suspicions, and put it in his head",
               "tokens": [
                 {
                   "word": "empierlo",
@@ -2110,7 +2110,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c20_l6",
               "original": "che la moderna festa",
-              "literal": "than the modern party",
+              "literal": "that the fashionable trick",
               "tokens": [
                 {
                   "word": "che",
@@ -2141,7 +2141,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c20_l7",
               "original": "ch'ei di fare a me tenta altri a lui faccia;",
-              "literal": "that he tempts others to do to me;",
+              "literal": "he's trying to play on me, someone else is playing on him;",
               "tokens": [
                 {
                   "word": "ch",
@@ -2214,7 +2214,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c20_l8",
               "original": "onde qua perda il tempo, ivi la traccia.",
-              "literal": "so here the time is lost, there the trace.",
+              "literal": "so he wastes his time here and loses the trail there.",
               "tokens": [
                 {
                   "word": "onde",
@@ -2269,7 +2269,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c20_l9",
               "original": "Così quasi ex abrupto, e senza ch'abbia",
-              "literal": "So almost ex abrupto, and without having it",
+              "literal": "Thus almost out of the blue, and without his having",
               "tokens": [
                 {
                   "word": "Così",
@@ -2324,7 +2324,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c20_l10",
               "original": "fatto per frastonarci alcun disegno",
-              "literal": "made to upset any design",
+              "literal": "made any plan to thwart us,",
               "tokens": [
                 {
                   "word": "fatto",
@@ -2361,7 +2361,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c20_l11",
               "original": "vien l'ora delle nozze, e in faccia a lei",
-              "literal": "the time of the wedding is coming, and in her face",
+              "literal": "the wedding hour arrives, and in front of you",
               "tokens": [
                 {
                   "word": "vien",
@@ -2428,7 +2428,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c20_l12",
               "original": "non fia, ch'osi d'opporsi ai voti miei.",
-              "literal": "let him not dare to oppose my wishes.",
+              "literal": "he won't dare oppose my wishes.",
               "tokens": [
                 {
                   "word": "non",
@@ -2497,7 +2497,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c21_l1",
               "original": "È ver, ma in di lui vece",
-              "literal": "It's true, but in his place",
+              "literal": "That's true, but in his place",
               "tokens": [
                 {
                   "word": "È",
@@ -2546,7 +2546,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c21_l2",
               "original": "s'opporrà Marcellina.",
-              "literal": "Marcellina will oppose.",
+              "literal": "Marcellina will oppose us.",
               "tokens": [
                 {
                   "word": "s",
@@ -2577,7 +2577,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c22_l1",
               "original": "Aspetta: al Conte",
-              "literal": "Wait: to the Count",
+              "literal": "Wait: have the Count",
               "tokens": [
                 {
                   "word": "Aspetta",
@@ -2602,7 +2602,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c22_l2",
               "original": "farai subito dir, che verso sera",
-              "literal": "you'll have them say right away, that towards evening",
+              "literal": "told at once that toward evening",
               "tokens": [
                 {
                   "word": "farai",
@@ -2645,7 +2645,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c22_l3",
               "original": "attendati in giardino,",
-              "literal": "wait in the garden,",
+              "literal": "you're waiting for him in the garden;",
               "tokens": [
                 {
                   "word": "attendati",
@@ -2670,7 +2670,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c22_l4",
               "original": "il picciol Cherubino",
-              "literal": "the little Cherubino",
+              "literal": "little Cherubino,",
               "tokens": [
                 {
                   "word": "il",
@@ -2695,7 +2695,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c22_l5",
               "original": "per mio consiglio non ancora partito",
-              "literal": "by my advice not yet started",
+              "literal": "who on my advice hasn't left yet,",
               "tokens": [
                 {
                   "word": "per",
@@ -2738,7 +2738,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c22_l6",
               "original": "da femmina vestito,",
-              "literal": "dressed as a female,",
+              "literal": "dressed as a woman,",
               "tokens": [
                 {
                   "word": "da",
@@ -2763,7 +2763,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c22_l7",
               "original": "faremo che in sua vece ivi sen vada.",
-              "literal": "we will ensure that he goes there in his place.",
+              "literal": "we'll have go there in your place.",
               "tokens": [
                 {
                   "word": "faremo",
@@ -2855,7 +2855,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c22_l9",
               "original": "onde monsù sorpreso da madama",
-              "literal": "where Monsù is surprised by Madame",
+              "literal": "for monsieur, caught in the act by my lady,",
               "tokens": [
                 {
                   "word": "onde",
@@ -2892,7 +2892,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c22_l10",
               "original": "sia costretto a far poi quel che si brama.",
-              "literal": "he is then forced to do what he desires.",
+              "literal": "to be forced to do what we want.",
               "tokens": [
                 {
                   "word": "sia",
@@ -2992,7 +2992,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c24_l1",
               "original": "Non c'è mal.",
-              "literal": "There's no harm.",
+              "literal": "Not bad.",
               "tokens": [
                 {
                   "word": "Non",
@@ -3029,7 +3029,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c25_l1",
               "original": "Nel nostro caso ...",
-              "literal": "In our case...",
+              "literal": "In our situation...",
               "tokens": [
                 {
                   "word": "Nel",
@@ -3060,7 +3060,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c26_l1",
               "original": "Quand'egli è persuaso ... e dove è il tempo?",
-              "literal": "When he is persuaded... and where is the time?",
+              "literal": "Once he's convinced... and where's the time?",
               "tokens": [
                 {
                   "word": "Quand'egli",
@@ -3121,7 +3121,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c27_l1",
               "original": "Ito è il Conte alla caccia; e per qualch'ora",
-              "literal": "Ito is the Count on the hunt; and for a few hours",
+              "literal": "The Count has gone hunting, and for a few hours",
               "tokens": [
                 {
                   "word": "Ito",
@@ -3182,7 +3182,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c27_l2",
               "original": "non sarà di ritorno; io vado e tosto",
-              "literal": "he will not return; I'm going and fast",
+              "literal": "won't be back; I'll go and right away",
               "tokens": [
                 {
                   "word": "non",
@@ -3237,7 +3237,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c27_l3",
               "original": "Cherubino vi mando; lascio a voi",
-              "literal": "Cherubino I send you; I leave it to you",
+              "literal": "send Cherubino to you; I leave to you",
               "tokens": [
                 {
                   "word": "Cherubino",
@@ -3280,7 +3280,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c27_l4",
               "original": "la cura di vestirlo.",
-              "literal": "the care of dressing him.",
+              "literal": "the task of dressing him.",
               "tokens": [
                 {
                   "word": "la",
@@ -3317,7 +3317,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c28_l1",
               "original": "E poi? ...",
-              "literal": "And then? ...",
+              "literal": "And then?...",
               "tokens": [
                 {
                   "word": "E",
@@ -3361,7 +3361,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c29_l2",
               "original": "Se vuol ballare",
-              "literal": "If he wants to dance",
+              "literal": "If you want to dance,",
               "tokens": [
                 {
                   "word": "Se",
@@ -3386,7 +3386,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c29_l3",
               "original": "signor Contino,",
-              "literal": "Mr. Contino,",
+              "literal": "my dear young Count,",
               "tokens": [
                 {
                   "word": "signor",
@@ -3405,7 +3405,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c29_l4",
               "original": "il chitarrino",
-              "literal": "the guitar",
+              "literal": "I'll play the little guitar",
               "tokens": [
                 {
                   "word": "il",
@@ -3424,7 +3424,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s1_c29_l5",
               "original": "le suonerò.",
-              "literal": "I'll play them.",
+              "literal": "for you.",
               "tokens": [
                 {
                   "word": "le",
@@ -3460,7 +3460,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c1_l1",
               "original": "Quanto duolmi, Susanna,",
-              "literal": "How much it pains you, Susanna,",
+              "literal": "How sorry I am, Susanna,",
               "tokens": [
                 {
                   "word": "Quanto",
@@ -3485,7 +3485,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c1_l2",
               "original": "che questo giovinotto abbia del Conte",
-              "literal": "that this young man is a Count",
+              "literal": "that this young man heard",
               "tokens": [
                 {
                   "word": "che",
@@ -3528,7 +3528,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c1_l3",
               "original": "le stravaganze udite! Ah tu non sai! ...",
-              "literal": "the extravagances heard! Oh you don't know! ...",
+              "literal": "the Count's outrageous behavior! Ah, you don't know!...",
               "tokens": [
                 {
                   "word": "le",
@@ -3577,7 +3577,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c1_l4",
               "original": "Ma per qual causa mai",
-              "literal": "But for what reason?",
+              "literal": "But for what reason",
               "tokens": [
                 {
                   "word": "Ma",
@@ -3614,7 +3614,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c1_l5",
               "original": "Da me stessa ei non venne? ...",
-              "literal": "From myself he didn't come? ...",
+              "literal": "didn't he come to me himself?...",
               "tokens": [
                 {
                   "word": "Da",
@@ -3657,7 +3657,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c1_l6",
               "original": "Dov'è la canzonetta?",
-              "literal": "Where's the song?",
+              "literal": "Where is the little song?",
               "tokens": [
                 {
                   "word": "Dov'è",
@@ -3689,7 +3689,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c2_l1",
               "original": "Eccola: appunto",
-              "literal": "Here it is: exactly",
+              "literal": "Here it is: just",
               "tokens": [
                 {
                   "word": "Eccola",
@@ -3708,7 +3708,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c2_l2",
               "original": "facciam che ce la canti.",
-              "literal": "let him sing it for us.",
+              "literal": "let's have him sing it to us.",
               "tokens": [
                 {
                   "word": "facciam",
@@ -3745,7 +3745,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c2_l3",
               "original": "Zitto, vien gente! È desso: avanti, avanti,",
-              "literal": "Shut up, people are coming! It is said: forward, forward,",
+              "literal": "Hush, someone's coming! It's him: come in, come in,",
               "tokens": [
                 {
                   "word": "Zitto",
@@ -3794,7 +3794,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c2_l4",
               "original": "signor uffiziale.",
-              "literal": "sir officer.",
+              "literal": "Mr. Officer.",
               "tokens": [
                 {
                   "word": "signor",
@@ -3819,7 +3819,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c3_l1",
               "original": "Ah, non chiamarmi",
-              "literal": "Oh, don't call me",
+              "literal": "Ah, don't call me",
               "tokens": [
                 {
                   "word": "Ah",
@@ -3844,7 +3844,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c3_l2",
               "original": "con nome sì fatale! Ei mi rammenta",
-              "literal": "with a name so fatal! He reminds me",
+              "literal": "by so fatal a name! It reminds me",
               "tokens": [
                 {
                   "word": "con",
@@ -3893,7 +3893,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c3_l3",
               "original": "che abbandonar degg'io",
-              "literal": "that I must abandon",
+              "literal": "that I must leave",
               "tokens": [
                 {
                   "word": "che",
@@ -3918,7 +3918,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c3_l4",
               "original": "comare tanto buona ...",
-              "literal": "very good lady...",
+              "literal": "so kind a godmother...",
               "tokens": [
                 {
                   "word": "comare",
@@ -3980,7 +3980,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c5_l1",
               "original": "Ah sì ... certo ...",
-              "literal": "Ah yes... of course...",
+              "literal": "Ah yes... certainly...",
               "tokens": [
                 {
                   "word": "Ah",
@@ -4011,7 +4011,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c6_l1",
               "original": "Ah sì ... certo ...Ipocritone!",
-              "literal": "Ah yes... of course... Hypocriton!",
+              "literal": "Ah yes... certainly... Big hypocrite!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -4042,7 +4042,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c6_l2",
               "original": "Via presto la canzone",
-              "literal": "Let the song go soon",
+              "literal": "Come on, quickly, sing to my lady",
               "tokens": [
                 {
                   "word": "Via",
@@ -4073,7 +4073,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c6_l3",
               "original": "che stamane a me deste",
-              "literal": "that you gave to me this morning",
+              "literal": "the song",
               "tokens": [
                 {
                   "word": "che",
@@ -4110,7 +4110,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c6_l4",
               "original": "a madama cantate.",
-              "literal": "sing to madame.",
+              "literal": "you gave me this morning.",
               "tokens": [
                 {
                   "word": "a",
@@ -4184,7 +4184,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c8_l1",
               "original": "Guardate: egli ha due braccia",
-              "literal": "Look: he has two arms",
+              "literal": "Look: he has two yards",
               "tokens": [
                 {
                   "word": "Guardate",
@@ -4221,7 +4221,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c8_l2",
               "original": "di rossor sulla faccia.",
-              "literal": "of redness on the face.",
+              "literal": "of blush on his face.",
               "tokens": [
                 {
                   "word": "di",
@@ -4260,7 +4260,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c9_l1",
               "original": "Prendi la mia chitarra, e l'accompagna.",
-              "literal": "Take my guitar, and accompany it.",
+              "literal": "Take my guitar and accompany him.",
               "tokens": [
                 {
                   "word": "Prendi",
@@ -4315,7 +4315,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c10_l1",
               "original": "Io sono sì tremante ...",
-              "literal": "I am so trembling...",
+              "literal": "I'm trembling so much...",
               "tokens": [
                 {
                   "word": "Io",
@@ -4346,7 +4346,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c10_l2",
               "original": "ma se madama vuole ...",
-              "literal": "but if Madame wants...",
+              "literal": "but if my lady wishes...",
               "tokens": [
                 {
                   "word": "ma",
@@ -4383,7 +4383,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c11_l1",
               "original": "Lo vuole, sì, lo vuol. Manco parole.",
-              "literal": "He wants it, yes, he wants it. I lack words.",
+              "literal": "She wishes it, yes, she wishes it. Fewer words.",
               "tokens": [
                 {
                   "word": "Lo",
@@ -4463,7 +4463,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c12_l2",
               "original": "che cosa è amor,",
-              "literal": "what is love,",
+              "literal": "what love is,",
               "tokens": [
                 {
                   "word": "che",
@@ -4494,7 +4494,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c12_l3",
               "original": "donne, vedete",
-              "literal": "women, you see",
+              "literal": "ladies, see",
               "tokens": [
                 {
                   "word": "donne",
@@ -4587,7 +4587,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c12_l6",
               "original": "vi ridirò,",
-              "literal": "I'll tell you again,",
+              "literal": "I'll tell you,",
               "tokens": [
                 {
                   "word": "vi",
@@ -4637,7 +4637,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c12_l8",
               "original": "capir nol so.",
-              "literal": "I don't know how to understand.",
+              "literal": "I can't understand it.",
               "tokens": [
                 {
                   "word": "capir",
@@ -4662,7 +4662,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c12_l9",
               "original": "Sento un affetto",
-              "literal": "I feel an affection",
+              "literal": "I feel a longing",
               "tokens": [
                 {
                   "word": "Sento",
@@ -4712,7 +4712,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c12_l11",
               "original": "ch'ora è diletto,",
-              "literal": "what time is it delightful,",
+              "literal": "which is now delight,",
               "tokens": [
                 {
                   "word": "ch",
@@ -4743,7 +4743,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c12_l12",
               "original": "ch'ora è martir.",
-              "literal": "who is now a martyr.",
+              "literal": "which is now torment.",
               "tokens": [
                 {
                   "word": "ch",
@@ -4774,7 +4774,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c12_l13",
               "original": "Gelo e poi sento",
-              "literal": "I freeze and then I feel",
+              "literal": "I freeze and then feel",
               "tokens": [
                 {
                   "word": "Gelo",
@@ -4805,7 +4805,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c12_l14",
               "original": "l'alma avvampar,",
-              "literal": "the soul will blaze,",
+              "literal": "my soul catch fire,",
               "tokens": [
                 {
                   "word": "l",
@@ -4861,7 +4861,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c12_l16",
               "original": "torno a gelar.",
-              "literal": "I'll freeze again.",
+              "literal": "I freeze again.",
               "tokens": [
                 {
                   "word": "torno",
@@ -4886,7 +4886,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c12_l17",
               "original": "Ricerco un bene",
-              "literal": "I'm looking for an asset",
+              "literal": "I search for a blessing",
               "tokens": [
                 {
                   "word": "Ricerco",
@@ -4911,7 +4911,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c12_l18",
               "original": "fuori di me,",
-              "literal": "outside of me,",
+              "literal": "outside myself,",
               "tokens": [
                 {
                   "word": "fuori",
@@ -5061,7 +5061,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c12_l24",
               "original": "senza saper.",
-              "literal": "without knowing.",
+              "literal": "without knowing why.",
               "tokens": [
                 {
                   "word": "senza",
@@ -5080,7 +5080,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c12_l25",
               "original": "Non trovo pace",
-              "literal": "I can't find peace",
+              "literal": "I find no peace",
               "tokens": [
                 {
                   "word": "Non",
@@ -5130,7 +5130,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c12_l27",
               "original": "ma pur mi piace",
-              "literal": "but I still like it",
+              "literal": "and yet I like",
               "tokens": [
                 {
                   "word": "ma",
@@ -5161,7 +5161,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c12_l28",
               "original": "languir così.",
-              "literal": "languish like this.",
+              "literal": "to languish like this.",
               "tokens": [
                 {
                   "word": "languir",
@@ -5205,7 +5205,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c12_l30",
               "original": "che cosa è amor,",
-              "literal": "what is love,",
+              "literal": "what love is,",
               "tokens": [
                 {
                   "word": "che",
@@ -5236,7 +5236,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c12_l31",
               "original": "donne, vedete",
-              "literal": "women, you see",
+              "literal": "ladies, see",
               "tokens": [
                 {
                   "word": "donne",
@@ -5304,7 +5304,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c13_l1",
               "original": "Bravo! Che bella voce! Io non sapea",
-              "literal": "Well done! What a beautiful voice! I didn't know",
+              "literal": "Bravo! What a lovely voice! I didn't know",
               "tokens": [
                 {
                   "word": "Bravo",
@@ -5353,7 +5353,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c13_l2",
               "original": "che cantaste sì bene.",
-              "literal": "that you sang so well.",
+              "literal": "you sang so well.",
               "tokens": [
                 {
                   "word": "che",
@@ -5390,7 +5390,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c14_l1",
               "original": "Oh, in verità",
-              "literal": "Oh, actually",
+              "literal": "Oh, in truth",
               "tokens": [
                 {
                   "word": "Oh",
@@ -5415,7 +5415,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c14_l2",
               "original": "egli fa tutto ben quello ch'ei fa.",
-              "literal": "he does everything he does well.",
+              "literal": "he does everything well that he does.",
               "tokens": [
                 {
                   "word": "egli",
@@ -5470,7 +5470,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c14_l3",
               "original": "Presto a noi, bel soldato.",
-              "literal": "Soon to us, handsome soldier.",
+              "literal": "Quickly to work, handsome soldier.",
               "tokens": [
                 {
                   "word": "Presto",
@@ -5569,7 +5569,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c16_l1",
               "original": "Lasciatemi veder. Andrà benissimo!",
-              "literal": "Let me see. It will go great!",
+              "literal": "Let me see. It'll work wonderfully!",
               "tokens": [
                 {
                   "word": "Lasciatemi",
@@ -5600,7 +5600,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c16_l2",
               "original": "Siam d'uguale statura ... giù quel manto.",
-              "literal": "We are of equal stature... drop that cloak.",
+              "literal": "We're the same height... off with that cloak.",
               "tokens": [
                 {
                   "word": "Siam",
@@ -5682,7 +5682,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c18_l1",
               "original": "Niente paura.",
-              "literal": "Don't worry.",
+              "literal": "Nothing to fear.",
               "tokens": [
                 {
                   "word": "Niente",
@@ -5707,7 +5707,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c19_l1",
               "original": "E se qualcuno entrasse?",
-              "literal": "What if someone came in?",
+              "literal": "And if someone came in?",
               "tokens": [
                 {
                   "word": "E",
@@ -5744,7 +5744,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c20_l1",
               "original": "Entri, che mal facciamo?",
-              "literal": "Come in, what harm are we doing?",
+              "literal": "Let them come in, what harm are we doing?",
               "tokens": [
                 {
                   "word": "Entri",
@@ -5775,7 +5775,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c20_l2",
               "original": "La porta chiuderò.",
-              "literal": "I will close the door.",
+              "literal": "I'll lock the door.",
               "tokens": [
                 {
                   "word": "La",
@@ -5825,7 +5825,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c20_l4",
               "original": "acconciargli i cappelli?",
-              "literal": "style their hats?",
+              "literal": "to fix his hair?",
               "tokens": [
                 {
                   "word": "acconciargli",
@@ -5858,7 +5858,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c21_l1",
               "original": "Una mia cuffia",
-              "literal": "One of my headphones",
+              "literal": "Take a cap of mine",
               "tokens": [
                 {
                   "word": "Una",
@@ -5883,7 +5883,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c21_l2",
               "original": "prendi nel gabinetto.",
-              "literal": "take in the toilet.",
+              "literal": "in the dressing room.",
               "tokens": [
                 {
                   "word": "prendi",
@@ -5908,7 +5908,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c21_l3",
               "original": "Presto!",
-              "literal": "Quick!",
+              "literal": "Quickly!",
               "tokens": [
                 {
                   "word": "Presto",
@@ -5921,7 +5921,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c21_l4",
               "original": "Susanna va nel gabinetto a pigliar una cuffia:",
-              "literal": "Susanna goes into the bathroom to get a headset:",
+              "literal": "Susanna goes into the dressing room to fetch a cap:",
               "tokens": [
                 {
                   "word": "Susanna",
@@ -5976,7 +5976,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c21_l5",
               "original": "Cherubino si accosta alla Contessa, e gli lascia veder la patente che terrà in petto:",
-              "literal": "Cherubino approaches the Countess and lets him see the license he will hold in his chest:",
+              "literal": "Cherubino approaches the Countess and lets her see the commission he keeps in his breast:",
               "tokens": [
                 {
                   "word": "Cherubino",
@@ -6073,7 +6073,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c21_l6",
               "original": "la Contessa la prende, l'apre: e vede che manca il sigillo.",
-              "literal": "the Countess takes it, opens it: and sees that the seal is missing.",
+              "literal": "the Countess takes it, opens it, and sees that the seal is missing.",
               "tokens": [
                 {
                   "word": "la",
@@ -6152,7 +6152,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c21_l7",
               "original": "Che carta è quella?",
-              "literal": "What card is that?",
+              "literal": "What paper is that?",
               "tokens": [
                 {
                   "word": "Che",
@@ -6189,7 +6189,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c22_l1",
               "original": "La patente.",
-              "literal": "The driving licence.",
+              "literal": "My commission.",
               "tokens": [
                 {
                   "word": "La",
@@ -6214,7 +6214,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c23_l1",
               "original": "Che sollecita gente!",
-              "literal": "What a rush people!",
+              "literal": "What hasty people!",
               "tokens": [
                 {
                   "word": "Che",
@@ -6245,7 +6245,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c24_l1",
               "original": "L'ebbi or da Basilio.",
-              "literal": "I got it now from Basilio.",
+              "literal": "I just got it from Basilio.",
               "tokens": [
                 {
                   "word": "L",
@@ -6288,7 +6288,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c25_l1",
               "original": "Dalla fretta obliato hanno il sigillo.",
-              "literal": "Forgotten by haste they have the seal.",
+              "literal": "In their haste they forgot the seal.",
               "tokens": [
                 {
                   "word": "Dalla",
@@ -6378,7 +6378,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c27_l1",
               "original": "Della patente.",
-              "literal": "Of the licence.",
+              "literal": "Of the commission.",
               "tokens": [
                 {
                   "word": "Della",
@@ -6403,7 +6403,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c28_l1",
               "original": "Cospetto! Che premura!",
-              "literal": "Look! How thoughtful!",
+              "literal": "Goodness! What a rush!",
               "tokens": [
                 {
                   "word": "Cospetto",
@@ -6428,7 +6428,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c28_l2",
               "original": "Ecco la cuffia.",
-              "literal": "Here's the headset.",
+              "literal": "Here's the cap.",
               "tokens": [
                 {
                   "word": "Ecco",
@@ -6459,7 +6459,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c29_l1",
               "original": "Spicciati: va bene!",
-              "literal": "Hurry: it's fine!",
+              "literal": "Hurry up: that's good!",
               "tokens": [
                 {
                   "word": "Spicciati",
@@ -6484,7 +6484,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c29_l2",
               "original": "Miserabili noi, se il Conte viene.",
-              "literal": "Wretched are we if the Count comes.",
+              "literal": "Wretched us, if the Count comes.",
               "tokens": [
                 {
                   "word": "Miserabili",
@@ -6552,7 +6552,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c30_l2",
               "original": "prende Cherubino e se lo fa inginocchiare",
-              "literal": "He takes Cherubino and makes him kneel",
+              "literal": "she takes Cherubino and makes him kneel",
               "tokens": [
                 {
                   "word": "prende",
@@ -6601,7 +6601,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c30_l3",
               "original": "davanti poco discosto dalla Contessa che siede",
-              "literal": "in front not far from the Countess who sits",
+              "literal": "in front of her, a short distance from the Countess, who is sitting.",
               "tokens": [
                 {
                   "word": "davanti",
@@ -6650,7 +6650,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c30_l4",
               "original": "Restate fermo lì.",
-              "literal": "Just stay there.",
+              "literal": "Stay still right there.",
               "tokens": [
                 {
                   "word": "Restate",
@@ -6675,7 +6675,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c30_l5",
               "original": "lo pettina da un lato, poi lo prende pel mento",
-              "literal": "He combs it on one side, then takes it by the chin",
+              "literal": "She combs him on one side, then takes him by the chin",
               "tokens": [
                 {
                   "word": "lo",
@@ -6742,7 +6742,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c30_l6",
               "original": "e lo volge a suo piacere",
-              "literal": "and turns it to his pleasure",
+              "literal": "and turns him as she pleases.",
               "tokens": [
                 {
                   "word": "e",
@@ -6785,7 +6785,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c30_l7",
               "original": "Pian piano, or via, giratevi:",
-              "literal": "Slowly, now, turn around:",
+              "literal": "Gently, come on, turn around:",
               "tokens": [
                 {
                   "word": "Pian",
@@ -6822,7 +6822,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c30_l8",
               "original": "Bravo, va ben così.",
-              "literal": "Good, that's fine.",
+              "literal": "Good, that's fine like that.",
               "tokens": [
                 {
                   "word": "Bravo",
@@ -6853,7 +6853,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c30_l9",
               "original": "Cherubino, mentre Susanna lo sta acconciando",
-              "literal": "Cherubino, while Susanna is doing his hair",
+              "literal": "Cherubino, while Susanna is fixing his hair,",
               "tokens": [
                 {
                   "word": "Cherubino",
@@ -6896,7 +6896,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c30_l10",
               "original": "guarda la Contessa teneramente.",
-              "literal": "he looks at the Countess tenderly.",
+              "literal": "looks tenderly at the Countess.",
               "tokens": [
                 {
                   "word": "guarda",
@@ -6958,7 +6958,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c30_l12",
               "original": "Olà, quegli occhi a me.",
-              "literal": "Hey, those eyes on me.",
+              "literal": "Hey there, eyes on me.",
               "tokens": [
                 {
                   "word": "Olà",
@@ -6995,7 +6995,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c30_l13",
               "original": "Drittissimo: guardatemi.",
-              "literal": "Very straight: look at me.",
+              "literal": "Straight ahead: look at me.",
               "tokens": [
                 {
                   "word": "Drittissimo",
@@ -7014,7 +7014,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c30_l14",
               "original": "Madama qui non è.",
-              "literal": "Madame is not here.",
+              "literal": "My lady isn't here.",
               "tokens": [
                 {
                   "word": "Madama",
@@ -7045,7 +7045,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c30_l15",
               "original": "Restate fermo, or via,",
-              "literal": "Stand still, now go,",
+              "literal": "Stay still, come on,",
               "tokens": [
                 {
                   "word": "Restate",
@@ -7076,7 +7076,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c30_l16",
               "original": "giratevi, bravo!",
-              "literal": "turn around, well done!",
+              "literal": "turn around, good!",
               "tokens": [
                 {
                   "word": "giratevi",
@@ -7095,7 +7095,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c30_l17",
               "original": "Più alto quel colletto ...",
-              "literal": "Higher that collar...",
+              "literal": "Higher with that collar...",
               "tokens": [
                 {
                   "word": "Più",
@@ -7126,7 +7126,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c30_l18",
               "original": "quel ciglio un po' più basso ...",
-              "literal": "that slightly lower eyelash...",
+              "literal": "those eyes a little lower...",
               "tokens": [
                 {
                   "word": "quel",
@@ -7169,7 +7169,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c30_l19",
               "original": "le mani sotto il petto ...",
-              "literal": "hands under chest...",
+              "literal": "your hands under your chest...",
               "tokens": [
                 {
                   "word": "le",
@@ -7206,7 +7206,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c30_l20",
               "original": "vedremo poscia il passo",
-              "literal": "we will see the step later",
+              "literal": "we'll see your walk next",
               "tokens": [
                 {
                   "word": "vedremo",
@@ -7237,7 +7237,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c30_l21",
               "original": "quando sarete in pie'.",
-              "literal": "when you are standing.",
+              "literal": "when you're on your feet.",
               "tokens": [
                 {
                   "word": "quando",
@@ -7293,7 +7293,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c30_l23",
               "original": "Mirate quanto è bello!",
-              "literal": "Look at how beautiful it is!",
+              "literal": "Look how handsome he is!",
               "tokens": [
                 {
                   "word": "Mirate",
@@ -7324,7 +7324,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c30_l24",
               "original": "Che furba guardatura!",
-              "literal": "What a clever look!",
+              "literal": "What a sly glance!",
               "tokens": [
                 {
                   "word": "Che",
@@ -7349,7 +7349,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c30_l25",
               "original": "Che vezzo, che figura!",
-              "literal": "What a charm, what a figure!",
+              "literal": "What charm, what a figure!",
               "tokens": [
                 {
                   "word": "Che",
@@ -7380,7 +7380,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c30_l26",
               "original": "Se l'amano le femmine",
-              "literal": "Females love it",
+              "literal": "If women love him",
               "tokens": [
                 {
                   "word": "Se",
@@ -7417,7 +7417,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c30_l27",
               "original": "han certo il lor perché.",
-              "literal": "they certainly have their why.",
+              "literal": "they certainly have their reason.",
               "tokens": [
                 {
                   "word": "han",
@@ -7462,7 +7462,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c31_l1",
               "original": "Quante buffonerie!",
-              "literal": "How many antics!",
+              "literal": "What foolishness!",
               "tokens": [
                 {
                   "word": "Quante",
@@ -7487,7 +7487,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c32_l1",
               "original": "Ma se ne sono",
-              "literal": "But if they are",
+              "literal": "Why, I'm even",
               "tokens": [
                 {
                   "word": "Ma",
@@ -7518,7 +7518,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c32_l2",
               "original": "io medesma gelosa; ehi, serpentello,",
-              "literal": "I myself am jealous; hey, little snake,",
+              "literal": "jealous of him myself; hey, little serpent,",
               "tokens": [
                 {
                   "word": "io",
@@ -7555,7 +7555,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c32_l3",
               "original": "volete tralasciar d'esser sì bello!",
-              "literal": "do you want to forget about being so beautiful!",
+              "literal": "will you stop being so handsome!",
               "tokens": [
                 {
                   "word": "volete",
@@ -7604,7 +7604,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c33_l1",
               "original": "Finiam le ragazzate: or quelle maniche",
-              "literal": "Let's finish the jokes: now those sleeves",
+              "literal": "Let's stop the childishness: now roll those sleeves",
               "tokens": [
                 {
                   "word": "Finiam",
@@ -7647,7 +7647,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c33_l2",
               "original": "oltre il gomito gli alza,",
-              "literal": "he raises them beyond his elbow,",
+              "literal": "above his elbow,",
               "tokens": [
                 {
                   "word": "oltre",
@@ -7684,7 +7684,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c33_l3",
               "original": "onde più agiatamente",
-              "literal": "waves more comfortably",
+              "literal": "so that more comfortably",
               "tokens": [
                 {
                   "word": "onde",
@@ -7752,7 +7752,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c34_l1",
               "original": "Ecco.",
-              "literal": "Here.",
+              "literal": "There.",
               "tokens": [
                 {
                   "word": "Ecco",
@@ -7792,7 +7792,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c35_l2",
               "original": "Così.",
-              "literal": "Like this.",
+              "literal": "Like that.",
               "tokens": [
                 {
                   "word": "Così",
@@ -7805,7 +7805,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c35_l3",
               "original": "Che nastro è quello?",
-              "literal": "What tape is that?",
+              "literal": "What ribbon is that?",
               "tokens": [
                 {
                   "word": "Che",
@@ -7844,7 +7844,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c36_l1",
               "original": "È quel ch'esso involommi.",
-              "literal": "That's what it took away from me.",
+              "literal": "It's the one he stole from me.",
               "tokens": [
                 {
                   "word": "È",
@@ -7961,7 +7961,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c38_l2",
               "original": "poco pria sdrucciolando ...",
-              "literal": "shortly before slipping...",
+              "literal": "a little while ago, slipping...",
               "tokens": [
                 {
                   "word": "poco",
@@ -8041,7 +8041,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c38_l4",
               "original": "e la piaga col nastro io mi fasciai.",
-              "literal": "and I bandaged the wound with ribbon.",
+              "literal": "and I bound the wound with the ribbon.",
               "tokens": [
                 {
                   "word": "e",
@@ -8102,7 +8102,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c39_l1",
               "original": "Mostrate! Non è mal. Cospetto! Ha il braccio",
-              "literal": "Show! It's not bad. Look! He has the arm",
+              "literal": "Show me! It's not bad. Goodness! His arm",
               "tokens": [
                 {
                   "word": "Mostrate",
@@ -8157,7 +8157,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c39_l2",
               "original": "più candido del mio! Qualche ragazza...",
-              "literal": "more candid than mine! Some girls...",
+              "literal": "is whiter than mine! Some girl...",
               "tokens": [
                 {
                   "word": "più",
@@ -8206,7 +8206,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c40_l1",
               "original": "E segui a far la pazza?",
-              "literal": "And you continue to act crazy?",
+              "literal": "And you keep acting crazy?",
               "tokens": [
                 {
                   "word": "E",
@@ -8249,7 +8249,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c40_l2",
               "original": "Va nel mio gabinettto, e prendi un poco",
-              "literal": "Go to my cabinet, and take a little",
+              "literal": "Go into my dressing room, and get a bit",
               "tokens": [
                 {
                   "word": "Va",
@@ -8304,7 +8304,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c40_l3",
               "original": "d'inglese taffetà: ch'è sullo scrigno:",
-              "literal": "of English taffeta: which is on the casket:",
+              "literal": "of English court plaster that's on the jewel box:",
               "tokens": [
                 {
                   "word": "d",
@@ -8353,7 +8353,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c40_l4",
               "original": "In quanto al nastro... inver... per il colore",
-              "literal": "As for the ribbon... reverse... for the color",
+              "literal": "As for the ribbon... truly... for its color",
               "tokens": [
                 {
                   "word": "In",
@@ -8408,7 +8408,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c40_l5",
               "original": "mi spiacea di privarmene.",
-              "literal": "I'm sorry to deprive you of it.",
+              "literal": "I was sorry to part with it.",
               "tokens": [
                 {
                   "word": "mi",
@@ -8460,7 +8460,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c41_l2",
               "original": "e da legargli il braccio?",
-              "literal": "and to tie his arm?",
+              "literal": "and something to bind his arm?",
               "tokens": [
                 {
                   "word": "e",
@@ -8505,7 +8505,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c42_l1",
               "original": "Un altro nastro",
-              "literal": "Another tape",
+              "literal": "Take another ribbon",
               "tokens": [
                 {
                   "word": "Un",
@@ -8530,7 +8530,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c42_l2",
               "original": "prendi insieme col mio vestito.",
-              "literal": "take it together with my dress.",
+              "literal": "along with my dress.",
               "tokens": [
                 {
                   "word": "prendi",
@@ -8573,7 +8573,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c43_l1",
               "original": "Ah, più presto m'avria quello guarito!",
-              "literal": "Ah, that would have cured me sooner!",
+              "literal": "Ah, that one would have healed me much sooner!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -8622,7 +8622,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c43_l2",
               "original": "Susanna parte per la porta ch'è in fondo",
-              "literal": "Susanna leaves for the door at the end",
+              "literal": "Susanna exits through the door at the back",
               "tokens": [
                 {
                   "word": "Susanna",
@@ -8683,7 +8683,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c43_l3",
               "original": "e porta seco il mantello di Cherubino.",
-              "literal": "and carries with him the cloak of Cherubino.",
+              "literal": "and takes Cherubino's cloak with her.",
               "tokens": [
                 {
                   "word": "e",
@@ -8738,7 +8738,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c44_l1",
               "original": "Perché? Questo è migliore!",
-              "literal": "Why? This is better!",
+              "literal": "Why? This one is better!",
               "tokens": [
                 {
                   "word": "Perché",
@@ -8775,7 +8775,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c45_l1",
               "original": "Allor che un nastro...",
-              "literal": "So what a tape...",
+              "literal": "Whenever a ribbon...",
               "tokens": [
                 {
                   "word": "Allor",
@@ -8806,7 +8806,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c45_l2",
               "original": "legò la chioma... ovver toccò la pelle...",
-              "literal": "tied the hair... or touched the skin...",
+              "literal": "bound the hair... or touched the skin...",
               "tokens": [
                 {
                   "word": "legò",
@@ -8855,7 +8855,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c45_l3",
               "original": "d'oggetto...",
-              "literal": "of object...",
+              "literal": "of an object...",
               "tokens": [
                 {
                   "word": "d",
@@ -8880,7 +8880,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c46_l1",
               "original": "...forastiero,",
-              "literal": "...foreigner,",
+              "literal": "...of someone else,",
               "tokens": [
                 {
                   "word": "forastiero",
@@ -8893,7 +8893,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c46_l2",
               "original": "è buon per le ferite! Non è vero?",
-              "literal": "It's good for wounds! It is not true?",
+              "literal": "it's good for wounds! Isn't that so?",
               "tokens": [
                 {
                   "word": "è",
@@ -8948,7 +8948,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c46_l3",
               "original": "Guardate qualità ch'io non sapea!",
-              "literal": "Look at the qualities I didn't know about!",
+              "literal": "Look at a property I didn't know about!",
               "tokens": [
                 {
                   "word": "Guardate",
@@ -8997,7 +8997,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c47_l1",
               "original": "Madama scherza; ed io frattanto parto..",
-              "literal": "Madame jokes; and in the meantime I'm leaving...",
+              "literal": "My lady jokes; and meanwhile I'm leaving...",
               "tokens": [
                 {
                   "word": "Madama",
@@ -9046,7 +9046,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c48_l1",
               "original": "Poverin! Che sventura!",
-              "literal": "Poor thing! What a misfortune!",
+              "literal": "Poor boy! What misfortune!",
               "tokens": [
                 {
                   "word": "Poverin",
@@ -9133,7 +9133,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c51_l1",
               "original": "Oh ciel! Perché morir non lice!",
-              "literal": "Oh heavens! Because dying is not allowed!",
+              "literal": "Oh heaven! Why isn't it permitted to die!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -9176,7 +9176,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c51_l2",
               "original": "Forse vicino all'ultimo momento...",
-              "literal": "Maybe near the last moment...",
+              "literal": "Perhaps near the final moment...",
               "tokens": [
                 {
                   "word": "Forse",
@@ -9213,7 +9213,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c51_l3",
               "original": "questa bocca oseria!",
-              "literal": "this sleazy mouth!",
+              "literal": "this mouth would dare!",
               "tokens": [
                 {
                   "word": "questa",
@@ -9244,7 +9244,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c52_l1",
               "original": "Siate saggio; cos'è questa follia?",
-              "literal": "Be wise; what is this madness?",
+              "literal": "Be sensible; what is this madness?",
               "tokens": [
                 {
                   "word": "Siate",
@@ -9281,7 +9281,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c52_l2",
               "original": "Chi picchia alla mia porta?",
-              "literal": "Who's knocking on my door?",
+              "literal": "Who's knocking at my door?",
               "tokens": [
                 {
                   "word": "Chi",
@@ -9326,7 +9326,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c53_l1",
               "original": "Perché è chiusa?",
-              "literal": "Why is it closed?",
+              "literal": "Why is it locked?",
               "tokens": [
                 {
                   "word": "Perché",
@@ -9359,7 +9359,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c54_l1",
               "original": "Il mio sposo, oh Dei! Son morta!",
-              "literal": "My husband, oh Gods! I'm dead!",
+              "literal": "My husband, oh gods! I'm dead!",
               "tokens": [
                 {
                   "word": "Il",
@@ -9439,7 +9439,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c54_l3",
               "original": "In quello stato! Un ricevuto foglio...",
-              "literal": "In that state! A received sheet...",
+              "literal": "In that state! A received letter...",
               "tokens": [
                 {
                   "word": "In",
@@ -9519,7 +9519,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c55_l1",
               "original": "Cosa indugiate?",
-              "literal": "What are you delaying?",
+              "literal": "What are you waiting for?",
               "tokens": [
                 {
                   "word": "Cosa",
@@ -9544,7 +9544,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c56_l1",
               "original": "Son sola... anzi son sola...",
-              "literal": "I'm alone... or rather I'm alone...",
+              "literal": "I'm alone... yes, I'm alone...",
               "tokens": [
                 {
                   "word": "Son",
@@ -9624,7 +9624,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c58_l1",
               "original": "A voi... certo... a voi stesso...",
-              "literal": "To you... of course... to yourself...",
+              "literal": "To you... certainly... to you yourself...",
               "tokens": [
                 {
                   "word": "A",
@@ -9728,7 +9728,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c59_l2",
               "original": "non trovo altro consiglio!",
-              "literal": "I can't find any other advice!",
+              "literal": "I find no other way out!",
               "tokens": [
                 {
                   "word": "non",
@@ -9767,7 +9767,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s2_c60_l1",
               "original": "Ah, mi difenda il cielo in tal periglio!",
-              "literal": "Ah, may heaven defend me in such peril!",
+              "literal": "Ah, may heaven defend me in such danger!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -9839,7 +9839,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c1_l1",
               "original": "Che novità! Non fu mai vostra usanza",
-              "literal": "What news! It was never your custom",
+              "literal": "What's this novelty! It was never your custom",
               "tokens": [
                 {
                   "word": "Che",
@@ -9888,7 +9888,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c1_l2",
               "original": "di rinchiudervi in stanza!",
-              "literal": "to lock you in the room!",
+              "literal": "to lock yourself in your room!",
               "tokens": [
                 {
                   "word": "di",
@@ -9957,7 +9957,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c2_l2",
               "original": "io stava qui mettendo...",
-              "literal": "I was here putting...",
+              "literal": "I was here putting away...",
               "tokens": [
                 {
                   "word": "io",
@@ -9994,7 +9994,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c3_l1",
               "original": "Via, mettendo...",
-              "literal": "Come on, putting...",
+              "literal": "Come on, putting away...",
               "tokens": [
                 {
                   "word": "Via",
@@ -10019,7 +10019,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c4_l1",
               "original": "… certe robe...era meco la Susanna ...",
-              "literal": "…certain things...Susanna was with me...",
+              "literal": "...certain things... Susanna was with me...",
               "tokens": [
                 {
                   "word": "certe",
@@ -10056,7 +10056,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c4_l2",
               "original": "che in sua camera è andata.",
-              "literal": "that she went to her room.",
+              "literal": "who has gone to her room.",
               "tokens": [
                 {
                   "word": "che",
@@ -10105,7 +10105,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c5_l1",
               "original": "Ad ogni modo",
-              "literal": "Anyway",
+              "literal": "At any rate,",
               "tokens": [
                 {
                   "word": "Ad",
@@ -10161,7 +10161,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c5_l3",
               "original": "Guardate questo foglio!",
-              "literal": "Look at this sheet!",
+              "literal": "Look at this sheet of paper!",
               "tokens": [
                 {
                   "word": "Guardate",
@@ -10192,7 +10192,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c6_l1",
               "original": "(Numi! È il foglio",
-              "literal": "(Gods! It's the paper",
+              "literal": "(Gods! It's the letter",
               "tokens": [
                 {
                   "word": "Numi",
@@ -10262,7 +10262,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c7_l1",
               "original": "Cos'è codesto strepito?",
-              "literal": "What is this noise?",
+              "literal": "What is that noise?",
               "tokens": [
                 {
                   "word": "Cos'è",
@@ -10343,7 +10343,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c8_l1",
               "original": "Io non intesi niente.",
-              "literal": "I didn't understand anything.",
+              "literal": "I heard nothing.",
               "tokens": [
                 {
                   "word": "Io",
@@ -10380,7 +10380,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c9_l1",
               "original": "Convien che abbiate i gran pensieri in mente.",
-              "literal": "You need to have big thoughts in mind.",
+              "literal": "You must have weighty thoughts on your mind.",
               "tokens": [
                 {
                   "word": "Convien",
@@ -10441,7 +10441,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c10_l1",
               "original": "Di che?",
-              "literal": "Of what?",
+              "literal": "About what?",
               "tokens": [
                 {
                   "word": "Di",
@@ -10466,7 +10466,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c11_l1",
               "original": "Là v'è qualchuno.",
-              "literal": "There is someone there.",
+              "literal": "There's someone in there.",
               "tokens": [
                 {
                   "word": "Là",
@@ -10503,7 +10503,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c12_l1",
               "original": "Chi volete che sia?",
-              "literal": "Who do you want it to be?",
+              "literal": "Who do you think it is?",
               "tokens": [
                 {
                   "word": "Chi",
@@ -10540,7 +10540,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c13_l1",
               "original": "Io chiedo a voi.",
-              "literal": "I ask you.",
+              "literal": "I'm asking you.",
               "tokens": [
                 {
                   "word": "Io",
@@ -10571,7 +10571,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c13_l2",
               "original": "Io vengo in questo punto",
-              "literal": "I come to this point",
+              "literal": "I've just arrived this very moment.",
               "tokens": [
                 {
                   "word": "Io",
@@ -10614,7 +10614,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c14_l1",
               "original": "Ah sì, Susanna ... appunto...",
-              "literal": "Ah yes, Susanna... exactly...",
+              "literal": "Ah yes, Susanna... precisely...",
               "tokens": [
                 {
                   "word": "Ah",
@@ -10651,7 +10651,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c15_l1",
               "original": "Che passò mi diceste alla sua stanza!",
-              "literal": "What did you tell me happened in his room!",
+              "literal": "You told me she went to her room!",
               "tokens": [
                 {
                   "word": "Che",
@@ -10706,7 +10706,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c16_l1",
               "original": "Alla sua stanza, o qui - non vidi bene...",
-              "literal": "To his room, or here - I didn't see well...",
+              "literal": "To her room, or in here—I didn't see clearly...",
               "tokens": [
                 {
                   "word": "Alla",
@@ -10767,7 +10767,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c17_l1",
               "original": "Susanna! - E donde viene",
-              "literal": "Susanna! - And where does it come from?",
+              "literal": "Susanna! And how is it",
               "tokens": [
                 {
                   "word": "Susanna",
@@ -10798,7 +10798,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c17_l2",
               "original": "che siete sì turbata?",
-              "literal": "why are you so upset?",
+              "literal": "that you're so upset?",
               "tokens": [
                 {
                   "word": "che",
@@ -10835,7 +10835,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c18_l1",
               "original": "Per la mia cameriera?",
-              "literal": "For my maid?",
+              "literal": "Over my maid?",
               "tokens": [
                 {
                   "word": "Per",
@@ -10903,7 +10903,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c19_l2",
               "original": "ma turbata senz'altro.",
-              "literal": "but definitely upset.",
+              "literal": "but you're upset, no doubt about it.",
               "tokens": [
                 {
                   "word": "ma",
@@ -10959,7 +10959,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c20_l2",
               "original": "più che non turba me turba voi stesso.",
-              "literal": "more than it disturbs me, it disturbs you yourself.",
+              "literal": "upsets you yourself more than she upsets me.",
               "tokens": [
                 {
                   "word": "più",
@@ -11020,7 +11020,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c21_l1",
               "original": "È vero, è vero, e lo vedrete adesso.",
-              "literal": "It's true, it's true, and you'll see it now.",
+              "literal": "It's true, it's true, and you'll see it right now.",
               "tokens": [
                 {
                   "word": "È",
@@ -11083,7 +11083,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c22_l1",
               "original": "Susanna, or via, sortite,",
-              "literal": "Susanna, come now, get out,",
+              "literal": "Susanna, come on, come out,",
               "tokens": [
                 {
                   "word": "Susanna",
@@ -11114,7 +11114,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c22_l2",
               "original": "sortite, io così vo'.",
-              "literal": "get out, so I command.",
+              "literal": "come out, I command it.",
               "tokens": [
                 {
                   "word": "sortite",
@@ -11170,7 +11170,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c23_l2",
               "original": "Sortire ella non può.",
-              "literal": "She cannot escape.",
+              "literal": "She cannot come out.",
               "tokens": [
                 {
                   "word": "Sortire",
@@ -11207,7 +11207,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c24_l1",
               "original": "Cos'è codesta lite!",
-              "literal": "What is this argument!",
+              "literal": "What is this quarrel!",
               "tokens": [
                 {
                   "word": "Cos'è",
@@ -11269,7 +11269,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c25_l1",
               "original": "E chi vietarlo or osa?",
-              "literal": "And who dares to ban it now?",
+              "literal": "And who dares forbid it now?",
               "tokens": [
                 {
                   "word": "E",
@@ -11312,7 +11312,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c26_l1",
               "original": "Lo vieta l'onestà.",
-              "literal": "Honesty forbids it.",
+              "literal": "Modesty forbids it.",
               "tokens": [
                 {
                   "word": "Lo",
@@ -11343,7 +11343,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c26_l2",
               "original": "Un abito da sposa",
-              "literal": "A wedding dress",
+              "literal": "She is trying on",
               "tokens": [
                 {
                   "word": "Un",
@@ -11374,7 +11374,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c26_l3",
               "original": "provando ella si sta.",
-              "literal": "trying she is.",
+              "literal": "a wedding dress.",
               "tokens": [
                 {
                   "word": "provando",
@@ -11411,7 +11411,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c27_l1",
               "original": "Chiarissima è la cosa:",
-              "literal": "The thing is very clear:",
+              "literal": "The matter is crystal clear:",
               "tokens": [
                 {
                   "word": "Chiarissima",
@@ -11442,7 +11442,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c27_l2",
               "original": "l'amante qui sarà.",
-              "literal": "the lover here will be.",
+              "literal": "her lover must be in here.",
               "tokens": [
                 {
                   "word": "l",
@@ -11479,7 +11479,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c28_l1",
               "original": "Bruttissima è la cosa,",
-              "literal": "The thing is very bad,",
+              "literal": "The matter is very ugly,",
               "tokens": [
                 {
                   "word": "Bruttissima",
@@ -11510,7 +11510,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c28_l2",
               "original": "chi sa cosa sarà.",
-              "literal": "who knows what it will be.",
+              "literal": "who knows what will happen.",
               "tokens": [
                 {
                   "word": "chi",
@@ -11547,7 +11547,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c29_l1",
               "original": "Capisco qualche cosa,",
-              "literal": "I understand something,",
+              "literal": "I understand something of this,",
               "tokens": [
                 {
                   "word": "Capisco",
@@ -11572,7 +11572,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c29_l2",
               "original": "veggiamo come va.",
-              "literal": "Let's see how it goes.",
+              "literal": "let's see how it goes.",
               "tokens": [
                 {
                   "word": "veggiamo",
@@ -11603,7 +11603,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c30_l1",
               "original": "Dunque parlate almeno.",
-              "literal": "So at least talk.",
+              "literal": "Then speak at least.",
               "tokens": [
                 {
                   "word": "Dunque",
@@ -11628,7 +11628,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c30_l2",
               "original": "Susanna, se qui siete...",
-              "literal": "Susanna, if you are here...",
+              "literal": "Susanna, if you're in here...",
               "tokens": [
                 {
                   "word": "Susanna",
@@ -11665,7 +11665,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c31_l1",
               "original": "Nemmen, nemmen, nemmeno,",
-              "literal": "Not even, not even, not even,",
+              "literal": "Not a word, not a word, not a word,",
               "tokens": [
                 {
                   "word": "Nemmen",
@@ -11729,7 +11729,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c32_l1",
               "original": "Consorte mia, giudizio,",
-              "literal": "My wife, judgment,",
+              "literal": "My wife, use good sense,",
               "tokens": [
                 {
                   "word": "Consorte",
@@ -11754,7 +11754,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c32_l2",
               "original": "un scandalo, un disordine,",
-              "literal": "a scandal, a disorder,",
+              "literal": "let's avoid a scandal, a scene,",
               "tokens": [
                 {
                   "word": "un",
@@ -11785,7 +11785,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c32_l3",
               "original": "schiviam per carità!",
-              "literal": "let's dodge for goodness' sake!",
+              "literal": "for pity's sake!",
               "tokens": [
                 {
                   "word": "schiviam",
@@ -11816,7 +11816,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c33_l1",
               "original": "Oh cielo, un precipizio,",
-              "literal": "Oh dear, a precipice,",
+              "literal": "Oh heaven, a disaster,",
               "tokens": [
                 {
                   "word": "Oh",
@@ -11847,7 +11847,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c33_l2",
               "original": "un scandalo, un disordine,",
-              "literal": "a scandal, a disorder,",
+              "literal": "a scandal, a scene,",
               "tokens": [
                 {
                   "word": "un",
@@ -11878,7 +11878,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c33_l3",
               "original": "qui certo nascerà.",
-              "literal": "it will certainly be born here.",
+              "literal": "will surely happen here.",
               "tokens": [
                 {
                   "word": "qui",
@@ -11909,7 +11909,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c34_l1",
               "original": "Consorte mio, giudizio,",
-              "literal": "My consort, judgment,",
+              "literal": "My husband, use good sense,",
               "tokens": [
                 {
                   "word": "Consorte",
@@ -11934,7 +11934,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c34_l2",
               "original": "un scandalo, un disordine,",
-              "literal": "a scandal, a disorder,",
+              "literal": "let's avoid a scandal, a scene,",
               "tokens": [
                 {
                   "word": "un",
@@ -11965,7 +11965,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c34_l3",
               "original": "schiviam per carità!",
-              "literal": "let's dodge for goodness' sake!",
+              "literal": "for pity's sake!",
               "tokens": [
                 {
                   "word": "schiviam",
@@ -11996,7 +11996,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c35_l1",
               "original": "Dunque voi non aprite?",
-              "literal": "So you're not opening?",
+              "literal": "So you won't open?",
               "tokens": [
                 {
                   "word": "Dunque",
@@ -12058,7 +12058,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c36_l2",
               "original": "le mie camere aprir?",
-              "literal": "will my rooms open?",
+              "literal": "open my own rooms?",
               "tokens": [
                 {
                   "word": "le",
@@ -12095,7 +12095,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c37_l1",
               "original": "Ebben, lasciate,",
-              "literal": "Well, leave,",
+              "literal": "Very well, leave it,",
               "tokens": [
                 {
                   "word": "Ebben",
@@ -12114,7 +12114,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c37_l2",
               "original": "l'aprirem senza chiavi. Ehi, gente!",
-              "literal": "We'll open it without keys. Hey, folks!",
+              "literal": "we'll open it without keys. Hey, servants!",
               "tokens": [
                 {
                   "word": "l",
@@ -12163,7 +12163,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c38_l1",
               "original": "Come?",
-              "literal": "How?",
+              "literal": "What?",
               "tokens": [
                 {
                   "word": "Come",
@@ -12176,7 +12176,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c38_l2",
               "original": "Porreste a repentaglio",
-              "literal": "You would be putting yourself at risk",
+              "literal": "Would you put at risk",
               "tokens": [
                 {
                   "word": "Porreste",
@@ -12201,7 +12201,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c38_l3",
               "original": "d'una dama l'onore?",
-              "literal": "the honor of a lady?",
+              "literal": "a lady's honor?",
               "tokens": [
                 {
                   "word": "d",
@@ -12244,7 +12244,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c39_l1",
               "original": "È vero, io sbaglio.",
-              "literal": "It's true, I'm wrong.",
+              "literal": "It's true, I'm mistaken.",
               "tokens": [
                 {
                   "word": "È",
@@ -12275,7 +12275,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c39_l2",
               "original": "Posso senza rumore,",
-              "literal": "I can without noise,",
+              "literal": "I can, without noise,",
               "tokens": [
                 {
                   "word": "Posso",
@@ -12300,7 +12300,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c39_l3",
               "original": "senza scandalo alcun di nostra gente",
-              "literal": "without scandal to any of our people",
+              "literal": "without any scandal among our household,",
               "tokens": [
                 {
                   "word": "senza",
@@ -12343,7 +12343,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c39_l4",
               "original": "andar io stesso a prender l'occorrente.",
-              "literal": "I'll go and get what I need myself.",
+              "literal": "go myself to fetch what's needed.",
               "tokens": [
                 {
                   "word": "andar",
@@ -12392,7 +12392,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c39_l5",
               "original": "Attendete pur qui, ma perché in tutto",
-              "literal": "Wait here, but why in everything",
+              "literal": "Wait right here, but so that in every respect",
               "tokens": [
                 {
                   "word": "Attendete",
@@ -12441,7 +12441,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c39_l6",
               "original": "sia il mio dubbio distrutto anco le porte",
-              "literal": "let my doubt be destroyed even the doors",
+              "literal": "my doubt may be cleared, I will lock",
               "tokens": [
                 {
                   "word": "sia",
@@ -12496,7 +12496,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c39_l7",
               "original": "io prima chiuderò.",
-              "literal": "I'll close first.",
+              "literal": "the doors first.",
               "tokens": [
                 {
                   "word": "io",
@@ -12529,7 +12529,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c40_l1",
               "original": "(Che imprudenza!)",
-              "literal": "(How imprudent!)",
+              "literal": "(What imprudence!)",
               "tokens": [
                 {
                   "word": "Che",
@@ -12554,7 +12554,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c41_l1",
               "original": "Voi la condiscendenza",
-              "literal": "You condescension",
+              "literal": "You will have the kindness",
               "tokens": [
                 {
                   "word": "Voi",
@@ -12579,7 +12579,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c41_l2",
               "original": "di venir meco avrete.",
-              "literal": "you will have to come with me.",
+              "literal": "to come with me.",
               "tokens": [
                 {
                   "word": "di",
@@ -12610,7 +12610,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s3_c41_l3",
               "original": "Madama, eccovi il braccio, andiamo.",
-              "literal": "Madam, here's your arm, let's go.",
+              "literal": "Madam, here is my arm, let's go.",
               "tokens": [
                 {
                   "word": "Madama",
@@ -12726,7 +12726,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s4_c1_l1",
               "original": "Aprite, presto, aprite;",
-              "literal": "Open, quickly, open;",
+              "literal": "Open up, quickly, open up;",
               "tokens": [
                 {
                   "word": "Aprite",
@@ -12751,7 +12751,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s4_c1_l2",
               "original": "aprite, è la Susanna.",
-              "literal": "open, it's Susanna.",
+              "literal": "open up, it's Susanna.",
               "tokens": [
                 {
                   "word": "aprite",
@@ -12878,7 +12878,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s4_c2_l2",
               "original": "Che gran fatalità!",
-              "literal": "What a great fate!",
+              "literal": "What a terrible stroke of fate!",
               "tokens": [
                 {
                   "word": "Che",
@@ -12909,7 +12909,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s4_c3_l1",
               "original": "Partite, non tardate",
-              "literal": "Go, don't be late",
+              "literal": "Leave, don't delay",
               "tokens": [
                 {
                   "word": "Partite",
@@ -12934,7 +12934,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s4_c3_l2",
               "original": "di qua, di là.",
-              "literal": "here, there.",
+              "literal": "this way, that way.",
               "tokens": [
                 {
                   "word": "di",
@@ -13021,7 +13021,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s4_c3_l5",
               "original": "che mai, che mai sarà!",
-              "literal": "what ever, what never will be!",
+              "literal": "whatever, whatever will happen!",
               "tokens": [
                 {
                   "word": "che",
@@ -13066,7 +13066,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s4_c4_l1",
               "original": "Qui perdersi non giova.",
-              "literal": "There's no point in getting lost here.",
+              "literal": "Losing heart here does no good.",
               "tokens": [
                 {
                   "word": "Qui",
@@ -13146,7 +13146,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s4_c6_l1",
               "original": "Veggiamo un po' qui fuori.",
-              "literal": "Let's look out here for a bit.",
+              "literal": "Let's look outside here a moment.",
               "tokens": [
                 {
                   "word": "Veggiamo",
@@ -13183,7 +13183,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s4_c6_l2",
               "original": "Dà proprio nel giardino.",
-              "literal": "It looks right out into the garden.",
+              "literal": "It looks right onto the garden.",
               "tokens": [
                 {
                   "word": "Dà",
@@ -13241,7 +13241,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s4_c7_l2",
               "original": "Fermate per pietà!",
-              "literal": "Stop for mercy!",
+              "literal": "Stop, for pity's sake!",
               "tokens": [
                 {
                   "word": "Fermate",
@@ -13274,7 +13274,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s4_c8_l1",
               "original": "Un vaso o due di fiori,",
-              "literal": "A vase or two of flowers,",
+              "literal": "A flowerpot or two,",
               "tokens": [
                 {
                   "word": "Un",
@@ -13317,7 +13317,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s4_c8_l2",
               "original": "più mal non avverrà.",
-              "literal": "it won't happen anymore.",
+              "literal": "no worse harm will happen.",
               "tokens": [
                 {
                   "word": "più",
@@ -13356,7 +13356,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s4_c9_l1",
               "original": "Tropp'alto per un salto,",
-              "literal": "Too high for a leap,",
+              "literal": "Too high for a jump,",
               "tokens": [
                 {
                   "word": "Tropp'alto",
@@ -13387,7 +13387,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s4_c9_l2",
               "original": "fermate per pietà!",
-              "literal": "stop for mercy's sake!",
+              "literal": "stop, for pity's sake!",
               "tokens": [
                 {
                   "word": "fermate",
@@ -13420,7 +13420,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s4_c10_l1",
               "original": "Lasciami, pria di nuocerle",
-              "literal": "Leave me before I harm her",
+              "literal": "Let me go; rather than harm her",
               "tokens": [
                 {
                   "word": "Lasciami",
@@ -13451,7 +13451,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s4_c10_l2",
               "original": "nel fuoco volerei.",
-              "literal": "I would fly in the fire.",
+              "literal": "I would leap into the fire.",
               "tokens": [
                 {
                   "word": "nel",
@@ -13476,7 +13476,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s4_c10_l3",
               "original": "Abbraccio te per lei -",
-              "literal": "I embrace you for her",
+              "literal": "I embrace you for her—",
               "tokens": [
                 {
                   "word": "Abbraccio",
@@ -13546,7 +13546,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s4_c11_l1",
               "original": "Ei va a perire, oh Dei!",
-              "literal": "He is going to perish, oh Gods!",
+              "literal": "He's going to perish, oh gods!",
               "tokens": [
                 {
                   "word": "Ei",
@@ -13589,7 +13589,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s4_c11_l2",
               "original": "Fermate per pietà; fermate!",
-              "literal": "Stop for mercy; stop!",
+              "literal": "Stop, for pity's sake; stop!",
               "tokens": [
                 {
                   "word": "Fermate",
@@ -13626,7 +13626,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s4_c12_l1",
               "original": "Oh, guarda il demonietto! Come fugge!",
-              "literal": "Oh, look at the little devil! How he runs away!",
+              "literal": "Oh, look at the little devil! How he runs!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -13669,7 +13669,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s4_c12_l2",
               "original": "È già un miglio lontano.",
-              "literal": "It's already a mile away.",
+              "literal": "He's already a mile away.",
               "tokens": [
                 {
                   "word": "È",
@@ -13706,7 +13706,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s4_c12_l3",
               "original": "Ma non perdiamoci invano.",
-              "literal": "But let's not get lost in vain.",
+              "literal": "But let's not waste time in vain.",
               "tokens": [
                 {
                   "word": "Ma",
@@ -13762,7 +13762,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s4_c12_l5",
               "original": "venga poi lo smargiasso, io qui l'aspetto.",
-              "literal": "Then come the braggart, I'll wait for him here.",
+              "literal": "let the blusterer come then—I'll wait for him here.",
               "tokens": [
                 {
                   "word": "venga",
@@ -13834,7 +13834,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s5_c1_l1",
               "original": "Tutto è come il lasciai: volete dunque",
-              "literal": "Everything is as I left it: so you want",
+              "literal": "Everything is as I left it: will you then",
               "tokens": [
                 {
                   "word": "Tutto",
@@ -13883,7 +13883,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s5_c1_l2",
               "original": "aprir voi stessa, o deggio...",
-              "literal": "open yourself, oh I must...",
+              "literal": "open it yourself, or must I...",
               "tokens": [
                 {
                   "word": "aprir",
@@ -13976,7 +13976,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s5_c2_l3",
               "original": "Mi credete capace",
-              "literal": "You believe me capable",
+              "literal": "Do you think me capable",
               "tokens": [
                 {
                   "word": "Mi",
@@ -14001,7 +14001,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s5_c2_l4",
               "original": "di mancar al dover?",
-              "literal": "to fail in duty?",
+              "literal": "of failing in my duty?",
               "tokens": [
                 {
                   "word": "di",
@@ -14038,7 +14038,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s5_c3_l1",
               "original": "Come vi piace.",
-              "literal": "As you like it.",
+              "literal": "As you please.",
               "tokens": [
                 {
                   "word": "Come",
@@ -14088,7 +14088,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s5_c3_l3",
               "original": "chi v'è chiuso vedrò.",
-              "literal": "I'll see who's locked there.",
+              "literal": "I'll see who is locked in.",
               "tokens": [
                 {
                   "word": "chi",
@@ -14131,7 +14131,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s5_c4_l1",
               "original": "Sì, lo vedrete...",
-              "literal": "Yes, you will see it...",
+              "literal": "Yes, you'll see...",
               "tokens": [
                 {
                   "word": "Sì",
@@ -14156,7 +14156,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s5_c4_l2",
               "original": "Ma uditemi tranquillo.",
-              "literal": "But listen to me calmly.",
+              "literal": "But hear me out calmly.",
               "tokens": [
                 {
                   "word": "Ma",
@@ -14187,7 +14187,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s5_c5_l1",
               "original": "Non è dunque Susanna!",
-              "literal": "So it's not Susanna!",
+              "literal": "So it isn't Susanna!",
               "tokens": [
                 {
                   "word": "Non",
@@ -14224,7 +14224,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s5_c6_l1",
               "original": "No, ma invece è un oggetto",
-              "literal": "No, but instead it is an object",
+              "literal": "No, but instead it's someone",
               "tokens": [
                 {
                   "word": "No",
@@ -14267,7 +14267,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s5_c6_l2",
               "original": "che ragion di sospetto",
-              "literal": "what reason for suspicion",
+              "literal": "who shouldn't leave you",
               "tokens": [
                 {
                   "word": "che",
@@ -14298,7 +14298,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s5_c6_l3",
               "original": "non vi deve lasciar. Per questa sera...",
-              "literal": "he must not leave you. For this evening...",
+              "literal": "any reason for suspicion. For this evening...",
               "tokens": [
                 {
                   "word": "non",
@@ -14372,7 +14372,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s5_c6_l5",
               "original": "di far si disponeva... ed io vi giuro...",
-              "literal": "it was arranged to do... and I swear to you...",
+              "literal": "we were getting ready to play... and I swear to you...",
               "tokens": [
                 {
                   "word": "di",
@@ -14427,7 +14427,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s5_c6_l6",
               "original": "che l'onor... l'onestà...",
-              "literal": "that honor... honesty...",
+              "literal": "that honor... decency...",
               "tokens": [
                 {
                   "word": "che",
@@ -14470,7 +14470,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s5_c7_l1",
               "original": "Chi è dunque! Dite...",
-              "literal": "So who is he! Say...",
+              "literal": "Who is it then! Tell me...",
               "tokens": [
                 {
                   "word": "Chi",
@@ -14539,7 +14539,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s5_c8_l2",
               "original": "Ah, non ho cor!",
-              "literal": "Ah, I have no heart!",
+              "literal": "Ah, I don't have the heart!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -14595,7 +14595,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s5_c10_l1",
               "original": "È un fanciullo...",
-              "literal": "He's a boy...",
+              "literal": "It's a boy...",
               "tokens": [
                 {
                   "word": "È",
@@ -14626,7 +14626,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s5_c11_l1",
               "original": "Un fanciul!...",
-              "literal": "A child!...",
+              "literal": "A boy!...",
               "tokens": [
                 {
                   "word": "Un",
@@ -14676,7 +14676,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s5_c13_l1",
               "original": "(E mi farà il destino",
-              "literal": "(And fate will do me",
+              "literal": "(And will destiny make me",
               "tokens": [
                 {
                   "word": "E",
@@ -14756,7 +14756,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s5_c13_l3",
               "original": "Come? Non è partito? Scellerati!",
-              "literal": "How? Didn't he leave? Villains!",
+              "literal": "What? He hasn't left? Scoundrels!",
               "tokens": [
                 {
                   "word": "Come",
@@ -14793,7 +14793,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s5_c13_l4",
               "original": "Ecco i dubbi spiegati, ecco l'imbroglio,",
-              "literal": "Here are the doubts explained, here is the scam,",
+              "literal": "Here are my doubts explained, here is the plot,",
               "tokens": [
                 {
                   "word": "Ecco",
@@ -14842,7 +14842,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s5_c13_l5",
               "original": "ecco il raggiro, onde m'avverte il foglio.",
-              "literal": "Here's the scam the paper warns me about.",
+              "literal": "here is the intrigue the letter warned me about.",
               "tokens": [
                 {
                   "word": "ecco",
@@ -14912,7 +14912,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s6_c1_l1",
               "original": "Esci omai, garzon malnato,",
-              "literal": "Come out now, ill-fated boy,",
+              "literal": "Come out now, ill-born boy,",
               "tokens": [
                 {
                   "word": "Esci",
@@ -14977,7 +14977,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s6_c2_l1",
               "original": "Ah, signore, quel furore",
-              "literal": "Ah, sir, that fury",
+              "literal": "Ah, my lord, that fury",
               "tokens": [
                 {
                   "word": "Ah",
@@ -15008,7 +15008,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s6_c2_l2",
               "original": "per lui fammi il cor tremar.",
-              "literal": "for him make my heart tremble.",
+              "literal": "makes my heart tremble for him.",
               "tokens": [
                 {
                   "word": "per",
@@ -15057,7 +15057,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s6_c3_l1",
               "original": "E d'opporvi ancor osate?",
-              "literal": "And do you still dare to oppose it?",
+              "literal": "And you still dare to oppose me?",
               "tokens": [
                 {
                   "word": "E",
@@ -15125,7 +15125,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s6_c5_l1",
               "original": "Via parlate.",
-              "literal": "Come on, talk.",
+              "literal": "Come on, speak.",
               "tokens": [
                 {
                   "word": "Via",
@@ -15150,7 +15150,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s6_c6_l1",
               "original": "Giuro al ciel ch'ogni sospetto...",
-              "literal": "I swear to heaven that any suspicion...",
+              "literal": "I swear to heaven that every suspicion...",
               "tokens": [
                 {
                   "word": "Giuro",
@@ -15193,7 +15193,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s6_c6_l2",
               "original": "e lo stato in che il trovate...",
-              "literal": "and the state in which you find it...",
+              "literal": "and the state you'll find him in...",
               "tokens": [
                 {
                   "word": "e",
@@ -15242,7 +15242,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s6_c6_l3",
               "original": "sciolto il collo... nudo il petto...",
-              "literal": "loosened the neck... bare the chest...",
+              "literal": "collar undone... chest bare...",
               "tokens": [
                 {
                   "word": "sciolto",
@@ -15291,7 +15291,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s6_c7_l1",
               "original": "Sciolto il collo!",
-              "literal": "Loose your neck!",
+              "literal": "Collar undone!",
               "tokens": [
                 {
                   "word": "Sciolto",
@@ -15316,7 +15316,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s6_c7_l2",
               "original": "Nudo il petto! Seguitate!",
-              "literal": "Bare chest! Follow along!",
+              "literal": "Chest bare! Go on!",
               "tokens": [
                 {
                   "word": "Nudo",
@@ -15353,7 +15353,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s6_c8_l1",
               "original": "Per vestir femminee spoglie...",
-              "literal": "To dress bare females...",
+              "literal": "To put on women's clothes...",
               "tokens": [
                 {
                   "word": "Per",
@@ -15390,7 +15390,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s6_c9_l1",
               "original": "Ah comprendo, indegna moglie,",
-              "literal": "Ah I understand, unworthy wife,",
+              "literal": "Ah, I understand, unworthy wife,",
               "tokens": [
                 {
                   "word": "Ah",
@@ -15421,7 +15421,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s6_c9_l2",
               "original": "mi vo' tosto vendicar.",
-              "literal": "I want to take revenge soon.",
+              "literal": "I'll take revenge at once.",
               "tokens": [
                 {
                   "word": "mi",
@@ -15458,7 +15458,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s6_c10_l1",
               "original": "Mi fa torto quel trasporto,",
-              "literal": "That transport hurts me,",
+              "literal": "That outburst wrongs me,",
               "tokens": [
                 {
                   "word": "Mi",
@@ -15532,7 +15532,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s6_c11_l1",
               "original": "Qua la chiave!",
-              "literal": "Here is the key!",
+              "literal": "Give me the key!",
               "tokens": [
                 {
                   "word": "Qua",
@@ -15615,7 +15615,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s6_c13_l1",
               "original": "Non so niente.",
-              "literal": "I don't know anything.",
+              "literal": "I know nothing.",
               "tokens": [
                 {
                   "word": "Non",
@@ -15640,7 +15640,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s6_c13_l2",
               "original": "Va lontan dagl'occhi miei,",
-              "literal": "Go far from my eyes,",
+              "literal": "Get out of my sight,",
               "tokens": [
                 {
                   "word": "Va",
@@ -15671,7 +15671,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s6_c13_l3",
               "original": "un'infida, un'empia sei",
-              "literal": "you are treacherous, wicked",
+              "literal": "you are a faithless, wicked woman",
               "tokens": [
                 {
                   "word": "un",
@@ -15708,7 +15708,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s6_c13_l4",
               "original": "e mi cerchi d'infamar.",
-              "literal": "and you try to slander me.",
+              "literal": "and you seek to disgrace me.",
               "tokens": [
                 {
                   "word": "e",
@@ -15782,7 +15782,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s6_c15_l1",
               "original": "Non ascolto.",
-              "literal": "I don't listen.",
+              "literal": "I'm not listening.",
               "tokens": [
                 {
                   "word": "Non",
@@ -15838,7 +15838,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s6_c17_l1",
               "original": "Vel leggo in volto!",
-              "literal": "I can see it in your face!",
+              "literal": "I read it in your face!",
               "tokens": [
                 {
                   "word": "Vel",
@@ -15869,7 +15869,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s6_c17_l2",
               "original": "Mora, mora, e più non sia,",
-              "literal": "Mora, mora, and no more,",
+              "literal": "Let him die, let him die, and be no more,",
               "tokens": [
                 {
                   "word": "Mora",
@@ -15912,7 +15912,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s6_c17_l3",
               "original": "ria cagion del mio penar.",
-              "literal": "the cause of my suffering.",
+              "literal": "the wicked cause of my suffering.",
               "tokens": [
                 {
                   "word": "ria",
@@ -15986,7 +15986,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s6_c18_l2",
               "original": "qualche eccesso gli fa far.",
-              "literal": "makes him do some excess.",
+              "literal": "makes him go too far.",
               "tokens": [
                 {
                   "word": "qualche",
@@ -16076,7 +16076,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s7_c3_l1",
               "original": "Signore,",
-              "literal": "Lord,",
+              "literal": "My lord,",
               "tokens": [
                 {
                   "word": "Signore",
@@ -16089,7 +16089,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s7_c3_l2",
               "original": "cos'è quel stupore?",
-              "literal": "what is that amazement?",
+              "literal": "what is this astonishment?",
               "tokens": [
                 {
                   "word": "cos'è",
@@ -16164,7 +16164,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s7_c3_l5",
               "original": "quel paggio malnato,",
-              "literal": "that evil page,",
+              "literal": "that ill-born page,",
               "tokens": [
                 {
                   "word": "quel",
@@ -16189,7 +16189,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s7_c3_l6",
               "original": "vedetelo qua.",
-              "literal": "see it here.",
+              "literal": "look at him right here.",
               "tokens": [
                 {
                   "word": "vedetelo",
@@ -16214,7 +16214,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s7_c4_l1",
               "original": "(Che scola! La testa",
-              "literal": "(What a scene! My head",
+              "literal": "(What a lesson! My head",
               "tokens": [
                 {
                   "word": "Che",
@@ -16245,7 +16245,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s7_c4_l2",
               "original": "girando mi va.)",
-              "literal": "I feel like spinning.)",
+              "literal": "is spinning.)",
               "tokens": [
                 {
                   "word": "girando",
@@ -16276,7 +16276,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s7_c5_l1",
               "original": "(Che storia è mai questa,",
-              "literal": "(What kind of story is this,",
+              "literal": "(What story is this,",
               "tokens": [
                 {
                   "word": "Che",
@@ -16313,7 +16313,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s7_c5_l2",
               "original": "Susanna v'è là.)",
-              "literal": "Susanna is there.)",
+              "literal": "Susanna is in there.)",
               "tokens": [
                 {
                   "word": "Susanna",
@@ -16350,7 +16350,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s7_c6_l1",
               "original": "(Confusa han la testa,",
-              "literal": "(They have confused heads,",
+              "literal": "(Their heads are confused,",
               "tokens": [
                 {
                   "word": "Confusa",
@@ -16381,7 +16381,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s7_c6_l2",
               "original": "non san come va.)",
-              "literal": "I don't know how it goes.)",
+              "literal": "they don't know how it happened.)",
               "tokens": [
                 {
                   "word": "non",
@@ -16456,7 +16456,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s7_c8_l2",
               "original": "qui ascoso sarà.",
-              "literal": "it will be hidden here.",
+              "literal": "he must be hidden here.",
               "tokens": [
                 {
                   "word": "qui",
@@ -16487,7 +16487,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s7_c9_l1",
               "original": "Guardiamo, qui ascoso sarà.",
-              "literal": "Let's look, it will be hidden here.",
+              "literal": "Let's look, he must be hidden here.",
               "tokens": [
                 {
                   "word": "Guardiamo",
@@ -16597,7 +16597,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c2_l1",
               "original": "Più lieta, più franca,",
-              "literal": "Happier, more frank,",
+              "literal": "Be happier, be bolder,",
               "tokens": [
                 {
                   "word": "Più",
@@ -16628,7 +16628,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c2_l2",
               "original": "in salvo è di già.",
-              "literal": "he is already safe.",
+              "literal": "he's already safe.",
               "tokens": [
                 {
                   "word": "in",
@@ -16673,7 +16673,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c3_l1",
               "original": "Che sbaglio mai presi!",
-              "literal": "What a mistake you ever made!",
+              "literal": "What a mistake I made!",
               "tokens": [
                 {
                   "word": "Che",
@@ -16704,7 +16704,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c3_l2",
               "original": "Appena lo credo;",
-              "literal": "I hardly believe it;",
+              "literal": "I can scarcely believe it;",
               "tokens": [
                 {
                   "word": "Appena",
@@ -16729,7 +16729,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c3_l3",
               "original": "se a torto v'offesi",
-              "literal": "if I wrongly offend you",
+              "literal": "if I wrongly offended you",
               "tokens": [
                 {
                   "word": "se",
@@ -16766,7 +16766,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c3_l4",
               "original": "perdono vi chiedo;",
-              "literal": "I ask you for forgiveness;",
+              "literal": "I beg your pardon;",
               "tokens": [
                 {
                   "word": "perdono",
@@ -16791,7 +16791,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c3_l5",
               "original": "ma far burla simile",
-              "literal": "but make a similar joke",
+              "literal": "but playing such a trick",
               "tokens": [
                 {
                   "word": "ma",
@@ -16822,7 +16822,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c3_l6",
               "original": "è poi crudeltà.",
-              "literal": "then it is cruelty.",
+              "literal": "is cruelty indeed.",
               "tokens": [
                 {
                   "word": "è",
@@ -16903,7 +16903,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c3_l9",
               "original": "non mertan pietà.",
-              "literal": "They don't deserve pity.",
+              "literal": "deserve no pity.",
               "tokens": [
                 {
                   "word": "non",
@@ -16992,7 +16992,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c6_l1",
               "original": "Vel giuro.",
-              "literal": "I swear.",
+              "literal": "I swear it to you.",
               "tokens": [
                 {
                   "word": "Vel",
@@ -17030,7 +17030,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c7_l2",
               "original": "Son l'empia, l'infida",
-              "literal": "I am the wicked, the treacherous",
+              "literal": "I am the wicked, faithless woman",
               "tokens": [
                 {
                   "word": "Son",
@@ -17067,7 +17067,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c7_l3",
               "original": "che ognora v'inganna.",
-              "literal": "which always deceives you.",
+              "literal": "who always deceives you.",
               "tokens": [
                 {
                   "word": "che",
@@ -17104,7 +17104,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c8_l1",
               "original": "Quell'ira, Susanna,",
-              "literal": "That anger, Susanna,",
+              "literal": "Help me calm",
               "tokens": [
                 {
                   "word": "Quell",
@@ -17129,7 +17129,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c8_l2",
               "original": "m'aita a calmar.",
-              "literal": "it helps me to calm down.",
+              "literal": "that anger, Susanna.",
               "tokens": [
                 {
                   "word": "m",
@@ -17166,7 +17166,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c9_l1",
               "original": "Così si condanna",
-              "literal": "Thus he is condemned",
+              "literal": "Thus is condemned",
               "tokens": [
                 {
                   "word": "Così",
@@ -17191,7 +17191,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c9_l2",
               "original": "chi può sospettar.",
-              "literal": "who can suspect.",
+              "literal": "anyone who dares to suspect.",
               "tokens": [
                 {
                   "word": "chi",
@@ -17222,7 +17222,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c10_l1",
               "original": "Adunque la fede",
-              "literal": "Therefore faith",
+              "literal": "So then, the fidelity",
               "tokens": [
                 {
                   "word": "Adunque",
@@ -17278,7 +17278,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c10_l3",
               "original": "sì fiera mercede",
-              "literal": "yes fair reward",
+              "literal": "had to expect",
               "tokens": [
                 {
                   "word": "sì",
@@ -17303,7 +17303,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c10_l4",
               "original": "doveva sperar?",
-              "literal": "should he have hoped?",
+              "literal": "so cruel a reward?",
               "tokens": [
                 {
                   "word": "doveva",
@@ -17328,7 +17328,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c11_l1",
               "original": "Signora!",
-              "literal": "Lady!",
+              "literal": "My lady!",
               "tokens": [
                 {
                   "word": "Signora",
@@ -17366,7 +17366,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c13_l1",
               "original": "Crudele!",
-              "literal": "Cruel!",
+              "literal": "Cruel man!",
               "tokens": [
                 {
                   "word": "Crudele",
@@ -17379,7 +17379,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c13_l2",
               "original": "Più quella non sono;",
-              "literal": "I am no longer that;",
+              "literal": "I am no longer her;",
               "tokens": [
                 {
                   "word": "Più",
@@ -17410,7 +17410,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c13_l3",
               "original": "ma il misero oggetto",
-              "literal": "but the miserable object",
+              "literal": "but the wretched object",
               "tokens": [
                 {
                   "word": "ma",
@@ -17466,7 +17466,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c13_l5",
               "original": "che avete diletto",
-              "literal": "that you have enjoyed",
+              "literal": "whom you take delight",
               "tokens": [
                 {
                   "word": "che",
@@ -17491,7 +17491,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c13_l6",
               "original": "di far disperar.",
-              "literal": "to make you despair.",
+              "literal": "in driving to despair.",
               "tokens": [
                 {
                   "word": "di",
@@ -17543,7 +17543,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c14_l2",
               "original": "son troppo punito,",
-              "literal": "I'm too punished,",
+              "literal": "I am punished too much,",
               "tokens": [
                 {
                   "word": "son",
@@ -17568,7 +17568,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c14_l3",
               "original": "abbiate pietà.",
-              "literal": "have mercy.",
+              "literal": "have pity.",
               "tokens": [
                 {
                   "word": "abbiate",
@@ -17612,7 +17612,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c15_l2",
               "original": "è troppo punito,",
-              "literal": "he is too punished,",
+              "literal": "he is punished too much,",
               "tokens": [
                 {
                   "word": "è",
@@ -17637,7 +17637,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c15_l3",
               "original": "abbiate pietà.",
-              "literal": "have mercy.",
+              "literal": "have pity.",
               "tokens": [
                 {
                   "word": "abbiate",
@@ -17662,7 +17662,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c16_l1",
               "original": "Soffrir sì gran torto",
-              "literal": "To suffer such a great wrong",
+              "literal": "This soul cannot bear",
               "tokens": [
                 {
                   "word": "Soffrir",
@@ -17693,7 +17693,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c16_l2",
               "original": "quest'alma non sa.",
-              "literal": "this soul does not know.",
+              "literal": "so great a wrong.",
               "tokens": [
                 {
                   "word": "quest",
@@ -17730,7 +17730,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c17_l1",
               "original": "Ma il paggio rinchiuso?",
-              "literal": "But the locked up page?",
+              "literal": "But the page locked inside?",
               "tokens": [
                 {
                   "word": "Ma",
@@ -17767,7 +17767,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c18_l1",
               "original": "Fu sol per provarvi.",
-              "literal": "It was just to try.",
+              "literal": "It was only to test you.",
               "tokens": [
                 {
                   "word": "Fu",
@@ -17804,7 +17804,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c19_l1",
               "original": "Ma i tremiti, i palpiti?",
-              "literal": "But the tremors, the palpitations?",
+              "literal": "But the trembling, the palpitations?",
               "tokens": [
                 {
                   "word": "Ma",
@@ -17847,7 +17847,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c20_l1",
               "original": "Fu sol per burlarvi.",
-              "literal": "It was just to make fun of you.",
+              "literal": "It was only to fool you.",
               "tokens": [
                 {
                   "word": "Fu",
@@ -17884,7 +17884,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c21_l1",
               "original": "Ma un foglio sì barbaro?",
-              "literal": "But such a barbaric sheet?",
+              "literal": "But so cruel a letter?",
               "tokens": [
                 {
                   "word": "Ma",
@@ -17952,7 +17952,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c21_l3",
               "original": "Di Figaro è il foglio,",
-              "literal": "It is the sheet of Figaro,",
+              "literal": "The letter is Figaro's,",
               "tokens": [
                 {
                   "word": "Di",
@@ -17989,7 +17989,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c21_l4",
               "original": "e a voi per Basilio.",
-              "literal": "and to you for Basilio.",
+              "literal": "and sent to you through Basilio.",
               "tokens": [
                 {
                   "word": "e",
@@ -18032,7 +18032,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c22_l1",
               "original": "Ah perfidi! Io voglio...",
-              "literal": "Ah treacherous! I want...",
+              "literal": "Ah, traitors! I want...",
               "tokens": [
                 {
                   "word": "Ah",
@@ -18094,7 +18094,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c22_l3",
               "original": "Perdono non merta",
-              "literal": "Forgiveness is not worth it",
+              "literal": "He deserves no pardon",
               "tokens": [
                 {
                   "word": "Perdono",
@@ -18119,7 +18119,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c22_l4",
               "original": "chi agli altri nol da.",
-              "literal": "who doesn't give it to others.",
+              "literal": "who grants none to others.",
               "tokens": [
                 {
                   "word": "chi",
@@ -18162,7 +18162,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c23_l1",
               "original": "Ebben, se vi piace",
-              "literal": "Well, if you like it",
+              "literal": "Well, if it pleases you,",
               "tokens": [
                 {
                   "word": "Ebben",
@@ -18193,7 +18193,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c23_l2",
               "original": "comune è la pace;",
-              "literal": "common is peace;",
+              "literal": "peace is made for all;",
               "tokens": [
                 {
                   "word": "comune",
@@ -18224,7 +18224,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c23_l3",
               "original": "Rosina inflessibile",
-              "literal": "Inflexible Rosina",
+              "literal": "Rosina will not be",
               "tokens": [
                 {
                   "word": "Rosina",
@@ -18243,7 +18243,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c23_l4",
               "original": "con me non sarà.",
-              "literal": "it won't be with me.",
+              "literal": "unyielding with me.",
               "tokens": [
                 {
                   "word": "con",
@@ -18280,7 +18280,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c24_l1",
               "original": "Ah quanto, Susanna,",
-              "literal": "Oh how much, Susanna,",
+              "literal": "Ah, Susanna, how",
               "tokens": [
                 {
                   "word": "Ah",
@@ -18305,7 +18305,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c24_l2",
               "original": "son dolce di core!",
-              "literal": "I am sweet at heart!",
+              "literal": "soft-hearted I am!",
               "tokens": [
                 {
                   "word": "son",
@@ -18336,7 +18336,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c24_l3",
               "original": "Di donne al furore",
-              "literal": "Of women in fury",
+              "literal": "Who will ever believe",
               "tokens": [
                 {
                   "word": "Di",
@@ -18367,7 +18367,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c24_l4",
               "original": "chi più crederà?",
-              "literal": "who will believe anymore?",
+              "literal": "a woman's anger again?",
               "tokens": [
                 {
                   "word": "chi",
@@ -18398,7 +18398,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c25_l1",
               "original": "Cogl'uomin, signora,",
-              "literal": "With the man, lady,",
+              "literal": "With men, my lady,",
               "tokens": [
                 {
                   "word": "Cogl'uomin",
@@ -18417,7 +18417,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c25_l2",
               "original": "girate, volgete,",
-              "literal": "turn, turn,",
+              "literal": "turn and twist as you may,",
               "tokens": [
                 {
                   "word": "girate",
@@ -18436,7 +18436,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c25_l3",
               "original": "vedrete che ognora",
-              "literal": "you will see that every time",
+              "literal": "you'll see that always",
               "tokens": [
                 {
                   "word": "vedrete",
@@ -18461,7 +18461,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c25_l4",
               "original": "si cade poi là.",
-              "literal": "you then fall there.",
+              "literal": "one falls right back there.",
               "tokens": [
                 {
                   "word": "si",
@@ -18517,7 +18517,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c27_l1",
               "original": "Ingrato!",
-              "literal": "Ungrateful!",
+              "literal": "Ungrateful man!",
               "tokens": [
                 {
                   "word": "Ingrato",
@@ -18536,7 +18536,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c28_l1",
               "original": "Ho torto, e mi pento.",
-              "literal": "I was wrong, and I regret it.",
+              "literal": "I am wrong, and I repent.",
               "tokens": [
                 {
                   "word": "Ho",
@@ -18641,7 +18641,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c28_l4",
               "original": "quest'alma a conoscermi/conoscerla/conoscervi",
-              "literal": "this soul to know me/know her/know you",
+              "literal": "this soul will be able to learn",
               "tokens": [
                 {
                   "word": "quest",
@@ -18672,7 +18672,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s8_c28_l5",
               "original": "apprender potrà.",
-              "literal": "will be able to learn.",
+              "literal": "to know me/her/you.",
               "tokens": [
                 {
                   "word": "apprender",
@@ -18706,7 +18706,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c1_l1",
               "original": "Signori, di fuori",
-              "literal": "Gentlemen, outside",
+              "literal": "My lords, outside",
               "tokens": [
                 {
                   "word": "Signori",
@@ -18731,7 +18731,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c1_l2",
               "original": "son già i suonatori.",
-              "literal": "they are already the musicians.",
+              "literal": "the musicians are already here.",
               "tokens": [
                 {
                   "word": "son",
@@ -18762,7 +18762,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c1_l3",
               "original": "Le trombe sentite,",
-              "literal": "The trumpets heard,",
+              "literal": "Hear the trumpets,",
               "tokens": [
                 {
                   "word": "Le",
@@ -18787,7 +18787,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c1_l4",
               "original": "i pifferi udite, tra canti, tra balli",
-              "literal": "you hear the pipes, between songs, between dances",
+              "literal": "listen to the fifes; amid the songs and dances",
               "tokens": [
                 {
                   "word": "i",
@@ -18861,7 +18861,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c1_l6",
               "original": "corriamo, voliamo",
-              "literal": "we run, we fly",
+              "literal": "let us run, let us fly",
               "tokens": [
                 {
                   "word": "corriamo",
@@ -18880,7 +18880,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c1_l7",
               "original": "le nozze a compir.",
-              "literal": "the wedding to be completed.",
+              "literal": "to complete the wedding.",
               "tokens": [
                 {
                   "word": "le",
@@ -18956,7 +18956,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c3_l1",
               "original": "La turba m'aspetta",
-              "literal": "The crowd awaits me",
+              "literal": "The crowd is waiting for me.",
               "tokens": [
                 {
                   "word": "La",
@@ -18993,7 +18993,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c4_l1",
               "original": "Un dubbio toglietemi",
-              "literal": "Remove one doubt from me",
+              "literal": "Clear up a doubt for me",
               "tokens": [
                 {
                   "word": "Un",
@@ -19086,7 +19086,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c4_l4",
               "original": "La cosa è scabrosa;",
-              "literal": "The thing is scabrous;",
+              "literal": "The matter is thorny;",
               "tokens": [
                 {
                   "word": "La",
@@ -19117,7 +19117,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c4_l5",
               "original": "com'ha da finir!",
-              "literal": "how is it going to end!",
+              "literal": "how will it end!",
               "tokens": [
                 {
                   "word": "com'ha",
@@ -19148,7 +19148,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c5_l1",
               "original": "(Con arte le carte",
-              "literal": "(Artfully the cards",
+              "literal": "(Skillfully we must",
               "tokens": [
                 {
                   "word": "Con",
@@ -19179,7 +19179,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c5_l2",
               "original": "convien qui scoprir.)",
-              "literal": "It's worth finding out here.)",
+              "literal": "uncover the cards here.)",
               "tokens": [
                 {
                   "word": "convien",
@@ -19229,7 +19229,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c5_l4",
               "original": "questo foglio chi vergò?",
-              "literal": "Who wrote this paper?",
+              "literal": "who wrote this letter?",
               "tokens": [
                 {
                   "word": "questo",
@@ -19268,7 +19268,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c6_l1",
               "original": "Nol conosco...",
-              "literal": "I don't know him...",
+              "literal": "I don't know it...",
               "tokens": [
                 {
                   "word": "Nol",
@@ -19330,7 +19330,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c6_l3",
               "original": "Nol conosci?",
-              "literal": "Don't you know him?",
+              "literal": "You don't know it?",
               "tokens": [
                 {
                   "word": "Nol",
@@ -19386,7 +19386,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c8_l1",
               "original": "E nol desti a Don Basilio...",
-              "literal": "And you didn't give it to Don Basilio...",
+              "literal": "And didn't you give it to Don Basilio...",
               "tokens": [
                 {
                   "word": "E",
@@ -19435,7 +19435,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c9_l1",
               "original": "Per recarlo...",
-              "literal": "To bring it...",
+              "literal": "To deliver...",
               "tokens": [
                 {
                   "word": "Per",
@@ -19460,7 +19460,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c10_l1",
               "original": "Tu c'intendi...",
-              "literal": "Do you understand...",
+              "literal": "You understand us...",
               "tokens": [
                 {
                   "word": "Tu",
@@ -19491,7 +19491,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c11_l1",
               "original": "Oibò, oibò.",
-              "literal": "Fie, fie.",
+              "literal": "Oh no, oh no.",
               "tokens": [
                 {
                   "word": "Oibò",
@@ -19516,7 +19516,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c12_l1",
               "original": "E non sai del damerino...",
-              "literal": "And you don't know about the dandy...",
+              "literal": "And don't you know about the young dandy...",
               "tokens": [
                 {
                   "word": "E",
@@ -19559,7 +19559,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c13_l1",
               "original": "Che stasera nel giardino...",
-              "literal": "That tonight in the garden...",
+              "literal": "Who this evening in the garden...",
               "tokens": [
                 {
                   "word": "Che",
@@ -19658,7 +19658,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c16_l1",
               "original": "Cerchi invan difesa e scusa",
-              "literal": "You search in vain for defense and apology",
+              "literal": "In vain you seek defense and excuse,",
               "tokens": [
                 {
                   "word": "Cerchi",
@@ -19695,7 +19695,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c16_l2",
               "original": "il tuo ceffo già t'accusa,",
-              "literal": "your face already accuses you,",
+              "literal": "your mug already accuses you,",
               "tokens": [
                 {
                   "word": "il",
@@ -19738,7 +19738,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c16_l3",
               "original": "vedo ben che vuoi mentir.",
-              "literal": "I can see you want to lie.",
+              "literal": "I see clearly you want to lie.",
               "tokens": [
                 {
                   "word": "vedo",
@@ -19781,7 +19781,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c17_l1",
               "original": "Mente il ceffo, io già non mento.",
-              "literal": "The guy lies, I already don't lie.",
+              "literal": "My mug lies, I'm not lying.",
               "tokens": [
                 {
                   "word": "Mente",
@@ -19861,7 +19861,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c17_l3",
               "original": "Il talento aguzzi invano",
-              "literal": "The talent sharpened in vain",
+              "literal": "You sharpen your wit in vain,",
               "tokens": [
                 {
                   "word": "Il",
@@ -19892,7 +19892,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c17_l4",
               "original": "palesato abbiam l'arcano,",
-              "literal": "we have revealed the mystery,",
+              "literal": "we've revealed the secret,",
               "tokens": [
                 {
                   "word": "palesato",
@@ -19923,7 +19923,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c17_l5",
               "original": "non v'è nulla da ridir.",
-              "literal": "there is nothing to complain about.",
+              "literal": "there's nothing left to say.",
               "tokens": [
                 {
                   "word": "non",
@@ -20022,7 +20022,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c20_l1",
               "original": "Dunque accordi?",
-              "literal": "So agreements?",
+              "literal": "So you agree?",
               "tokens": [
                 {
                   "word": "Dunque",
@@ -20097,7 +20097,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c21_l3",
               "original": "Eh via, chetati, balordo,",
-              "literal": "Come on, calm down, you fool,",
+              "literal": "Come on, shut up, you blockhead,",
               "tokens": [
                 {
                   "word": "Eh",
@@ -20128,7 +20128,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c21_l4",
               "original": "la burletta ha da finir.",
-              "literal": "the joke has to end.",
+              "literal": "the farce must end.",
               "tokens": [
                 {
                   "word": "la",
@@ -20196,7 +20196,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c22_l2",
               "original": "e all'usanza teatrale",
-              "literal": "and theatrical custom",
+              "literal": "and in theatrical fashion,",
               "tokens": [
                 {
                   "word": "e",
@@ -20227,7 +20227,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c22_l3",
               "original": "un'azion matrimoniale",
-              "literal": "a matrimonial action",
+              "literal": "we'll have a wedding scene",
               "tokens": [
                 {
                   "word": "un",
@@ -20252,7 +20252,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c22_l4",
               "original": "le faremo ora seguir.",
-              "literal": "we will now follow them.",
+              "literal": "follow now.",
               "tokens": [
                 {
                   "word": "le",
@@ -20320,7 +20320,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c22_l6",
               "original": "Deh signor, nol contrastate,",
-              "literal": "Ah sir, don't oppose him,",
+              "literal": "Oh my lord, don't oppose it,",
               "tokens": [
                 {
                   "word": "Deh",
@@ -20351,7 +20351,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c22_l7",
               "original": "consolate i lor/miei desir.",
-              "literal": "console their/my desires.",
+              "literal": "grant their/my wishes.",
               "tokens": [
                 {
                   "word": "consolate",
@@ -20409,7 +20409,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s9_c23_l2",
               "original": "Quanto tardi a comparir!)",
-              "literal": "How late to appear!)",
+              "literal": "How slow you are to appear!)",
               "tokens": [
                 {
                   "word": "Quanto",
@@ -20455,7 +20455,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c1_l1",
               "original": "Ah, signor...signor...",
-              "literal": "Ah, mister...mister...",
+              "literal": "Ah, my lord... my lord...",
               "tokens": [
                 {
                   "word": "Ah",
@@ -20480,7 +20480,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c2_l1",
               "original": "Cosa è stato?...",
-              "literal": "What was it?...",
+              "literal": "What happened?...",
               "tokens": [
                 {
                   "word": "Cosa",
@@ -20603,7 +20603,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c3_l3",
               "original": "Cosa dici, cos'hai, cosa è nato?",
-              "literal": "What do you say, what do you have, what was born?",
+              "literal": "What are you saying, what's wrong, what happened?",
               "tokens": [
                 {
                   "word": "Cosa",
@@ -20714,7 +20714,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c4_l3",
               "original": "Via, parla, di', su.",
-              "literal": "Come on, speak, say, come on.",
+              "literal": "Come on, speak, tell us, out with it.",
               "tokens": [
                 {
                   "word": "Via",
@@ -20794,7 +20794,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c5_l2",
               "original": "mille cose ogni dì gittar veggio,",
-              "literal": "I see a thousand things thrown away every day,",
+              "literal": "I see a thousand things thrown down every day,",
               "tokens": [
                 {
                   "word": "mille",
@@ -20837,7 +20837,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c5_l3",
               "original": "e poc'anzi, può darsi di peggio,",
-              "literal": "and just now, it could be worse,",
+              "literal": "and just now, could anything be worse,",
               "tokens": [
                 {
                   "word": "e",
@@ -20880,7 +20880,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c5_l4",
               "original": "vidi un uom, signor mio, gittar giù.",
-              "literal": "I saw a man, my lord, throw down.",
+              "literal": "I saw a man, my lord, thrown down.",
               "tokens": [
                 {
                   "word": "vidi",
@@ -20993,7 +20993,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c8_l1",
               "original": "In giardino?",
-              "literal": "In the garden?",
+              "literal": "Into the garden?",
               "tokens": [
                 {
                   "word": "In",
@@ -21062,7 +21062,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c9_l3",
               "original": "Figaro, all'erta.",
-              "literal": "Figaro, be alert.",
+              "literal": "Figaro, on your guard.",
               "tokens": [
                 {
                   "word": "Figaro",
@@ -21095,7 +21095,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c10_l1",
               "original": "Cosa sento!",
-              "literal": "What do I feel!",
+              "literal": "What do I hear!",
               "tokens": [
                 {
                   "word": "Cosa",
@@ -21151,7 +21151,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c10_l3",
               "original": "Costui ci sconcerta,",
-              "literal": "He baffles us,",
+              "literal": "This fellow is ruining everything,",
               "tokens": [
                 {
                   "word": "Costui",
@@ -21176,7 +21176,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c10_l4",
               "original": "quel briaco che viene far qui?",
-              "literal": "What is that drunk doing here?",
+              "literal": "what's that drunkard coming here for?",
               "tokens": [
                 {
                   "word": "quel",
@@ -21225,7 +21225,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c11_l1",
               "original": "Dunque un uom... ma dov'è, dov'è gito?",
-              "literal": "So a man... but where is he, where has he gone?",
+              "literal": "So a man... but where is he, where did he go?",
               "tokens": [
                 {
                   "word": "Dunque",
@@ -21282,7 +21282,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c12_l1",
               "original": "Ratto, ratto, il birbone è fuggito",
-              "literal": "Quickly, quickly, the rascal has escaped",
+              "literal": "Quick as a flash, the scoundrel fled",
               "tokens": [
                 {
                   "word": "Ratto",
@@ -21325,7 +21325,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c12_l2",
               "original": "e ad un tratto di vista m'uscì.",
-              "literal": "and suddenly he went out of my sight.",
+              "literal": "and suddenly disappeared from my sight.",
               "tokens": [
                 {
                   "word": "e",
@@ -21386,7 +21386,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c13_l1",
               "original": "Sai che il paggio...",
-              "literal": "Do you know that the page...",
+              "literal": "You know that the page...",
               "tokens": [
                 {
                   "word": "Sai",
@@ -21425,7 +21425,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c14_l1",
               "original": "So tutto, lo vidi.",
-              "literal": "I know everything, I saw it.",
+              "literal": "I know everything, I saw him.",
               "tokens": [
                 {
                   "word": "So",
@@ -21456,7 +21456,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c14_l2",
               "original": "Ah, ah, ah!",
-              "literal": "Ah, ah, ah!",
+              "literal": "Ha, ha, ha!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -21489,7 +21489,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c15_l1",
               "original": "Taci là.",
-              "literal": "Shut up there.",
+              "literal": "Be quiet there.",
               "tokens": [
                 {
                   "word": "Taci",
@@ -21541,7 +21541,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c17_l1",
               "original": "Tu sei cotto dal sorger del dì.",
-              "literal": "You are cooked from daybreak.",
+              "literal": "You've been drunk since sunrise.",
               "tokens": [
                 {
                   "word": "Tu",
@@ -21598,7 +21598,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c18_l1",
               "original": "Or ripetimi: un uom dal balcone...",
-              "literal": "Now repeat me: a man from the balcony...",
+              "literal": "Now repeat to me: a man from the balcony...",
               "tokens": [
                 {
                   "word": "Or",
@@ -21674,7 +21674,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c20_l1",
               "original": "In giardino...",
-              "literal": "In the garden...",
+              "literal": "Into the garden...",
               "tokens": [
                 {
                   "word": "In",
@@ -21699,7 +21699,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c21_l1",
               "original": "In giardino...",
-              "literal": "In the garden...",
+              "literal": "Into the garden...",
               "tokens": [
                 {
                   "word": "In",
@@ -21755,7 +21755,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c21_l3",
               "original": "Ma, signore, se in lui parla il vino!",
-              "literal": "But, sir, if the wine speaks in him!",
+              "literal": "But, my lord, it's the wine talking in him!",
               "tokens": [
                 {
                   "word": "Ma",
@@ -21816,7 +21816,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c22_l1",
               "original": "Segui pure, né in volto il vedesti?",
-              "literal": "Follow along, didn't you see his face?",
+              "literal": "Go on anyway; didn't you see his face?",
               "tokens": [
                 {
                   "word": "Segui",
@@ -21929,7 +21929,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c23_l3",
               "original": "Olá, Figaro, ascolta!",
-              "literal": "Olá, Figaro, listen!",
+              "literal": "Hey, Figaro, listen!",
               "tokens": [
                 {
                   "word": "Olá",
@@ -22005,7 +22005,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c24_l2",
               "original": "per tre soldi far tanto tumulto!",
-              "literal": "for three pennies to make such a fuss!",
+              "literal": "making such a fuss over three cents!",
               "tokens": [
                 {
                   "word": "per",
@@ -22048,7 +22048,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c24_l3",
               "original": "Giacché il fatto non può star occulto,",
-              "literal": "Since the fact cannot be hidden,",
+              "literal": "Since the fact can't stay hidden,",
               "tokens": [
                 {
                   "word": "Giacché",
@@ -22097,7 +22097,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c24_l4",
               "original": "sono io stesso saltato di lì.",
-              "literal": "I jumped from there myself.",
+              "literal": "it was I myself who jumped from there.",
               "tokens": [
                 {
                   "word": "sono",
@@ -22148,7 +22148,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c25_l1",
               "original": "Chi? Voi stesso?",
-              "literal": "Who? Yourself?",
+              "literal": "Who? You yourself?",
               "tokens": [
                 {
                   "word": "Chi",
@@ -22204,7 +22204,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c25_l3",
               "original": "Che testa! Che ingegno!",
-              "literal": "What a head! What ingenuity!",
+              "literal": "What a head! What wit!",
               "tokens": [
                 {
                   "word": "Che",
@@ -22241,7 +22241,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c26_l1",
               "original": "Che stupor!",
-              "literal": "How amazing!",
+              "literal": "What astonishment!",
               "tokens": [
                 {
                   "word": "Che",
@@ -22268,7 +22268,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c27_l1",
               "original": "Chi? Voi stesso?",
-              "literal": "Who? Yourself?",
+              "literal": "Who? You yourself?",
               "tokens": [
                 {
                   "word": "Chi",
@@ -22301,7 +22301,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c28_l1",
               "original": "Già creder nol posso.",
-              "literal": "I can't believe it already.",
+              "literal": "I certainly can't believe it.",
               "tokens": [
                 {
                   "word": "Già",
@@ -22338,7 +22338,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c29_l1",
               "original": "Come mai diventaste sì grosso?",
-              "literal": "How come you got so big?",
+              "literal": "How did you ever get so big?",
               "tokens": [
                 {
                   "word": "Come",
@@ -22426,7 +22426,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c30_l1",
               "original": "A chi salta succede così.",
-              "literal": "This is what happens to those who jump.",
+              "literal": "That's what happens to someone who jumps.",
               "tokens": [
                 {
                   "word": "A",
@@ -22469,7 +22469,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c31_l1",
               "original": "Chi'l direbbe.",
-              "literal": "Who'd say.",
+              "literal": "Who would have said it.",
               "tokens": [
                 {
                   "word": "Chi'l",
@@ -22591,7 +22591,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c33_l1",
               "original": "A me parve il ragazzo.",
-              "literal": "He looked like the boy to me.",
+              "literal": "To me it looked like the boy.",
               "tokens": [
                 {
                   "word": "A",
@@ -22634,7 +22634,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c34_l1",
               "original": "Cherubin!",
-              "literal": "Cherubin!",
+              "literal": "Cherubino!",
               "tokens": [
                 {
                   "word": "Cherubin",
@@ -22678,7 +22678,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c34_l3",
               "original": "Maledetto!",
-              "literal": "Cursed!",
+              "literal": "Curses!",
               "tokens": [
                 {
                   "word": "Maledetto",
@@ -22697,7 +22697,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c35_l1",
               "original": "Esso appunto",
-              "literal": "Exactly it",
+              "literal": "That's right,",
               "tokens": [
                 {
                   "word": "Esso",
@@ -22759,7 +22759,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c35_l3",
               "original": "da Siviglia ov'ei forse sarà.",
-              "literal": "from Seville where he may be.",
+              "literal": "from Seville where he probably is now.",
               "tokens": [
                 {
                   "word": "da",
@@ -22802,7 +22802,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c36_l1",
               "original": "Questo no, questo no, che il cavallo",
-              "literal": "Not this, not this, that the horse",
+              "literal": "Not that, not that, for the horse",
               "tokens": [
                 {
                   "word": "Questo",
@@ -22851,7 +22851,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c36_l2",
               "original": "io non vidi saltare di là.",
-              "literal": "I didn't see him jump from there.",
+              "literal": "I didn't see jump from there.",
               "tokens": [
                 {
                   "word": "io",
@@ -22900,7 +22900,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c37_l1",
               "original": "Che pazienza! Finiam questo ballo!",
-              "literal": "What patience! Let's finish this dance!",
+              "literal": "What patience! Let's end this farce!",
               "tokens": [
                 {
                   "word": "Che",
@@ -22968,7 +22968,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c37_l3",
               "original": "Come mai, giusto ciel, finirà?",
-              "literal": "Why, heaven forbid, will it end?",
+              "literal": "How on earth, just heaven, will this end?",
               "tokens": [
                 {
                   "word": "Come",
@@ -23088,7 +23088,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c41_l1",
               "original": "Il timor...",
-              "literal": "The fear...",
+              "literal": "Fear...",
               "tokens": [
                 {
                   "word": "Il",
@@ -23113,7 +23113,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c42_l1",
               "original": "Che timor",
-              "literal": "What a fear",
+              "literal": "What fear?",
               "tokens": [
                 {
                   "word": "Che",
@@ -23138,7 +23138,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c43_l1",
               "original": "Là rinchiuso",
-              "literal": "Locked up there",
+              "literal": "Shut in there",
               "tokens": [
                 {
                   "word": "Là",
@@ -23188,7 +23188,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c43_l3",
               "original": "Tippe tappe, un sussurro fuor d'uso...",
-              "literal": "Tap, tap, an unusual whisper...",
+              "literal": "Tap-tap, an unusual commotion...",
               "tokens": [
                 {
                   "word": "Tippe",
@@ -23268,7 +23268,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c43_l5",
               "original": "saltai giù dal terrore confuso...",
-              "literal": "I jumped down in confused terror...",
+              "literal": "I jumped down, bewildered with terror...",
               "tokens": [
                 {
                   "word": "saltai",
@@ -23305,7 +23305,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c43_l6",
               "original": "e stravolto m'ho un nervo del pie'!",
-              "literal": "and I have a nerve in my foot!",
+              "literal": "and I sprained a tendon in my foot!",
               "tokens": [
                 {
                   "word": "e",
@@ -23368,7 +23368,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c44_l1",
               "original": "Vostre dunque saran queste carte",
-              "literal": "These cards will therefore be yours",
+              "literal": "Then these papers must be yours",
               "tokens": [
                 {
                   "word": "Vostre",
@@ -23405,7 +23405,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c44_l2",
               "original": "che perdeste...",
-              "literal": "that you lost...",
+              "literal": "that you dropped...",
               "tokens": [
                 {
                   "word": "che",
@@ -23432,7 +23432,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c45_l1",
               "original": "Olà, porgile a me.",
-              "literal": "Hey, give them to me.",
+              "literal": "Hey, hand them to me.",
               "tokens": [
                 {
                   "word": "Olà",
@@ -23471,7 +23471,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c46_l1",
               "original": "Sono in trappola.",
-              "literal": "I'm trapped.",
+              "literal": "I'm in a trap.",
               "tokens": [
                 {
                   "word": "Sono",
@@ -23527,7 +23527,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c46_l3",
               "original": "Figaro, all'erta.",
-              "literal": "Figaro, be alert.",
+              "literal": "Figaro, on your guard.",
               "tokens": [
                 {
                   "word": "Figaro",
@@ -23560,7 +23560,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c47_l1",
               "original": "Dite un po', questo foglio cos'è?",
-              "literal": "Tell me, what is this sheet?",
+              "literal": "Tell me, what is this paper?",
               "tokens": [
                 {
                   "word": "Dite",
@@ -23611,7 +23611,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c48_l1",
               "original": "Tosto, tosto ... ne ho tanti - aspettate.",
-              "literal": "Quickly, quickly... I have so many of them - wait.",
+              "literal": "Right away, right away... I have so many—wait.",
               "tokens": [
                 {
                   "word": "Tosto",
@@ -23662,7 +23662,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c49_l1",
               "original": "Sarà forse il sommario de' debiti.",
-              "literal": "It will perhaps be the summary of debts.",
+              "literal": "Maybe it's the summary of his debts.",
               "tokens": [
                 {
                   "word": "Sarà",
@@ -23761,7 +23761,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c51_l2",
               "original": "E tu lascialo; e parti.",
-              "literal": "And you leave him; and leave.",
+              "literal": "And you leave him; and go.",
               "tokens": [
                 {
                   "word": "E",
@@ -23835,7 +23835,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c51_l4",
               "original": "Lascialo/Lasciami, e parti.",
-              "literal": "Leave him/Leave me, and leave.",
+              "literal": "Leave him/me, and go.",
               "tokens": [
                 {
                   "word": "Lascialo/Lasciami",
@@ -23868,7 +23868,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c52_l1",
               "original": "Parto, sì, ma se torno a trovarti...",
-              "literal": "I'm leaving, yes, but if I come back to see you...",
+              "literal": "I'm going, yes, but if I come back to find you...",
               "tokens": [
                 {
                   "word": "Parto",
@@ -23923,7 +23923,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c53_l1",
               "original": "Vanne, vanne, non temo di te.",
-              "literal": "Go, go, I'm not afraid of you.",
+              "literal": "Go on, go on, I'm not afraid of you.",
               "tokens": [
                 {
                   "word": "Vanne",
@@ -24044,7 +24044,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c56_l1",
               "original": "Giusti Dei, la patente!",
-              "literal": "Righteous Gods, the commission!",
+              "literal": "Just gods, the commission!",
               "tokens": [
                 {
                   "word": "Giusti",
@@ -24202,7 +24202,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c59_l1",
               "original": "Per che fare?",
-              "literal": "For what to do?",
+              "literal": "To do what with?",
               "tokens": [
                 {
                   "word": "Per",
@@ -24233,7 +24233,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c60_l1",
               "original": "Vi manca..",
-              "literal": "You miss it...",
+              "literal": "It's missing...",
               "tokens": [
                 {
                   "word": "Vi",
@@ -24258,7 +24258,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c61_l1",
               "original": "Vi manca?",
-              "literal": "Do you miss it?",
+              "literal": "It's missing?",
               "tokens": [
                 {
                   "word": "Vi",
@@ -24337,7 +24337,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c64_l1",
               "original": "Rispondi.",
-              "literal": "Reply.",
+              "literal": "Answer.",
               "tokens": [
                 {
                   "word": "Rispondi",
@@ -24424,7 +24424,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c67_l1",
               "original": "È l'usanza di porvi il suggello.",
-              "literal": "It is the custom of placing the seal on it.",
+              "literal": "It's the custom to put the seal on it.",
               "tokens": [
                 {
                   "word": "È",
@@ -24479,7 +24479,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c68_l1",
               "original": "(Questo birbo mi toglie il cervello,",
-              "literal": "(This rascal takes my brains away,",
+              "literal": "(This rascal is driving me out of my mind,",
               "tokens": [
                 {
                   "word": "Questo",
@@ -24645,7 +24645,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c68_l5",
               "original": "più non avvi naufragio per me.)",
-              "literal": "no more shipwreck for me.)",
+              "literal": "there is no more shipwreck for me.)",
               "tokens": [
                 {
                   "word": "più",
@@ -24696,7 +24696,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c69_l1",
               "original": "(Sbuffa invano e la terra calpesta;",
-              "literal": "(He puffs in vain and tramples the earth;",
+              "literal": "(He snorts in vain and stamps the ground;",
               "tokens": [
                 {
                   "word": "Sbuffa",
@@ -24739,7 +24739,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c69_l2",
               "original": "poverino ne sa men di me.)",
-              "literal": "poor guy knows less than me.)",
+              "literal": "poor fellow knows even less than I do.)",
               "tokens": [
                 {
                   "word": "poverino",
@@ -24788,7 +24788,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c70_l1",
               "original": "(Son venuti a vendicarmi",
-              "literal": "(They have come to avenge me",
+              "literal": "(They've come to avenge me,",
               "tokens": [
                 {
                   "word": "Son",
@@ -24820,7 +24820,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c70_l2",
               "original": "io mi sento a consolar.)",
-              "literal": "I feel like consoling.)",
+              "literal": "I feel consoled.)",
               "tokens": [
                 {
                   "word": "io",
@@ -24894,7 +24894,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c70_l4",
               "original": "(Son venuti a sconcertarmi",
-              "literal": "(They came to disconcerte me",
+              "literal": "(They've come to thwart us,",
               "tokens": [
                 {
                   "word": "Son",
@@ -24925,7 +24925,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c70_l5",
               "original": "qual rimedio ritrovar?)",
-              "literal": "what remedy can I find?)",
+              "literal": "what remedy can we find?)",
               "tokens": [
                 {
                   "word": "qual",
@@ -24956,7 +24956,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c71_l1",
               "original": "Son tre stolidi, tre pazzi,",
-              "literal": "They are three fools, three madmen,",
+              "literal": "They're three fools, three madmen,",
               "tokens": [
                 {
                   "word": "Son",
@@ -24993,7 +24993,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c71_l2",
               "original": "cosa mai vengono a far?",
-              "literal": "what on earth do they come to do?",
+              "literal": "what on earth are they coming to do?",
               "tokens": [
                 {
                   "word": "cosa",
@@ -25038,7 +25038,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c72_l1",
               "original": "Pian pianin, senza schiamazzi",
-              "literal": "Slowly, without fuss",
+              "literal": "Quietly, quietly, without uproar",
               "tokens": [
                 {
                   "word": "Pian",
@@ -25069,7 +25069,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c72_l2",
               "original": "dica ognun quel che gli par.",
-              "literal": "let everyone say what they like.",
+              "literal": "let each one say what they please.",
               "tokens": [
                 {
                   "word": "dica",
@@ -25118,7 +25118,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c73_l1",
               "original": "Un impegno nuziale",
-              "literal": "A wedding commitment",
+              "literal": "A marriage engagement",
               "tokens": [
                 {
                   "word": "Un",
@@ -25143,7 +25143,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c73_l2",
               "original": "ha costui con me contratto.",
-              "literal": "he has a contract with me.",
+              "literal": "this fellow contracted with me.",
               "tokens": [
                 {
                   "word": "ha",
@@ -25217,7 +25217,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c73_l4",
               "original": "deva meco effettuar.",
-              "literal": "must carry it out with me.",
+              "literal": "he must fulfill with me.",
               "tokens": [
                 {
                   "word": "deva",
@@ -25279,7 +25279,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c73_l6",
               "original": "Come! Come!",
-              "literal": "How! As!",
+              "literal": "What! What!",
               "tokens": [
                 {
                   "word": "Come",
@@ -25304,7 +25304,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c74_l1",
               "original": "Olà, silenzio!",
-              "literal": "Hey, silence!",
+              "literal": "Hey there, silence!",
               "tokens": [
                 {
                   "word": "Olà",
@@ -25323,7 +25323,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c74_l2",
               "original": "Io son qui per giudicar.",
-              "literal": "I'm here to judge.",
+              "literal": "I am here to judge.",
               "tokens": [
                 {
                   "word": "Io",
@@ -25366,7 +25366,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c75_l1",
               "original": "Io da lei scelto avvocato",
-              "literal": "I chose her lawyer",
+              "literal": "Chosen by her as her lawyer,",
               "tokens": [
                 {
                   "word": "Io",
@@ -25403,7 +25403,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c75_l2",
               "original": "vengo a far le sue difese,",
-              "literal": "I come to defend him,",
+              "literal": "I come to make her defense,",
               "tokens": [
                 {
                   "word": "vengo",
@@ -25446,7 +25446,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c75_l3",
               "original": "le legittime pretese,",
-              "literal": "legitimate claims,",
+              "literal": "her legitimate claims",
               "tokens": [
                 {
                   "word": "le",
@@ -25471,7 +25471,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c75_l4",
               "original": "io qui vengo a palesar.",
-              "literal": "I come here to reveal myself.",
+              "literal": "I come here to lay bare.",
               "tokens": [
                 {
                   "word": "io",
@@ -25576,7 +25576,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c76_l1",
               "original": "Olà, silenzio!",
-              "literal": "Hey, silence!",
+              "literal": "Hey there, silence!",
               "tokens": [
                 {
                   "word": "Olà",
@@ -25595,7 +25595,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c76_l2",
               "original": "Io son qui per giudicar.",
-              "literal": "I'm here to judge.",
+              "literal": "I am here to judge.",
               "tokens": [
                 {
                   "word": "Io",
@@ -25638,7 +25638,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c77_l1",
               "original": "Io, com'uom al mondo cognito",
-              "literal": "I, as a man in the known world",
+              "literal": "I, as a man known to the world,",
               "tokens": [
                 {
                   "word": "Io",
@@ -25675,7 +25675,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c77_l2",
               "original": "vengo qui per testimonio",
-              "literal": "I come here to testify",
+              "literal": "come here as a witness",
               "tokens": [
                 {
                   "word": "vengo",
@@ -25706,7 +25706,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c77_l3",
               "original": "del promesso matrimonio",
-              "literal": "of the promised marriage",
+              "literal": "to the promised marriage",
               "tokens": [
                 {
                   "word": "del",
@@ -25731,7 +25731,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c77_l4",
               "original": "con prestanza di danar.",
-              "literal": "with the prowess of money.",
+              "literal": "with a loan of money.",
               "tokens": [
                 {
                   "word": "con",
@@ -25799,7 +25799,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c77_l6",
               "original": "Son tre matti.",
-              "literal": "They are three crazy people.",
+              "literal": "They're three madmen.",
               "tokens": [
                 {
                   "word": "Son",
@@ -25830,7 +25830,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c78_l1",
               "original": "Olà, silenzio! Lo vedremo,",
-              "literal": "Hey, silence! We'll see it,",
+              "literal": "Hey there, silence! We'll see,",
               "tokens": [
                 {
                   "word": "Olà",
@@ -25861,7 +25861,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c78_l2",
               "original": "il contratto leggeremo,",
-              "literal": "we will read the contract,",
+              "literal": "we'll read the contract,",
               "tokens": [
                 {
                   "word": "il",
@@ -25886,7 +25886,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c78_l3",
               "original": "tutto in ordin deve andar.",
-              "literal": "everything must go in order.",
+              "literal": "everything must proceed in order.",
               "tokens": [
                 {
                   "word": "tutto",
@@ -25991,7 +25991,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c78_l6",
               "original": "disperata/o, sbalordita/o.",
-              "literal": "desperate, stunned.",
+              "literal": "desperate, bewildered.",
               "tokens": [
                 {
                   "word": "disperata/o",
@@ -26010,7 +26010,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c78_l7",
               "original": "Certo un diavol dell'inferno",
-              "literal": "Certainly a devil from hell",
+              "literal": "Surely a devil from hell",
               "tokens": [
                 {
                   "word": "Certo",
@@ -26047,7 +26047,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c78_l8",
               "original": "qui li ha fatti capitar.",
-              "literal": "he made them happen here.",
+              "literal": "made them turn up here.",
               "tokens": [
                 {
                   "word": "qui",
@@ -26084,7 +26084,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c78_l9",
               "original": "MARCELLINA, BASILIO, BARTOLO ed IL CONT",
-              "literal": "MARCELLINA, BASILIO, BARTOLO and CONT",
+              "literal": "MARCELLINA, BASILIO, BARTOLO and THE COUNT",
               "tokens": [
                 {
                   "word": "MARCELLINA",
@@ -26127,7 +26127,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c78_l10",
               "original": "Che bel colpo, che bel caso!",
-              "literal": "What a beautiful shot, what a beautiful case!",
+              "literal": "What a fine stroke, what a fine turn of events!",
               "tokens": [
                 {
                   "word": "Che",
@@ -26170,7 +26170,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c78_l11",
               "original": "È cresciuto a tutti il naso,",
-              "literal": "Everyone's nose has grown,",
+              "literal": "Everyone's nose has grown long,",
               "tokens": [
                 {
                   "word": "È",
@@ -26213,7 +26213,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c78_l12",
               "original": "qualche nume a noi propizio",
-              "literal": "some deity favorable to us",
+              "literal": "some god favorable to us",
               "tokens": [
                 {
                   "word": "qualche",
@@ -26250,7 +26250,7 @@ export const nozzeDiFigaroAct2: Act = {
             {
               "id": "a2_s10_c78_l13",
               "original": "qui ci/li ha fatti capitar.\n",
-              "literal": "He made us/them happen here.",
+              "literal": "made us/them turn up here.",
               "tokens": [
                 {
                   "word": "qui",

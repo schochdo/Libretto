@@ -2684,7 +2684,7 @@ export const aidaAct1: Act = {
             {
               "id": "a1_s1_c14_l1",
               "original": "Ohimè! di guerra fremere",
-              "literal": "Alas! to rage with war",
+              "literal": "Oh no! to rage with war",
               "tokens": [
                 {
                   "word": "Ohimè",
@@ -3209,7 +3209,7 @@ export const aidaAct1: Act = {
             {
               "id": "a1_s1_c21_l1",
               "original": "(Trema che il ver m'apprenda",
-              "literal": "Tremble lest the truth reveal to me",
+              "literal": "Tremble in case the truth is revealed to me",
               "tokens": [
                 {
                   "word": "Trema",
@@ -3710,7 +3710,7 @@ export const aidaAct1: Act = {
             {
               "id": "a1_s1_c25_l3",
               "original": "Ah! trema che il ver m'apprenda",
-              "literal": "Ah! tremble lest the truth reveal to me",
+              "literal": "Ah! tremble in case the truth is revealed to me",
               "tokens": [
                 {
                   "word": "Ah",
@@ -9038,7 +9038,7 @@ export const aidaAct1: Act = {
             {
               "id": "a1_s2_c7_l2",
               "original": "Onde ebbe luce il sol, ah!",
-              "literal": "Whence the sun shone, ah!",
+              "literal": "Where the sun shone, ah!",
               "tokens": [
                 {
                   "word": "Onde",

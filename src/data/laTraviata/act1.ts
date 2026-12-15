@@ -20,7 +20,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s1_c1_l1",
               "original": "Dell'invito trascorsa è già l'ora",
-              "literal": "The hour of the invitation has already passed",
+              "literal": "The hour of the invitation has already passed.",
               "tokens": [
                 {
                   "word": "Dell",
@@ -69,7 +69,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s1_c1_l2",
               "original": "Voi tardaste",
-              "literal": "You were late",
+              "literal": "You are late.",
               "tokens": [
                 {
                   "word": "Voi",
@@ -94,7 +94,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s1_c2_l1",
               "original": "Giocammo da Flora.",
-              "literal": "We played at Flora's.",
+              "literal": "We were playing cards at Flora's.",
               "tokens": [
                 {
                   "word": "Giocammo",
@@ -119,7 +119,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s1_c2_l2",
               "original": "E giocando quell'ore volar.",
-              "literal": "And playing, those hours flew by.",
+              "literal": "And while playing, those hours flew by.",
               "tokens": [
                 {
                   "word": "E",
@@ -162,7 +162,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s1_c3_l1",
               "original": "Flora, amici, la notte che resta",
-              "literal": "Flora, friends, the remaining night",
+              "literal": "Flora, my friends, make the rest of the night",
               "tokens": [
                 {
                   "word": "Flora",
@@ -205,7 +205,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s1_c3_l2",
               "original": "D'altre gioie qui fate brillar",
-              "literal": "Let other joys shine here",
+              "literal": "shine here with other joys;",
               "tokens": [
                 {
                   "word": "D",
@@ -248,7 +248,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s1_c3_l3",
               "original": "Fra le tazze è più viva la festa",
-              "literal": "Between the cups the party is more lively",
+              "literal": "among the cups the party is livelier.",
               "tokens": [
                 {
                   "word": "Fra",
@@ -348,7 +348,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s1_c5_l1",
               "original": "Lo voglio;",
-              "literal": "I want it;",
+              "literal": "I want to;",
               "tokens": [
                 {
                   "word": "Lo",
@@ -367,7 +367,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s1_c5_l2",
               "original": "Al piacere m'affido, ed io soglio",
-              "literal": "I trust in pleasure, and I am used to it",
+              "literal": "I entrust myself to pleasure, and I am used to",
               "tokens": [
                 {
                   "word": "Al",
@@ -416,7 +416,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s1_c5_l3",
               "original": "Col tal farmaco i mali sopir.",
-              "literal": "With this medicine I will soothe the evils.",
+              "literal": "soothing my ills with such a remedy.",
               "tokens": [
                 {
                   "word": "Col",
@@ -465,7 +465,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s1_c6_l1",
               "original": "Sì, la vita s'addoppia al gioir.",
-              "literal": "Yes, life doubles with joy.",
+              "literal": "Yes, life doubles in joy.",
               "tokens": [
                 {
                   "word": "Sì",
@@ -529,7 +529,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c1_l1",
               "original": "In Alfredo Germont, o signora,",
-              "literal": "In Alfredo Germont, oh lady,",
+              "literal": "In Alfredo Germont, my lady,",
               "tokens": [
                 {
                   "word": "In",
@@ -566,7 +566,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c1_l2",
               "original": "Ecco un altro che molto vi onora;",
-              "literal": "Here is another that greatly honors you;",
+              "literal": "here is another who honors you greatly;",
               "tokens": [
                 {
                   "word": "Ecco",
@@ -615,7 +615,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c1_l3",
               "original": "Pochi amici a lui simili sono.",
-              "literal": "There are few friends like him.",
+              "literal": "few friends are like him.",
               "tokens": [
                 {
                   "word": "Pochi",
@@ -666,7 +666,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c2_l1",
               "original": "Mio Visconte, mercé di tal dono.",
-              "literal": "My Viscount, thanks to this gift.",
+              "literal": "My Viscount, thank you for such a gift.",
               "tokens": [
                 {
                   "word": "Mio",
@@ -717,7 +717,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c3_l1",
               "original": "Caro Alfredo",
-              "literal": "Dear Alfredo",
+              "literal": "Dear Alfredo.",
               "tokens": [
                 {
                   "word": "Caro",
@@ -742,7 +742,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c4_l1",
               "original": "Marchese",
-              "literal": "Marquis",
+              "literal": "Marquis.",
               "tokens": [
                 {
                   "word": "Marchese",
@@ -788,7 +788,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c5_l2",
               "original": "L'amistà qui s'intreccia al diletto.",
-              "literal": "Friendship here is intertwined with delight.",
+              "literal": "friendship here intertwines with delight.",
               "tokens": [
                 {
                   "word": "L",
@@ -876,7 +876,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c6_l2",
               "original": "Miei cari sedete:",
-              "literal": "My dears, sit down:",
+              "literal": "My dear friends, sit down:",
               "tokens": [
                 {
                   "word": "Miei",
@@ -901,7 +901,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c6_l3",
               "original": "È al convito che s'apre ogni cor.",
-              "literal": "It is at the banquet that every heart opens.",
+              "literal": "it is at the banquet that every heart opens.",
               "tokens": [
                 {
                   "word": "È",
@@ -964,7 +964,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c7_l1",
               "original": "Ben diceste le cure segrete",
-              "literal": "Well you said: secret cares",
+              "literal": "Well said! Secret cares",
               "tokens": [
                 {
                   "word": "Ben",
@@ -1001,7 +1001,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c7_l2",
               "original": "Fuga sempre l'amico licor.",
-              "literal": "the friendly liquor always dispels.",
+              "literal": "are always chased away by friendly wine.",
               "tokens": [
                 {
                   "word": "Fuga",
@@ -1091,7 +1091,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c9_l1",
               "original": "Scherzate?",
-              "literal": "Are you kidding?",
+              "literal": "Are you joking?",
               "tokens": [
                 {
                   "word": "Scherzate",
@@ -1159,7 +1159,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c10_l2",
               "original": "Qui volò, di voi chiese.",
-              "literal": "Here he flew, he asked about you.",
+              "literal": "he flew here and asked about you.",
               "tokens": [
                 {
                   "word": "Qui",
@@ -1202,7 +1202,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c11_l1",
               "original": "Cessate.",
-              "literal": "Cease.",
+              "literal": "Stop.",
               "tokens": [
                 {
                   "word": "Cessate",
@@ -1258,7 +1258,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c12_l1",
               "original": "Non v'inganno.",
-              "literal": "I don't deceive you.",
+              "literal": "I am not deceiving you.",
               "tokens": [
                 {
                   "word": "Non",
@@ -1289,7 +1289,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c13_l1",
               "original": "Vero è dunque? onde è ciò?",
-              "literal": "So is it true? whence comes this?",
+              "literal": "Is it true then? How is that?",
               "tokens": [
                 {
                   "word": "Vero",
@@ -1435,7 +1435,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c15_l2",
               "original": "Voi Barone, feste altrettanto",
-              "literal": "You, Baron, did you do as much",
+              "literal": "You, Baron, did you do as much?",
               "tokens": [
                 {
                   "word": "Voi",
@@ -1474,7 +1474,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c16_l1",
               "original": "Vi conosco da un anno soltanto.",
-              "literal": "I've only known you for a year.",
+              "literal": "I have known you for only a year.",
               "tokens": [
                 {
                   "word": "Vi",
@@ -1523,7 +1523,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c17_l1",
               "original": "Ed ei solo da qualche minuto.",
-              "literal": "And he's only been there for a few minutes.",
+              "literal": "And he only for a few minutes.",
               "tokens": [
                 {
                   "word": "Ed",
@@ -1572,7 +1572,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c18_l1",
               "original": "Meglio fora se aveste taciuto.",
-              "literal": "It would be better if you had remained silent.",
+              "literal": "It would have been better if you had kept quiet.",
               "tokens": [
                 {
                   "word": "Meglio",
@@ -1617,7 +1617,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c19_l1",
               "original": "Mi è increscioso quel giovin",
-              "literal": "That young man is annoying to me",
+              "literal": "That young man is annoying to me.",
               "tokens": [
                 {
                   "word": "Mi",
@@ -1675,7 +1675,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c20_l2",
               "original": "A me invece simpatico egli è.",
-              "literal": "However, he is nice to me.",
+              "literal": "To me, on the contrary, he is likable.",
               "tokens": [
                 {
                   "word": "A",
@@ -1724,7 +1724,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c21_l1",
               "original": "E tu dunque non apri più bocca?",
-              "literal": "So you don't open your mouth anymore?",
+              "literal": "And so you don't open your mouth anymore?",
               "tokens": [
                 {
                   "word": "E",
@@ -1781,7 +1781,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c22_l1",
               "original": "È a madama che scuoterlo tocca",
-              "literal": "It's the lady's turn to rouse him",
+              "literal": "It's up to Madame to stir him.",
               "tokens": [
                 {
                   "word": "È",
@@ -1877,7 +1877,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c24_l1",
               "original": "E ch'io bramo",
-              "literal": "And what I long for",
+              "literal": "And whom I long for",
               "tokens": [
                 {
                   "word": "E",
@@ -1908,7 +1908,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c24_l2",
               "original": "immortal come quella.",
-              "literal": "immortal like that.",
+              "literal": "immortal like her.",
               "tokens": [
                 {
                   "word": "immortal",
@@ -1941,7 +1941,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c25_l1",
               "original": "Beviamo.",
-              "literal": "Let's drink.",
+              "literal": "Let us drink.",
               "tokens": [
                 {
                   "word": "Beviamo",
@@ -1960,7 +1960,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c26_l1",
               "original": "O barone, né un verso, né un viva",
-              "literal": "O baron, not a verse, not a cheer",
+              "literal": "O Baron, neither a verse nor a toast",
               "tokens": [
                 {
                   "word": "O",
@@ -2015,7 +2015,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c26_l2",
               "original": "Troverete in quest'ora giuliva?",
-              "literal": "Will you find in this joyful hour?",
+              "literal": "will you find in this joyful hour?",
               "tokens": [
                 {
                   "word": "Troverete",
@@ -2052,7 +2052,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c26_l3",
               "original": "Dunque a te",
-              "literal": "So to you",
+              "literal": "Then over to you.",
               "tokens": [
                 {
                   "word": "Dunque",
@@ -2122,7 +2122,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c28_l1",
               "original": "L'estro",
-              "literal": "The inspiration",
+              "literal": "Inspiration",
               "tokens": [
                 {
                   "word": "L",
@@ -2141,7 +2141,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c28_l2",
               "original": "Non m'arride",
-              "literal": "Does not smile upon me",
+              "literal": "does not smile on me.",
               "tokens": [
                 {
                   "word": "Non",
@@ -2215,7 +2215,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c30_l1",
               "original": "Vi fia grato?",
-              "literal": "Will it please you?",
+              "literal": "Would it please you?",
               "tokens": [
                 {
                   "word": "Vi",
@@ -2318,7 +2318,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c33_l1",
               "original": "Dunque attenti",
-              "literal": "Then pay attention",
+              "literal": "Then pay attention.",
               "tokens": [
                 {
                   "word": "Dunque",
@@ -2381,7 +2381,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c35_l1",
               "original": "Libiam ne' lieti calici",
-              "literal": "Let us drink from the joyful chalices,",
+              "literal": "Let us drink from the joyful chalices",
               "tokens": [
                 {
                   "word": "Libiam",
@@ -2413,7 +2413,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c35_l2",
               "original": "Che la bellezza infiora,",
-              "literal": "which beauty adorns with flowers,",
+              "literal": "that beauty adorns with flowers,",
               "tokens": [
                 {
                   "word": "Che",
@@ -2475,7 +2475,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c35_l4",
               "original": "S'inebri a voluttà.",
-              "literal": "intoxicate itself with delight.",
+              "literal": "grow intoxicated with pleasure.",
               "tokens": [
                 {
                   "word": "S'",
@@ -2507,7 +2507,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c35_l5",
               "original": "Libiam ne' dolci fremiti",
-              "literal": "Let us drink amid the sweet thrills",
+              "literal": "Let us drink in the sweet thrills",
               "tokens": [
                 {
                   "word": "Libiam",
@@ -2569,7 +2569,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c35_l7",
               "original": "Poiché quell'occhio al core",
-              "literal": "for that eye directly to the heart",
+              "literal": "since that eye goes",
               "tokens": [
                 {
                   "word": "Poiché",
@@ -2606,7 +2606,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c35_l8",
               "original": "Onnipotente va.",
-              "literal": "strikes all-powerfully.",
+              "literal": "all-powerful to the heart.",
               "tokens": [
                 {
                   "word": "Onnipotente",
@@ -2626,7 +2626,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c35_l9",
               "original": "Libiamo, amor fra i calici",
-              "literal": "Let us drink: love, amid the chalices,",
+              "literal": "Let us drink; love among the chalices",
               "tokens": [
                 {
                   "word": "Libiamo",
@@ -2663,7 +2663,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c35_l10",
               "original": "Più caldi baci avrà.",
-              "literal": "shall have warmer kisses.",
+              "literal": "will have warmer kisses.",
               "tokens": [
                 {
                   "word": "Più",
@@ -2701,7 +2701,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c36_l1",
               "original": "Libiamo, amor fra i calici",
-              "literal": "Let us drink: love, amid the chalices,",
+              "literal": "Let us drink; love among the chalices",
               "tokens": [
                 {
                   "word": "Libiamo",
@@ -2738,7 +2738,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c36_l2",
               "original": "Più caldi baci avrà.",
-              "literal": "shall have warmer kisses.",
+              "literal": "will have warmer kisses.",
               "tokens": [
                 {
                   "word": "Più",
@@ -2775,7 +2775,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c37_l1",
               "original": "Tra voi saprò dividere",
-              "literal": "Among you I shall share",
+              "literal": "Among you I will know how to share",
               "tokens": [
                 {
                   "word": "Tra",
@@ -2806,7 +2806,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c37_l2",
               "original": "Il tempo mio giocondo;",
-              "literal": "my joyful hours;",
+              "literal": "my joyful time;",
               "tokens": [
                 {
                   "word": "Il",
@@ -2837,7 +2837,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c37_l3",
               "original": "Tutto è follia nel mondo",
-              "literal": "All is folly in the world",
+              "literal": "everything in the world is folly",
               "tokens": [
                 {
                   "word": "Tutto",
@@ -2911,7 +2911,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c37_l5",
               "original": "Godiam, fugace e rapido",
-              "literal": "Let us enjoy: fleeting and swift",
+              "literal": "Let us enjoy; fleeting and swift",
               "tokens": [
                 {
                   "word": "Godiam",
@@ -2979,7 +2979,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c37_l7",
               "original": "È un fior che nasce e muore,",
-              "literal": "It is a flower that is born and dies,",
+              "literal": "it is a flower that is born and dies,",
               "tokens": [
                 {
                   "word": "È",
@@ -3028,7 +3028,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c37_l8",
               "original": "Né più si può goder.",
-              "literal": "Nor can it be enjoyed any more.",
+              "literal": "nor can it be enjoyed any longer.",
               "tokens": [
                 {
                   "word": "Né",
@@ -3065,7 +3065,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c37_l9",
               "original": "Godiam c'invita un fervido",
-              "literal": "Let us enjoy a fervent invitation",
+              "literal": "Let us enjoy; a fervent,",
               "tokens": [
                 {
                   "word": "Godiam",
@@ -3102,7 +3102,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c37_l10",
               "original": "Accento lusinghier.",
-              "literal": "Flattering accent.",
+              "literal": "flattering voice invites us.",
               "tokens": [
                 {
                   "word": "Accento",
@@ -3129,7 +3129,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c38_l1",
               "original": "Godiam la tazza e il cantico",
-              "literal": "Let's enjoy the cup and the song",
+              "literal": "Let us enjoy the cup and the song,",
               "tokens": [
                 {
                   "word": "Godiam",
@@ -3172,7 +3172,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c38_l2",
               "original": "La notte abbella e il riso;",
-              "literal": "The night beautifies and laughter;",
+              "literal": "the beautiful night and the laughter;",
               "tokens": [
                 {
                   "word": "La",
@@ -3215,7 +3215,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c38_l3",
               "original": "In questo paradiso",
-              "literal": "In this paradise",
+              "literal": "in this paradise",
               "tokens": [
                 {
                   "word": "In",
@@ -3240,7 +3240,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c38_l4",
               "original": "Ne scopra il nuovo dì.",
-              "literal": "Discover the new day.",
+              "literal": "let the new day discover us.",
               "tokens": [
                 {
                   "word": "Ne",
@@ -3283,7 +3283,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c39_l1",
               "original": "La vita è nel tripudio.",
-              "literal": "Life is in jubilation.",
+              "literal": "Life is in revelry.",
               "tokens": [
                 {
                   "word": "La",
@@ -3328,7 +3328,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c40_l1",
               "original": "Quando non s'ami ancora.",
-              "literal": "When you don't love each other yet.",
+              "literal": "When one does not yet love.",
               "tokens": [
                 {
                   "word": "Quando",
@@ -3373,7 +3373,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c41_l1",
               "original": "Nol dite a chi l'ignora.",
-              "literal": "Don't tell it to anyone who ignores it.",
+              "literal": "Do not say that to one who doesn't know it.",
               "tokens": [
                 {
                   "word": "Nol",
@@ -3424,7 +3424,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c42_l1",
               "original": "È il mio destin così",
-              "literal": "This is my destiny",
+              "literal": "Such is my destiny.",
               "tokens": [
                 {
                   "word": "È",
@@ -3469,7 +3469,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c43_l1",
               "original": "Godiam la tazza e il cantico",
-              "literal": "Let's enjoy the cup and the song",
+              "literal": "Let us enjoy the cup and the song,",
               "tokens": [
                 {
                   "word": "Godiam",
@@ -3512,7 +3512,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c43_l2",
               "original": "La notte abbella e il riso;",
-              "literal": "The night beautifies and laughter;",
+              "literal": "the beautiful night and the laughter;",
               "tokens": [
                 {
                   "word": "La",
@@ -3555,7 +3555,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c43_l3",
               "original": "In questo paradiso",
-              "literal": "In this paradise",
+              "literal": "in this paradise",
               "tokens": [
                 {
                   "word": "In",
@@ -3580,7 +3580,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c43_l4",
               "original": "Ne scopra il nuovo dì.",
-              "literal": "Discover the new day.",
+              "literal": "let the new day discover us.",
               "tokens": [
                 {
                   "word": "Ne",
@@ -3617,7 +3617,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c43_l5",
               "original": "Che è ciò?",
-              "literal": "What is this?",
+              "literal": "What is that?",
               "tokens": [
                 {
                   "word": "Che",
@@ -3650,7 +3650,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c44_l1",
               "original": "Non gradireste ora le danze?",
-              "literal": "Wouldn't you like the dancing now?",
+              "literal": "Would you not enjoy dancing now?",
               "tokens": [
                 {
                   "word": "Non",
@@ -3693,7 +3693,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c45_l1",
               "original": "Oh, il gentil pensier! tutti accettiamo.",
-              "literal": "Oh, the gentle thought! we all accept.",
+              "literal": "Oh, what a kind thought! We all accept.",
               "tokens": [
                 {
                   "word": "Oh",
@@ -3742,7 +3742,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c46_l1",
               "original": "Usciamo dunque",
-              "literal": "So let's go out",
+              "literal": "Let us go out then.",
               "tokens": [
                 {
                   "word": "Usciamo",
@@ -3782,7 +3782,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c47_l1",
               "original": "Che avete?",
-              "literal": "What do you have?",
+              "literal": "What is the matter?",
               "tokens": [
                 {
                   "word": "Che",
@@ -3820,7 +3820,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c48_l2",
               "original": "Nulla.",
-              "literal": "Nothing.",
+              "literal": "nothing.",
               "tokens": [
                 {
                   "word": "Nulla",
@@ -3839,7 +3839,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c49_l1",
               "original": "Che mai v'arresta",
-              "literal": "What stops you",
+              "literal": "What ever stops you?",
               "tokens": [
                 {
                   "word": "Che",
@@ -3876,7 +3876,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c50_l1",
               "original": "Usciamo",
-              "literal": "Let's go out",
+              "literal": "Let us go out.",
               "tokens": [
                 {
                   "word": "Usciamo",
@@ -3935,7 +3935,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c52_l1",
               "original": "Voi soffrite?",
-              "literal": "Are you suffering?",
+              "literal": "Are you in pain?",
               "tokens": [
                 {
                   "word": "Voi",
@@ -3960,7 +3960,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c53_l1",
               "original": "O ciel! ch'è questo?",
-              "literal": "O heaven! what is this?",
+              "literal": "O heaven! What is this?",
               "tokens": [
                 {
                   "word": "O",
@@ -4003,7 +4003,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c54_l1",
               "original": "Un tremito che provo. Or là passate",
-              "literal": "A tremor I feel. Now pass there",
+              "literal": "A trembling that I feel. Go on in there now;",
               "tokens": [
                 {
                   "word": "Un",
@@ -4052,7 +4052,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c54_l2",
               "original": "Tra poco anch'io sarò",
-              "literal": "Soon I will be too",
+              "literal": "I will be there soon too.",
               "tokens": [
                 {
                   "word": "Tra",
@@ -4091,7 +4091,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s2_c55_l1",
               "original": "Come bramate",
-              "literal": "As you crave",
+              "literal": "As you wish.",
               "tokens": [
                 {
                   "word": "Come",
@@ -4127,7 +4127,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c1_l1",
               "original": "Oh qual pallor!",
-              "literal": "Oh what pallor!",
+              "literal": "Oh, what pallor!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -4179,7 +4179,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c2_l1",
               "original": "Cessata è l'ansia",
-              "literal": "The anxiety has ceased",
+              "literal": "Has the anxiety passed",
               "tokens": [
                 {
                   "word": "Cessata",
@@ -4210,7 +4210,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c2_l2",
               "original": "Che vi turbò?",
-              "literal": "What troubled you?",
+              "literal": "that troubled you?",
               "tokens": [
                 {
                   "word": "Che",
@@ -4241,7 +4241,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c3_l1",
               "original": "Sto meglio.",
-              "literal": "I'm better.",
+              "literal": "I feel better.",
               "tokens": [
                 {
                   "word": "Sto",
@@ -4297,7 +4297,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c4_l2",
               "original": "V'ucciderete aver v'è d'uopo cura",
-              "literal": "You will kill yourself, you need to take care",
+              "literal": "you will kill yourself; you must take care",
               "tokens": [
                 {
                   "word": "V",
@@ -4352,7 +4352,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c4_l3",
               "original": "Dell'esser vostro",
-              "literal": "Of your being",
+              "literal": "of your own being.",
               "tokens": [
                 {
                   "word": "Dell",
@@ -4414,7 +4414,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c6_l1",
               "original": "Se mia",
-              "literal": "If mine",
+              "literal": "If you were",
               "tokens": [
                 {
                   "word": "Se",
@@ -4433,7 +4433,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c6_l2",
               "original": "Foste, custode io veglierei pe' vostri",
-              "literal": "If you were, as guardian I would watch over your",
+              "literal": "mine, as a guardian I would watch over your",
               "tokens": [
                 {
                   "word": "Foste",
@@ -4476,7 +4476,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c6_l3",
               "original": "Soavi dì.",
-              "literal": "Sweet days.",
+              "literal": "gentle days.",
               "tokens": [
                 {
                   "word": "Soavi",
@@ -4501,7 +4501,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c7_l1",
               "original": "Che dite? ha forse alcuno",
-              "literal": "What do you say? Does anyone perhaps have",
+              "literal": "What are you saying? Does anyone perhaps",
               "tokens": [
                 {
                   "word": "Che",
@@ -4538,7 +4538,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c7_l2",
               "original": "Cura di me?",
-              "literal": "Care about me?",
+              "literal": "care for me?",
               "tokens": [
                 {
                   "word": "Cura",
@@ -4600,7 +4600,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c8_l2",
               "original": "V'ama",
-              "literal": "He loves you",
+              "literal": "loves you.",
               "tokens": [
                 {
                   "word": "V",
@@ -4627,7 +4627,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c9_l1",
               "original": "Nessun?",
-              "literal": "None?",
+              "literal": "No one?",
               "tokens": [
                 {
                   "word": "Nessun",
@@ -4646,7 +4646,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c10_l1",
               "original": "Tranne sol io.",
-              "literal": "Except just me.",
+              "literal": "Except me alone.",
               "tokens": [
                 {
                   "word": "Tranne",
@@ -4677,7 +4677,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c11_l1",
               "original": "Gli è vero!",
-              "literal": "It's true!",
+              "literal": "That's true!",
               "tokens": [
                 {
                   "word": "Gli",
@@ -4702,7 +4702,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c11_l2",
               "original": "Sì grande amor dimenticato avea",
-              "literal": "Such a great love I had forgotten",
+              "literal": "So great a love I had forgotten.",
               "tokens": [
                 {
                   "word": "Sì",
@@ -4747,7 +4747,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c12_l1",
               "original": "Ridete? e in voi v'ha un core?",
-              "literal": "Are you laughing? and is there a heart in you?",
+              "literal": "You laugh? And is there a heart in you?",
               "tokens": [
                 {
                   "word": "Ridete",
@@ -4808,7 +4808,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c13_l1",
               "original": "Un cor? Sì forse e a che lo richiedete?",
-              "literal": "A heart? Yes maybe and why do you ask for it?",
+              "literal": "A heart? Yes, perhaps; and why do you ask?",
               "tokens": [
                 {
                   "word": "Un",
@@ -4875,7 +4875,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c14_l1",
               "original": "Oh, se ciò fosse, non potreste allora",
-              "literal": "Oh, if it were, you couldn't then",
+              "literal": "Oh, if that were so, you could not then",
               "tokens": [
                 {
                   "word": "Oh",
@@ -4924,7 +4924,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c14_l2",
               "original": "Celiar.",
-              "literal": "Jest.",
+              "literal": "jest.",
               "tokens": [
                 {
                   "word": "Celiar",
@@ -4943,7 +4943,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c15_l1",
               "original": "Dite davvero?",
-              "literal": "Are you really saying this?",
+              "literal": "Are you speaking seriously?",
               "tokens": [
                 {
                   "word": "Dite",
@@ -4968,7 +4968,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c16_l1",
               "original": "Io non v'inganno.",
-              "literal": "I don't deceive you.",
+              "literal": "I am not deceiving you.",
               "tokens": [
                 {
                   "word": "Io",
@@ -5005,7 +5005,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c17_l1",
               "original": "Da molto è che mi amate?",
-              "literal": "How long have you loved me?",
+              "literal": "Have you loved me for a long time?",
               "tokens": [
                 {
                   "word": "Da",
@@ -5054,7 +5054,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c18_l1",
               "original": "Ah sì, da un anno.",
-              "literal": "Oh yes, for a year.",
+              "literal": "Ah yes, for a year.",
               "tokens": [
                 {
                   "word": "Ah",
@@ -5123,7 +5123,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c18_l3",
               "original": "Mi balenaste innante,",
-              "literal": "You flashed before me,",
+              "literal": "you flashed before me,",
               "tokens": [
                 {
                   "word": "Mi",
@@ -5148,7 +5148,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c18_l4",
               "original": "E da quel dì tremante",
-              "literal": "And from that day trembling",
+              "literal": "and from that day, trembling,",
               "tokens": [
                 {
                   "word": "E",
@@ -5185,7 +5185,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c18_l5",
               "original": "Vissi d'ignoto amor.",
-              "literal": "I lived with an unknown love.",
+              "literal": "I lived on an unknown love.",
               "tokens": [
                 {
                   "word": "Vissi",
@@ -5216,7 +5216,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c18_l6",
               "original": "Di quell'amor ch'è palpito",
-              "literal": "Of that love that is heartbeat",
+              "literal": "Of that love which is the pulse",
               "tokens": [
                 {
                   "word": "Di",
@@ -5284,7 +5284,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c18_l8",
               "original": "Misterioso, altero,",
-              "literal": "mysterious, sublime,",
+              "literal": "mysterious, proud,",
               "tokens": [
                 {
                   "word": "Misterioso",
@@ -5346,7 +5346,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c19_l1",
               "original": "Ah, se ciò è ver, fuggitemi",
-              "literal": "Ah, if this is true, flee from me",
+              "literal": "Ah, if that is true, flee from me;",
               "tokens": [
                 {
                   "word": "Ah",
@@ -5389,7 +5389,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c19_l2",
               "original": "Solo amistade io v'offro:",
-              "literal": "Only friendship I offer you:",
+              "literal": "only friendship do I offer you:",
               "tokens": [
                 {
                   "word": "Solo",
@@ -5426,7 +5426,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c19_l3",
               "original": "Amar non so, né soffro",
-              "literal": "I don't know how to love, nor do I suffer",
+              "literal": "I do not know how to love, nor can I bear",
               "tokens": [
                 {
                   "word": "Amar",
@@ -5463,7 +5463,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c19_l4",
               "original": "Un così eroico amor.",
-              "literal": "Such a heroic love.",
+              "literal": "so heroic a love.",
               "tokens": [
                 {
                   "word": "Un",
@@ -5494,7 +5494,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c19_l5",
               "original": "Io sono franca, ingenua;",
-              "literal": "I am frank, naive;",
+              "literal": "I am frank, candid;",
               "tokens": [
                 {
                   "word": "Io",
@@ -5525,7 +5525,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c19_l6",
               "original": "Altra cercar dovete;",
-              "literal": "You must look for another;",
+              "literal": "you must seek another;",
               "tokens": [
                 {
                   "word": "Altra",
@@ -5550,7 +5550,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c19_l7",
               "original": "Non arduo troverete",
-              "literal": "Not arduous you will find",
+              "literal": "you will not find it hard",
               "tokens": [
                 {
                   "word": "Non",
@@ -5575,7 +5575,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c19_l8",
               "original": "Dimenticarmi allor.",
-              "literal": "Forget me then.",
+              "literal": "to forget me then.",
               "tokens": [
                 {
                   "word": "Dimenticarmi",
@@ -5600,7 +5600,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c20_l1",
               "original": "Ebben? che diavol fate?",
-              "literal": "Well? what the hell are you doing?",
+              "literal": "Well then? What the devil are you doing?",
               "tokens": [
                 {
                   "word": "Ebben",
@@ -5639,7 +5639,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c21_l1",
               "original": "Si folleggiava",
-              "literal": "We were fooling around",
+              "literal": "We were just fooling around.",
               "tokens": [
                 {
                   "word": "Si",
@@ -5664,7 +5664,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c22_l1",
               "original": "Ah! ah! sta ben restate.",
-              "literal": "Ah! ah! stay well.",
+              "literal": "Ah! ah! very well, stay.",
               "tokens": [
                 {
                   "word": "Ah",
@@ -5709,7 +5709,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c23_l1",
               "original": "Amor dunque non più",
-              "literal": "So love no more",
+              "literal": "Love then no more;",
               "tokens": [
                 {
                   "word": "Amor",
@@ -5740,7 +5740,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c23_l2",
               "original": "Vi garba il patto?",
-              "literal": "Do you like the deal?",
+              "literal": "does the pact suit you?",
               "tokens": [
                 {
                   "word": "Vi",
@@ -5779,7 +5779,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c24_l1",
               "original": "Io v'obbedisco. Parto",
-              "literal": "I obey you. I'm leaving",
+              "literal": "I obey you. I am leaving.",
               "tokens": [
                 {
                   "word": "Io",
@@ -5818,7 +5818,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c25_l1",
               "original": "A tal giungeste?",
-              "literal": "Have you reached this point?",
+              "literal": "Have you come to that?",
               "tokens": [
                 {
                   "word": "A",
@@ -5895,7 +5895,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c27_l1",
               "original": "Per riportarlo",
-              "literal": "To bring it back",
+              "literal": "To bring it back.",
               "tokens": [
                 {
                   "word": "Per",
@@ -5954,7 +5954,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c29_l2",
               "original": "Sarà appassito.",
-              "literal": "It will be withered.",
+              "literal": "it has wilted.",
               "tokens": [
                 {
                   "word": "Sarà",
@@ -5979,7 +5979,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c30_l1",
               "original": "O ciel! domani",
-              "literal": "O heaven! tomorrow",
+              "literal": "O heaven! Tomorrow!",
               "tokens": [
                 {
                   "word": "O",
@@ -6010,7 +6010,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c31_l1",
               "original": "Ebben,",
-              "literal": "Well,",
+              "literal": "Well then,",
               "tokens": [
                 {
                   "word": "Ebben",
@@ -6023,7 +6023,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c31_l2",
               "original": "Domani.",
-              "literal": "Tomorrow.",
+              "literal": "tomorrow.",
               "tokens": [
                 {
                   "word": "Domani",
@@ -6112,7 +6112,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c34_l1",
               "original": "Oh, quanto v'amo!",
-              "literal": "Oh, how I love you!",
+              "literal": "Oh, how much I love you!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -6170,7 +6170,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c36_l1",
               "original": "Parto.",
-              "literal": "I'm leaving.",
+              "literal": "I am leaving.",
               "tokens": [
                 {
                   "word": "Parto",
@@ -6191,7 +6191,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c37_l1",
               "original": "Addio.",
-              "literal": "Goodbye.",
+              "literal": "Farewell.",
               "tokens": [
                 {
                   "word": "Addio",
@@ -6210,7 +6210,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s3_c38_l1",
               "original": "Di più non bramo.",
-              "literal": "I don't want more.",
+              "literal": "I desire nothing more.",
               "tokens": [
                 {
                   "word": "Di",
@@ -6258,7 +6258,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s4_c1_l1",
               "original": "Si ridesta in ciel l'aurora,",
-              "literal": "The dawn rises in the sky,",
+              "literal": "Dawn is waking in the sky,",
               "tokens": [
                 {
                   "word": "Si",
@@ -6301,7 +6301,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s4_c1_l2",
               "original": "E n'è forza di partir;",
-              "literal": "And we must leave;",
+              "literal": "and we are forced to leave;",
               "tokens": [
                 {
                   "word": "E",
@@ -6344,7 +6344,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s4_c1_l3",
               "original": "Mercé a voi, gentil signora,",
-              "literal": "Thanks to you, kind lady,",
+              "literal": "thank you, kind lady,",
               "tokens": [
                 {
                   "word": "Merce",
@@ -6381,7 +6381,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s4_c1_l4",
               "original": "Di sì splendido gioir.",
-              "literal": "For such splendid rejoicing.",
+              "literal": "for such splendid joy.",
               "tokens": [
                 {
                   "word": "Di",
@@ -6455,7 +6455,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s4_c1_l6",
               "original": "Volge il tempo dei piacer;",
-              "literal": "The time for pleasure is coming;",
+              "literal": "the time of pleasures is turning;",
               "tokens": [
                 {
                   "word": "Volge",
@@ -6492,7 +6492,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s4_c1_l7",
               "original": "Nel riposo ancor la lena",
-              "literal": "In rest may our strength again",
+              "literal": "in rest let our strength",
               "tokens": [
                 {
                   "word": "Nel",
@@ -6529,7 +6529,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s4_c1_l8",
               "original": "Si ritempri per goder!",
-              "literal": "Be renewed to enjoy!",
+              "literal": "be renewed for enjoyment!",
               "tokens": [
                 {
                   "word": "Si",
@@ -6701,7 +6701,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l4",
               "original": "Che risolvi, o turbata anima mia?",
-              "literal": "What do you resolve, o my troubled soul?",
+              "literal": "What do you resolve, O troubled soul of mine?",
               "tokens": [
                 {
                   "word": "Che",
@@ -6744,7 +6744,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l5",
               "original": "Null'uomo ancora t'accendeva O gioia",
-              "literal": "No man had ever kindled you... O joy",
+              "literal": "No man has ever kindled you. O joy",
               "tokens": [
                 {
                   "word": "Null'uomo",
@@ -6787,7 +6787,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l6",
               "original": "Ch'io non conobbi, essere amata amando!",
-              "literal": "that I never knew: to be loved while loving!",
+              "literal": "that I never knew, to be loved while loving!",
               "tokens": [
                 {
                   "word": "Ch",
@@ -6836,7 +6836,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l7",
               "original": "E sdegnarla poss'io",
-              "literal": "And could I disdain it",
+              "literal": "And can I scorn it",
               "tokens": [
                 {
                   "word": "E",
@@ -6861,7 +6861,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l8",
               "original": "Per l'aride follie del viver mio?",
-              "literal": "for the barren follies of my life?",
+              "literal": "for the arid follies of my life?",
               "tokens": [
                 {
                   "word": "Per",
@@ -6910,7 +6910,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l9",
               "original": "Ah, fors'è lui che l'anima",
-              "literal": "Ah, perhaps he is the one whom my soul,",
+              "literal": "Ah, perhaps it is he whom my soul,",
               "tokens": [
                 {
                   "word": "Ah",
@@ -6954,7 +6954,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l10",
               "original": "Solinga ne' tumulti",
-              "literal": "solitary amid the social whirl,",
+              "literal": "lonely in the tumults,",
               "grammarNote": "A famous 4-verse enjambment: 'Ah, fors'è lui che l'anima solinga ne' tumulti godea sovente pingere de' suoi colori occulti' ('Ah, perhaps he is the one whom my soul, lonely in the bustle of worldly life, often took pleasure in painting in its secret colors').",
               "tokens": [
                 {
@@ -6980,7 +6980,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l11",
               "original": "Godea sovente pingere",
-              "literal": "often rejoiced to paint",
+              "literal": "often delighted in painting",
               "tokens": [
                 {
                   "word": "Godea",
@@ -7005,7 +7005,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l12",
               "original": "De' suoi colori occulti!",
-              "literal": "with its own secret colors!",
+              "literal": "in its hidden colors!",
               "tokens": [
                 {
                   "word": "De",
@@ -7073,7 +7073,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l14",
               "original": "All'egre soglie ascese,",
-              "literal": "climbed to my ailing threshold,",
+              "literal": "ascended to my sick threshold,",
               "grammarNote": "'All'egre soglie' is poetic Italian from Latin 'aeger' (sick/ailing) and 'soglia' (threshold) — referring to Alfredo discreetly coming daily to inquire about Violetta when she was bedridden with tuberculosis.",
               "tokens": [
                 {
@@ -7229,7 +7229,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l19",
               "original": "Misterioso, altero,",
-              "literal": "mysterious, sublime,",
+              "literal": "mysterious, proud,",
               "tokens": [
                 {
                   "word": "Misterioso",
@@ -7286,7 +7286,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l21",
               "original": "A me fanciulla, un candido",
-              "literal": "To me as a maiden, a pure",
+              "literal": "To me as a young girl, a pure",
               "tokens": [
                 {
                   "word": "A",
@@ -7348,7 +7348,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l23",
               "original": "Questi effigiò dolcissimo",
-              "literal": "this love portrayed as the sweetest",
+              "literal": "pictured him as the sweetest",
               "tokens": [
                 {
                   "word": "Questi",
@@ -7373,7 +7373,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l24",
               "original": "Signor dell'avvenire,",
-              "literal": "master of my future,",
+              "literal": "lord of the future,",
               "tokens": [
                 {
                   "word": "Signor",
@@ -7398,7 +7398,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l25",
               "original": "Quando ne' cieli il raggio",
-              "literal": "when in the heavens the radiance",
+              "literal": "when in the heavens the ray",
               "tokens": [
                 {
                   "word": "Quando",
@@ -7435,7 +7435,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l26",
               "original": "Di sua beltà vedea,",
-              "literal": "of its beauty I saw,",
+              "literal": "of his beauty I saw,",
               "tokens": [
                 {
                   "word": "Di",
@@ -7466,7 +7466,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l27",
               "original": "E tutta me pascea",
-              "literal": "and my whole being nourished itself",
+              "literal": "and I nourished all of myself",
               "tokens": [
                 {
                   "word": "E",
@@ -7590,7 +7590,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l31",
               "original": "Misterioso, altero,",
-              "literal": "mysterious, sublime,",
+              "literal": "mysterious, proud,",
               "tokens": [
                 {
                   "word": "Misterioso",
@@ -7646,7 +7646,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l33",
               "original": "Follie! follie delirio vano è questo!",
-              "literal": "Folly! Folly! A vain delirium is this!",
+              "literal": "Follies! Follies! This is vain delirium!",
               "tokens": [
                 {
                   "word": "Follie",
@@ -7689,7 +7689,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l34",
               "original": "Povera donna, sola",
-              "literal": "Poor woman, alone,",
+              "literal": "A poor woman, alone,",
               "tokens": [
                 {
                   "word": "Povera",
@@ -7739,7 +7739,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l36",
               "original": "Popoloso deserto",
-              "literal": "populous desert",
+              "literal": "crowded desert",
               "tokens": [
                 {
                   "word": "Popoloso",
@@ -7758,7 +7758,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l37",
               "original": "Che appellano Parigi,",
-              "literal": "which they call Paris,",
+              "literal": "that they call Paris,",
               "tokens": [
                 {
                   "word": "Che",
@@ -7839,7 +7839,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l40",
               "original": "Gioire,",
-              "literal": "Rejoice,",
+              "literal": "Enjoy,",
               "tokens": [
                 {
                   "word": "Gioire",
@@ -7852,7 +7852,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l41",
               "original": "Di voluttà nei vortici perire.",
-              "literal": "and perish in the whirlpools of pleasure!",
+              "literal": "perish in the whirlpools of pleasure.",
               "tokens": [
                 {
                   "word": "Di",
@@ -7889,7 +7889,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l42",
               "original": "Sempre libera degg'io",
-              "literal": "Always free must I",
+              "literal": "Always free I must",
               "tokens": [
                 {
                   "word": "Sempre",
@@ -7915,7 +7915,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l43",
               "original": "Folleggiar di gioia in gioia,",
-              "literal": "frolic from joy to joy,",
+              "literal": "revel from joy to joy,",
               "tokens": [
                 {
                   "word": "Folleggiar",
@@ -7952,7 +7952,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l44",
               "original": "Vo' che scorra il viver mio",
-              "literal": "I will that my life flow",
+              "literal": "I want my life to flow",
               "grammarNote": "'Vo'' is the apocopated form of 'voglio' (I want / I will), asserting her defiant agency against her tragic fate.",
               "tokens": [
                 {
@@ -7996,7 +7996,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l45",
               "original": "Pei sentieri del piacer,",
-              "literal": "along the paths of pleasure,",
+              "literal": "along the paths of pleasure;",
               "tokens": [
                 {
                   "word": "Pei",
@@ -8027,7 +8027,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l46",
               "original": "Nasca il giorno, o il giorno muoia,",
-              "literal": "whether the day be born, or the day die,",
+              "literal": "whether day is born or day dies,",
               "tokens": [
                 {
                   "word": "Nasca",
@@ -8076,7 +8076,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l47",
               "original": "Sempre lieta ne' ritrovi",
-              "literal": "ever joyful in the gatherings,",
+              "literal": "always happy in the gatherings,",
               "tokens": [
                 {
                   "word": "Sempre",
@@ -8107,7 +8107,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l48",
               "original": "A diletti sempre nuovi",
-              "literal": "to ever-new delights",
+              "literal": "to ever new delights",
               "tokens": [
                 {
                   "word": "A",
@@ -8138,7 +8138,7 @@ export const laTraviataAct1: Act = {
             {
               "id": "a1_s5_c1_l49",
               "original": "Dee volare il mio pensier.",
-              "literal": "must my thoughts take flight.",
+              "literal": "my thoughts must fly.",
               "tokens": [
                 {
                   "word": "Dee",

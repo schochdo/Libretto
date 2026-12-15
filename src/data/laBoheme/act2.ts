@@ -4751,7 +4751,7 @@ export const laBohemeAct2: Act = {
             {
               "id": "a2_s2_c27_l2",
               "original": "le sue rime...",
-              "literal": "are no maiden weapons...",
+              "literal": "are not a young woman's weapons...",
               "tokens": [
                 {
                   "word": "le",
@@ -10429,7 +10429,7 @@ export const laBohemeAct2: Act = {
             {
               "id": "a2_s3_c25_l2",
               "original": "È fiacco amor quel che le offese",
-              "literal": "Faint is that love which injuries",
+              "literal": "Weak is the love that injuries",
               "tokens": [
                 {
                   "word": "È",
@@ -10935,7 +10935,7 @@ export const laBohemeAct2: Act = {
             {
               "id": "a2_s3_c32_l2",
               "original": "Te ne imploro...",
-              "literal": "I implore you...",
+              "literal": "I beg you...",
               "tokens": [
                 {
                   "word": "Te",

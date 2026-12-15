@@ -1,7 +1,6 @@
 import React, { useRef, useEffect } from 'react';
 import { Scene, Line, Token, Cue, SupportedLanguage, Character } from '../types/libretto';
-import { Volume2, Columns, Rows } from 'lucide-react';
-import { speakText, getGenderForSpeaker } from '../utils/speech';
+import { Columns, Rows } from 'lucide-react';
 
 import { SceneSettingCard } from './SceneSettingCard';
 
@@ -30,7 +29,7 @@ export const DualColumnReader: React.FC<DualColumnReaderProps> = ({
   activeLineId,
   onSelectLine,
   fontSizeMultiplier,
-  characters,
+  characters: _characters,
   layoutMode = 'columns',
   onToggleLayoutMode
 }) => {
@@ -295,24 +294,6 @@ export const DualColumnReader: React.FC<DualColumnReaderProps> = ({
                             </p>
                           )}
                         </div>
-
-                        {/* Pronounce & Notes action pills (always visible on mobile touch, hover on desktop) */}
-                        <div className="flex items-center gap-1 shrink-0 pt-0.5">
-                          <button
-                            onClick={(e) => {
-                              e.stopPropagation();
-                              const gender = getGenderForSpeaker(cue.speaker, characters);
-                              speakText(line.original, language, 0.85, undefined, line.transliteration, gender);
-                            }}
-                            className={`p-1.5 rounded-md transition-opacity opacity-75 hover:!opacity-100 ${
-                              isActive ? '!opacity-100' : 'sm:opacity-0 sm:group-hover:opacity-80'
-                            }`}
-                            style={{ color: 'var(--accent)', backgroundColor: 'var(--bg-tertiary)' }}
-                            title="Pronounce line"
-                          >
-                            <Volume2 className="w-3.5 h-3.5" />
-                          </button>
-                        </div>
                       </div>
 
                       {/* Bottom: Literal Machine Translation Stacked Below */}
@@ -372,24 +353,6 @@ export const DualColumnReader: React.FC<DualColumnReaderProps> = ({
                             {line.transliteration}
                           </p>
                         )}
-                      </div>
-
-                      {/* Pronounce & Notes action pills (visible on active or hover) */}
-                      <div className="flex items-center gap-1 shrink-0 pt-1">
-                        <button
-                          onClick={(e) => {
-                            e.stopPropagation();
-                            const gender = getGenderForSpeaker(cue.speaker, characters);
-                            speakText(line.original, language, 0.85, undefined, line.transliteration, gender);
-                          }}
-                          className={`p-1 rounded-md transition-opacity opacity-75 hover:!opacity-100 ${
-                            isActive ? '!opacity-100' : 'sm:opacity-0 sm:group-hover:opacity-80'
-                          }`}
-                          style={{ color: 'var(--accent)' }}
-                          title="Pronounce line"
-                        >
-                          <Volume2 className="w-3.5 h-3.5" />
-                        </button>
                       </div>
                     </div>
 

@@ -20,7 +20,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c1_l1",
               "original": "Della mia bella incognita borghese",
-              "literal": "Of my beautiful bourgeois unknown",
+              "literal": "Of my lovely unknown townswoman",
               "tokens": [
                 {
                   "word": "Della",
@@ -57,7 +57,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c1_l2",
               "original": "Toccare il fin dell'avventura voglio.",
-              "literal": "I want to touch the end of the adventure.",
+              "literal": "I want to see this adventure through to the end.",
               "tokens": [
                 {
                   "word": "Toccare",
@@ -106,7 +106,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c2_l1",
               "original": "Di quella giovin che vedete al tempio?",
-              "literal": "Of that young girl you see at the temple?",
+              "literal": "That young girl you see at church?",
               "tokens": [
                 {
                   "word": "Di",
@@ -161,7 +161,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c3_l1",
               "original": "Da tre mesi ogni festa.",
-              "literal": "Every party for three months.",
+              "literal": "For three months, every feast day.",
               "tokens": [
                 {
                   "word": "Da",
@@ -204,7 +204,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c4_l1",
               "original": "La sua dimora?",
-              "literal": "Her home?",
+              "literal": "Where does she live?",
               "tokens": [
                 {
                   "word": "La",
@@ -235,7 +235,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c5_l1",
               "original": "In un remoto calle;",
-              "literal": "In a remote street;",
+              "literal": "In a secluded alley;",
               "tokens": [
                 {
                   "word": "In",
@@ -266,7 +266,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c5_l2",
               "original": "Misterioso un uom v'entra ogni notte.",
-              "literal": "A mysterious man enters there every night.",
+              "literal": "a mysterious man goes in there every night.",
               "tokens": [
                 {
                   "word": "Misterioso",
@@ -321,7 +321,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c6_l1",
               "original": "E sa colei chi sia",
-              "literal": "And she knows who she is",
+              "literal": "And does she know who",
               "tokens": [
                 {
                   "word": "E",
@@ -358,7 +358,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c6_l2",
               "original": "L'amante suo?",
-              "literal": "Her lover?",
+              "literal": "her lover is?",
               "tokens": [
                 {
                   "word": "L",
@@ -391,7 +391,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c7_l1",
               "original": "Lo ignora.",
-              "literal": "She does not know.",
+              "literal": "She has no idea.",
               "tokens": [
                 {
                   "word": "Lo",
@@ -416,7 +416,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c8_l1",
               "original": "Quante beltà!… Mirate.",
-              "literal": "How many beauties!… Look.",
+              "literal": "So many beauties!... Look.",
               "tokens": [
                 {
                   "word": "Quante",
@@ -447,7 +447,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c9_l1",
               "original": "Le vince tutte di Cepran la sposa.",
-              "literal": "Ceprano's wife surpasses them all.",
+              "literal": "Ceprano's wife outshines them all.",
               "tokens": [
                 {
                   "word": "Le",
@@ -502,7 +502,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c10_l1",
               "original": "Non v'oda il Conte, o Duca...",
-              "literal": "Don't let the Count hear you, or Duke...",
+              "literal": "Don't let the Count hear you, my Duke...",
               "tokens": [
                 {
                   "word": "Non",
@@ -557,7 +557,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c11_l1",
               "original": "A me che importa?",
-              "literal": "What does it matter to me?",
+              "literal": "What do I care?",
               "tokens": [
                 {
                   "word": "A",
@@ -594,7 +594,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c12_l1",
               "original": "Dirlo ad altra ei potria.",
-              "literal": "Tell someone else and you can.",
+              "literal": "He could tell the other woman.",
               "tokens": [
                 {
                   "word": "Dirlo",
@@ -639,7 +639,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c13_l1",
               "original": "Né sventura per me certo saria.",
-              "literal": "Nor would there certainly be misfortune for me.",
+              "literal": "That would hardly be a misfortune for me.",
               "tokens": [
                 {
                   "word": "Né",
@@ -682,7 +682,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c13_l2",
               "original": "Questa o quella per me pari sono",
-              "literal": "This or that is equal to me",
+              "literal": "This one or that one—they're all the same to me",
               "tokens": [
                 {
                   "word": "Questa",
@@ -732,7 +732,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c13_l3",
               "original": "A quant'altre d'intorno mi vedo;",
-              "literal": "How many others I see around me;",
+              "literal": "among all the others I see around me;",
               "tokens": [
                 {
                   "word": "A",
@@ -775,7 +775,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c13_l4",
               "original": "Del mio core l'impero non cedo",
-              "literal": "I do not surrender the empire of my heart",
+              "literal": "I won't surrender the rule of my heart",
               "tokens": [
                 {
                   "word": "Del",
@@ -824,7 +824,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c13_l5",
               "original": "Meglio ad una che ad altra beltà.",
-              "literal": "Better to one beauty than to another.",
+              "literal": "to one beauty rather than another.",
               "tokens": [
                 {
                   "word": "Meglio",
@@ -873,7 +873,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c13_l6",
               "original": "La costoro avvenenza è qual dono",
-              "literal": "Their attractiveness is a gift",
+              "literal": "Their charm is like a gift",
               "tokens": [
                 {
                   "word": "La",
@@ -916,7 +916,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c13_l7",
               "original": "Di che il fato ne infiora la vita;",
-              "literal": "With which fate embellishes his life;",
+              "literal": "with which fate decks our life in flowers;",
               "tokens": [
                 {
                   "word": "Di",
@@ -971,7 +971,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c13_l8",
               "original": "S'oggi questa mi torna gradita",
-              "literal": "If this is pleasant to me today",
+              "literal": "if this one pleases me today,",
               "tokens": [
                 {
                   "word": "S",
@@ -1014,7 +1014,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c13_l9",
               "original": "Forse un'altra doman lo sarà.",
-              "literal": "Maybe another tomorrow it will be.",
+              "literal": "perhaps another will tomorrow.",
               "tokens": [
                 {
                   "word": "Forse",
@@ -1057,7 +1057,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c13_l10",
               "original": "La costanza, tiranna del core,",
-              "literal": "Constancy, tyrant of the heart,",
+              "literal": "Constancy, that tyrant of the heart,",
               "tokens": [
                 {
                   "word": "La",
@@ -1095,7 +1095,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c13_l11",
               "original": "Detestiamo qual morbo crudele.",
-              "literal": "We hate this cruel disease.",
+              "literal": "we detest like a cruel disease.",
               "tokens": [
                 {
                   "word": "Detestiamo",
@@ -1126,7 +1126,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c13_l12",
               "original": "Sol chi vuole si serbi fedele;",
-              "literal": "Only those who want should remain faithful;",
+              "literal": "Let only those who wish stay faithful;",
               "tokens": [
                 {
                   "word": "Sol",
@@ -1169,7 +1169,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c13_l13",
               "original": "Non v'è amor se non v'è libertà.",
-              "literal": "There is no love if there is no freedom.",
+              "literal": "there is no love where there is no freedom.",
               "tokens": [
                 {
                   "word": "Non",
@@ -1230,7 +1230,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c13_l14",
               "original": "De' mariti il geloso furore,",
-              "literal": "Of husbands the jealous fury,",
+              "literal": "I laugh at husbands' jealous fury",
               "tokens": [
                 {
                   "word": "De",
@@ -1267,7 +1267,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c13_l15",
               "original": "Degli amanti le smanie derido;",
-              "literal": "I mock the desires of lovers;",
+              "literal": "and at lovers' frenzied sighs;",
               "tokens": [
                 {
                   "word": "Degli",
@@ -1304,7 +1304,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c13_l16",
               "original": "Anco d'Argo i cent'occhi disfido",
-              "literal": "I also challenge Argo's hundred eyes",
+              "literal": "I'd even defy Argus's hundred eyes",
               "tokens": [
                 {
                   "word": "Anco",
@@ -1347,7 +1347,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c13_l17",
               "original": "Se mi punge una qualche beltà.",
-              "literal": "If some beauty stings me.",
+              "literal": "if some beauty catches my eye.",
               "tokens": [
                 {
                   "word": "Se",
@@ -1398,7 +1398,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c14_l1",
               "original": "Partite? … Crudele!",
-              "literal": "Are you leaving? … Cruel!",
+              "literal": "Leaving already?... Cruel one!",
               "tokens": [
                 {
                   "word": "Partite",
@@ -1424,7 +1424,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c15_l1",
               "original": "Seguire lo sposo",
-              "literal": "Follow the groom",
+              "literal": "I must follow my husband",
               "tokens": [
                 {
                   "word": "Seguire",
@@ -1449,7 +1449,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c15_l2",
               "original": "M'è forza a Ceprano.",
-              "literal": "I must follow Ceprano.",
+              "literal": "back to Ceprano.",
               "tokens": [
                 {
                   "word": "M",
@@ -1492,7 +1492,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c16_l1",
               "original": "Ma dee luminoso",
-              "literal": "But it's bright",
+              "literal": "But such a star must shine",
               "tokens": [
                 {
                   "word": "Ma",
@@ -1517,7 +1517,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c16_l2",
               "original": "In corte tal astro qual sole brillare.",
-              "literal": "In the court such a star as the sun shine.",
+              "literal": "brightly at court like the sun.",
               "tokens": [
                 {
                   "word": "In",
@@ -1566,7 +1566,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c16_l3",
               "original": "Per voi qui ciascuno dovrà palpitare.",
-              "literal": "For you everyone here will have to palpitate.",
+              "literal": "Here every heart must beat for you.",
               "tokens": [
                 {
                   "word": "Per",
@@ -1609,7 +1609,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c16_l4",
               "original": "Per voi già possente la fiamma d'amore",
-              "literal": "The flame of love is already powerful for you",
+              "literal": "For you, the mighty flame of love already",
               "tokens": [
                 {
                   "word": "Per",
@@ -1664,7 +1664,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c16_l5",
               "original": "Inebria, conquide, distrugge il mio core.",
-              "literal": "Inebriation, conquests, destroys my heart.",
+              "literal": "intoxicates, conquers, and consumes my heart.",
               "tokens": [
                 {
                   "word": "Inebria",
@@ -1715,7 +1715,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c17_l1",
               "original": "Calmatevi …",
-              "literal": "Calm down…",
+              "literal": "Calm yourself...",
               "tokens": [
                 {
                   "word": "Calmatevi",
@@ -1736,7 +1736,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c18_l1",
               "original": "In testa che avete,",
-              "literal": "What's in your head,",
+              "literal": "What's on your mind,",
               "tokens": [
                 {
                   "word": "In",
@@ -1767,7 +1767,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c18_l2",
               "original": "Signor di Ceprano?",
-              "literal": "Mr. di Ceprano?",
+              "literal": "Signor di Ceprano?",
               "tokens": [
                 {
                   "word": "Signor",
@@ -1792,7 +1792,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c18_l3",
               "original": "Ei sbuffa, vedete?",
-              "literal": "He's snorting, see?",
+              "literal": "He's fuming, do you see?",
               "tokens": [
                 {
                   "word": "Ei",
@@ -1848,7 +1848,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c20_l1",
               "original": "Oh sì...",
-              "literal": "Oh yes...",
+              "literal": "Oh, yes...",
               "tokens": [
                 {
                   "word": "Oh",
@@ -1873,7 +1873,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c21_l1",
               "original": "Il Duca qui pur si diverte!",
-              "literal": "The Duke is having fun here!",
+              "literal": "The Duke is certainly enjoying himself here!",
               "tokens": [
                 {
                   "word": "Il",
@@ -1924,7 +1924,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c22_l1",
               "original": "Così non è sempre? che nuove scoperte!",
-              "literal": "Isn't that always the case? what new discoveries!",
+              "literal": "Isn't it always like this? What's new about it!",
               "tokens": [
                 {
                   "word": "Così",
@@ -1973,7 +1973,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c22_l2",
               "original": "Il giuoco ed il vino, le feste, la danza,",
-              "literal": "Games and wine, parties, dancing,",
+              "literal": "Gambling and wine, parties, dancing,",
               "tokens": [
                 {
                   "word": "Il",
@@ -2034,7 +2034,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c22_l3",
               "original": "Battaglie, conviti, ben tutto gli sta.",
-              "literal": "Battles, banquets, everything suits him.",
+              "literal": "battles, banquets—everything suits him.",
               "tokens": [
                 {
                   "word": "Battaglie",
@@ -2077,7 +2077,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c22_l4",
               "original": "Or della Contessa l'assedio egli avanza,",
-              "literal": "Now he advances the siege of the Countess,",
+              "literal": "Now he's pressing his siege on the Countess,",
               "tokens": [
                 {
                   "word": "Or",
@@ -2126,7 +2126,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c22_l5",
               "original": "E intanto il marito fremendo ne va.",
-              "literal": "And in the meantime the husband leaves trembling.",
+              "literal": "and meanwhile her husband goes around seething.",
               "tokens": [
                 {
                   "word": "E",
@@ -2181,7 +2181,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c23_l1",
               "original": "Gran nuova! Gran nuova!",
-              "literal": "Great news! Great news!",
+              "literal": "Big news! Big news!",
               "tokens": [
                 {
                   "word": "Gran",
@@ -2218,7 +2218,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c24_l1",
               "original": "Che avvenne? Parlate!",
-              "literal": "What happened? Speak!",
+              "literal": "What happened? Tell us!",
               "tokens": [
                 {
                   "word": "Che",
@@ -2249,7 +2249,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c25_l1",
               "original": "Stupir ne dovrete...",
-              "literal": "You will have to be surprised...",
+              "literal": "You'll be amazed...",
               "tokens": [
                 {
                   "word": "Stupir",
@@ -2280,7 +2280,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c26_l1",
               "original": "Narrate, narrate...",
-              "literal": "Tell, tell...",
+              "literal": "Tell us, tell us...",
               "tokens": [
                 {
                   "word": "Narrate",
@@ -2305,7 +2305,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c27_l1",
               "original": "Ah! ah! Rigoletto...",
-              "literal": "Ah! ah! Rigoletto...",
+              "literal": "Ha! ha! Rigoletto...",
               "tokens": [
                 {
                   "word": "Ah",
@@ -2355,7 +2355,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c29_l1",
               "original": "Caso enorme!",
-              "literal": "Huge case!",
+              "literal": "An extraordinary thing!",
               "tokens": [
                 {
                   "word": "Caso",
@@ -2380,7 +2380,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c30_l1",
               "original": "Perduto ha la gobba?",
-              "literal": "Lost has the hump?",
+              "literal": "Has he lost his hunchback?",
               "tokens": [
                 {
                   "word": "Perduto",
@@ -2448,7 +2448,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c31_l1",
               "original": "Più strana è la cosa... Il pazzo possiede …",
-              "literal": "The stranger the thing... The madman possesses...",
+              "literal": "Even stranger... The fool has...",
               "tokens": [
                 {
                   "word": "Più",
@@ -2509,7 +2509,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c32_l1",
               "original": "Infine?",
-              "literal": "In the end?",
+              "literal": "Well, what?",
               "tokens": [
                 {
                   "word": "Infine",
@@ -2528,7 +2528,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c33_l1",
               "original": "Un'amante.",
-              "literal": "A lover.",
+              "literal": "A mistress.",
               "tokens": [
                 {
                   "word": "Un",
@@ -2553,7 +2553,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c34_l1",
               "original": "Un'amante! Chi il crede?",
-              "literal": "A lover! Who believes that?",
+              "literal": "A mistress! Who'd believe it?",
               "tokens": [
                 {
                   "word": "Un",
@@ -2596,7 +2596,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c35_l1",
               "original": "Il gobbo in Cupido or s'è trasformato.",
-              "literal": "The hunchback has now transformed into Cupid.",
+              "literal": "The hunchback has turned into Cupid!",
               "tokens": [
                 {
                   "word": "Il",
@@ -2682,7 +2682,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c36_l2",
               "original": "Cupido beato!",
-              "literal": "Happy Cupid!",
+              "literal": "Blessed Cupid!",
               "tokens": [
                 {
                   "word": "Cupido",
@@ -2709,7 +2709,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c37_l1",
               "original": "Cupido beato!",
-              "literal": "Happy Cupid!",
+              "literal": "Blessed Cupid!",
               "tokens": [
                 {
                   "word": "Cupido",
@@ -2736,7 +2736,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c38_l1",
               "original": "Ah, più di Ceprano importuno non v'è!",
-              "literal": "Ah, there is no more importunate than Ceprano!",
+              "literal": "Ah, there's no greater nuisance than Ceprano!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -2858,7 +2858,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c39_l1",
               "original": "Rapitela.",
-              "literal": "Kidnap her.",
+              "literal": "Abduct her.",
               "tokens": [
                 {
                   "word": "Rapitela",
@@ -2877,7 +2877,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c40_l1",
               "original": "È detto; ma il farlo?",
-              "literal": "It is said; but doing it?",
+              "literal": "Easy to say; but how to do it?",
               "tokens": [
                 {
                   "word": "È",
@@ -2947,7 +2947,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c41_l1",
               "original": "Non pensi tu al Conte?",
-              "literal": "Don't you think about the Count?",
+              "literal": "Aren't you forgetting the Count?",
               "tokens": [
                 {
                   "word": "Non",
@@ -2990,7 +2990,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c42_l1",
               "original": "Non c'è la prigione?",
-              "literal": "Isn't there prison?",
+              "literal": "Isn't there the prison?",
               "tokens": [
                 {
                   "word": "Non",
@@ -3033,7 +3033,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c43_l1",
               "original": "Ah, no.",
-              "literal": "Oh, no.",
+              "literal": "Ah, no.",
               "tokens": [
                 {
                   "word": "Ah",
@@ -3058,7 +3058,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c44_l1",
               "original": "Ebben... s'esilia.",
-              "literal": "Well... he exiles himself.",
+              "literal": "Well then... exile him.",
               "tokens": [
                 {
                   "word": "Ebben",
@@ -3089,7 +3089,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c45_l1",
               "original": "Nemmeno, buffone.",
-              "literal": "Not even, you fool.",
+              "literal": "Not that either, fool.",
               "tokens": [
                 {
                   "word": "Nemmeno",
@@ -3116,7 +3116,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c46_l1",
               "original": "Allora la testa...",
-              "literal": "Then the head...",
+              "literal": "Then his head...",
               "tokens": [
                 {
                   "word": "Allora",
@@ -3147,7 +3147,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c47_l1",
               "original": "(Quell'anima nera!)",
-              "literal": "(That black soul!)",
+              "literal": "(That black-hearted wretch!)",
               "tokens": [
                 {
                   "word": "Quell",
@@ -3180,7 +3180,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c48_l1",
               "original": "Che di', questa testa?",
-              "literal": "What do you mean, this head?",
+              "literal": "What are you saying, his head?",
               "tokens": [
                 {
                   "word": "Che",
@@ -3217,7 +3217,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c49_l1",
               "original": "È ben naturale …",
-              "literal": "It's very natural...",
+              "literal": "It's only natural...",
               "tokens": [
                 {
                   "word": "È",
@@ -3242,7 +3242,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c49_l2",
               "original": "Che far di tal testa? … A cosa ella vale?",
-              "literal": "What to do with that head? … What is she worth?",
+              "literal": "What's to be done with such a head?... What good is it?",
               "tokens": [
                 {
                   "word": "Che",
@@ -3311,7 +3311,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c50_l1",
               "original": "Marrano!",
-              "literal": "Marrano!",
+              "literal": "Scoundrel!",
               "tokens": [
                 {
                   "word": "Marrano",
@@ -3388,7 +3388,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c53_l1",
               "original": "(In furia è montato!)",
-              "literal": "(In fury he mounted!)",
+              "literal": "(He's flown into a rage!)",
               "tokens": [
                 {
                   "word": "In",
@@ -3452,7 +3452,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c54_l2",
               "original": "Ah, sempre tu spingi lo scherzo all'estremo.",
-              "literal": "Ah, you always push the joke to the extreme.",
+              "literal": "Ah, you always push your jokes too far.",
               "tokens": [
                 {
                   "word": "Ah",
@@ -3507,7 +3507,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c54_l3",
               "original": "Quell'ira che sfidi colpirti potrà.",
-              "literal": "That anger that you challenge will be able to hit you.",
+              "literal": "That anger you provoke could strike you down.",
               "tokens": [
                 {
                   "word": "Quell",
@@ -3558,7 +3558,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c55_l1",
               "original": "Vendetta del pazzo! Contr'esso un rancore",
-              "literal": "Revenge on the madman! A grudge against him",
+              "literal": "Vengeance on the fool! Which of us",
               "tokens": [
                 {
                   "word": "Vendetta",
@@ -3601,7 +3601,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c55_l2",
               "original": "Di noi chi non ha? Vendetta!",
-              "literal": "who among us does not bear? Revenge!",
+              "literal": "doesn't bear a grudge against him? Vengeance!",
               "tokens": [
                 {
                   "word": "Di",
@@ -3650,7 +3650,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c56_l1",
               "original": "Che coglier mi puote? Di loro non temo;",
-              "literal": "What can you get from me? I am not afraid of them;",
+              "literal": "What can touch me? I'm not afraid of them;",
               "tokens": [
                 {
                   "word": "Che",
@@ -3705,7 +3705,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c56_l2",
               "original": "Del Duca un protetto nessun toccherà.",
-              "literal": "No one will touch the Duke's protégé.",
+              "literal": "no one will lay a hand on the Duke's favorite.",
               "tokens": [
                 {
                   "word": "Del",
@@ -3781,7 +3781,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c58_l1",
               "original": "In armi chi ha core",
-              "literal": "Up in arms he who has heart",
+              "literal": "Let whoever has the nerve come armed",
               "tokens": [
                 {
                   "word": "In",
@@ -3818,7 +3818,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c58_l2",
               "original": "Doman sia da me. A notte.",
-              "literal": "Come to me tomorrow. At night.",
+              "literal": "to my place tomorrow. At night.",
               "tokens": [
                 {
                   "word": "Doman",
@@ -3867,7 +3867,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c59_l1",
               "original": "Sì. Sarà.",
-              "literal": "Yes. It will be.",
+              "literal": "Yes. We'll be there.",
               "tokens": [
                 {
                   "word": "Sì",
@@ -3892,7 +3892,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c60_l1",
               "original": "Che coglier mi puote? Di loro non temo;",
-              "literal": "What can happen to me? I do not fear them;",
+              "literal": "What can touch me? I'm not afraid of them;",
               "tokens": [
                 {
                   "word": "Che",
@@ -3947,7 +3947,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c60_l2",
               "original": "del Duca un protetto qual mai punirà?",
-              "literal": "who would ever punish a protégé of the Duke?",
+              "literal": "who would ever dare punish the Duke's favorite?",
               "tokens": [
                 {
                   "word": "del",
@@ -4002,7 +4002,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c61_l1",
               "original": "Ah, sempre tu spingi lo scherzo all'estremo,",
-              "literal": "Ah, you always push the joke to the extreme,",
+              "literal": "Ah, you always push your jokes too far;",
               "tokens": [
                 {
                   "word": "Ah",
@@ -4057,7 +4057,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c61_l2",
               "original": "quell'odio che sfidi schernir non si dee.",
-              "literal": "that hatred which you defy must not be mocked.",
+              "literal": "you shouldn't mock the hatred you provoke.",
               "tokens": [
                 {
                   "word": "quell",
@@ -4118,7 +4118,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c62_l1",
               "original": "Vendetta del pazzo! Contr'esso un rancore",
-              "literal": "Revenge on the madman! A grudge against him",
+              "literal": "Vengeance on the fool! Which of us",
               "tokens": [
                 {
                   "word": "Vendetta",
@@ -4161,7 +4161,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c62_l2",
               "original": "Pei tristi suoi modi di noi chi non ha?",
-              "literal": "for his spiteful ways, who among us does not bear?",
+              "literal": "doesn't bear a grudge for his wicked ways?",
               "tokens": [
                 {
                   "word": "Pei",
@@ -4222,7 +4222,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c62_l3",
               "original": "Sì, vendetta! Vendetta del pazzo! Vendetta!",
-              "literal": "Yes, revenge! Revenge on the madman! Revenge!",
+              "literal": "Yes, vengeance! Vengeance on the fool! Vengeance!",
               "tokens": [
                 {
                   "word": "Sì",
@@ -4265,7 +4265,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c62_l4",
               "original": "A tutti un'offesa, vendetta sarà!",
-              "literal": "An offense to everyone, revenge it shall be!",
+              "literal": "An insult to us all—vengeance shall be ours!",
               "tokens": [
                 {
                   "word": "A",
@@ -4316,7 +4316,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c63_l1",
               "original": "Tutto è gioia, tutto è festa!",
-              "literal": "Everything is joy, everything is celebration!",
+              "literal": "Everything is joy, everything is revelry!",
               "tokens": [
                 {
                   "word": "Tutto",
@@ -4367,7 +4367,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c64_l1",
               "original": "Tutto è gioia, tutto è festa!",
-              "literal": "Everything is joy, everything is celebration!",
+              "literal": "Everything is joy, everything is revelry!",
               "tokens": [
                 {
                   "word": "Tutto",
@@ -4410,7 +4410,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c64_l2",
               "original": "Tutto invitaci a goder!",
-              "literal": "Everything invites us to enjoy!",
+              "literal": "Everything invites us to delight!",
               "tokens": [
                 {
                   "word": "Tutto",
@@ -4441,7 +4441,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c64_l3",
               "original": "Oh, guardate, non par questa",
-              "literal": "Oh, look, it doesn't look like this",
+              "literal": "Oh, look—doesn't this seem",
               "tokens": [
                 {
                   "word": "Oh",
@@ -4478,7 +4478,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c64_l4",
               "original": "Or la reggia del piacer?",
-              "literal": "Now the palace of pleasure?",
+              "literal": "the very palace of pleasure now?",
               "tokens": [
                 {
                   "word": "Or",
@@ -4521,7 +4521,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c65_l1",
               "original": "Ch'io gli parli.",
-              "literal": "Let me talk to him.",
+              "literal": "Let me speak to him.",
               "tokens": [
                 {
                   "word": "Ch",
@@ -4580,7 +4580,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c67_l1",
               "original": "Il voglio.",
-              "literal": "I want it.",
+              "literal": "I demand it.",
               "tokens": [
                 {
                   "word": "Il",
@@ -4607,7 +4607,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c68_l1",
               "original": "Sì, Monteron... La voce mia qual tuono",
-              "literal": "Yes, Monteron... My voice is like thunder",
+              "literal": "Yes, Monterone... My voice like thunder",
               "tokens": [
                 {
                   "word": "Sì",
@@ -4656,7 +4656,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c68_l2",
               "original": "Vi scuoterà dovunque...",
-              "literal": "It will shake you everywhere...",
+              "literal": "will shake you wherever you go...",
               "tokens": [
                 {
                   "word": "Vi",
@@ -4689,7 +4689,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c69_l1",
               "original": "Ch'io gli parli.",
-              "literal": "Let me talk to him.",
+              "literal": "Let me speak to him.",
               "tokens": [
                 {
                   "word": "Ch",
@@ -4721,7 +4721,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c69_l2",
               "original": "Voi congiuraste contro noi, signore,",
-              "literal": "You conspired against us, sir,",
+              "literal": "You conspired against us, my lord,",
               "tokens": [
                 {
                   "word": "Voi",
@@ -4758,7 +4758,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c69_l3",
               "original": "E noi, clementi invero, perdonammo...",
-              "literal": "And we, merciful indeed, forgave...",
+              "literal": "and we, merciful indeed, pardoned you...",
               "tokens": [
                 {
                   "word": "E",
@@ -4795,7 +4795,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c69_l4",
               "original": "Qual vi piglia or delirio a tutte l'ore",
-              "literal": "What makes you delirious at all hours",
+              "literal": "What madness seizes you at all hours now",
               "tokens": [
                 {
                   "word": "Qual",
@@ -4856,7 +4856,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c69_l5",
               "original": "Di vostra figlia a reclamar l'onore?",
-              "literal": "Of your daughter to claim the honor?",
+              "literal": "to come demanding your daughter's honor?",
               "tokens": [
                 {
                   "word": "Di",
@@ -4913,7 +4913,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c70_l1",
               "original": "Novello insulto!",
-              "literal": "New insult!",
+              "literal": "A fresh insult!",
               "tokens": [
                 {
                   "word": "Novello",
@@ -4932,7 +4932,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c70_l2",
               "original": "Ah sì, a turbare",
-              "literal": "Ah yes, to disturb",
+              "literal": "Ah yes, I will come",
               "tokens": [
                 {
                   "word": "Ah",
@@ -4963,7 +4963,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c70_l3",
               "original": "Sarò vostr'orgie... verrò a gridare",
-              "literal": "I will be your orgies... I will come to scream",
+              "literal": "to disrupt your orgies... I will come shouting",
               "tokens": [
                 {
                   "word": "Sarò",
@@ -5000,7 +5000,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c70_l4",
               "original": "Fino a che vegga restarsi inulto",
-              "literal": "Until he sees himself remain an insult",
+              "literal": "as long as I see the atrocious insult",
               "tokens": [
                 {
                   "word": "Fino",
@@ -5043,7 +5043,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c70_l5",
               "original": "Di mia famiglia l'atroce insulto;",
-              "literal": "My family's atrocious insult;",
+              "literal": "to my family go unavenged;",
               "tokens": [
                 {
                   "word": "Di",
@@ -5086,7 +5086,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c70_l6",
               "original": "E se al carnefice pur mi darete,",
-              "literal": "And if you give me to the executioner,",
+              "literal": "and even if you hand me over to the executioner,",
               "tokens": [
                 {
                   "word": "E",
@@ -5135,7 +5135,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c70_l7",
               "original": "Spettro terribile mi rivedrete,",
-              "literal": "Terrible ghost you will see me again,",
+              "literal": "you will see me again as a terrifying ghost,",
               "tokens": [
                 {
                   "word": "Spettro",
@@ -5166,7 +5166,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c70_l8",
               "original": "Portante in mano il teschio mio,",
-              "literal": "Carrying my skull in his hand,",
+              "literal": "carrying my severed head in my hand,",
               "tokens": [
                 {
                   "word": "Portante",
@@ -5209,7 +5209,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c70_l9",
               "original": "Vendetta chiedere al mondo e a Dio.",
-              "literal": "Ask for revenge from the world and from God.",
+              "literal": "demanding vengeance from the world and from God.",
               "tokens": [
                 {
                   "word": "Vendetta",
@@ -5264,7 +5264,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c71_l1",
               "original": "Non più, arrestatelo.",
-              "literal": "No more, arrest him.",
+              "literal": "Enough, arrest him.",
               "tokens": [
                 {
                   "word": "Non",
@@ -5295,7 +5295,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c72_l1",
               "original": "È matto.",
-              "literal": "He's crazy.",
+              "literal": "He's mad.",
               "tokens": [
                 {
                   "word": "È",
@@ -5320,7 +5320,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c73_l1",
               "original": "Quai detti!",
-              "literal": "Such sayings!",
+              "literal": "What words!",
               "tokens": [
                 {
                   "word": "Quai",
@@ -5347,7 +5347,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c74_l1",
               "original": "Oh, siate entrambi voi maledetti!",
-              "literal": "Oh, both of you be cursed!",
+              "literal": "Oh, may you both be cursed!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -5411,7 +5411,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c76_l1",
               "original": "Slanciare il cane a leon morente",
-              "literal": "Setting the dog upon a dying lion",
+              "literal": "To set the dog on a dying lion",
               "tokens": [
                 {
                   "word": "Sianciare",
@@ -5454,7 +5454,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c76_l2",
               "original": "È vile, o Duca...",
-              "literal": "It is vile, oh Duke...",
+              "literal": "is cowardly, O Duke...",
               "tokens": [
                 {
                   "word": "È",
@@ -5485,7 +5485,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c76_l3",
               "original": "E tu, serpente,",
-              "literal": "And you, snake,",
+              "literal": "And you, serpent,",
               "tokens": [
                 {
                   "word": "E",
@@ -5510,7 +5510,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c76_l4",
               "original": "Tu che d'un padre ridi al dolore,",
-              "literal": "You who laugh at a father's pain,",
+              "literal": "you who laugh at a father's grief,",
               "tokens": [
                 {
                   "word": "Tu",
@@ -5565,7 +5565,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c76_l5",
               "original": "Sii maledetto!",
-              "literal": "Be damned!",
+              "literal": "be cursed!",
               "tokens": [
                 {
                   "word": "Sii",
@@ -5593,7 +5593,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c77_l1",
               "original": "(Che sento! orrore!)",
-              "literal": "(What do I hear! horror!)",
+              "literal": "(What do I hear! Horror!)",
               "tokens": [
                 {
                   "word": "Che",
@@ -5626,7 +5626,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c78_l1",
               "original": "O tu che la festa audace hai turbato",
-              "literal": "O you who have disturbed the bold party",
+              "literal": "You who boldly disrupted our feast",
               "tokens": [
                 {
                   "word": "O",
@@ -5681,7 +5681,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c78_l2",
               "original": "Da un genio d'inferno qui fosti guidato;",
-              "literal": "Here you were guided by an infernal genius;",
+              "literal": "were led here by a demon from hell;",
               "tokens": [
                 {
                   "word": "Da",
@@ -5736,7 +5736,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c78_l3",
               "original": "E vano ogni detto, di qua t'allontana,",
-              "literal": "And every saying is vain, it takes you away from here,",
+              "literal": "every word is useless—get out of here,",
               "tokens": [
                 {
                   "word": "E",
@@ -5791,7 +5791,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c78_l4",
               "original": "Va', trema, o vegliardo, dell'ira sovrana;",
-              "literal": "Go, tremble, o old man, at sovereign wrath;",
+              "literal": "go, tremble, old man, at the sovereign's wrath;",
               "tokens": [
                 {
                   "word": "Va",
@@ -5840,7 +5840,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c78_l5",
               "original": "Tu l'hai provocata, più speme non v'è,",
-              "literal": "You provoked it, there is no more hope,",
+              "literal": "you provoked it, there is no more hope,",
               "tokens": [
                 {
                   "word": "Tu",
@@ -5969,7 +5969,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c79_l2",
               "original": "Che orrore! Quel vecchio che orrore!",
-              "literal": "What horror! That old man, what horror!",
+              "literal": "What horror! That old man—what horror!",
               "tokens": [
                 {
                   "word": "Che",
@@ -6012,7 +6012,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c79_l3",
               "original": "Un'ora fatale fu questa per me!",
-              "literal": "A fatal hour was this for me!",
+              "literal": "This was a fatal hour for me!)",
               "tokens": [
                 {
                   "word": "Un",
@@ -6069,7 +6069,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s1_c80_l1",
               "original": "Sii maledetto! E tu, serpente,",
-              "literal": "Be cursed! And you, snake,",
+              "literal": "Be cursed! And you, serpent,",
               "tokens": [
                 {
                   "word": "Sii",
@@ -6196,7 +6196,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c1_l1",
               "original": "(Quel vecchio maledivami!)",
-              "literal": "(That old man curse me!)",
+              "literal": "(That old man cursed me!)",
               "tokens": [
                 {
                   "word": "Quel",
@@ -6247,7 +6247,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c3_l1",
               "original": "Va', non ho niente.",
-              "literal": "Go, I have nothing.",
+              "literal": "Go away, I have nothing.",
               "tokens": [
                 {
                   "word": "Va",
@@ -6284,7 +6284,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c4_l1",
               "original": "Né il chiesi... a voi presente",
-              "literal": "Nor did I ask... with you present",
+              "literal": "Nor did I ask... Before you stands",
               "tokens": [
                 {
                   "word": "Né",
@@ -6327,7 +6327,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c4_l2",
               "original": "Un uom di spada sta.",
-              "literal": "A man of the sword stands.",
+              "literal": "a man of the sword.",
               "tokens": [
                 {
                   "word": "Un",
@@ -6395,7 +6395,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c6_l1",
               "original": "Un uom che libera",
-              "literal": "A man who liberates",
+              "literal": "A man who frees you",
               "tokens": [
                 {
                   "word": "Un",
@@ -6426,7 +6426,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c6_l2",
               "original": "Per poco da un rivale,",
-              "literal": "For a little while from a rival,",
+              "literal": "for a small fee from a rival,",
               "tokens": [
                 {
                   "word": "Per",
@@ -6463,7 +6463,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c6_l3",
               "original": "E voi ne avete.",
-              "literal": "And you have them.",
+              "literal": "and you have one.",
               "tokens": [
                 {
                   "word": "E",
@@ -6500,7 +6500,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c7_l1",
               "original": "Quale?",
-              "literal": "Which one?",
+              "literal": "Who?",
               "tokens": [
                 {
                   "word": "Quale",
@@ -6519,7 +6519,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c8_l1",
               "original": "La vostra donna è là.",
-              "literal": "Your woman is there.",
+              "literal": "Your woman is in there.",
               "tokens": [
                 {
                   "word": "La",
@@ -6562,7 +6562,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c9_l1",
               "original": "(Che sento!) E quanto spendere",
-              "literal": "(What do I hear!) And how much to spend",
+              "literal": "(What do I hear!) And how much would I have to spend",
               "tokens": [
                 {
                   "word": "Che",
@@ -6599,7 +6599,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c9_l2",
               "original": "Per un signor dovrei?",
-              "literal": "For a gentleman should I?",
+              "literal": "for a nobleman?",
               "tokens": [
                 {
                   "word": "Per",
@@ -6636,7 +6636,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c10_l1",
               "original": "Prezzo maggior vorrei.",
-              "literal": "I would like a higher price.",
+              "literal": "I'd want a higher price.",
               "tokens": [
                 {
                   "word": "Prezzo",
@@ -6667,7 +6667,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c11_l1",
               "original": "Com'usasi pagar?",
-              "literal": "How do you pay?",
+              "literal": "How is payment usually made?",
               "tokens": [
                 {
                   "word": "Com'usasi",
@@ -6692,7 +6692,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c12_l1",
               "original": "Una metà s'anticipa,",
-              "literal": "Half comes early,",
+              "literal": "Half is paid in advance,",
               "tokens": [
                 {
                   "word": "Una",
@@ -6723,7 +6723,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c12_l2",
               "original": "Il resto si dà poi.",
-              "literal": "The rest is given then.",
+              "literal": "the rest is given afterward.",
               "tokens": [
                 {
                   "word": "Il",
@@ -6766,7 +6766,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c13_l1",
               "original": "(Demonio!) E come puoi",
-              "literal": "(Demon!) And how can you",
+              "literal": "(Devil!) And how can you",
               "tokens": [
                 {
                   "word": "Demonio",
@@ -6797,7 +6797,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c13_l2",
               "original": "tanto securo oprar?",
-              "literal": "is it so safe to operate?",
+              "literal": "operate so safely?",
               "tokens": [
                 {
                   "word": "tanto",
@@ -6859,7 +6859,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c14_l2",
               "original": "Oppure nel mio tetto.",
-              "literal": "Or in my roof.",
+              "literal": "or else under my own roof.",
               "tokens": [
                 {
                   "word": "Oppure",
@@ -6890,7 +6890,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c14_l3",
               "original": "L'uomo di sera aspetto;",
-              "literal": "The man waits in the evening;",
+              "literal": "I wait for the man at night;",
               "tokens": [
                 {
                   "word": "L",
@@ -6927,7 +6927,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c14_l4",
               "original": "Una stoccata e muor.",
-              "literal": "One thrust and he dies.",
+              "literal": "one thrust and he's dead.",
               "tokens": [
                 {
                   "word": "Una",
@@ -6964,7 +6964,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c15_l1",
               "original": "(Demonio!) E come in casa?",
-              "literal": "(Demon!) And how at home?",
+              "literal": "(Devil!) And how inside your house?",
               "tokens": [
                 {
                   "word": "Demonio",
@@ -7057,7 +7057,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c16_l3",
               "original": "Per le vie danza ... è bella...",
-              "literal": "In the streets she dances... she's beautiful...",
+              "literal": "She dances in the streets... she's pretty...",
               "tokens": [
                 {
                   "word": "Per",
@@ -7100,7 +7100,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c16_l4",
               "original": "Chi voglio attira ... e allor…",
-              "literal": "Whoever I want attracts... and then...",
+              "literal": "She lures whoever I want... and then...",
               "tokens": [
                 {
                   "word": "Chi",
@@ -7164,7 +7164,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c18_l1",
               "original": "Senza strepito...",
-              "literal": "Without fuss...",
+              "literal": "Without a sound...",
               "tokens": [
                 {
                   "word": "Senza",
@@ -7276,7 +7276,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c20_l1",
               "original": "Peggio per voi...",
-              "literal": "Too bad for you...",
+              "literal": "Worse for you...",
               "tokens": [
                 {
                   "word": "Peggio",
@@ -7332,7 +7332,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c22_l1",
               "original": "Sparafucil mi nomino.",
-              "literal": "Sparafucil, my name is.",
+              "literal": "My name is Sparafucile.",
               "tokens": [
                 {
                   "word": "Sparafucil",
@@ -7363,7 +7363,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c23_l1",
               "original": "Straniero?",
-              "literal": "Foreigner?",
+              "literal": "A foreigner?",
               "tokens": [
                 {
                   "word": "Straniero",
@@ -7403,7 +7403,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c25_l1",
               "original": "E dove all'occasione?",
-              "literal": "And where on occasion?",
+              "literal": "And where can I find you if needed?",
               "tokens": [
                 {
                   "word": "E",
@@ -7498,7 +7498,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s2_c28_l1",
               "original": "Sparafucil.",
-              "literal": "Sparafucil.",
+              "literal": "Sparafucile.",
               "tokens": [
                 {
                   "word": "Sparafucil",
@@ -7528,7 +7528,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c1_l1",
               "original": "Pari siamo!…",
-              "literal": "We are equal!…",
+              "literal": "We are equals!...",
               "tokens": [
                 {
                   "word": "Pari",
@@ -7547,7 +7547,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c1_l2",
               "original": "Io la lingua, egli ha il pugnale.",
-              "literal": "I have the tongue, he has the dagger.",
+              "literal": "I have my tongue, he has his dagger.",
               "tokens": [
                 {
                   "word": "Io",
@@ -7596,7 +7596,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c1_l3",
               "original": "Uomo son io che ride, ei quel che spegne!",
-              "literal": "I am the man who laughs, he the one who kills!",
+              "literal": "I am a man who laughs, he one who kills!",
               "tokens": [
                 {
                   "word": "Uomo",
@@ -7657,7 +7657,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c1_l4",
               "original": "Quel vecchio maledivami…",
-              "literal": "That old man cursed me…",
+              "literal": "That old man cursed me...",
               "tokens": [
                 {
                   "word": "Quel",
@@ -7682,7 +7682,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c1_l5",
               "original": "O uomini! o natura!",
-              "literal": "O men! oh nature!",
+              "literal": "O mankind! O nature!",
               "tokens": [
                 {
                   "word": "O",
@@ -7713,7 +7713,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c1_l6",
               "original": "Vil scellerato mi faceste voi!…",
-              "literal": "You made me a vile scoundrel!…",
+              "literal": "You made me a vile wretch!...",
               "tokens": [
                 {
                   "word": "Vil",
@@ -7750,7 +7750,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c1_l7",
               "original": "O rabbia! esser difforme, esser buffone!",
-              "literal": "O rage! to be deformed, to be a jester!",
+              "literal": "O rage! To be deformed, to be a jester!",
               "tokens": [
                 {
                   "word": "O",
@@ -7793,7 +7793,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c1_l8",
               "original": "Non dover, non poter altro che ridere!",
-              "literal": "Not having to, not being able to do anything but laugh!",
+              "literal": "To have to, to be able to do nothing but laugh!",
               "tokens": [
                 {
                   "word": "Non",
@@ -7842,7 +7842,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c1_l9",
               "original": "Il retaggio d'ogni uom m'è tolto … il pianto",
-              "literal": "The heritage of every man has been taken away from me... the tears",
+              "literal": "Every man's birthright is denied me... weeping.",
               "tokens": [
                 {
                   "word": "Il",
@@ -7934,7 +7934,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c1_l11",
               "original": "Giovin, giocondo, sì possente, bello,",
-              "literal": "Young, cheerful, so powerful, beautiful,",
+              "literal": "young, lighthearted, so powerful, handsome,",
               "tokens": [
                 {
                   "word": "Giovin",
@@ -7971,7 +7971,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c1_l12",
               "original": "Sonnecchiando mi dice:",
-              "literal": "Dozing he tells me:",
+              "literal": "tells me half-asleep:",
               "tokens": [
                 {
                   "word": "Sonnecchiando",
@@ -7996,7 +7996,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c1_l13",
               "original": "Fa' ch'io rida, buffone!",
-              "literal": "Make me laugh, you fool!",
+              "literal": "'Make me laugh, jester!'",
               "tokens": [
                 {
                   "word": "Fa",
@@ -8033,7 +8033,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c1_l14",
               "original": "Forzarmi deggio e farlo! Oh dannazione!...",
-              "literal": "I have to force myself and do it! Oh damn!...",
+              "literal": "I have to force myself and do it! Oh, damnation!...",
               "tokens": [
                 {
                   "word": "Forzarmi",
@@ -8077,7 +8077,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c1_l15",
               "original": "Odio a voi, cortigiani schernitori!",
-              "literal": "Hate you, mocking courtiers!",
+              "literal": "I hate you, mocking courtiers!",
               "tokens": [
                 {
                   "word": "Odio",
@@ -8114,7 +8114,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c1_l16",
               "original": "Quanta in mordervi ho gioia!",
-              "literal": "How much joy I have in biting you!",
+              "literal": "What joy I take in biting back at you!",
               "tokens": [
                 {
                   "word": "Quanta",
@@ -8151,7 +8151,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c1_l17",
               "original": "Se iniquo son, per cagion vostra è solo…",
-              "literal": "If I am unjust, it is because of you only…",
+              "literal": "If I am wicked, it is only because of you...",
               "tokens": [
                 {
                   "word": "Se",
@@ -8206,7 +8206,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c1_l18",
               "original": "Ma in altr'uomo qui mi cangio...",
-              "literal": "But here I change into another man...",
+              "literal": "But here I become another man...",
               "tokens": [
                 {
                   "word": "Ma",
@@ -8249,7 +8249,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c1_l19",
               "original": "Quel vecchio maledivami!…Tal pensiero",
-              "literal": "That old man cursed me!…Such a thought",
+              "literal": "That old man cursed me!... Why does that thought",
               "tokens": [
                 {
                   "word": "Quel",
@@ -8281,7 +8281,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c1_l20",
               "original": "Perché conturba ognor la mente mia?",
-              "literal": "Why does it always disturb my mind?",
+              "literal": "keep troubling my mind?",
               "tokens": [
                 {
                   "word": "Perché",
@@ -8324,7 +8324,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c1_l21",
               "original": "Mi coglierà sventura?... Ah no, è follia!",
-              "literal": "Will misfortune overtake me?... Ah no, it's madness!",
+              "literal": "Will misfortune strike me?... Ah no, it's madness!",
               "tokens": [
                 {
                   "word": "Mi",
@@ -8373,7 +8373,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c1_l22",
               "original": "Apre con chiave ed entra nel cortile.",
-              "literal": "He opens with a key and enters the courtyard.",
+              "literal": "He unlocks the door and enters the courtyard.",
               "tokens": [
                 {
                   "word": "Apre",
@@ -8422,7 +8422,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c1_l23",
               "original": "Gilda esce dalla casa e si getta nelle sue braccia.",
-              "literal": "Gilda leaves the house and throws herself into his arms.",
+              "literal": "Gilda comes out of the house and throws herself into his arms.",
               "tokens": [
                 {
                   "word": "Gilda",
@@ -8533,7 +8533,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c3_l1",
               "original": "A te d'appresso",
-              "literal": "Close to you",
+              "literal": "Near you alone",
               "tokens": [
                 {
                   "word": "A",
@@ -8564,7 +8564,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c3_l2",
               "original": "Trova sol gioia il core oppresso.",
-              "literal": "The oppressed heart finds only joy.",
+              "literal": "does my burdened heart find joy.",
               "tokens": [
                 {
                   "word": "Trova",
@@ -8681,7 +8681,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c5_l2",
               "original": "Senza te in terra qual bene avrei?",
-              "literal": "Without you on earth what good would I have?",
+              "literal": "Without you, what good would I have on earth?",
               "tokens": [
                 {
                   "word": "Senza",
@@ -8761,7 +8761,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c6_l1",
               "original": "Voi sospirate!... che v'ange tanto?",
-              "literal": "You sigh!... what's so bad for you?",
+              "literal": "You're sighing!... What troubles you so?",
               "tokens": [
                 {
                   "word": "Voi",
@@ -8804,7 +8804,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c6_l2",
               "original": "Lo dite a questa povera figlia …",
-              "literal": "You tell this poor daughter...",
+              "literal": "Tell your poor daughter...",
               "tokens": [
                 {
                   "word": "Lo",
@@ -8847,7 +8847,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c6_l3",
               "original": "Se v'ha mistero, per lei sia franto:",
-              "literal": "If there is any mystery, let it be broken for her:",
+              "literal": "If there is a secret, let it be broken for her:",
               "tokens": [
                 {
                   "word": "Se",
@@ -8902,7 +8902,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c6_l4",
               "original": "Ch'ella conosca la sua famiglia.",
-              "literal": "Let her know her family.",
+              "literal": "let her know her family.",
               "tokens": [
                 {
                   "word": "Ch",
@@ -8951,7 +8951,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c7_l1",
               "original": "Tu non ne hai.",
-              "literal": "You don't have any.",
+              "literal": "You have none.",
               "tokens": [
                 {
                   "word": "Tu",
@@ -8988,7 +8988,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c8_l1",
               "original": "Qual nome avete?",
-              "literal": "What name do you have?",
+              "literal": "What is your name?",
               "tokens": [
                 {
                   "word": "Qual",
@@ -9019,7 +9019,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c9_l1",
               "original": "A te che importa?",
-              "literal": "What does it matter to you?",
+              "literal": "What does that matter to you?",
               "tokens": [
                 {
                   "word": "A",
@@ -9056,7 +9056,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c10_l1",
               "original": "Se non volete",
-              "literal": "If you don't want to",
+              "literal": "If you don't want",
               "tokens": [
                 {
                   "word": "Se",
@@ -9081,7 +9081,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c10_l2",
               "original": "Di voi parlarmi...",
-              "literal": "Tell me about you...",
+              "literal": "to speak to me about yourself...",
               "tokens": [
                 {
                   "word": "Di",
@@ -9145,7 +9145,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c12_l1",
               "original": "Non vo che al tempio.",
-              "literal": "I only want to go to the temple.",
+              "literal": "I only go to church.",
               "tokens": [
                 {
                   "word": "Non",
@@ -9188,7 +9188,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c13_l1",
               "original": "Oh, ben tu fai.",
-              "literal": "Oh, well you do.",
+              "literal": "Oh, you do well.",
               "tokens": [
                 {
                   "word": "Oh",
@@ -9225,7 +9225,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c14_l1",
               "original": "Se non di voi, almen chi sia",
-              "literal": "If not about you, at least who it is",
+              "literal": "If not about yourself, at least let me know",
               "tokens": [
                 {
                   "word": "Se",
@@ -9274,7 +9274,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c14_l2",
               "original": "Fate ch'io sappia la madre mia.",
-              "literal": "Let my mother know.",
+              "literal": "who my mother was.",
               "tokens": [
                 {
                   "word": "Fate",
@@ -9329,7 +9329,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c15_l1",
               "original": "Deh, non parlare al misero",
-              "literal": "Oh, don't talk to the poor man",
+              "literal": "Please, do not speak to a wretched man",
               "tokens": [
                 {
                   "word": "Deh",
@@ -9367,7 +9367,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c15_l2",
               "original": "Del suo perduto bene.",
-              "literal": "Of his lost good.",
+              "literal": "of the blessing he has lost.",
               "tokens": [
                 {
                   "word": "Del",
@@ -9398,7 +9398,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c15_l3",
               "original": "Ella sentia, quell'angelo,",
-              "literal": "She heard, that angel,",
+              "literal": "She felt, that angel,",
               "tokens": [
                 {
                   "word": "Ella",
@@ -9429,7 +9429,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c15_l4",
               "original": "Pietà delle mie pene.",
-              "literal": "Pity my pains.",
+              "literal": "pity for my sorrows.",
               "tokens": [
                 {
                   "word": "Pietà",
@@ -9485,7 +9485,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c15_l6",
               "original": "Per compassion mi amò.",
-              "literal": "Out of compassion he loved me.",
+              "literal": "out of compassion she loved me.",
               "tokens": [
                 {
                   "word": "Per",
@@ -9516,7 +9516,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c15_l7",
               "original": "Moria... le zolle coprano",
-              "literal": "She died... may the clods cover",
+              "literal": "She died... may the earth lie",
               "tokens": [
                 {
                   "word": "Moria",
@@ -9547,7 +9547,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c15_l8",
               "original": "Lievi quel capo amato.",
-              "literal": "Lightly that beloved head.",
+              "literal": "lightly on that beloved head.",
               "tokens": [
                 {
                   "word": "Lievi",
@@ -9578,7 +9578,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c15_l9",
               "original": "Sola or tu resti al misero...",
-              "literal": "Alone now you remain miserable...",
+              "literal": "Now you alone remain to this wretched man...",
               "tokens": [
                 {
                   "word": "Sola",
@@ -9660,7 +9660,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c16_l1",
               "original": "Oh quanto dolor! che spremere",
-              "literal": "Oh how much pain! what a squeeze",
+              "literal": "Oh, what grief! What could wring",
               "tokens": [
                 {
                   "word": "Oh",
@@ -9697,7 +9697,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c16_l2",
               "original": "Sì amaro pianto può?",
-              "literal": "Yes bitter tears can?",
+              "literal": "such bitter tears?",
               "tokens": [
                 {
                   "word": "Sì",
@@ -9728,7 +9728,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c16_l3",
               "original": "Padre, non più, calmatevi...",
-              "literal": "Father, no more, calm down...",
+              "literal": "Father, no more, calm yourself...",
               "tokens": [
                 {
                   "word": "Padre",
@@ -9759,7 +9759,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c16_l4",
               "original": "Mi lacera tal vista.",
-              "literal": "This sight tears me apart.",
+              "literal": "This sight tears at my heart.",
               "tokens": [
                 {
                   "word": "Mi",
@@ -9821,7 +9821,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c16_l6",
               "original": "Il duol che sì v'attrista.",
-              "literal": "The pain that saddens you.",
+              "literal": "the sorrow that saddens you so.",
               "tokens": [
                 {
                   "word": "Il",
@@ -9870,7 +9870,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c17_l1",
               "original": "A che nomarmi? è inutile!",
-              "literal": "What name do I have? it's useless!",
+              "literal": "Why name myself? It's useless!",
               "tokens": [
                 {
                   "word": "A",
@@ -9907,7 +9907,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c17_l2",
               "original": "Padre ti sono, e basti...",
-              "literal": "Father I am you, and that's it...",
+              "literal": "I am your father, and let that suffice...",
               "tokens": [
                 {
                   "word": "Padre",
@@ -9944,7 +9944,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c17_l3",
               "original": "Me forse al mondo temono,",
-              "literal": "Maybe the world fears me,",
+              "literal": "Perhaps in the world they fear me,",
               "tokens": [
                 {
                   "word": "Me",
@@ -9981,7 +9981,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c17_l4",
               "original": "D'alcuni ho forse gli asti...",
-              "literal": "Of some I perhaps have the hatred...",
+              "literal": "perhaps some bear me malice...",
               "tokens": [
                 {
                   "word": "D",
@@ -10024,7 +10024,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c17_l5",
               "original": "Altri mi maledicono...",
-              "literal": "Others curse me...",
+              "literal": "others curse me...",
               "tokens": [
                 {
                   "word": "Altri",
@@ -10055,7 +10055,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c18_l1",
               "original": "Patria, parenti, amici",
-              "literal": "Homeland, relatives, friends",
+              "literal": "Homeland, relatives, friends—",
               "tokens": [
                 {
                   "word": "Patria",
@@ -10080,7 +10080,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c18_l2",
               "original": "Voi dunque non avete?",
-              "literal": "So you don't have?",
+              "literal": "you have none of these, then?",
               "tokens": [
                 {
                   "word": "Voi",
@@ -10142,7 +10142,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c19_l2",
               "original": "Culto, famiglia, la patria,",
-              "literal": "Worship, family, homeland,",
+              "literal": "Faith, family, homeland—",
               "tokens": [
                 {
                   "word": "Culto",
@@ -10173,7 +10173,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c19_l3",
               "original": "Il mio universo è in te!",
-              "literal": "My universe is in you!",
+              "literal": "my whole universe is in you!",
               "tokens": [
                 {
                   "word": "Il",
@@ -10259,7 +10259,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c20_l2",
               "original": "Gioia è la vita a me!",
-              "literal": "Joy is my life!",
+              "literal": "life is a joy to me!",
               "tokens": [
                 {
                   "word": "Gioia",
@@ -10302,7 +10302,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c20_l3",
               "original": "Già da tre lune son qui venuta",
-              "literal": "I've been coming here for three moons already",
+              "literal": "I came here three months ago now,",
               "tokens": [
                 {
                   "word": "Già",
@@ -10351,7 +10351,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c20_l4",
               "original": "Né la cittade ho ancor veduta;",
-              "literal": "Nor have I yet seen the city;",
+              "literal": "and I still haven't seen the city;",
               "tokens": [
                 {
                   "word": "Né",
@@ -10394,7 +10394,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c20_l5",
               "original": "Se il concedete, farlo or potrei...",
-              "literal": "If you allow it, I could do it now...",
+              "literal": "if you allow it, I could do so now...",
               "tokens": [
                 {
                   "word": "Se",
@@ -10444,7 +10444,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c21_l1",
               "original": "Mai! mai! Uscita, dimmi, unqua sei?",
-              "literal": "Never! never! Have you ever gone out, tell me?",
+              "literal": "Never! Never! Tell me, have you ever gone out?",
               "tokens": [
                 {
                   "word": "Mai",
@@ -10519,7 +10519,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c22_l3",
               "original": "Guai!",
-              "literal": "Woe!",
+              "literal": "You'll be sorry if you do!",
               "tokens": [
                 {
                   "word": "Guai",
@@ -10571,7 +10571,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c24_l1",
               "original": "Ben te ne guarda!",
-              "literal": "Well look at you!",
+              "literal": "See that you don't!",
               "tokens": [
                 {
                   "word": "Ben",
@@ -10602,7 +10602,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c24_l2",
               "original": "(Potrien seguirla, rapirla ancora!",
-              "literal": "(You could follow her, kidnap her again!",
+              "literal": "(They could follow her, even abduct her!",
               "tokens": [
                 {
                   "word": "Potrien",
@@ -10633,7 +10633,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c24_l3",
               "original": "Qui d'un buffone si disonora",
-              "literal": "Here a fool is dishonored",
+              "literal": "Here a jester's daughter is dishonored",
               "tokens": [
                 {
                   "word": "Qui",
@@ -10676,7 +10676,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c24_l4",
               "original": "La figlia, e se ne ride... Orror!)",
-              "literal": "The daughter, and laughs about it... Horror!)",
+              "literal": "and people laugh about it... Horror!)",
               "tokens": [
                 {
                   "word": "La",
@@ -10725,7 +10725,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c24_l5",
               "original": "Olà?",
-              "literal": "Hey?",
+              "literal": "Hello there!",
               "tokens": [
                 {
                   "word": "Olà",
@@ -10763,7 +10763,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c26_l1",
               "original": "Venendo mi vede alcuno?",
-              "literal": "Does anyone see me coming?",
+              "literal": "Does anyone see me when I come here?",
               "tokens": [
                 {
                   "word": "Venendo",
@@ -10794,7 +10794,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c26_l2",
               "original": "Bada, di' il vero.",
-              "literal": "Be careful, tell the truth.",
+              "literal": "Mind you tell the truth.",
               "tokens": [
                 {
                   "word": "Bada",
@@ -10831,7 +10831,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c27_l1",
               "original": "Ah, no, nessuno.",
-              "literal": "Oh no, no one.",
+              "literal": "Ah, no, no one.",
               "tokens": [
                 {
                   "word": "Ah",
@@ -10862,7 +10862,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c28_l1",
               "original": "Sta ben... La porta che dà al bastione",
-              "literal": "He's fine... The door leading to the bastion",
+              "literal": "Good... The door that leads to the bastion—",
               "tokens": [
                 {
                   "word": "Sta",
@@ -10917,7 +10917,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c28_l2",
               "original": "È sempre chiusa?",
-              "literal": "Is it always closed?",
+              "literal": "is it always locked?",
               "tokens": [
                 {
                   "word": "È",
@@ -10948,7 +10948,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c29_l1",
               "original": "Ognor si sta.",
-              "literal": "Every day we are.",
+              "literal": "It always stays locked.",
               "tokens": [
                 {
                   "word": "Ognor",
@@ -10979,7 +10979,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c30_l1",
               "original": "Bada, di' il ver.",
-              "literal": "Be careful, tell the truth.",
+              "literal": "Mind you tell the truth.",
               "tokens": [
                 {
                   "word": "Bada",
@@ -11010,7 +11010,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c30_l2",
               "original": "Ah, veglia, o donna, questo fiore",
-              "literal": "Ah, watch over, o woman, this flower",
+              "literal": "Ah, watch over this flower, woman,",
               "tokens": [
                 {
                   "word": "Ah",
@@ -11054,7 +11054,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c30_l3",
               "original": "Che a te puro confidai;",
-              "literal": "Which I confided to you pure;",
+              "literal": "that I entrusted pure to your care;",
               "tokens": [
                 {
                   "word": "Che",
@@ -11091,7 +11091,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c30_l4",
               "original": "Veglia, attenta, e non sia mai",
-              "literal": "Watch, be careful, and never be",
+              "literal": "watch carefully, and never let",
               "tokens": [
                 {
                   "word": "Veglia",
@@ -11134,7 +11134,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c30_l5",
               "original": "Che s'offuschi il suo candor.",
-              "literal": "Let his candor be clouded.",
+              "literal": "its innocence be tarnished.",
               "tokens": [
                 {
                   "word": "Che",
@@ -11177,7 +11177,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c30_l6",
               "original": "Tu dei venti dal furore",
-              "literal": "You of the winds with fury",
+              "literal": "From the fury of the winds",
               "tokens": [
                 {
                   "word": "Tu",
@@ -11214,7 +11214,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c30_l7",
               "original": "Ch'altri fiori hanno piegato,",
-              "literal": "Which other flowers have bent,",
+              "literal": "that have bent other flowers,",
               "tokens": [
                 {
                   "word": "Ch",
@@ -11251,7 +11251,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c30_l8",
               "original": "Lo difendi, e immacolato",
-              "literal": "You defend it, and immaculate",
+              "literal": "defend it, and spotless",
               "tokens": [
                 {
                   "word": "Lo",
@@ -11282,7 +11282,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c30_l9",
               "original": "Lo ridona al genitor.",
-              "literal": "He gives it back to the parent.",
+              "literal": "return it to its father.",
               "tokens": [
                 {
                   "word": "Lo",
@@ -11321,7 +11321,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c31_l1",
               "original": "Quanto affetto! quali cure!",
-              "literal": "How much affection! what care!",
+              "literal": "Such affection! Such care!",
               "tokens": [
                 {
                   "word": "Quanto",
@@ -11383,7 +11383,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c31_l3",
               "original": "Lassù in cielo presso Dio",
-              "literal": "Up there in heaven with God",
+              "literal": "Up there in heaven, beside God,",
               "tokens": [
                 {
                   "word": "Lassù",
@@ -11420,7 +11420,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c31_l4",
               "original": "Veglia un angiol protettor.",
-              "literal": "A protector angel watches over.",
+              "literal": "a guardian angel keeps watch.",
               "tokens": [
                 {
                   "word": "Veglia",
@@ -11451,7 +11451,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c31_l5",
               "original": "Da noi stoglie le sventure",
-              "literal": "He takes away misfortunes from us",
+              "literal": "My mother's holy prayer",
               "tokens": [
                 {
                   "word": "Da",
@@ -11488,7 +11488,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c31_l6",
               "original": "Di mia madre il priego santo;",
-              "literal": "My mother's holy prayer;",
+              "literal": "turns misfortune away from us;",
               "tokens": [
                 {
                   "word": "Di",
@@ -11531,7 +11531,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c31_l7",
               "original": "Non fia mai disvelto o franto",
-              "literal": "It will never be torn apart or broken",
+              "literal": "this flower so dear to you",
               "tokens": [
                 {
                   "word": "Non",
@@ -11574,7 +11574,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c31_l8",
               "original": "Questo a voi diletto fior.",
-              "literal": "This to you, beloved flower.",
+              "literal": "shall never be uprooted or broken.",
               "tokens": [
                 {
                   "word": "Questo",
@@ -11619,7 +11619,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c32_l1",
               "original": "Ah, veglia, o donna, questo fiore",
-              "literal": "Ah, watch over, o woman, this flower",
+              "literal": "Ah, watch over this flower, woman,",
               "tokens": [
                 {
                   "word": "Ah",
@@ -11663,7 +11663,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c32_l2",
               "original": "Che a te puro confi...",
-              "literal": "Which pure to you I entru...",
+              "literal": "that I entrusted pure...",
               "tokens": [
                 {
                   "word": "Che",
@@ -11700,7 +11700,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c32_l3",
               "original": "Alcun v'è fuori!",
-              "literal": "Some are out there!",
+              "literal": "Someone is outside!",
               "tokens": [
                 {
                   "word": "Alcun",
@@ -11737,7 +11737,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c33_l1",
               "original": "Cielo!",
-              "literal": "Heaven!",
+              "literal": "Heavens!",
               "tokens": [
                 {
                   "word": "Cielo",
@@ -11750,7 +11750,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c33_l2",
               "original": "Sempre novel sospetto!",
-              "literal": "Always novel suspect!",
+              "literal": "Always some new suspicion!",
               "tokens": [
                 {
                   "word": "Sempre",
@@ -11870,7 +11870,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c37_l1",
               "original": "Se talor qui picchian,",
-              "literal": "If sometimes they strike here,",
+              "literal": "If anyone ever knocks here,",
               "tokens": [
                 {
                   "word": "Se",
@@ -11901,7 +11901,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c37_l2",
               "original": "Guardatevi d'aprire...",
-              "literal": "Be careful to open...",
+              "literal": "be careful not to open...",
               "tokens": [
                 {
                   "word": "Guardatevi",
@@ -11932,7 +11932,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c38_l1",
               "original": "Nemmeno al Duca?",
-              "literal": "Not even the Duke?",
+              "literal": "Not even to the Duke?",
               "tokens": [
                 {
                   "word": "Nemmeno",
@@ -11963,7 +11963,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c39_l1",
               "original": "Men che ad altri a lui.",
-              "literal": "Less than others to him.",
+              "literal": "To him least of all.",
               "tokens": [
                 {
                   "word": "Men",
@@ -12006,7 +12006,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c39_l2",
               "original": "Mia figlia, addio.",
-              "literal": "My daughter, goodbye.",
+              "literal": "My daughter, farewell.",
               "tokens": [
                 {
                   "word": "Mia",
@@ -12062,7 +12062,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c41_l1",
               "original": "Addio, mio padre.",
-              "literal": "Goodbye, my father.",
+              "literal": "Farewell, my father.",
               "tokens": [
                 {
                   "word": "Addio",
@@ -12093,7 +12093,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c42_l1",
               "original": "Ah! veglia, o donna, questo fiore",
-              "literal": "Ah, watch over, o woman, this flower",
+              "literal": "Ah! watch over this flower, woman,",
               "tokens": [
                 {
                   "word": "Ah",
@@ -12136,7 +12136,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c42_l2",
               "original": "che a te puro confidai;",
-              "literal": "which pure I entrusted to you;",
+              "literal": "that I entrusted pure to your care;",
               "tokens": [
                 {
                   "word": "che",
@@ -12173,7 +12173,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c42_l3",
               "original": "veglia ognor, e non sia mai",
-              "literal": "watch always, and let it never be",
+              "literal": "watch always, and never let",
               "tokens": [
                 {
                   "word": "veglia",
@@ -12216,7 +12216,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c42_l4",
               "original": "che vacilli il suo candor.",
-              "literal": "that her innocence waver.",
+              "literal": "its innocence waver.",
               "tokens": [
                 {
                   "word": "che",
@@ -12286,7 +12286,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c43_l1",
               "original": "Oh, quanto affetto! qual cura paterna!",
-              "literal": "Oh, how much affection! what fatherly care!",
+              "literal": "Oh, such affection! Such fatherly care!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -12329,7 +12329,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c43_l2",
               "original": "Non temer, o padre mio;",
-              "literal": "Do not fear, o my father;",
+              "literal": "Do not fear, O my father;",
               "tokens": [
                 {
                   "word": "Non",
@@ -12366,7 +12366,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s3_c43_l3",
               "original": "lassù in ciel veglia un angelo",
-              "literal": "up there in heaven an angel watches",
+              "literal": "up in heaven an angel keeps watch",
               "tokens": [
                 {
                   "word": "lassù",
@@ -12474,7 +12474,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c1_l1",
               "original": "Giovanna, ho dei rimorsi...",
-              "literal": "Giovanna, I have regrets...",
+              "literal": "Giovanna, I feel guilty...",
               "tokens": [
                 {
                   "word": "Giovanna",
@@ -12542,7 +12542,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c3_l1",
               "original": "Tacqui che un giovin ne seguiva al tempio.",
-              "literal": "I was silent as a young man followed him to the temple.",
+              "literal": "I kept quiet about a young man who followed us to church.",
               "tokens": [
                 {
                   "word": "Tacqui",
@@ -12603,7 +12603,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c4_l1",
               "original": "Perché ciò dirgli? L'odiate dunque",
-              "literal": "Why tell him this? Do you hate him then",
+              "literal": "Why tell him that? Do you hate",
               "tokens": [
                 {
                   "word": "Perché",
@@ -12640,7 +12640,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c4_l2",
               "original": "Cotesto giovin, voi?",
-              "literal": "This young man, you?",
+              "literal": "this young man, then?",
               "tokens": [
                 {
                   "word": "Cotesto",
@@ -12671,7 +12671,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c5_l1",
               "original": "No, no, ché troppo è bello e spira amore …",
-              "literal": "No, no, because too much is beautiful and breathes love...",
+              "literal": "No, no, for he is so handsome and breathes love...",
               "tokens": [
                 {
                   "word": "No",
@@ -12738,7 +12738,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c6_l1",
               "original": "E magnanimo sembra e gran signore.",
-              "literal": "And he seems magnanimous and a great lord.",
+              "literal": "And he seems noble-hearted and a great gentleman.",
               "tokens": [
                 {
                   "word": "E",
@@ -12787,7 +12787,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c7_l1",
               "original": "Signor né principe io lo vorrei;",
-              "literal": "I would like him to be neither lord nor prince;",
+              "literal": "I wouldn't want him to be a lord or a prince;",
               "tokens": [
                 {
                   "word": "Signor",
@@ -12830,7 +12830,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c7_l2",
               "original": "Sento che povero più l'amerei.",
-              "literal": "I feel that poorer I would love him more.",
+              "literal": "I feel I'd love him more if he were poor.",
               "tokens": [
                 {
                   "word": "Sento",
@@ -12873,7 +12873,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c7_l3",
               "original": "Sognando o vigile sempre lo chiamo,",
-              "literal": "Dreaming or waking I always call him,",
+              "literal": "Dreaming or awake, I always call his name,",
               "tokens": [
                 {
                   "word": "Sognando",
@@ -12916,7 +12916,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c7_l4",
               "original": "E l'alma in estasi gli dice: t'a...",
-              "literal": "And the soul in ecstasy tells him: t'a...",
+              "literal": "and my soul in ecstasy tells him: I lo...",
               "tokens": [
                 {
                   "word": "E",
@@ -13004,7 +13004,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c8_l2",
               "original": "T'amo; ripetilo sì caro accento:",
-              "literal": "I love you; repeat it yes dear accent:",
+              "literal": "I love you; repeat those dear words:",
               "tokens": [
                 {
                   "word": "T",
@@ -13047,7 +13047,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c8_l3",
               "original": "Un puro schiudimi ciel di contento!",
-              "literal": "A pure heaven of happiness!",
+              "literal": "open to me a pure heaven of bliss!",
               "tokens": [
                 {
                   "word": "Un",
@@ -13096,7 +13096,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c9_l1",
               "original": "Giovanna?… Alti, misera! non v'è più alcuno",
-              "literal": "Giovanna?… Tall, miserable one! there is no one left",
+              "literal": "Giovanna?... Oh no, wretched me! There is no one left",
               "tokens": [
                 {
                   "word": "Giovanna",
@@ -13151,7 +13151,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c9_l2",
               "original": "Che qui rispondami!… Oh Dio! nessuno?",
-              "literal": "Answer me here!… Oh God! Nobody?",
+              "literal": "to answer me here!... O God! No one?",
               "tokens": [
                 {
                   "word": "Che",
@@ -13200,7 +13200,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c10_l1",
               "original": "Son io coll'anima che ti rispondo...",
-              "literal": "It is I with my soul who responds to you...",
+              "literal": "It is I who answer you with my soul...",
               "tokens": [
                 {
                   "word": "Son",
@@ -13316,7 +13316,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c11_l1",
               "original": "Chi mai, chi giungere vi fece a me?",
-              "literal": "Who ever, who made you come to me?",
+              "literal": "Who on earth, who let you reach me?",
               "tokens": [
                 {
                   "word": "Chi",
@@ -13377,7 +13377,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c12_l1",
               "original": "Se angelo o demone, che importa a te?",
-              "literal": "If angel or demon, what does it matter to you?",
+              "literal": "Whether angel or demon, what does it matter to you?",
               "tokens": [
                 {
                   "word": "Se",
@@ -13463,7 +13463,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c13_l1",
               "original": "Uscitene.",
-              "literal": "Get out.",
+              "literal": "Leave at once.",
               "tokens": [
                 {
                   "word": "Uscitene",
@@ -13482,7 +13482,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c14_l1",
               "original": "Uscire! … adesso!...",
-              "literal": "Go out! ...now!...",
+              "literal": "Leave!... Now!...",
               "tokens": [
                 {
                   "word": "Uscire",
@@ -13501,7 +13501,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c14_l2",
               "original": "Ora che accendene un fuoco istesso!",
-              "literal": "Now let's light a fire!",
+              "literal": "Now that one and the same fire kindles us!",
               "tokens": [
                 {
                   "word": "Ora",
@@ -13544,7 +13544,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c14_l3",
               "original": "Ah, inseparabile d'amore il Dio",
-              "literal": "Ah, inseparable from love the God",
+              "literal": "Ah, the god of love bound",
               "tokens": [
                 {
                   "word": "Ah",
@@ -13587,7 +13587,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c14_l4",
               "original": "Stringeva, o vergine, tuo fato al mio!",
-              "literal": "Tighten, oh virgin, your fate to mine!",
+              "literal": "your fate inseparably to mine, young woman!",
               "tokens": [
                 {
                   "word": "Stringeva",
@@ -13636,7 +13636,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c14_l5",
               "original": "È il sol dell'anima, la vita è amore,",
-              "literal": "It is the sun of the soul, life is love,",
+              "literal": "Love is the sun of the soul, life itself,",
               "tokens": [
                 {
                   "word": "È",
@@ -13698,7 +13698,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c14_l6",
               "original": "Sua voce è il palpito del nostro core.",
-              "literal": "His voice is the heartbeat of our hearts.",
+              "literal": "its voice is the beating of our heart.",
               "tokens": [
                 {
                   "word": "Sua",
@@ -13753,7 +13753,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c14_l7",
               "original": "E fama e gloria, potenza e trono,",
-              "literal": "And fame and glory, power and throne,",
+              "literal": "Fame and glory, power and throne",
               "tokens": [
                 {
                   "word": "E",
@@ -13802,7 +13802,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c14_l8",
               "original": "Umane, fragili qui cose sono,",
-              "literal": "Human, fragile things here are,",
+              "literal": "are fragile human things here below;",
               "tokens": [
                 {
                   "word": "Umane",
@@ -13839,7 +13839,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c14_l9",
               "original": "Una pur avvene sola, divina:",
-              "literal": "One thing happens alone, divine:",
+              "literal": "only one thing is divine:",
               "tokens": [
                 {
                   "word": "Una",
@@ -13876,7 +13876,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c14_l10",
               "original": "È amor che agl'angeli più ne avvicina!",
-              "literal": "It is love that brings us closest to the angels!",
+              "literal": "it is love, which brings us closest to the angels!",
               "tokens": [
                 {
                   "word": "È",
@@ -13925,7 +13925,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c14_l11",
               "original": "Adunque amiamoci, donna celeste;",
-              "literal": "So let's love each other, heavenly woman;",
+              "literal": "So let us love each other, heavenly woman;",
               "tokens": [
                 {
                   "word": "Adunque",
@@ -13956,7 +13956,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c14_l12",
               "original": "D'invidia agli uomini sarò per te.",
-              "literal": "I will be the envy of men for you.",
+              "literal": "because of you, all men will envy me.",
               "tokens": [
                 {
                   "word": "D",
@@ -14011,7 +14011,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c15_l1",
               "original": "(Ah, de' miei vergini sogni son queste",
-              "literal": "(Ah, these are my virgin dreams",
+              "literal": "(Ah, these are the tender words",
               "tokens": [
                 {
                   "word": "Ah",
@@ -14060,7 +14060,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c15_l2",
               "original": "Le voci tenere sì care a me!)",
-              "literal": "The tender voices so dear to me!)",
+              "literal": "of my maiden dreams, so dear to me!)",
               "tokens": [
                 {
                   "word": "Le",
@@ -14115,7 +14115,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c16_l1",
               "original": "Che m'ami, deh, ripetimi.",
-              "literal": "That you love me, oh, tell me again.",
+              "literal": "Please, tell me again that you love me.",
               "tokens": [
                 {
                   "word": "Che",
@@ -14183,7 +14183,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c18_l1",
               "original": "Oh, me felice!",
-              "literal": "Oh, happy me!",
+              "literal": "Oh, how happy I am!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -14247,7 +14247,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c19_l2",
               "original": "Saperlo non mi lice?",
-              "literal": "Doesn't knowing that please me?",
+              "literal": "Am I not allowed to know it?",
               "tokens": [
                 {
                   "word": "Saperlo",
@@ -14286,7 +14286,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c20_l1",
               "original": "Il loco è qui.",
-              "literal": "The site is here.",
+              "literal": "This is the place.",
               "tokens": [
                 {
                   "word": "Il",
@@ -14352,7 +14352,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c22_l1",
               "original": "Sta ben.",
-              "literal": "He's fine.",
+              "literal": "Good.",
               "tokens": [
                 {
                   "word": "Sta",
@@ -14396,7 +14396,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c23_l2",
               "original": "Studente sono... e povero...",
-              "literal": "I'm a student... and poor...",
+              "literal": "I am a student... and poor...",
               "tokens": [
                 {
                   "word": "Studente",
@@ -14435,7 +14435,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c24_l1",
               "original": "Rumor di passi è fuori!",
-              "literal": "Footsteps are outside!",
+              "literal": "There's the sound of footsteps outside!",
               "tokens": [
                 {
                   "word": "Rumor",
@@ -14478,7 +14478,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c25_l1",
               "original": "Forse mio padre...",
-              "literal": "Maybe my father...",
+              "literal": "Perhaps my father...",
               "tokens": [
                 {
                   "word": "Forse",
@@ -14509,7 +14509,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c26_l1",
               "original": "(Ah, cogliere",
-              "literal": "(Ah, seize",
+              "literal": "(Ah, if only I could catch",
               "tokens": [
                 {
                   "word": "Ah",
@@ -14528,7 +14528,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c26_l2",
               "original": "Potessi il traditore",
-              "literal": "I could the traitor",
+              "literal": "the traitor",
               "tokens": [
                 {
                   "word": "Potessi",
@@ -14553,7 +14553,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c26_l3",
               "original": "Che sì mi sturba!)",
-              "literal": "That really disturbs me!)",
+              "literal": "who disturbs me like this!)",
               "tokens": [
                 {
                   "word": "Che",
@@ -14605,7 +14605,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c27_l2",
               "original": "Di qua al bastione... or ite...",
-              "literal": "From here to the bastion... now go...",
+              "literal": "this way to the bastion... go now...",
               "tokens": [
                 {
                   "word": "Di",
@@ -14654,7 +14654,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c28_l1",
               "original": "Di', m'amerai tu?",
-              "literal": "Say, will you love me?",
+              "literal": "Tell me, will you love me?",
               "tokens": [
                 {
                   "word": "Di",
@@ -14716,7 +14716,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c30_l1",
               "original": "L'intera vita... poi...",
-              "literal": "The whole life... then...",
+              "literal": "My whole life... and beyond...",
               "tokens": [
                 {
                   "word": "L",
@@ -14753,7 +14753,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c31_l1",
               "original": "Non più, non più... partite.",
-              "literal": "No more, no more... leave.",
+              "literal": "No more, no more... go.",
               "tokens": [
                 {
                   "word": "Non",
@@ -14796,7 +14796,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c32_l1",
               "original": "Addio... speranza ed anima",
-              "literal": "Goodbye... hope and soul",
+              "literal": "Farewell... hope and soul,",
               "tokens": [
                 {
                   "word": "Addio",
@@ -14827,7 +14827,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c32_l2",
               "original": "Sol tu sarai per me.",
-              "literal": "Only you will be for me.",
+              "literal": "you alone will be everything to me.",
               "tokens": [
                 {
                   "word": "Sol",
@@ -14864,7 +14864,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c32_l3",
               "original": "Addio... vivrà immutabile",
-              "literal": "Goodbye... he will live unchanged",
+              "literal": "Farewell... my affection for you",
               "tokens": [
                 {
                   "word": "Addio",
@@ -14889,7 +14889,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c32_l4",
               "original": "L'affetto mio per te.",
-              "literal": "My affection for you.",
+              "literal": "will live unchanging.",
               "tokens": [
                 {
                   "word": "L",
@@ -14926,7 +14926,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c32_l5",
               "original": "Il Duca esce scortato da Giovanna.",
-              "literal": "The Duke exits escorted by Giovanna.",
+              "literal": "The Duke exits, escorted by Giovanna.",
               "tokens": [
                 {
                   "word": "Il",
@@ -14969,7 +14969,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s4_c32_l6",
               "original": "Gilda resta fissando la porta ond'è partito.",
-              "literal": "Gilda remains staring at the door from which he left.",
+              "literal": "Gilda remains, gazing at the door through which he left.",
               "tokens": [
                 {
                   "word": "Gilda",
@@ -15035,7 +15035,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s5_c1_l1",
               "original": "Gualtier Maldè... nome di lui sì amato,",
-              "literal": "Gualtier Maldè... his name is so loved,",
+              "literal": "Gualtier Maldè... name of him so beloved,",
               "tokens": [
                 {
                   "word": "Gualtier",
@@ -15084,7 +15084,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s5_c1_l2",
               "original": "Ti scolpisci nel core innamorato!",
-              "literal": "You carve yourself in the heart in love!",
+              "literal": "carve yourself into my enamored heart!",
               "tokens": [
                 {
                   "word": "Ti",
@@ -15121,7 +15121,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s5_c1_l3",
               "original": "Caro nome che il mio cor",
-              "literal": "Dear name that my heart",
+              "literal": "Dear name that first made",
               "tokens": [
                 {
                   "word": "Caro",
@@ -15165,7 +15165,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s5_c1_l4",
               "original": "Festi primo palpitar,",
-              "literal": "You first made palpitate,",
+              "literal": "my heart beat,",
               "tokens": [
                 {
                   "word": "Festi",
@@ -15190,7 +15190,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s5_c1_l5",
               "original": "Le delizie dell'amor",
-              "literal": "The delights of love",
+              "literal": "you must always remind me",
               "tokens": [
                 {
                   "word": "Le",
@@ -15221,7 +15221,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s5_c1_l6",
               "original": "Mi dei sempre rammentar!",
-              "literal": "You must always remind me!",
+              "literal": "of the delights of love!",
               "tokens": [
                 {
                   "word": "Mi",
@@ -15252,7 +15252,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s5_c1_l7",
               "original": "Col pensier il mio desir",
-              "literal": "In thought is my desire",
+              "literal": "With my thoughts, my desire",
               "tokens": [
                 {
                   "word": "Col",
@@ -15289,7 +15289,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s5_c1_l8",
               "original": "A te sempre volerà,",
-              "literal": "It will always fly to you,",
+              "literal": "will always fly to you,",
               "tokens": [
                 {
                   "word": "A",
@@ -15320,7 +15320,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s5_c1_l9",
               "original": "E fin l'ultimo mio sospir,",
-              "literal": "And until my last sigh,",
+              "literal": "and even my last sigh,",
               "tokens": [
                 {
                   "word": "E",
@@ -15363,7 +15363,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s5_c1_l10",
               "original": "Caro nome, tuo sarà.",
-              "literal": "Dear name, yours will be.",
+              "literal": "dear name, will be yours.",
               "tokens": [
                 {
                   "word": "Caro",
@@ -15413,7 +15413,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s5_c1_l12",
               "original": "Caro nome che il mio cor",
-              "literal": "Dear name that made my heart",
+              "literal": "Dear name that first made",
               "tokens": [
                 {
                   "word": "Caro",
@@ -15456,7 +15456,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s5_c1_l13",
               "original": "festi primo palpitar...",
-              "literal": "first palpitate...",
+              "literal": "my heart beat...",
               "tokens": [
                 {
                   "word": "festi",
@@ -15481,7 +15481,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s5_c1_l14",
               "original": "col pensier il mio desir",
-              "literal": "with my thought my desire",
+              "literal": "with my thoughts, my desire",
               "tokens": [
                 {
                   "word": "col",
@@ -15549,7 +15549,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s5_c1_l16",
               "original": "Caro nome, tuo sarà!",
-              "literal": "Dear name, yours it shall be!",
+              "literal": "Dear name, it will be yours!",
               "tokens": [
                 {
                   "word": "Caro",
@@ -15586,7 +15586,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s5_c2_l1",
               "original": "È là.",
-              "literal": "It's there.",
+              "literal": "She's there.",
               "tokens": [
                 {
                   "word": "È",
@@ -15611,7 +15611,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s5_c3_l1",
               "original": "Miratela.",
-              "literal": "Look at it.",
+              "literal": "Look at her.",
               "tokens": [
                 {
                   "word": "Miratela",
@@ -15630,7 +15630,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s5_c4_l1",
               "original": "Oh quanto è bella!",
-              "literal": "Oh how beautiful she is!",
+              "literal": "Oh, how beautiful she is!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -15667,7 +15667,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s5_c5_l1",
               "original": "Par fata od angiol.",
-              "literal": "Like a fairy or an angel.",
+              "literal": "She looks like a fairy or an angel.",
               "tokens": [
                 {
                   "word": "Par",
@@ -15704,7 +15704,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s5_c6_l1",
               "original": "L'amante è quella",
-              "literal": "That's the lover",
+              "literal": "Is that",
               "tokens": [
                 {
                   "word": "L",
@@ -15735,7 +15735,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s5_c6_l2",
               "original": "di Rigoletto?",
-              "literal": "of Rigoletto?",
+              "literal": "Rigoletto's mistress?",
               "tokens": [
                 {
                   "word": "di",
@@ -15808,7 +15808,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c1_l1",
               "original": "(Riedo! perché?)",
-              "literal": "(I return! why?)",
+              "literal": "(I'm coming back! Why?)",
               "tokens": [
                 {
                   "word": "Riedo",
@@ -15833,7 +15833,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c2_l1",
               "original": "Silenzio... All'opra… badate a me.",
-              "literal": "Silence... Get to work... look after me.",
+              "literal": "Silence... To work... follow my lead.",
               "tokens": [
                 {
                   "word": "Silenzio",
@@ -15960,7 +15960,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c4_l1",
               "original": "Tacete … c'è Rigoletto.",
-              "literal": "Be quiet... there's Rigoletto.",
+              "literal": "Quiet... it's Rigoletto.",
               "tokens": [
                 {
                   "word": "Tacete",
@@ -15997,7 +15997,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c5_l1",
               "original": "Vittoria doppia! l'uccideremo.",
-              "literal": "Double victory! we will kill him.",
+              "literal": "Double victory! We'll kill him.",
               "tokens": [
                 {
                   "word": "Vittoria",
@@ -16034,7 +16034,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c6_l1",
               "original": "No, che domani più rideremo.",
-              "literal": "No, tomorrow we will laugh more.",
+              "literal": "No, tomorrow we'll laugh even more.",
               "tokens": [
                 {
                   "word": "No",
@@ -16077,7 +16077,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c7_l1",
               "original": "Or tutto aggiusto...",
-              "literal": "Now everything is fixed...",
+              "literal": "Now I'll fix everything...",
               "tokens": [
                 {
                   "word": "Or",
@@ -16108,7 +16108,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c8_l1",
               "original": "Chi parla qua?",
-              "literal": "Who's talking here?",
+              "literal": "Who's speaking here?",
               "tokens": [
                 {
                   "word": "Chi",
@@ -16201,7 +16201,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c11_l1",
               "original": "Eh, non mangiarci!... Son…",
-              "literal": "Eh, don't eat us!... They are...",
+              "literal": "Hey, don't bite our heads off!... I'm...",
               "tokens": [
                 {
                   "word": "Eh",
@@ -16276,7 +16276,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c14_l1",
               "original": "In tanto buio lo sguardo è nullo.",
-              "literal": "In such darkness the gaze is null.",
+              "literal": "In such darkness, sight is useless.",
               "tokens": [
                 {
                   "word": "In",
@@ -16331,7 +16331,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c15_l1",
               "original": "Qui ne condusse ridevol cosa...",
-              "literal": "Here he brought about a funny thing...",
+              "literal": "A laughable business brought us here...",
               "tokens": [
                 {
                   "word": "Qui",
@@ -16368,7 +16368,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c15_l2",
               "original": "Torre a Ceprano vogliam la sposa.",
-              "literal": "We want to take Ceprano's wife.",
+              "literal": "we want to abduct Ceprano's wife.",
               "tokens": [
                 {
                   "word": "Torre",
@@ -16417,7 +16417,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c16_l1",
               "original": "(Ahimè! respiro!) Ma come entrare?",
-              "literal": "(Alas! I breathe!) But how to enter?",
+              "literal": "(Ah! I can breathe!) But how to get in?",
               "tokens": [
                 {
                   "word": "Ahimè",
@@ -16487,7 +16487,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c17_l2",
               "original": "Non dubitare.",
-              "literal": "Don't doubt.",
+              "literal": "Don't worry.",
               "tokens": [
                 {
                   "word": "Non",
@@ -16506,7 +16506,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c17_l3",
               "original": "Non dee mancarci lo stratagemma...",
-              "literal": "We must not miss the stratagem...",
+              "literal": "We won't lack a stratagem...",
               "tokens": [
                 {
                   "word": "Non",
@@ -16576,7 +16576,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c18_l1",
               "original": "Sento il suo stemma.",
-              "literal": "I hear his coat of arms.",
+              "literal": "I feel his coat of arms.",
               "tokens": [
                 {
                   "word": "Sento",
@@ -16607,7 +16607,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c18_l2",
               "original": "(Ah, terror vano fu dunque il mio!)",
-              "literal": "(Ah, vain terror was mine!)",
+              "literal": "(Ah, my terror was all for nothing, then!)",
               "tokens": [
                 {
                   "word": "Ah",
@@ -16656,7 +16656,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c18_l3",
               "original": "N'è là il palazzo... con voi son io.",
-              "literal": "The palace is there... I am with you.",
+              "literal": "His palace is over there... I'm with you.",
               "tokens": [
                 {
                   "word": "N",
@@ -16723,7 +16723,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c19_l1",
               "original": "Siam mascherati...",
-              "literal": "We are masked...",
+              "literal": "We're masked...",
               "tokens": [
                 {
                   "word": "Siam",
@@ -16748,7 +16748,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c20_l1",
               "original": "Ch'io pur mi mascheri;",
-              "literal": "Let me disguise myself;",
+              "literal": "Let me wear a mask too;",
               "tokens": [
                 {
                   "word": "Ch",
@@ -16785,7 +16785,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c20_l2",
               "original": "A me una larva.",
-              "literal": "A mask for me.",
+              "literal": "give me a mask.",
               "tokens": [
                 {
                   "word": "A",
@@ -16824,7 +16824,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c21_l1",
               "original": "Sì, pronta è già.",
-              "literal": "Yes, it's ready already.",
+              "literal": "Yes, it's ready.",
               "tokens": [
                 {
                   "word": "Sì",
@@ -16855,7 +16855,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c21_l2",
               "original": "Terrai la scala.",
-              "literal": "You will hold the ladder.",
+              "literal": "You'll hold the ladder.",
               "tokens": [
                 {
                   "word": "Terrai",
@@ -16886,7 +16886,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c22_l1",
               "original": "Fitta è la tenebra.",
-              "literal": "The darkness is thick.",
+              "literal": "The darkness is pitch-black.",
               "tokens": [
                 {
                   "word": "Fitta",
@@ -16923,7 +16923,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c23_l1",
               "original": "La benda cieco e sordo il fa.",
-              "literal": "The blindfold makes you blind and deaf.",
+              "literal": "The blindfold makes him both blind and deaf.",
               "tokens": [
                 {
                   "word": "La",
@@ -16980,7 +16980,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c24_l1",
               "original": "Zitti, zitti, moviamo a vendetta;",
-              "literal": "Hush, hush, let's get revenge;",
+              "literal": "Hush, hush, let's move to vengeance;",
               "tokens": [
                 {
                   "word": "Zitti",
@@ -17018,7 +17018,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c24_l2",
               "original": "Ne sia colto or che meno l'aspetta.",
-              "literal": "Let him be seized by it when he least expects it.",
+              "literal": "let him be caught when he least expects it.",
               "tokens": [
                 {
                   "word": "Ne",
@@ -17073,7 +17073,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c24_l3",
               "original": "Derisore sì audace, costante",
-              "literal": "Derisory yes bold, constant",
+              "literal": "So bold and relentless a mocker",
               "tokens": [
                 {
                   "word": "Derisore",
@@ -17104,7 +17104,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c24_l4",
               "original": "A sua volta schernito sarà!",
-              "literal": "In turn he will be mocked!",
+              "literal": "will be mocked in his turn!",
               "tokens": [
                 {
                   "word": "A",
@@ -17141,7 +17141,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c24_l5",
               "original": "Cheti, cheti, rubiamgli l'amante",
-              "literal": "Quietly, quietly, let's steal his lover",
+              "literal": "Quietly, quietly, let's steal his mistress,",
               "tokens": [
                 {
                   "word": "Cheti",
@@ -17178,7 +17178,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c24_l6",
               "original": "E la Corte doman riderà.",
-              "literal": "And the Court will laugh tomorrow.",
+              "literal": "and tomorrow the Court will laugh.",
               "tokens": [
                 {
                   "word": "E",
@@ -17215,7 +17215,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c24_l7",
               "original": "Cheti, cheti, rubiamgli l'amante,",
-              "literal": "Quietly, quietly, let us steal his lover,",
+              "literal": "Quietly, quietly, let's steal his mistress,",
               "tokens": [
                 {
                   "word": "Cheti",
@@ -17289,7 +17289,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c24_l9",
               "original": "Derisore sì audace, costante",
-              "literal": "A mocker so bold and constant",
+              "literal": "So bold and relentless a mocker",
               "tokens": [
                 {
                   "word": "Derisore",
@@ -17320,7 +17320,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c24_l10",
               "original": "a sua volta schernito sarà!",
-              "literal": "in his turn mocked will be!",
+              "literal": "will be mocked in his turn!",
               "tokens": [
                 {
                   "word": "a",
@@ -17357,7 +17357,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c24_l11",
               "original": "Zitti... cheti... attenti all'opra!",
-              "literal": "Hush... quietly... careful at the work!",
+              "literal": "Hush... quietly... mind the work!",
               "tokens": [
                 {
                   "word": "Zitti",
@@ -17477,7 +17477,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c28_l1",
               "original": "Non han finito ancor! …qual derisione!",
-              "literal": "They haven't finished yet! …what derision!",
+              "literal": "They haven't finished yet!... What a cruel joke!",
               "tokens": [
                 {
                   "word": "Non",
@@ -17520,7 +17520,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c28_l2",
               "original": "Sono bendato! … Gilda!",
-              "literal": "I am blindfolded! … Gilda!",
+              "literal": "I'm blindfolded!... Gilda!",
               "tokens": [
                 {
                   "word": "Sono",
@@ -17545,7 +17545,7 @@ export const rigolettoAct1: Act = {
             {
               "id": "a1_s6_c28_l3",
               "original": "Ah! la maledizione!",
-              "literal": "Ah! the curse!",
+              "literal": "Ah! The curse!",
               "tokens": [
                 {
                   "word": "Ah",

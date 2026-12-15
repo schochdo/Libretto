@@ -1,7 +1,7 @@
 import React from 'react';
 import { Line, Token, SupportedLanguage, Character } from '../types/libretto';
-import { BookOpen, Sparkles, AlertCircle, X, Volume2 } from 'lucide-react';
-import { speakText, getGenderForSpeaker } from '../utils/speech';
+import { BookOpen, AlertCircle, X, Volume2, Square } from 'lucide-react';
+import { speakText, stopSpeech, getGenderForSpeaker } from '../utils/speech';
 
 interface LinguisticInspectorProps {
   line: Line | null;
@@ -87,13 +87,24 @@ export const LinguisticInspector: React.FC<LinguisticInspectorProps> = ({
               <span className="text-xs uppercase font-bold tracking-wider opacity-75">
                 Original Verse ({language.toUpperCase()})
               </span>
-              <button
-                onClick={() => handleSpeak(line.original, true)}
-                className="opacity-75 hover:opacity-100 p-0.5"
-                title="Pronounce original verse"
-              >
-                <Volume2 className="w-3.5 h-3.5" />
-              </button>
+              <div className="flex items-center gap-1.5">
+                <button
+                  onClick={() => handleSpeak(line.original, true)}
+                  className="opacity-75 hover:opacity-100 p-1 rounded hover:bg-black/5 dark:hover:bg-white/10"
+                  title="Pronounce original verse"
+                  aria-label="Pronounce original verse"
+                >
+                  <Volume2 className="w-3.5 h-3.5" />
+                </button>
+                <button
+                  onClick={() => stopSpeech()}
+                  className="opacity-75 hover:opacity-100 p-1 rounded hover:bg-black/5 dark:hover:bg-white/10"
+                  title="Stop audio"
+                  aria-label="Stop audio"
+                >
+                  <Square className="w-3 h-3" />
+                </button>
+              </div>
             </div>
             <p className="font-libretto text-base sm:text-lg font-normal leading-relaxed">
               {line.original}
@@ -124,7 +135,6 @@ export const LinguisticInspector: React.FC<LinguisticInspectorProps> = ({
           <div>
             <div className="flex items-center justify-between mb-2">
               <span className="text-sm font-semibold flex items-center gap-1.5" style={{ color: 'var(--text-secondary)' }}>
-                <Sparkles className="w-3.5 h-3.5" style={{ color: 'var(--accent)' }} />
                 Vocabulary & Word Breakdown
               </span>
               <span className="text-xs opacity-75 hidden sm:inline">Tap word to inspect & listen</span>

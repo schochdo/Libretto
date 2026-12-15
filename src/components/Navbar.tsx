@@ -1,6 +1,6 @@
 import React from 'react';
 import { Opera, OperaSummary, ThemeMode } from '../types/libretto';
-import { isIOS, isTouchDevice } from '../utils/speech';
+import { isIOS, isTouchDevice, getMuted, setMuted } from '../utils/speech';
 import { 
   Sun, 
   Moon, 
@@ -9,6 +9,7 @@ import {
   Info, 
   ChevronDown,
   Volume2,
+  VolumeX,
   Maximize2,
   Minimize2,
   BookOpen,
@@ -61,6 +62,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   const [isFullscreen, setIsFullscreen] = React.useState(false);
   const [isSearchFocused, setIsSearchFocused] = React.useState(false);
   const [isMobileSearchOpen, setIsMobileSearchOpen] = React.useState(false);
+  const [isMuted, setIsMuted] = React.useState<boolean>(() => getMuted());
   const searchContainerRef = React.useRef<HTMLDivElement>(null);
 
   React.useEffect(() => {
@@ -634,6 +636,26 @@ export const Navbar: React.FC<NavbarProps> = ({
                 <Eye className="w-3.5 h-3.5" />
               </button>
             </div>
+
+            {/* Mute / Unmute Toggle */}
+            <button
+              type="button"
+              onClick={() => {
+                const next = !getMuted();
+                setMuted(next);
+                setIsMuted(next);
+              }}
+              className="p-1.5 rounded-lg border transition-all hover:opacity-85 active:scale-95 shadow-2xs cursor-pointer min-w-[32px] min-h-[32px] flex items-center justify-center shrink-0"
+              style={{
+                backgroundColor: isMuted ? 'var(--bg-tertiary)' : 'var(--bg-primary)',
+                borderColor: isMuted ? 'var(--border-active)' : 'var(--border-color)',
+                color: isMuted ? 'var(--accent)' : 'var(--text-secondary)'
+              }}
+              title={isMuted ? 'Unmute audio' : 'Mute all audio'}
+              aria-label={isMuted ? 'Unmute audio' : 'Mute all audio'}
+            >
+              {isMuted ? <VolumeX className="w-3.5 h-3.5" /> : <Volume2 className="w-3.5 h-3.5" />}
+            </button>
 
             {/* Audio Voice Settings Button */}
             <button

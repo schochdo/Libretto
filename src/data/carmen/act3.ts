@@ -10554,7 +10554,7 @@ export const carmenAct3: Act = {
       "title": "Mon guide avait raison",
       "titleTranslation": "My guide was right",
       "originalDescription": "Micaëla aperçoit un homme armé sur un rocher et reconnaît Don José qui monte la faction. Effrayée lorsqu'il arme sa carabine et tire sur un inconnu, elle se cache en hâte derrière un rocher.",
-      "description": "Micaëla catches sight of an armed sentry on the ridge and recognizes Don José standing watch. Terrified when he cocks his carbine and fires at an intruder, she hastens to conceal herself behind a boulder.",
+      "description": "Micaëla catches sight of an armed sentry on the ridge and recognizes Don José standing watch. Terrified when he cocks his carbine and fires at an intruder, she hurries to hide behind a boulder.",
       "cues": [
         {
           "id": "a3_s5_c1",

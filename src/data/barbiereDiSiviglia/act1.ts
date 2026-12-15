@@ -11,7 +11,7 @@ export const barbiereDiSivigliaAct1: Act = {
       "title": "Piano, pianissimo / Ecco ridente in cielo (Introduzione)",
       "titleTranslation": "Softly, very softly / Behold smiling in the sky (Introduction)",
       "originalDescription": "Una piazza della città di Siviglia sul terminar della notte. Fiorello introduce cautamente un gruppo di suonatori sotto il balcone di Rosina. Il Conte d'Almaviva intona una serenata appassionata alla fanciulla amata senza ottenere risposta.",
-      "description": "A public square in the city of Seville at the end of the night. Fiorello cautiously introduces a group of musicians beneath Rosina's balcony. Count Almaviva strikes up an impassioned serenade to his beloved maiden without receiving an answer.",
+      "description": "A public square in the city of Seville at the end of the night. Fiorello cautiously introduces a group of musicians beneath Rosina's balcony. Count Almaviva strikes up an impassioned serenade to his beloved without receiving an answer.",
       "cues": [
         {
           "id": "a1_s1_c1",
@@ -41,7 +41,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c1_l2",
               "original": "senza parlar,",
-              "literal": "without speaking,",
+              "literal": "without a word,",
               "tokens": [
                 {
                   "word": "senza",
@@ -60,7 +60,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c1_l3",
               "original": "tutti con me",
-              "literal": "everyone with me",
+              "literal": "all of you with me",
               "tokens": [
                 {
                   "word": "tutti",
@@ -85,7 +85,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c1_l4",
               "original": "venite qua.",
-              "literal": "come here.",
+              "literal": "come over here.",
               "tokens": [
                 {
                   "word": "venite",
@@ -154,7 +154,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c3_l1",
               "original": "Tutto è silenzio;",
-              "literal": "All is silence;",
+              "literal": "Everything is silent;",
               "tokens": [
                 {
                   "word": "Tutto",
@@ -179,7 +179,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c3_l2",
               "original": "nessun qui sta",
-              "literal": "no one is here",
+              "literal": "no one is around here",
               "tokens": [
                 {
                   "word": "nessun",
@@ -204,7 +204,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c3_l3",
               "original": "che i nostri canti",
-              "literal": "that our songs",
+              "literal": "who could disturb",
               "tokens": [
                 {
                   "word": "die",
@@ -235,7 +235,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c3_l4",
               "original": "possa turbar.",
-              "literal": "can disturb.",
+              "literal": "our singing.",
               "tokens": [
                 {
                   "word": "possa",
@@ -262,7 +262,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c4_l1",
               "original": "Fiorello... Olà..",
-              "literal": "Fiorello... Hey..",
+              "literal": "Fiorello... Hey there...",
               "tokens": [
                 {
                   "word": "Fiorello",
@@ -287,7 +287,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c5_l1",
               "original": "Signor, son qua.",
-              "literal": "Sir, I'm here.",
+              "literal": "My lord, I am here.",
               "tokens": [
                 {
                   "word": "Signor",
@@ -318,7 +318,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c6_l1",
               "original": "Ebben! ... gli amici?",
-              "literal": "Well! ... friends?",
+              "literal": "Well then!... our friends?",
               "tokens": [
                 {
                   "word": "Ebben",
@@ -349,7 +349,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c7_l1",
               "original": "Son pronti già.",
-              "literal": "They are ready already.",
+              "literal": "They are already ready.",
               "tokens": [
                 {
                   "word": "Son",
@@ -380,7 +380,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c8_l1",
               "original": "Bravi, bravissimi,",
-              "literal": "Well done, very good,",
+              "literal": "Good, very good,",
               "tokens": [
                 {
                   "word": "Bravi",
@@ -399,7 +399,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c8_l2",
               "original": "fate silenzio;",
-              "literal": "be silent;",
+              "literal": "keep quiet;",
               "tokens": [
                 {
                   "word": "fate",
@@ -437,7 +437,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c8_l4",
               "original": "senza parlar.",
-              "literal": "without speaking.",
+              "literal": "without a word.",
               "tokens": [
                 {
                   "word": "senza",
@@ -483,7 +483,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c9_l2",
               "original": "senza parlar.",
-              "literal": "without speaking.",
+              "literal": "without a word.",
               "tokens": [
                 {
                   "word": "senza",
@@ -510,7 +510,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c10_l1",
               "original": "Ecco, ridente in cielo",
-              "literal": "Here, smiling in the sky",
+              "literal": "Look, smiling in the sky",
               "tokens": [
                 {
                   "word": "Ecco",
@@ -541,7 +541,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c10_l2",
               "original": "spunta la bella aurora,",
-              "literal": "the beautiful dawn breaks,",
+              "literal": "the lovely dawn is breaking,",
               "tokens": [
                 {
                   "word": "spunta",
@@ -572,7 +572,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c10_l3",
               "original": "e tu non sorgi ancora",
-              "literal": "and you don't rise yet",
+              "literal": "and you still do not rise",
               "tokens": [
                 {
                   "word": "e",
@@ -609,7 +609,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c10_l4",
               "original": "e puoi dormir così?",
-              "literal": "and can you sleep like this?",
+              "literal": "and can sleep like this?",
               "tokens": [
                 {
                   "word": "e",
@@ -640,7 +640,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c10_l5",
               "original": "Sorgi, mia dolce speme,",
-              "literal": "Arise, my sweet hope,",
+              "literal": "Rise, my sweet hope,",
               "tokens": [
                 {
                   "word": "Sorgi",
@@ -671,7 +671,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c10_l6",
               "original": "vieni, bell'idol mio;",
-              "literal": "come, my beautiful idol;",
+              "literal": "come, my lovely idol;",
               "tokens": [
                 {
                   "word": "vieni",
@@ -770,7 +770,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c10_l9",
               "original": "Oh sorte! già veggo",
-              "literal": "Oh fate! I already see",
+              "literal": "Oh, what luck! Already I see",
               "tokens": [
                 {
                   "word": "Oh",
@@ -801,7 +801,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c10_l10",
               "original": "quel caro sembiante;",
-              "literal": "that dear countenance;",
+              "literal": "that dear face;",
               "tokens": [
                 {
                   "word": "quel",
@@ -851,7 +851,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c10_l12",
               "original": "ottenne pietà.",
-              "literal": "he obtained mercy.",
+              "literal": "has won pity.",
               "tokens": [
                 {
                   "word": "ottenne",
@@ -870,7 +870,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c10_l13",
               "original": "Oh istante d'amore!",
-              "literal": "Oh instant of love!",
+              "literal": "Oh, moment of love!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -901,7 +901,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c10_l14",
               "original": "Oh dolce contento!",
-              "literal": "Oh sweet contentment!",
+              "literal": "Oh, sweet contentment!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -1001,7 +1001,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c11_l1",
               "original": "Mio Signore …",
-              "literal": "My Lord…",
+              "literal": "My lord...",
               "tokens": [
                 {
                   "word": "Mio",
@@ -1026,7 +1026,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c12_l1",
               "original": "Di', la vedi?",
-              "literal": "Say, do you see her?",
+              "literal": "Tell me, do you see her?",
               "tokens": [
                 {
                   "word": "Di",
@@ -1057,7 +1057,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c13_l1",
               "original": "Signor no.",
-              "literal": "Mister no.",
+              "literal": "No, my lord.",
               "tokens": [
                 {
                   "word": "Signor",
@@ -1082,7 +1082,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c14_l1",
               "original": "Ah. ch'è vana ogni speranza!",
-              "literal": "Ah. that all hope is vain!",
+              "literal": "Ah, every hope is in vain!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -1131,7 +1131,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c15_l1",
               "original": "Signor Conte, il giorno avanza",
-              "literal": "Count, the day advances",
+              "literal": "My lord Count, the day is advancing.",
               "tokens": [
                 {
                   "word": "Signor",
@@ -1174,7 +1174,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c16_l1",
               "original": "Ah! che penso! che farò?",
-              "literal": "Ah! what I think! what will I do?",
+              "literal": "Ah! What am I thinking? What shall I do?",
               "tokens": [
                 {
                   "word": "Ah",
@@ -1211,7 +1211,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c16_l2",
               "original": "Tutto è vano ... buona gente!",
-              "literal": "All is in vain ... good people!",
+              "literal": "All is in vain... good people!",
               "tokens": [
                 {
                   "word": "Tutto",
@@ -1256,7 +1256,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c17_l1",
               "original": "Mio signor",
-              "literal": "My lord",
+              "literal": "My lord...",
               "tokens": [
                 {
                   "word": "Mio",
@@ -1283,7 +1283,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c18_l1",
               "original": "Avanti, avanti.",
-              "literal": "Come on, come on.",
+              "literal": "Come forward, come forward.",
               "tokens": [
                 {
                   "word": "Avanti",
@@ -1302,7 +1302,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c18_l2",
               "original": "Più di suoni, più di canti",
-              "literal": "More than sounds, more than songs",
+              "literal": "More music, more singing—",
               "tokens": [
                 {
                   "word": "Più",
@@ -1345,7 +1345,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c18_l3",
               "original": "io bisogno ormai non ho.",
-              "literal": "I don't need it anymore.",
+              "literal": "I have no need of them anymore.",
               "tokens": [
                 {
                   "word": "io",
@@ -1390,7 +1390,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c19_l1",
               "original": "Buona notte a tutti quanti,",
-              "literal": "Good night everyone,",
+              "literal": "Good night to all of you,",
               "tokens": [
                 {
                   "word": "Buona",
@@ -1427,7 +1427,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c19_l2",
               "original": "più di voi che far non so.",
-              "literal": "I don't know what to do more than you.",
+              "literal": "I have nothing more for you to do.",
               "tokens": [
                 {
                   "word": "più",
@@ -1476,7 +1476,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c19_l3",
               "original": "Buona notte a tutti quanti,",
-              "literal": "Good night everyone,",
+              "literal": "Good night to all of you,",
               "tokens": [
                 {
                   "word": "Buona",
@@ -1513,7 +1513,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c19_l4",
               "original": "più di voi che far non so.",
-              "literal": "I don't know what to do more than you.",
+              "literal": "I have nothing more for you to do.",
               "tokens": [
                 {
                   "word": "più",
@@ -1568,7 +1568,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c20_l1",
               "original": "Mille grazie ... mio signore …",
-              "literal": "Many thanks…my lord…",
+              "literal": "A thousand thanks... my lord...",
               "tokens": [
                 {
                   "word": "Mille",
@@ -1599,7 +1599,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c20_l2",
               "original": "del favore ... dell'onore …",
-              "literal": "of favor... of honor...",
+              "literal": "for the favor... for the honor...",
               "tokens": [
                 {
                   "word": "del",
@@ -1630,7 +1630,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c20_l3",
               "original": "Ah, di tanta cortesia",
-              "literal": "Ah, such courtesy",
+              "literal": "Ah, for so much kindness",
               "tokens": [
                 {
                   "word": "Ah",
@@ -1661,7 +1661,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c20_l4",
               "original": "obbligati in verità.",
-              "literal": "obliged in truth.",
+              "literal": "we are truly obliged.",
               "tokens": [
                 {
                   "word": "obbligati",
@@ -1686,7 +1686,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c20_l5",
               "original": "Oh, che incontro fortunato!",
-              "literal": "Oh, what a lucky meeting!",
+              "literal": "Oh, what a fortunate encounter!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -1717,7 +1717,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c20_l6",
               "original": "È un signor di qualità.",
-              "literal": "He's a gentleman of quality.",
+              "literal": "He is a gentleman of quality.",
               "tokens": [
                 {
                   "word": "E",
@@ -1797,7 +1797,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c21_l1",
               "original": "Basta, basta, non parlate",
-              "literal": "Enough, enough, don't talk",
+              "literal": "Enough, enough, do not speak!",
               "tokens": [
                 {
                   "word": "Basta",
@@ -1828,7 +1828,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c21_l2",
               "original": "Ma non serve, non gridate",
-              "literal": "But it's no use, don't shout",
+              "literal": "It is no use, do not shout!",
               "tokens": [
                 {
                   "word": "Ma",
@@ -1865,7 +1865,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c21_l3",
               "original": "Maledetti, andate via",
-              "literal": "Damn you, go away",
+              "literal": "Confound you, go away!",
               "tokens": [
                 {
                   "word": "Maledetti",
@@ -1890,7 +1890,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c21_l4",
               "original": "Ah, canaglia, via di qua.",
-              "literal": "Ah, scoundrel, get out of here.",
+              "literal": "Ah, you rabble, get out of here!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -1927,7 +1927,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c21_l5",
               "original": "Tutto quanto il vicinato",
-              "literal": "Everything in the neighborhood",
+              "literal": "The whole neighborhood",
               "tokens": [
                 {
                   "word": "Tutto",
@@ -1958,7 +1958,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c21_l6",
               "original": "questo chiasso sveglierà.",
-              "literal": "this noise will wake you up.",
+              "literal": "will be woken by this racket.",
               "tokens": [
                 {
                   "word": "questo",
@@ -1983,7 +1983,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c21_l7",
               "original": "A canaglia, via di qua.",
-              "literal": "You scoundrel, get out of here.",
+              "literal": "Ah, you rabble, get out of here!",
               "tokens": [
                 {
                   "word": "A",
@@ -2020,7 +2020,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c21_l8",
               "original": "Tutto quanto il vicinato",
-              "literal": "Everything in the neighborhood",
+              "literal": "The whole neighborhood",
               "tokens": [
                 {
                   "word": "Tutto",
@@ -2051,7 +2051,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c21_l9",
               "original": "questo chiasso sveglierà.",
-              "literal": "this noise will wake you up.",
+              "literal": "will be woken by this racket.",
               "tokens": [
                 {
                   "word": "questo",
@@ -2107,7 +2107,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c21_l11",
               "original": "A maledetti, andate via",
-              "literal": "Damn you, go away",
+              "literal": "Ah, confound you, go away!",
               "tokens": [
                 {
                   "word": "A",
@@ -2138,7 +2138,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c21_l12",
               "original": "Tutto quanto il vicinato",
-              "literal": "Everything in the neighborhood",
+              "literal": "The whole neighborhood",
               "tokens": [
                 {
                   "word": "Tutto",
@@ -2169,7 +2169,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c21_l13",
               "original": "questo chiasso sveglierà.",
-              "literal": "this noise will wake you up.",
+              "literal": "will be woken by this racket.",
               "tokens": [
                 {
                   "word": "questo",
@@ -2194,7 +2194,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c21_l14",
               "original": "Maledetti, via di qua,",
-              "literal": "Cursed, get out of here,",
+              "literal": "Confound you, get out of here,",
               "tokens": [
                 {
                   "word": "Maledetti",
@@ -2258,7 +2258,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c22_l1",
               "original": "Zitti, zitti ... che rumore!",
-              "literal": "Shut up, shut up... what a noise!",
+              "literal": "Hush, hush... what a noise!",
               "tokens": [
                 {
                   "word": "Zitti",
@@ -2289,7 +2289,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c22_l2",
               "original": "Maledetti, andate via…",
-              "literal": "Damn you, go away…",
+              "literal": "Confound you, go away...",
               "tokens": [
                 {
                   "word": "Maledetti",
@@ -2314,7 +2314,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c22_l3",
               "original": "Ah, canaglia, via di qua!",
-              "literal": "Ah, scoundrel, get out of here!",
+              "literal": "Ah, you rabble, get out of here!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -2351,7 +2351,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c22_l4",
               "original": "Ve', che chiasso indiavolato!",
-              "literal": "Look, what a hell of a racket!",
+              "literal": "Look, what a devilish racket!",
               "tokens": [
                 {
                   "word": "Ve",
@@ -2382,7 +2382,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c22_l5",
               "original": "Ah, che rabbia che mi fa!",
-              "literal": "Ah, how angry that makes me!",
+              "literal": "Ah, how furious it makes me!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -2425,7 +2425,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c22_l6",
               "original": "Maledetti, andate via…",
-              "literal": "Damn you, go away…",
+              "literal": "Confound you, go away...",
               "tokens": [
                 {
                   "word": "Maledetti",
@@ -2450,7 +2450,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c22_l7",
               "original": "Ah, canaglia, via di qua,",
-              "literal": "Ah, scoundrel, get out of here,",
+              "literal": "Ah, you rabble, get out of here,",
               "tokens": [
                 {
                   "word": "Ah",
@@ -2518,7 +2518,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c23_l1",
               "original": "Gente indiscreta! …",
-              "literal": "Indiscreet people! …",
+              "literal": "Tactless people!...",
               "tokens": [
                 {
                   "word": "Gente",
@@ -2543,7 +2543,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c24_l1",
               "original": "Ah, quasi",
-              "literal": "Oh, almost",
+              "literal": "Ah, they almost",
               "tokens": [
                 {
                   "word": "Ah",
@@ -2562,7 +2562,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c24_l2",
               "original": "con quel chiasso importuno",
-              "literal": "with that annoying noise",
+              "literal": "woke up the entire neighborhood",
               "tokens": [
                 {
                   "word": "con",
@@ -2593,7 +2593,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c24_l3",
               "original": "tutto quanto il quartiere han risvegliato.",
-              "literal": "everything the neighborhood has awakened.",
+              "literal": "with that annoying racket.",
               "tokens": [
                 {
                   "word": "tutto",
@@ -2636,7 +2636,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c24_l4",
               "original": "Alfin sono partiti!",
-              "literal": "They're finally off!",
+              "literal": "At last they are gone!",
               "tokens": [
                 {
                   "word": "Alfin",
@@ -2669,7 +2669,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c25_l1",
               "original": "Chi è mai quest'importuno?",
-              "literal": "Who is this annoying person?",
+              "literal": "Who on earth is this nuisance?",
               "tokens": [
                 {
                   "word": "Chi",
@@ -2744,7 +2744,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c25_l3",
               "original": "non veduto, vedrò quanto bisogna;",
-              "literal": "unseen, I will see what is necessary;",
+              "literal": "unseen, I will watch for whatever is needed;",
               "tokens": [
                 {
                   "word": "non",
@@ -2781,7 +2781,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s1_c25_l4",
               "original": "già l'alba è appena e amor non si vergogna.",
-              "literal": "it's already dawn and love is not ashamed.",
+              "literal": "it is barely dawn, and love knows no shame.",
               "tokens": [
                 {
                   "word": "già",
@@ -2909,7 +2909,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l3",
               "original": "Presto a bottega,",
-              "literal": "Quick to the shop,",
+              "literal": "Quickly to the shop,",
               "tokens": [
                 {
                   "word": "Presto",
@@ -2935,7 +2935,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l4",
               "original": "ché l'alba è già.",
-              "literal": "because the dawn is already.",
+              "literal": "for it is already dawn.",
               "tokens": [
                 {
                   "word": "ché",
@@ -2972,7 +2972,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l5",
               "original": "Ah, che bel vivere,",
-              "literal": "Ah, what a beautiful life,",
+              "literal": "Ah, what a fine life,",
               "tokens": [
                 {
                   "word": "Ah",
@@ -3004,7 +3004,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l6",
               "original": "che bel piacere",
-              "literal": "what a pleasure",
+              "literal": "what a fine pleasure",
               "tokens": [
                 {
                   "word": "che",
@@ -3073,7 +3073,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l9",
               "original": "Ah, bravo Figaro!",
-              "literal": "Ah, well done Figaro!",
+              "literal": "Ah, bravo Figaro!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -3098,7 +3098,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l10",
               "original": "Bravo, bravissimo;",
-              "literal": "Well done, very good;",
+              "literal": "Bravo, bravissimo;",
               "tokens": [
                 {
                   "word": "Bravo",
@@ -3117,7 +3117,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l11",
               "original": "fortunatissimo",
-              "literal": "very lucky",
+              "literal": "most fortunate",
               "tokens": [
                 {
                   "word": "fortunatissimo",
@@ -3130,7 +3130,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l12",
               "original": "per verità!",
-              "literal": "for truth!",
+              "literal": "in truth!",
               "tokens": [
                 {
                   "word": "per",
@@ -3149,7 +3149,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l13",
               "original": "Pronto a far tutto,",
-              "literal": "Ready to do anything,",
+              "literal": "Ready to do everything,",
               "tokens": [
                 {
                   "word": "Pronto",
@@ -3217,7 +3217,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l15",
               "original": "sempre d'intorno,",
-              "literal": "always around,",
+              "literal": "always out and about,",
               "tokens": [
                 {
                   "word": "sempre",
@@ -3242,7 +3242,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l16",
               "original": "in giro sta.",
-              "literal": "he's around.",
+              "literal": "making the rounds.",
               "tokens": [
                 {
                   "word": "in",
@@ -3267,7 +3267,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l17",
               "original": "Miglior cuccagna",
-              "literal": "Best bonanza",
+              "literal": "A better life of plenty",
               "tokens": [
                 {
                   "word": "Miglior",
@@ -3311,7 +3311,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l19",
               "original": "vita più nobile,",
-              "literal": "nobler life,",
+              "literal": "a nobler life,",
               "tokens": [
                 {
                   "word": "vita",
@@ -3336,7 +3336,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l20",
               "original": "no, non si dà.",
-              "literal": "no, it doesn't happen.",
+              "literal": "no, does not exist.",
               "tokens": [
                 {
                   "word": "no",
@@ -3442,7 +3442,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l24",
               "original": "tutto qui sta.",
-              "literal": "everything is here.",
+              "literal": "everything is right here.",
               "tokens": [
                 {
                   "word": "tutto",
@@ -3467,7 +3467,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l25",
               "original": "V'è la risorsa,",
-              "literal": "There is the resource,",
+              "literal": "Then there is the bonus",
               "tokens": [
                 {
                   "word": "V",
@@ -3498,7 +3498,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l26",
               "original": "poi, del mestiere",
-              "literal": "then, about the profession",
+              "literal": "of the trade",
               "tokens": [
                 {
                   "word": "poi",
@@ -3523,7 +3523,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l27",
               "original": "colla donnetta",
-              "literal": "with the little woman",
+              "literal": "with the young lady,",
               "tokens": [
                 {
                   "word": "colla",
@@ -3542,7 +3542,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l28",
               "original": "col cavaliere",
-              "literal": "with the knight",
+              "literal": "with the gentleman.",
               "tokens": [
                 {
                   "word": "col",
@@ -3561,7 +3561,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l29",
               "original": "Ah, che bel vivere,",
-              "literal": "Ah, what a beautiful life,",
+              "literal": "Ah, what a fine life,",
               "tokens": [
                 {
                   "word": "Ah",
@@ -3593,7 +3593,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l30",
               "original": "che bel piacere",
-              "literal": "what a pleasure",
+              "literal": "what a fine pleasure",
               "tokens": [
                 {
                   "word": "che",
@@ -3662,7 +3662,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l33",
               "original": "Tutti mi chiedono,",
-              "literal": "Everyone asks me,",
+              "literal": "Everyone asks for me,",
               "tokens": [
                 {
                   "word": "Tutti",
@@ -3732,7 +3732,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l36",
               "original": "vecchi, fanciulle:",
-              "literal": "old men, girls:",
+              "literal": "old men, young girls:",
               "tokens": [
                 {
                   "word": "vecchi",
@@ -3751,7 +3751,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l37",
               "original": "Qua la parrucca",
-              "literal": "Here's the wig",
+              "literal": "Here with the wig!",
               "tokens": [
                 {
                   "word": "Qua",
@@ -3776,7 +3776,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l38",
               "original": "Presto la barba",
-              "literal": "Beard soon",
+              "literal": "Quick, the shave!",
               "tokens": [
                 {
                   "word": "Presto",
@@ -3801,7 +3801,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l39",
               "original": "Qua la sanguigna",
-              "literal": "Here's the bloodletting",
+              "literal": "Here with the bloodletting!",
               "tokens": [
                 {
                   "word": "Qua",
@@ -3826,7 +3826,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l40",
               "original": "Presto il biglietto",
-              "literal": "Quick with the note",
+              "literal": "Quick, the love note!",
               "tokens": [
                 {
                   "word": "Presto",
@@ -3851,7 +3851,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l41",
               "original": "Figaro ... Figaro",
-              "literal": "Figaro ... Figaro",
+              "literal": "Figaro... Figaro...",
               "tokens": [
                 {
                   "word": "Figaro",
@@ -3870,7 +3870,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l42",
               "original": "Son qua, son qua.",
-              "literal": "I'm here, I'm here.",
+              "literal": "I am here, I am here.",
               "tokens": [
                 {
                   "word": "Son",
@@ -3939,7 +3939,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l45",
               "original": "Ahimè, che furia!",
-              "literal": "Alas, what fury!",
+              "literal": "Alas, what a rush!",
               "tokens": [
                 {
                   "word": "Ahimè",
@@ -4014,7 +4014,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l48",
               "original": "per carità!",
-              "literal": "for goodness sake!",
+              "literal": "for pity's sake!",
               "tokens": [
                 {
                   "word": "per",
@@ -4033,7 +4033,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l49",
               "original": "Figaro su, Figaro giù",
-              "literal": "Figaro up, Figaro down",
+              "literal": "Figaro up, Figaro down,",
               "tokens": [
                 {
                   "word": "Figaro",
@@ -4064,7 +4064,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l50",
               "original": "Pronto prontissimo",
-              "literal": "Ready very ready",
+              "literal": "ready, super-ready,",
               "tokens": [
                 {
                   "word": "Pronto",
@@ -4083,7 +4083,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l51",
               "original": "son come il fulmine:",
-              "literal": "I'm like lightning:",
+              "literal": "I am like lightning:",
               "tokens": [
                 {
                   "word": "son",
@@ -4114,7 +4114,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l52",
               "original": "sono il factotum",
-              "literal": "I'm the factotum",
+              "literal": "I am the factotum",
               "tokens": [
                 {
                   "word": "sono",
@@ -4158,7 +4158,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l54",
               "original": "Ah, bravo Figaro!",
-              "literal": "Ah, well done Figaro!",
+              "literal": "Ah, bravo Figaro!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -4183,7 +4183,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l55",
               "original": "Bravo, bravissimo;",
-              "literal": "Well done, very good;",
+              "literal": "Bravo, bravissimo;",
               "tokens": [
                 {
                   "word": "Bravo",
@@ -4202,7 +4202,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l56",
               "original": "a te fortuna non",
-              "literal": "No luck to you",
+              "literal": "fortune will not",
               "tokens": [
                 {
                   "word": "a",
@@ -4233,7 +4233,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c1_l57",
               "original": "mancherà.",
-              "literal": "will be missed.",
+              "literal": "fail you.",
               "tokens": [
                 {
                   "word": "mancherà",
@@ -4254,7 +4254,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c2_l1",
               "original": "Ah, ah! che bella vita! …",
-              "literal": "Ha, ha! what a beautiful life! …",
+              "literal": "Ah, ah! What a fine life!...",
               "tokens": [
                 {
                   "word": "Ah",
@@ -4291,7 +4291,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c2_l2",
               "original": "Faticar poco, divertirsi assai,",
-              "literal": "Work a little, have a lot of fun,",
+              "literal": "Working little, enjoying oneself a lot,",
               "tokens": [
                 {
                   "word": "Faticar",
@@ -4322,7 +4322,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c2_l3",
               "original": "e in tasca sempre aver qualche doblone,",
-              "literal": "and always have a few doubloons in your pocket,",
+              "literal": "and always having a few doubloons in one's pocket,",
               "tokens": [
                 {
                   "word": "e",
@@ -4371,7 +4371,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c2_l4",
               "original": "gran frutto della mia riputazione.",
-              "literal": "great fruit of my reputation.",
+              "literal": "the grand fruit of my reputation.",
               "tokens": [
                 {
                   "word": "gran",
@@ -4408,7 +4408,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c2_l5",
               "original": "Ecco qua: senza Figaro",
-              "literal": "There you have it: without Figaro",
+              "literal": "Look here: without Figaro",
               "tokens": [
                 {
                   "word": "Ecco",
@@ -4439,7 +4439,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c2_l6",
               "original": "non si accasa in Siviglia una ragazza;",
-              "literal": "a girl cannot settle in Seville;",
+              "literal": "not a single girl in Seville gets married;",
               "tokens": [
                 {
                   "word": "non",
@@ -4488,7 +4488,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c2_l7",
               "original": "a me la vedovella",
-              "literal": "to me the widow",
+              "literal": "the little widow turns to me",
               "tokens": [
                 {
                   "word": "a",
@@ -4519,7 +4519,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c2_l8",
               "original": "ricorre pel marito: io colla scusa",
-              "literal": "turns to me for a husband: I, with the excuse",
+              "literal": "for a husband: under the pretext",
               "tokens": [
                 {
                   "word": "ricorre",
@@ -4593,7 +4593,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c2_l10",
               "original": "della chitarra col favor la notte,",
-              "literal": "of the guitar with the favor of the night,",
+              "literal": "and with the help of the guitar by night,",
               "tokens": [
                 {
                   "word": "della",
@@ -4636,7 +4636,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c2_l11",
               "original": "a tutti onestamente,",
-              "literal": "to everyone honestly,",
+              "literal": "to everyone, honestly,",
               "tokens": [
                 {
                   "word": "a",
@@ -4661,7 +4661,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c2_l12",
               "original": "non fo per dir, m'adatto a far piacere,",
-              "literal": "not to boast, I adapt to pleasing everyone,",
+              "literal": "not to brag, I make myself useful.",
               "tokens": [
                 {
                   "word": "non",
@@ -4722,7 +4722,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c2_l13",
               "original": "Oh che vita, che vita! Oh che mestiere!",
-              "literal": "Oh what a life, what a life! Oh what a job!",
+              "literal": "Oh what a life, what a life! Oh what a trade!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -4777,7 +4777,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c2_l14",
               "original": "Orsù, presto a bottega …",
-              "literal": "Come on, soon to the shop...",
+              "literal": "Come on, quickly to the shop...",
               "tokens": [
                 {
                   "word": "Orsù",
@@ -4879,7 +4879,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c3_l1",
               "original": "Chi sarà mai costui?",
-              "literal": "Who could this be?",
+              "literal": "Who on earth could this man be?",
               "tokens": [
                 {
                   "word": "Chi",
@@ -4918,7 +4918,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c4_l1",
               "original": "Oh, è lui senz'altro!",
-              "literal": "Oh, it's definitely him!",
+              "literal": "Oh, it is he without a doubt!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -4970,7 +4970,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c5_l1",
               "original": "Mio padrone",
-              "literal": "My master",
+              "literal": "My master!",
               "tokens": [
                 {
                   "word": "Mio",
@@ -4989,7 +4989,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c5_l2",
               "original": "Oh, chi veggo! ... Eccellenza! …",
-              "literal": "Oh, who do I see! ... Excellence! …",
+              "literal": "Oh, whom do I see!... Your Excellency!...",
               "tokens": [
                 {
                   "word": "Oh",
@@ -5026,7 +5026,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c6_l1",
               "original": "Zitto, zitto, prudenza!",
-              "literal": "Shut up, shut up, be careful!",
+              "literal": "Hush, hush, be discreet!",
               "tokens": [
                 {
                   "word": "Zitto",
@@ -5051,7 +5051,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c6_l2",
               "original": "Qui non son conosciuto,",
-              "literal": "Here I am not known,",
+              "literal": "I am not known here,",
               "tokens": [
                 {
                   "word": "Qui",
@@ -5125,7 +5125,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c6_l4",
               "original": "ho le mie gran ragioni.",
-              "literal": "I have my great reasons.",
+              "literal": "I have my very good reasons.",
               "tokens": [
                 {
                   "word": "ho",
@@ -5187,7 +5187,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c7_l2",
               "original": "la lascio in libertà.",
-              "literal": "I leave you at liberty.",
+              "literal": "I will leave you in peace.",
               "tokens": [
                 {
                   "word": "la",
@@ -5243,7 +5243,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c9_l1",
               "original": "Che serve?",
-              "literal": "What is the use?",
+              "literal": "What use am I?",
               "tokens": [
                 {
                   "word": "Che",
@@ -5299,7 +5299,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c10_l2",
               "original": "forse ai disegni miei",
-              "literal": "perhaps to my plans",
+              "literal": "perhaps for my plans",
               "tokens": [
                 {
                   "word": "forse",
@@ -5330,7 +5330,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c10_l3",
               "original": "non giungi inopportuno ... Ma cospetto,",
-              "literal": "you do not arrive inopportunely... But good heavens,",
+              "literal": "you arrive not untimely... But by Jove,",
               "tokens": [
                 {
                   "word": "non",
@@ -5367,7 +5367,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c10_l4",
               "original": "dimmi un po', buona lana,",
-              "literal": "tell me a little, good wool,",
+              "literal": "tell me a little, you rascal,",
               "tokens": [
                 {
                   "word": "dimmi",
@@ -5404,7 +5404,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c10_l5",
               "original": "come ti trovo qua? ... poter del mondo!",
-              "literal": "how do I find you here? ... power of the world!",
+              "literal": "how do I find you here?... Good heavens!",
               "tokens": [
                 {
                   "word": "come",
@@ -5453,7 +5453,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c10_l6",
               "original": "Ti veggo grasso e tondo...",
-              "literal": "I see you fat and round...",
+              "literal": "I see you looking fat and plump...",
               "tokens": [
                 {
                   "word": "Ti",
@@ -5496,7 +5496,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c11_l1",
               "original": "La miseria, signore!",
-              "literal": "Poverty, sir!",
+              "literal": "Poverty, my lord!",
               "tokens": [
                 {
                   "word": "La",
@@ -5527,7 +5527,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c12_l1",
               "original": "Ah birbo!",
-              "literal": "Ah, you rascal!",
+              "literal": "Ah, you rogue!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -5552,7 +5552,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c13_l1",
               "original": "Grazie.",
-              "literal": "Thanks.",
+              "literal": "Thank you.",
               "tokens": [
                 {
                   "word": "Grazie",
@@ -5571,7 +5571,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c14_l1",
               "original": "Hai messo ancor giudizio?",
-              "literal": "Have you come to your senses yet?",
+              "literal": "Have you settled down yet?",
               "tokens": [
                 {
                   "word": "Hai",
@@ -5608,7 +5608,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c15_l1",
               "original": "Oh! e come... Ed ella,",
-              "literal": "Oh! and how... And she,",
+              "literal": "Oh! And how... And you, my lord,",
               "tokens": [
                 {
                   "word": "Oh",
@@ -5676,7 +5676,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c16_l1",
               "original": "Or te lo spiego. Al Prado",
-              "literal": "Now I'll explain it to you. At the Prado",
+              "literal": "Now I will explain it to you. At the Prado",
               "tokens": [
                 {
                   "word": "Or",
@@ -5719,7 +5719,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c16_l2",
               "original": "vidi un fior di bellezza, una fanciulla,",
-              "literal": "I saw a flower of beauty, a girl,",
+              "literal": "I saw a flower of beauty, a young girl,",
               "tokens": [
                 {
                   "word": "vidi",
@@ -5768,7 +5768,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c16_l3",
               "original": "figlia d'un certo medico barbogio",
-              "literal": "daughter of a certain doddering doctor",
+              "literal": "daughter of a certain doting old doctor",
               "tokens": [
                 {
                   "word": "figlia",
@@ -5866,7 +5866,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c16_l5",
               "original": "Io, di questa invaghito,",
-              "literal": "I am in love with this,",
+              "literal": "I, smitten with her,",
               "tokens": [
                 {
                   "word": "Io",
@@ -5897,7 +5897,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c16_l6",
               "original": "lasciai patria e parenti, e qua men venni.",
-              "literal": "I left my homeland and relatives, and came here.",
+              "literal": "left homeland and family, and came here.",
               "tokens": [
                 {
                   "word": "lasciai",
@@ -5952,7 +5952,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c16_l7",
               "original": "E qui la notte e il giorno",
-              "literal": "And here the night and the day",
+              "literal": "And here night and day",
               "tokens": [
                 {
                   "word": "E",
@@ -6001,7 +6001,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c16_l8",
               "original": "passo girando a que' balconi intorno.",
-              "literal": "I walk around those balconies.",
+              "literal": "I spend pacing around those balconies.",
               "tokens": [
                 {
                   "word": "passo",
@@ -6050,7 +6050,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c17_l1",
               "original": "A que' balconi? ... un medico? ... Oh cospetto!",
-              "literal": "To those balconies? ... a doctor? ... Oh dear!",
+              "literal": "Those balconies?... A doctor?... Oh, by Jove!",
               "tokens": [
                 {
                   "word": "A",
@@ -6124,7 +6124,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c17_l3",
               "original": "sui maccheroni il cacio v'è cascato.",
-              "literal": "The cheese fell on the macaroni.",
+              "literal": "the cheese has fallen right onto your macaroni.",
               "tokens": [
                 {
                   "word": "sui",
@@ -6179,7 +6179,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c18_l1",
               "original": "Come?",
-              "literal": "How?",
+              "literal": "How so?",
               "tokens": [
                 {
                   "word": "Come",
@@ -6198,7 +6198,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c19_l1",
               "original": "Certo. Là dentro",
-              "literal": "Sure. In there",
+              "literal": "Certainly. Inside there",
               "tokens": [
                 {
                   "word": "Certo",
@@ -6223,7 +6223,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c19_l2",
               "original": "io son barbiere, parrucchier, chirurgo,",
-              "literal": "I am a barber, hairdresser, surgeon,",
+              "literal": "I am barber, hairdresser, surgeon,",
               "tokens": [
                 {
                   "word": "io",
@@ -6285,7 +6285,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c19_l4",
               "original": "il faccendier di casa.",
-              "literal": "the house fixer.",
+              "literal": "the handyman of the house.",
               "tokens": [
                 {
                   "word": "il",
@@ -6322,7 +6322,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c20_l1",
               "original": "Oh che sorte! …",
-              "literal": "Oh what luck! …",
+              "literal": "Oh, what luck!...",
               "tokens": [
                 {
                   "word": "Oh",
@@ -6353,7 +6353,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c21_l1",
               "original": "Non basta. La ragazza",
-              "literal": "It's not enough. The girl",
+              "literal": "That is not all. The girl",
               "tokens": [
                 {
                   "word": "Non",
@@ -6384,7 +6384,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c21_l2",
               "original": "figlia non è del medico. E soltanto",
-              "literal": "daughter is not the doctor's. And only",
+              "literal": "is not the doctor's daughter. She is only",
               "tokens": [
                 {
                   "word": "figlia",
@@ -6433,7 +6433,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c21_l3",
               "original": "la sua pupilla!",
-              "literal": "his pupil!",
+              "literal": "his ward!",
               "tokens": [
                 {
                   "word": "la",
@@ -6464,7 +6464,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c22_l1",
               "original": "Oh che consolazione!",
-              "literal": "Oh what a consolation!",
+              "literal": "Oh, what a relief!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -6495,7 +6495,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c23_l1",
               "original": "Perciò ... Zitto! …",
-              "literal": "Therefore... Shut up! …",
+              "literal": "Therefore... Hush!...",
               "tokens": [
                 {
                   "word": "Perciò",
@@ -6541,7 +6541,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s2_c25_l1",
               "original": "S'apre il balcone.",
-              "literal": "The balcony opens.",
+              "literal": "The balcony is opening.",
               "tokens": [
                 {
                   "word": "S",
@@ -6589,7 +6589,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c1_l1",
               "original": "Non è venuto ancora. Forse…",
-              "literal": "He hasn't come yet. Maybe…",
+              "literal": "He has not come yet. Perhaps...",
               "tokens": [
                 {
                   "word": "Non",
@@ -6659,7 +6659,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c2_l2",
               "original": "Mio nume! mio tesoro!",
-              "literal": "My god! my darling!",
+              "literal": "My goddess! My treasure!",
               "tokens": [
                 {
                   "word": "Mio",
@@ -6729,7 +6729,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c3_l1",
               "original": "Oh, che vergogna!",
-              "literal": "Oh, what a shame!",
+              "literal": "Oh, how embarrassing!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -6754,7 +6754,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c3_l2",
               "original": "Vorrei dargli il biglietto …",
-              "literal": "I would like to give him the ticket...",
+              "literal": "I would like to give him the note...",
               "tokens": [
                 {
                   "word": "Vorrei",
@@ -6812,7 +6812,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c4_l2",
               "original": "Il tempo è buono. Cos'è quella carta?",
-              "literal": "The weather is good. What is that card?",
+              "literal": "The weather is fine. What is that paper?",
               "tokens": [
                 {
                   "word": "Il",
@@ -6867,7 +6867,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c5_l1",
               "original": "Niente, niente, signor: son le parole",
-              "literal": "Nothing, nothing, sir: they are the words",
+              "literal": "Nothing, nothing, sir: it is the words",
               "tokens": [
                 {
                   "word": "Niente",
@@ -6910,7 +6910,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c5_l2",
               "original": "dell'aria dell' «Inutil precauzione».",
-              "literal": "of the aria from «The Useless Precaution».",
+              "literal": "to the aria from \"The Useless Precaution\".",
               "tokens": [
                 {
                   "word": "dell",
@@ -6955,7 +6955,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c6_l1",
               "original": "Ma brava ... dell' «Inutil precauzione» …",
-              "literal": "Well done... about the «Useless precaution»…",
+              "literal": "Well done!... from \"The Useless Precaution\"...",
               "tokens": [
                 {
                   "word": "Ma",
@@ -6992,7 +6992,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c6_l2",
               "original": "Figaro",
-              "literal": "Figaro",
+              "literal": "Figaro...",
               "tokens": [
                 {
                   "word": "Figaro",
@@ -7005,7 +7005,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c6_l3",
               "original": "Che furba!",
-              "literal": "How clever!",
+              "literal": "How clever she is!",
               "tokens": [
                 {
                   "word": "Che",
@@ -7049,7 +7049,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c7_l2",
               "original": "«Inutil precauzione»?",
-              "literal": "«Useless precaution»?",
+              "literal": "\"Useless Precaution\"?",
               "tokens": [
                 {
                   "word": "Inutil",
@@ -7074,7 +7074,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c8_l1",
               "original": "Oh, bella! è il titolo",
-              "literal": "Oh, beautiful! it's the title",
+              "literal": "Oh, that's good! It is the title",
               "tokens": [
                 {
                   "word": "Oh",
@@ -7111,7 +7111,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c8_l2",
               "original": "del nuovo dramma in musica.",
-              "literal": "of the new drama in music.",
+              "literal": "of the new opera.",
               "tokens": [
                 {
                   "word": "del",
@@ -7154,7 +7154,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c9_l1",
               "original": "Un dramma! Bella cosa!",
-              "literal": "A drama! Nice thing!",
+              "literal": "An opera! A fine thing!",
               "tokens": [
                 {
                   "word": "Un",
@@ -7193,7 +7193,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c10_l1",
               "original": "Oh, me meschina! L'aria m'è caduta.",
-              "literal": "Oh, wretched me! The aria fell from my hand.",
+              "literal": "Oh, poor me! The aria fell out of my hand.",
               "tokens": [
                 {
                   "word": "Oh",
@@ -7248,7 +7248,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c10_l2",
               "original": "Raccoglietela presto.",
-              "literal": "Collect it soon.",
+              "literal": "Pick it up quickly.",
               "tokens": [
                 {
                   "word": "Raccoglietela",
@@ -7275,7 +7275,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c11_l1",
               "original": "Vado, vado.",
-              "literal": "I'm going, I'm going.",
+              "literal": "I am going, I am going.",
               "tokens": [
                 {
                   "word": "Vado",
@@ -7302,7 +7302,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c12_l1",
               "original": "Ps ...Ps...",
-              "literal": "Ps...Ps...",
+              "literal": "Psst... Psst...",
               "tokens": [
                 {
                   "word": "Ps",
@@ -7329,7 +7329,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c13_l1",
               "original": "Ho inteso.",
-              "literal": "I understood.",
+              "literal": "I heard you.",
               "tokens": [
                 {
                   "word": "Ho",
@@ -7354,7 +7354,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c14_l1",
               "original": "Presto.",
-              "literal": "Soon.",
+              "literal": "Quickly.",
               "tokens": [
                 {
                   "word": "Presto",
@@ -7375,7 +7375,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c15_l1",
               "original": "Non temete.",
-              "literal": "Don't be afraid.",
+              "literal": "Do not fear.",
               "tokens": [
                 {
                   "word": "Non",
@@ -7402,7 +7402,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c16_l1",
               "original": "Son qua.",
-              "literal": "I'm here.",
+              "literal": "I am here.",
               "tokens": [
                 {
                   "word": "Son",
@@ -7421,7 +7421,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c16_l2",
               "original": "Dov'è?",
-              "literal": "Where is he?",
+              "literal": "Where is it?",
               "tokens": [
                 {
                   "word": "Dov'è",
@@ -7442,7 +7442,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c17_l1",
               "original": "Ah, il vento l'ha portata via.",
-              "literal": "Ah, the wind took her away.",
+              "literal": "Ah, the wind blew it away.",
               "tokens": [
                 {
                   "word": "Ah",
@@ -7512,7 +7512,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c18_l1",
               "original": "Io non la veggo.",
-              "literal": "I don't see it.",
+              "literal": "I do not see it.",
               "tokens": [
                 {
                   "word": "lo",
@@ -7543,7 +7543,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c18_l2",
               "original": "Eh, signorina, non vorrei …",
-              "literal": "Eh, miss, I wouldn't want...",
+              "literal": "Eh, young lady, I would not want...",
               "tokens": [
                 {
                   "word": "Eh",
@@ -7574,7 +7574,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c18_l3",
               "original": "Cospetto!",
-              "literal": "Look!",
+              "literal": "Confound it!",
               "tokens": [
                 {
                   "word": "Cospetto",
@@ -7587,7 +7587,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c18_l4",
               "original": "Costei m'avesse preso!",
-              "literal": "She would have taken me!",
+              "literal": "Could she have tricked me?",
               "tokens": [
                 {
                   "word": "Costei",
@@ -7618,7 +7618,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c18_l5",
               "original": "In casa, in casa,",
-              "literal": "At home, at home,",
+              "literal": "Inside, inside,",
               "tokens": [
                 {
                   "word": "In",
@@ -7649,7 +7649,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c18_l6",
               "original": "animo, su! A chi dico? In casa, presto.",
-              "literal": "cheer up! Who do I tell? At home, quickly.",
+              "literal": "come on, up! Who am I talking to? Inside, quickly.",
               "tokens": [
                 {
                   "word": "animo",
@@ -7710,7 +7710,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c19_l1",
               "original": "Vado, vado. Che furia!",
-              "literal": "I'm going, I'm going. What fury!",
+              "literal": "I am going, I am going. What a temper!",
               "tokens": [
                 {
                   "word": "Vado",
@@ -7766,7 +7766,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c20_l2",
               "original": "io voglio far murare …",
-              "literal": "I want to wall…",
+              "literal": "I am going to have bricked up...",
               "tokens": [
                 {
                   "word": "io",
@@ -7824,7 +7824,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s3_c21_l1",
               "original": "Ah, che vita da crepare!",
-              "literal": "Ah, what a life to die for!",
+              "literal": "Ah, what a life—enough to make you die!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -7876,7 +7876,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c1_l1",
               "original": "Povera disgraziata",
-              "literal": "Poor wretch",
+              "literal": "Poor unfortunate girl!",
               "tokens": [
                 {
                   "word": "Povera",
@@ -7895,7 +7895,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c1_l2",
               "original": "Il suo stato infelice",
-              "literal": "His unhappy state",
+              "literal": "Her unhappy situation",
               "tokens": [
                 {
                   "word": "Il",
@@ -7926,7 +7926,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c1_l3",
               "original": "sempre più m'interessa.",
-              "literal": "I'm more interested in it.",
+              "literal": "interests me more and more.",
               "tokens": [
                 {
                   "word": "sempie",
@@ -7982,7 +7982,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c2_l2",
               "original": "vediamo cosa scrive.",
-              "literal": "Let's see what he writes.",
+              "literal": "let us see what she writes.",
               "tokens": [
                 {
                   "word": "vediamo",
@@ -8013,7 +8013,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c3_l1",
               "original": "Appunto. Leggi.",
-              "literal": "Exactly. Read.",
+              "literal": "Indeed. Read it.",
               "tokens": [
                 {
                   "word": "Appunto",
@@ -8040,7 +8040,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c4_l1",
               "original": "«Le vostre assidue premure hanno eccitata la mia curiosità. Il mio tutore è per uscir di casa; appena si sarà allontanato, procurate d'indicarmi il vostro nome, il vostro stato e il vostre intenzioni. Io non posso comparire al balcone senza l'indivisibile compagnia del mio tiranno. Siate pero certo che tutto è disposta a fare, per rompere le sue catene, la sventurata Rosina.»",
-              "literal": "«Your assiduous attentions have excited my curiosity. My guardian is about to leave the house; As soon as he has gone, try to tell me your name, your status and your intentions. I cannot appear on the balcony without the indivisible company of my tyrant. But rest assured that the unfortunate Rosina is willing to do anything to break her chains.»",
+              "literal": "\"Your attentive devotion has aroused my curiosity. My guardian is about to leave the house; as soon as he has gone, try to tell me your name, your station, and your intentions. I cannot appear at the balcony without the inseparable company of my tyrant. Be assured, however, that unhappy Rosina is ready to do anything to break her chains.\"",
               "tokens": [
                 {
                   "word": "Le",
@@ -8437,7 +8437,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c5_l1",
               "original": "Sì, sì, le romperà.",
-              "literal": "Yes, yes, he will break them.",
+              "literal": "Yes, yes, she will break them.",
               "tokens": [
                 {
                   "word": "Sì",
@@ -8514,7 +8514,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c8_l1",
               "original": "S'apre la porta.",
-              "literal": "The door opens.",
+              "literal": "The door is opening.",
               "tokens": [
                 {
                   "word": "S",
@@ -8553,7 +8553,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c9_l1",
               "original": "Fra momenti io torno;",
-              "literal": "I'll be back in a moment;",
+              "literal": "I will be back in a few moments;",
               "tokens": [
                 {
                   "word": "Fra",
@@ -8584,7 +8584,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c9_l2",
               "original": "non aprite a nessun. Se Don Basilio",
-              "literal": "don't open to anyone. If Don Basilio",
+              "literal": "do not open to anyone. If Don Basilio",
               "tokens": [
                 {
                   "word": "non",
@@ -8633,7 +8633,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c9_l3",
               "original": "venisse a ricercarmi, che m'aspetti.",
-              "literal": "come looking for me, wait for me.",
+              "literal": "should come looking for me, have him wait for me.",
               "tokens": [
                 {
                   "word": "venisse",
@@ -8676,7 +8676,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c9_l4",
               "original": "Le mie nozze con lei meglio è affrettare.",
-              "literal": "My wedding with her is better to hurry.",
+              "literal": "It is better to hasten my marriage with her.",
               "tokens": [
                 {
                   "word": "Le",
@@ -8731,7 +8731,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c9_l5",
               "original": "Sì, dentr'oggi finir vo' quest'affare.",
-              "literal": "Yes, I want to finish this matter today.",
+              "literal": "Yes, within today I want to settle this affair.",
               "tokens": [
                 {
                   "word": "Sì",
@@ -8782,7 +8782,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c10_l1",
               "original": "Dentr'oggi le sue nozze con Rosina!",
-              "literal": "Today is his wedding to Rosina!",
+              "literal": "His marriage with Rosina within today!",
               "tokens": [
                 {
                   "word": "Dentr'oggi",
@@ -8825,7 +8825,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c10_l2",
               "original": "Ah, vecchio rimbambito!",
-              "literal": "Ah, old fool!",
+              "literal": "Ah, doting old fool!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -8850,7 +8850,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c10_l3",
               "original": "Ma dimmi or tu! chi è questo Don Basilio? …",
-              "literal": "But tell me now! who is this Don Basilio? …",
+              "literal": "But tell me now: who is this Don Basilio?...",
               "tokens": [
                 {
                   "word": "Ma",
@@ -8917,7 +8917,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c11_l1",
               "original": "E un solenne imbroglion di matrimoni,",
-              "literal": "And a solemn marriage cheater,",
+              "literal": "He is a solemn matchmaker and marriage-meddler,",
               "tokens": [
                 {
                   "word": "E",
@@ -8960,7 +8960,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c11_l2",
               "original": "un collo torto, un vero disperato,",
-              "literal": "a crooked neck, a truly desperate man,",
+              "literal": "a hypocrite, a real scoundrel,",
               "tokens": [
                 {
                   "word": "un",
@@ -9071,7 +9071,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c11_l5",
               "original": "insegna alla ragazza.",
-              "literal": "teach the girl.",
+              "literal": "he teaches the girl.",
               "tokens": [
                 {
                   "word": "insegna",
@@ -9102,7 +9102,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c12_l1",
               "original": "Bene, bene;",
-              "literal": "Well, well;",
+              "literal": "Good, good;",
               "tokens": [
                 {
                   "word": "Bene",
@@ -9121,7 +9121,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c12_l2",
               "original": "tutto giova saper.",
-              "literal": "it's all good to know.",
+              "literal": "it is useful to know everything.",
               "tokens": [
                 {
                   "word": "tutto",
@@ -9152,7 +9152,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c13_l1",
               "original": "Ora pensate",
-              "literal": "Now think",
+              "literal": "Now think about",
               "tokens": [
                 {
                   "word": "Ora",
@@ -9171,7 +9171,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c13_l2",
               "original": "della bella Rosina",
-              "literal": "of the beautiful Rosina",
+              "literal": "satisfying the wishes",
               "tokens": [
                 {
                   "word": "della",
@@ -9196,7 +9196,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c13_l3",
               "original": "a soddisfar le brame.",
-              "literal": "to satisfy cravings.",
+              "literal": "of lovely Rosina.",
               "tokens": [
                 {
                   "word": "a",
@@ -9258,7 +9258,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c14_l2",
               "original": "non le vo' dir né il grado; assicurarmi",
-              "literal": "I won't tell you the rank; make sure",
+              "literal": "I do not want to tell her, nor my rank; I want to make sure",
               "tokens": [
                 {
                   "word": "non",
@@ -9313,7 +9313,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c14_l3",
               "original": "vo' pria ch'ella ami me, me solo al mondo,",
-              "literal": "I first want her to love me, me alone in the world,",
+              "literal": "first that she loves me, me alone in the world,",
               "tokens": [
                 {
                   "word": "vo",
@@ -9380,7 +9380,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c14_l4",
               "original": "non le ricchezze e i titoli",
-              "literal": "not riches and titles",
+              "literal": "not the wealth and titles",
               "tokens": [
                 {
                   "word": "non",
@@ -9423,7 +9423,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c14_l5",
               "original": "del conte d'Almaviva. Ah, tu potresti …",
-              "literal": "of the Count of Almaviva. Ah, you could…",
+              "literal": "of Count Almaviva. Ah, you could...",
               "tokens": [
                 {
                   "word": "del",
@@ -9480,7 +9480,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c15_l1",
               "original": "Io? no, signore; voi stesso dovete …",
-              "literal": "Me? no, sir; you yourself must…",
+              "literal": "I? No, my lord; you yourself must...",
               "tokens": [
                 {
                   "word": "lo",
@@ -9523,7 +9523,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c15_l2",
               "original": "In una canzonetta,",
-              "literal": "In a song,",
+              "literal": "In a little song,",
               "tokens": [
                 {
                   "word": "In",
@@ -9548,7 +9548,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c15_l3",
               "original": "così, alla buona, il tutto",
-              "literal": "so, in good manner, everything",
+              "literal": "just like that, simply, explain everything",
               "tokens": [
                 {
                   "word": "così",
@@ -9585,7 +9585,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c15_l4",
               "original": "spiegatele, signor.",
-              "literal": "explain it to you, sir.",
+              "literal": "to her, my lord.",
               "tokens": [
                 {
                   "word": "spiegatele",
@@ -9635,7 +9635,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c17_l1",
               "original": "Certo. Ecco la chitarra; presto, andiamo.",
-              "literal": "Sure. Here's the guitar; quick, let's go.",
+              "literal": "Certainly. Here is the guitar; quick, let us go.",
               "tokens": [
                 {
                   "word": "Certo",
@@ -9684,7 +9684,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c18_l1",
               "original": "Ma io …",
-              "literal": "But I…",
+              "literal": "But I...",
               "tokens": [
                 {
                   "word": "Ma",
@@ -9709,7 +9709,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c19_l1",
               "original": "Oh che pazienza!",
-              "literal": "Oh what patience!",
+              "literal": "Oh, what patience!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -9740,7 +9740,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c20_l1",
               "original": "Ebben, proviamo.",
-              "literal": "Well, let's try.",
+              "literal": "Well then, let us try.",
               "tokens": [
                 {
                   "word": "Ebben",
@@ -9765,7 +9765,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c21_l1",
               "original": "Se il mio nome saper voi bramate,",
-              "literal": "If you desire to know my name,",
+              "literal": "If you long to know my name,",
               "tokens": [
                 {
                   "word": "Se",
@@ -9815,7 +9815,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c21_l2",
               "original": "dal mio labbro il nome ascoltate.",
-              "literal": "listen to the name from my lips.",
+              "literal": "hear the name from my lips.",
               "tokens": [
                 {
                   "word": "dal",
@@ -9858,7 +9858,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c21_l3",
               "original": "Io son Lindoro",
-              "literal": "I am Lindoro",
+              "literal": "I am Lindoro,",
               "tokens": [
                 {
                   "word": "Io",
@@ -9883,7 +9883,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c21_l4",
               "original": "che fido v'adoro,",
-              "literal": "how faithful I adore you,",
+              "literal": "who faithfully adore you,",
               "tokens": [
                 {
                   "word": "che",
@@ -9914,7 +9914,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c21_l5",
               "original": "che sposa vi bramo,",
-              "literal": "who longs for you as my bride,",
+              "literal": "who long for you as my bride,",
               "tokens": [
                 {
                   "word": "che",
@@ -9945,7 +9945,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c21_l6",
               "original": "che a nome vi chiamo,",
-              "literal": "that I call you by name,",
+              "literal": "who call you by name,",
               "tokens": [
                 {
                   "word": "che",
@@ -9982,7 +9982,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c21_l7",
               "original": "di voi sempre parlando così",
-              "literal": "always talking about you like this",
+              "literal": "always speaking of you like this",
               "tokens": [
                 {
                   "word": "di",
@@ -10019,7 +10019,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c21_l8",
               "original": "dall'aurora al tramonto del dì.",
-              "literal": "from dawn to dusk of the day.",
+              "literal": "from dawn to sunset.",
               "tokens": [
                 {
                   "word": "dall",
@@ -10070,7 +10070,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c22_l1",
               "original": "Segui, o caro; deh, segui così!",
-              "literal": "Follow, oh dear; oh, follow along!",
+              "literal": "Go on, oh dear one; pray, go on like this!",
               "tokens": [
                 {
                   "word": "Segui",
@@ -10119,7 +10119,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c23_l1",
               "original": "Sentite. Ah! che vi pare?",
-              "literal": "Listen. Ah! what do you think?",
+              "literal": "Listen. Ah! What do you think?",
               "tokens": [
                 {
                   "word": "Sentite",
@@ -10193,7 +10193,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c25_l1",
               "original": "Da bravo, a voi, seguite.",
-              "literal": "Well done, follow along.",
+              "literal": "Bravo, your turn, keep going.",
               "tokens": [
                 {
                   "word": "Da",
@@ -10236,7 +10236,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c26_l1",
               "original": "L'amoroso e sincero Lindoro,",
-              "literal": "The loving and sincere Lindoro,",
+              "literal": "Loving and sincere Lindoro",
               "tokens": [
                 {
                   "word": "L",
@@ -10273,7 +10273,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c26_l2",
               "original": "non può darvi, mia cara, un tesoro.",
-              "literal": "he cannot give you, my dear, a treasure.",
+              "literal": "cannot give you, my dear, a treasure.",
               "tokens": [
                 {
                   "word": "non",
@@ -10322,7 +10322,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c26_l3",
               "original": "Ricco non sono,",
-              "literal": "I'm not rich,",
+              "literal": "Rich I am not,",
               "tokens": [
                 {
                   "word": "Ricco",
@@ -10347,7 +10347,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c26_l4",
               "original": "ma un core vi dono,",
-              "literal": "but I give you a heart,",
+              "literal": "but a heart I give you,",
               "tokens": [
                 {
                   "word": "ma",
@@ -10384,7 +10384,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c26_l5",
               "original": "un'anima amante,",
-              "literal": "a loving soul,",
+              "literal": "a loving soul",
               "tokens": [
                 {
                   "word": "un",
@@ -10409,7 +10409,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c26_l6",
               "original": "che fida e costante",
-              "literal": "who is trusting and constant",
+              "literal": "that, faithful and constant,",
               "tokens": [
                 {
                   "word": "che",
@@ -10440,7 +10440,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c26_l7",
               "original": "per voi sola sospira così",
-              "literal": "for you alone he sighs like this",
+              "literal": "sighs for you alone like this",
               "tokens": [
                 {
                   "word": "per",
@@ -10477,7 +10477,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c26_l8",
               "original": "dall'aurora al tramonto del dì.",
-              "literal": "from dawn to dusk of the day.",
+              "literal": "from dawn to sunset.",
               "tokens": [
                 {
                   "word": "dall",
@@ -10528,7 +10528,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c27_l1",
               "original": "L'amorosa e sincera Rosina",
-              "literal": "The loving and sincere Rosina",
+              "literal": "Loving and sincere Rosina",
               "tokens": [
                 {
                   "word": "L",
@@ -10565,7 +10565,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c27_l2",
               "original": "del suo core Lindo …",
-              "literal": "of his Lindo heart...",
+              "literal": "of her heart Lindo...",
               "tokens": [
                 {
                   "word": "del",
@@ -10602,7 +10602,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c28_l1",
               "original": "Oh cielo!",
-              "literal": "Oh dear!",
+              "literal": "Oh heavens!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -10627,7 +10627,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c29_l1",
               "original": "Nella stanza",
-              "literal": "In the room",
+              "literal": "Into the room",
               "tokens": [
                 {
                   "word": "Nella",
@@ -10646,7 +10646,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c29_l2",
               "original": "convien dir che qualcuno entrato sia.",
-              "literal": "it is safe to say that someone entered.",
+              "literal": "it seems someone has entered.",
               "tokens": [
                 {
                   "word": "convien",
@@ -10689,7 +10689,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c29_l3",
               "original": "Ella si è ritirata.",
-              "literal": "She withdrew.",
+              "literal": "She has withdrawn.",
               "tokens": [
                 {
                   "word": "Ella",
@@ -10728,7 +10728,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c30_l1",
               "original": "Ah cospettone!",
-              "literal": "Oh dear!",
+              "literal": "Ah, confound it!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -10747,7 +10747,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c30_l2",
               "original": "Io già deliro... avvampo! ... Oh, ad ogni costo",
-              "literal": "I'm already delirious... I'm flushed! ... Oh, at any cost",
+              "literal": "I am already raving... burning!... Oh, at all costs",
               "tokens": [
                 {
                   "word": "Io",
@@ -10802,7 +10802,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c30_l3",
               "original": "vederla io voglio ... Vo' parlarle . Ah, tu,",
-              "literal": "I want to see her... I want to talk to her. Ah, you,",
+              "literal": "I want to see her... I want to speak to her. Ah, you,",
               "tokens": [
                 {
                   "word": "vederla",
@@ -10851,7 +10851,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c30_l4",
               "original": "tu mi devi aiutar.",
-              "literal": "you have to help me.",
+              "literal": "you must help me.",
               "tokens": [
                 {
                   "word": "tu",
@@ -10888,7 +10888,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c31_l1",
               "original": "Ih, ih, che furia!",
-              "literal": "Hee, hee, how furious!",
+              "literal": "I...",
               "tokens": [
                 {
                   "word": "Ih",
@@ -10956,7 +10956,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c32_l1",
               "original": "Da bravo: entr'oggi",
-              "literal": "Like a good boy: come today",
+              "literal": "Yes, you;",
               "tokens": [
                 {
                   "word": "Da",
@@ -10981,7 +10981,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c32_l2",
               "original": "vo' che tu m'introduca in quella casa.",
-              "literal": "I want you to bring me into that house.",
+              "literal": "I want you to get me into that house.",
               "tokens": [
                 {
                   "word": "vo",
@@ -11036,7 +11036,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c32_l3",
               "original": "Dimmi, come farai? ... via! ... del tuo spirito",
-              "literal": "Tell me, how will you do it? ... go! ... of your spirit",
+              "literal": "Tell me, how will you do it?... Come on!... Of your wit",
               "tokens": [
                 {
                   "word": "Dimmi",
@@ -11085,7 +11085,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c32_l4",
               "original": "vediam qualche prodezza.",
-              "literal": "Let's see some feats.",
+              "literal": "let us see some feat.",
               "tokens": [
                 {
                   "word": "vediam",
@@ -11117,7 +11117,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c33_l1",
               "original": "Del mio spirito! …",
-              "literal": "Of my spirit! …",
+              "literal": "Of my wit!...",
               "tokens": [
                 {
                   "word": "Del",
@@ -11142,7 +11142,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c33_l2",
               "original": "Bene... vedrò.. . ma in oggi …",
-              "literal": "Well... I'll see.. . but today…",
+              "literal": "Well... I will see... but today...",
               "tokens": [
                 {
                   "word": "Bene",
@@ -11185,7 +11185,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c34_l1",
               "original": "Eh via! t'intendo.",
-              "literal": "Oh come on! I understand you.",
+              "literal": "Come now! I understand you.",
               "tokens": [
                 {
                   "word": "Eh",
@@ -11216,7 +11216,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c34_l2",
               "original": "Va là, non dubitar; di tue fatiche",
-              "literal": "Go there, don't doubt; of your labors",
+              "literal": "Go on, do not doubt; for your efforts",
               "tokens": [
                 {
                   "word": "Va",
@@ -11265,7 +11265,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c34_l3",
               "original": "largo compenso avrai.",
-              "literal": "you will have a large reward.",
+              "literal": "you will have a generous reward.",
               "tokens": [
                 {
                   "word": "largo",
@@ -11315,7 +11315,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c36_l1",
               "original": "Parola.",
-              "literal": "Word.",
+              "literal": "My word.",
               "tokens": [
                 {
                   "word": "Parola",
@@ -11334,7 +11334,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c37_l1",
               "original": "Dunque, oro a discrezione?",
-              "literal": "So, gold at discretion?",
+              "literal": "Then, gold at my discretion?",
               "tokens": [
                 {
                   "word": "Dunque",
@@ -11371,7 +11371,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c38_l1",
               "original": "Oro a bizzeffe.",
-              "literal": "Gold galore.",
+              "literal": "Gold in abundance.",
               "tokens": [
                 {
                   "word": "Oro",
@@ -11396,7 +11396,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c38_l2",
               "original": "Animo, via.",
-              "literal": "Come on, go.",
+              "literal": "Come on, let us go.",
               "tokens": [
                 {
                   "word": "Animo",
@@ -11421,7 +11421,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c39_l1",
               "original": "Son pronto. Ah, non sapete",
-              "literal": "I'm ready. Ah, you don't know",
+              "literal": "I am ready. Ah, you do not know",
               "tokens": [
                 {
                   "word": "Son",
@@ -11458,7 +11458,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c39_l2",
               "original": "i simpatici effetti prodigiosi",
-              "literal": "the nice prodigious effects",
+              "literal": "the marvelous, sympathetic effects",
               "tokens": [
                 {
                   "word": "i",
@@ -11489,7 +11489,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c39_l3",
               "original": "che, ad appagare il mio signor Lindoro,",
-              "literal": "which, to satisfy my Mr. Lindoro,",
+              "literal": "that, to please my lord Lindoro,",
               "tokens": [
                 {
                   "word": "che",
@@ -11538,7 +11538,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c39_l4",
               "original": "produce in me la dolce idea dell'oro.",
-              "literal": "it produces in me the sweet idea of gold.",
+              "literal": "the sweet idea of gold produces in me.",
               "tokens": [
                 {
                   "word": "produce",
@@ -11599,7 +11599,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c40_l1",
               "original": "All'idea di quel metallo",
-              "literal": "At the idea of that metal",
+              "literal": "At the thought of that metal,",
               "tokens": [
                 {
                   "word": "All",
@@ -11637,7 +11637,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c40_l2",
               "original": "portentoso, onnipossente,",
-              "literal": "prodigious, omnipotent,",
+              "literal": "portentous, all-powerful,",
               "tokens": [
                 {
                   "word": "portentoso",
@@ -11724,7 +11724,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c41_l1",
               "original": "Su, vediam di quel metallo",
-              "literal": "Come on, let's see about that metal",
+              "literal": "Come, let us see from that metal",
               "tokens": [
                 {
                   "word": "Su",
@@ -11762,7 +11762,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c41_l2",
               "original": "qualche effetto sorprendente,",
-              "literal": "some surprising effects,",
+              "literal": "some surprising effect,",
               "tokens": [
                 {
                   "word": "qualche",
@@ -11787,7 +11787,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c41_l3",
               "original": "del vulcan della tua mente",
-              "literal": "of the volcano of your mind",
+              "literal": "from the volcano of your mind",
               "tokens": [
                 {
                   "word": "del",
@@ -11824,7 +11824,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c41_l4",
               "original": "qualche mostro singolar.",
-              "literal": "some singular monster.",
+              "literal": "some singular marvel.",
               "tokens": [
                 {
                   "word": "qualche",
@@ -11855,7 +11855,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c42_l1",
               "original": "Voi dovreste travestirvi,",
-              "literal": "You should dress up,",
+              "literal": "You should disguise yourself,",
               "tokens": [
                 {
                   "word": "Voi",
@@ -11880,7 +11880,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c42_l2",
               "original": "per esempio ... da soldato.",
-              "literal": "for example ... as a soldier.",
+              "literal": "for example... as a soldier.",
               "tokens": [
                 {
                   "word": "per",
@@ -11942,7 +11942,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c44_l1",
               "original": "Si, signore.",
-              "literal": "Yes, sir.",
+              "literal": "Yes, my lord.",
               "tokens": [
                 {
                   "word": "Si",
@@ -11967,7 +11967,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c45_l1",
               "original": "Da soldato? ... e che si fa?",
-              "literal": "As a soldier? ...and what do we do?",
+              "literal": "As a soldier?... And what do we do?",
               "tokens": [
                 {
                   "word": "Da",
@@ -12053,7 +12053,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c47_l1",
               "original": "Sì, è mio amico il Colonnello.",
-              "literal": "Yes, the Colonel is my friend.",
+              "literal": "Yes, the Colonel is a friend of mine.",
               "tokens": [
                 {
                   "word": "Sì",
@@ -12102,7 +12102,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c48_l1",
               "original": "Va benon.",
-              "literal": "It's fine.",
+              "literal": "Very well indeed.",
               "tokens": [
                 {
                   "word": "Va",
@@ -12146,7 +12146,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c50_l1",
               "original": "Cospetto!",
-              "literal": "Look!",
+              "literal": "By Jove!",
               "tokens": [
                 {
                   "word": "Cospetto",
@@ -12159,7 +12159,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c50_l2",
               "original": "Dell'alloggio col biglietto",
-              "literal": "Of the accommodation with the ticket",
+              "literal": "With the billeting order",
               "tokens": [
                 {
                   "word": "Dell",
@@ -12258,7 +12258,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c50_l5",
               "original": "Non vi par? Non l'ho trovata?",
-              "literal": "Don't you think so? I didn't find it?",
+              "literal": "Do you not think so? Haven't I found it?",
               "tokens": [
                 {
                   "word": "Non",
@@ -12332,7 +12332,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c50_l7",
               "original": "Che invenzione prelibata!",
-              "literal": "What a splendid invention!",
+              "literal": "What an exquisite invention!",
               "tokens": [
                 {
                   "word": "Che",
@@ -12357,7 +12357,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c50_l8",
               "original": "Bravo, bravo,",
-              "literal": "Well done, well done,",
+              "literal": "Bravo, bravo,",
               "tokens": [
                 {
                   "word": "Bravo",
@@ -12395,7 +12395,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c50_l10",
               "original": "Bella, bella,",
-              "literal": "Beautiful, beautiful,",
+              "literal": "Lovely, lovely,",
               "tokens": [
                 {
                   "word": "Bella",
@@ -12420,7 +12420,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c51_l1",
               "original": "Piano, piano ... un'altra idea!",
-              "literal": "Slowly, slowly... another idea!",
+              "literal": "Wait, wait... another idea!",
               "tokens": [
                 {
                   "word": "Piano",
@@ -12457,7 +12457,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c51_l2",
               "original": "Veda l'oro cosa fa.",
-              "literal": "See what gold does.",
+              "literal": "See what gold can do.",
               "tokens": [
                 {
                   "word": "Veda",
@@ -12519,7 +12519,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c51_l4",
               "original": "mio signor, si fingerà.",
-              "literal": "my lord, it will be pretended.",
+              "literal": "my lord, you will pretend to be.",
               "tokens": [
                 {
                   "word": "mio",
@@ -12575,7 +12575,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c53_l1",
               "original": "Sì, signore.",
-              "literal": "Yes, sir.",
+              "literal": "Yes, my lord.",
               "tokens": [
                 {
                   "word": "Sì",
@@ -12600,7 +12600,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c54_l1",
               "original": "Ubriaco? ... Ma perché? .",
-              "literal": "Drunk? ... But why? .",
+              "literal": "Drunk?... But why?",
               "tokens": [
                 {
                   "word": "Ubriaco",
@@ -12633,7 +12633,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c55_l1",
               "original": "Perché d'un ch'è poco in sé,",
-              "literal": "Because of something that is little in itself,",
+              "literal": "Because of someone who is scarcely in his right mind,",
               "tokens": [
                 {
                   "word": "Perché",
@@ -12688,7 +12688,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c55_l2",
               "original": "che dal vino casca già,",
-              "literal": "that already falls from the wine,",
+              "literal": "who is already falling over from wine,",
               "tokens": [
                 {
                   "word": "che",
@@ -12725,7 +12725,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c55_l3",
               "original": "il tutor, credete a me,",
-              "literal": "the tutor, believe me,",
+              "literal": "the guardian, believe me,",
               "tokens": [
                 {
                   "word": "il",
@@ -12762,7 +12762,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c55_l4",
               "original": "il tutor si fiderà.",
-              "literal": "the tutor will trust you.",
+              "literal": "the guardian will be less suspicious.",
               "tokens": [
                 {
                   "word": "il",
@@ -12837,7 +12837,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c55_l7",
               "original": "prelibata!",
-              "literal": "splendid!",
+              "literal": "so exquisite!",
               "tokens": [
                 {
                   "word": "prelibata",
@@ -12850,7 +12850,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c55_l8",
               "original": "Bravo, bravo,",
-              "literal": "Well done, well done,",
+              "literal": "Bravo, bravo,",
               "tokens": [
                 {
                   "word": "Bravo",
@@ -12888,7 +12888,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c55_l10",
               "original": "Bella, bella,",
-              "literal": "Beautiful, beautiful,",
+              "literal": "Lovely, lovely,",
               "tokens": [
                 {
                   "word": "Bella",
@@ -12913,7 +12913,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c56_l1",
               "original": "Dunque ...",
-              "literal": "So...",
+              "literal": "Then...",
               "tokens": [
                 {
                   "word": "Dunque",
@@ -12932,7 +12932,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c57_l1",
               "original": "All'opra.",
-              "literal": "Let's get to work.",
+              "literal": "To work.",
               "tokens": [
                 {
                   "word": "All",
@@ -12957,7 +12957,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c58_l1",
               "original": "Andiamo.",
-              "literal": "Let's go.",
+              "literal": "Let us go.",
               "tokens": [
                 {
                   "word": "Andiamo",
@@ -12976,7 +12976,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c59_l1",
               "original": "Da bravo.",
-              "literal": "Good.",
+              "literal": "Well done.",
               "tokens": [
                 {
                   "word": "Da",
@@ -13001,7 +13001,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c60_l1",
               "original": "… Oh, il meglio mi scordavo!",
-              "literal": "… Oh, I forgot the best!",
+              "literal": "...Oh, I was forgetting the best part!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -13038,7 +13038,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c60_l2",
               "original": "Dimmi un po', la tua bottega,",
-              "literal": "Tell me a little, your shop,",
+              "literal": "Tell me, your shop,",
               "tokens": [
                 {
                   "word": "Dimmi",
@@ -13120,7 +13120,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c61_l1",
               "original": "La bottega? ... Non si sbaglia;",
-              "literal": "The shop? ... He is not wrong;",
+              "literal": "The shop?... You cannot miss it;",
               "tokens": [
                 {
                   "word": "La",
@@ -13157,7 +13157,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c61_l2",
               "original": "guardi bene; eccola là.",
-              "literal": "look carefully; there it is.",
+              "literal": "look closely; there it is.",
               "tokens": [
                 {
                   "word": "guardi",
@@ -13188,7 +13188,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c61_l3",
               "original": "Numero quindici a mano manca,",
-              "literal": "Number fifteen on the left,",
+              "literal": "Number fifteen on the left-hand side,",
               "tokens": [
                 {
                   "word": "Numero",
@@ -13256,7 +13256,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c61_l5",
               "original": "cinque parrucche nella vetrina,",
-              "literal": "five wigs in the shop window,",
+              "literal": "five wigs in the display window,",
               "tokens": [
                 {
                   "word": "cinque",
@@ -13287,7 +13287,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c61_l6",
               "original": "sopra un cartello «Pomata fina»,",
-              "literal": "above a sign «Pomata fine»,",
+              "literal": "above, a sign \"Fine Pomade\",",
               "tokens": [
                 {
                   "word": "sopra",
@@ -13324,7 +13324,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c61_l7",
               "original": "mostra in azzurro alla moderna,",
-              "literal": "shows in modern blue,",
+              "literal": "a modern blue-painted storefront,",
               "tokens": [
                 {
                   "word": "mostra",
@@ -13361,7 +13361,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c61_l8",
               "original": "v'è per insegna una lanterna…",
-              "literal": "there is a lantern as a sign...",
+              "literal": "there is a lantern as its emblem...",
               "tokens": [
                 {
                   "word": "v",
@@ -13404,7 +13404,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c61_l9",
               "original": "Là senza fallo mi troverà.",
-              "literal": "There he will without fail find me.",
+              "literal": "There without fail you will find me.",
               "tokens": [
                 {
                   "word": "Là",
@@ -13447,7 +13447,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c62_l1",
               "original": "Ho ben capito…",
-              "literal": "I understood well…",
+              "literal": "I have understood well...",
               "tokens": [
                 {
                   "word": "Ho",
@@ -13509,7 +13509,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c64_l1",
               "original": "Tu guarda bene…",
-              "literal": "You look carefully…",
+              "literal": "You watch out carefully...",
               "tokens": [
                 {
                   "word": "Tu",
@@ -13540,7 +13540,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c65_l1",
               "original": "Io penso al resto.",
-              "literal": "I'll take care of the rest.",
+              "literal": "I will take care of the rest.",
               "tokens": [
                 {
                   "word": "Io",
@@ -13577,7 +13577,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c66_l1",
               "original": "Di te mi fido...",
-              "literal": "I trust you...",
+              "literal": "I trust in you...",
               "tokens": [
                 {
                   "word": "Di",
@@ -13614,7 +13614,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c67_l1",
               "original": "Colà l'attendo.",
-              "literal": "I await him there.",
+              "literal": "I will wait for you there.",
               "tokens": [
                 {
                   "word": "Colà",
@@ -13645,7 +13645,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c68_l1",
               "original": "Mio caro Figaro…",
-              "literal": "My dear Figaro…",
+              "literal": "My dear Figaro...",
               "tokens": [
                 {
                   "word": "Mio",
@@ -13701,7 +13701,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c70_l1",
               "original": "Porterò meco…",
-              "literal": "I will bring with me…",
+              "literal": "I will bring with me...",
               "tokens": [
                 {
                   "word": "Porterò",
@@ -13726,7 +13726,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c71_l1",
               "original": "La borsa piena.",
-              "literal": "The full bag.",
+              "literal": "A full purse.",
               "tokens": [
                 {
                   "word": "La",
@@ -13757,7 +13757,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c72_l1",
               "original": "Sì, quel che vuoi, ma il resto poi …",
-              "literal": "Yes, whatever you want, but the rest then...",
+              "literal": "Yes, whatever you want, and then the rest...",
               "tokens": [
                 {
                   "word": "Sì",
@@ -13818,7 +13818,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c73_l1",
               "original": "Oh non si dubiti,",
-              "literal": "Oh don't doubt it,",
+              "literal": "Oh, do not doubt",
               "tokens": [
                 {
                   "word": "Oh",
@@ -13849,7 +13849,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c73_l2",
               "original": "che bene andrà...",
-              "literal": "it will be good...",
+              "literal": "that it will go well...",
               "tokens": [
                 {
                   "word": "che",
@@ -13880,7 +13880,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c74_l1",
               "original": "Ah, che d'amore",
-              "literal": "Ah, what a love",
+              "literal": "Ah, how I feel the flame",
               "tokens": [
                 {
                   "word": "Ah",
@@ -13911,7 +13911,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c74_l2",
               "original": "la fiamma io sento,",
-              "literal": "I feel the flame,",
+              "literal": "of love,",
               "tokens": [
                 {
                   "word": "la",
@@ -13942,7 +13942,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c74_l3",
               "original": "nunzia di giubilo",
-              "literal": "herald of jubilation",
+              "literal": "herald of joy",
               "tokens": [
                 {
                   "word": "nunzia",
@@ -13967,7 +13967,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c74_l4",
               "original": "e di contento!",
-              "literal": "and happy!",
+              "literal": "and of contentment!",
               "tokens": [
                 {
                   "word": "e",
@@ -13992,7 +13992,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c74_l5",
               "original": "D'ardore insolito",
-              "literal": "Unusually fiery",
+              "literal": "With unaccustomed ardor",
               "tokens": [
                 {
                   "word": "D",
@@ -14017,7 +14017,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c74_l6",
               "original": "quest'alma accende,",
-              "literal": "this soul lights up,",
+              "literal": "it kindles this soul,",
               "tokens": [
                 {
                   "word": "quest",
@@ -14042,7 +14042,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c74_l7",
               "original": "e di me stesso",
-              "literal": "and of myself",
+              "literal": "and makes me greater",
               "tokens": [
                 {
                   "word": "e",
@@ -14073,7 +14073,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c74_l8",
               "original": "maggior mi fa.",
-              "literal": "it makes me bigger.",
+              "literal": "than myself.",
               "tokens": [
                 {
                   "word": "maggior",
@@ -14098,7 +14098,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c74_l9",
               "original": "Ah, che d'amore",
-              "literal": "Ah, what a love",
+              "literal": "Ah, how I feel the flame",
               "tokens": [
                 {
                   "word": "Ah",
@@ -14129,7 +14129,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c74_l10",
               "original": "la fiamma sento!",
-              "literal": "I feel the flame!",
+              "literal": "of love!",
               "tokens": [
                 {
                   "word": "la",
@@ -14154,7 +14154,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c74_l11",
               "original": "Ecco propizia",
-              "literal": "Here's auspicious",
+              "literal": "Here, propitious,",
               "tokens": [
                 {
                   "word": "Ecco",
@@ -14173,7 +14173,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c74_l12",
               "original": "che in sen mi scende;",
-              "literal": "that descends into my breast;",
+              "literal": "descending into my breast;",
               "tokens": [
                 {
                   "word": "die",
@@ -14218,7 +14218,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c75_l1",
               "original": "Delle monete",
-              "literal": "Some coins",
+              "literal": "The sound of coins",
               "tokens": [
                 {
                   "word": "Delle",
@@ -14237,7 +14237,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c75_l2",
               "original": "il suon già sento!",
-              "literal": "I can already hear the sound!",
+              "literal": "I already hear!",
               "tokens": [
                 {
                   "word": "il",
@@ -14268,7 +14268,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c75_l3",
               "original": "Già viene l'oro,",
-              "literal": "The gold is already coming,",
+              "literal": "Already comes the gold,",
               "tokens": [
                 {
                   "word": "Già",
@@ -14299,7 +14299,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c75_l4",
               "original": "viene l'argento;",
-              "literal": "silver comes;",
+              "literal": "comes the silver;",
               "tokens": [
                 {
                   "word": "viene",
@@ -14343,7 +14343,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c75_l6",
               "original": "che in tasca scende;",
-              "literal": "that drops into my pocket;",
+              "literal": "dropping into my pocket;",
               "tokens": [
                 {
                   "word": "die",
@@ -14374,7 +14374,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c75_l7",
               "original": "delle monete",
-              "literal": "of coins",
+              "literal": "the sound of coins",
               "tokens": [
                 {
                   "word": "delle",
@@ -14393,7 +14393,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c75_l8",
               "original": "il suon già sento!",
-              "literal": "I can already hear the sound!",
+              "literal": "I already hear!",
               "tokens": [
                 {
                   "word": "il",
@@ -14424,7 +14424,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c75_l9",
               "original": "D'ardore insolito",
-              "literal": "Unusually fiery",
+              "literal": "With unaccustomed ardor",
               "tokens": [
                 {
                   "word": "D",
@@ -14449,7 +14449,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c75_l10",
               "original": "quest'alma accende,",
-              "literal": "this soul lights up,",
+              "literal": "it kindles this soul,",
               "tokens": [
                 {
                   "word": "quest",
@@ -14474,7 +14474,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c75_l11",
               "original": "e di me stesso",
-              "literal": "and of myself",
+              "literal": "and makes me greater",
               "tokens": [
                 {
                   "word": "e",
@@ -14505,7 +14505,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s4_c75_l12",
               "original": "maggior mi fa.",
-              "literal": "it makes me bigger.",
+              "literal": "than myself.",
               "tokens": [
                 {
                   "word": "maggior",
@@ -14547,7 +14547,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s5_c1_l1",
               "original": "Una voce poco fa",
-              "literal": "A voice a little while ago",
+              "literal": "A voice just now",
               "tokens": [
                 {
                   "word": "Una",
@@ -14579,7 +14579,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s5_c1_l2",
               "original": "qui nel cor mi risuonò;",
-              "literal": "here it resonated in my heart;",
+              "literal": "resounded here in my heart;",
               "tokens": [
                 {
                   "word": "qui",
@@ -14659,7 +14659,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s5_c1_l4",
               "original": "e Lindor fu che il piagò.",
-              "literal": "and it was Lindor who wounded it.",
+              "literal": "and it was Lindoro who struck it.",
               "tokens": [
                 {
                   "word": "e",
@@ -14702,7 +14702,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s5_c1_l5",
               "original": "Sì, Lindoro mio sarà;",
-              "literal": "Yes, Lindoro will be mine;",
+              "literal": "Yes, Lindoro shall be mine;",
               "tokens": [
                 {
                   "word": "Sì",
@@ -14733,7 +14733,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s5_c1_l6",
               "original": "lo giurai, la vincerò.",
-              "literal": "I swore it, I will win.",
+              "literal": "I have sworn it, I will win.",
               "tokens": [
                 {
                   "word": "lo",
@@ -14764,7 +14764,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s5_c1_l7",
               "original": "Il tutor ricuserà,",
-              "literal": "The tutor will refuse,",
+              "literal": "My guardian will refuse,",
               "tokens": [
                 {
                   "word": "Il",
@@ -14820,7 +14820,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s5_c1_l9",
               "original": "Alla fin s'accheterà.",
-              "literal": "In the end he will calm down.",
+              "literal": "In the end he will calm down,",
               "tokens": [
                 {
                   "word": "Alla",
@@ -14851,7 +14851,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s5_c1_l10",
               "original": "e contenta io resterò",
-              "literal": "and I will stay happy",
+              "literal": "and I will remain content.",
               "tokens": [
                 {
                   "word": "e",
@@ -14882,7 +14882,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s5_c1_l11",
               "original": "Sì, Lindoro mio sarà;",
-              "literal": "Yes, Lindoro will be mine;",
+              "literal": "Yes, Lindoro shall be mine;",
               "tokens": [
                 {
                   "word": "Sì",
@@ -14913,7 +14913,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s5_c1_l12",
               "original": "lo giurai, la vincerò.",
-              "literal": "I swore it, I will win.",
+              "literal": "I have sworn it, I will win.",
               "tokens": [
                 {
                   "word": "lo",
@@ -14944,7 +14944,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s5_c1_l13",
               "original": "Io sono docile, - son rispettosa,",
-              "literal": "I am docile, - I am respectful,",
+              "literal": "I am docile, I am respectful,",
               "tokens": [
                 {
                   "word": "Io",
@@ -14981,7 +14981,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s5_c1_l14",
               "original": "sono ubbediente, - dolce, amorosa;",
-              "literal": "I am obedient, - sweet, loving;",
+              "literal": "I am obedient, sweet, loving;",
               "tokens": [
                 {
                   "word": "sono",
@@ -15012,7 +15012,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s5_c1_l15",
               "original": "mi lascio reggere, - mi fo guidar.",
-              "literal": "I let myself be held, - I let myself be guided.",
+              "literal": "I let myself be ruled, I let myself be guided.",
               "tokens": [
                 {
                   "word": "mi",
@@ -15055,7 +15055,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s5_c1_l16",
               "original": "Ma se mi toccano - dov'è il mio debole,",
-              "literal": "But if they touch me - where is my weakness,",
+              "literal": "But if they touch me on my weak spot,",
               "tokens": [
                 {
                   "word": "Ma",
@@ -15110,7 +15110,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s5_c1_l17",
               "original": "sarò una vipera - e cento trappole",
-              "literal": "I will be a viper - and a hundred traps",
+              "literal": "I will be a viper, and a hundred traps",
               "tokens": [
                 {
                   "word": "sarò",
@@ -15153,7 +15153,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s5_c1_l18",
               "original": "prima di cedere - farò giocar.",
-              "literal": "before giving in - I'll play.",
+              "literal": "before giving in I will set in play.",
               "tokens": [
                 {
                   "word": "prima",
@@ -15270,7 +15270,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s5_c1_l21",
               "original": "Di nessun qui mi fido;",
-              "literal": "I don't trust anyone here;",
+              "literal": "I trust no one here;",
               "tokens": [
                 {
                   "word": "Di",
@@ -15307,7 +15307,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s5_c1_l22",
               "original": "il tutore ha cent'occhi ... basta, basta;",
-              "literal": "the guardian has a hundred eyes ... enough, enough;",
+              "literal": "my guardian has a hundred eyes... enough, enough;",
               "tokens": [
                 {
                   "word": "il",
@@ -15350,7 +15350,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s5_c1_l23",
               "original": "sigilliamola intanto.",
-              "literal": "Let's seal it in the meantime.",
+              "literal": "let us seal it meanwhile.",
               "tokens": [
                 {
                   "word": "sigilliamola",
@@ -15412,7 +15412,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s5_c1_l25",
               "original": "discorrer l'ho veduto più d'un'ora,",
-              "literal": "I saw him talking for more than an hour,",
+              "literal": "I saw him chatting for more than an hour;",
               "tokens": [
                 {
                   "word": "discorrer",
@@ -15467,7 +15467,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s5_c1_l26",
               "original": "Figaro è un galantuomo,",
-              "literal": "Figaro is a gentleman,",
+              "literal": "Figaro is an honest fellow,",
               "tokens": [
                 {
                   "word": "Figaro",
@@ -15498,7 +15498,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s5_c1_l27",
               "original": "un giovin di buon core..",
-              "literal": "a young man with a good heart..",
+              "literal": "a young man of good heart...",
               "tokens": [
                 {
                   "word": "un",
@@ -15535,7 +15535,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s5_c1_l28",
               "original": "Chi sa ch'ei non protegga il nostro amore!",
-              "literal": "Who knows if he doesn't protect our love!",
+              "literal": "Who knows if he might not protect our love!",
               "tokens": [
                 {
                   "word": "Chi",
@@ -15602,7 +15602,7 @@ export const barbiereDiSivigliaAct1: Act = {
       "title": "Dunque io son... tu non m'inganni? (Duetto)",
       "titleTranslation": "Then it is I... you are not deceiving me? (Duet)",
       "originalDescription": "Figaro incontra Rosina per informarla che Lindoro è perdutamente innamorato di lei. La ragazza estrae con finta sorpresa una lettera già scritta per il giovane lasciando il barbiere ammirato dalla sua astuzia.",
-      "description": "Figaro meets Rosina to inform her that Lindoro is madly in love with her. The girl pulls out with feigned surprise an already written letter for the youth leaving the barber astonished by her shrewdness.",
+      "description": "Figaro meets Rosina to inform her that Lindoro is madly in love with her. The girl pulls out with feigned surprise an already written letter for the young man, leaving the barber astonished by her shrewdness.",
       "cues": [
         {
           "id": "a1_s6_c1",
@@ -15611,7 +15611,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s6_c1_l1",
               "original": "Oh buon dì, signorina!",
-              "literal": "Oh good morning, miss!",
+              "literal": "Oh, good day, young lady!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -15648,7 +15648,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s6_c2_l1",
               "original": "Buon giorno, signor Figaro.",
-              "literal": "Good morning, Mr. Figaro.",
+              "literal": "Good morning, Signor Figaro.",
               "tokens": [
                 {
                   "word": "Buon",
@@ -15685,7 +15685,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s6_c3_l1",
               "original": "Ebbene, che si fa?",
-              "literal": "Well, what do we do?",
+              "literal": "Well then, what are you doing?",
               "tokens": [
                 {
                   "word": "Ebbene",
@@ -15722,7 +15722,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s6_c4_l1",
               "original": "Si muor di noia.",
-              "literal": "We're dying of boredom.",
+              "literal": "I am dying of boredom.",
               "tokens": [
                 {
                   "word": "Si",
@@ -15759,7 +15759,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s6_c5_l1",
               "original": "Oh diavolo! Possibile!",
-              "literal": "Oh hell! Possible!",
+              "literal": "Oh, the devil! Is it possible!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -15784,7 +15784,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s6_c5_l2",
               "original": "Un ragazza bella e spiritosa …",
-              "literal": "A beautiful and witty girl...",
+              "literal": "A pretty and witty young lady...",
               "tokens": [
                 {
                   "word": "Un",
@@ -15827,7 +15827,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s6_c6_l1",
               "original": "Ah, ah, mi fate ridere!",
-              "literal": "Ha, ha, you make me laugh!",
+              "literal": "Ah, ah, you make me laugh!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -15864,7 +15864,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s6_c6_l2",
               "original": "Che mi serve lo spirito,",
-              "literal": "What do I need the spirit,",
+              "literal": "What good is wit to me,",
               "tokens": [
                 {
                   "word": "Che",
@@ -15901,7 +15901,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s6_c6_l3",
               "original": "che giova la bellezza,",
-              "literal": "that beauty benefits,",
+              "literal": "what use is beauty,",
               "tokens": [
                 {
                   "word": "che",
@@ -15932,7 +15932,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s6_c6_l4",
               "original": "se chiusa io sempre",
-              "literal": "if closed I always",
+              "literal": "if I always stay",
               "tokens": [
                 {
                   "word": "se",
@@ -15963,7 +15963,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s6_c6_l5",
               "original": "sto fra quattro mura,",
-              "literal": "I'm between four walls,",
+              "literal": "shut up within four walls,",
               "tokens": [
                 {
                   "word": "sto",
@@ -15994,7 +15994,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s6_c6_l6",
               "original": "che mi par d'esser",
-              "literal": "which I seem to be",
+              "literal": "so that it feels like being",
               "tokens": [
                 {
                   "word": "che",
@@ -16031,7 +16031,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s6_c6_l7",
               "original": "proprio in sepoltura? …",
-              "literal": "right in burial? …",
+              "literal": "truly in a tomb?...",
               "tokens": [
                 {
                   "word": "proprio",
@@ -16064,7 +16064,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s6_c7_l1",
               "original": "In sepoltura? ... ohibò!",
-              "literal": "In burial? ... oh well!",
+              "literal": "In a tomb?... Fie!",
               "tokens": [
                 {
                   "word": "In",
@@ -16089,7 +16089,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s6_c7_l2",
               "original": "Sentite, io voglio …",
-              "literal": "Look, I want...",
+              "literal": "Listen, I want to...",
               "tokens": [
                 {
                   "word": "Sentite",
@@ -16120,7 +16120,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s6_c8_l1",
               "original": "Ecco il tutor.",
-              "literal": "Here is the tutor.",
+              "literal": "Here comes my guardian.",
               "tokens": [
                 {
                   "word": "Ecco",
@@ -16170,7 +16170,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s6_c10_l1",
               "original": "Certo, certo; è il suo passo …",
-              "literal": "Sure, sure; it's his step...",
+              "literal": "Yes, yes; it is his step...",
               "tokens": [
                 {
                   "word": "Certo",
@@ -16219,7 +16219,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s6_c11_l1",
               "original": "Salva, salva; fra poco",
-              "literal": "Save, save; soon",
+              "literal": "Save yourself, save yourself; in a little while",
               "tokens": [
                 {
                   "word": "Salva",
@@ -16250,7 +16250,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s6_c11_l2",
               "original": "ci rivedremo: ho a dirvi qualche cosa.",
-              "literal": "we'll see each other again: I have something to tell you.",
+              "literal": "we will see each other again: I have something to tell you.",
               "tokens": [
                 {
                   "word": "ci",
@@ -16305,7 +16305,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s6_c12_l1",
               "original": "E ancor io, signor Figaro.",
-              "literal": "And me too, Mr. Figaro.",
+              "literal": "And I as well, Signor Figaro.",
               "tokens": [
                 {
                   "word": "E",
@@ -16363,7 +16363,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s6_c13_l2",
               "original": "Vado.",
-              "literal": "I'm going.",
+              "literal": "I am going.",
               "tokens": [
                 {
                   "word": "Vado",
@@ -16449,7 +16449,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s7_c1_l2",
               "original": "Ah, indegno! ah, maledetto! ah, scellerato!",
-              "literal": "Ah, unworthy! ah, damn! ah, scoundrel!",
+              "literal": "Ah, unworthy! Ah, accursed! Ah, scoundrel!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -16500,7 +16500,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s7_c2_l1",
               "original": "Ecco qua: sempre grida.",
-              "literal": "There you have it: always shouting.",
+              "literal": "Here we go: always shouting.",
               "tokens": [
                 {
                   "word": "Ecco",
@@ -16537,7 +16537,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s7_c3_l1",
               "original": "Ma si può dar di peggio!",
-              "literal": "But it could be worse!",
+              "literal": "Could anything be worse!",
               "tokens": [
                 {
                   "word": "Ma",
@@ -16580,7 +16580,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s7_c3_l2",
               "original": "Uno spedale ha fatto",
-              "literal": "A hospital did",
+              "literal": "He has made a hospital",
               "tokens": [
                 {
                   "word": "Uno",
@@ -16611,7 +16611,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s7_c3_l3",
               "original": "di tutta la famiglia",
-              "literal": "of the whole family",
+              "literal": "of the whole household",
               "tokens": [
                 {
                   "word": "di",
@@ -16642,7 +16642,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s7_c3_l4",
               "original": "a forza d'oppio, sangue e stranutiglia.",
-              "literal": "by dint of opium, blood and junk.",
+              "literal": "with opium, bloodletting, and sneezing powder.",
               "tokens": [
                 {
                   "word": "a",
@@ -16691,7 +16691,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s7_c3_l5",
               "original": "Signorina, il barbiere",
-              "literal": "Miss, the barber",
+              "literal": "Young lady, did you see",
               "tokens": [
                 {
                   "word": "Signorina",
@@ -16716,7 +16716,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s7_c3_l6",
               "original": "lo vedeste?",
-              "literal": "did you see him?",
+              "literal": "the barber?",
               "tokens": [
                 {
                   "word": "lo",
@@ -16797,7 +16797,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s7_c6_l1",
               "original": "Forse anch'egli",
-              "literal": "Maybe him too",
+              "literal": "Perhaps even he",
               "tokens": [
                 {
                   "word": "Forse",
@@ -16816,7 +16816,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s7_c6_l2",
               "original": "v'adombra?",
-              "literal": "Does it bother you?",
+              "literal": "makes you suspicious?",
               "tokens": [
                 {
                   "word": "v",
@@ -16874,7 +16874,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s7_c8_l1",
               "original": "Ebben, ve lo dirò. Sì, l'ho veduto,",
-              "literal": "Well, I'll tell you. Yes, I saw him,",
+              "literal": "Well, I will tell you. Yes, I saw him,",
               "tokens": [
                 {
                   "word": "Ebben",
@@ -16929,7 +16929,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s7_c8_l2",
               "original": "gli ho parlato, mi piace, m'è simpatico",
-              "literal": "I talked to him, I like him, I like him",
+              "literal": "I spoke to him, I like him, I find",
               "tokens": [
                 {
                   "word": "gli",
@@ -16984,7 +16984,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s7_c8_l3",
               "original": "il suo discorso, il suo gioviale aspetto …",
-              "literal": "his speech, his jovial appearance…",
+              "literal": "his conversation and his jovial manner charming...",
               "tokens": [
                 {
                   "word": "il",
@@ -17033,7 +17033,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s7_c8_l4",
               "original": "Crepa di rabbia, vecchio maledetto.",
-              "literal": "You're dying of anger, you damned old man.",
+              "literal": "Burst with rage, accursed old man.",
               "tokens": [
                 {
                   "word": "Crepa",
@@ -17076,7 +17076,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s7_c9_l1",
               "original": "Vedete che grazietta!",
-              "literal": "See what a charming manner!",
+              "literal": "See what a little grace she has!",
               "tokens": [
                 {
                   "word": "Vedete",
@@ -17101,7 +17101,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s7_c9_l2",
               "original": "Più l'amo, e più mi sprezza la briccona.",
-              "literal": "The more I love her, the more the rascal despises me.",
+              "literal": "The more I love her, the more the little rascal despises me.",
               "tokens": [
                 {
                   "word": "Più",
@@ -17162,7 +17162,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s7_c9_l3",
               "original": "Certo, certo è il barbiere",
-              "literal": "Of course, of course it's the barber",
+              "literal": "Surely, surely it is the barber",
               "tokens": [
                 {
                   "word": "Certo",
@@ -17199,7 +17199,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s7_c9_l4",
               "original": "che la mette in malizia.",
-              "literal": "which makes her angry.",
+              "literal": "who puts her up to mischief.",
               "tokens": [
                 {
                   "word": "che",
@@ -17242,7 +17242,7 @@ export const barbiereDiSivigliaAct1: Act = {
       "title": "A un dottor della mia sorte (Aria di Don Bartolo)",
       "titleTranslation": "To a doctor of my standing (Aria of Don Bartolo)",
       "originalDescription": "Don Bartolo nota l'inchiostro sul dito di Rosina e il foglio di carta mancante rimproverandola severamente per i suoi sotterfugi. Il tutore minaccia di rinchiuderla a chiave in camera per impedire ogni contatto con l'esterno.",
-      "description": "Don Bartolo notices the ink on Rosina's finger and the missing sheet of paper scolding her severely for her subterfuges. The guardian threatens to lock her under key in her room to prevent any outside contact.",
+      "description": "Don Bartolo notices the ink on Rosina's finger and the missing sheet of paper scolding her severely for her subterfuges. The guardian threatens to lock her in her room to prevent any outside contact.",
       "cues": [
         {
           "id": "a1_s8_c1",
@@ -17251,7 +17251,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c1_l1",
               "original": "Ah! Barbiere d'inferno …",
-              "literal": "Ah! Barber of hell…",
+              "literal": "Ah! Infernal barber...",
               "tokens": [
                 {
                   "word": "Ah",
@@ -17282,7 +17282,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c1_l2",
               "original": "Tu me la pagherai ... Qua, Don Basilio;",
-              "literal": "You will pay me... Here, Don Basilio;",
+              "literal": "You will pay me for this... Here, Don Basilio;",
               "tokens": [
                 {
                   "word": "Tu",
@@ -17331,7 +17331,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c1_l3",
               "original": "giungete a tempo! Oh! Io voglio,",
-              "literal": "come in time! Oh! I want,",
+              "literal": "you arrive just in time! Oh! I want,",
               "tokens": [
                 {
                   "word": "giungete",
@@ -17374,7 +17374,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c1_l4",
               "original": "per forza o per amor, dentro domani",
-              "literal": "by force or by love, in tomorrow",
+              "literal": "by force or by love, by tomorrow",
               "tokens": [
                 {
                   "word": "per",
@@ -17423,7 +17423,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c1_l5",
               "original": "sposar la mia Rosina. Avete inteso?",
-              "literal": "marry my Rosina. Did you understand?",
+              "literal": "to marry my Rosina. Do you understand?",
               "tokens": [
                 {
                   "word": "sposar",
@@ -17474,7 +17474,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c2_l1",
               "original": "Eh, voi dite benissimo",
-              "literal": "Oh, you say it very well",
+              "literal": "Eh, you speak very well,",
               "tokens": [
                 {
                   "word": "Eh",
@@ -17505,7 +17505,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c2_l2",
               "original": "e appunto io qui veniva ad avvisarvi …",
-              "literal": "and I came here to warn you...",
+              "literal": "and indeed I was coming here to warn you...",
               "tokens": [
                 {
                   "word": "e",
@@ -17554,7 +17554,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c2_l3",
               "original": "Ma segretezza! ... È giunto",
-              "literal": "But secrecy! ...He has arrived",
+              "literal": "But keep it secret!... Count Almaviva",
               "tokens": [
                 {
                   "word": "Ma",
@@ -17585,7 +17585,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c2_l4",
               "original": "il Conte d'Almaviva.",
-              "literal": "the Count of Almaviva.",
+              "literal": "has arrived.",
               "tokens": [
                 {
                   "word": "il",
@@ -17622,7 +17622,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c3_l1",
               "original": "Chi? L'incognito amante",
-              "literal": "Who? The unknown lover",
+              "literal": "Who? Rosina's unknown",
               "tokens": [
                 {
                   "word": "Chi",
@@ -17653,7 +17653,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c3_l2",
               "original": "della Rosina?",
-              "literal": "of Rosina?",
+              "literal": "lover?",
               "tokens": [
                 {
                   "word": "della",
@@ -17678,7 +17678,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c4_l1",
               "original": "Appunto quello.",
-              "literal": "Exactly that.",
+              "literal": "That very one.",
               "tokens": [
                 {
                   "word": "Appunto",
@@ -17703,7 +17703,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c5_l1",
               "original": "Oh diavolo!",
-              "literal": "Oh hell!",
+              "literal": "Oh, the devil!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -17722,7 +17722,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c5_l2",
               "original": "Ah, qui vi vuol rimedio!",
-              "literal": "Ah, here you need a remedy!",
+              "literal": "Ah, here we need a remedy!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -17765,7 +17765,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c6_l1",
               "original": "Certo; ma ... alla sordina.",
-              "literal": "Of course; but... quietly.",
+              "literal": "Certainly; but... quietly.",
               "tokens": [
                 {
                   "word": "Certo",
@@ -17802,7 +17802,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c7_l1",
               "original": "Sarebbe a dir? …",
-              "literal": "That is to say? …",
+              "literal": "Which would mean?...",
               "tokens": [
                 {
                   "word": "Sarebbe",
@@ -17833,7 +17833,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c8_l1",
               "original": "Così, con buona grazia",
-              "literal": "So, with good grace",
+              "literal": "Like this, with good grace,",
               "tokens": [
                 {
                   "word": "Così",
@@ -17864,7 +17864,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c8_l2",
               "original": "bisogna principiare",
-              "literal": "you have to start",
+              "literal": "we must begin",
               "tokens": [
                 {
                   "word": "bisogna",
@@ -17883,7 +17883,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c8_l3",
               "original": "a inventar qualche favola",
-              "literal": "to invent some fairy tales",
+              "literal": "to invent some story",
               "tokens": [
                 {
                   "word": "a",
@@ -17914,7 +17914,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c8_l4",
               "original": "che al pubblico lo metta in mala vista,",
-              "literal": "that puts him in bad sight to the public,",
+              "literal": "that puts him in a bad light with the public,",
               "tokens": [
                 {
                   "word": "che",
@@ -18043,7 +18043,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c8_l7",
               "original": "Io, io vi servirò: fra quattro giorni,",
-              "literal": "I, I will serve you: in four days,",
+              "literal": "I, I will serve you: within four days,",
               "tokens": [
                 {
                   "word": "Io",
@@ -18092,7 +18092,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c8_l8",
               "original": "credete a me, Basilio ve lo giura,",
-              "literal": "believe me, Basilio swears to you,",
+              "literal": "believe me, Basilio swears it to you,",
               "tokens": [
                 {
                   "word": "credete",
@@ -18141,7 +18141,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c8_l9",
               "original": "noi lo farem sloggiar da queste mura.",
-              "literal": "we will remove him from these walls.",
+              "literal": "we will make him clear out of these walls.",
               "tokens": [
                 {
                   "word": "noi",
@@ -18196,7 +18196,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c9_l1",
               "original": "E voi credete?",
-              "literal": "And do you believe?",
+              "literal": "And you think so?",
               "tokens": [
                 {
                   "word": "E",
@@ -18227,7 +18227,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c10_l1",
               "original": "Oh certo! È il mio sistema.",
-              "literal": "Oh sure! It's my system.",
+              "literal": "Oh, certainly! It is my system.",
               "tokens": [
                 {
                   "word": "Oh",
@@ -18270,7 +18270,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c10_l2",
               "original": "E non sbaglia.",
-              "literal": "And he's not wrong.",
+              "literal": "And it never fails.",
               "tokens": [
                 {
                   "word": "E",
@@ -18301,7 +18301,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c11_l1",
               "original": "E vorreste?",
-              "literal": "And would you like it?",
+              "literal": "And you would want...?",
               "tokens": [
                 {
                   "word": "E",
@@ -18320,7 +18320,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c11_l2",
               "original": "Ma una calunnia",
-              "literal": "But a slander",
+              "literal": "But a slander...",
               "tokens": [
                 {
                   "word": "Ma",
@@ -18351,7 +18351,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c12_l1",
               "original": "Ah, dunque",
-              "literal": "Oh, so",
+              "literal": "Ah, then",
               "tokens": [
                 {
                   "word": "Ah",
@@ -18370,7 +18370,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c12_l2",
               "original": "la calunnia cos'è voi non sapete?",
-              "literal": "what is slander, don't you know?",
+              "literal": "you do not know what slander is?",
               "tokens": [
                 {
                   "word": "la",
@@ -18444,7 +18444,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c14_l1",
               "original": "No? Uditemi e tacete.",
-              "literal": "No? Listen to me and be silent.",
+              "literal": "No? Hear me and keep silent.",
               "tokens": [
                 {
                   "word": "No",
@@ -18481,7 +18481,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c15_l1",
               "original": "La calunnia è un venticello,",
-              "literal": "Slander is a breeze,",
+              "literal": "Slander is a little breeze,",
               "tokens": [
                 {
                   "word": "La",
@@ -18519,7 +18519,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c15_l2",
               "original": "un'auretta assai gentile",
-              "literal": "a very gentle breeze",
+              "literal": "a very gentle zephyr",
               "tokens": [
                 {
                   "word": "un",
@@ -18550,7 +18550,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c15_l3",
               "original": "che insensibile, sottile,",
-              "literal": "how insensitive, subtle,",
+              "literal": "that, imperceptible, subtle,",
               "tokens": [
                 {
                   "word": "che",
@@ -18650,7 +18650,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c15_l7",
               "original": "sottovoce, sibilando,",
-              "literal": "in a low voice, hissing,",
+              "literal": "in an undertone, hissing,",
               "tokens": [
                 {
                   "word": "sottovoce",
@@ -18669,7 +18669,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c15_l8",
               "original": "va scorrendo, va ronzando;",
-              "literal": "it goes flowing, it goes buzzing;",
+              "literal": "it goes gliding, it goes buzzing;",
               "tokens": [
                 {
                   "word": "va",
@@ -18700,7 +18700,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c15_l9",
               "original": "nelle orecchie della gente",
-              "literal": "in people's ears",
+              "literal": "into people's ears",
               "tokens": [
                 {
                   "word": "nelle",
@@ -18731,7 +18731,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c15_l10",
               "original": "s'introduce destramente,",
-              "literal": "he introduces himself deftly,",
+              "literal": "it slips deftly,",
               "tokens": [
                 {
                   "word": "s",
@@ -18756,7 +18756,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c15_l11",
               "original": "e le teste ed i cervelli",
-              "literal": "and heads and brains",
+              "literal": "and makes heads and brains",
               "tokens": [
                 {
                   "word": "e",
@@ -18799,7 +18799,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c15_l12",
               "original": "fa stordire e fa gonfiar.",
-              "literal": "it makes you dizzy and swells.",
+              "literal": "dizzy and swollen.",
               "tokens": [
                 {
                   "word": "fa",
@@ -18836,7 +18836,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c15_l13",
               "original": "Dalla bocca fuori uscendo",
-              "literal": "From the mouth out coming out",
+              "literal": "Coming out of the mouth,",
               "tokens": [
                 {
                   "word": "Dalla",
@@ -18867,7 +18867,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c15_l14",
               "original": "lo schiamazzo va crescendo,",
-              "literal": "the noise is growing,",
+              "literal": "the clamor grows louder,",
               "tokens": [
                 {
                   "word": "lo",
@@ -18898,7 +18898,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c15_l15",
               "original": "prende forza",
-              "literal": "takes strength",
+              "literal": "it gathers strength",
               "tokens": [
                 {
                   "word": "prende",
@@ -18948,7 +18948,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c15_l17",
               "original": "vola già di loco in loco;",
-              "literal": "already flies from place to place;",
+              "literal": "already it flies from place to place;",
               "tokens": [
                 {
                   "word": "vola",
@@ -18991,7 +18991,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c15_l18",
               "original": "sembra il tuono, la tempesta",
-              "literal": "it sounds like thunder, a storm",
+              "literal": "it seems like thunder, like the tempest",
               "tokens": [
                 {
                   "word": "sembra",
@@ -19065,7 +19065,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c15_l20",
               "original": "va fischiando, brontolando",
-              "literal": "he goes whistling, grumbling",
+              "literal": "goes whistling, rumbling,",
               "tokens": [
                 {
                   "word": "va",
@@ -19090,7 +19090,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c15_l21",
               "original": "e ti fa d'orror gelar.",
-              "literal": "and it makes you freeze in horror.",
+              "literal": "and makes you freeze with horror.",
               "tokens": [
                 {
                   "word": "e",
@@ -19133,7 +19133,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c15_l22",
               "original": "Alla fin trabocca e scoppia,",
-              "literal": "In the end it overflows and bursts,",
+              "literal": "At last it overflows and bursts,",
               "tokens": [
                 {
                   "word": "Alla",
@@ -19170,7 +19170,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c15_l23",
               "original": "si propaga, si raddoppia",
-              "literal": "it propagates, it doubles",
+              "literal": "it spreads, it redoubles,",
               "tokens": [
                 {
                   "word": "si",
@@ -19300,7 +19300,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c15_l27",
               "original": "un tumulto generale,",
-              "literal": "a general uproar,",
+              "literal": "a general uproar",
               "tokens": [
                 {
                   "word": "un",
@@ -19325,7 +19325,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c15_l28",
               "original": "che fa l'aria rimbombar.",
-              "literal": "which makes the air rumble.",
+              "literal": "that makes the air resound.",
               "tokens": [
                 {
                   "word": "che",
@@ -19362,7 +19362,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c15_l29",
               "original": "E il meschino calunniato,",
-              "literal": "And the mean slandered,",
+              "literal": "And the poor slandered wretch,",
               "tokens": [
                 {
                   "word": "E",
@@ -19393,7 +19393,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c15_l30",
               "original": "avvilito, calpestato,",
-              "literal": "dejected, trampled,",
+              "literal": "humiliated, trampled,",
               "tokens": [
                 {
                   "word": "avvilito",
@@ -19412,7 +19412,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c15_l31",
               "original": "sotto il pubblico flagello",
-              "literal": "under the public scourge",
+              "literal": "beneath the public scourge",
               "tokens": [
                 {
                   "word": "sotto",
@@ -19443,7 +19443,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c15_l32",
               "original": "per gran sorte a crepar.",
-              "literal": "by great fate to die.",
+              "literal": "is lucky if he doesn't drop dead.",
               "tokens": [
                 {
                   "word": "per",
@@ -19486,7 +19486,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c16_l1",
               "original": "Ah! che ne dite?",
-              "literal": "Ah! what do you think?",
+              "literal": "Ah! What do you say to that?",
               "tokens": [
                 {
                   "word": "Ah",
@@ -19523,7 +19523,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c17_l1",
               "original": "Eh! sarà ver, ma intanto",
-              "literal": "Eh! it will be true, but in the meantime",
+              "literal": "Eh! It may be true, but meanwhile",
               "tokens": [
                 {
                   "word": "Eh",
@@ -19560,7 +19560,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c17_l2",
               "original": "si perde tempo e qui stringe il bisogno.",
-              "literal": "we waste time and here the need is pressing.",
+              "literal": "time is being lost and necessity presses here.",
               "tokens": [
                 {
                   "word": "si",
@@ -19658,7 +19658,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c17_l4",
               "original": "in mia camera andiam. Voglio che insieme",
-              "literal": "let's go to my room. I want that together",
+              "literal": "let us go to my room. I want us together",
               "tokens": [
                 {
                   "word": "in",
@@ -19707,7 +19707,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c17_l5",
               "original": "il contratto di nozze ora stendiamo.",
-              "literal": "Let's now draw up the wedding contract.",
+              "literal": "to draw up the marriage contract right now.",
               "tokens": [
                 {
                   "word": "il",
@@ -19750,7 +19750,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c17_l6",
               "original": "Quando sarà mia moglie,",
-              "literal": "When will she be my wife,",
+              "literal": "Once she is my wife,",
               "tokens": [
                 {
                   "word": "Quando",
@@ -19781,7 +19781,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c17_l7",
               "original": "da questi zerbinotti innamorati",
-              "literal": "from these lovesick dandies",
+              "literal": "keeping her safe from these lovestruck dandies",
               "tokens": [
                 {
                   "word": "da",
@@ -19812,7 +19812,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c17_l8",
               "original": "metterla in salvo sarà pensier mio.",
-              "literal": "saving her will be my thought.",
+              "literal": "will be my concern.",
               "tokens": [
                 {
                   "word": "metterla",
@@ -19863,7 +19863,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s8_c18_l1",
               "original": "Vengan denari: al resto son qua io.",
-              "literal": "Come on money: I'll take care of the rest.",
+              "literal": "Let the money come: for the rest, I am your man.",
               "tokens": [
                 {
                   "word": "Vengan",
@@ -19927,7 +19927,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c1_l1",
               "original": "Ma bravi! ma benone!",
-              "literal": "But well done! but great!",
+              "literal": "Well done! Splendid!",
               "tokens": [
                 {
                   "word": "Ma",
@@ -19958,7 +19958,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c1_l2",
               "original": "Ho inteso tutto. Evviva il buon dottore!",
-              "literal": "I understood everything. Long live the good doctor!",
+              "literal": "I heard everything. Hurrah for the good doctor!",
               "tokens": [
                 {
                   "word": "Ho",
@@ -20026,7 +20026,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c1_l4",
               "original": "Tua sposa? Eh via! Pulisciti il bocchino.",
-              "literal": "Your bride? Oh go! Clean your mouthpiece.",
+              "literal": "Your bride? Come on! Wipe your mouth.",
               "tokens": [
                 {
                   "word": "Tua",
@@ -20075,7 +20075,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c1_l5",
               "original": "Or che stan là chiusi,",
-              "literal": "Now that they are closed there,",
+              "literal": "Now that they are shut up in there,",
               "tokens": [
                 {
                   "word": "Or",
@@ -20112,7 +20112,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c1_l6",
               "original": "procuriam di parlare alla ragazza.",
-              "literal": "let's try to talk to the girl.",
+              "literal": "let us try to speak to the girl.",
               "tokens": [
                 {
                   "word": "procuriam",
@@ -20149,7 +20149,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c1_l7",
               "original": "Eccola appunto.",
-              "literal": "Here it is.",
+              "literal": "Here she is right now.",
               "tokens": [
                 {
                   "word": "Eccola",
@@ -20176,7 +20176,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c2_l1",
               "original": "Ebbene, signor Figaro?",
-              "literal": "Well, Mr. Figaro?",
+              "literal": "Well, Signor Figaro?",
               "tokens": [
                 {
                   "word": "Ebbene",
@@ -20207,7 +20207,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c3_l1",
               "original": "Gran cose, signorina.",
-              "literal": "Great things, miss.",
+              "literal": "Big news, young lady.",
               "tokens": [
                 {
                   "word": "Gran",
@@ -20263,7 +20263,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c5_l1",
               "original": "Mangerem dei confetti.",
-              "literal": "We'll eat sugared almonds.",
+              "literal": "We shall be eating wedding sweets.",
               "tokens": [
                 {
                   "word": "Mangerem",
@@ -20294,7 +20294,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c6_l1",
               "original": "Come sarebbe a dir?",
-              "literal": "What would that mean?",
+              "literal": "What do you mean by that?",
               "tokens": [
                 {
                   "word": "Come",
@@ -20331,7 +20331,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c7_l1",
               "original": "Sarebbe a dire",
-              "literal": "That is to say",
+              "literal": "It means",
               "tokens": [
                 {
                   "word": "Sarebbe",
@@ -20356,7 +20356,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c7_l2",
               "original": "che il vostro bel tutore ha stabilito",
-              "literal": "that your handsome guardian has established",
+              "literal": "that your fine guardian has decided",
               "tokens": [
                 {
                   "word": "che",
@@ -20405,7 +20405,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c7_l3",
               "original": "esser dentro doman vostro marito.",
-              "literal": "be in tomorrow your husband.",
+              "literal": "to be your husband by tomorrow.",
               "tokens": [
                 {
                   "word": "esser",
@@ -20448,7 +20448,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c8_l1",
               "original": "Eh, via!",
-              "literal": "Oh, go!",
+              "literal": "Oh, come now!",
               "tokens": [
                 {
                   "word": "Eh",
@@ -20473,7 +20473,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c9_l1",
               "original": "Oh, ve lo giuro;",
-              "literal": "Oh, I swear to you;",
+              "literal": "Oh, I swear it to you;",
               "tokens": [
                 {
                   "word": "Oh",
@@ -20566,7 +20566,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c9_l4",
               "original": "là dentro or s'è serrato.",
-              "literal": "It's closed in there now.",
+              "literal": "he has just locked himself in there.",
               "tokens": [
                 {
                   "word": "là",
@@ -20615,7 +20615,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c10_l1",
               "original": "Sì? oh, l'ha sbagliata affè!",
-              "literal": "Yes? oh, he got it wrong!",
+              "literal": "Yes? Oh, he's dead wrong, by my faith!",
               "tokens": [
                 {
                   "word": "Sì",
@@ -20658,7 +20658,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c10_l2",
               "original": "Povero sciocco! L'avrà a far con me.",
-              "literal": "Poor fool! He'll have to deal with me.",
+              "literal": "Poor fool! He will have to deal with me.",
               "tokens": [
                 {
                   "word": "Povero",
@@ -20713,7 +20713,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c10_l3",
               "original": "Ma dite, signor Figaro,",
-              "literal": "But tell me, Mr. Figaro,",
+              "literal": "But tell me, Signor Figaro,",
               "tokens": [
                 {
                   "word": "Ma",
@@ -20744,7 +20744,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c10_l4",
               "original": "voi poco fa sotto le mie finestre",
-              "literal": "you just now under my windows",
+              "literal": "just now beneath my windows",
               "tokens": [
                 {
                   "word": "voi",
@@ -20793,7 +20793,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c10_l5",
               "original": "parlavate a un signore …",
-              "literal": "you were talking to a gentleman...",
+              "literal": "you were speaking to a gentleman...",
               "tokens": [
                 {
                   "word": "parlavate",
@@ -20861,7 +20861,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c11_l2",
               "original": "un bravo giovinotto; buona testa,",
-              "literal": "a good young man; good head,",
+              "literal": "a fine young man; good head,",
               "tokens": [
                 {
                   "word": "un",
@@ -20898,7 +20898,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c11_l3",
               "original": "ottimo cuor; qui venne",
-              "literal": "excellent heart; here he came",
+              "literal": "excellent heart; he came here",
               "tokens": [
                 {
                   "word": "ottimo",
@@ -20929,7 +20929,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c11_l4",
               "original": "i suoi studi a compire,",
-              "literal": "his studies to complete,",
+              "literal": "to finish his studies,",
               "tokens": [
                 {
                   "word": "i",
@@ -20966,7 +20966,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c11_l5",
               "original": "e il poverin cerca di far fortuna.",
-              "literal": "and the poor guy tries to make his fortune.",
+              "literal": "and the poor fellow is trying to make his fortune.",
               "tokens": [
                 {
                   "word": "e",
@@ -21021,7 +21021,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c12_l1",
               "original": "Fortuna? oh, la farà.",
-              "literal": "Luck? oh, he will.",
+              "literal": "His fortune? Oh, he will make it.",
               "tokens": [
                 {
                   "word": "Fortuna",
@@ -21058,7 +21058,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c13_l1",
               "original": "Oh, ne dubito assai; in confidenza",
-              "literal": "Oh, I very much doubt it; in confidence",
+              "literal": "Oh, I doubt it very much; in confidence,",
               "tokens": [
                 {
                   "word": "Oh",
@@ -21101,7 +21101,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c13_l2",
               "original": "ha un gran difetto addosso.",
-              "literal": "he has a big flaw.",
+              "literal": "he has a great flaw.",
               "tokens": [
                 {
                   "word": "ha",
@@ -21144,7 +21144,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c14_l1",
               "original": "Un gran difetto …",
-              "literal": "A big flaw...",
+              "literal": "A great flaw...",
               "tokens": [
                 {
                   "word": "Un",
@@ -21175,7 +21175,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c15_l1",
               "original": "Ah, grande: è innamorato morto.",
-              "literal": "Ah, great: he's dead in love.",
+              "literal": "Ah, a huge one: he is head over heels in love.",
               "tokens": [
                 {
                   "word": "Ah",
@@ -21262,7 +21262,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c16_l3",
               "original": "m'interessa moltissimo.",
-              "literal": "I'm very interested in it.",
+              "literal": "interests me very much.",
               "tokens": [
                 {
                   "word": "m",
@@ -21293,7 +21293,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c17_l1",
               "original": "Per bacco!",
-              "literal": "Damn!",
+              "literal": "By Bacchus!",
               "tokens": [
                 {
                   "word": "Per",
@@ -21318,7 +21318,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c18_l1",
               "original": "Non ci credete?",
-              "literal": "Don't you believe it?",
+              "literal": "You do not believe me?",
               "tokens": [
                 {
                   "word": "Non",
@@ -21374,7 +21374,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c20_l1",
               "original": "E la sua bella,",
-              "literal": "And his beautiful,",
+              "literal": "And his sweetheart,",
               "tokens": [
                 {
                   "word": "E",
@@ -21405,7 +21405,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c20_l2",
               "original": "dite, abita lontano?",
-              "literal": "you say, does he live far away?",
+              "literal": "tell me, does she live far away?",
               "tokens": [
                 {
                   "word": "dite",
@@ -21436,7 +21436,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c21_l1",
               "original": "Oh no! ... cioè …",
-              "literal": "Oh no! ... that is ...",
+              "literal": "Oh no!... that is...",
               "tokens": [
                 {
                   "word": "Oh",
@@ -21461,7 +21461,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c21_l2",
               "original": "Qui! … due passi …",
-              "literal": "Here! ... two steps ...",
+              "literal": "Here!... two steps away...",
               "tokens": [
                 {
                   "word": "Qui",
@@ -21492,7 +21492,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c22_l1",
               "original": "Ma è bella? …",
-              "literal": "But is she beautiful? …",
+              "literal": "But is she pretty?...",
               "tokens": [
                 {
                   "word": "Ma",
@@ -21523,7 +21523,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c23_l1",
               "original": "Oh, bella assai!",
-              "literal": "Oh, very beautiful!",
+              "literal": "Oh, very pretty!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -21548,7 +21548,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c23_l2",
               "original": "Eccovi il suo ritratto in due parole:",
-              "literal": "Here is his portrait in two words:",
+              "literal": "Here is her portrait in two words:",
               "tokens": [
                 {
                   "word": "Eccovi",
@@ -21616,7 +21616,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c23_l4",
               "original": "capello nero, guancia porporina,",
-              "literal": "black hair, rosy cheek,",
+              "literal": "black hair, rosy cheeks,",
               "tokens": [
                 {
                   "word": "capello",
@@ -21647,7 +21647,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c23_l5",
               "original": "occhio che parla, mano che innamora …",
-              "literal": "eye that speaks, hand that loves...",
+              "literal": "eyes that speak, a hand that enchants...",
               "tokens": [
                 {
                   "word": "occhio",
@@ -21696,7 +21696,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c24_l1",
               "original": "E il nome?",
-              "literal": "And the name?",
+              "literal": "And her name?",
               "tokens": [
                 {
                   "word": "E",
@@ -21727,7 +21727,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c25_l1",
               "original": "Ah, il nome ancora?",
-              "literal": "Ah, the name again?",
+              "literal": "Ah, her name too?",
               "tokens": [
                 {
                   "word": "Ah",
@@ -21758,7 +21758,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c25_l2",
               "original": "Il nome ... Ah, che bel nome!…",
-              "literal": "The name... Ah, what a beautiful name!…",
+              "literal": "Her name... Ah, what a lovely name!...",
               "tokens": [
                 {
                   "word": "Il",
@@ -21801,7 +21801,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c25_l3",
               "original": "Si chiama …",
-              "literal": "It's called…",
+              "literal": "She is called...",
               "tokens": [
                 {
                   "word": "Si",
@@ -21826,7 +21826,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c26_l1",
               "original": "Ebbene, si chiama?...",
-              "literal": "Well, it's called?...",
+              "literal": "Well, what is she called?...",
               "tokens": [
                 {
                   "word": "Ebbene",
@@ -21857,7 +21857,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c27_l1",
               "original": "Poverina! …",
-              "literal": "Poor thing! …",
+              "literal": "Poor thing!...",
               "tokens": [
                 {
                   "word": "Poverina",
@@ -21870,7 +21870,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c27_l2",
               "original": "Si chiama … erre … o ... ro... rosi ... Rosina.",
-              "literal": "It's called ... erre ... or ... ro... rosi ... Rosina.",
+              "literal": "She is called... R... O... Ro... Rosi... Rosina.",
               "tokens": [
                 {
                   "word": "Si",
@@ -21927,7 +21927,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c28_l1",
               "original": "Dunque io son ... tu non m'inganni?",
-              "literal": "So I am... you don't deceive me?",
+              "literal": "Then it is I... you are not deceiving me?",
               "tokens": [
                 {
                   "word": "Dunque",
@@ -21976,7 +21976,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c28_l2",
               "original": "Dunque io son la fortunata! . .",
-              "literal": "So I'm the lucky one! . .",
+              "literal": "Then I am the lucky one!...",
               "tokens": [
                 {
                   "word": "Dunque",
@@ -22013,7 +22013,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c28_l3",
               "original": "Già me l'ero immaginata:",
-              "literal": "I already imagined it:",
+              "literal": "I had already guessed it:",
               "tokens": [
                 {
                   "word": "Già",
@@ -22050,7 +22050,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c28_l4",
               "original": "lo sapevo pria di te.",
-              "literal": "I knew it before you.",
+              "literal": "I knew it before you did.",
               "tokens": [
                 {
                   "word": "lo",
@@ -22095,7 +22095,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c29_l1",
               "original": "Di Lindoro il vago oggetto",
-              "literal": "Of Lindoro the lovely object",
+              "literal": "The lovely object of Lindoro's affection",
               "tokens": [
                 {
                   "word": "Di",
@@ -22132,7 +22132,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c29_l2",
               "original": "siete voi, bella Rosina.",
-              "literal": "it's you, beautiful Rosina.",
+              "literal": "is you, fair Rosina.",
               "tokens": [
                 {
                   "word": "siete",
@@ -22163,7 +22163,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c29_l3",
               "original": "Oh, che volpe sopraffina,",
-              "literal": "Oh, what a cunning fox,",
+              "literal": "Oh, what a super-clever fox,",
               "tokens": [
                 {
                   "word": "Oh",
@@ -22194,7 +22194,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c29_l4",
               "original": "ma l'avrà da far con me.",
-              "literal": "but he will have to deal with me.",
+              "literal": "but she will have to deal with me.",
               "tokens": [
                 {
                   "word": "ma",
@@ -22249,7 +22249,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c30_l1",
               "original": "Senti, senti ... ma a Lindoro",
-              "literal": "Listen, listen... but in Lindoro",
+              "literal": "Listen, listen... but to speak to Lindoro,",
               "tokens": [
                 {
                   "word": "Senti",
@@ -22286,7 +22286,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c30_l2",
               "original": "per parlar come si fa?",
-              "literal": "How do you talk?",
+              "literal": "how can we manage it?",
               "tokens": [
                 {
                   "word": "per",
@@ -22329,7 +22329,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c31_l1",
               "original": "Zitto, zitto, qui Lindoro",
-              "literal": "Shut up, shut up, Lindoro here",
+              "literal": "Hush, hush, Lindoro will be here",
               "tokens": [
                 {
                   "word": "Zitto",
@@ -22360,7 +22360,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c31_l2",
               "original": "per parlarvi or or sarà.",
-              "literal": "to talk to you now and then.",
+              "literal": "in a moment to speak to you.",
               "tokens": [
                 {
                   "word": "per",
@@ -22403,7 +22403,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c32_l1",
               "original": "Per parlarmi? ... Bravo! bravo!",
-              "literal": "To talk to me? ... Well done! Bravo!",
+              "literal": "To speak to me?... Bravo! Bravo!",
               "tokens": [
                 {
                   "word": "Per",
@@ -22434,7 +22434,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c32_l2",
               "original": "Venga pur, ma con prudenza;",
-              "literal": "Come, but with caution;",
+              "literal": "Let him come by all means, but carefully;",
               "tokens": [
                 {
                   "word": "Venga",
@@ -22471,7 +22471,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c32_l3",
               "original": "io già moro d'impazienza!",
-              "literal": "I'm already dying of impatience!",
+              "literal": "I am already dying of impatience!",
               "tokens": [
                 {
                   "word": "io",
@@ -22508,7 +22508,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c32_l4",
               "original": "Ma che tarda? ... ma che fa?",
-              "literal": "But how long is it? ...but what does he do?",
+              "literal": "Why is he delaying?... What is he doing?",
               "tokens": [
                 {
                   "word": "Ma",
@@ -22557,7 +22557,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c33_l1",
               "original": "Egli attende qualche segno,",
-              "literal": "He waits for some sign,",
+              "literal": "He is waiting for some sign,",
               "tokens": [
                 {
                   "word": "Egli",
@@ -22588,7 +22588,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c33_l2",
               "original": "poverin, del vostro affetto;",
-              "literal": "poor thing, of your affection;",
+              "literal": "poor fellow, of your affection;",
               "tokens": [
                 {
                   "word": "poverin",
@@ -22619,7 +22619,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c33_l3",
               "original": "sol due righe di biglietto",
-              "literal": "just two lines of note",
+              "literal": "just two lines in a note",
               "tokens": [
                 {
                   "word": "sol",
@@ -22693,7 +22693,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c33_l5",
               "original": "Che ne dite?",
-              "literal": "What do you think?",
+              "literal": "What do you say?",
               "tokens": [
                 {
                   "word": "Che",
@@ -22724,7 +22724,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c34_l1",
               "original": "Non vorrei...",
-              "literal": "I wouldn't want...",
+              "literal": "I would not want to...",
               "tokens": [
                 {
                   "word": "Non",
@@ -22774,7 +22774,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c36_l1",
               "original": "Non saprei …",
-              "literal": "I don't know...",
+              "literal": "I wouldn't know how...",
               "tokens": [
                 {
                   "word": "Non",
@@ -22830,7 +22830,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c38_l1",
               "original": "Mi vergogno...",
-              "literal": "I'm ashamed...",
+              "literal": "I am embarrassed...",
               "tokens": [
                 {
                   "word": "Mi",
@@ -22857,7 +22857,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c39_l1",
               "original": "Ma di che? Ma di che? ... si sa!",
-              "literal": "But of what? But of what? ... you know!",
+              "literal": "About what? About what?... Everyone knows!",
               "tokens": [
                 {
                   "word": "Ma",
@@ -22912,7 +22912,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c39_l2",
               "original": "Presto, presto; qua un biglietto.",
-              "literal": "Quick, quick; here's a ticket.",
+              "literal": "Quick, quick; here, a note.",
               "tokens": [
                 {
                   "word": "Presto",
@@ -22957,7 +22957,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c40_l1",
               "original": "Un biglietto? ... eccolo qua.",
-              "literal": "A ticket? ... here it is.",
+              "literal": "A note?... Here it is.",
               "tokens": [
                 {
                   "word": "Un",
@@ -22996,7 +22996,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c41_l1",
               "original": "Già era scritto? Ve', che bestia!",
-              "literal": "Was it already written? Come on, what a beast!",
+              "literal": "It was already written? Look, what a creature!",
               "tokens": [
                 {
                   "word": "Già",
@@ -23039,7 +23039,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c41_l2",
               "original": "Il maestro faccio a lei!",
-              "literal": "I'll be the teacher to you!",
+              "literal": "I am playing the teacher to her!",
               "tokens": [
                 {
                   "word": "Il",
@@ -23076,7 +23076,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c41_l3",
               "original": "Ah, che in cattedra costei",
-              "literal": "Ah, this one is in the chair",
+              "literal": "Ah, she could hold a professorship",
               "tokens": [
                 {
                   "word": "Ah",
@@ -23113,7 +23113,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c41_l4",
               "original": "di malizia può dettar.",
-              "literal": "of malice can dictate.",
+              "literal": "in cleverness.",
               "tokens": [
                 {
                   "word": "di",
@@ -23144,7 +23144,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c41_l5",
               "original": "Donne, donne, eterni Dei,",
-              "literal": "Women, women, eternal Gods,",
+              "literal": "Women, women, eternal gods,",
               "tokens": [
                 {
                   "word": "Donne",
@@ -23175,7 +23175,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c41_l6",
               "original": "chi vi arriva a indovinar?",
-              "literal": "who can guess?",
+              "literal": "who can ever figure you out?",
               "tokens": [
                 {
                   "word": "chi",
@@ -23212,7 +23212,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c41_l7",
               "original": "Qui verrà. A momenti",
-              "literal": "Here he will come. At moments",
+              "literal": "He will come here. In moments",
               "tokens": [
                 {
                   "word": "Qui",
@@ -23243,7 +23243,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c41_l8",
               "original": "per parlar qui sarà.",
-              "literal": "to speak here will be.",
+              "literal": "he will be here to speak with you.",
               "tokens": [
                 {
                   "word": "per",
@@ -23280,7 +23280,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c42_l1",
               "original": "Fortunati affetti miei!",
-              "literal": "My lucky affections!",
+              "literal": "Happy affections of mine!",
               "tokens": [
                 {
                   "word": "Fortunati",
@@ -23305,7 +23305,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c42_l2",
               "original": "Io comincio a respirar.",
-              "literal": "I start to breathe.",
+              "literal": "I am beginning to breathe again.",
               "tokens": [
                 {
                   "word": "Io",
@@ -23336,7 +23336,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c42_l3",
               "original": "Ah, tu solo, amor, tu sei",
-              "literal": "Ah, you alone, love, you are",
+              "literal": "Ah, you alone, Love, you are the one",
               "tokens": [
                 {
                   "word": "Ah",
@@ -23379,7 +23379,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s9_c42_l4",
               "original": "che mi devi consolar!",
-              "literal": "that you have to console me!",
+              "literal": "who must console me!",
               "tokens": [
                 {
                   "word": "che",
@@ -23468,7 +23468,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c1_l2",
               "original": "un bravo giovinotto.",
-              "literal": "a good young man.",
+              "literal": "is a fine young fellow.",
               "tokens": [
                 {
                   "word": "un",
@@ -23501,7 +23501,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c2_l1",
               "original": "Insomma, colle buone,",
-              "literal": "In short, with the good ones,",
+              "literal": "In short, nicely now,",
               "tokens": [
                 {
                   "word": "Insomma",
@@ -23526,7 +23526,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c2_l2",
               "original": "potrei sapere dalla mia Rosina",
-              "literal": "I might know from my Rosina",
+              "literal": "might I know from my Rosina",
               "tokens": [
                 {
                   "word": "potrei",
@@ -23563,7 +23563,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c2_l3",
               "original": "che venne a far colui questa mattina?",
-              "literal": "What did he come to do this morning?",
+              "literal": "what that fellow came to do this morning?",
               "tokens": [
                 {
                   "word": "che",
@@ -23618,7 +23618,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c3_l1",
               "original": "Figaro? Non so nulla.",
-              "literal": "Figaro? I don't know anything.",
+              "literal": "Figaro? I know nothing.",
               "tokens": [
                 {
                   "word": "Figaro",
@@ -23655,7 +23655,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c4_l1",
               "original": "Ti parlò?",
-              "literal": "Did he talk to you?",
+              "literal": "Did he speak to you?",
               "tokens": [
                 {
                   "word": "Ti",
@@ -23705,7 +23705,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c6_l1",
               "original": "Che ti diceva?",
-              "literal": "What did he tell you?",
+              "literal": "What did he say to you?",
               "tokens": [
                 {
                   "word": "Che",
@@ -23736,7 +23736,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c7_l1",
               "original": "Oh! mi parlò di cento bagatelle …",
-              "literal": "Oh! he told me about a hundred trifles...",
+              "literal": "Oh! He spoke to me of a hundred trifles...",
               "tokens": [
                 {
                   "word": "Oh",
@@ -23779,7 +23779,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c7_l2",
               "original": "Del figurin di Francia,",
-              "literal": "About the fashion plate from France,",
+              "literal": "Of the French fashion plate,",
               "tokens": [
                 {
                   "word": "Del",
@@ -23810,7 +23810,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c7_l3",
               "original": "del mal della sua figlia Marcellina.",
-              "literal": "of the illness of his daughter Marcellina.",
+              "literal": "of his daughter Marcellina's illness.",
               "tokens": [
                 {
                   "word": "del",
@@ -23861,7 +23861,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c8_l1",
               "original": "Davvero! ... Ed io scommetto …",
-              "literal": "Really! ... And I bet ...",
+              "literal": "Really!... And I wager...",
               "tokens": [
                 {
                   "word": "Davvero",
@@ -23892,7 +23892,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c8_l2",
               "original": "Che vuol dir questo dito",
-              "literal": "What does this finger mean?",
+              "literal": "What does this finger mean,",
               "tokens": [
                 {
                   "word": "Che",
@@ -23929,7 +23929,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c8_l3",
               "original": "così sporco d'inchiostro?",
-              "literal": "so dirty with ink?",
+              "literal": "so stained with ink?",
               "tokens": [
                 {
                   "word": "così",
@@ -23966,7 +23966,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c9_l1",
               "original": "Sporco? oh, nulla.",
-              "literal": "Dirty? oh, nothing.",
+              "literal": "Stained? Oh, nothing.",
               "tokens": [
                 {
                   "word": "Sporco",
@@ -24028,7 +24028,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c9_l3",
               "original": "e coll'inchiostro or or l'ho medicato.",
-              "literal": "and now and again I have healed it with ink.",
+              "literal": "and just now I treated it with ink.",
               "tokens": [
                 {
                   "word": "e",
@@ -24091,7 +24091,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c10_l1",
               "original": "Diavolo!",
-              "literal": "Hell!",
+              "literal": "The devil!",
               "tokens": [
                 {
                   "word": "Diavolo",
@@ -24104,7 +24104,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c10_l2",
               "original": "E questi fogli …",
-              "literal": "And these sheets…",
+              "literal": "And these sheets of paper...",
               "tokens": [
                 {
                   "word": "E",
@@ -24129,7 +24129,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c10_l3",
               "original": "Or son cinque ... eran sei.",
-              "literal": "Now it's five... it was six.",
+              "literal": "Now there are five... there were six.",
               "tokens": [
                 {
                   "word": "Or",
@@ -24172,7 +24172,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c11_l1",
               "original": "Que' fogli? ... è vero.",
-              "literal": "Those papers? ... It is true.",
+              "literal": "Those sheets?... It is true.",
               "tokens": [
                 {
                   "word": "Que",
@@ -24203,7 +24203,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c11_l2",
               "original": "D'uno mi son servita",
-              "literal": "I made use of one",
+              "literal": "I used one of them",
               "tokens": [
                 {
                   "word": "D",
@@ -24289,7 +24289,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c12_l1",
               "original": "Bravissima! E la penna",
-              "literal": "Very good! And the pen",
+              "literal": "Very clever! And the quill,",
               "tokens": [
                 {
                   "word": "Bravissima",
@@ -24353,7 +24353,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c13_l1",
               "original": "Maledetto!",
-              "literal": "Cursed!",
+              "literal": "Confound him!",
               "tokens": [
                 {
                   "word": "Maledetto",
@@ -24366,7 +24366,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c13_l2",
               "original": "La penna! …",
-              "literal": "The pen! …",
+              "literal": "The quill!...",
               "tokens": [
                 {
                   "word": "La",
@@ -24385,7 +24385,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c13_l3",
               "original": "Per disegnare un fiore sul tamburo.",
-              "literal": "To draw a flower on the drum.",
+              "literal": "To draw a flower on my embroidery frame.",
               "tokens": [
                 {
                   "word": "Per",
@@ -24503,7 +24503,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c16_l2",
               "original": "Ah! fraschetta!",
-              "literal": "Ah! little branch!",
+              "literal": "Ah! Little minx!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -24547,7 +24547,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c18_l1",
               "original": "Zitto!",
-              "literal": "Shut up!",
+              "literal": "Quiet!",
               "tokens": [
                 {
                   "word": "Zitto",
@@ -24566,7 +24566,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c19_l1",
               "original": "Credete.",
-              "literal": "Believe.",
+              "literal": "Believe me.",
               "tokens": [
                 {
                   "word": "Credete",
@@ -24585,7 +24585,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c20_l1",
               "original": "Basta così.",
-              "literal": "That's enough.",
+              "literal": "That is enough.",
               "tokens": [
                 {
                   "word": "Basta",
@@ -24610,7 +24610,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c21_l1",
               "original": "Signor …",
-              "literal": "Mr…",
+              "literal": "Sir...",
               "tokens": [
                 {
                   "word": "Signor",
@@ -24629,7 +24629,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c22_l1",
               "original": "Non più ... tacete.",
-              "literal": "Not anymore... shut up.",
+              "literal": "No more... be silent.",
               "tokens": [
                 {
                   "word": "Non",
@@ -24660,7 +24660,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c23_l1",
               "original": "A un dottor della mia sorte",
-              "literal": "To a doctor like me",
+              "literal": "To a doctor of my standing",
               "tokens": [
                 {
                   "word": "A",
@@ -24704,7 +24704,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c23_l2",
               "original": "queste scuse, signorina?",
-              "literal": "these excuses, miss?",
+              "literal": "these excuses, young lady?",
               "tokens": [
                 {
                   "word": "queste",
@@ -24729,7 +24729,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c23_l3",
               "original": "Vi consiglio, mia carina,",
-              "literal": "I advise you, my pretty,",
+              "literal": "I advise you, my dear,",
               "tokens": [
                 {
                   "word": "Vi",
@@ -24760,7 +24760,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c23_l4",
               "original": "un po' meglio a imposturar.",
-              "literal": "a little better at deception.",
+              "literal": "to lie a little better.",
               "tokens": [
                 {
                   "word": "un",
@@ -24797,7 +24797,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c23_l5",
               "original": "I confetti alla ragazza?",
-              "literal": "Confetti for the girl?",
+              "literal": "The sweets for the girl?",
               "tokens": [
                 {
                   "word": "I",
@@ -24828,7 +24828,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c23_l6",
               "original": "Il ricamo sul tamburo?",
-              "literal": "The embroidery on the drum?",
+              "literal": "The embroidery on the frame?",
               "tokens": [
                 {
                   "word": "II",
@@ -24859,7 +24859,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c23_l7",
               "original": "Vi scottaste: eh via!",
-              "literal": "You got burned: oh go!",
+              "literal": "You burned yourself: come now!",
               "tokens": [
                 {
                   "word": "Vi",
@@ -24890,7 +24890,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c23_l8",
               "original": "Ci vuol altro, figlia mia,",
-              "literal": "We need more, my daughter,",
+              "literal": "It takes more than that, my girl,",
               "tokens": [
                 {
                   "word": "Ci",
@@ -24927,7 +24927,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c23_l9",
               "original": "per potermi corbellar.",
-              "literal": "to be able to laugh at me.",
+              "literal": "to be able to fool me.",
               "tokens": [
                 {
                   "word": "per",
@@ -24989,7 +24989,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c23_l11",
               "original": "Vo' saper cotesto imbroglio.",
-              "literal": "I want to know about this scam.",
+              "literal": "I want to know this trick.",
               "tokens": [
                 {
                   "word": "Vo",
@@ -25020,7 +25020,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c23_l12",
               "original": "Sono inutili le smorfie;",
-              "literal": "Grimaces are useless;",
+              "literal": "Your grimaces are useless;",
               "tokens": [
                 {
                   "word": "Sono",
@@ -25051,7 +25051,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c23_l13",
               "original": "ferma là,",
-              "literal": "stop there,",
+              "literal": "stay right there,",
               "tokens": [
                 {
                   "word": "ferma",
@@ -25070,7 +25070,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c23_l14",
               "original": "non mi toccate!",
-              "literal": "don't touch me!",
+              "literal": "do not touch me!",
               "tokens": [
                 {
                   "word": "non",
@@ -25095,7 +25095,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c23_l15",
               "original": "Figlia mia, non lo sperate",
-              "literal": "My daughter, don't hope so",
+              "literal": "My girl, do not hope",
               "tokens": [
                 {
                   "word": "Figlia",
@@ -25132,7 +25132,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c23_l16",
               "original": "ch'io mi lasci infinocchiar.",
-              "literal": "let me be fooled.",
+              "literal": "that I will let myself be hoodwinked.",
               "tokens": [
                 {
                   "word": "ch",
@@ -25169,7 +25169,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c23_l17",
               "original": "Via, carina, confessate;",
-              "literal": "Come on, pretty one, confess;",
+              "literal": "Come, my dear, confess;",
               "tokens": [
                 {
                   "word": "Via",
@@ -25225,7 +25225,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c23_l19",
               "original": "Non parlate? Vi ostinate?",
-              "literal": "Aren't you talking? Are you stubborn?",
+              "literal": "You won't speak? You are being stubborn?",
               "tokens": [
                 {
                   "word": "Non",
@@ -25256,7 +25256,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c23_l20",
               "original": "So ben io quel che ho da far.",
-              "literal": "I know well what I have to do.",
+              "literal": "I know very well what I have to do.",
               "tokens": [
                 {
                   "word": "So",
@@ -25311,7 +25311,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c23_l21",
               "original": "Signorina, un'altra volta",
-              "literal": "Miss, another time",
+              "literal": "Young lady, another time",
               "tokens": [
                 {
                   "word": "Signorina",
@@ -25373,7 +25373,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c23_l23",
               "original": "la consegna ai servitori",
-              "literal": "handing it over to the servants",
+              "literal": "he will know how to give orders",
               "tokens": [
                 {
                   "word": "la",
@@ -25404,7 +25404,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c23_l24",
               "original": "a suo modo far saprà.",
-              "literal": "he will know how to do it in his own way.",
+              "literal": "to the servants in his own way.",
               "tokens": [
                 {
                   "word": "a",
@@ -25441,7 +25441,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c23_l25",
               "original": "Ah, non servono le smorfie,",
-              "literal": "Ah, there's no need for grimaces,",
+              "literal": "Ah, grimaces are no use,",
               "tokens": [
                 {
                   "word": "Ah",
@@ -25478,7 +25478,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c23_l26",
               "original": "faccia pur la gatta morta.",
-              "literal": "just play the dead cat.",
+              "literal": "play the innocent all you like.",
               "tokens": [
                 {
                   "word": "faccia",
@@ -25515,7 +25515,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c23_l27",
               "original": "Cospetton! per quella porta",
-              "literal": "Confound it! through that door",
+              "literal": "By Jove! Through that door",
               "tokens": [
                 {
                   "word": "Cospetton",
@@ -25583,7 +25583,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c23_l29",
               "original": "E Rosina innocentina,",
-              "literal": "And innocent Rosina,",
+              "literal": "And little innocent Rosina,",
               "tokens": [
                 {
                   "word": "E",
@@ -25627,7 +25627,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c23_l31",
               "original": "in sua camera serrata",
-              "literal": "in his locked room",
+              "literal": "locked in her room",
               "tokens": [
                 {
                   "word": "in",
@@ -25658,7 +25658,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s10_c23_l32",
               "original": "fin ch'io voglio star dovrà.",
-              "literal": "as long as I want to stay it will have to.",
+              "literal": "will have to stay as long as I wish.",
               "tokens": [
                 {
                   "word": "fin",
@@ -25707,7 +25707,7 @@ export const barbiereDiSivigliaAct1: Act = {
       "title": "Finora in questa camera (Scena di Berta)",
       "titleTranslation": "Until now in this room (Scene of Berta)",
       "originalDescription": "La governante Berta si lamenta per il trambusto incessante che sconvolge la tranquillità della casa. La donna esprime il suo sfinimento mentre fuori i rumori del soldato ubriaco si fanno sempre più vicini.",
-      "description": "The housekeeper Berta complains about the ceaseless turmoil upsetting the tranquility of the house. The woman expresses her exhaustion while outside the sounds of the drunken soldier draw ever nearer.",
+      "description": "The housekeeper Berta complains about the ceaseless turmoil upsetting the tranquility of the house. The woman expresses her exhaustion while outside the sounds of the drunken soldier get closer and closer.",
       "cues": [
         {
           "id": "a1_s11_c1",
@@ -25718,7 +25718,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s11_c1_l1",
               "original": "Finora in questa camera",
-              "literal": "So far in this room",
+              "literal": "Just now in this room",
               "tokens": [
                 {
                   "word": "Finora",
@@ -25792,7 +25792,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s11_c1_l3",
               "original": "sarà stato il tutor; colla pupilla",
-              "literal": "he will have been the tutor; with the pupil",
+              "literal": "it must have been the guardian; with his ward",
               "tokens": [
                 {
                   "word": "sarà",
@@ -25835,7 +25835,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s11_c1_l4",
               "original": "non ha un'ora di ben ... Queste ragazze",
-              "literal": "does not have an hour of well ... These girls",
+              "literal": "he never has a peaceful hour... These girls",
               "tokens": [
                 {
                   "word": "non",
@@ -25890,7 +25890,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s11_c1_l5",
               "original": "non la voglion capir.",
-              "literal": "they don't want to understand it.",
+              "literal": "refuse to understand.",
               "tokens": [
                 {
                   "word": "non",
@@ -25942,7 +25942,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s11_c2_l1",
               "original": "Aprite.",
-              "literal": "Open.",
+              "literal": "Open up!",
               "tokens": [
                 {
                   "word": "Aprite",
@@ -25963,7 +25963,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s11_c3_l1",
               "original": "Vengo ... Eccì.. . ancora dura;",
-              "literal": "I'm coming... Here.. . still hard;",
+              "literal": "I am coming... Achoo!... It still lasts;",
               "tokens": [
                 {
                   "word": "Vengo",
@@ -25994,7 +25994,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s11_c3_l2",
               "original": "quel tabacco m'ha posta in sepoltura.",
-              "literal": "that tobacco put me in the grave.",
+              "literal": "that snuff has put me in my grave.",
               "tokens": [
                 {
                   "word": "quel",
@@ -26058,7 +26058,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c1_l1",
               "original": "Ehi, di casa! ... buona gente! …",
-              "literal": "Hey, at home! ...good people! …",
+              "literal": "Hey, inside there!... Good people!...",
               "tokens": [
                 {
                   "word": "Ehi",
@@ -26095,7 +26095,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c1_l2",
               "original": "Ehi, di casa! ... niun mi sente!…",
-              "literal": "Hey, at home! ...no one hears me!…",
+              "literal": "Hey, inside there!... Nobody hears me!...",
               "tokens": [
                 {
                   "word": "Ehi",
@@ -26146,7 +26146,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c2_l1",
               "original": "Chi è costui? ... che brutta faccia!",
-              "literal": "Who is this? ... what an ugly face!",
+              "literal": "Who is this fellow?... What an ugly face!",
               "tokens": [
                 {
                   "word": "Chi",
@@ -26189,7 +26189,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c2_l2",
               "original": "E ubriaco! chi sarà?",
-              "literal": "And drunk! who will it be?",
+              "literal": "He is drunk! Who could he be?",
               "tokens": [
                 {
                   "word": "E",
@@ -26226,7 +26226,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c3_l1",
               "original": "Ehi, di casa! ... maledetti!…",
-              "literal": "Hey, at home! ... cursed!…",
+              "literal": "Hey, inside there!... Confound you!...",
               "tokens": [
                 {
                   "word": "Ehi",
@@ -26263,7 +26263,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c4_l1",
               "original": "Cosa vuoi, signor soldato?…",
-              "literal": "What do you want, mister soldier?…",
+              "literal": "What do you want, Mr. Soldier?...",
               "tokens": [
                 {
                   "word": "Cosa",
@@ -26302,7 +26302,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c5_l1",
               "original": "Ah! ... si, ... sì, ... bene obbligato.",
-              "literal": "Ah! ... yes, ... yes, ... well obliged.",
+              "literal": "Ah!... Yes,... yes,... much obliged.",
               "tokens": [
                 {
                   "word": "Ah",
@@ -26364,7 +26364,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c6_l2",
               "original": "Qui costui che mai vorrà?",
-              "literal": "What would this man want?",
+              "literal": "What on earth could this fellow want here?",
               "tokens": [
                 {
                   "word": "Qui",
@@ -26407,7 +26407,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c7_l1",
               "original": "Siete voi ... Aspetta un poco...",
-              "literal": "It's you... Wait a minute...",
+              "literal": "Are you... Wait a moment...",
               "tokens": [
                 {
                   "word": "Siete",
@@ -26444,7 +26444,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c7_l2",
               "original": "Siete voi ... dottor Balordo?",
-              "literal": "Are you... Doctor Balordo?",
+              "literal": "Are you... Doctor Blockhead?",
               "tokens": [
                 {
                   "word": "Siete",
@@ -26481,7 +26481,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c8_l1",
               "original": "Che balordo?",
-              "literal": "What a fool?",
+              "literal": "What blockhead?",
               "tokens": [
                 {
                   "word": "Che",
@@ -26539,7 +26539,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c10_l1",
               "original": "Che Bertoldo? Eh, andate al diavolo!",
-              "literal": "What Bertoldo? Eh, go to hell!",
+              "literal": "What Bertoldo? Go to the devil!",
               "tokens": [
                 {
                   "word": "Che",
@@ -26628,7 +26628,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c11_l2",
               "original": "dottor barbaro; benissimo;",
-              "literal": "Doctor Barbarian; Very well;",
+              "literal": "Doctor Barbarous; very well;",
               "tokens": [
                 {
                   "word": "dottor",
@@ -26653,7 +26653,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c11_l3",
               "original": "già v'è poca differenza.",
-              "literal": "there is already little difference.",
+              "literal": "there is little difference anyway.",
               "tokens": [
                 {
                   "word": "già",
@@ -26690,7 +26690,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c11_l4",
               "original": "Non si vede! che impazienza!",
-              "literal": "You can't see it! what impatience!",
+              "literal": "She is not to be seen! What impatience!",
               "tokens": [
                 {
                   "word": "Non",
@@ -26727,7 +26727,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c11_l5",
               "original": "Quanto tarda! dove sta?",
-              "literal": "How late! where is he?",
+              "literal": "How long she takes! Where is she?",
               "tokens": [
                 {
                   "word": "Quanto",
@@ -26766,7 +26766,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c12_l1",
               "original": "Io già perdo la pazienza,",
-              "literal": "I'm already losing patience,",
+              "literal": "I am already losing my patience;",
               "tokens": [
                 {
                   "word": "Io",
@@ -26803,7 +26803,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c12_l2",
               "original": "qui prudenza ci vorrà.",
-              "literal": "Caution is needed here.",
+              "literal": "prudence will be needed here.",
               "tokens": [
                 {
                   "word": "qui",
@@ -26840,7 +26840,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c13_l1",
               "original": "Dunque voi ... siete dottore?",
-              "literal": "So you... are you a doctor?",
+              "literal": "So you... are a doctor?",
               "tokens": [
                 {
                   "word": "Dunque",
@@ -26877,7 +26877,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c14_l1",
               "original": "Son dottore ... sì, signore.",
-              "literal": "I'm a doctor... yes, sir.",
+              "literal": "I am a doctor... yes, sir.",
               "tokens": [
                 {
                   "word": "Son",
@@ -26914,7 +26914,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c15_l1",
               "original": "Ah, benissimo; un abbraccio,",
-              "literal": "Ah, very well; a hug,",
+              "literal": "Ah, very good; an embrace,",
               "tokens": [
                 {
                   "word": "Ah",
@@ -26945,7 +26945,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c15_l2",
               "original": "qua, collega.",
-              "literal": "here, colleague.",
+              "literal": "come here, colleague.",
               "tokens": [
                 {
                   "word": "qua",
@@ -26970,7 +26970,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c16_l1",
               "original": "Indietro!",
-              "literal": "Back!",
+              "literal": "Stand back!",
               "tokens": [
                 {
                   "word": "Indietro",
@@ -26991,7 +26991,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c17_l1",
               "original": "Qua. Sono anch'io dottor per cento,",
-              "literal": "Here. I'm also a doctor of sorts,",
+              "literal": "Here. I too am a doctor for a hundred,",
               "tokens": [
                 {
                   "word": "Qua",
@@ -27034,7 +27034,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c17_l2",
               "original": "maniscalco al reggimento.",
-              "literal": "farrier to the regiment.",
+              "literal": "veterinary surgeon to the regiment.",
               "tokens": [
                 {
                   "word": "maniscalco",
@@ -27059,7 +27059,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c17_l3",
               "original": "Dell'alloggio sul biglietto",
-              "literal": "Of the accommodation on the ticket",
+              "literal": "On the billeting order",
               "tokens": [
                 {
                   "word": "Dell",
@@ -27123,7 +27123,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c18_l1",
               "original": "Dalla rabbia e dal dispetto io già crepo in verità.",
-              "literal": "From anger and spite I am already bursting in truth.",
+              "literal": "With rage and spite I am already bursting in truth.",
               "tokens": [
                 {
                   "word": "Dalla",
@@ -27190,7 +27190,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c18_l2",
               "original": "Ah, ch'io fo, se mi ci metto,",
-              "literal": "Ah, what do I do, if I put myself to it,",
+              "literal": "Ah, if I get going, I'll do",
               "tokens": [
                 {
                   "word": "Ah",
@@ -27245,7 +27245,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c18_l3",
               "original": "qualche gran bestialità!",
-              "literal": "some great beastliness!",
+              "literal": "some huge foolishness!",
               "tokens": [
                 {
                   "word": "qualche",
@@ -27278,7 +27278,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c19_l1",
               "original": "Ah, venisse il caro oggetto",
-              "literal": "Ah, may the dear object come",
+              "literal": "Ah, if only the dear object",
               "tokens": [
                 {
                   "word": "Ah",
@@ -27315,7 +27315,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c19_l2",
               "original": "della mia felicità!",
-              "literal": "of my happiness!",
+              "literal": "of my happiness would come!",
               "tokens": [
                 {
                   "word": "della",
@@ -27340,7 +27340,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c19_l3",
               "original": "Vieni, vieni; il tuo diletto",
-              "literal": "Come, come; your beloved",
+              "literal": "Come, come; your beloved,",
               "tokens": [
                 {
                   "word": "Vieni",
@@ -27377,7 +27377,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s12_c19_l4",
               "original": "pien d'amor t'attende qua.",
-              "literal": "full of love awaits you here.",
+              "literal": "full of love, awaits you here.",
               "tokens": [
                 {
                   "word": "pien",
@@ -27437,7 +27437,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c1_l1",
               "original": "Un soldato ed il tutore!",
-              "literal": "A soldier and his guardian!",
+              "literal": "A soldier and my guardian!",
               "tokens": [
                 {
                   "word": "Un",
@@ -27474,7 +27474,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c1_l2",
               "original": "Cosa mai faranno qua?",
-              "literal": "What on earth will they do here?",
+              "literal": "What on earth are they doing here?",
               "tokens": [
                 {
                   "word": "Cosa",
@@ -27513,7 +27513,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c2_l1",
               "original": "E Rosina; or son contento.",
-              "literal": "And Rosina; now I'm happy.",
+              "literal": "It is Rosina; now I am happy.",
               "tokens": [
                 {
                   "word": "E",
@@ -27558,7 +27558,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c3_l1",
               "original": "Ei mi guarda, e s'avvicina.",
-              "literal": "He looks at me and comes closer.",
+              "literal": "He is looking at me, and approaching.",
               "tokens": [
                 {
                   "word": "Ei",
@@ -27609,7 +27609,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c4_l1",
               "original": "Son Lindoro.",
-              "literal": "I'm Lindoro.",
+              "literal": "I am Lindoro.",
               "tokens": [
                 {
                   "word": "Son",
@@ -27636,7 +27636,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c5_l1",
               "original": "Oh ciel! che sento!",
-              "literal": "Oh heavens! what do I feel!",
+              "literal": "Oh heavens! What do I hear!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -27667,7 +27667,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c5_l2",
               "original": "Ah, giudizio, per pietà.!",
-              "literal": "Ah, judgment, for pity's sake!",
+              "literal": "Ah, be careful, for pity's sake!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -27706,7 +27706,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c6_l1",
               "original": "Signorina, che cercate?",
-              "literal": "Miss, what are you looking for?",
+              "literal": "Young lady, what are you looking for?",
               "tokens": [
                 {
                   "word": "Signorina",
@@ -27768,7 +27768,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c7_l1",
               "original": "Vado, vado, non gridate.",
-              "literal": "I'm going, I'm going, don't shout.",
+              "literal": "I am going, I am going, do not shout.",
               "tokens": [
                 {
                   "word": "Vado",
@@ -27848,7 +27848,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c9_l1",
               "original": "Ehi, ragazza, vengo anch'io.",
-              "literal": "Hey, girl, I'm coming too.",
+              "literal": "Hey, girl, I am coming too.",
               "tokens": [
                 {
                   "word": "Ehi",
@@ -27885,7 +27885,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c10_l1",
               "original": "Dove, dove, signor mio?",
-              "literal": "Where, where, my lord?",
+              "literal": "Where, where, my good sir?",
               "tokens": [
                 {
                   "word": "Dove",
@@ -27922,7 +27922,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c11_l1",
               "original": "In caserma, oh, questa è bella!",
-              "literal": "In the barracks, oh, this is beautiful!",
+              "literal": "To the barracks, oh, that's a good one!",
               "tokens": [
                 {
                   "word": "In",
@@ -27971,7 +27971,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c12_l1",
               "original": "In caserma? ... bagattella!",
-              "literal": "In the barracks? ... trifle!",
+              "literal": "To the barracks?... Nonsense!",
               "tokens": [
                 {
                   "word": "In",
@@ -28002,7 +28002,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c13_l1",
               "original": "Cara! …",
-              "literal": "Darling! …",
+              "literal": "Dear!...",
               "tokens": [
                 {
                   "word": "Cara",
@@ -28040,7 +28040,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c15_l1",
               "original": "Olà, cospetto!",
-              "literal": "Hey there!",
+              "literal": "Hey there, by Jove!",
               "tokens": [
                 {
                   "word": "Olà",
@@ -28067,7 +28067,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c16_l1",
               "original": "Dunque vado...",
-              "literal": "So I'm going...",
+              "literal": "Then I am going...",
               "tokens": [
                 {
                   "word": "Dunque",
@@ -28119,7 +28119,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c17_l2",
               "original": "qui d'alloggio non può star.",
-              "literal": "He cannot stay here.",
+              "literal": "you cannot stay billeted here.",
               "tokens": [
                 {
                   "word": "qui",
@@ -28168,7 +28168,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c18_l1",
               "original": "Come? Come?",
-              "literal": "What? What?",
+              "literal": "How? How?",
               "tokens": [
                 {
                   "word": "Come",
@@ -28193,7 +28193,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c19_l1",
               "original": "Eh, non v'è replica:",
-              "literal": "Eh, there is no reply:",
+              "literal": "Eh, there is no arguing:",
               "tokens": [
                 {
                   "word": "Eh",
@@ -28230,7 +28230,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c19_l2",
               "original": "ho il brevetto d'esenzione.",
-              "literal": "I have the exemption patent.",
+              "literal": "I have the certificate of exemption.",
               "tokens": [
                 {
                   "word": "ho",
@@ -28275,7 +28275,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c20_l1",
               "original": "Il brevetto? …",
-              "literal": "The patent? …",
+              "literal": "The certificate?...",
               "tokens": [
                 {
                   "word": "Il",
@@ -28302,7 +28302,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c21_l1",
               "original": "Mio padrone,",
-              "literal": "My master,",
+              "literal": "My good sir,",
               "tokens": [
                 {
                   "word": "Mio",
@@ -28366,7 +28366,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c22_l1",
               "original": "Ah, se qui restar non posso,",
-              "literal": "Ah, if I can't stay here,",
+              "literal": "Ah, if I cannot stay here,",
               "tokens": [
                 {
                   "word": "Ah",
@@ -28409,7 +28409,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c22_l2",
               "original": "deh, prendete …",
-              "literal": "oh, take…",
+              "literal": "pray, take this...",
               "tokens": [
                 {
                   "word": "deh",
@@ -28436,7 +28436,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c23_l1",
               "original": "Ohimè, ci guarda!",
-              "literal": "Alas, he is looking at us!",
+              "literal": "Alas, he is watching us!",
               "tokens": [
                 {
                   "word": "Ohimè",
@@ -28461,7 +28461,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c23_l2",
               "original": "Prudenza!",
-              "literal": "Caution!",
+              "literal": "Careful!",
               "tokens": [
                 {
                   "word": "Prudenza",
@@ -28499,7 +28499,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c23_l4",
               "original": "Cento smanie io sento addosso.",
-              "literal": "I feel a hundred longings inside me.",
+              "literal": "A hundred frenzies I feel upon me.",
               "tokens": [
                 {
                   "word": "Cento",
@@ -28536,7 +28536,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c23_l5",
               "original": "Ah, più reggere non so.",
-              "literal": "Ah, I don't know how to hold on anymore.",
+              "literal": "Ah, I can bear it no longer.",
               "tokens": [
                 {
                   "word": "Ah",
@@ -28581,7 +28581,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c24_l1",
               "original": "Ah, trovano ancor non posso;",
-              "literal": "Ah, they still find I can't;",
+              "literal": "Ah, I still cannot find it;",
               "tokens": [
                 {
                   "word": "Ah",
@@ -28655,7 +28655,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c24_l3",
               "original": "Ecco qua.",
-              "literal": "Here you go.",
+              "literal": "Here it is.",
               "tokens": [
                 {
                   "word": "Ecco",
@@ -28674,7 +28674,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c24_l4",
               "original": "Con la presente",
-              "literal": "Hereby",
+              "literal": "By these presents,",
               "tokens": [
                 {
                   "word": "Con",
@@ -28699,7 +28699,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c24_l5",
               "original": "Il Dottor Bartolo, etcetera.",
-              "literal": "Doctor Bartolo, etc.",
+              "literal": "Doctor Bartolo, et cetera.",
               "tokens": [
                 {
                   "word": "Il",
@@ -28730,7 +28730,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c24_l6",
               "original": "Esentiamo …",
-              "literal": "We exempt…",
+              "literal": "We exempt...",
               "tokens": [
                 {
                   "word": "Esentiamo",
@@ -28751,7 +28751,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c25_l1",
               "original": "Eh, andate al diavolo!",
-              "literal": "Eh, go to hell!",
+              "literal": "Eh, go to the devil!",
               "tokens": [
                 {
                   "word": "Eh",
@@ -28782,7 +28782,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c25_l2",
               "original": "Non mi state più a seccar.",
-              "literal": "Don't bother me anymore.",
+              "literal": "Do not bother me anymore.",
               "tokens": [
                 {
                   "word": "Non",
@@ -28874,7 +28874,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c27_l1",
               "original": "Zitto là, Dottor somaro.",
-              "literal": "Shut up there, Doctor dunce.",
+              "literal": "Quiet there, Doctor Jackass.",
               "tokens": [
                 {
                   "word": "Zitto",
@@ -28905,7 +28905,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c27_l2",
               "original": "Il mio alloggio è qui fissato,",
-              "literal": "My lodging is fixed here,",
+              "literal": "My billet is fixed here,",
               "tokens": [
                 {
                   "word": "Il",
@@ -28948,7 +28948,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c27_l3",
               "original": "e in alloggio qui vo' star.",
-              "literal": "and I want to stay here.",
+              "literal": "and in billet here I intend to stay.",
               "tokens": [
                 {
                   "word": "e",
@@ -28997,7 +28997,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c28_l1",
               "original": "Vuol restar?",
-              "literal": "Do you want to stay?",
+              "literal": "You want to stay?",
               "tokens": [
                 {
                   "word": "Vuol",
@@ -29022,7 +29022,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c29_l1",
               "original": "Restar, sicuro.",
-              "literal": "Stay, for sure.",
+              "literal": "Stay, certainly.",
               "tokens": [
                 {
                   "word": "Restar",
@@ -29049,7 +29049,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c30_l1",
               "original": "Oh, son stufo, mio padrone;",
-              "literal": "Oh, I'm fed up, my master;",
+              "literal": "Oh, I am fed up, my good sir;",
               "tokens": [
                 {
                   "word": "Oh",
@@ -29086,7 +29086,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c30_l2",
               "original": "presto fuori, o un buon bastone",
-              "literal": "out soon, or a good stick",
+              "literal": "get out quickly, or a good stick",
               "tokens": [
                 {
                   "word": "presto",
@@ -29129,7 +29129,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c30_l3",
               "original": "lo farà di qua sloggiar.",
-              "literal": "it will make him move from here.",
+              "literal": "will make you clear out of here.",
               "tokens": [
                 {
                   "word": "lo",
@@ -29174,7 +29174,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c31_l1",
               "original": "Dunque lei ... lei vuol battaglia?",
-              "literal": "So you ... you want a battle?",
+              "literal": "So you... you want a battle?",
               "tokens": [
                 {
                   "word": "Dunque",
@@ -29211,7 +29211,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c31_l2",
               "original": "Ben! Battaglia le vo' dar.",
-              "literal": "Well! I want to give you a battle.",
+              "literal": "Fine! A battle I will give you.",
               "tokens": [
                 {
                   "word": "Ben",
@@ -29248,7 +29248,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c31_l3",
               "original": "Bella cosa è una battaglia!",
-              "literal": "A battle is a beautiful thing!",
+              "literal": "A fine thing is a battle!",
               "tokens": [
                 {
                   "word": "Bella",
@@ -29322,7 +29322,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c31_l5",
               "original": "Osservate! ... questo è il fosso …",
-              "literal": "Observe! ...this is the ditch...",
+              "literal": "Watch!... This is the trench...",
               "tokens": [
                 {
                   "word": "Osservate",
@@ -29390,7 +29390,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c31_l7",
               "original": "Attenzion ... E gli amici giù il fazzoletto.",
-              "literal": "Attention... And friends, put your handkerchief down.",
+              "literal": "Attention... And our friends—drop the handkerchief!",
               "tokens": [
                 {
                   "word": "Attenzion",
@@ -29439,7 +29439,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c31_l8",
               "original": "E gli amici stan di qua.",
-              "literal": "And the friends are here.",
+              "literal": "And our friends are over here.",
               "tokens": [
                 {
                   "word": "E",
@@ -29501,7 +29501,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c32_l1",
               "original": "Ferma, ferma! .",
-              "literal": "Stop, stop! .",
+              "literal": "Stop, stop!",
               "tokens": [
                 {
                   "word": "Ferma",
@@ -29528,7 +29528,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c33_l1",
               "original": "Che cos'è? ... ah! ...",
-              "literal": "What is it? ... ah! ...",
+              "literal": "What is it?... Ah!...",
               "tokens": [
                 {
                   "word": "Che",
@@ -29588,7 +29588,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c35_l1",
               "original": "Sì, se fosse una ricetta!",
-              "literal": "Yes, if it were a recipe!",
+              "literal": "Yes, if it were a prescription!",
               "tokens": [
                 {
                   "word": "Sì",
@@ -29625,7 +29625,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c35_l2",
               "original": "Ma un biglietto ... è mio dovere …",
-              "literal": "But a ticket... it's my duty...",
+              "literal": "But a note... it is my duty...",
               "tokens": [
                 {
                   "word": "Ma",
@@ -29728,7 +29728,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c37_l1",
               "original": "Grazie un corno!",
-              "literal": "Thanks a lot!",
+              "literal": "Thank you, my foot!",
               "tokens": [
                 {
                   "word": "Grazie",
@@ -29753,7 +29753,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c37_l2",
               "original": "Qua quel foglio; impertinente!",
-              "literal": "Here is that sheet; impertinent!",
+              "literal": "Give me that paper, impertinent girl!",
               "tokens": [
                 {
                   "word": "Qua",
@@ -29784,7 +29784,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c37_l3",
               "original": "A chi dico? Presto qua.",
-              "literal": "Who do I tell? Here soon.",
+              "literal": "Who am I talking to? Quickly here.",
               "tokens": [
                 {
                   "word": "A",
@@ -29829,7 +29829,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c38_l1",
               "original": "Ma quel foglio che chiedete,",
-              "literal": "But that paper you ask for,",
+              "literal": "But that paper you are asking for,",
               "tokens": [
                 {
                   "word": "Ma",
@@ -29866,7 +29866,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c38_l2",
               "original": "per azzardo m'è cascato;",
-              "literal": "by chance I fell;",
+              "literal": "by chance fell from me;",
               "tokens": [
                 {
                   "word": "per",
@@ -29903,7 +29903,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c38_l3",
               "original": "è la lista del bucato.",
-              "literal": "It's the laundry list.",
+              "literal": "it is the laundry list.",
               "tokens": [
                 {
                   "word": "è",
@@ -29948,7 +29948,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c39_l1",
               "original": "Ah, fraschetta! Presto qua.",
-              "literal": "Ah, little branch! Here soon.",
+              "literal": "Ah, little minx! Quickly here.",
               "tokens": [
                 {
                   "word": "Ah",
@@ -29979,7 +29979,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c39_l2",
               "original": "Ah, che vedo! ho preso abbaglio! …",
-              "literal": "Ah, what do I see! I was fooled! …",
+              "literal": "Ah, what do I see! I made a mistake!...",
               "tokens": [
                 {
                   "word": "Ah",
@@ -30022,7 +30022,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c39_l3",
               "original": "E la lista, son di stucco!",
-              "literal": "And the list, I'm stunned!",
+              "literal": "It is the list, I am dumbfounded!",
               "tokens": [
                 {
                   "word": "E",
@@ -30065,7 +30065,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c39_l4",
               "original": "Ah, son proprio un mammalucco!",
-              "literal": "Ah, I'm such a blockhead!",
+              "literal": "Ah, I am truly a blockhead!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -30102,7 +30102,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c39_l5",
               "original": "Ah, che gran bestialità!",
-              "literal": "Ah, what great beastliness!",
+              "literal": "Ah, what a huge piece of stupidity!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -30158,7 +30158,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c39_l7",
               "original": "Bravo, bravo il mammalucco",
-              "literal": "Well done, well done the Mameluke",
+              "literal": "Bravo, bravo the blockhead",
               "tokens": [
                 {
                   "word": "Bravo",
@@ -30189,7 +30189,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c39_l8",
               "original": "che nel sacco entrato è già.",
-              "literal": "which is already in the bag entered.",
+              "literal": "who has already walked into the trap.",
               "tokens": [
                 {
                   "word": "che",
@@ -30240,7 +30240,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c40_l1",
               "original": "Il barbiere, quanta gente!",
-              "literal": "The barber, how many people!",
+              "literal": "The barber, so many people!",
               "tokens": [
                 {
                   "word": "Il",
@@ -30271,7 +30271,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c40_l2",
               "original": "Non capisco, son di stucco;",
-              "literal": "I don't understand, I'm stunned;",
+              "literal": "I do not understand, I am dumbfounded;",
               "tokens": [
                 {
                   "word": "Non",
@@ -30308,7 +30308,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c40_l3",
               "original": "qualche imbroglio qui ci sta.",
-              "literal": "there is some cheating here.",
+              "literal": "there is some scheme going on here.",
               "tokens": [
                 {
                   "word": "qualche",
@@ -30353,7 +30353,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c41_l1",
               "original": "Ecco qua! ... sempre un'istoria;",
-              "literal": "Here it is! ...always a story;",
+              "literal": "There you go!... Always a scene;",
               "tokens": [
                 {
                   "word": "Ecco",
@@ -30452,7 +30452,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c41_l4",
               "original": "Non la so più sopportar.",
-              "literal": "I can't stand it anymore.",
+              "literal": "I can bear it no longer.",
               "tokens": [
                 {
                   "word": "Non",
@@ -30497,7 +30497,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c42_l1",
               "original": "Ah, Rosina … poverina …",
-              "literal": "Ah, Rosina... poor thing...",
+              "literal": "Ah, Rosina... poor girl...",
               "tokens": [
                 {
                   "word": "Ah",
@@ -30530,7 +30530,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c43_l1",
               "original": "Via qua tu, cosa le hai fatto?",
-              "literal": "Come here, what have you done to her?",
+              "literal": "Get away from here, you, what have you done to her?",
               "tokens": [
                 {
                   "word": "Via",
@@ -30585,7 +30585,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c44_l1",
               "original": "Ah, fermate... niente affatto …",
-              "literal": "Ah, stop... not at all...",
+              "literal": "Ah, stop... nothing at all...",
               "tokens": [
                 {
                   "word": "Ah",
@@ -30688,7 +30688,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c47_l1",
               "original": "Io ti voglio subissar!",
-              "literal": "I want to submerge you!",
+              "literal": "I want to crush you!",
               "tokens": [
                 {
                   "word": "Io",
@@ -30727,7 +30727,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c48_l1",
               "original": "Gente! Aiuto, soccorrete lo!",
-              "literal": "People! Help, help him!",
+              "literal": "People! Help, come to his rescue!",
               "tokens": [
                 {
                   "word": "Gente",
@@ -30764,7 +30764,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c49_l1",
               "original": "Lasciatemi!",
-              "literal": "Leave me!",
+              "literal": "Let me go!",
               "tokens": [
                 {
                   "word": "Lasciatemi",
@@ -30783,7 +30783,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s13_c50_l1",
               "original": "Gente! Aiuto, per pietà!",
-              "literal": "People! Help, please!",
+              "literal": "People! Help, for pity's sake!",
               "tokens": [
                 {
                   "word": "Gente",
@@ -30850,7 +30850,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c1_l2",
               "original": "Che cosa accadde,",
-              "literal": "What happened,",
+              "literal": "What has happened,",
               "tokens": [
                 {
                   "word": "Che",
@@ -30875,7 +30875,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c1_l3",
               "original": "signori miei?",
-              "literal": "my gentlemen?",
+              "literal": "my good gentlemen?",
               "tokens": [
                 {
                   "word": "signori",
@@ -30894,7 +30894,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c1_l4",
               "original": "Che chiasso è questo?",
-              "literal": "What fuss is this?",
+              "literal": "What is this racket?",
               "tokens": [
                 {
                   "word": "Che",
@@ -30925,7 +30925,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c1_l5",
               "original": "Eterni Dei!",
-              "literal": "Eternal Gods!",
+              "literal": "Eternal gods!",
               "tokens": [
                 {
                   "word": "Eterni",
@@ -30944,7 +30944,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c1_l6",
               "original": "Già sulla strada",
-              "literal": "Already on the road",
+              "literal": "Already in the street,",
               "tokens": [
                 {
                   "word": "Già",
@@ -30969,7 +30969,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c1_l7",
               "original": "a questo strepito",
-              "literal": "to this noise",
+              "literal": "at this uproar,",
               "tokens": [
                 {
                   "word": "a",
@@ -30994,7 +30994,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c1_l8",
               "original": "s'è radunata",
-              "literal": "she gathered",
+              "literal": "half the city",
               "tokens": [
                 {
                   "word": "s",
@@ -31019,7 +31019,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c1_l9",
               "original": "mezza città.",
-              "literal": "half the city.",
+              "literal": "has gathered.",
               "tokens": [
                 {
                   "word": "mezza",
@@ -31038,7 +31038,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c1_l10",
               "original": "Signor, giudizio,",
-              "literal": "Lord, judgment,",
+              "literal": "Sir, show some sense,",
               "tokens": [
                 {
                   "word": "Signor",
@@ -31057,7 +31057,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c1_l11",
               "original": "per carità.",
-              "literal": "for goodness sake.",
+              "literal": "for pity's sake.",
               "tokens": [
                 {
                   "word": "per",
@@ -31084,7 +31084,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c2_l1",
               "original": "Quest'è un birbante …",
-              "literal": "This is a scoundrel…",
+              "literal": "This man is a rascal...",
               "tokens": [
                 {
                   "word": "Quest",
@@ -31123,7 +31123,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c3_l1",
               "original": "Quest'è un briccone …",
-              "literal": "This is a rascal…",
+              "literal": "This man is a scoundrel...",
               "tokens": [
                 {
                   "word": "Quest",
@@ -31187,7 +31187,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c5_l1",
               "original": "Ah, maledetto!",
-              "literal": "Ah, damn it!",
+              "literal": "Ah, accursed man!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -31214,7 +31214,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c6_l1",
               "original": "Signor soldato,",
-              "literal": "Mister soldier,",
+              "literal": "Mr. Soldier,",
               "tokens": [
                 {
                   "word": "Signor",
@@ -31233,7 +31233,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c6_l2",
               "original": "porti rispetto,",
-              "literal": "show respect,",
+              "literal": "show some respect,",
               "tokens": [
                 {
                   "word": "porti",
@@ -31252,7 +31252,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c6_l3",
               "original": "o questo fusto,",
-              "literal": "or this trunk,",
+              "literal": "or this cudgel,",
               "tokens": [
                 {
                   "word": "o",
@@ -31277,7 +31277,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c6_l4",
               "original": "corpo del diavolo,",
-              "literal": "body of the devil,",
+              "literal": "by the devil,",
               "tokens": [
                 {
                   "word": "corpo",
@@ -31302,7 +31302,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c6_l5",
               "original": "or la creanza",
-              "literal": "now the manners",
+              "literal": "will teach you",
               "tokens": [
                 {
                   "word": "or",
@@ -31327,7 +31327,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c6_l6",
               "original": "le insegnerà.",
-              "literal": "he will teach her.",
+              "literal": "good manners right now.",
               "tokens": [
                 {
                   "word": "le",
@@ -31346,7 +31346,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c6_l7",
               "original": "Signore, giudizio,",
-              "literal": "Lord, judgment,",
+              "literal": "Sir, show some sense,",
               "tokens": [
                 {
                   "word": "Signore",
@@ -31365,7 +31365,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c6_l8",
               "original": "per carità.",
-              "literal": "for goodness sake.",
+              "literal": "for pity's sake.",
               "tokens": [
                 {
                   "word": "per",
@@ -31392,7 +31392,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c7_l1",
               "original": "Brutto scimmiotto! …",
-              "literal": "You ugly monkey! …",
+              "literal": "Ugly little ape!...",
               "tokens": [
                 {
                   "word": "Brutto",
@@ -31419,7 +31419,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c8_l1",
               "original": "Birbo malnato!",
-              "literal": "Evil bastard!",
+              "literal": "Base-born rascal!",
               "tokens": [
                 {
                   "word": "Birbo",
@@ -31446,7 +31446,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c9_l1",
               "original": "Zitto, dottore …",
-              "literal": "Shut up, doctor...",
+              "literal": "Quiet, Doctor...",
               "tokens": [
                 {
                   "word": "Zitto",
@@ -31471,7 +31471,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c10_l1",
               "original": "Voglio gridare …",
-              "literal": "I want to scream…",
+              "literal": "I want to shout...",
               "tokens": [
                 {
                   "word": "Voglio",
@@ -31523,7 +31523,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c12_l1",
               "original": "Voglio ammazzare …",
-              "literal": "I want to kill…",
+              "literal": "I want to kill...",
               "tokens": [
                 {
                   "word": "Voglio",
@@ -31548,7 +31548,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c13_l1",
               "original": "Fate silenzio,",
-              "literal": "Be quiet,",
+              "literal": "Be silent,",
               "tokens": [
                 {
                   "word": "Fate",
@@ -31567,7 +31567,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c13_l2",
               "original": "per carità.",
-              "literal": "for goodness sake.",
+              "literal": "for pity's sake.",
               "tokens": [
                 {
                   "word": "per",
@@ -31656,7 +31656,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c15_l1",
               "original": "Zitti, che battono …",
-              "literal": "Shut up, they're beating...",
+              "literal": "Hush, someone is knocking...",
               "tokens": [
                 {
                   "word": "Zitti",
@@ -31681,7 +31681,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c15_l2",
               "original": "Chi mai sarà?",
-              "literal": "Who could it be?",
+              "literal": "Who on earth could it be?",
               "tokens": [
                 {
                   "word": "Chi",
@@ -31712,7 +31712,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c16_l1",
               "original": "Chi è?",
-              "literal": "Who is he?",
+              "literal": "Who is it?",
               "tokens": [
                 {
                   "word": "Chi",
@@ -31739,7 +31739,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c17_l1",
               "original": "La forza,",
-              "literal": "The strength,",
+              "literal": "The police,",
               "tokens": [
                 {
                   "word": "La",
@@ -31758,7 +31758,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c17_l2",
               "original": "aprite qua.",
-              "literal": "open here.",
+              "literal": "open up here.",
               "tokens": [
                 {
                   "word": "aprite",
@@ -31783,7 +31783,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c18_l1",
               "original": "La forza! Oh diavolo!",
-              "literal": "Strength! Oh hell!",
+              "literal": "The police! Oh, the devil!",
               "tokens": [
                 {
                   "word": "La",
@@ -31839,7 +31839,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c18_l3",
               "original": "L'avete fatta!",
-              "literal": "You did it!",
+              "literal": "You've done it now!",
               "tokens": [
                 {
                   "word": "L",
@@ -31889,7 +31889,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s14_c19_l2",
               "original": "ah, come diavolo",
-              "literal": "ah, how the hell",
+              "literal": "ah, how the devil",
               "tokens": [
                 {
                   "word": "ah",
@@ -31939,7 +31939,7 @@ export const barbiereDiSivigliaAct1: Act = {
       "title": "Mi par d'esser con la testa (Stretta del Finale Primo)",
       "titleTranslation": "I seem to be in my head (Stretta of the First Finale)",
       "originalDescription": "Tutti i personaggi e il coro dei soldati cantano l'impressionante stretta finale descrivendo il caos sonoro nella loro testa. La musica evoca il rumore assordante di una fucina di fabbri con martelli che battono all'impazzata sul cervello.",
-      "description": "All the characters and the soldiers' chorus sing the impressive final stretta describing the auditory chaos inside their heads. The music evokes the deafening racket of a blacksmith's forge with hammers pounding frantically upon the brain.",
+      "description": "All the characters and the soldiers' chorus sing the impressive final stretta describing the auditory chaos inside their heads. The music evokes the deafening racket of a blacksmith's forge with hammers pounding frantically on the brain.",
       "cues": [
         {
           "id": "a1_s15_c1",
@@ -31948,7 +31948,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c1_l1",
               "original": "Fermi tutti. Niun si mova.",
-              "literal": "Stop everyone. Nobody moves.",
+              "literal": "Everyone freeze. Nobody move.",
               "tokens": [
                 {
                   "word": "Fermi",
@@ -31985,7 +31985,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c1_l2",
               "original": "Miei signori, che si fa?",
-              "literal": "My lords, what is to be done?",
+              "literal": "Gentlemen, what is going on?",
               "tokens": [
                 {
                   "word": "Miei",
@@ -32022,7 +32022,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c1_l3",
               "original": "Questo chiasso d'onde è nato?",
-              "literal": "Was this noise born?",
+              "literal": "Where did this racket come from?",
               "tokens": [
                 {
                   "word": "Questo",
@@ -32065,7 +32065,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c1_l4",
               "original": "La cagione presto qua.",
-              "literal": "The reason soon here.",
+              "literal": "The reason, quickly here.",
               "tokens": [
                 {
                   "word": "La",
@@ -32102,7 +32102,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c2_l1",
               "original": "Questa bestia di soldato,",
-              "literal": "This beast of a soldier,",
+              "literal": "This brute of a soldier,",
               "tokens": [
                 {
                   "word": "Questa",
@@ -32133,7 +32133,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c2_l2",
               "original": "mio signor, m'ha maltrattato.",
-              "literal": "my lord, he mistreated me.",
+              "literal": "my lord, has mistreated me.",
               "tokens": [
                 {
                   "word": "mio",
@@ -32213,7 +32213,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c3_l2",
               "original": "questo chiasso ad acquetare.",
-              "literal": "this noise to quiet down.",
+              "literal": "to quiet this uproar.",
               "tokens": [
                 {
                   "word": "questo",
@@ -32269,7 +32269,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c3_l4",
               "original": "Fa un inferno di rumore,",
-              "literal": "It makes a hell of a lot of noise,",
+              "literal": "He is making a hellish noise,",
               "tokens": [
                 {
                   "word": "Fa",
@@ -32306,7 +32306,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c3_l5",
               "original": "parla sempre d'ammazzare.",
-              "literal": "he always talks about killing.",
+              "literal": "he keeps talking about killing.",
               "tokens": [
                 {
                   "word": "parla",
@@ -32343,7 +32343,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c4_l1",
               "original": "In alloggio quel briccone",
-              "literal": "Lodging that scoundrel",
+              "literal": "That scoundrel refused",
               "tokens": [
                 {
                   "word": "In",
@@ -32374,7 +32374,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c4_l2",
               "original": "non mi volle qui accettare.",
-              "literal": "he didn't want to accept me here.",
+              "literal": "to accept me in billet here.",
               "tokens": [
                 {
                   "word": "non",
@@ -32417,7 +32417,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c5_l1",
               "original": "Perdonate, poverino,",
-              "literal": "Forgive me, poor thing,",
+              "literal": "Forgive him, poor fellow,",
               "tokens": [
                 {
                   "word": "Perdonate",
@@ -32436,7 +32436,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c5_l2",
               "original": "tutto effetto fu del vino.",
-              "literal": "all the effect was of the wine.",
+              "literal": "it was all the effect of the wine.",
               "tokens": [
                 {
                   "word": "tutto",
@@ -32481,7 +32481,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c6_l1",
               "original": "Ho inteso.",
-              "literal": "I understood.",
+              "literal": "I understand.",
               "tokens": [
                 {
                   "word": "Ho",
@@ -32500,7 +32500,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c6_l2",
               "original": "Galantuom, siete in arresto.",
-              "literal": "Gentleman, you are under arrest.",
+              "literal": "Good fellow, you are under arrest.",
               "tokens": [
                 {
                   "word": "Galantuom",
@@ -32531,7 +32531,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c6_l3",
               "original": "Fuori presto,",
-              "literal": "Out early,",
+              "literal": "Outside quickly,",
               "tokens": [
                 {
                   "word": "Fuori",
@@ -32550,7 +32550,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c6_l4",
               "original": "via di qua.",
-              "literal": "get out of here.",
+              "literal": "out of here.",
               "tokens": [
                 {
                   "word": "via",
@@ -32606,7 +32606,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c7_l2",
               "original": "… Fermi, olà.",
-              "literal": "… Stop, hooray.",
+              "literal": "...Stop, hey there.",
               "tokens": [
                 {
                   "word": "Fermi",
@@ -32625,7 +32625,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c7_l3",
               "original": "Con gesto autorevole trattiene i soldati che si arrestano. Egli chiama a sè l'ufficiale, gli dà a leggere un foglio: l'Ufficiale resta sorpreso, vuol fargli un inchino, e il Conte lo trattiene.",
-              "literal": "With an authoritative gesture he holds back the soldiers who stop. He calls the officer to him, gives him a paper to read: the Officer is surprised, wants to bow to him, and the Count holds him back.",
+              "literal": "With an authoritative gesture he holds back the soldiers, who stop. He calls the officer over and hands him a paper to read; the Officer is surprised, tries to bow to him, and the Count stops him.",
               "tokens": [
                 {
                   "word": "Con",
@@ -32836,7 +32836,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c7_l4",
               "original": "L'Ufficiale fa cenno ai soldati che si ritirano indietro, e anch'egli fa lo stesso. Quadro di stupore.",
-              "literal": "The Officer signals to the soldiers who retreat back, and he also does the same. Tableau of astonishment.",
+              "literal": "The Officer motions to the soldiers, who step back, and he does the same. Tableau of astonishment.",
               "tokens": [
                 {
                   "word": "L",
@@ -32951,7 +32951,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c7_l5",
               "original": "BARTOLO, ROSINA, BASILIO e BERTA",
-              "literal": "BARTOLO, ROSINA, BASILIO and BERTA",
+              "literal": "BARTOLO, ROSINA, BASILIO, and BERTA",
               "tokens": [
                 {
                   "word": "BARTOLO",
@@ -32988,7 +32988,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c7_l6",
               "original": "Freddo(a) ed immobile",
-              "literal": "Cold and still",
+              "literal": "Cold and motionless",
               "tokens": [
                 {
                   "word": "Freddo(a",
@@ -33013,7 +33013,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c7_l7",
               "original": "come una statua",
-              "literal": "like a statue",
+              "literal": "like a statue,",
               "tokens": [
                 {
                   "word": "come",
@@ -33088,7 +33088,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c8_l1",
               "original": "Freddo ed immobile",
-              "literal": "Cold and still",
+              "literal": "Cold and motionless",
               "tokens": [
                 {
                   "word": "Freddo",
@@ -33215,7 +33215,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c9_l2",
               "original": "Sembra una statua!",
-              "literal": "It looks like a statue!",
+              "literal": "He looks like a statue!",
               "tokens": [
                 {
                   "word": "Sembra",
@@ -33240,7 +33240,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c9_l3",
               "original": "Ah ah! dal ridere",
-              "literal": "Ha ha! from laughing",
+              "literal": "Ah ah! From laughing",
               "tokens": [
                 {
                   "word": "Ah",
@@ -33271,7 +33271,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c9_l4",
               "original": "sto per crepar!",
-              "literal": "I'm about to die!",
+              "literal": "I am about to burst!",
               "tokens": [
                 {
                   "word": "sto",
@@ -33329,7 +33329,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c11_l1",
               "original": "Zitto tu'.",
-              "literal": "Shut up.",
+              "literal": "Quiet, you!",
               "tokens": [
                 {
                   "word": "Zitto",
@@ -33416,7 +33416,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c14_l1",
               "original": "Ma se lei …",
-              "literal": "But if she…",
+              "literal": "But if you...",
               "tokens": [
                 {
                   "word": "Ma",
@@ -33447,7 +33447,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c15_l1",
               "original": "Non parlar …",
-              "literal": "Don't talk...",
+              "literal": "Do not speak...",
               "tokens": [
                 {
                   "word": "Non",
@@ -33472,7 +33472,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c16_l1",
               "original": "Ma vorrei …",
-              "literal": "But I would like…",
+              "literal": "But I would like...",
               "tokens": [
                 {
                   "word": "Ma",
@@ -33497,7 +33497,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c17_l1",
               "original": "Non gridar.",
-              "literal": "Don't shout.",
+              "literal": "Do not shout.",
               "tokens": [
                 {
                   "word": "Non",
@@ -33522,7 +33522,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c18_l1",
               "original": "Ma se noi …",
-              "literal": "But if we…",
+              "literal": "But if we...",
               "tokens": [
                 {
                   "word": "Ma",
@@ -33553,7 +33553,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c19_l1",
               "original": "Zitti voi.",
-              "literal": "Shut up.",
+              "literal": "Quiet, you.",
               "tokens": [
                 {
                   "word": "Zitti",
@@ -33578,7 +33578,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c20_l1",
               "original": "Ma se poi …",
-              "literal": "But if then…",
+              "literal": "But if then...",
               "tokens": [
                 {
                   "word": "Ma",
@@ -33609,7 +33609,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c21_l1",
               "original": "Pensiam noi.",
-              "literal": "Let's think about it.",
+              "literal": "We'll take care of it.",
               "tokens": [
                 {
                   "word": "Pensiam",
@@ -33628,7 +33628,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c21_l2",
               "original": "Vada ognun pe' fatti suoi,",
-              "literal": "Everyone should go about their own business,",
+              "literal": "Let everyone go about their business,",
               "tokens": [
                 {
                   "word": "Vada",
@@ -33665,7 +33665,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c21_l3",
               "original": "si finisca d'altercar.",
-              "literal": "let's stop arguing.",
+              "literal": "let's stop quarreling.",
               "tokens": [
                 {
                   "word": "si",
@@ -33702,7 +33702,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c22_l1",
               "original": "Ma sentite …",
-              "literal": "But listen…",
+              "literal": "But listen...",
               "tokens": [
                 {
                   "word": "Ma",
@@ -33721,7 +33721,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c22_l2",
               "original": "Zitto su! Zitto giù!",
-              "literal": "Shut up! Shut up!",
+              "literal": "Quiet up! Quiet down!",
               "tokens": [
                 {
                   "word": "Zitto",
@@ -33758,7 +33758,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c23_l1",
               "original": "Mi par d'essere con la testa",
-              "literal": "I feel like I'm in my head",
+              "literal": "I feel as if my head were",
               "tokens": [
                 {
                   "word": "Mi",
@@ -33807,7 +33807,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c23_l2",
               "original": "in un'orrida fucina,",
-              "literal": "in a horrible forge,",
+              "literal": "in a horrid forge,",
               "tokens": [
                 {
                   "word": "in",
@@ -33838,7 +33838,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c23_l3",
               "original": "dove cresce e mai non resta",
-              "literal": "where it grows and never stays",
+              "literal": "where the annoying clanging",
               "tokens": [
                 {
                   "word": "dove",
@@ -33881,7 +33881,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c23_l4",
               "original": "delle incudini sonore",
-              "literal": "of sound anvils",
+              "literal": "of resounding anvils",
               "tokens": [
                 {
                   "word": "delle",
@@ -33906,7 +33906,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c23_l5",
               "original": "l'importuno strepitar.",
-              "literal": "the annoying shouting.",
+              "literal": "grows and never stops.",
               "tokens": [
                 {
                   "word": "l",
@@ -33931,7 +33931,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c23_l6",
               "original": "Alternando questo e quello",
-              "literal": "Alternating this and that",
+              "literal": "Alternating, this and that",
               "tokens": [
                 {
                   "word": "Alternando",
@@ -33981,7 +33981,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c23_l8",
               "original": "fa con barbara armonia",
-              "literal": "he does with barbaric harmony",
+              "literal": "with barbarous harmony",
               "tokens": [
                 {
                   "word": "fa",
@@ -34012,7 +34012,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c23_l9",
               "original": "muri e volte rimbombar.",
-              "literal": "walls and vaults echo.",
+              "literal": "makes walls and vaults resound.",
               "tokens": [
                 {
                   "word": "muri",
@@ -34043,7 +34043,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c23_l10",
               "original": "E il cervello, poverello,",
-              "literal": "And the brain, poor thing,",
+              "literal": "And the poor brain,",
               "tokens": [
                 {
                   "word": "E",
@@ -34074,7 +34074,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c23_l11",
               "original": "già stordito, sbalordito,",
-              "literal": "already stunned, astonished,",
+              "literal": "already stunned, bewildered,",
               "tokens": [
                 {
                   "word": "già",
@@ -34099,7 +34099,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c23_l12",
               "original": "non ragiona, si confonde,",
-              "literal": "he doesn't think, he gets confused,",
+              "literal": "cannot reason, gets confused,",
               "tokens": [
                 {
                   "word": "non",
@@ -34130,7 +34130,7 @@ export const barbiereDiSivigliaAct1: Act = {
             {
               "id": "a1_s15_c23_l13",
               "original": "si riduce ad impazzar.",
-              "literal": "is reduced to going crazy.",
+              "literal": "and is driven mad.",
               "tokens": [
                 {
                   "word": "si",

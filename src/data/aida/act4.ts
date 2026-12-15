@@ -1861,7 +1861,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c11_l5",
               "original": "Spenta l'hai forse e in dono",
-              "literal": "You have perhaps slain her and as a gift",
+              "literal": "You have perhaps killed her and as a gift",
               "tokens": [
                 {
                   "word": "Spenta",
@@ -3304,7 +3304,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c29_l1",
               "original": "Ohimè!... morir mi sento! Oh! chi lo salva?",
-              "literal": "Alas!... I feel like dying! Oh! who saves him?",
+              "literal": "Oh no!... I feel like dying! Oh! who saves him?",
               "tokens": [
                 {
                   "word": "Ohimè",
@@ -4100,7 +4100,7 @@ export const aidaAct4: Act = {
             {
               "id": "a4_s1_c33_l2",
               "original": "Mi sento morir! Ohimè!",
-              "literal": "I feel like I'm dying! Alas!",
+              "literal": "I feel like I'm dying! Oh no!",
               "tokens": [
                 {
                   "word": "Mi",

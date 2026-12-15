@@ -595,7 +595,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c13_l2",
               "original": "Pamina, das sanfte, tugendhafte Mädchen haben die Götter dem holden Jünglinge bestimmt; dies ist der Grundstein, warum ich sie der stolzen Mutter entriß.",
-              "literal": "The gods have destined Pamina, the gentle, virtuous maiden, for the lovely youth; this is the cornerstone of why I tore her from her proud mother.",
+              "literal": "The gods have destined Pamina, the gentle, virtuous young woman, for the lovely youth; this is the main reason I tore her from her proud mother.",
               "tokens": [
                 {
                   "word": "sanfte",
@@ -1345,7 +1345,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c4_l1",
               "original": "J, freylich!",
-              "literal": "Aye, certainly!",
+              "literal": "Yes, certainly!",
               "tokens": [
                 {
                   "word": "J",
@@ -1437,7 +1437,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c6_l2",
               "original": "O weh! –",
-              "literal": "O woe! –",
+              "literal": "Oh no! –",
               "tokens": [
                 {
                   "word": "O weh",
@@ -1572,7 +1572,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c10_l2",
               "original": "O weh!",
-              "literal": "O woe!",
+              "literal": "Oh no!",
               "tokens": [
                 {
                   "word": "O weh",
@@ -1641,7 +1641,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c13_l1",
               "original": "Pfui, Papageno! Sey ein Mann!",
-              "literal": "Fie, Papageno! Be a man!",
+              "literal": "Shame on you, Papageno! Be a man!",
               "tokens": [
                 {
                   "word": "Pfui",
@@ -1941,7 +1941,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c23_l1",
               "original": "Weisheitslehre sey mein Sieg; Pamina, das holde Mädchen mein Lohn.",
-              "literal": "The doctrine of wisdom be my victory; Pamina, the lovely maiden, my reward.",
+              "literal": "The doctrine of wisdom will be my victory; Pamina, the lovely young woman, my reward.",
               "tokens": [
                 {
                   "word": "Weisheitslehre",
@@ -2207,7 +2207,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c30_l1",
               "original": "Worinn besteht diese Prüfung? –",
-              "literal": "Wherein consists this trial? –",
+              "literal": "What does this trial consist of? –",
               "tokens": [
                 {
                   "word": "Worinn",
@@ -2300,7 +2300,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c33_l1",
               "original": "Aber wenn du dir ein tugendhaftes, schönes Mädchen erwerben könntest?",
-              "literal": "But what if you could win a virtuous, beautiful maiden for yourself?",
+              "literal": "But what if you could win a virtuous, beautiful young woman for yourself?",
               "tokens": [
                 {
                   "word": "tugendhaftes",
@@ -2356,7 +2356,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s2_c35_l1",
               "original": "Wenn nun aber Sarastro dir ein Mädchen aufbewahrt hätte, das an Farbe und Kleidung dir ganz gleich wäre? –",
-              "literal": "What if Sarastro had kept a maiden for you who was entirely like you in color and dress? –",
+              "literal": "What if Sarastro had kept a young woman for you who was entirely like you in color and dress? –",
               "tokens": [
                 {
                   "word": "aufbewahrt hätte",
@@ -3882,7 +3882,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c32_l1",
               "original": "O weh! O weh!",
-              "literal": "O woe! O woe!"
+              "literal": "Oh no! Oh no!"
             }
           ]
         },
@@ -3894,7 +3894,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c33_l1",
               "original": "O weh! O weh! O weh!",
-              "literal": "O woe! O woe! O woe!"
+              "literal": "Oh no! Oh no! Oh no!"
             }
           ]
         },
@@ -4755,7 +4755,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s4_c7_l12",
               "original": "eine Weiße nahm mich ein!",
-              "literal": "a white maiden captivated me!"
+              "literal": "a white girl captivated me!"
             },
             {
               "id": "a2_s4_c7_l13",
@@ -4862,7 +4862,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c4_l1",
               "original": "O weh! – das ist – wo ich nicht irre, die Göttin der Nacht.",
-              "literal": "O woe! – That is – if I am not mistaken, the goddess of the night.",
+              "literal": "Oh no! – That is – if I am not mistaken, the goddess of the night.",
               "tokens": [
                 {
                   "word": "O weh",
@@ -5950,7 +5950,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c4_l1",
               "original": "Sarastros Sonnenkreis hat also auch seine Wirkung? – Und diesen zu erhalten, soll das schöne Mädchen ihn morden?",
-              "literal": "So Sarastro's sun-circle has its effect too? – And to obtain it, the beautiful maiden is to murder him?",
+              "literal": "So Sarastro's sun-circle has its effect too? – And to obtain it, the beautiful girl is to murder him?",
               "tokens": [
                 {
                   "word": "Sarastros Sonnenkreis",
@@ -6319,7 +6319,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c14_l1",
               "original": "Das junge Bäumchen jagt der Sturm auf meine Seite. – Nun Mädchen! – Ja, oder nein!",
-              "literal": "The storm drives the young little tree to my side. – Now, maiden! – Yes or no!",
+              "literal": "The storm drives the young little tree to my side. – Now, girl! – Yes or no!",
               "tokens": [
                 {
                   "word": "Bäumchen",
@@ -8878,7 +8878,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c35_l1",
               "original": "O weh!",
-              "literal": "O woe!",
+              "literal": "Oh no!",
               "tokens": [
                 {
                   "word": "O weh",
@@ -9029,7 +9029,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c38_l2",
               "original": "so esset, trinket froh davon! –",
-              "literal": "so eat, drink gladly thereof! –",
+              "literal": "so eat and drink gladly from it! –",
               "tokens": [
                 {
                   "word": "esset, trinket",
@@ -12458,7 +12458,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c3_l1",
               "original": "Barmherzige Götter! – Wo wend' ich mich hin? –",
-              "literal": "Merciful gods! – Whither turn I myself? –",
+              "literal": "Merciful gods! – Where can I turn? –",
               "tokens": [
                 {
                   "word": "Barmherzige Götter",
@@ -13220,7 +13220,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c13_l1",
               "original": "Ein Mädchen oder Weibchen",
-              "literal": "A maiden or a little wife",
+              "literal": "A girlfriend or a little wife",
               "tokens": [
                 {
                   "word": "Mädchen",
@@ -13336,7 +13336,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c13_l9",
               "original": "Ein Mädchen, usw.",
-              "literal": "A maiden, etc."
+              "literal": "A girlfriend, etc."
             },
             {
               "id": "a2_s11_c13_l10",
@@ -13398,7 +13398,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c13_l14",
               "original": "Ein Mädchen, usw.",
-              "literal": "A maiden, etc."
+              "literal": "A girlfriend, etc."
             },
             {
               "id": "a2_s11_c13_l15",
@@ -14711,7 +14711,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c1_l5",
               "original": "O holde Ruhe, steig hernieder,",
-              "literal": "O gracious peace, descend hither down,",
+              "literal": "O gracious peace, descend down here,",
               "tokens": [
                 {
                   "word": "holde Ruhe",
@@ -15164,7 +15164,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c11_l1",
               "original": "Holdes Mädchen, sieh uns an!",
-              "literal": "Gracious maiden, look at us!",
+              "literal": "Gracious young lady, look at us!",
               "tokens": [
                 {
                   "word": "sieh ... an",
@@ -15361,7 +15361,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c16_l1",
               "original": "Mädchen! willst du mit uns geh'n?",
-              "literal": "Maiden! Will you go with us?"
+              "literal": "Young lady! Will you go with us?"
             }
           ]
         },
@@ -16587,7 +16587,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c2_l12",
               "original": "'S ist umsonst, es ist vergebens,",
-              "literal": "'Tis in vain, it is futile,"
+              "literal": "It's in vain, it is futile,"
             },
             {
               "id": "a2_s14_c2_l13",
@@ -16996,7 +16996,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c11_l2",
               "original": "schafft mein Mädchen her!",
-              "literal": "fetch my girl hither!",
+              "literal": "bring my girl here!",
               "tokens": [
                 {
                   "word": "herschaffen",
@@ -17014,7 +17014,7 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c11_l4",
               "original": "bringt mein Mädchen her!",
-              "literal": "bring my girl hither!"
+              "literal": "bring my girl here!"
             },
             {
               "id": "a2_s14_c11_l5",
@@ -17024,12 +17024,12 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c11_l6",
               "original": "bringt mein Weibchen her!",
-              "literal": "bring my little wife hither!"
+              "literal": "bring my little wife here!"
             },
             {
               "id": "a2_s14_c11_l7",
               "original": "bringt sie her!",
-              "literal": "bring her hither!"
+              "literal": "bring her here!"
             },
             {
               "id": "a2_s14_c11_l8",

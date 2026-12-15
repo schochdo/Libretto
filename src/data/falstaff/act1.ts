@@ -801,7 +801,7 @@ export const falstaffAct1: Act = {
             {
               "id": "a1_s1_c20_l1",
               "original": "Pur troppo! e che dolore!...",
-              "literal": "Alas! and what pain!...",
+              "literal": "Oh! and what pain!...",
               "tokens": [
                 {
                   "word": "Pur troppo",
@@ -8628,7 +8628,7 @@ export const falstaffAct1: Act = {
             {
               "id": "a1_s2_c58_l5",
               "original": "L'agguato ov'ei sdrucciola",
-              "literal": "The trap wherein he slips",
+              "literal": "The trap he slips into",
               "tokens": [
                 {
                   "word": "agguato",
@@ -12611,7 +12611,7 @@ export const falstaffAct1: Act = {
             {
               "id": "a1_s2_c109_l3",
               "original": "belle a vederle,",
-              "literal": "beautiful to behold,",
+              "literal": "beautiful to see,",
               "tokens": [
                 {
                   "word": "belle",
@@ -15963,7 +15963,7 @@ export const falstaffAct1: Act = {
             {
               "id": "a1_s2_c182_l2",
               "original": "tratto, tratto, interrogandolo,",
-              "literal": "ever and anon, questioning him,",
+              "literal": "every now and then, questioning him,",
               "tokens": [
                 {
                   "word": "tratto, tratto",

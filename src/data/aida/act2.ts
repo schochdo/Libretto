@@ -2588,7 +2588,7 @@ export const aidaAct2: Act = {
             {
               "id": "a2_s1_c15_l2",
               "original": "Fu spento...",
-              "literal": "He was slain...",
+              "literal": "He was killed...",
               "tokens": [
                 {
                   "word": "Fu",
@@ -11681,7 +11681,7 @@ export const aidaAct2: Act = {
             {
               "id": "a2_s2_c59_l1",
               "original": "Spento Amonasro, il re guerrier, non resta",
-              "literal": "With Amonasro slain, the warrior king, there remains no",
+              "literal": "With Amonasro killed, the warrior king, there remains no",
               "tokens": [
                 {
                   "word": "Spento",

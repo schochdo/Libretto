@@ -22,7 +22,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c1_l1",
               "original": "All'erta, all'erta! Il Conte",
-              "literal": "Alert, alert! The Count",
+              "literal": "On your guard, on your guard! The Count",
               "tokens": [
                 {
                   "word": "All",
@@ -66,7 +66,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c1_l2",
               "original": "N'è d'uopo attender vigilando; ed egli",
-              "literal": "We must wait, keeping watch; and he",
+              "literal": "Needs us to wait here keeping watch; and he",
               "tokens": [
                 {
                   "word": "N",
@@ -121,7 +121,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c1_l3",
               "original": "Talor presso i veroni",
-              "literal": "Sometimes near the verandas",
+              "literal": "Sometimes beneath the balconies",
               "tokens": [
                 {
                   "word": "Talor",
@@ -152,7 +152,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c1_l4",
               "original": "Della sua cara, intere",
-              "literal": "Of his dear, whole",
+              "literal": "Of his beloved spends",
               "tokens": [
                 {
                   "word": "Della",
@@ -183,7 +183,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c1_l5",
               "original": "Passa le notti.",
-              "literal": "Spend the nights.",
+              "literal": "Entire nights.",
               "tokens": [
                 {
                   "word": "Passa",
@@ -214,7 +214,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c2_l1",
               "original": "Gelosia le fiere",
-              "literal": "Jealousy the fierce",
+              "literal": "Jealousy hurls its fierce",
               "tokens": [
                 {
                   "word": "Gelosia",
@@ -239,7 +239,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c2_l2",
               "original": "Serpi gli avventa in petto!",
-              "literal": "Serpents hurls into his breast!",
+              "literal": "Serpents into his breast!",
               "tokens": [
                 {
                   "word": "Serpi",
@@ -282,7 +282,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c3_l1",
               "original": "Nel Trovator, che dai giardini move",
-              "literal": "In the Troubadour, who from the gardens sends forth",
+              "literal": "In the Troubadour, who from the gardens sends up",
               "tokens": [
                 {
                   "word": "Nel",
@@ -325,7 +325,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c3_l2",
               "original": "Notturno il canto, d'un rivale a dritto",
-              "literal": "Nocturnal song, a rival rightly",
+              "literal": "His nightly song, he rightly fears",
               "tokens": [
                 {
                   "word": "Notturno",
@@ -380,7 +380,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c3_l3",
               "original": "Ei teme.",
-              "literal": "He fears.",
+              "literal": "A rival.",
               "tokens": [
                 {
                   "word": "Ei",
@@ -405,7 +405,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c4_l1",
               "original": "Dalle gravi",
-              "literal": "From heavy",
+              "literal": "To drive sleep from our heavy",
               "tokens": [
                 {
                   "word": "Dalle",
@@ -424,7 +424,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c4_l2",
               "original": "Palpebre il sonno a discacciar, la vera",
-              "literal": "Eyelids the sleep to chase away, the truth",
+              "literal": "Eyelids, tell us the true",
               "tokens": [
                 {
                   "word": "Palpebre",
@@ -473,7 +473,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c4_l3",
               "original": "Storia ci narra di Garzia, germano",
-              "literal": "Tell us the story of Garzia, brother",
+              "literal": "Story of Garzia, brother",
               "tokens": [
                 {
                   "word": "Storia",
@@ -549,7 +549,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c5_l1",
               "original": "La dirò: venite intorno a me.",
-              "literal": "I'll say it: come around me.",
+              "literal": "I will tell it: gather round me.",
               "tokens": [
                 {
                   "word": "La",
@@ -652,7 +652,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c8_l1",
               "original": "Di due figli vivea padre beato",
-              "literal": "Lived as a blessed father of two sons",
+              "literal": "The good Count di Luna lived",
               "tokens": [
                 {
                   "word": "Di",
@@ -696,7 +696,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c8_l2",
               "original": "Il buon Conte di Luna:",
-              "literal": "The good Count di Luna:",
+              "literal": "A happy father of two sons:",
               "tokens": [
                 {
                   "word": "Il",
@@ -733,7 +733,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c8_l3",
               "original": "Fida nutrice del secondo nato",
-              "literal": "Trustworthy nurse of the second born",
+              "literal": "A faithful nursemaid of the second-born",
               "tokens": [
                 {
                   "word": "Fida",
@@ -770,7 +770,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c8_l4",
               "original": "Dormia presso la cuna.",
-              "literal": "She slept by the cradle.",
+              "literal": "Slept beside the cradle.",
               "tokens": [
                 {
                   "word": "Dormia",
@@ -801,7 +801,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c8_l5",
               "original": "Sul romper dell'aurora un bel mattino",
-              "literal": "At the breaking of dawn one beautiful morning",
+              "literal": "At the break of dawn one fine morning",
               "tokens": [
                 {
                   "word": "Sul",
@@ -881,7 +881,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c8_l7",
               "original": "E chi trova d'accanto a quel bambino?",
-              "literal": "And whom does she find next to that child?",
+              "literal": "And whom does she find beside that child?",
               "tokens": [
                 {
                   "word": "E",
@@ -942,7 +942,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c9_l1",
               "original": "Chi?... Favella... Chi mai?",
-              "literal": "Who?... Speak... Who was it?",
+              "literal": "Whom?... Speak... Whom, then?",
               "tokens": [
                 {
                   "word": "Chi",
@@ -979,7 +979,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c10_l1",
               "original": "Abbietta zingara, fosca vegliarda!",
-              "literal": "Abject gypsy, dark crone!",
+              "literal": "A wretched gypsy, a dark old crone!",
               "tokens": [
                 {
                   "word": "Abbietta",
@@ -1010,7 +1010,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c10_l2",
               "original": "Cingeva i simboli di una maliarda!",
-              "literal": "She wore the symbols of a sorceress!",
+              "literal": "She wore the emblems of a sorceress!",
               "tokens": [
                 {
                   "word": "Cingeva",
@@ -1053,7 +1053,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c10_l3",
               "original": "E sul fanciullo, con viso arcigno,",
-              "literal": "And on the child, with a grim face,",
+              "literal": "And on the boy, with a scowling face,",
               "tokens": [
                 {
                   "word": "E",
@@ -1096,7 +1096,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c10_l4",
               "original": "L'occhio affiggeva torvo, sanguigno!...",
-              "literal": "The eye posted grim, sanguine!...",
+              "literal": "She fixed her grim, bloodshot eye!...",
               "tokens": [
                 {
                   "word": "L",
@@ -1133,7 +1133,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c10_l5",
               "original": "D'orror compresa è la nutrice...",
-              "literal": "Seized with horror is the nurse...",
+              "literal": "The nursemaid is seized with horror...",
               "tokens": [
                 {
                   "word": "D",
@@ -1176,7 +1176,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c10_l6",
               "original": "Acuto un grido all'aura scioglie;",
-              "literal": "A sharp cry to the air she looses;",
+              "literal": "She lets out a sharp cry into the air;",
               "tokens": [
                 {
                   "word": "Acuto",
@@ -1219,7 +1219,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c10_l7",
               "original": "Ed ecco, in meno che il labbro il dice,",
-              "literal": "And behold, in less than the lip says it,",
+              "literal": "And look, in less time than it takes to say,",
               "tokens": [
                 {
                   "word": "Ed",
@@ -1280,7 +1280,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c10_l8",
               "original": "I servi accorrono in quelle soglie;",
-              "literal": "The servants rush to those thresholds;",
+              "literal": "The servants rush into that room;",
               "tokens": [
                 {
                   "word": "I",
@@ -1323,7 +1323,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c10_l9",
               "original": "E fra minacce, urli e percosse",
-              "literal": "And between threats, screams and beatings",
+              "literal": "And amid threats, shouts, and blows",
               "tokens": [
                 {
                   "word": "E",
@@ -1366,7 +1366,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c10_l10",
               "original": "La rea discacciano ch'entrarvi osò.",
-              "literal": "They chase away the criminal who dared to enter.",
+              "literal": "They drive out the wicked woman who dared enter there.",
               "tokens": [
                 {
                   "word": "La",
@@ -1415,7 +1415,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c11_l1",
               "original": "Giusto quei petti sdegno commosse;",
-              "literal": "Just those breasts moved by indignation;",
+              "literal": "Righteous anger moved those hearts;",
               "tokens": [
                 {
                   "word": "Giusto",
@@ -1452,7 +1452,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c11_l2",
               "original": "L'insana vecchia lo provocò.",
-              "literal": "The insane old woman provoked him.",
+              "literal": "The mad old woman provoked it.",
               "tokens": [
                 {
                   "word": "L",
@@ -1497,7 +1497,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c12_l1",
               "original": "Asserì che tirar del fanciullino",
-              "literal": "She claimed that to cast the little boy's",
+              "literal": "She claimed she wanted to cast",
               "tokens": [
                 {
                   "word": "Asserì",
@@ -1534,7 +1534,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c12_l2",
               "original": "L'oroscopo volea...",
-              "literal": "The horoscope wanted...",
+              "literal": "The little boy's horoscope...",
               "tokens": [
                 {
                   "word": "L",
@@ -1559,7 +1559,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c12_l3",
               "original": "Bugiarda! Lenta febbre del meschino",
-              "literal": "Liar! A slow fever of the poor child",
+              "literal": "Liar! A slow fever was wasting away",
               "tokens": [
                 {
                   "word": "Bugiarda",
@@ -1596,7 +1596,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c12_l4",
               "original": "La salute struggea!",
-              "literal": "Was destroying his health!",
+              "literal": "The poor child's health!",
               "tokens": [
                 {
                   "word": "La",
@@ -1621,7 +1621,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c12_l5",
               "original": "Coverto di pallor, languido, affranto",
-              "literal": "Covered in pallor, languid, heartbroken",
+              "literal": "Covered in pallor, languid, exhausted,",
               "tokens": [
                 {
                   "word": "Coverto",
@@ -1689,7 +1689,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c12_l7",
               "original": "Il dì traeva in lamentevol pianto...",
-              "literal": "The day brought mournful tears...",
+              "literal": "He spent the day in pitiful weeping...",
               "tokens": [
                 {
                   "word": "Il",
@@ -1732,7 +1732,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c12_l8",
               "original": "Ammaliato egli era!",
-              "literal": "Enthralled he was!",
+              "literal": "He was bewitched!",
               "tokens": [
                 {
                   "word": "Ammaliato",
@@ -1757,7 +1757,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c12_l9",
               "original": "La fatucchiera perseguitata",
-              "literal": "The persecuted sorceress",
+              "literal": "The sorceress, hunted down,",
               "tokens": [
                 {
                   "word": "La",
@@ -1782,7 +1782,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c12_l10",
               "original": "Fu presa, e al rogo fu condannata;",
-              "literal": "She was caught, and was condemned to the stake;",
+              "literal": "Was captured and condemned to the stake;",
               "tokens": [
                 {
                   "word": "Fu",
@@ -1831,7 +1831,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c12_l11",
               "original": "Ma rimaneva la maledetta",
-              "literal": "But she remained cursed",
+              "literal": "But her accursed daughter remained,",
               "tokens": [
                 {
                   "word": "Ma",
@@ -1862,7 +1862,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c12_l12",
               "original": "Figlia, ministra di ria vendetta!...",
-              "literal": "Daughter, minister of vengeance!...",
+              "literal": "Instrument of a cruel vengeance!...",
               "tokens": [
                 {
                   "word": "Figlia",
@@ -1899,7 +1899,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c12_l13",
               "original": "Compì quest'empia nefando eccesso!...",
-              "literal": "This wicked woman committed a nefarious atrocity!...",
+              "literal": "This wicked woman carried out an unspeakable crime!...",
               "tokens": [
                 {
                   "word": "Compì",
@@ -1936,7 +1936,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c12_l14",
               "original": "Sparve il fanciullo e si rinvenne",
-              "literal": "The boy vanished and there were found",
+              "literal": "The child vanished, and there were found",
               "tokens": [
                 {
                   "word": "Sparve",
@@ -1979,7 +1979,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c12_l15",
               "original": "Mal spenta brace nel sito istesso",
-              "literal": "Poorly extinguished embers on the site itself",
+              "literal": "Half-quenched embers on the very spot",
               "tokens": [
                 {
                   "word": "Mal",
@@ -2022,7 +2022,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c12_l16",
               "original": "Ov'arsa un giorno la strega venne!...",
-              "literal": "Where the witch came one day!...",
+              "literal": "Where the witch had once been burned!...",
               "tokens": [
                 {
                   "word": "Ov'arsa",
@@ -2065,7 +2065,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c12_l17",
               "original": "E d'un bambino... ahimè!... l'ossame",
-              "literal": "And of a child... alas!... the bones",
+              "literal": "And of a baby... oh no!... the bones,",
               "tokens": [
                 {
                   "word": "E",
@@ -2114,7 +2114,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c12_l18",
               "original": "Bruciato a mezzo, fumante ancor!",
-              "literal": "Half burned, still smoking!",
+              "literal": "Half-burned, still smoking!",
               "tokens": [
                 {
                   "word": "Bruciato",
@@ -2157,7 +2157,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c13_l1",
               "original": "Ah scellerata!... oh donna infame!",
-              "literal": "Ah wicked woman!... oh infamous woman!",
+              "literal": "Ah, wicked monster!... oh, infamous woman!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -2194,7 +2194,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c13_l2",
               "original": "Del par m'investe odio ed orror!",
-              "literal": "Hatred and horror strikes me as it seems!",
+              "literal": "Hatred and horror alike seize me!",
               "tokens": [
                 {
                   "word": "Del",
@@ -2280,7 +2280,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c15_l1",
               "original": "Brevi e tristi giorni visse:",
-              "literal": "Short and sad days he lived:",
+              "literal": "He lived brief and sorrowful days:",
               "tokens": [
                 {
                   "word": "Brevi",
@@ -2317,7 +2317,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c15_l2",
               "original": "Pure ignoto del cor presentimento",
-              "literal": "Even unknown of the heart's premonition",
+              "literal": "Yet an unexplained foreboding in his heart",
               "tokens": [
                 {
                   "word": "Pure",
@@ -2354,7 +2354,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c15_l3",
               "original": "Gli diceva che spento",
-              "literal": "Told him that dead",
+              "literal": "Told him that his son",
               "tokens": [
                 {
                   "word": "Gli",
@@ -2385,7 +2385,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c15_l4",
               "original": "Non era il figlio; ed, a morir vicino,",
-              "literal": "It wasn't the son; and, to die close by,",
+              "literal": "Was not dead; and, near death,",
               "tokens": [
                 {
                   "word": "Non",
@@ -2440,7 +2440,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c15_l5",
               "original": "Bramò che il signor nostro a lui giurasse",
-              "literal": "He longed for our lord to swear to him",
+              "literal": "He wished our lord to swear to him",
               "tokens": [
                 {
                   "word": "Bramò",
@@ -2495,7 +2495,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c15_l6",
               "original": "Di non cessar le indagini... ah! fûr vane!...",
-              "literal": "Not to cease the search... ah! they were in vain!...",
+              "literal": "Never to cease the search... ah! it was in vain!...",
               "tokens": [
                 {
                   "word": "Di",
@@ -2556,7 +2556,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c16_l1",
               "original": "E di colei non s'ebbe",
-              "literal": "And there was none of her",
+              "literal": "And of that woman was any",
               "tokens": [
                 {
                   "word": "E",
@@ -2599,7 +2599,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c16_l2",
               "original": "Contezza mai?",
-              "literal": "Any news ever?",
+              "literal": "News ever heard?",
               "tokens": [
                 {
                   "word": "Contezza",
@@ -2624,7 +2624,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c17_l1",
               "original": "Nulla contezza...",
-              "literal": "No news...",
+              "literal": "No news at all...",
               "tokens": [
                 {
                   "word": "Nulla",
@@ -2643,7 +2643,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c17_l2",
               "original": "Oh, dato mi fosse",
-              "literal": "Oh, given it to me",
+              "literal": "Oh, if only it were granted me",
               "tokens": [
                 {
                   "word": "Oh",
@@ -2674,7 +2674,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c17_l3",
               "original": "Rintracciarla un dì!...",
-              "literal": "Track her down one day!...",
+              "literal": "To track her down one day!...",
               "tokens": [
                 {
                   "word": "Rintracciarla",
@@ -2705,7 +2705,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c18_l1",
               "original": "Ma ravvisarla potresti?",
-              "literal": "But could you recognize her?",
+              "literal": "But would you recognize her?",
               "tokens": [
                 {
                   "word": "Ma",
@@ -2736,7 +2736,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c19_l1",
               "original": "Calcolando gli anni trascorsi... lo potrei.",
-              "literal": "Calculating the years that have passed... I could.",
+              "literal": "Allowing for the years passed... I could.",
               "tokens": [
                 {
                   "word": "Calcolando",
@@ -2785,7 +2785,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c20_l1",
               "original": "Sarebbe tempo presso la madre",
-              "literal": "It would be time with the mother",
+              "literal": "It would be time to send her to her mother",
               "tokens": [
                 {
                   "word": "Sarebbe",
@@ -2822,7 +2822,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c20_l2",
               "original": "All'inferno spedirla.",
-              "literal": "To hell send her.",
+              "literal": "In hell.",
               "tokens": [
                 {
                   "word": "All",
@@ -2853,7 +2853,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c21_l1",
               "original": "All'inferno? È credenza che dimori",
-              "literal": "In hell? It is believed that there dwells",
+              "literal": "In hell? It is believed that the lost soul",
               "tokens": [
                 {
                   "word": "All",
@@ -2896,7 +2896,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c21_l2",
               "original": "Ancor nel mondo l'anima perduta",
-              "literal": "Still in the world the lost soul",
+              "literal": "Of the wicked witch still lingers",
               "tokens": [
                 {
                   "word": "Ancor",
@@ -2939,7 +2939,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c21_l3",
               "original": "Dell'empia strega, e quando il cielo è nero",
-              "literal": "Of the wicked witch, and when the sky is black",
+              "literal": "In the world, and when the sky is black",
               "tokens": [
                 {
                   "word": "Dell",
@@ -3000,7 +3000,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c21_l4",
               "original": "In varie forme altrui si mostri.",
-              "literal": "In various forms others show themselves.",
+              "literal": "Shows itself to people in various shapes.",
               "tokens": [
                 {
                   "word": "In",
@@ -3051,7 +3051,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c22_l1",
               "original": "E vero!",
-              "literal": "It's true!",
+              "literal": "It is true!",
               "tokens": [
                 {
                   "word": "E",
@@ -3143,7 +3143,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c24_l1",
               "original": "In upupa o strige talora si muta!",
-              "literal": "Into a hoopoe or screech owl sometimes she transforms!",
+              "literal": "Into a hoopoe or screech owl she sometimes changes!",
               "tokens": [
                 {
                   "word": "In",
@@ -3198,7 +3198,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c25_l1",
               "original": "In corvo tal'altra; più spesso in civetta!",
-              "literal": "In crow some other; more often in owl!",
+              "literal": "Into a raven at other times; more often into a little owl!",
               "tokens": [
                 {
                   "word": "In",
@@ -3247,7 +3247,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c25_l2",
               "original": "Sull'alba fuggente al par di saetta.",
-              "literal": "On the fleeting dawn like lightning.",
+              "literal": "Fleeing at dawn like an arrow.",
               "tokens": [
                 {
                   "word": "Sull",
@@ -3304,7 +3304,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c26_l1",
               "original": "Morì di paura un servo del conte,",
-              "literal": "A servant of the count died of fear,",
+              "literal": "A servant of the Count died of fright,",
               "tokens": [
                 {
                   "word": "Morì",
@@ -3402,7 +3402,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c26_l3",
               "original": "Apparve a costui d'un gufo in sembianza",
-              "literal": "He appeared to him in the guise of an owl",
+              "literal": "She appeared to him in the likeness of an eagle owl",
               "tokens": [
                 {
                   "word": "Apparve",
@@ -3457,7 +3457,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c26_l4",
               "original": "Nell'alta quiete di tacita stanza!...",
-              "literal": "In the high stillness of a silent room!...",
+              "literal": "In the deep stillness of a silent room!...",
               "tokens": [
                 {
                   "word": "Nell",
@@ -3500,7 +3500,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c26_l5",
               "original": "Con l'occhio lucente guardava... guardava,",
-              "literal": "With his shining eye he looked... he looked,",
+              "literal": "With her gleaming eye she stared... and stared,",
               "tokens": [
                 {
                   "word": "Con",
@@ -3543,7 +3543,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c26_l6",
               "original": "Il cielo attristando d'un urlo feral!",
-              "literal": "The sky saddening with a feral scream!",
+              "literal": "Saddening the sky with a deathly shriek!",
               "tokens": [
                 {
                   "word": "Il",
@@ -3592,7 +3592,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c26_l7",
               "original": "Allor mezzanotte appunto suonava...",
-              "literal": "Then midnight just struck...",
+              "literal": "Just then midnight was striking...",
               "tokens": [
                 {
                   "word": "Allor",
@@ -3631,7 +3631,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s1_c27_l1",
               "original": "Ah! sia maledetta la strega infernal!",
-              "literal": "Ah! Cursed be the infernal witch!",
+              "literal": "Ah! cursed be the hellish witch!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -3750,7 +3750,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c1_l2",
               "original": "Di te la regal donna",
-              "literal": "Of you the royal woman",
+              "literal": "The royal lady asked",
               "tokens": [
                 {
                   "word": "Di",
@@ -3787,7 +3787,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c1_l3",
               "original": "Chiese, l'udisti.",
-              "literal": "She asked, you heard it.",
+              "literal": "For you, you heard her.",
               "tokens": [
                 {
                   "word": "Chiese",
@@ -3818,7 +3818,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c2_l1",
               "original": "Un'altra notte ancora",
-              "literal": "Yet another night",
+              "literal": "Another night still",
               "tokens": [
                 {
                   "word": "Un",
@@ -3874,7 +3874,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c3_l1",
               "original": "Perigliosa fiamma",
-              "literal": "Dangerous flame",
+              "literal": "A dangerous flame",
               "tokens": [
                 {
                   "word": "Perigliosa",
@@ -3893,7 +3893,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c3_l2",
               "original": "Tu nutri!... Oh come, dove",
-              "literal": "You feed!... Oh how, where",
+              "literal": "You nurture!... Oh how, where",
               "tokens": [
                 {
                   "word": "Tu",
@@ -3930,7 +3930,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c3_l3",
               "original": "La primiera favilla",
-              "literal": "The first spark",
+              "literal": "Did the first spark",
               "tokens": [
                 {
                   "word": "La",
@@ -3955,7 +3955,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c3_l4",
               "original": "In te s'apprese?",
-              "literal": "Kindled in you?",
+              "literal": "Catch fire in you?",
               "tokens": [
                 {
                   "word": "In",
@@ -4023,7 +4023,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c4_l2",
               "original": "Bruno le vesti ed il cimier, lo scudo",
-              "literal": "Dark the robes and the crest, the shield",
+              "literal": "Dark in his garments and crest, his shield",
               "tokens": [
                 {
                   "word": "Bruno",
@@ -4078,7 +4078,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c4_l3",
               "original": "Bruno e di stemma ignudo,",
-              "literal": "Black and bare of any crest,",
+              "literal": "Dark and bare of any coat of arms,",
               "tokens": [
                 {
                   "word": "Bruno",
@@ -4115,7 +4115,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c4_l4",
               "original": "Sconosciuto guerrier, che dell'agone",
-              "literal": "Unknown warrior, who of the competition",
+              "literal": "An unknown warrior, who won the honors",
               "tokens": [
                 {
                   "word": "Sconosciuto",
@@ -4152,7 +4152,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c4_l5",
               "original": "Gli onori ottenne... Al vincitor sul crine",
-              "literal": "Won the honors... On the victor's brow",
+              "literal": "Of the arena... Upon the victor's brow",
               "tokens": [
                 {
                   "word": "Gli",
@@ -4201,7 +4201,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c4_l6",
               "original": "Il serto io posi... Civil guerra intanto",
-              "literal": "The wreath I placed... Civil war meanwhile",
+              "literal": "I placed the wreath... Meanwhile civil war",
               "tokens": [
                 {
                   "word": "Il",
@@ -4250,7 +4250,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c4_l7",
               "original": "Arse... Nol vidi più! come d'aurato",
-              "literal": "Broke out... I saw him no more! like a golden",
+              "literal": "Blazed up... I saw him no more! like the fleeting",
               "tokens": [
                 {
                   "word": "Arse",
@@ -4299,7 +4299,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c4_l8",
               "original": "Sogno fuggente imago! ed era volta",
-              "literal": "Dream's fleeting image! and had passed",
+              "literal": "Image of a golden dream! and a long time",
               "tokens": [
                 {
                   "word": "Sogno",
@@ -4342,7 +4342,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c4_l9",
               "original": "Lunga stagion... ma poi...",
-              "literal": "Long season... but then...",
+              "literal": "Had passed... but then...",
               "tokens": [
                 {
                   "word": "Lunga",
@@ -4449,7 +4449,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c6_l3",
               "original": "e bella in ciel sereno",
-              "literal": "and beautiful in a clear sky",
+              "literal": "and lovely in a clear sky;",
               "tokens": [
                 {
                   "word": "e",
@@ -4486,7 +4486,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c6_l4",
               "original": "La luna il viso argenteo",
-              "literal": "The moon's silvery face",
+              "literal": "The moon showed her silvery face",
               "tokens": [
                 {
                   "word": "La",
@@ -4523,7 +4523,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c6_l5",
               "original": "Mostrava lieto e pieno...",
-              "literal": "Showed itself happy and full...",
+              "literal": "Joyful and full...",
               "tokens": [
                 {
                   "word": "Mostrava",
@@ -4591,7 +4591,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c6_l7",
               "original": "Infino allor sì muto,",
-              "literal": "Until then so silent,",
+              "literal": "Until then so mute,",
               "tokens": [
                 {
                   "word": "Infino",
@@ -4622,7 +4622,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c6_l8",
               "original": "Dolci s'udiro e flebili",
-              "literal": "Sweet and feeble",
+              "literal": "Sweet and plaintive were heard",
               "tokens": [
                 {
                   "word": "Dolci",
@@ -4746,7 +4746,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c6_l12",
               "original": "Versi di prece ed umile",
-              "literal": "Verses of prayer and humility",
+              "literal": "Verses of prayer, humble",
               "tokens": [
                 {
                   "word": "Versi",
@@ -4783,7 +4783,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c6_l13",
               "original": "Qual d'uom che prega Iddio",
-              "literal": "Which man prays to God",
+              "literal": "As of a man praying to God;",
               "tokens": [
                 {
                   "word": "Qual",
@@ -4826,7 +4826,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c6_l14",
               "original": "In quella ripeteasi",
-              "literal": "In that repeat",
+              "literal": "In that song was repeated",
               "tokens": [
                 {
                   "word": "In",
@@ -4851,7 +4851,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c6_l15",
               "original": "Un nome... il nome mio!...",
-              "literal": "A name... my name!...",
+              "literal": "A name... my own name!...",
               "tokens": [
                 {
                   "word": "Un",
@@ -4888,7 +4888,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c6_l16",
               "original": "Corsi al veron sollecita...",
-              "literal": "I ran to the balcony eagerly...",
+              "literal": "I ran eagerly to the balcony...",
               "tokens": [
                 {
                   "word": "Corsi",
@@ -4919,7 +4919,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c6_l17",
               "original": "Egli era! egli era desso!...",
-              "literal": "He was! he was it!...",
+              "literal": "It was he! it was he himself!...",
               "tokens": [
                 {
                   "word": "Egli",
@@ -4956,7 +4956,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c6_l18",
               "original": "Gioia provai che agli angeli",
-              "literal": "Joy I felt which to the angels",
+              "literal": "I felt a joy that only to the angels",
               "tokens": [
                 {
                   "word": "Gioia",
@@ -4993,7 +4993,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c6_l19",
               "original": "Solo è provar concesso!...",
-              "literal": "Alone is given to feel!...",
+              "literal": "Is granted to feel!...",
               "tokens": [
                 {
                   "word": "Solo",
@@ -5024,7 +5024,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c6_l20",
               "original": "Al core, al guardo estatico",
-              "literal": "To the core, to the ecstatic look",
+              "literal": "To my heart, to my enraptured gaze,",
               "tokens": [
                 {
                   "word": "Al",
@@ -5061,7 +5061,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c6_l21",
               "original": "La terra un ciel sembrò.",
-              "literal": "The earth seemed like a sky.",
+              "literal": "Earth seemed a heaven.",
               "tokens": [
                 {
                   "word": "La",
@@ -5104,7 +5104,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c7_l1",
               "original": "Quanto narrasti di turbamento",
-              "literal": "How much you told of disturbance",
+              "literal": "All that you have told has filled my soul",
               "tokens": [
                 {
                   "word": "Quanto",
@@ -5135,7 +5135,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c7_l2",
               "original": "M'ha piena l'alma!... Io temo...",
-              "literal": "My soul is full!... I fear...",
+              "literal": "With unease!... I fear...",
               "tokens": [
                 {
                   "word": "M",
@@ -5209,7 +5209,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c9_l1",
               "original": "Dubbio, ma triste presentimento",
-              "literal": "Doubtful, but sad feeling",
+              "literal": "A doubtful, yet sad foreboding",
               "tokens": [
                 {
                   "word": "Dubbio",
@@ -5283,7 +5283,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c9_l3",
               "original": "Tenta obliarlo...",
-              "literal": "Try to forget it...",
+              "literal": "Try to forget him...",
               "tokens": [
                 {
                   "word": "Tenta",
@@ -5308,7 +5308,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c10_l1",
               "original": "Che dici!... oh basti!...",
-              "literal": "What are you saying!... oh enough!...",
+              "literal": "What are you saying!... oh, enough!...",
               "tokens": [
                 {
                   "word": "Che",
@@ -5345,7 +5345,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c11_l1",
               "original": "Cedi al consiglio dell'amistà...",
-              "literal": "Yield to the advice of friendship...",
+              "literal": "Yield to the counsel of friendship...",
               "tokens": [
                 {
                   "word": "Cedi",
@@ -5382,7 +5382,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c11_l2",
               "original": "Cedi...",
-              "literal": "Give in...",
+              "literal": "Yield...",
               "tokens": [
                 {
                   "word": "Cedi",
@@ -5401,7 +5401,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c12_l1",
               "original": "Obliarlo! Ah, tu parlasti",
-              "literal": "Forget it! Ah, you spoke",
+              "literal": "Forget him! Ah, you have spoken",
               "tokens": [
                 {
                   "word": "Obliarlo",
@@ -5432,7 +5432,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c12_l2",
               "original": "Detto, che intendere l'alma non sa.",
-              "literal": "A word that the soul does not know how to understand.",
+              "literal": "A word my soul cannot understand.",
               "tokens": [
                 {
                   "word": "Detto",
@@ -5481,7 +5481,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c12_l3",
               "original": "Di tale amor che dirsi",
-              "literal": "What can be said about such love",
+              "literal": "With such a love as words",
               "tokens": [
                 {
                   "word": "Di",
@@ -5519,7 +5519,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c12_l4",
               "original": "Mal può dalla parola,",
-              "literal": "Can scarcely by words,",
+              "literal": "Can scarcely express,",
               "tokens": [
                 {
                   "word": "Mal",
@@ -5550,7 +5550,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c12_l5",
               "original": "D'amor che intendo io sola,",
-              "literal": "Of love that I alone understand,",
+              "literal": "A love that I alone understand,",
               "tokens": [
                 {
                   "word": "D",
@@ -5593,7 +5593,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c12_l6",
               "original": "Il cor s'inebriò! Il mio destino compiersi",
-              "literal": "The heart became intoxicated! My destiny fulfilled",
+              "literal": "My heart grew intoxicated! My destiny can be fulfilled",
               "tokens": [
                 {
                   "word": "Il",
@@ -5648,7 +5648,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c12_l7",
               "original": "Non può che a lui dappresso...",
-              "literal": "It can only be close to him...",
+              "literal": "Only at his side...",
               "tokens": [
                 {
                   "word": "Non",
@@ -5773,7 +5773,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c13_l1",
               "original": "(Non debba mai pentirsi",
-              "literal": "(He must never regret",
+              "literal": "(May she never have to regret",
               "tokens": [
                 {
                   "word": "Non",
@@ -5804,7 +5804,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s2_c13_l2",
               "original": "Chi tanto un giorno amò!)",
-              "literal": "Who once loved so much!)",
+              "literal": "Having loved so deeply one day!)",
               "tokens": [
                 {
                   "word": "Chi",
@@ -5858,7 +5858,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s3_c1_l1",
               "original": "Tace la notte! immersa",
-              "literal": "The night is silent! immersed",
+              "literal": "The night is silent! Surely",
               "tokens": [
                 {
                   "word": "Tace",
@@ -5889,7 +5889,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s3_c1_l2",
               "original": "Nel sonno, è certo, la regal Signora;",
-              "literal": "In her sleep, it is certain, the royal Lady;",
+              "literal": "The royal Lady is sunk in sleep;",
               "tokens": [
                 {
                   "word": "Nel",
@@ -5994,7 +5994,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s3_c1_l5",
               "original": "Tu desta sei; mel dice,",
-              "literal": "You are awake; it tells me,",
+              "literal": "You are awake; a trembling ray",
               "tokens": [
                 {
                   "word": "Tu",
@@ -6031,7 +6031,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s3_c1_l6",
               "original": "Da quel verone, tremolante un raggio",
-              "literal": "From that balcony, a ray flickers",
+              "literal": "Of the night lamp from that balcony",
               "tokens": [
                 {
                   "word": "Da",
@@ -6074,7 +6074,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s3_c1_l7",
               "original": "Della notturna lampa...",
-              "literal": "Of the night lamp...",
+              "literal": "Tells me so...",
               "tokens": [
                 {
                   "word": "Della",
@@ -6099,7 +6099,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s3_c1_l8",
               "original": "Ah! l'amorosa fiamma",
-              "literal": "Ah! the loving flame",
+              "literal": "Ah! the flame of love",
               "tokens": [
                 {
                   "word": "Ah",
@@ -6130,7 +6130,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s3_c1_l9",
               "original": "M'arde ogni fibra!...",
-              "literal": "Every fiber of me burns!...",
+              "literal": "Burns every fiber of my being!...",
               "tokens": [
                 {
                   "word": "M",
@@ -6161,7 +6161,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s3_c1_l10",
               "original": "Ch'io ti vegga è d'uopo,",
-              "literal": "It is necessary for me to see you,",
+              "literal": "I must see you,",
               "tokens": [
                 {
                   "word": "Ch",
@@ -6210,7 +6210,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s3_c1_l11",
               "original": "Che tu m'intenda...",
-              "literal": "That you understand me...",
+              "literal": "You must hear me...",
               "tokens": [
                 {
                   "word": "Che",
@@ -6241,7 +6241,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s3_c1_l12",
               "original": "Vengo... A noi supremo",
-              "literal": "I come... To us supreme",
+              "literal": "I am coming... For us this moment",
               "tokens": [
                 {
                   "word": "Vengo",
@@ -6272,7 +6272,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s3_c1_l13",
               "original": "È tal momento...",
-              "literal": "It's such a time...",
+              "literal": "Is supreme...",
               "tokens": [
                 {
                   "word": "È",
@@ -6297,7 +6297,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s3_c1_l14",
               "original": "Il Trovator! Io fremo!",
-              "literal": "The Troubadour! I'm shaking!",
+              "literal": "The Troubadour! I tremble!",
               "tokens": [
                 {
                   "word": "Il",
@@ -6336,7 +6336,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s3_c2_l1",
               "original": "Deserto sulla terra,",
-              "literal": "Forsaken on earth,",
+              "literal": "Forsaken upon the earth,",
               "tokens": [
                 {
                   "word": "Deserto",
@@ -6362,7 +6362,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s3_c2_l2",
               "original": "Col rio destino in guerra",
-              "literal": "With cruel destiny at war",
+              "literal": "At war with cruel fate,",
               "tokens": [
                 {
                   "word": "Col",
@@ -6399,7 +6399,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s3_c2_l3",
               "original": "È sola speme un cor",
-              "literal": "Is a single heart's sole hope",
+              "literal": "One heart is the sole hope",
               "tokens": [
                 {
                   "word": "E",
@@ -6498,7 +6498,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s3_c2_l6",
               "original": "Bello di casta fede,",
-              "literal": "Handsome of chaste faith,",
+              "literal": "Fair with chaste fidelity,",
               "tokens": [
                 {
                   "word": "Bello",
@@ -6529,7 +6529,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s3_c2_l7",
               "original": "E d'ogni re maggior",
-              "literal": "And greater than every king",
+              "literal": "He is greater than any king,",
               "tokens": [
                 {
                   "word": "E",
@@ -6593,7 +6593,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s3_c3_l1",
               "original": "Oh detti!... Oh gelosia!...",
-              "literal": "Oh sayings!... Oh jealousy!...",
+              "literal": "Oh, those words!... Oh, jealousy!...",
               "tokens": [
                 {
                   "word": "Oh",
@@ -6624,7 +6624,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s3_c3_l2",
               "original": "Non m'inganno...",
-              "literal": "I'm not mistaken...",
+              "literal": "I am not mistaken...",
               "tokens": [
                 {
                   "word": "Non",
@@ -6649,7 +6649,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s3_c3_l3",
               "original": "Ella scende!",
-              "literal": "She comes down!",
+              "literal": "She is coming down!",
               "tokens": [
                 {
                   "word": "Ella",
@@ -6710,7 +6710,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s4_c2_l1",
               "original": "(Che far?)",
-              "literal": "(What will I do?)",
+              "literal": "(What to do?)",
               "tokens": [
                 {
                   "word": "Che",
@@ -6762,7 +6762,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s4_c3_l2",
               "original": "È tarda l'ora; io ne contai gl'istanti",
-              "literal": "The hour is late; I counted the moments",
+              "literal": "Is the hour; I counted its moments",
               "tokens": [
                 {
                   "word": "È",
@@ -6817,7 +6817,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s4_c3_l3",
               "original": "Co' palpiti del core!...",
-              "literal": "With heartbeats!...",
+              "literal": "With the beatings of my heart!...",
               "tokens": [
                 {
                   "word": "Co",
@@ -6848,7 +6848,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s4_c3_l4",
               "original": "Alfin ti guida",
-              "literal": "At last guides you",
+              "literal": "At last merciful love",
               "tokens": [
                 {
                   "word": "Alfin",
@@ -6873,7 +6873,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s4_c3_l5",
               "original": "Pietoso amor tra queste braccia...",
-              "literal": "Compassionate love in these arms...",
+              "literal": "Guides you into these arms...",
               "tokens": [
                 {
                   "word": "Pietoso",
@@ -6941,7 +6941,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s4_c3_l7",
               "original": "Infida!...",
-              "literal": "Treacherous!...",
+              "literal": "Faithless woman!...",
               "tokens": [
                 {
                   "word": "Infida",
@@ -6971,7 +6971,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c1_l1",
               "original": "Qual voce!... Ah, dalle tenebre",
-              "literal": "What a voice!... Ah, from the darkness",
+              "literal": "What voice!... Ah, by the darkness",
               "tokens": [
                 {
                   "word": "Qual",
@@ -7008,7 +7008,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c1_l2",
               "original": "Tratta in errore io fui!",
-              "literal": "I was misled!",
+              "literal": "I was led into error!",
               "tokens": [
                 {
                   "word": "Tratta",
@@ -7045,7 +7045,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c1_l3",
               "original": "A te credei rivolgere",
-              "literal": "I thought I was addressing you",
+              "literal": "To you I thought I was addressing",
               "tokens": [
                 {
                   "word": "A",
@@ -7076,7 +7076,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c1_l4",
               "original": "L'accento e non a lui...",
-              "literal": "The accent and not him...",
+              "literal": "My words, and not to him...",
               "tokens": [
                 {
                   "word": "L",
@@ -7119,7 +7119,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c1_l5",
               "original": "A te, che l'alma mia",
-              "literal": "To you, my soul",
+              "literal": "To you, whom my soul",
               "tokens": [
                 {
                   "word": "A",
@@ -7162,7 +7162,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c1_l6",
               "original": "Sol chiede, sol desìa...",
-              "literal": "Only asks, only desires...",
+              "literal": "Alone seeks, alone desires...",
               "tokens": [
                 {
                   "word": "Sol",
@@ -7193,7 +7193,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c1_l7",
               "original": "Io t'amo, il giuro, io t'amo",
-              "literal": "I love you, I swear, I love you",
+              "literal": "I love you, I swear it, I love you",
               "tokens": [
                 {
                   "word": "Io",
@@ -7248,7 +7248,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c1_l8",
               "original": "D'immenso, eterno amor!",
-              "literal": "Of immense, eternal love!",
+              "literal": "With an immense, eternal love!",
               "tokens": [
                 {
                   "word": "D",
@@ -7312,7 +7312,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c3_l1",
               "original": "(Ah, più non bramo!)",
-              "literal": "(Ah, I no longer desire!)",
+              "literal": "(Ah, I ask for nothing more!)",
               "tokens": [
                 {
                   "word": "Ah",
@@ -7349,7 +7349,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c4_l1",
               "original": "Avvampo di furor!",
-              "literal": "Blazing with fury!",
+              "literal": "I blaze with fury!",
               "tokens": [
                 {
                   "word": "Avvampo",
@@ -7423,7 +7423,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c5_l1",
               "original": "(Ohimè!)",
-              "literal": "(Oh dear!)",
+              "literal": "(Oh no!)",
               "tokens": [
                 {
                   "word": "Ohimè",
@@ -7475,7 +7475,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c7_l1",
               "original": "Deh, per pietà!...",
-              "literal": "Oh, for pity's sake!...",
+              "literal": "Ah, for pity's sake!...",
               "tokens": [
                 {
                   "word": "Deh",
@@ -7508,7 +7508,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c8_l1",
               "original": "Ravvisami, Manrico io son.",
-              "literal": "Recognize me, Manrico, I am.",
+              "literal": "Recognize me, I am Manrico.",
               "tokens": [
                 {
                   "word": "Ravvisami",
@@ -7564,7 +7564,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c9_l2",
               "original": "Insano temerario!",
-              "literal": "Insane daredevil!",
+              "literal": "Mad, reckless man!",
               "tokens": [
                 {
                   "word": "Insano",
@@ -7583,7 +7583,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c9_l3",
               "original": "D'Urgel seguace, a morte",
-              "literal": "D'Urgel follower, to death",
+              "literal": "Follower of Urgel, outlawed",
               "tokens": [
                 {
                   "word": "D",
@@ -7620,7 +7620,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c9_l4",
               "original": "Proscritto, ardisci volgerti",
-              "literal": "Proscribed, dare to turn",
+              "literal": "Under sentence of death, you dare turn your steps",
               "tokens": [
                 {
                   "word": "Proscritto",
@@ -7645,7 +7645,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c9_l5",
               "original": "A queste regie porte?",
-              "literal": "At these royal gates?",
+              "literal": "Toward these royal gates?",
               "tokens": [
                 {
                   "word": "A",
@@ -7682,7 +7682,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c10_l1",
               "original": "Che tardi?... or via, le guardie",
-              "literal": "Why do you delay?... come on, the guards",
+              "literal": "Why do you delay?... come now, summon",
               "tokens": [
                 {
                   "word": "Che",
@@ -7725,7 +7725,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c10_l2",
               "original": "Appella, ed il rivale",
-              "literal": "Call, and your rival",
+              "literal": "The guards, and hand over",
               "tokens": [
                 {
                   "word": "Appella",
@@ -7756,7 +7756,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c10_l3",
               "original": "Al ferro del carnefice",
-              "literal": "To the executioner's iron",
+              "literal": "Your rival to the executioner's",
               "tokens": [
                 {
                   "word": "Al",
@@ -7787,7 +7787,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c10_l4",
               "original": "Consegna.",
-              "literal": "Hand over.",
+              "literal": "Blade.",
               "tokens": [
                 {
                   "word": "Consegna",
@@ -7806,7 +7806,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c11_l1",
               "original": "Il tuo fatale istante",
-              "literal": "Your fateful moment",
+              "literal": "Your fatal moment",
               "tokens": [
                 {
                   "word": "Il",
@@ -7837,7 +7837,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c11_l2",
               "original": "Assai più prossimo",
-              "literal": "Much closer",
+              "literal": "Is much closer",
               "tokens": [
                 {
                   "word": "Assai",
@@ -7862,7 +7862,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c11_l3",
               "original": "È, dissennato! Vieni...",
-              "literal": "It's crazy! You come...",
+              "literal": "Than that, madman! Come...",
               "tokens": [
                 {
                   "word": "È",
@@ -7912,7 +7912,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c13_l1",
               "original": "Al mio sdegno vittima",
-              "literal": "To my indignation victim",
+              "literal": "Victim to my wrath,",
               "tokens": [
                 {
                   "word": "Al",
@@ -7943,7 +7943,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c13_l2",
               "original": "È d'uopo ch'io ti sveni...",
-              "literal": "I must slay you...",
+              "literal": "I must kill you...",
               "tokens": [
                 {
                   "word": "È",
@@ -7998,7 +7998,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c14_l1",
               "original": "Oh ciel! t'arresta...",
-              "literal": "Oh heavens! stop!...",
+              "literal": "Oh heaven! stop...",
               "tokens": [
                 {
                   "word": "Oh",
@@ -8054,7 +8054,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c16_l1",
               "original": "Andiam...",
-              "literal": "Let's go...",
+              "literal": "Let us go...",
               "tokens": [
                 {
                   "word": "Andiam",
@@ -8073,7 +8073,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c17_l1",
               "original": "(Che mai farò?",
-              "literal": "(What will I ever do?",
+              "literal": "(What shall I do?",
               "tokens": [
                 {
                   "word": "Che",
@@ -8098,7 +8098,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c17_l2",
               "original": "Un sol mio grido perdere",
-              "literal": "A single cry of mine could ruin",
+              "literal": "A single cry from me",
               "tokens": [
                 {
                   "word": "Un",
@@ -8135,7 +8135,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c17_l3",
               "original": "Lo puote..) M'odi...",
-              "literal": "Him..) Hear me...",
+              "literal": "Could ruin him...) Hear me...",
               "tokens": [
                 {
                   "word": "Lo",
@@ -8187,7 +8187,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c18_l2",
               "original": "Di geloso amor sprezzato",
-              "literal": "Of jealous love scorned",
+              "literal": "Of jealous, scorned love",
               "tokens": [
                 {
                   "word": "Di",
@@ -8219,7 +8219,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c18_l3",
               "original": "Arde in me tremendo il foco!",
-              "literal": "The fire burns tremendously within me!",
+              "literal": "The dreadful fire burns within me!",
               "tokens": [
                 {
                   "word": "Arde",
@@ -8262,7 +8262,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c18_l4",
               "original": "Il tuo sangue, o sciagurato,",
-              "literal": "Your blood, oh wretch,",
+              "literal": "Your blood, you scoundrel,",
               "tokens": [
                 {
                   "word": "Il",
@@ -8299,7 +8299,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c18_l5",
               "original": "Ad estinguerlo fia poco!",
-              "literal": "It won't take much to extinguish it!",
+              "literal": "Would be too little to quench it!",
               "tokens": [
                 {
                   "word": "Ad",
@@ -8330,7 +8330,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c18_l6",
               "original": "Dirgli, o folle, - Io t'amo - ardisti!...",
-              "literal": "To tell him, oh madwoman, \"I love you,\" you dared!...",
+              "literal": "You dared tell him, O madwoman, 'I love you'!...",
               "tokens": [
                 {
                   "word": "Dirgli",
@@ -8379,7 +8379,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c18_l7",
               "original": "Ei più vivere non può...",
-              "literal": "He can't live any longer...",
+              "literal": "He can live no longer...",
               "tokens": [
                 {
                   "word": "Ei",
@@ -8416,7 +8416,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c18_l8",
               "original": "Un accento proferisti",
-              "literal": "An accent you utter",
+              "literal": "You uttered a word",
               "tokens": [
                 {
                   "word": "Un",
@@ -8441,7 +8441,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c18_l9",
               "original": "Che a morir lo condannò!",
-              "literal": "Who condemned him to die!",
+              "literal": "That condemned him to die!",
               "tokens": [
                 {
                   "word": "Che",
@@ -8484,7 +8484,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c19_l1",
               "original": "Un istante almen dia loco",
-              "literal": "Just give us a moment",
+              "literal": "For one moment at least let your anger",
               "tokens": [
                 {
                   "word": "Un",
@@ -8521,7 +8521,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c19_l2",
               "original": "Il tuo sdegno alla ragione...",
-              "literal": "Your disdain for reason...",
+              "literal": "Give way to reason...",
               "tokens": [
                 {
                   "word": "Il",
@@ -8558,7 +8558,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c19_l3",
               "original": "Io, sol io, di tanto foco",
-              "literal": "I, only I, with such fire",
+              "literal": "I, I alone, am, sadly,",
               "tokens": [
                 {
                   "word": "Io",
@@ -8601,7 +8601,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c19_l4",
               "original": "Son, pur troppo, la cagione!",
-              "literal": "Am, alas, the cause!",
+              "literal": "The cause of so much fire!",
               "tokens": [
                 {
                   "word": "Son",
@@ -8638,7 +8638,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c19_l5",
               "original": "Piombi, ah! piombi il tuo furore",
-              "literal": "Let fall, ah! let your fury fall",
+              "literal": "Let your fury fall, ah! let it fall",
               "tokens": [
                 {
                   "word": "Piombi",
@@ -8681,7 +8681,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c19_l6",
               "original": "Sulla rea che t'oltraggiò...",
-              "literal": "On the guilty woman who outraged you...",
+              "literal": "Upon the guilty woman who outraged you...",
               "tokens": [
                 {
                   "word": "Sulla",
@@ -8718,7 +8718,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c19_l7",
               "original": "Vibra il ferro in questo core,",
-              "literal": "Strike the blade into this heart,",
+              "literal": "Strike your blade into this heart,",
               "tokens": [
                 {
                   "word": "Vibra",
@@ -8761,7 +8761,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c19_l8",
               "original": "Che te amar non vuol, né può.",
-              "literal": "Which neither wants to, nor can, love you.",
+              "literal": "Which neither will nor can love you.",
               "tokens": [
                 {
                   "word": "Che",
@@ -8818,7 +8818,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c20_l1",
               "original": "Del superbo vana è l'ira;",
-              "literal": "The anger of the proud is vain;",
+              "literal": "The proud man's rage is vain;",
               "tokens": [
                 {
                   "word": "Del",
@@ -8861,7 +8861,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c20_l2",
               "original": "Ei cadrà da me trafitto.",
-              "literal": "He will fall from me pierced.",
+              "literal": "He will fall pierced by me.",
               "tokens": [
                 {
                   "word": "Ei",
@@ -8898,7 +8898,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c20_l3",
               "original": "Il mortal che amor t'ispira,",
-              "literal": "The mortal that love inspires you,",
+              "literal": "The mortal whom love inspires in you",
               "tokens": [
                 {
                   "word": "Il",
@@ -8941,7 +8941,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c20_l4",
               "original": "Dall'amor fu reso invitto.",
-              "literal": "By love he was made unconquered.",
+              "literal": "Has been made invincible by love.",
               "tokens": [
                 {
                   "word": "Dall",
@@ -8978,7 +8978,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c20_l5",
               "original": "La tua sorte è già compita...",
-              "literal": "Your fate is already cast...",
+              "literal": "Your fate is already sealed...",
               "tokens": [
                 {
                   "word": "La",
@@ -9064,7 +9064,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c20_l7",
               "original": "Il suo core e la tua vita",
-              "literal": "His core and your life",
+              "literal": "Her heart and your life",
               "tokens": [
                 {
                   "word": "Il",
@@ -9113,7 +9113,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c20_l8",
               "original": "Il destino a me serbò!",
-              "literal": "Destiny held for me!",
+              "literal": "Destiny has reserved for me!",
               "tokens": [
                 {
                   "word": "Il",
@@ -9150,7 +9150,7 @@ export const trovatoreAct1: Act = {
             {
               "id": "a1_s5_c20_l9",
               "original": "I due rivali si allontanano con le spade sguainate; Leonora cade, priva di sentimenti",
-              "literal": "The two rivals walk away with drawn swords; Leonora falls, unconscious",
+              "literal": "The two rivals move away with drawn swords; Leonora falls, unconscious.",
               "tokens": [
                 {
                   "word": "I",

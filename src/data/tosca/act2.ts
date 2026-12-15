@@ -22,7 +22,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c1_l1",
               "original": "Tosca è un buon falco!...",
-              "literal": "Tosca is a good falcon!...",
+              "literal": "Tosca is a fine hawk!...",
               "tokens": [
                 {
                   "word": "Tosca",
@@ -60,7 +60,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c1_l2",
               "original": "Certo a quest'ora",
-              "literal": "Of course at this time",
+              "literal": "Surely by this hour",
               "tokens": [
                 {
                   "word": "Certo",
@@ -91,7 +91,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c1_l3",
               "original": "i miei segugi le due prede azzannano!",
-              "literal": "my hounds bite the two preys!",
+              "literal": "my bloodhounds are sinking their teeth into both prey!",
               "tokens": [
                 {
                   "word": "i",
@@ -165,7 +165,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c1_l5",
               "original": "vedrà l'aurora",
-              "literal": "he will see the dawn",
+              "literal": "the dawn will see",
               "tokens": [
                 {
                   "word": "vedrà",
@@ -190,7 +190,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c1_l6",
               "original": "Angelotti e il bel Mario al laccio",
-              "literal": "Angelotti and the handsome Mario in the lasso",
+              "literal": "Angelotti and handsome Mario from the noose",
               "tokens": [
                 {
                   "word": "Angelotti",
@@ -239,7 +239,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c1_l7",
               "original": "pendere.",
-              "literal": "hang.",
+              "literal": "hanging.",
               "tokens": [
                 {
                   "word": "pendere",
@@ -289,7 +289,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c2_l1",
               "original": "Un ciambellan ne uscia",
-              "literal": "A chamberlain comes out",
+              "literal": "A chamberlain went out",
               "tokens": [
                 {
                   "word": "Un",
@@ -320,7 +320,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c2_l2",
               "original": "pur ora in traccia...",
-              "literal": "even now on track...",
+              "literal": "just now in search of her...",
               "tokens": [
                 {
                   "word": "pur",
@@ -359,7 +359,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c3_l1",
               "original": "Apri. - Tarda è la notte...",
-              "literal": "Open. - The night is late...",
+              "literal": "Open it. — The night is late...",
               "tokens": [
                 {
                   "word": "Apri",
@@ -439,7 +439,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c3_l3",
               "original": "e strimpellan gavotte.",
-              "literal": "and they strum gavottes.",
+              "literal": "and they're strumming gavottes.",
               "tokens": [
                 {
                   "word": "e",
@@ -513,7 +513,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c3_l5",
               "original": "le dirai ch'io l'aspetto",
-              "literal": "you will tell her that I am waiting for her",
+              "literal": "tell her that I am waiting for her",
               "tokens": [
                 {
                   "word": "le",
@@ -556,7 +556,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c3_l6",
               "original": "finita la cantata...",
-              "literal": "finished the cantata...",
+              "literal": "once the cantata is over...",
               "tokens": [
                 {
                   "word": "finita",
@@ -581,7 +581,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c3_l7",
               "original": "O meglio...",
-              "literal": "Or rather...",
+              "literal": "Or better...",
               "tokens": [
                 {
                   "word": "O",
@@ -600,7 +600,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c3_l8",
               "original": "Le darai questo biglietto.",
-              "literal": "You will give her this note.",
+              "literal": "Give her this note.",
               "tokens": [
                 {
                   "word": "Le",
@@ -650,7 +650,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c3_l10",
               "original": "torna alla tavola e mescendosi da bere dice:",
-              "literal": "he returns to the table and pours himself a drink and says:",
+              "literal": "he returns to the table and, pouring himself a drink, says:",
               "tokens": [
                 {
                   "word": "torna",
@@ -705,7 +705,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c3_l11",
               "original": "Ella verrà... per amor del suo Mario!",
-              "literal": "She will come... for the love of her Mario!",
+              "literal": "She will come... for love of her Mario!",
               "tokens": [
                 {
                   "word": "Ella",
@@ -754,7 +754,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c3_l12",
               "original": "Per amor del suo Mario... al piacer mio",
-              "literal": "For the love of her Mario... to my pleasure",
+              "literal": "For love of her Mario... to my pleasure",
               "tokens": [
                 {
                   "word": "Per",
@@ -809,7 +809,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c3_l13",
               "original": "s'arrenderà. Tal dei profondi amori,",
-              "literal": "she will surrender. Such of profound loves,",
+              "literal": "she will surrender. Such is the deep misery",
               "tokens": [
                 {
                   "word": "s",
@@ -852,7 +852,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c3_l14",
               "original": "è la profonda miseria. Ha più forte",
-              "literal": "it is profound misery. It has stronger",
+              "literal": "of deep loves. Violent conquest",
               "tokens": [
                 {
                   "word": "è",
@@ -901,7 +901,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c3_l15",
               "original": "sapore la conquista violenta",
-              "literal": "the violent conquest tastes",
+              "literal": "has a stronger flavor",
               "tokens": [
                 {
                   "word": "sapore",
@@ -932,7 +932,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c3_l16",
               "original": "che il mellifluo consenso. Io di sospiri",
-              "literal": "than the mellifluous consensus. I of sighs",
+              "literal": "than honeyed consent. With sighs",
               "tokens": [
                 {
                   "word": "che",
@@ -981,7 +981,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c3_l17",
               "original": "e di lattiginose albe lunari",
-              "literal": "and milky lunar dawns",
+              "literal": "and milky moonlit dawns",
               "tokens": [
                 {
                   "word": "e",
@@ -1018,7 +1018,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c3_l18",
               "original": "poco mi appago. Non so trarre accordi",
-              "literal": "I am little satisfied. I don't know how to draw chords",
+              "literal": "I am little satisfied. I don't know how to pluck chords",
               "tokens": [
                 {
                   "word": "poco",
@@ -1067,7 +1067,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c3_l19",
               "original": "di chitarra, né oroscopo di fior",
-              "literal": "of guitar, nor horoscope of flower",
+              "literal": "on a guitar, or tell fortunes from flowers,",
               "tokens": [
                 {
                   "word": "di",
@@ -1110,7 +1110,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c3_l20",
               "original": "né far l'occhio di pesce,",
-              "literal": "nor make a fish-eye,",
+              "literal": "or make sheep's eyes,",
               "tokens": [
                 {
                   "word": "né",
@@ -1153,7 +1153,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c3_l21",
               "original": "o tubar come tortora!",
-              "literal": "or coo like a dove!",
+              "literal": "or coo like a turtledove!",
               "tokens": [
                 {
                   "word": "o",
@@ -1184,7 +1184,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c3_l22",
               "original": "Bramo. - La cosa bramata",
-              "literal": "I crave. - The desired thing",
+              "literal": "I crave. — The thing craved",
               "tokens": [
                 {
                   "word": "Bramo",
@@ -1215,7 +1215,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c3_l23",
               "original": "perseguo, me ne sazio e via la getto...",
-              "literal": "I pursue it, I get enough of it and I throw it away...",
+              "literal": "I pursue, sate myself with it, and cast it aside...",
               "tokens": [
                 {
                   "word": "perseguo",
@@ -1270,7 +1270,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c3_l24",
               "original": "volto a nuova esca. Dio creò diverse",
-              "literal": "aimed at new bait. God created different",
+              "literal": "turning to new bait. God created diverse",
               "tokens": [
                 {
                   "word": "volto",
@@ -1319,7 +1319,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c3_l25",
               "original": "beltà e vini diversi... Io vo' gustar",
-              "literal": "beauty and different wines... I want to taste",
+              "literal": "beauties and diverse wines... I want to taste",
               "tokens": [
                 {
                   "word": "beltà",
@@ -1368,7 +1368,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c3_l26",
               "original": "quanto più posso dell'opra divina!",
-              "literal": "as much as I can of the divine work!",
+              "literal": "as much as I can of the divine handiwork!",
               "tokens": [
                 {
                   "word": "quanto",
@@ -1452,7 +1452,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s1_c5_l1",
               "original": "Entri. In buon punto!",
-              "literal": "Come in. In good point!",
+              "literal": "Let him in. Just in time!",
               "tokens": [
                 {
                   "word": "Entri",
@@ -1500,7 +1500,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c1_l1",
               "original": "O galantuomo, come andò la caccia?...",
-              "literal": "O gentleman, how did the hunt go?...",
+              "literal": "Well, my good man, how did the hunt go?...",
               "tokens": [
                 {
                   "word": "O",
@@ -1551,7 +1551,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c2_l1",
               "original": "(Sant'Ignazio m'aiuta!)",
-              "literal": "(Saint Ignatius helps me!)",
+              "literal": "(Saint Ignatius help me!)",
               "tokens": [
                 {
                   "word": "Sant'Ignazio",
@@ -1613,7 +1613,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c2_l3",
               "original": "Giunti a un'erma villetta",
-              "literal": "Arrived at a lonely little villa",
+              "literal": "Having reached a lonely little villa",
               "tokens": [
                 {
                   "word": "Giunti",
@@ -1681,7 +1681,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c2_l5",
               "original": "ella v'entrò. N'escì sola ben presto.",
-              "literal": "she entered it. She soon left alone.",
+              "literal": "she went inside. She came out alone very soon.",
               "tokens": [
                 {
                   "word": "ella",
@@ -1761,7 +1761,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c2_l7",
               "original": "il muro del giardin coi miei cagnotti",
-              "literal": "the garden wall with my little dogs",
+              "literal": "the garden wall with my henchmen",
               "tokens": [
                 {
                   "word": "il",
@@ -1810,7 +1810,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c2_l8",
               "original": "e piombo in casa...",
-              "literal": "and I burst into the house...",
+              "literal": "and burst into the house...",
               "tokens": [
                 {
                   "word": "e",
@@ -1847,7 +1847,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c3_l1",
               "original": "Quel bravo Spoletta!",
-              "literal": "That good Spoletta!",
+              "literal": "Good man, Spoletta!",
               "tokens": [
                 {
                   "word": "Quel",
@@ -1880,7 +1880,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c4_l1",
               "original": "Fiuto!... razzolo!... frugo!...",
-              "literal": "Sniff!... scratch!... search!...",
+              "literal": "I sniff!... I rummage!... I search!...",
               "tokens": [
                 {
                   "word": "Fiuto",
@@ -1913,7 +1913,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c5_l1",
               "original": "Ah! L'Angelotti?...",
-              "literal": "Ah! The Angelotti?...",
+              "literal": "Ah! And Angelotti?...",
               "tokens": [
                 {
                   "word": "Ah",
@@ -1944,7 +1944,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c6_l1",
               "original": "Non s'è trovato.",
-              "literal": "He was not found.",
+              "literal": "He wasn't found.",
               "tokens": [
                 {
                   "word": "Non",
@@ -1983,7 +1983,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c7_l1",
               "original": "Ah cane! Ah traditore!",
-              "literal": "Oh dog! Oh traitor!",
+              "literal": "Ah, dog! Ah, traitor!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -2014,7 +2014,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c7_l2",
               "original": "Ceffo di basilisco,",
-              "literal": "Basilisk face,",
+              "literal": "Basilisk-faced wretch,",
               "tokens": [
                 {
                   "word": "Ceffo",
@@ -2079,7 +2079,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c8_l2",
               "original": "C'era il pittor...",
-              "literal": "There was the painter...",
+              "literal": "The painter was there...",
               "tokens": [
                 {
                   "word": "C",
@@ -2188,7 +2188,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c10_l2",
               "original": "Ogni suo gesto,",
-              "literal": "His every gesture,",
+              "literal": "Every gesture of his,",
               "tokens": [
                 {
                   "word": "Ogni",
@@ -2213,7 +2213,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c10_l3",
               "original": "ogni accento tradìa",
-              "literal": "every accent betrays",
+              "literal": "every tone betrayed",
               "tokens": [
                 {
                   "word": "ogni",
@@ -2238,7 +2238,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c10_l4",
               "original": "tal beffarda ironia,",
-              "literal": "such mocking irony,",
+              "literal": "such mocking irony",
               "tokens": [
                 {
                   "word": "tal",
@@ -2263,7 +2263,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c10_l5",
               "original": "ch'io lo trassi in arresto!",
-              "literal": "that I arrested him!",
+              "literal": "that I placed him under arrest!",
               "tokens": [
                 {
                   "word": "ch",
@@ -2314,7 +2314,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c11_l1",
               "original": "Meno male!",
-              "literal": "Thank goodness!",
+              "literal": "Thank goodness for that!",
               "tokens": [
                 {
                   "word": "Meno",
@@ -2366,7 +2366,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c12_l2",
               "original": "TOSCA e CORO INTERNO",
-              "literal": "TOSCA and INTERNAL CHORUS",
+              "literal": "TOSCA and OFFSTAGE CHORUS",
               "tokens": [
                 {
                   "word": "TOSCA",
@@ -2397,7 +2397,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c12_l3",
               "original": "Sale, ascende l'uman cantico,",
-              "literal": "The human song ascends,",
+              "literal": "The human canticle rises, ascends,",
               "tokens": [
                 {
                   "word": "Sale",
@@ -2434,7 +2434,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c12_l4",
               "original": "Varca spazi, varca cieli,",
-              "literal": "Cross spaces, cross skies,",
+              "literal": "crosses spaces, crosses heavens,",
               "tokens": [
                 {
                   "word": "Varca",
@@ -2465,7 +2465,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c12_l5",
               "original": "Per ignoti soli empirei,",
-              "literal": "For unknown empyrean suns,",
+              "literal": "through unknown empyrean suns,",
               "tokens": [
                 {
                   "word": "Per",
@@ -2496,7 +2496,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c12_l6",
               "original": "Profetati dai Vangeli,",
-              "literal": "Prophesied by the Gospels,",
+              "literal": "prophesied by the Gospels,",
               "tokens": [
                 {
                   "word": "Profetati",
@@ -2521,7 +2521,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c12_l7",
               "original": "A te giunge o re dei re,",
-              "literal": "It comes to you, O king of kings,",
+              "literal": "to you it comes, O King of Kings,",
               "tokens": [
                 {
                   "word": "A",
@@ -2570,7 +2570,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c12_l8",
               "original": "Questo canto voli a te.",
-              "literal": "May this song fly to you.",
+              "literal": "may this song fly to you.",
               "tokens": [
                 {
                   "word": "Questo",
@@ -2607,7 +2607,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c12_l9",
               "original": "A te quest'inno voli",
-              "literal": "This hymn flies to you",
+              "literal": "To you may this hymn fly,",
               "tokens": [
                 {
                   "word": "A",
@@ -2675,7 +2675,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c12_l11",
               "original": "Dio che fosti innanzi ai secoli",
-              "literal": "God who was before the ages",
+              "literal": "God who were before the ages,",
               "tokens": [
                 {
                   "word": "Dio",
@@ -2718,7 +2718,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c12_l12",
               "original": "Alle cantiche degli angeli",
-              "literal": "To the songs of the angels",
+              "literal": "with the canticles of the angels",
               "tokens": [
                 {
                   "word": "Alle",
@@ -2749,7 +2749,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c12_l13",
               "original": "Quest'inno di gloria",
-              "literal": "This hymn of glory",
+              "literal": "this hymn of glory",
               "tokens": [
                 {
                   "word": "Quest",
@@ -2780,7 +2780,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c12_l14",
               "original": "Or voli a te!",
-              "literal": "Now fly to you!",
+              "literal": "now flies to you!",
               "tokens": [
                 {
                   "word": "Or",
@@ -2811,7 +2811,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c12_l15",
               "original": "Sale, ascende l'uman cantico,",
-              "literal": "The human song ascends,",
+              "literal": "The human canticle rises, ascends,",
               "tokens": [
                 {
                   "word": "Sale",
@@ -2848,7 +2848,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c12_l16",
               "original": "Varca spazi, varca cieli,",
-              "literal": "Cross spaces, cross skies,",
+              "literal": "crosses spaces, crosses heavens,",
               "tokens": [
                 {
                   "word": "Varca",
@@ -2879,7 +2879,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c12_l17",
               "original": "A te giunge o re dei re.",
-              "literal": "It comes to you, O king of kings.",
+              "literal": "to you it comes, O King of Kings.",
               "tokens": [
                 {
                   "word": "A",
@@ -2936,7 +2936,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c13_l1",
               "original": "Introducete il Cavaliere.",
-              "literal": "Introduce the Knight.",
+              "literal": "Bring in the Cavalier.",
               "tokens": [
                 {
                   "word": "Introducete",
@@ -2980,7 +2980,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c13_l3",
               "original": "a Sciarrone",
-              "literal": "in Sciarrone",
+              "literal": "to Sciarrone",
               "tokens": [
                 {
                   "word": "a",
@@ -2999,7 +2999,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s2_c13_l4",
               "original": "A me",
-              "literal": "To me",
+              "literal": "Summon",
               "tokens": [
                 {
                   "word": "A",
@@ -3105,7 +3105,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c2_l1",
               "original": "Cavalier, vi piaccia accomodarvi...",
-              "literal": "Cavalier, would you like to sit down...",
+              "literal": "Cavalier, please be seated...",
               "tokens": [
                 {
                   "word": "Cavalier",
@@ -3190,7 +3190,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c5_l1",
               "original": "Aspetto.",
-              "literal": "I wait.",
+              "literal": "I am waiting.",
               "tokens": [
                 {
                   "word": "Aspetto",
@@ -3211,7 +3211,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c6_l1",
               "original": "E sia!",
-              "literal": "And so be it!",
+              "literal": "So be it!",
               "tokens": [
                 {
                   "word": "E",
@@ -3230,7 +3230,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c6_l2",
               "original": "V'è noto che un prigione...",
-              "literal": "It is known to you that a prison...",
+              "literal": "Are you aware that a prisoner...",
               "tokens": [
                 {
                   "word": "V",
@@ -3281,7 +3281,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c7_l1",
               "original": "La sua voce!...",
-              "literal": "His voice!...",
+              "literal": "Her voice!...",
               "tokens": [
                 {
                   "word": "La",
@@ -3314,7 +3314,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c8_l1",
               "original": "... v'è noto che un prigione",
-              "literal": "... it is known to you that a prison",
+              "literal": "...are you aware that a prisoner",
               "tokens": [
                 {
                   "word": "v",
@@ -3357,7 +3357,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c8_l2",
               "original": "oggi è fuggito da Castel Sant'Angelo?",
-              "literal": "did he escape from Castel Sant'Angelo today?",
+              "literal": "escaped today from Castel Sant'Angelo?",
               "tokens": [
                 {
                   "word": "oggi",
@@ -3406,7 +3406,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c9_l1",
               "original": "Ignoro.",
-              "literal": "I don't know.",
+              "literal": "I know nothing of it.",
               "tokens": [
                 {
                   "word": "Ignoro",
@@ -3425,7 +3425,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c10_l1",
               "original": "Eppur, si pretende che voi",
-              "literal": "Yet, it is claimed that you",
+              "literal": "And yet it is claimed that you",
               "tokens": [
                 {
                   "word": "Eppur",
@@ -3462,7 +3462,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c10_l2",
               "original": "l'abbiate accolto in Sant'Andrea,",
-              "literal": "you welcomed him into Sant'Andrea,",
+              "literal": "took him in at Sant'Andrea,",
               "tokens": [
                 {
                   "word": "l",
@@ -3499,7 +3499,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c10_l3",
               "original": "provvisto",
-              "literal": "provided",
+              "literal": "provided him",
               "tokens": [
                 {
                   "word": "provvisto",
@@ -3512,7 +3512,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c10_l4",
               "original": "di cibo e di vesti...",
-              "literal": "of food and clothing...",
+              "literal": "with food and clothes...",
               "tokens": [
                 {
                   "word": "di",
@@ -3557,7 +3557,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c11_l1",
               "original": "Menzogna!",
-              "literal": "Lie!",
+              "literal": "A lie!",
               "tokens": [
                 {
                   "word": "Menzogna",
@@ -3578,7 +3578,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c12_l1",
               "original": "... e guidato",
-              "literal": "...and guided",
+              "literal": "...and guided him",
               "tokens": [
                 {
                   "word": "e",
@@ -3597,7 +3597,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c12_l2",
               "original": "ad un vostro podere suburbano...",
-              "literal": "to your suburban farm...",
+              "literal": "to a suburban estate of yours...",
               "tokens": [
                 {
                   "word": "ad",
@@ -3640,7 +3640,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c13_l1",
               "original": "Nego. - Le prove?",
-              "literal": "I deny it. - The evidence?",
+              "literal": "I deny it. — The proof?",
               "tokens": [
                 {
                   "word": "Nego",
@@ -3743,7 +3743,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c15_l2",
               "original": "I vostri sbirri invan frugâr la villa.",
-              "literal": "Your cops searched the villa in vain.",
+              "literal": "Your police searched the villa in vain.",
               "tokens": [
                 {
                   "word": "I",
@@ -3798,7 +3798,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c16_l1",
               "original": "Segno che è ben celato.",
-              "literal": "A sign that it is well hidden.",
+              "literal": "A sign that he is well hidden.",
               "tokens": [
                 {
                   "word": "Segno",
@@ -3841,7 +3841,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c17_l1",
               "original": "Sospetti di spia!",
-              "literal": "Spy suspicions!",
+              "literal": "A spy's suspicions!",
               "tokens": [
                 {
                   "word": "Sospetti",
@@ -3874,7 +3874,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c18_l1",
               "original": "Alle nostre ricerche egli rideva...",
-              "literal": "At our inquiries he laughed...",
+              "literal": "At our searches he laughed...",
               "tokens": [
                 {
                   "word": "Alle",
@@ -3917,7 +3917,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c19_l1",
               "original": "E rido ancor!",
-              "literal": "And I still laugh!",
+              "literal": "And I laugh still!",
               "tokens": [
                 {
                   "word": "E",
@@ -3987,7 +3987,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c20_l2",
               "original": "Badate!",
-              "literal": "Be careful!",
+              "literal": "Watch yourself!",
               "tokens": [
                 {
                   "word": "Badate",
@@ -4000,7 +4000,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c20_l3",
               "original": "Or basta! Rispondete!",
-              "literal": "Enough! Reply!",
+              "literal": "Enough now! Answer!",
               "tokens": [
                 {
                   "word": "Or",
@@ -4081,7 +4081,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c22_l1",
               "original": "Negate avergli dato cibo?",
-              "literal": "Do you deny giving him food?",
+              "literal": "Do you deny having given him food?",
               "tokens": [
                 {
                   "word": "Negate",
@@ -4181,7 +4181,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c26_l1",
               "original": "E asilo nella villa?",
-              "literal": "And asylum in the villa?",
+              "literal": "And shelter at the villa?",
               "tokens": [
                 {
                   "word": "E",
@@ -4212,7 +4212,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c26_l2",
               "original": "E che là sia nascosto?",
-              "literal": "And is it hidden there?",
+              "literal": "And that he is hidden there?",
               "tokens": [
                 {
                   "word": "E",
@@ -4257,7 +4257,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c27_l1",
               "original": "Nego! nego!",
-              "literal": "I deny it! I deny!",
+              "literal": "I deny it! I deny it!",
               "tokens": [
                 {
                   "word": "Nego",
@@ -4284,7 +4284,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c28_l1",
               "original": "Via, Cavaliere, riflettete: saggia",
-              "literal": "Come on, Knight, think: wisely",
+              "literal": "Come, Cavalier, think it over: this",
               "tokens": [
                 {
                   "word": "Via",
@@ -4315,7 +4315,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c28_l2",
               "original": "non è cotesta ostinatezza vostra.",
-              "literal": "It's not this obstinacy of yours.",
+              "literal": "stubbornness of yours is not wise.",
               "tokens": [
                 {
                   "word": "non",
@@ -4352,7 +4352,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c28_l3",
               "original": "Angoscia grande, pronta confessione",
-              "literal": "Great anguish, prompt confession",
+              "literal": "A prompt confession will spare you",
               "tokens": [
                 {
                   "word": "Angoscia",
@@ -4383,7 +4383,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c28_l4",
               "original": "eviterà! Io vi consiglio, dite:",
-              "literal": "will avoid! I advise you, say:",
+              "literal": "great anguish! I advise you, tell me:",
               "tokens": [
                 {
                   "word": "eviterà",
@@ -4420,7 +4420,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c28_l5",
               "original": "dov'è dunque Angelotti?",
-              "literal": "So where is Angelotti?",
+              "literal": "where, then, is Angelotti?",
               "tokens": [
                 {
                   "word": "dov'è",
@@ -4482,7 +4482,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c30_l1",
               "original": "Ancor,",
-              "literal": "Still,",
+              "literal": "Once more,",
               "tokens": [
                 {
                   "word": "Ancor",
@@ -4495,7 +4495,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c30_l2",
               "original": "l'ultima volta: dov'è?",
-              "literal": "last time: where is he?",
+              "literal": "for the last time: where is he?",
               "tokens": [
                 {
                   "word": "l",
@@ -4557,7 +4557,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s3_c32_l1",
               "original": "(O bei tratti di corda!)",
-              "literal": "(O beautiful stretches of rope!)",
+              "literal": "(Oh, a fine bout of the strappado!)",
               "tokens": [
                 {
                   "word": "O",
@@ -4611,7 +4611,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c1_l1",
               "original": "(Eccola!)",
-              "literal": "(Here she is!)",
+              "literal": "(There she is!)",
               "tokens": [
                 {
                   "word": "Eccola",
@@ -4632,7 +4632,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c2_l1",
               "original": "Mario?! tu qui?",
-              "literal": "Mario?! you here?",
+              "literal": "Mario?! You here?",
               "tokens": [
                 {
                   "word": "Mario",
@@ -4665,7 +4665,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c3_l1",
               "original": "(Di quanto là vedesti, taci, o m'uccidi!)",
-              "literal": "(Be silent about what you saw there, or kill me!)",
+              "literal": "(Keep quiet about what you saw there, or you kill me!)",
               "tokens": [
                 {
                   "word": "Di",
@@ -4747,7 +4747,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c4_l2",
               "original": "qual testimone il Giudice vi aspetta.",
-              "literal": "as a witness the Judge awaits you.",
+              "literal": "the Judge awaits you as a witness.",
               "tokens": [
                 {
                   "word": "qual",
@@ -4790,7 +4790,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c4_l3",
               "original": "Pria le forme ordinarie... Indi... ai miei cenni...",
-              "literal": "First the ordinary forms... Then... my signs...",
+              "literal": "First the ordinary formalities... Then... at my signal...",
               "tokens": [
                 {
                   "word": "Pria",
@@ -4853,7 +4853,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c5_l1",
               "original": "Ed or fra noi da buoni amici.",
-              "literal": "And now among us as good friends.",
+              "literal": "And now between us, as good friends.",
               "tokens": [
                 {
                   "word": "Ed",
@@ -4902,7 +4902,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c5_l2",
               "original": "Via quell'aria sgomentata...",
-              "literal": "Away with that dismayed look...",
+              "literal": "Drop that frightened look...",
               "tokens": [
                 {
                   "word": "Via",
@@ -4941,7 +4941,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c6_l1",
               "original": "Sgomento alcun non ho...",
-              "literal": "I'm not at all dismayed...",
+              "literal": "I'm not frightened at all...",
               "tokens": [
                 {
                   "word": "Sgomento",
@@ -5050,7 +5050,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c9_l1",
               "original": "L'Attavanti non era dunque alla villa?",
-              "literal": "So Attavanti wasn't at the villa?",
+              "literal": "So the Attavanti wasn't at the villa?",
               "tokens": [
                 {
                   "word": "L",
@@ -5157,7 +5157,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c11_l2",
               "original": "Ne siete ben sicura?",
-              "literal": "Are you sure about it?",
+              "literal": "Are you quite sure?",
               "tokens": [
                 {
                   "word": "Ne",
@@ -5295,7 +5295,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c15_l1",
               "original": "Quanto fuoco!",
-              "literal": "How much fire!",
+              "literal": "Such passion!",
               "tokens": [
                 {
                   "word": "Quanto",
@@ -5314,7 +5314,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c15_l2",
               "original": "Par che abbiate paura di tradirvi.",
-              "literal": "It seems that you are afraid of betraying yourself.",
+              "literal": "You seem afraid of giving yourself away.",
               "tokens": [
                 {
                   "word": "Par",
@@ -5402,7 +5402,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c16_l1",
               "original": "Nega.",
-              "literal": "Deny.",
+              "literal": "He denies it.",
               "tokens": [
                 {
                   "word": "Nega",
@@ -5423,7 +5423,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c17_l1",
               "original": "Insistiamo.",
-              "literal": "We insist.",
+              "literal": "Let's press on.",
               "tokens": [
                 {
                   "word": "Insistiamo",
@@ -5477,7 +5477,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c19_l1",
               "original": "Lo vedremo, signora.",
-              "literal": "We'll see, ma'am.",
+              "literal": "We shall see, madam.",
               "tokens": [
                 {
                   "word": "Lo",
@@ -5510,7 +5510,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c20_l1",
               "original": "Dunque, per compiacervi, si dovrebbe",
-              "literal": "So, to please you, you should",
+              "literal": "So, to please you, one should",
               "tokens": [
                 {
                   "word": "Dunque",
@@ -5566,7 +5566,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c21_l1",
               "original": "No, ma il vero potrebbe abbreviargli",
-              "literal": "No, but the truth could shorten it",
+              "literal": "No, but the truth might shorten for him",
               "tokens": [
                 {
                   "word": "No",
@@ -5648,7 +5648,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c22_l1",
               "original": "Un'ora penosa? Che vuol dir?",
-              "literal": "A painful hour? What does it mean?",
+              "literal": "A painful hour? What do you mean?",
               "tokens": [
                 {
                   "word": "Un",
@@ -5691,7 +5691,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c22_l2",
               "original": "Che avviene in quella stanza?",
-              "literal": "What happens in that room?",
+              "literal": "What is happening in that room?",
               "tokens": [
                 {
                   "word": "Che",
@@ -5734,7 +5734,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c23_l1",
               "original": "È forza che si adempia",
-              "literal": "It is a force that it is fulfilled",
+              "literal": "The law must be",
               "tokens": [
                 {
                   "word": "È",
@@ -5771,7 +5771,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c23_l2",
               "original": "la legge.",
-              "literal": "the law.",
+              "literal": "carried out.",
               "tokens": [
                 {
                   "word": "la",
@@ -5796,7 +5796,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c24_l1",
               "original": "Oh! Dio!... Che avvien?!!",
-              "literal": "Oh! God!... What's happening?!!",
+              "literal": "Oh! God!... What is happening?!!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -5835,7 +5835,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c25_l1",
               "original": "Legato mani e piè",
-              "literal": "Tied hand and foot",
+              "literal": "Bound hand and foot,",
               "tokens": [
                 {
                   "word": "Legato",
@@ -5866,7 +5866,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c25_l2",
               "original": "il vostro amante ha un cerchio uncinato",
-              "literal": "your lover has a hooked circle",
+              "literal": "your lover has a spiked band",
               "tokens": [
                 {
                   "word": "il",
@@ -5915,7 +5915,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c25_l3",
               "original": "alle tempia,",
-              "literal": "at the temples,",
+              "literal": "around his temples,",
               "tokens": [
                 {
                   "word": "alle",
@@ -5934,7 +5934,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c25_l4",
               "original": "che ad ogni niego ne sprizza sangue",
-              "literal": "that every denial spurts blood",
+              "literal": "which at every denial draws spurting blood",
               "tokens": [
                 {
                   "word": "che",
@@ -6053,7 +6053,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c26_l2",
               "original": "Sogghigno di demone...",
-              "literal": "Demon grin...",
+              "literal": "A demon's sneer...",
               "tokens": [
                 {
                   "word": "Sogghigno",
@@ -6086,7 +6086,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c27_l1",
               "original": "Ahimè!",
-              "literal": "Alas!",
+              "literal": "Ah!",
               "tokens": [
                 {
                   "word": "Ahimè",
@@ -6105,7 +6105,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c28_l1",
               "original": "Un gemito? Pietà, pietà!",
-              "literal": "A moan? Mercy, mercy!",
+              "literal": "A groan? Mercy, mercy!",
               "tokens": [
                 {
                   "word": "Un",
@@ -6142,7 +6142,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c29_l1",
               "original": "Sta in voi di salvarlo.",
-              "literal": "It's up to you to save him.",
+              "literal": "It is in your power to save him.",
               "tokens": [
                 {
                   "word": "Sta",
@@ -6185,7 +6185,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c30_l1",
               "original": "Ebben... ma cessate!",
-              "literal": "Well... but stop!",
+              "literal": "Well then... but stop it!",
               "tokens": [
                 {
                   "word": "Ebben",
@@ -6252,7 +6252,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c32_l1",
               "original": "Tutto?",
-              "literal": "All?",
+              "literal": "Completely?",
               "tokens": [
                 {
                   "word": "Tutto",
@@ -6271,7 +6271,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c33_l1",
               "original": "Tutto.",
-              "literal": "Everything.",
+              "literal": "Completely.",
               "tokens": [
                 {
                   "word": "Tutto",
@@ -6284,7 +6284,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c33_l2",
               "original": "Sciarrone entra di nuovo nella camera della tortura, chiudendo",
-              "literal": "Sciarrone enters the torture chamber again, closing",
+              "literal": "Sciarrone goes back into the torture chamber, closing the door",
               "tokens": [
                 {
                   "word": "Sciarrone",
@@ -6401,7 +6401,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c34_l1",
               "original": "Ch'io lo veda!",
-              "literal": "Let me see it!",
+              "literal": "Let me see him!",
               "tokens": [
                 {
                   "word": "Ch",
@@ -6499,7 +6499,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c38_l1",
               "original": "Ti fanno male",
-              "literal": "They hurt you",
+              "literal": "Are they hurting you",
               "tokens": [
                 {
                   "word": "Ti",
@@ -6524,7 +6524,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c38_l2",
               "original": "ancor?",
-              "literal": "yet?",
+              "literal": "still?",
               "tokens": [
                 {
                   "word": "ancor",
@@ -6543,7 +6543,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c39_l1",
               "original": "No - Coraggio! - Taci! - Sprezzo il dolor!",
-              "literal": "No - Courage! - Shut up! - I despise the pain!",
+              "literal": "No — Courage! — Keep quiet! — I scorn the pain!",
               "tokens": [
                 {
                   "word": "No",
@@ -6594,7 +6594,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c40_l1",
               "original": "Orsù, Tosca, parlate.",
-              "literal": "Come on, Tosca, speak.",
+              "literal": "Come now, Tosca, speak.",
               "tokens": [
                 {
                   "word": "Orsù",
@@ -6627,7 +6627,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c41_l1",
               "original": "Non so nulla!",
-              "literal": "I don't know anything!",
+              "literal": "I know nothing!",
               "tokens": [
                 {
                   "word": "Non",
@@ -6660,7 +6660,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c42_l1",
               "original": "Non vale",
-              "literal": "It doesn't count",
+              "literal": "Was that test",
               "tokens": [
                 {
                   "word": "Non",
@@ -6679,7 +6679,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c42_l2",
               "original": "quella prova? Roberti, ripigliamo...",
-              "literal": "that evidence? Roberti, let's continue...",
+              "literal": "not enough? Roberti, let's resume...",
               "tokens": [
                 {
                   "word": "quella",
@@ -6743,7 +6743,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c44_l1",
               "original": "Voi parlerete?",
-              "literal": "Will you talk?",
+              "literal": "Will you speak?",
               "tokens": [
                 {
                   "word": "Voi",
@@ -6787,7 +6787,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c45_l2",
               "original": "Lo strazi... l'uccidi!",
-              "literal": "You torture him... you kill him!",
+              "literal": "You're tearing him apart... you're killing him!",
               "tokens": [
                 {
                   "word": "Lo",
@@ -6824,7 +6824,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c46_l1",
               "original": "Lo strazia quel vostro",
-              "literal": "That one of yours is heartbreaking",
+              "literal": "Your silence tortures him",
               "tokens": [
                 {
                   "word": "Lo",
@@ -6855,7 +6855,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c46_l2",
               "original": "silenzio assai più.",
-              "literal": "much more silence.",
+              "literal": "far more.",
               "tokens": [
                 {
                   "word": "silenzio",
@@ -6905,7 +6905,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c47_l2",
               "original": "all'orrida pena?",
-              "literal": "to the horrid pain?",
+              "literal": "at this hideous torment?",
               "tokens": [
                 {
                   "word": "all",
@@ -6938,7 +6938,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c48_l1",
               "original": "Mai Tosca alla scena",
-              "literal": "Never was Tosca on stage",
+              "literal": "Never was Tosca on the stage",
               "tokens": [
                 {
                   "word": "Mai",
@@ -6969,7 +6969,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c48_l2",
               "original": "più tragica fu!",
-              "literal": "the more tragic it was!",
+              "literal": "more tragic!",
               "tokens": [
                 {
                   "word": "più",
@@ -7027,7 +7027,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c49_l2",
               "original": "che n'oda i lamenti!",
-              "literal": "who hears their complaints!",
+              "literal": "so she can hear his groans!",
               "tokens": [
                 {
                   "word": "che",
@@ -7070,7 +7070,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c50_l1",
               "original": "Vi sfido!",
-              "literal": "I challenge you!",
+              "literal": "I defy you!",
               "tokens": [
                 {
                   "word": "Vi",
@@ -7097,7 +7097,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c51_l1",
               "original": "Più forte! Più forte!",
-              "literal": "Stronger! Stronger!",
+              "literal": "Harder! Harder!",
               "tokens": [
                 {
                   "word": "Più",
@@ -7134,7 +7134,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c52_l1",
               "original": "Vi sfido!",
-              "literal": "I challenge you!",
+              "literal": "I defy you!",
               "tokens": [
                 {
                   "word": "Vi",
@@ -7205,7 +7205,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c55_l1",
               "original": "Su, via!",
-              "literal": "Come on, go!",
+              "literal": "Come on, out with it!",
               "tokens": [
                 {
                   "word": "Su",
@@ -7232,7 +7232,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c56_l1",
               "original": "Ah! non so nulla!",
-              "literal": "Ah! I don't know anything!",
+              "literal": "Ah! I know nothing!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -7263,7 +7263,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c56_l2",
               "original": "dovrei mentir?",
-              "literal": "should I lie?",
+              "literal": "Should I lie?",
               "tokens": [
                 {
                   "word": "dovrei",
@@ -7290,7 +7290,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c57_l1",
               "original": "Dite dov'è Angelotti? parlate",
-              "literal": "Tell me where is Angelotti? speak",
+              "literal": "Tell me where Angelotti is! Speak,",
               "tokens": [
                 {
                   "word": "Dite",
@@ -7321,7 +7321,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c57_l2",
               "original": "su, via, dove celato sta?",
-              "literal": "come, go, where is he hidden?",
+              "literal": "come on, where is he hiding?",
               "tokens": [
                 {
                   "word": "su",
@@ -7364,7 +7364,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c58_l1",
               "original": "No! - Ah! Più non posso! - Che orror!",
-              "literal": "No! - Ah! I can't anymore! - What horror!",
+              "literal": "No! — Ah! I can't bear it anymore! — What horror!",
               "tokens": [
                 {
                   "word": "No",
@@ -7413,7 +7413,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c58_l2",
               "original": "Cessate il martîr! È troppo il soffrir!",
-              "literal": "Cease the martyrdom! The suffering is too much!",
+              "literal": "Stop the torment! The suffering is too much!",
               "tokens": [
                 {
                   "word": "Cessate",
@@ -7468,7 +7468,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c59_l1",
               "original": "Ahimè!",
-              "literal": "Alas!",
+              "literal": "Ah!",
               "tokens": [
                 {
                   "word": "Ahimè",
@@ -7489,7 +7489,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c60_l1",
               "original": "Mario, consenti",
-              "literal": "Mario, allow me",
+              "literal": "Mario, will you let",
               "tokens": [
                 {
                   "word": "Mario",
@@ -7508,7 +7508,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c60_l2",
               "original": "ch'io parli?",
-              "literal": "that I speak?",
+              "literal": "me speak?",
               "tokens": [
                 {
                   "word": "ch",
@@ -7568,7 +7568,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c62_l1",
               "original": "Ascolta, non posso più...",
-              "literal": "Listen, I can't anymore...",
+              "literal": "Listen, I can't go on...",
               "tokens": [
                 {
                   "word": "Ascolta",
@@ -7605,7 +7605,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c63_l1",
               "original": "Stolta, che sai?... che puoi dir?...",
-              "literal": "Fool, what do you know?... what can you say?...",
+              "literal": "Foolish woman, what do you know?... what could you say?...",
               "tokens": [
                 {
                   "word": "Stolta",
@@ -7656,7 +7656,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c64_l1",
               "original": "Ma fatelo tacere!",
-              "literal": "But keep him quiet!",
+              "literal": "Make him shut up!",
               "tokens": [
                 {
                   "word": "Ma",
@@ -7689,7 +7689,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c65_l1",
               "original": "Che v'ho fatto in vita mia?",
-              "literal": "What have I done to you in my life?",
+              "literal": "What have I ever done to you in my life?",
               "tokens": [
                 {
                   "word": "Che",
@@ -7738,7 +7738,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c65_l2",
               "original": "Son io che così torturate!...",
-              "literal": "It is I who you torture like this!...",
+              "literal": "It is I whom you torture like this!...",
               "tokens": [
                 {
                   "word": "Son",
@@ -7775,7 +7775,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c65_l3",
               "original": "Torturate l'anima...",
-              "literal": "Torture your soul...",
+              "literal": "You torture my soul...",
               "tokens": [
                 {
                   "word": "Torturate",
@@ -7845,7 +7845,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c66_l1",
               "original": "Judex ergo, cum sedebit,",
-              "literal": "Therefore, when the Judge shall sit,",
+              "literal": "When the Judge takes his seat,",
               "tokens": [
                 {
                   "word": "Judex",
@@ -7876,7 +7876,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c66_l2",
               "original": "Quidquid latet apparebit,",
-              "literal": "Whatever is hidden shall appear,",
+              "literal": "whatever is hidden shall appear,",
               "tokens": [
                 {
                   "word": "Quidquid",
@@ -7901,7 +7901,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c66_l3",
               "original": "Nil inultum remanebit.",
-              "literal": "Nothing shall remain unavenged.",
+              "literal": "nothing shall remain unpunished.",
               "tokens": [
                 {
                   "word": "Nil",
@@ -7969,7 +7969,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c68_l1",
               "original": "Là è Angelotti?...",
-              "literal": "Is Angelotti there?...",
+              "literal": "Angelotti is there?...",
               "tokens": [
                 {
                   "word": "Là",
@@ -8050,7 +8050,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c71_l1",
               "original": "E svenuto!",
-              "literal": "He passed out!",
+              "literal": "He has fainted!",
               "tokens": [
                 {
                   "word": "E",
@@ -8090,7 +8090,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c72_l2",
               "original": "Voglio vederlo.",
-              "literal": "I want to see it.",
+              "literal": "I want to see him.",
               "tokens": [
                 {
                   "word": "Voglio",
@@ -8165,7 +8165,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c75_l1",
               "original": "Amore...",
-              "literal": "Love...",
+              "literal": "My love...",
               "tokens": [
                 {
                   "word": "Amore",
@@ -8211,7 +8211,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c77_l1",
               "original": "Quanto hai penato",
-              "literal": "How much you have suffered",
+              "literal": "How you have suffered,",
               "tokens": [
                 {
                   "word": "Quanto",
@@ -8236,7 +8236,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c77_l2",
               "original": "anima mia!.. Ma il giusto",
-              "literal": "my soul!.. But the right",
+              "literal": "my soul!... But a just",
               "tokens": [
                 {
                   "word": "anima",
@@ -8304,7 +8304,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c78_l1",
               "original": "Tosca, hai parlato?",
-              "literal": "Tosca, have you spoken?",
+              "literal": "Tosca, did you speak?",
               "tokens": [
                 {
                   "word": "Tosca",
@@ -8335,7 +8335,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c79_l1",
               "original": "No, amor...",
-              "literal": "No, love...",
+              "literal": "No, my love...",
               "tokens": [
                 {
                   "word": "No",
@@ -8381,7 +8381,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c81_l1",
               "original": "Nel pozzo",
-              "literal": "In the well",
+              "literal": "In the garden",
               "tokens": [
                 {
                   "word": "Nel",
@@ -8400,7 +8400,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c81_l2",
               "original": "del giardino. - Va, Spoletta!",
-              "literal": "of the garden. - Go, Spoletta!",
+              "literal": "well. — Go, Spoletta!",
               "tokens": [
                 {
                   "word": "del",
@@ -8491,7 +8491,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c84_l1",
               "original": "Maledetta!",
-              "literal": "Cursed!",
+              "literal": "Curse you!",
               "tokens": [
                 {
                   "word": "Maledetta",
@@ -8510,7 +8510,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c85_l1",
               "original": "Eccellenza! quali nuove!...",
-              "literal": "Excellency! what new!...",
+              "literal": "Your Excellency! What news!...",
               "tokens": [
                 {
                   "word": "Eccellenza",
@@ -8543,7 +8543,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c86_l1",
               "original": "Che vuol dir quell'aria afflitta?",
-              "literal": "What does that distressed look mean?",
+              "literal": "What does that crestfallen look mean?",
               "tokens": [
                 {
                   "word": "Che",
@@ -8592,7 +8592,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c87_l1",
               "original": "Un messaggio di sconfitta...",
-              "literal": "A message of defeat...",
+              "literal": "A dispatch of defeat...",
               "tokens": [
                 {
                   "word": "Un",
@@ -8629,7 +8629,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c88_l1",
               "original": "Che sconfitta? Come? Dove?",
-              "literal": "What defeat? As? Where?",
+              "literal": "What defeat? How? Where?",
               "tokens": [
                 {
                   "word": "Che",
@@ -8666,7 +8666,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c89_l1",
               "original": "A Marengo...",
-              "literal": "In Marengo...",
+              "literal": "At Marengo...",
               "tokens": [
                 {
                   "word": "A",
@@ -8693,7 +8693,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c90_l1",
               "original": "Tartaruga!",
-              "literal": "Turtle!",
+              "literal": "Slowpoke!",
               "tokens": [
                 {
                   "word": "Tartaruga",
@@ -8712,7 +8712,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c91_l1",
               "original": "Bonaparte è vincitor!",
-              "literal": "Bonaparte is victor!",
+              "literal": "Bonaparte is the victor!",
               "tokens": [
                 {
                   "word": "Bonaparte",
@@ -8764,7 +8764,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c93_l1",
               "original": "No! Melas è in fuga!...",
-              "literal": "No! Melas is on the run!...",
+              "literal": "No! Melas is in retreat!...",
               "tokens": [
                 {
                   "word": "No",
@@ -8859,7 +8859,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c94_l3",
               "original": "che fa gli empi tremar!",
-              "literal": "which makes the wicked tremble!",
+              "literal": "that makes the wicked tremble!",
               "tokens": [
                 {
                   "word": "che",
@@ -8896,7 +8896,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c94_l4",
               "original": "Libertà sorge, crollan tirannidi!",
-              "literal": "Freedom rises, tyrannies collapse!",
+              "literal": "Liberty rises, tyrannies crumble!",
               "tokens": [
                 {
                   "word": "Libertà",
@@ -8927,7 +8927,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c94_l5",
               "original": "Del sofferto martîr",
-              "literal": "Of the suffered martyrdom",
+              "literal": "Over the martyrdom I suffered,",
               "tokens": [
                 {
                   "word": "Del",
@@ -8952,7 +8952,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c94_l6",
               "original": "me vedrai qui gioir...",
-              "literal": "you will see me here rejoicing...",
+              "literal": "you will see me rejoice here...",
               "tokens": [
                 {
                   "word": "me",
@@ -8983,7 +8983,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c94_l7",
               "original": "Il tuo cor trema, o Scarpia, carnefice!",
-              "literal": "Your heart trembles, oh Scarpia, executioner!",
+              "literal": "Your heart trembles, O Scarpia, executioner!",
               "tokens": [
                 {
                   "word": "Il",
@@ -9038,7 +9038,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c95_l1",
               "original": "Mario, taci, pietà di me!",
-              "literal": "Mario, shut up, have mercy on me!",
+              "literal": "Mario, be quiet, have pity on me!",
               "tokens": [
                 {
                   "word": "Mario",
@@ -9083,7 +9083,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c96_l1",
               "original": "Braveggia, urla! - T'affretta",
-              "literal": "Well done, scream! - Hurry up",
+              "literal": "Boast away, scream! — Hurry",
               "tokens": [
                 {
                   "word": "Braveggia",
@@ -9114,7 +9114,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c96_l2",
               "original": "a palesarmi il fondo",
-              "literal": "to reveal the bottom to me",
+              "literal": "to reveal to me the depths",
               "tokens": [
                 {
                   "word": "a",
@@ -9145,7 +9145,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c96_l3",
               "original": "dell'alma ria!",
-              "literal": "of your wicked soul!",
+              "literal": "of your guilty soul!",
               "tokens": [
                 {
                   "word": "dell",
@@ -9170,7 +9170,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c96_l4",
               "original": "Va! - Moribondo,",
-              "literal": "Go! - Dying,",
+              "literal": "Go! — A dying man,",
               "tokens": [
                 {
                   "word": "Va",
@@ -9220,7 +9220,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s4_c96_l6",
               "original": "Portatemelo via!",
-              "literal": "Take it away from me!",
+              "literal": "Take him away!",
               "tokens": [
                 {
                   "word": "Portatemelo",
@@ -9335,7 +9335,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c2_l1",
               "original": "Io?... Voi!",
-              "literal": "Me?... You!",
+              "literal": "I?... You!",
               "tokens": [
                 {
                   "word": "Io",
@@ -9354,7 +9354,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c2_l2",
               "original": "La povera mia cena fu interrotta.",
-              "literal": "My poor dinner was interrupted.",
+              "literal": "My poor supper was interrupted.",
               "tokens": [
                 {
                   "word": "La",
@@ -9397,7 +9397,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c2_l3",
               "original": "Così accasciata?... Via, mia bella",
-              "literal": "So collapsed?... Come on, my beautiful one",
+              "literal": "So downcast?... Come, my lovely",
               "tokens": [
                 {
                   "word": "Così",
@@ -9434,7 +9434,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c2_l4",
               "original": "signora, sedete qui. - Volete che",
-              "literal": "ma'am, sit here. - You want that",
+              "literal": "lady, sit down here. — Do you want us",
               "tokens": [
                 {
                   "word": "signora",
@@ -9471,7 +9471,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c2_l5",
               "original": "cerchiamo insieme il modo di salvarlo?",
-              "literal": "Let's look together for a way to save him?",
+              "literal": "to look together for a way to save him?",
               "tokens": [
                 {
                   "word": "cerchiamo",
@@ -9514,7 +9514,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c2_l6",
               "original": "E allor... sedete... e favelliamo.",
-              "literal": "So... sit down... and let's talk.",
+              "literal": "Then... sit down... and let us talk.",
               "tokens": [
                 {
                   "word": "E",
@@ -9551,7 +9551,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c2_l7",
               "original": "E intanto",
-              "literal": "And in the meantime",
+              "literal": "And meanwhile,",
               "tokens": [
                 {
                   "word": "E",
@@ -9632,7 +9632,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c2_l10",
               "original": "per rincorarvi.",
-              "literal": "to cheer you up.",
+              "literal": "to hearten you.",
               "tokens": [
                 {
                   "word": "per",
@@ -9726,7 +9726,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c6_l1",
               "original": "Già - Mi dicon venal, ma a donna bella",
-              "literal": "Yes - They call me venal, but a beautiful woman",
+              "literal": "Yes — they call me venal, but to a beautiful woman",
               "tokens": [
                 {
                   "word": "Già",
@@ -9781,7 +9781,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c6_l2",
               "original": "non mi vendo a prezzo di moneta.",
-              "literal": "I don't sell myself for the price of money.",
+              "literal": "I don't sell myself for coin.",
               "tokens": [
                 {
                   "word": "non",
@@ -9830,7 +9830,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c6_l3",
               "original": "Se la giurata fede",
-              "literal": "If the sworn faith",
+              "literal": "If I am to betray my sworn duty,",
               "tokens": [
                 {
                   "word": "Se",
@@ -9861,7 +9861,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c6_l4",
               "original": "devo tradir... ne voglio altra mercede.",
-              "literal": "I have to betray... I want more reward.",
+              "literal": "I want another kind of reward.",
               "tokens": [
                 {
                   "word": "devo",
@@ -9904,7 +9904,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c6_l5",
               "original": "Quest'ora io l'attendeva!",
-              "literal": "I was waiting for this hour!",
+              "literal": "I have waited for this hour!",
               "tokens": [
                 {
                   "word": "Quest",
@@ -9941,7 +9941,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c6_l6",
               "original": "Già mi struggea",
-              "literal": "I was already pining",
+              "literal": "Already love for the diva",
               "tokens": [
                 {
                   "word": "Già",
@@ -9966,7 +9966,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c6_l7",
               "original": "l'amor della diva!",
-              "literal": "the love of the diva!",
+              "literal": "was consuming me!",
               "tokens": [
                 {
                   "word": "l",
@@ -9997,7 +9997,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c6_l8",
               "original": "Ma poc'anzi ti mirai",
-              "literal": "But just now I looked at you",
+              "literal": "But just now I beheld you",
               "tokens": [
                 {
                   "word": "Ma",
@@ -10028,7 +10028,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c6_l9",
               "original": "qual non ti vidi mai!",
-              "literal": "what have I never seen you before!",
+              "literal": "as I had never seen you before!",
               "tokens": [
                 {
                   "word": "qual",
@@ -10065,7 +10065,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c6_l10",
               "original": "Quel tuo pianto era lava",
-              "literal": "That cry of yours was lava",
+              "literal": "Those tears of yours were lava",
               "tokens": [
                 {
                   "word": "Quel",
@@ -10102,7 +10102,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c6_l11",
               "original": "ai sensi miei e il tuo sguardo",
-              "literal": "to my senses and your gaze",
+              "literal": "to my senses, and your gaze",
               "tokens": [
                 {
                   "word": "ai",
@@ -10151,7 +10151,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c6_l12",
               "original": "che odio in me dardeggiava,",
-              "literal": "that hatred darted within me,",
+              "literal": "that darted hatred at me",
               "tokens": [
                 {
                   "word": "che",
@@ -10188,7 +10188,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c6_l13",
               "original": "mie brame inferociva!...",
-              "literal": "my fierce desires!...",
+              "literal": "made my desires savage!...",
               "tokens": [
                 {
                   "word": "mie",
@@ -10213,7 +10213,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c6_l14",
               "original": "Agil qual leopardo",
-              "literal": "Agile like a leopard",
+              "literal": "lithe as a leopard,",
               "tokens": [
                 {
                   "word": "Agil",
@@ -10300,7 +10300,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c6_l17",
               "original": "t'ho giurata mia!...",
-              "literal": "I swore you mine!...",
+              "literal": "I swore you'd be mine!...",
               "tokens": [
                 {
                   "word": "t",
@@ -10404,7 +10404,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c9_l1",
               "original": "Piuttosto giù mi avvento!",
-              "literal": "Rather down I come!",
+              "literal": "Sooner I'll throw myself down!",
               "tokens": [
                 {
                   "word": "Piuttosto",
@@ -10443,7 +10443,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c10_l1",
               "original": "In pegno",
-              "literal": "In pledge",
+              "literal": "As a pledge,",
               "tokens": [
                 {
                   "word": "In",
@@ -10507,7 +10507,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c11_l1",
               "original": "Ah! miserabile...",
-              "literal": "Ah! miserable...",
+              "literal": "Ah! Wretch...",
               "tokens": [
                 {
                   "word": "Ah",
@@ -10526,7 +10526,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c11_l2",
               "original": "l'orribile mercato!",
-              "literal": "the horrible market!",
+              "literal": "the hideous bargain!",
               "tokens": [
                 {
                   "word": "l",
@@ -10559,7 +10559,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c12_l1",
               "original": "Violenza non ti farò. Sei libera.",
-              "literal": "I won't do violence to you. You are free.",
+              "literal": "I won't force you. You are free.",
               "tokens": [
                 {
                   "word": "Violenza",
@@ -10621,7 +10621,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c12_l3",
               "original": "Ma è fallace speranza... la Regina",
-              "literal": "But it is a fallacious hope... the Queen",
+              "literal": "But it's a false hope... the Queen",
               "tokens": [
                 {
                   "word": "Ma",
@@ -10664,7 +10664,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c12_l4",
               "original": "farebbe grazia ad un cadavere!",
-              "literal": "It would be graceful to a corpse!",
+              "literal": "would be pardoning a corpse!",
               "tokens": [
                 {
                   "word": "farebbe",
@@ -10767,7 +10767,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c14_l1",
               "original": "Così ti voglio!",
-              "literal": "I want you so!",
+              "literal": "That's how I want you!",
               "tokens": [
                 {
                   "word": "Così",
@@ -10800,7 +10800,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c15_l1",
               "original": "Non toccarmi, demonio!",
-              "literal": "Don't touch me, devil!",
+              "literal": "Don't touch me, demon!",
               "tokens": [
                 {
                   "word": "Non",
@@ -10825,7 +10825,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c15_l2",
               "original": "T'odio, t'odio, abbietto, vile!",
-              "literal": "I hate you, I hate you, abject, vile!",
+              "literal": "I hate you, I hate you, abject, vile man!",
               "tokens": [
                 {
                   "word": "T",
@@ -10876,7 +10876,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c16_l1",
               "original": "Che importa?!",
-              "literal": "Who cares?!",
+              "literal": "What does it matter?!",
               "tokens": [
                 {
                   "word": "Che",
@@ -10895,7 +10895,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c16_l2",
               "original": "Spasimi d'ira... spasimi d'amore!",
-              "literal": "Pangs of anger... pangs of love!",
+              "literal": "Spasms of rage... spasms of love!",
               "tokens": [
                 {
                   "word": "Spasimi",
@@ -11062,7 +11062,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c22_l2",
               "original": "È il tamburo. S'avvia. Guida la scorta",
-              "literal": "It's the drum. He sets off. Lead the escort",
+              "literal": "It's the drum. It's setting out. It leads the final",
               "tokens": [
                 {
                   "word": "È",
@@ -11117,7 +11117,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c22_l3",
               "original": "ultima ai condannati. Il tempo passa!",
-              "literal": "last to the condemned. Time passes!",
+              "literal": "escort for the condemned. Time is passing!",
               "tokens": [
                 {
                   "word": "ultima",
@@ -11160,7 +11160,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c22_l4",
               "original": "Sai... quale oscura opra laggiù si",
-              "literal": "You know... what dark work over there yes",
+              "literal": "Do you know... what dark work is being done",
               "tokens": [
                 {
                   "word": "Sai",
@@ -11203,7 +11203,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c22_l5",
               "original": "compia?",
-              "literal": "complete?",
+              "literal": "down there?",
               "tokens": [
                 {
                   "word": "compia",
@@ -11216,7 +11216,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c22_l6",
               "original": "Là... si drizza un patibolo!...",
-              "literal": "There... a gallows is erected!...",
+              "literal": "There... they're raising a gallows!...",
               "tokens": [
                 {
                   "word": "Là",
@@ -11253,7 +11253,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c22_l7",
               "original": "Al tuo Mario,",
-              "literal": "To your Mario,",
+              "literal": "For your Mario,",
               "tokens": [
                 {
                   "word": "Al",
@@ -11278,7 +11278,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c22_l8",
               "original": "per tuo voler, non resta che un'ora di vita.",
-              "literal": "by your will, there is only one hour left to live.",
+              "literal": "by your own choice, only one hour of life remains.",
               "tokens": [
                 {
                   "word": "per",
@@ -11345,7 +11345,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c22_l9",
               "original": "freddamente si appoggia ad un angolo della tavola, continuando a guardare Tosca.",
-              "literal": "coldly he leans against a corner of the table, continuing to look at Tosca.",
+              "literal": "he coldly leans against a corner of the table, continuing to watch Tosca.",
               "tokens": [
                 {
                   "word": "freddamente",
@@ -11424,7 +11424,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c22_l10",
               "original": "Tosca affranta dal dolore si lascia cadere sul canapè.",
-              "literal": "Tosca, grief-stricken, collapses onto the sofa.",
+              "literal": "Tosca, crushed by grief, sinks onto the sofa.",
               "tokens": [
                 {
                   "word": "Tosca",
@@ -11485,7 +11485,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c22_l11",
               "original": "Freddamente Scarpia va ad appoggiarsi ad un angolo della tavola, si versa del caffè e lo assorbe mentre continua a guardare Tosca.",
-              "literal": "Scarpia coldly goes to lean against a corner of the table, pours himself some coffee and sips it while continuing to look at Tosca.",
+              "literal": "Coldly Scarpia goes to lean against a corner of the table, pours himself some coffee, and sips it while continuing to watch Tosca.",
               "tokens": [
                 {
                   "word": "Freddamente",
@@ -11632,7 +11632,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c23_l1",
               "original": "Vissi d'arte, vissi d'amore,",
-              "literal": "I lived on art, I lived on love,",
+              "literal": "I lived for art, I lived for love,",
               "tokens": [
                 {
                   "word": "Vissi",
@@ -11676,7 +11676,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c23_l2",
               "original": "non feci mai male ad anima viva!...",
-              "literal": "I never hurt a living soul!...",
+              "literal": "I never harmed a living soul!...",
               "tokens": [
                 {
                   "word": "non",
@@ -11725,7 +11725,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c23_l3",
               "original": "Con man furtiva",
-              "literal": "With a furtive hand",
+              "literal": "With a discreet hand,",
               "tokens": [
                 {
                   "word": "Con",
@@ -11837,7 +11837,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c23_l7",
               "original": "ai santi tabernacoli salì.",
-              "literal": "he went up to the holy tabernacles.",
+              "literal": "rose to the holy tabernacles.",
               "tokens": [
                 {
                   "word": "ai",
@@ -11868,7 +11868,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c23_l8",
               "original": "Sempre con fe' sincera",
-              "literal": "Always with sincere faith",
+              "literal": "Always with sincere faith,",
               "tokens": [
                 {
                   "word": "Sempre",
@@ -11930,7 +11930,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c23_l10",
               "original": "Nell'ora del dolore",
-              "literal": "In the hour of pain",
+              "literal": "In the hour of sorrow,",
               "tokens": [
                 {
                   "word": "Nell",
@@ -11961,7 +11961,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c23_l11",
               "original": "perché, perché Signore,",
-              "literal": "why, why Lord,",
+              "literal": "why, why, Lord,",
               "tokens": [
                 {
                   "word": "perché",
@@ -11986,7 +11986,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c23_l12",
               "original": "perché me ne rimuneri così?",
-              "literal": "why do you reward me like this?",
+              "literal": "why do you repay me like this?",
               "tokens": [
                 {
                   "word": "perché",
@@ -12042,7 +12042,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c23_l14",
               "original": "della Madonna al manto,",
-              "literal": "of the Madonna with the mantle,",
+              "literal": "for the Madonna's mantle,",
               "tokens": [
                 {
                   "word": "della",
@@ -12073,7 +12073,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c23_l15",
               "original": "e diedi il canto",
-              "literal": "and I gave the song",
+              "literal": "and I gave my song",
               "tokens": [
                 {
                   "word": "e",
@@ -12104,7 +12104,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c23_l16",
               "original": "agli astri, al ciel, che ne ridean più belli.",
-              "literal": "to the stars, to the sky, which laughed more beautifully.",
+              "literal": "to the stars, to the sky, which smiled more brightly for it.",
               "tokens": [
                 {
                   "word": "agli",
@@ -12165,7 +12165,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c23_l17",
               "original": "Nell'ora del dolore,",
-              "literal": "In the hour of pain,",
+              "literal": "In the hour of sorrow,",
               "tokens": [
                 {
                   "word": "Nell",
@@ -12196,7 +12196,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c23_l18",
               "original": "perché, perché Signore,",
-              "literal": "why, why Lord,",
+              "literal": "why, why, Lord,",
               "tokens": [
                 {
                   "word": "perché",
@@ -12221,7 +12221,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c23_l19",
               "original": "perché me ne rimuneri così?",
-              "literal": "why do you reward me like this?",
+              "literal": "why do you repay me like this?",
               "tokens": [
                 {
                   "word": "perché",
@@ -12287,7 +12287,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c25_l1",
               "original": "Mi vuoi supplice ai tuoi piedi!",
-              "literal": "You want me as a supplicant at your feet!",
+              "literal": "You want me begging at your feet!",
               "tokens": [
                 {
                   "word": "Mi",
@@ -12330,7 +12330,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c25_l2",
               "original": "Vedi,",
-              "literal": "You see,",
+              "literal": "See,",
               "tokens": [
                 {
                   "word": "Vedi",
@@ -12343,7 +12343,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c25_l3",
               "original": "le man giunte io stendo a te!",
-              "literal": "I hold my hands together for you!",
+              "literal": "I stretch out my clasped hands to you!",
               "tokens": [
                 {
                   "word": "le",
@@ -12392,7 +12392,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c25_l4",
               "original": "Ecco... vedi...",
-              "literal": "Here... you see...",
+              "literal": "Here... see...",
               "tokens": [
                 {
                   "word": "Ecco",
@@ -12411,7 +12411,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c25_l5",
               "original": "e mercè d'un tuo detto,",
-              "literal": "and thanks to your saying,",
+              "literal": "and at the mercy of a word from you,",
               "tokens": [
                 {
                   "word": "e",
@@ -12454,7 +12454,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c25_l6",
               "original": "vinta, aspetto...",
-              "literal": "won, I wait...",
+              "literal": "defeated, I wait...",
               "tokens": [
                 {
                   "word": "vinta",
@@ -12479,7 +12479,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c26_l1",
               "original": "Sei troppo bella, Tosca, e troppo",
-              "literal": "You are too beautiful, Tosca, and too much",
+              "literal": "You are too beautiful, Tosca, and too",
               "tokens": [
                 {
                   "word": "Sei",
@@ -12522,7 +12522,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c26_l2",
               "original": "amante.",
-              "literal": "lover.",
+              "literal": "loving.",
               "tokens": [
                 {
                   "word": "amante",
@@ -12535,7 +12535,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c26_l3",
               "original": "Cedo. - A misero prezzo",
-              "literal": "I give in. - At a miserable price",
+              "literal": "I yield. — At a paltry price",
               "tokens": [
                 {
                   "word": "Cedo",
@@ -12566,7 +12566,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c26_l4",
               "original": "tu, a me una vita, io, a te chieggo un istante!",
-              "literal": "you, I ask you for a life, I ask you for a moment!",
+              "literal": "you ask me for a life, I ask you for a moment!",
               "tokens": [
                 {
                   "word": "tu",
@@ -12647,7 +12647,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c27_l1",
               "original": "Va! - Va! - Mi fai ribrezzo!",
-              "literal": "Go! - Go! - You disgust me!",
+              "literal": "Go! — Go! — You disgust me!",
               "tokens": [
                 {
                   "word": "Va",
@@ -12690,7 +12690,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c28_l1",
               "original": "Chi è là?",
-              "literal": "Who is there?",
+              "literal": "Who's there?",
               "tokens": [
                 {
                   "word": "Chi",
@@ -12723,7 +12723,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c29_l1",
               "original": "Eccellenza, l'Angelotti al nostro",
-              "literal": "Excellency, Angelotti to ours",
+              "literal": "Your Excellency, Angelotti killed himself",
               "tokens": [
                 {
                   "word": "Eccellenza",
@@ -12760,7 +12760,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c29_l2",
               "original": "giungere si uccise.",
-              "literal": "arrive and killed himself.",
+              "literal": "when we arrived.",
               "tokens": [
                 {
                   "word": "giungere",
@@ -12791,7 +12791,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c30_l1",
               "original": "Ebbene, lo si appenda",
-              "literal": "Well, hang him",
+              "literal": "Well then, hang him",
               "tokens": [
                 {
                   "word": "Ebbene",
@@ -12902,7 +12902,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c31_l2",
               "original": "È tutto pronto, Eccellenza!",
-              "literal": "Everything is ready, Excellency!",
+              "literal": "Everything is ready, Your Excellency!",
               "tokens": [
                 {
                   "word": "È",
@@ -12998,7 +12998,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c33_l3",
               "original": "Tosca accenna di sì col capo e dalla vergogna piangendo affonda la testa fra i cuscini del canapè.",
-              "literal": "Tosca nods her head and in shame sinks her head into the sofa cushions, crying.",
+              "literal": "Tosca nods yes and, weeping with shame, buries her head in the sofa cushions.",
               "tokens": [
                 {
                   "word": "Tosca",
@@ -13113,7 +13113,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c33_l4",
               "original": "a Spoletta",
-              "literal": "in Spoletta",
+              "literal": "to Spoletta",
               "tokens": [
                 {
                   "word": "a",
@@ -13132,7 +13132,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c33_l5",
               "original": "Odi...",
-              "literal": "Odi...",
+              "literal": "Listen...",
               "tokens": [
                 {
                   "word": "Odi",
@@ -13153,7 +13153,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c34_l1",
               "original": "Ma libero all'istante lo voglio!",
-              "literal": "But free immediately I want it!",
+              "literal": "But I want him freed at once!",
               "tokens": [
                 {
                   "word": "Ma",
@@ -13204,7 +13204,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c35_l1",
               "original": "Occorre simular. Non posso",
-              "literal": "It is necessary to simulate. I cannot",
+              "literal": "We must pretend. I cannot",
               "tokens": [
                 {
                   "word": "Occorre",
@@ -13235,7 +13235,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c35_l2",
               "original": "far grazia aperta. Bisogna che tutti",
-              "literal": "give open grace. We need everyone",
+              "literal": "grant an open pardon. Everyone must",
               "tokens": [
                 {
                   "word": "far",
@@ -13278,7 +13278,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c35_l3",
               "original": "abbian per morto il cavalier.",
-              "literal": "they think the knight is dead.",
+              "literal": "believe the Cavalier is dead.",
               "tokens": [
                 {
                   "word": "abbian",
@@ -13315,7 +13315,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c35_l4",
               "original": "Quest'uomo fido provvederà.",
-              "literal": "This faithful man will provide.",
+              "literal": "This trusted man will see to it.",
               "tokens": [
                 {
                   "word": "Quest",
@@ -13352,7 +13352,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c36_l1",
               "original": "Chi mi assicura?",
-              "literal": "Who insures me?",
+              "literal": "Who guarantees it to me?",
               "tokens": [
                 {
                   "word": "Chi",
@@ -13385,7 +13385,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c37_l1",
               "original": "L'ordin ch'io gli darò voi qui presente.",
-              "literal": "The order I will give him is with you present here.",
+              "literal": "The order I shall give him with you present here.",
               "tokens": [
                 {
                   "word": "L",
@@ -13465,7 +13465,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c37_l3",
               "original": "Ho mutato d'avviso...",
-              "literal": "I've changed my mind...",
+              "literal": "I have changed my mind...",
               "tokens": [
                 {
                   "word": "Ho",
@@ -13496,7 +13496,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c37_l4",
               "original": "Il prigionier sia fucilato.",
-              "literal": "The prisoner is shot.",
+              "literal": "Let the prisoner be shot.",
               "tokens": [
                 {
                   "word": "Il",
@@ -13527,7 +13527,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c37_l5",
               "original": "Attendi...",
-              "literal": "Wait...",
+              "literal": "Pay attention...",
               "tokens": [
                 {
                   "word": "Attendi",
@@ -13540,7 +13540,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c37_l6",
               "original": "Come facemmo col Conte Palmieri...",
-              "literal": "As we did with Count Palmieri...",
+              "literal": "Just as we did with Count Palmieri...",
               "tokens": [
                 {
                   "word": "Come",
@@ -13583,7 +13583,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c38_l1",
               "original": "Un'uccisione...",
-              "literal": "A kill...",
+              "literal": "An execution...",
               "tokens": [
                 {
                   "word": "Un",
@@ -13608,7 +13608,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c39_l1",
               "original": "... simulata!... Come",
-              "literal": "... simulated!... How",
+              "literal": "...a mock one!... Just as",
               "tokens": [
                 {
                   "word": "simulata",
@@ -13627,7 +13627,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c39_l2",
               "original": "avvenne del Palmieri!",
-              "literal": "happened to Palmieri!",
+              "literal": "happened with Palmieri!",
               "tokens": [
                 {
                   "word": "avvenne",
@@ -13652,7 +13652,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c39_l3",
               "original": "Hai ben compreso?",
-              "literal": "Have you understood well?",
+              "literal": "Have you understood clearly?",
               "tokens": [
                 {
                   "word": "Hai",
@@ -13683,7 +13683,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c40_l1",
               "original": "Ho ben compreso.",
-              "literal": "I understood well.",
+              "literal": "I have understood clearly.",
               "tokens": [
                 {
                   "word": "Ho",
@@ -13774,7 +13774,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c43_l1",
               "original": "E sia.",
-              "literal": "And so be it.",
+              "literal": "So be it.",
               "tokens": [
                 {
                   "word": "E",
@@ -13793,7 +13793,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c43_l2",
               "original": "Le darai passo. Bada:",
-              "literal": "You will give her pace. Mind you:",
+              "literal": "Let her pass. Mind:",
               "tokens": [
                 {
                   "word": "Le",
@@ -13824,7 +13824,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c43_l3",
               "original": "all'ora quarta...",
-              "literal": "at the fourth hour...",
+              "literal": "at four o'clock...",
               "tokens": [
                 {
                   "word": "all",
@@ -13948,7 +13948,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c46_l2",
               "original": "Voglio un salvacondotto onde fuggir",
-              "literal": "I want a safe conduct to escape",
+              "literal": "I want a safe-conduct to flee",
               "tokens": [
                 {
                   "word": "Voglio",
@@ -13986,7 +13986,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c46_l3",
               "original": "dallo Stato con lui.",
-              "literal": "from the State with him.",
+              "literal": "the State with him.",
               "tokens": [
                 {
                   "word": "dallo",
@@ -14025,7 +14025,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c47_l1",
               "original": "Partir dunque volete?",
-              "literal": "So do you want to leave?",
+              "literal": "So you wish to leave?",
               "tokens": [
                 {
                   "word": "Partir",
@@ -14091,7 +14091,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c49_l1",
               "original": "Si adempia il voler vostro.",
-              "literal": "May your will be fulfilled.",
+              "literal": "Your wish shall be fulfilled.",
               "tokens": [
                 {
                   "word": "Si",
@@ -14128,7 +14128,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c49_l2",
               "original": "E qual via scegliete?",
-              "literal": "And which path do you choose?",
+              "literal": "And which route do you choose?",
               "tokens": [
                 {
                   "word": "E",
@@ -14261,7 +14261,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c53_l2",
               "original": "ma l'accento voluttuoso si cambia in un grido terribile - Tosca lo ha colpito in pieno petto",
-              "literal": "but the voluptuous accent changes to a terrible scream - Tosca hit him full in the chest",
+              "literal": "but the voluptuous tone turns into a terrible cry — Tosca has stabbed him square in the chest",
               "tokens": [
                 {
                   "word": "ma",
@@ -14383,7 +14383,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c53_l4",
               "original": "Maledetta!",
-              "literal": "Cursed!",
+              "literal": "Curse you!",
               "tokens": [
                 {
                   "word": "Maledetta",
@@ -14456,7 +14456,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c55_l1",
               "original": "Aiuto! muoio!",
-              "literal": "Help! I die!",
+              "literal": "Help! I'm dying!",
               "tokens": [
                 {
                   "word": "Aiuto",
@@ -14502,7 +14502,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c56_l1",
               "original": "Ti soffoca il sangue?",
-              "literal": "Does it choke your blood?",
+              "literal": "Does your blood choke you?",
               "tokens": [
                 {
                   "word": "Ti",
@@ -14570,7 +14570,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c56_l3",
               "original": "M'hai assai torturata!...",
-              "literal": "You tortured me a lot!...",
+              "literal": "You tortured me enough!...",
               "tokens": [
                 {
                   "word": "M",
@@ -14601,7 +14601,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c56_l4",
               "original": "Odi tu ancora? Parla!... Guardami!...",
-              "literal": "Do you still hear? Speak!... Look at me!...",
+              "literal": "Can you still hear? Speak!... Look at me!...",
               "tokens": [
                 {
                   "word": "Odi",
@@ -14677,7 +14677,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c57_l1",
               "original": "Soccorso, aiuto!",
-              "literal": "Rescue, help!",
+              "literal": "Help, help!",
               "tokens": [
                 {
                   "word": "Soccorso",
@@ -14717,7 +14717,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c58_l1",
               "original": "Muori dannato! Muori, Muori!",
-              "literal": "Die damned! Die, Die!",
+              "literal": "Die, damned wretch! Die, die!",
               "tokens": [
                 {
                   "word": "Muori",
@@ -14748,7 +14748,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c58_l2",
               "original": "È morto! Or gli perdono!",
-              "literal": "He's dead! Now I forgive him!",
+              "literal": "He is dead! Now I forgive him!",
               "tokens": [
                 {
                   "word": "È",
@@ -14785,7 +14785,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c58_l3",
               "original": "E avanti a lui tremava tutta Roma!",
-              "literal": "And all of Rome trembled before him!",
+              "literal": "And before him all Rome trembled!",
               "tokens": [
                 {
                   "word": "E",
@@ -14835,7 +14835,7 @@ export const toscaAct2: Act = {
             {
               "id": "a2_s5_c58_l4",
               "original": "si avvia per uscire, ma si pente, va a prendere le due candele che sono sulla mensola a sinistra e le accende al candelabro sulla tavola spegnendo poi questo. Colloca una candela accesa a destra della testa di Scarpia. Mette l'altra candela a sinistra . Cerca di nuovo intorno e vedendo un crocefisso va a staccarlo dalla parete e portandolo religiosamente si inginocchia per posarlo sul petto di Scarpia. Si alza e con grande precauzione esce, richiudendo dietro a sé la porta.",
-              "literal": "she starts to go out, but changes her mind, goes to take the two candles that are on the shelf on the left and lights them from the candelabra on the table, then extinguishing it. She places a lit candle to the right of Scarpia's head. She places the other candle to the left. She searches around again and seeing a crucifix goes to detach it from the wall and carrying it religiously kneels down to place it on Scarpia's chest. She gets up and with great caution goes out, closing the door behind her.",
+              "literal": "she starts to leave, but thinks better of it, goes to take the two candles on the left-hand shelf and lights them from the candelabrum on the table, then extinguishing it. She places one lit candle to the right of Scarpia's head. She puts the other candle on the left. She looks around again and, seeing a crucifix, goes to take it down from the wall and, carrying it devoutly, kneels to lay it on Scarpia's chest. She rises and with great caution exits, closing the door behind her.",
               "tokens": [
                 {
                   "word": "si",

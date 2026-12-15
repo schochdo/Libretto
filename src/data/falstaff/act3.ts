@@ -6397,7 +6397,7 @@ export const falstaffAct3: Act = {
             {
               "id": "a3_s2_c33_l2",
               "original": "Ahimè!",
-              "literal": "Alas!",
+              "literal": "Oh no!",
               "tokens": [
                 {
                   "word": "Ahimè",
@@ -6454,7 +6454,7 @@ export const falstaffAct3: Act = {
             {
               "id": "a3_s2_c36_l1",
               "original": "Ahimè! Fuggiamo!",
-              "literal": "Alas! Let us flee!",
+              "literal": "Oh no! Let's run!",
               "tokens": [
                 {
                   "word": "Ahimè",
@@ -9037,7 +9037,7 @@ export const falstaffAct3: Act = {
             {
               "id": "a3_s2_c75_l1",
               "original": "Ahimè! tu puzzi",
-              "literal": "Alas! you stink",
+              "literal": "Ugh! You stink",
               "tokens": [
                 {
                   "word": "Ahimè",
@@ -13828,7 +13828,7 @@ export const falstaffAct3: Act = {
             {
               "id": "a3_s2_c176_l1",
               "original": "Volgiti e mira quelle ansie leggiadre.",
-              "literal": "Turn around and behold those graceful anxieties.",
+              "literal": "Turn around and look at those graceful anxieties.",
               "tokens": [
                 {
                   "word": "Volgiti",

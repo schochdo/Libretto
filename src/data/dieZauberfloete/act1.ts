@@ -11,7 +11,7 @@ export const dieZauberfloeteAct1: Act = {
       "title": "Zu Hilfe! Zu Hilfe! (Introduktion)",
       "titleTranslation": "To help! To help! (Introduction)",
       "originalDescription": "Tamino im prächtigen Jagdkleide eilt von einem Felsen herunter, eine Schlange verfolgt ihn. Drei verschleierte Damen der Königin der Nacht erscheinen und töten das Ungeheuer.",
-      "description": "Tamino in magnificent hunting attire rushes down from a rock, a serpent pursuing him. Three veiled ladies of the Queen of the Night appear and slay the monster.",
+      "description": "Tamino, in magnificent hunting attire, rushes down from a rock with a serpent pursuing him. Three veiled ladies of the Queen of the Night appear and kill the monster.",
       "cues": [
         {
           "id": "a1_s1_c1",
@@ -7643,7 +7643,7 @@ export const dieZauberfloeteAct1: Act = {
             {
               "id": "a1_s5_c25_l1",
               "original": "Ei! ei! was mag darinnen sein? –",
-              "literal": "Ah! Ah! What may therein be? –",
+              "literal": "Ah! Ah! What could be in there? –",
               "tokens": [
                 {
                   "word": "mag ... sein",
@@ -8170,7 +8170,7 @@ export const dieZauberfloeteAct1: Act = {
             {
               "id": "a1_s6_c6_l1",
               "original": "Das reitzende Mädchen! – Ha, ha, ha!",
-              "literal": "The charming maiden! – Ha, ha, ha!",
+              "literal": "The charming young woman! – Ha, ha, ha!",
               "tokens": [
                 {
                   "word": "reitzende",
@@ -8611,7 +8611,7 @@ export const dieZauberfloeteAct1: Act = {
             {
               "id": "a1_s6_c18_l1",
               "original": "Du kennst ja den üppigen Wanst und seine Weise; das Mädchen aber war klüger als ich dachte.",
-              "literal": "You know the voluptuous paunch and his ways; the maiden, however, was cleverer than I thought.",
+              "literal": "You know the voluptuous paunch and his ways; the young woman, however, was cleverer than I thought.",
               "tokens": [
                 {
                   "word": "üppigen",
@@ -8879,7 +8879,7 @@ export const dieZauberfloeteAct1: Act = {
             {
               "id": "a1_s6_c24_l1",
               "original": "Doch nicht für Pamina? O ihr Götter! da seht Brüder, das Mädchen ist gefangen.",
-              "literal": "Surely not for Pamina? O you gods! Look there, brothers, the maiden is captured.",
+              "literal": "Surely not for Pamina? Oh, you gods! Look there, brothers, the girl is captured.",
               "tokens": [
                 {
                   "word": "Doch nicht",
@@ -9359,7 +9359,7 @@ export const dieZauberfloeteAct1: Act = {
             {
               "id": "a1_s6_c40_l1",
               "original": "Schön Mädchen jung und rein,",
-              "literal": "Beautiful maiden young and pure,",
+              "literal": "Beautiful young girl, pure and fair,",
               "tokens": [
                 {
                   "word": "Schön Mädchen",
@@ -9533,7 +9533,7 @@ export const dieZauberfloeteAct1: Act = {
             {
               "id": "a1_s7_c2_l1",
               "original": "Schön Mädchen, jung und fein, viel weißer noch als Kreide.",
-              "literal": "Fair maiden, young and delicate, much whiter still than chalk.",
+              "literal": "Fair young girl, delicate and much whiter than chalk.",
               "tokens": [
                 {
                   "word": "Schön Mädchen",
@@ -9783,7 +9783,7 @@ export const dieZauberfloeteAct1: Act = {
             {
               "id": "a1_s7_c5_l3",
               "original": "Ah, sieh da! hier ist das schöne Fräulenbild noch. – Du Tochter der nächtlichen Königinn!",
-              "literal": "Ah, look there! Here is the beautiful maiden still. – You daughter of the nocturnal Queen!",
+              "literal": "Ah, look there! Here is the beautiful young woman still. – You daughter of the nocturnal Queen!",
               "tokens": [
                 {
                   "word": "sieh da",
@@ -10572,7 +10572,7 @@ export const dieZauberfloeteAct1: Act = {
             {
               "id": "a1_s7_c25_l1",
               "original": "Das glaube ich dir ohne zu schwören; bist ja ein Fräulenbild. – Wo blieb ich denn?",
-              "literal": "I believe you without you having to swear; you are a maiden after all. – Now, where was I?",
+              "literal": "I believe you without you having to swear; you are a young woman after all. – Now, where was I?",
               "tokens": [
                 {
                   "word": "ohne zu schwören",
@@ -10727,7 +10727,7 @@ export const dieZauberfloeteAct1: Act = {
             {
               "id": "a1_s7_c28_l2",
               "original": "wenn der unbekannte Jüngling oder Prinz, wie er sich nennt, Liebe für mich fühlt, warum säumt er so lange, mich von meinen Fesseln zu befreyen? –",
-              "literal": "if the unknown youth or Prince, as he calls himself, feels love for me, why does he tarry so long in liberating me from my fetters? –",
+              "literal": "if the unknown youth or Prince, as he calls himself, feels love for me, why does he wait so long to free me from my chains? –",
               "tokens": [
                 {
                   "word": "unbekannte",
@@ -11187,7 +11187,7 @@ export const dieZauberfloeteAct1: Act = {
             {
               "id": "a1_s7_c39_l2",
               "original": "Komm, schönes Fräulenbild! du wirst Augen machen, wenn du den schönen Jüngling erblickst.",
-              "literal": "Come, beautiful maiden! You won't believe your eyes when you see that handsome youth!",
+              "literal": "Come, beautiful young lady! You won't believe your eyes when you see that handsome youth!",
               "tokens": [
                 {
                   "word": "Komm",
@@ -11359,7 +11359,7 @@ export const dieZauberfloeteAct1: Act = {
             {
               "id": "a1_s7_c43_l1",
               "original": "Schön's Fräulenbild, wenn dir wieder ein so böser Verdacht aufsteigen sollte, daß ich dich betrügen wollte,",
-              "literal": "Fair maiden, if such an evil suspicion should ever arise in you again that I wanted to deceive you,",
+              "literal": "Fair young lady, if such an evil suspicion should ever arise in you again that I wanted to deceive you,",
               "tokens": [
                 {
                   "word": "Schön's",
@@ -11559,7 +11559,7 @@ export const dieZauberfloeteAct1: Act = {
             {
               "id": "a1_s7_c47_l1",
               "original": "Nicht einmahl ein Mädchen, viel weniger ein Weib! – Ja das ist betrübt! –",
-              "literal": "Not even a maiden, much less a wife! – Yes that is sorrowful! –",
+              "literal": "Not even a girlfriend, much less a wife! – Yes, that is sad! –",
               "tokens": [
                 {
                   "word": "Nicht einmahl",
@@ -14267,7 +14267,7 @@ export const dieZauberfloeteAct1: Act = {
             {
               "id": "a1_s8_c58_l3",
               "original": "hieher kam der Flötenton.",
-              "literal": "hither came the flute tone.",
+              "literal": "the sound of the flute came here.",
               "tokens": [
                 {
                   "word": "hieher",
@@ -14353,7 +14353,7 @@ export const dieZauberfloeteAct1: Act = {
             {
               "id": "a1_s8_c60_l3",
               "original": "Nur herbei mit Stahl und Eisen;",
-              "literal": "Only hither with steel and iron;",
+              "literal": "Bring steel and iron over here;",
               "tokens": [
                 {
                   "word": "herbei",
@@ -14406,7 +14406,7 @@ export const dieZauberfloeteAct1: Act = {
             {
               "id": "a1_s8_c60_l6",
               "original": "Nun herbei mit Band und Stricken,",
-              "literal": "Now hither with ties and ropes,",
+              "literal": "Now bring ties and ropes over here,",
               "tokens": [
                 {
                   "word": "Band",
@@ -14425,7 +14425,7 @@ export const dieZauberfloeteAct1: Act = {
             {
               "id": "a1_s8_c60_l7",
               "original": "he, ihr Sklaven kommt herbei! –",
-              "literal": "hey, you slaves come hither! –",
+              "literal": "hey, you slaves, come here! –",
               "tokens": [
                 {
                   "word": "kommt herbei",
@@ -14466,7 +14466,7 @@ export const dieZauberfloeteAct1: Act = {
             {
               "id": "a1_s8_c62_l1",
               "original": "He! ihr Sklaven kommt herbei!",
-              "literal": "Hey! You slaves come hither!"
+              "literal": "Hey! You slaves, come here!"
             }
           ]
         },
@@ -15494,7 +15494,7 @@ export const dieZauberfloeteAct1: Act = {
             {
               "id": "a1_s8_c82_l1",
               "original": "Nun, stolzer Jüngling; nur hierher!",
-              "literal": "Now, proud youth; just hither!",
+              "literal": "Now, proud youth, come right here!",
               "tokens": [
                 {
                   "word": "stolzer Jüngling",

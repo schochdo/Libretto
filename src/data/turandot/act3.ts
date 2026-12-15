@@ -20,7 +20,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c1_l1",
               "original": "Così comanda Turandot:",
-              "literal": "Thus Turandot commands:",
+              "literal": "Thus commands Turandot:",
               "tokens": [
                 {
                   "word": "Così",
@@ -45,7 +45,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c1_l2",
               "original": "\"Questa notte nessun dorma in Pekino!\"",
-              "literal": "\"No one sleeps in Beijing tonight!\"",
+              "literal": "\"Tonight let no one sleep in Peking!\"",
               "tokens": [
                 {
                   "word": "Questa",
@@ -94,7 +94,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c2_l1",
               "original": "Nessun dorma! Nessun dorma!",
-              "literal": "Nobody sleeps! Nobody sleeps!",
+              "literal": "Let no one sleep! Let no one sleep!",
               "tokens": [
                 {
                   "word": "Nessun",
@@ -132,7 +132,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c3_l1",
               "original": "\"Pena la morte, il nome dell'ignoto",
-              "literal": "\"On pain of death, the name of the unknown",
+              "literal": "\"On pain of death, the stranger's name",
               "tokens": [
                 {
                   "word": "Pena",
@@ -181,7 +181,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c3_l2",
               "original": "sia rivelato prima del mattino!\"",
-              "literal": "let it be revealed before the morning!\"",
+              "literal": "must be revealed before morning!\"",
               "tokens": [
                 {
                   "word": "sia",
@@ -224,7 +224,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c4_l1",
               "original": "Pena la morte! Pena la morte!",
-              "literal": "Under penalty of death! Under penalty of death!",
+              "literal": "On pain of death! On pain of death!",
               "tokens": [
                 {
                   "word": "Pena",
@@ -273,7 +273,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c5_l1",
               "original": "Nessun dorma! Nessun dorma!",
-              "literal": "Nobody sleeps! Nobody sleeps!",
+              "literal": "Let no one sleep! Let no one sleep!",
               "tokens": [
                 {
                   "word": "Nessun",
@@ -305,7 +305,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c5_l2",
               "original": "Tu pure, o Principessa,",
-              "literal": "You too, O Princess,",
+              "literal": "You too, o Princess,",
               "tokens": [
                 {
                   "word": "Tu",
@@ -336,7 +336,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c5_l3",
               "original": "nella tua fredda stanza guardi le stelle",
-              "literal": "in your cold room you look at the stars",
+              "literal": "in your cold chamber gaze at the stars",
               "tokens": [
                 {
                   "word": "nella",
@@ -385,7 +385,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c5_l4",
               "original": "che tremano d'amore e di speranza...",
-              "literal": "who tremble with love and hope...",
+              "literal": "that tremble with love and with hope...",
               "tokens": [
                 {
                   "word": "che",
@@ -434,7 +434,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c5_l5",
               "original": "Ma il mio mistero è chiuso in me,",
-              "literal": "But my mystery is closed within me,",
+              "literal": "But my secret is locked within me,",
               "tokens": [
                 {
                   "word": "Ma",
@@ -489,7 +489,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c5_l6",
               "original": "il nome mio nessun saprà!",
-              "literal": "no one will know my name!",
+              "literal": "no one shall know my name!",
               "tokens": [
                 {
                   "word": "il",
@@ -526,7 +526,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c5_l7",
               "original": "No, no, sulla tua bocca lo dirò,",
-              "literal": "No, no, in your mouth I will say it,",
+              "literal": "No, no, upon your lips I will speak it,",
               "tokens": [
                 {
                   "word": "No",
@@ -575,7 +575,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c5_l8",
               "original": "quando la luce splenderà…",
-              "literal": "when the light shines...",
+              "literal": "when the light shines forth...",
               "tokens": [
                 {
                   "word": "quando",
@@ -692,7 +692,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c6_l1",
               "original": "Il nome suo nessun saprà…",
-              "literal": "No one will know his name…",
+              "literal": "No one shall know his name...",
               "tokens": [
                 {
                   "word": "Il",
@@ -729,7 +729,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c6_l2",
               "original": "E noi dovrem, ahimè, morir, morir!",
-              "literal": "And we must, alas, die, die!",
+              "literal": "And we, sadly, will have to die, to die!",
               "tokens": [
                 {
                   "word": "E",
@@ -778,7 +778,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c7_l1",
               "original": "Dilegua, o notte! Tramontate, stelle!",
-              "literal": "Disappear, oh night! Set, stars!",
+              "literal": "Vanish, o night! Set, you stars!",
               "tokens": [
                 {
                   "word": "Dilegua",
@@ -815,7 +815,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c7_l2",
               "original": "All'alba vincerò! Vincerò!",
-              "literal": "At dawn I will win! I will win!",
+              "literal": "At dawn I shall conquer! I shall conquer!",
               "tokens": [
                 {
                   "word": "All",
@@ -852,7 +852,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c8_l1",
               "original": "Tu che guardi le stelle, abbassa gli occhi…",
-              "literal": "You who look at the stars, lower your eyes...",
+              "literal": "You who gaze at the stars, lower your eyes...",
               "tokens": [
                 {
                   "word": "Tu",
@@ -907,7 +907,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c8_l2",
               "original": "La nostra vita è in tuo potere!",
-              "literal": "Our life is in your power!",
+              "literal": "Our lives are in your hands!",
               "tokens": [
                 {
                   "word": "La",
@@ -962,7 +962,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c9_l1",
               "original": "Udisti il bando? Per le vie di Pekino",
-              "literal": "Did you hear the announcement? Through the streets of Beijing",
+              "literal": "Did you hear the decree? Through the streets of Peking",
               "tokens": [
                 {
                   "word": "Uddisti",
@@ -1017,7 +1017,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c9_l2",
               "original": "ad ogni porta batte la morte e grida:",
-              "literal": "at every door death beats and shouts:",
+              "literal": "at every door death knocks and cries:",
               "tokens": [
                 {
                   "word": "ad",
@@ -1122,7 +1122,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c11_l1",
               "original": "O sangue!",
-              "literal": "O blood!",
+              "literal": "Or blood!",
               "tokens": [
                 {
                   "word": "O",
@@ -1184,7 +1184,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c13_l1",
               "original": "Di' tu che vuoi? È l'amore che cerchi?",
-              "literal": "Say what do you want? Is it love you're looking for?",
+              "literal": "Tell us what you want! Is it love you seek?",
               "tokens": [
                 {
                   "word": "Di",
@@ -1245,7 +1245,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c13_l2",
               "original": "Ebbene, prendi!",
-              "literal": "Well, take it!",
+              "literal": "Well then, take it!",
               "tokens": [
                 {
                   "word": "Ebbene",
@@ -1264,7 +1264,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c13_l3",
               "original": "Guarda, son belle, son belle fra lucenti veli…",
-              "literal": "Look, they are beautiful, they are beautiful between shining veils...",
+              "literal": "Look, they are lovely, lovely beneath shining veils...",
               "tokens": [
                 {
                   "word": "Guarda",
@@ -1325,7 +1325,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c14_l1",
               "original": "Corpi flessuosi…",
-              "literal": "Flexible bodies…",
+              "literal": "Supple bodies...",
               "tokens": [
                 {
                   "word": "Corpi",
@@ -1350,7 +1350,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c15_l1",
               "original": "Tutte ebbrezze e promesse d'amplessi prodigiosi!",
-              "literal": "All exhilaration and promises of prodigious embraces!",
+              "literal": "All raptures and promises of wondrous embraces!",
               "tokens": [
                 {
                   "word": "Tutte",
@@ -1430,7 +1430,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c17_l1",
               "original": "Che vuoi? Ricchezze? Tutti i tesori a te!",
-              "literal": "What do you want? Riches? All treasures to you!",
+              "literal": "What do you want? Riches? All these treasures are yours!",
               "tokens": [
                 {
                   "word": "Che",
@@ -1485,7 +1485,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c17_l2",
               "original": "Rompon la notte nera queste fulgide gemme!",
-              "literal": "Break the black night these shining gems!",
+              "literal": "These radiant gems pierce the black night!",
               "tokens": [
                 {
                   "word": "Rompon",
@@ -1534,7 +1534,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c17_l3",
               "original": "Fuochi azzurri! Verdi splendori!",
-              "literal": "Blue fires! Green splendours!",
+              "literal": "Blue fires! Green splendors!",
               "tokens": [
                 {
                   "word": "Fuochi",
@@ -1565,7 +1565,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c17_l4",
               "original": "Pallidi giacinti! Le vampe rosse dei rubini!",
-              "literal": "Pale hyacinths! The red flames of rubies!",
+              "literal": "Pale jacinths! The red flames of rubies!",
               "tokens": [
                 {
                   "word": "Pallidi",
@@ -1614,7 +1614,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c17_l5",
               "original": "Sono gocciole d'astri!",
-              "literal": "They are drops of stars!",
+              "literal": "They are droplets of stars!",
               "tokens": [
                 {
                   "word": "Sono",
@@ -1645,7 +1645,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c17_l6",
               "original": "Prendi! È tutto tuo!",
-              "literal": "Take it! It's all yours!",
+              "literal": "Take them! It is all yours!",
               "tokens": [
                 {
                   "word": "Prendi",
@@ -1682,7 +1682,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c18_l1",
               "original": "No! Nessuna ricchezza! No!",
-              "literal": "No! No wealth! No!",
+              "literal": "No! No riches! No!",
               "tokens": [
                 {
                   "word": "No",
@@ -1744,7 +1744,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c19_l2",
               "original": "Noi ti farem fuggir e andrai lontano",
-              "literal": "We will make you flee and you will go far away",
+              "literal": "We will help you escape and you will go far away",
               "tokens": [
                 {
                   "word": "Noi",
@@ -1794,7 +1794,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c19_l3",
               "original": "con le stelle verso imperi favolosi!",
-              "literal": "with the stars towards fabulous empires!",
+              "literal": "with the stars toward fabled empires!",
               "tokens": [
                 {
                   "word": "con",
@@ -1843,7 +1843,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c20_l1",
               "original": "Fuggi!",
-              "literal": "Run away!",
+              "literal": "Flee!",
               "tokens": [
                 {
                   "word": "Fuggi",
@@ -1862,7 +1862,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c21_l1",
               "original": "Va' lontano, va' lontano!",
-              "literal": "Go far, go far!",
+              "literal": "Go far away, go far away!",
               "tokens": [
                 {
                   "word": "Va",
@@ -1899,7 +1899,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c22_l1",
               "original": "Fuggi! Va' lontano, e noi ci salviam!",
-              "literal": "Run away! Go far away, and we will be saved!",
+              "literal": "Flee! Go far away, and we are saved!",
               "tokens": [
                 {
                   "word": "Fuggi",
@@ -1997,7 +1997,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c24_l1",
               "original": "Straniero, tu non sai di che cosa è capace la Crudele…",
-              "literal": "Stranger, you don't know what the Cruel is capable of...",
+              "literal": "Stranger, you do not know what the Cruel One is capable of...",
               "tokens": [
                 {
                   "word": "Straniero",
@@ -2076,7 +2076,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c25_l1",
               "original": "Tu non sai quali orrendi martiri la China inventi.",
-              "literal": "You don't know what horrendous tortures China invents.",
+              "literal": "You do not know what hideous tortures China invents.",
               "tokens": [
                 {
                   "word": "Tu",
@@ -2137,7 +2137,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c25_l2",
               "original": "Se tu rimani e non ci sveli il nome siam perduti.",
-              "literal": "If you stay and don't reveal your name to us, we are lost.",
+              "literal": "If you stay and do not reveal the name to us, we are lost.",
               "tokens": [
                 {
                   "word": "Se",
@@ -2210,7 +2210,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c25_l3",
               "original": "L'insonne non perdona!",
-              "literal": "The insomniac does not forgive!",
+              "literal": "The sleepless one does not forgive!",
               "tokens": [
                 {
                   "word": "L",
@@ -2247,7 +2247,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c26_l1",
               "original": "Sarà martirio orrendo!",
-              "literal": "It will be horrendous martyrdom!",
+              "literal": "It will be a hideous martyrdom!",
               "tokens": [
                 {
                   "word": "Sarà",
@@ -2272,7 +2272,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c26_l2",
               "original": "I ferri aguzzi! L'irte ruote!",
-              "literal": "The sharp irons! The bristling wheels!",
+              "literal": "The sharp irons! The spiked wheels!",
               "tokens": [
                 {
                   "word": "I",
@@ -2315,7 +2315,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c26_l3",
               "original": "Il caldo morso delle tenaglie!",
-              "literal": "The hot bite of the tongs!",
+              "literal": "The hot bite of the pincers!",
               "tokens": [
                 {
                   "word": "Il",
@@ -2352,7 +2352,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c26_l4",
               "original": "La morte a sorso a sorso!",
-              "literal": "Death by sip by sip!",
+              "literal": "Death sip by sip!",
               "tokens": [
                 {
                   "word": "La",
@@ -2395,7 +2395,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c26_l5",
               "original": "Non farci morire!",
-              "literal": "Don't let us die!",
+              "literal": "Don't make us die!",
               "tokens": [
                 {
                   "word": "Non",
@@ -2457,7 +2457,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c27_l2",
               "original": "Crollasse il mondo, voglio Turandot!",
-              "literal": "If the world collapses, I want Turandot!",
+              "literal": "Though the world collapse, I want Turandot!",
               "tokens": [
                 {
                   "word": "Crollasse",
@@ -2500,7 +2500,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c28_l1",
               "original": "Non l'avrai! No, non l'avrai!",
-              "literal": "You won't get it! No, you won't get it!",
+              "literal": "You shall not have her! No, you shall not have her!",
               "tokens": [
                 {
                   "word": "Non",
@@ -2549,7 +2549,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c28_l2",
               "original": "Morrai prima di noi! Tu maledetto!",
-              "literal": "You will die before us! You cursed!",
+              "literal": "You will die before we do! You accursed wretch!",
               "tokens": [
                 {
                   "word": "Morrai",
@@ -2592,7 +2592,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c28_l3",
               "original": "Morrai prima di noi, tu spietato, crudele!",
-              "literal": "You will die before us, you ruthless, cruel one!",
+              "literal": "You will die before we do, you pitiless, cruel man!",
               "tokens": [
                 {
                   "word": "Morrai",
@@ -2696,7 +2696,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c29_l1",
               "original": "Eccolo il nome! È qua! È qua!",
-              "literal": "Here's the name! It's here! It's here!",
+              "literal": "Here it is, the name! It's here! It's here!",
               "tokens": [
                 {
                   "word": "Eccolo",
@@ -2751,7 +2751,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c30_l1",
               "original": "Costor non sanno!",
-              "literal": "They don't know!",
+              "literal": "They know nothing!",
               "tokens": [
                 {
                   "word": "Costor",
@@ -2776,7 +2776,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s1_c30_l2",
               "original": "Ignorano il mio nome!",
-              "literal": "They ignore my name!",
+              "literal": "They do not know my name!",
               "tokens": [
                 {
                   "word": "Ignorano",
@@ -2822,7 +2822,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c1_l1",
               "original": "che ier sera parlavano con te!",
-              "literal": "who were talking to you last night!",
+              "literal": "who were speaking with you last night!",
               "tokens": [
                 {
                   "word": "che",
@@ -2871,7 +2871,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c2_l1",
               "original": "Lasciateli!",
-              "literal": "Leave them!",
+              "literal": "Let them go!",
               "tokens": [
                 {
                   "word": "Lasciateli",
@@ -2915,7 +2915,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c3_l2",
               "original": "Dove li avete colti?",
-              "literal": "Where did you get them?",
+              "literal": "Where did you catch them?",
               "tokens": [
                 {
                   "word": "Dove",
@@ -2952,7 +2952,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c4_l1",
               "original": "Mentre erravano là, presso le mura!",
-              "literal": "While they wandered there, near the walls!",
+              "literal": "While they were wandering there, near the walls!",
               "tokens": [
                 {
                   "word": "Mentre",
@@ -3020,7 +3020,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c6_l1",
               "original": "Principessa divina! Il nome dell'ignoto",
-              "literal": "Divine Princess! The name of the unknown",
+              "literal": "Divine Princess! The stranger's name",
               "tokens": [
                 {
                   "word": "Principessa",
@@ -3063,7 +3063,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c6_l2",
               "original": "sta chiuso in queste bocche silenti.",
-              "literal": "it is closed in these silent mouths.",
+              "literal": "is locked inside these silent mouths.",
               "tokens": [
                 {
                   "word": "sta",
@@ -3106,7 +3106,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c6_l3",
               "original": "E abbiamo ferri per schiodar quei denti e uncini",
-              "literal": "And we have irons to loosen those teeth and hooks",
+              "literal": "And we have irons to pry open those teeth, and hooks",
               "tokens": [
                 {
                   "word": "E",
@@ -3167,7 +3167,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c6_l4",
               "original": "abbiamo per strappar quel nome!",
-              "literal": "we have to snatch that name!",
+              "literal": "to tear out that name!",
               "tokens": [
                 {
                   "word": "abbiamo",
@@ -3241,7 +3241,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c8_l1",
               "original": "Il tuo sgomento vede il pallor dell'alba sul mio volto.",
-              "literal": "Your dismay sees the pallor of dawn on my face.",
+              "literal": "Your own dismay sees the pallor of dawn on my face.",
               "tokens": [
                 {
                   "word": "Il",
@@ -3314,7 +3314,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c8_l2",
               "original": "Costor non mi conoscono!",
-              "literal": "Costors don't know me!",
+              "literal": "They do not know me!",
               "tokens": [
                 {
                   "word": "Costor",
@@ -3351,7 +3351,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c9_l1",
               "original": "Vedremo! Su, parla, vecchio!",
-              "literal": "We'll see! Come on, speak up, old man!",
+              "literal": "We shall see! Come on, speak, old man!",
               "tokens": [
                 {
                   "word": "Vedremo",
@@ -3382,7 +3382,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c9_l2",
               "original": "Io voglio ch'egli parli! Il nome!",
-              "literal": "I want him to talk! The name!",
+              "literal": "I want him to speak! The name!",
               "tokens": [
                 {
                   "word": "Io",
@@ -3437,7 +3437,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c10_l1",
               "original": "Il nome che cercate io sola so!",
-              "literal": "I alone know the name you are looking for!",
+              "literal": "The name you seek, I alone know!",
               "tokens": [
                 {
                   "word": "Il",
@@ -3492,7 +3492,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c11_l1",
               "original": "La vita è salva, l'incubo svanì!",
-              "literal": "Life is saved, the nightmare is gone!",
+              "literal": "Our lives are saved, the nightmare has vanished!",
               "tokens": [
                 {
                   "word": "La",
@@ -3590,7 +3590,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c13_l1",
               "original": "Io so il suo nome…",
-              "literal": "I know his name…",
+              "literal": "I know his name...",
               "tokens": [
                 {
                   "word": "Io",
@@ -3627,7 +3627,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c13_l2",
               "original": "M'è suprema delizia tenerlo segreto",
-              "literal": "It is my supreme delight to keep it a secret",
+              "literal": "It is my supreme delight to keep it secret",
               "tokens": [
                 {
                   "word": "M",
@@ -3670,7 +3670,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c13_l3",
               "original": "e possederlo io sola!",
-              "literal": "and I alone possess it!",
+              "literal": "and possess it alone!",
               "tokens": [
                 {
                   "word": "e",
@@ -3707,7 +3707,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c14_l1",
               "original": "Sia legata! Sia straziata!",
-              "literal": "Be tied up! Be heartbroken!",
+              "literal": "Tie her up! Torture her!",
               "tokens": [
                 {
                   "word": "Sia",
@@ -3738,7 +3738,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c14_l2",
               "original": "Perché parli! Perché muoia!",
-              "literal": "Why are you talking! Why die!",
+              "literal": "Make her speak! Make her die!",
               "tokens": [
                 {
                   "word": "Perché",
@@ -3775,7 +3775,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c15_l1",
               "original": "Sconterete le sue lagrime!",
-              "literal": "You will pay for his tears!",
+              "literal": "You will pay for her tears!",
               "tokens": [
                 {
                   "word": "Sconterete",
@@ -3806,7 +3806,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c15_l2",
               "original": "Sconterete i suoi tormenti!",
-              "literal": "You will suffer his torments!",
+              "literal": "You will pay for her torments!",
               "tokens": [
                 {
                   "word": "Sconterete",
@@ -3843,7 +3843,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c16_l1",
               "original": "Tenetelo!",
-              "literal": "Keep it!",
+              "literal": "Hold him back!",
               "tokens": [
                 {
                   "word": "Tenetelo",
@@ -3862,7 +3862,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c17_l1",
               "original": "Signor, non parlerò!",
-              "literal": "Sir, I will not speak!",
+              "literal": "My lord, I will not speak!",
               "tokens": [
                 {
                   "word": "Signor",
@@ -3962,7 +3962,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c21_l1",
               "original": "La tua serva chiede perdono,",
-              "literal": "Your servant asks for forgiveness,",
+              "literal": "Your servant begs forgiveness,",
               "tokens": [
                 {
                   "word": "La",
@@ -3999,7 +3999,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c21_l2",
               "original": "ma obbedir non può! Ah!",
-              "literal": "but he cannot obey! Ah!",
+              "literal": "but she cannot obey! Ah!",
               "tokens": [
                 {
                   "word": "ma",
@@ -4042,7 +4042,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c22_l1",
               "original": "Perché gridi!",
-              "literal": "Why are you shouting!",
+              "literal": "Why are you screaming!",
               "tokens": [
                 {
                   "word": "Perché",
@@ -4067,7 +4067,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c23_l1",
               "original": "Lasciatela!",
-              "literal": "Leave her!",
+              "literal": "Let her go!",
               "tokens": [
                 {
                   "word": "Lasciatela",
@@ -4086,7 +4086,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c24_l1",
               "original": "No, non grido più! Non mi fan male!",
-              "literal": "No, I'm not screaming anymore! They don't hurt me!",
+              "literal": "No, I'm not screaming anymore! They're not hurting me!",
               "tokens": [
                 {
                   "word": "No",
@@ -4141,7 +4141,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c24_l2",
               "original": "No, nessun mi tocca!",
-              "literal": "No, no one touches me!",
+              "literal": "No, no one is touching me!",
               "tokens": [
                 {
                   "word": "No",
@@ -4172,7 +4172,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c24_l3",
               "original": "Stringete, ma chiudetemi la bocca",
-              "literal": "Squeeze, but shut my mouth",
+              "literal": "Tighten the ropes, but gag my mouth",
               "tokens": [
                 {
                   "word": "Stringete",
@@ -4209,7 +4209,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c24_l4",
               "original": "ch'ei non mi senta! Non resisto più!",
-              "literal": "so that he doesn't hear me! I can't resist anymore!",
+              "literal": "so he doesn't hear me! I can't hold out much longer!",
               "tokens": [
                 {
                   "word": "ch",
@@ -4307,7 +4307,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c26_l1",
               "original": "Sia lasciata! Parla!",
-              "literal": "Be left! Speaks!",
+              "literal": "Release her! Speak!",
               "tokens": [
                 {
                   "word": "Sia",
@@ -4338,7 +4338,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c27_l1",
               "original": "Piuttosto morrò!",
-              "literal": "I'd rather die!",
+              "literal": "I would rather die!",
               "tokens": [
                 {
                   "word": "Piuttosto",
@@ -4363,7 +4363,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c28_l1",
               "original": "Chi pose tanta forza nel tuo cuore?",
-              "literal": "Who placed so much strength in your heart?",
+              "literal": "Who placed such strength in your heart?",
               "tokens": [
                 {
                   "word": "Chi",
@@ -4474,7 +4474,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c31_l1",
               "original": "Tanto amore segreto e inconfessato, grande così",
-              "literal": "So much secret and unacknowledged love, so great",
+              "literal": "So much secret and unspoken love, so great",
               "tokens": [
                 {
                   "word": "Tanto",
@@ -4524,7 +4524,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c31_l2",
               "original": "che questi strazi son dolcezze per me",
-              "literal": "that these torments are sweetness for me",
+              "literal": "that these torments are sweetness to me",
               "tokens": [
                 {
                   "word": "che",
@@ -4573,7 +4573,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c31_l3",
               "original": "perché ne faccio dono al mio Signore.",
-              "literal": "because I give it to my Lord as a gift.",
+              "literal": "because I make a gift of them to my Lord.",
               "tokens": [
                 {
                   "word": "perché",
@@ -4622,7 +4622,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c31_l4",
               "original": "Perché, tacendo, io gli do, gli do il tuo amore…",
-              "literal": "Because, by remaining silent, I give him, I give him your love...",
+              "literal": "Because, by keeping silent, I give him, I give him your love...",
               "tokens": [
                 {
                   "word": "Perché",
@@ -4689,7 +4689,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c31_l5",
               "original": "Te gli do, Principessa, e perdo tutto!",
-              "literal": "I give it to you, Princess, and I lose everything!",
+              "literal": "I give you to him, Princess, and I lose everything!",
               "tokens": [
                 {
                   "word": "Te",
@@ -4738,7 +4738,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c31_l6",
               "original": "Persino l'impossibile speranza!",
-              "literal": "Even the impossible hope!",
+              "literal": "Even impossible hope!",
               "tokens": [
                 {
                   "word": "Persino",
@@ -4769,7 +4769,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c31_l7",
               "original": "Legatemi! Straziatemi!",
-              "literal": "Tie me up! Torment me!",
+              "literal": "Bind me! Torture me!",
               "tokens": [
                 {
                   "word": "Legatemi",
@@ -4788,7 +4788,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c31_l8",
               "original": "Tormenti e spasimi date a me,",
-              "literal": "Torments and pangs give me,",
+              "literal": "Give me torments and agonies,",
               "tokens": [
                 {
                   "word": "Tormenti",
@@ -4831,7 +4831,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c31_l9",
               "original": "ah, come offerta suprema del mio amore!",
-              "literal": "ah, as a supreme offering of my love!",
+              "literal": "ah, as the supreme offering of my love!",
               "tokens": [
                 {
                   "word": "ah",
@@ -4886,7 +4886,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c32_l1",
               "original": "Strappatele il segreto!",
-              "literal": "Tease the secret from her!",
+              "literal": "Tear the secret from her!",
               "tokens": [
                 {
                   "word": "Strappatele",
@@ -4917,7 +4917,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c33_l1",
               "original": "Chiamate Pu-Tin-Pao!",
-              "literal": "Call Pu-Tin-Pao!",
+              "literal": "Summon Pu-Tin-Pao!",
               "tokens": [
                 {
                   "word": "Chiamate",
@@ -4942,7 +4942,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c34_l1",
               "original": "No! Maledetto! Maledetto!",
-              "literal": "No! Cursed! Cursed!",
+              "literal": "No! Accursed wretch! Accursed wretch!",
               "tokens": [
                 {
                   "word": "No",
@@ -5022,7 +5022,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c36_l1",
               "original": "Sia messa alla tortura!",
-              "literal": "Let her be tortured!",
+              "literal": "Put her to the torture!",
               "tokens": [
                 {
                   "word": "Sia",
@@ -5059,7 +5059,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c37_l1",
               "original": "Alla tortura! Sì, il boia!",
-              "literal": "To torture! Yes, the executioner!",
+              "literal": "To the torture! Yes, the executioner!",
               "tokens": [
                 {
                   "word": "Alla",
@@ -5096,7 +5096,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c37_l2",
               "original": "Parli! Alla tortura!",
-              "literal": "Speak! To torture!",
+              "literal": "Let her speak! To the torture!",
               "tokens": [
                 {
                   "word": "Parli",
@@ -5127,7 +5127,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c38_l1",
               "original": "Più non resisto! Ho paura di me!",
-              "literal": "I can't resist anymore! I'm scared of myself!",
+              "literal": "I can hold out no longer! I am afraid of myself!",
               "tokens": [
                 {
                   "word": "Più",
@@ -5201,7 +5201,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c39_l1",
               "original": "Parla! Parla!",
-              "literal": "Speak! Speaks!",
+              "literal": "Speak! Speak!",
               "tokens": [
                 {
                   "word": "Parla",
@@ -5251,7 +5251,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c40_l2",
               "original": "Tu che di gel sei cinta,",
-              "literal": "You who are surrounded by gel,",
+              "literal": "You who are girded in ice,",
               "tokens": [
                 {
                   "word": "Tu",
@@ -5295,7 +5295,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c40_l3",
               "original": "da tanta fiamma vinta, l'amerai anche tu!",
-              "literal": "won by such a flame, you will love it too!",
+              "literal": "conquered by so great a flame, you too will love him!",
               "tokens": [
                 {
                   "word": "da",
@@ -5350,7 +5350,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c40_l4",
               "original": "Prima di questa aurora io chiudo stanca gli occhi,",
-              "literal": "Before this dawn I close my eyes tiredly,",
+              "literal": "Before this dawn I weary close my eyes,",
               "tokens": [
                 {
                   "word": "Prima",
@@ -5411,7 +5411,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c40_l5",
               "original": "perché egli vinca ancora…",
-              "literal": "for him to win again…",
+              "literal": "so that he may conquer still...",
               "tokens": [
                 {
                   "word": "perché",
@@ -5442,7 +5442,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c40_l6",
               "original": "Ei vinca ancor! Per non vederlo più!",
-              "literal": "May he win again! To never see it again!",
+              "literal": "May he conquer still! So as never to see him again!",
               "tokens": [
                 {
                   "word": "Ei",
@@ -5497,7 +5497,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c41_l1",
               "original": "Ah! Parla! Parla! Il nome! Il nome!",
-              "literal": "Ah! Speaks! Speaks! The name! The name!",
+              "literal": "Ah! Speak! Speak! The name! The name!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -5552,7 +5552,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c42_l1",
               "original": "Ah! Tu sei morta, o mia piccola Liù!",
-              "literal": "Ah! You are dead, my little Liù!",
+              "literal": "Ah! You are dead, o my little Liù!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -5613,7 +5613,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c43_l1",
               "original": "Liù! Sorgi!",
-              "literal": "Liu! Arise!",
+              "literal": "Liù! Rise!",
               "tokens": [
                 {
                   "word": "Liù",
@@ -5632,7 +5632,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c43_l2",
               "original": "È l'ora chiara d'ogni risveglio.",
-              "literal": "It is the clear hour of every awakening.",
+              "literal": "It is the bright hour of every awakening.",
               "tokens": [
                 {
                   "word": "È",
@@ -5681,7 +5681,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c43_l3",
               "original": "È l'alba, o mia Liù…",
-              "literal": "It's dawn, my Liù...",
+              "literal": "It is dawn, o my Liù...",
               "tokens": [
                 {
                   "word": "È",
@@ -5724,7 +5724,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c43_l4",
               "original": "Apri gli occhi, colomba!",
-              "literal": "Open your eyes, dove!",
+              "literal": "Open your eyes, little dove!",
               "tokens": [
                 {
                   "word": "Apri",
@@ -5761,7 +5761,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c44_l1",
               "original": "Alzati, vecchio! È morta!",
-              "literal": "Get up, old man! She's dead!",
+              "literal": "Get up, old man! She is dead!",
               "tokens": [
                 {
                   "word": "Alzati",
@@ -5798,7 +5798,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c45_l1",
               "original": "Ah! Delitto orrendo! L'espieremo tutti!",
-              "literal": "Ah! Horrible crime! We will all atone for it!",
+              "literal": "Ah! Hideous crime! We shall all pay for it!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -5841,7 +5841,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c45_l2",
               "original": "L'anima offesa si vendicherà!",
-              "literal": "The offended soul will take revenge!",
+              "literal": "Her wronged soul will take vengeance!",
               "tokens": [
                 {
                   "word": "L",
@@ -5884,7 +5884,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c46_l1",
               "original": "Ombra dolente, non farci del male!",
-              "literal": "Sorrowful shadow, do not harm us!",
+              "literal": "Grieving shade, do not harm us!",
               "tokens": [
                 {
                   "word": "Ombra",
@@ -5927,7 +5927,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c46_l2",
               "original": "Ombra sdegnosa, perdona, perdona!",
-              "literal": "Disdainful shadow, forgive, forgive!",
+              "literal": "Indignant shade, forgive, forgive!",
               "tokens": [
                 {
                   "word": "Ombra",
@@ -5964,7 +5964,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c47_l1",
               "original": "Liù… bontà! Liù… dolcezza!",
-              "literal": "Liu... goodness! Liu... sweetie!",
+              "literal": "Liù... goodness! Liù... gentleness!",
               "tokens": [
                 {
                   "word": "Liù",
@@ -5995,7 +5995,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c47_l2",
               "original": "Ah, camminiamo insieme un'altra volta così,",
-              "literal": "Ah, let's walk together like this again,",
+              "literal": "Ah, let us walk together once more like this,",
               "tokens": [
                 {
                   "word": "Ah",
@@ -6093,7 +6093,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c47_l4",
               "original": "Dove vai ben so.",
-              "literal": "I know where you're going.",
+              "literal": "Where you are going I well know.",
               "tokens": [
                 {
                   "word": "Dove",
@@ -6124,7 +6124,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c47_l5",
               "original": "Ed io ti seguirò per posare a te vicino",
-              "literal": "And I will follow you to pose next to you",
+              "literal": "And I will follow you to rest beside you",
               "tokens": [
                 {
                   "word": "Ed",
@@ -6234,7 +6234,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c48_l1",
               "original": "Svegliato s'è qui dentro il vecchio ordigno,",
-              "literal": "Woke up here inside the old device,",
+              "literal": "The old contraption has woken up inside here,",
               "tokens": [
                 {
                   "word": "Svegliato",
@@ -6363,7 +6363,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c48_l4",
               "original": "al vedere la morte non sogghigno!",
-              "literal": "I don't smile when I see death!",
+              "literal": "at the sight of death I do not sneer!",
               "tokens": [
                 {
                   "word": "al",
@@ -6406,7 +6406,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c48_l5",
               "original": "Quella fanciulla spenta pesa",
-              "literal": "That dull girl weighs",
+              "literal": "That lifeless girl weighs",
               "tokens": [
                 {
                   "word": "Quella",
@@ -6437,7 +6437,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c48_l6",
               "original": "sopra il mio cuor come un macigno!",
-              "literal": "above my heart like a boulder!",
+              "literal": "upon my heart like a boulder!",
               "tokens": [
                 {
                   "word": "sopra",
@@ -6492,7 +6492,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c49_l1",
               "original": "Liù, bontà, perdona, perdona!",
-              "literal": "Liu, goodness, forgive, forgive!",
+              "literal": "Liù, goodness, forgive, forgive!",
               "tokens": [
                 {
                   "word": "Liù",
@@ -6523,7 +6523,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c49_l2",
               "original": "Liù, bontà, Liù, dolcezza, dormi!",
-              "literal": "Liù, goodness, Liù, sweetness, sleep!",
+              "literal": "Liù, goodness, Liù, gentleness, sleep!",
               "tokens": [
                 {
                   "word": "Liù",
@@ -6560,7 +6560,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s2_c49_l3",
               "original": "Oblia! Liù! Poesia!",
-              "literal": "Forget! Liu! Poetry!",
+              "literal": "Forget! Liù! Poetry!",
               "tokens": [
                 {
                   "word": "Oblia",
@@ -6600,7 +6600,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c1_l1",
               "original": "Principessa di morte! Principessa di gelo!",
-              "literal": "Princess of Death! Frost Princess!",
+              "literal": "Princess of death! Princess of ice!",
               "tokens": [
                 {
                   "word": "Principessa",
@@ -6749,7 +6749,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c1_l5",
               "original": "quel purissimo sangue che fu sparso per te!",
-              "literal": "that pure blood that was shed for you!",
+              "literal": "at that purest blood that was shed for you!",
               "tokens": [
                 {
                   "word": "quel",
@@ -6810,7 +6810,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c2_l1",
               "original": "Che mai osi, straniero! Cosa umana non sono!",
-              "literal": "What dare you, stranger! What human I am not!",
+              "literal": "What dare you do, stranger! I am no mortal thing!",
               "tokens": [
                 {
                   "word": "Che",
@@ -6920,7 +6920,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c2_l3",
               "original": "Tu stringi il mio freddo velo ma l'anima è lassù!",
-              "literal": "You hold my cold veil but the soul is up there!",
+              "literal": "You clutch my cold veil, but my soul is up above!",
               "tokens": [
                 {
                   "word": "Tu",
@@ -6999,7 +6999,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c3_l1",
               "original": "La tua anima è in alto, ma il tuo corpo è vicino!",
-              "literal": "Your soul is above, but your body is nearby!",
+              "literal": "Your soul is on high, but your body is near!",
               "tokens": [
                 {
                   "word": "La",
@@ -7078,7 +7078,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c3_l2",
               "original": "Con le mani brucianti stringerò",
-              "literal": "With burning hands I will hold",
+              "literal": "With burning hands I will clasp",
               "tokens": [
                 {
                   "word": "Con",
@@ -7115,7 +7115,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c3_l3",
               "original": "i lembi d'oro del tuo manto stellato.",
-              "literal": "the golden edges of your starry mantle.",
+              "literal": "the golden hems of your starry mantle.",
               "tokens": [
                 {
                   "word": "i",
@@ -7170,7 +7170,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c3_l4",
               "original": "La mia bocca fremente premerò su di te…",
-              "literal": "My quivering mouth will press on you…",
+              "literal": "My trembling mouth I will press upon you...",
               "tokens": [
                 {
                   "word": "La",
@@ -7231,7 +7231,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c4_l1",
               "original": "Non profanarmi!",
-              "literal": "Don't desecrate me!",
+              "literal": "Do not profane me!",
               "tokens": [
                 {
                   "word": "Non",
@@ -7256,7 +7256,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c5_l1",
               "original": "Ah, sentirti viva!",
-              "literal": "Ah, to feel alive!",
+              "literal": "Ah, to feel you alive!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -7306,7 +7306,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c7_l1",
               "original": "Il gelo tuo è menzogna!",
-              "literal": "Your coldness is a lie!",
+              "literal": "Your ice is a lie!",
               "tokens": [
                 {
                   "word": "Il",
@@ -7349,7 +7349,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c8_l1",
               "original": "No, mai nessun m'avrà!",
-              "literal": "No, no one will ever have me!",
+              "literal": "No, no one shall ever possess me!",
               "tokens": [
                 {
                   "word": "No",
@@ -7423,7 +7423,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c10_l1",
               "original": "Dell'ava lo strazio non si rinnoverà! Ah, no!",
-              "literal": "The agony of the ancestor will not be renewed! Oh, no!",
+              "literal": "My ancestress's torment shall not be repeated! Ah, no!",
               "tokens": [
                 {
                   "word": "Dell",
@@ -7521,7 +7521,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c12_l1",
               "original": "Non mi toccar, straniero! È un sacrilegio!",
-              "literal": "Don't touch me, stranger! It's sacrilege!",
+              "literal": "Do not touch me, stranger! It is sacrilege!",
               "tokens": [
                 {
                   "word": "Non",
@@ -7650,7 +7650,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c14_l2",
               "original": "Che è mai di me? Perduta!",
-              "literal": "What ever happened to me? Lost!",
+              "literal": "What has become of me? Lost!",
               "tokens": [
                 {
                   "word": "Che",
@@ -7742,7 +7742,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c15_l2",
               "original": "Mio fiore, ti respiro!",
-              "literal": "My flower, I breathe you!",
+              "literal": "My flower, I breathe you in!",
               "tokens": [
                 {
                   "word": "Mio",
@@ -7810,7 +7810,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c15_l4",
               "original": "ah, treman sul mio petto!",
-              "literal": "ah, they tremble on my chest!",
+              "literal": "ah, tremble upon my chest!",
               "tokens": [
                 {
                   "word": "ah",
@@ -7847,7 +7847,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c15_l5",
               "original": "Già ti sento mancare di dolcezza,",
-              "literal": "I already feel you lack sweetness,",
+              "literal": "Already I feel you fainting with sweetness,",
               "tokens": [
                 {
                   "word": "Già",
@@ -7890,7 +7890,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c15_l6",
               "original": "tutta bianca nel tuo manto d'argento...",
-              "literal": "all white in your silver cloak...",
+              "literal": "all white in your silver mantle...",
               "tokens": [
                 {
                   "word": "tutta",
@@ -7945,7 +7945,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c16_l1",
               "original": "Come vincesti?",
-              "literal": "How did you win?",
+              "literal": "How did you conquer?",
               "tokens": [
                 {
                   "word": "Come",
@@ -7989,7 +7989,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c18_l1",
               "original": "È l'alba! Turandot tramonta!",
-              "literal": "It's dawn! Turandot sets!",
+              "literal": "It is dawn! Turandot is setting!",
               "tokens": [
                 {
                   "word": "È",
@@ -8032,7 +8032,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c19_l1",
               "original": "L'alba! Luce e vita! Tutto è puro!",
-              "literal": "The dawn! Light and life! Everything is pure!",
+              "literal": "Dawn! Light and life! Everything is pure!",
               "tokens": [
                 {
                   "word": "L",
@@ -8093,7 +8093,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c20_l1",
               "original": "L'alba! Luce e vita! Principessa,",
-              "literal": "The dawn! Light and life! Princess,",
+              "literal": "Dawn! Light and life! Princess,",
               "tokens": [
                 {
                   "word": "L",
@@ -8179,7 +8179,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c21_l1",
               "original": "È l'alba! E amore nasce col sole!",
-              "literal": "It's dawn! And love is born with the sun!",
+              "literal": "It is dawn! And love is born with the sun!",
               "tokens": [
                 {
                   "word": "È",
@@ -8301,7 +8301,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c23_l1",
               "original": "Che nessun mi veda, la mia gloria è finita!",
-              "literal": "Let no one see me, my glory is over!",
+              "literal": "Let no one see me, my glory is ended!",
               "tokens": [
                 {
                   "word": "Che",
@@ -8368,7 +8368,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c24_l1",
               "original": "No! Essa incomincia!",
-              "literal": "No! It begins!",
+              "literal": "No! It is just beginning!",
               "tokens": [
                 {
                   "word": "No",
@@ -8399,7 +8399,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c25_l1",
               "original": "Onta su me!",
-              "literal": "Shame on me!",
+              "literal": "Shame upon me!",
               "tokens": [
                 {
                   "word": "Onta",
@@ -8467,7 +8467,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c26_l2",
               "original": "nell'incanto del primo bacio, del primo pianto!",
-              "literal": "in the enchantment of the first kiss, of the first cry!",
+              "literal": "in the enchantment of your first kiss, of your first tears!",
               "tokens": [
                 {
                   "word": "nell",
@@ -8528,7 +8528,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c27_l1",
               "original": "Del primo pianto.",
-              "literal": "Of the first cry.",
+              "literal": "Of my first tears.",
               "tokens": [
                 {
                   "word": "Del",
@@ -8553,7 +8553,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c27_l2",
               "original": "Ah! Del primo pianto!",
-              "literal": "Ah! Of the first cry!",
+              "literal": "Ah! Of my first tears!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -8584,7 +8584,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c27_l3",
               "original": "Sì, straniero, quando sei giunto,",
-              "literal": "Yes, stranger, when you came,",
+              "literal": "Yes, stranger, when you arrived,",
               "tokens": [
                 {
                   "word": "Sì",
@@ -8670,7 +8670,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c27_l5",
               "original": "di questo mal supremo.",
-              "literal": "of this supreme evil.",
+              "literal": "of this supreme malady.",
               "tokens": [
                 {
                   "word": "di",
@@ -8701,7 +8701,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c27_l6",
               "original": "Quanti ho visto morire per me!",
-              "literal": "How many have I seen die for me!",
+              "literal": "How many I have seen die for me!",
               "tokens": [
                 {
                   "word": "Quanti",
@@ -8799,7 +8799,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c27_l8",
               "original": "C'era negli occhi tuoi la luce degli eroi.",
-              "literal": "There was the light of heroes in your eyes.",
+              "literal": "There was in your eyes the light of heroes.",
               "tokens": [
                 {
                   "word": "C",
@@ -8860,7 +8860,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c27_l9",
               "original": "C'era negli occhi tuoi la superba certezza.",
-              "literal": "There was superb certainty in your eyes.",
+              "literal": "There was in your eyes proud certainty.",
               "tokens": [
                 {
                   "word": "C",
@@ -9001,7 +9001,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c27_l12",
               "original": "Tormentata e divisa fra due terrori uguali:",
-              "literal": "Tormented and divided between two equal terrors:",
+              "literal": "Tormented and torn between two equal terrors:",
               "tokens": [
                 {
                   "word": "Tormentata",
@@ -9050,7 +9050,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c27_l13",
               "original": "vincerti o esser vinta. E vinta sono!",
-              "literal": "to conquer you or be conquered. And I am conquered!",
+              "literal": "to conquer you or be conquered. And conquered I am!",
               "tokens": [
                 {
                   "word": "vincerti",
@@ -9099,7 +9099,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c27_l14",
               "original": "Ah! Vinta, più che dall'alta prova,",
-              "literal": "Ah! Won, more than by the high test,",
+              "literal": "Ah! Conquered, more than by the lofty trial,",
               "tokens": [
                 {
                   "word": "Ah",
@@ -9148,7 +9148,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c27_l15",
               "original": "da questa febbre che mi vien da te!",
-              "literal": "from this fever that comes from you!",
+              "literal": "by this fever that comes to me from you!",
               "tokens": [
                 {
                   "word": "da",
@@ -9209,7 +9209,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c28_l1",
               "original": "Sei mia! Mia!",
-              "literal": "You are mine! My!",
+              "literal": "You are mine! Mine!",
               "tokens": [
                 {
                   "word": "Sei",
@@ -9240,7 +9240,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c29_l1",
               "original": "Questo chiedevi. Ora lo sai.",
-              "literal": "This is what you asked. Now you know.",
+              "literal": "This is what you asked for. Now you know it.",
               "tokens": [
                 {
                   "word": "Questo",
@@ -9277,7 +9277,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c29_l2",
               "original": "Più grande vittoria non voler!",
-              "literal": "Greater victory not to want!",
+              "literal": "Do not wish for a greater victory!",
               "tokens": [
                 {
                   "word": "Più",
@@ -9314,7 +9314,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c29_l3",
               "original": "Parti, straniero, col tuo mister!",
-              "literal": "Leave, stranger, with your mystery!",
+              "literal": "Depart, stranger, with your mystery!",
               "tokens": [
                 {
                   "word": "Parti",
@@ -9357,7 +9357,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c30_l1",
               "original": "Il mio mistero? Non ne ho più!",
-              "literal": "My mystery? I don't have any more!",
+              "literal": "My mystery? I have none left!",
               "tokens": [
                 {
                   "word": "Il",
@@ -9406,7 +9406,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c30_l2",
               "original": "Sei mia! Tu che tremi se ti sfioro!",
-              "literal": "You are mine! You who tremble if I touch you!",
+              "literal": "You are mine! You who tremble if I brush against you!",
               "tokens": [
                 {
                   "word": "Sei",
@@ -9461,7 +9461,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c30_l3",
               "original": "Tu che sbianchi se ti bacio puoi perdermi se vuoi!",
-              "literal": "You who pale if I kiss you can lose me if you want!",
+              "literal": "You who turn pale if I kiss you can destroy me if you wish!",
               "tokens": [
                 {
                   "word": "Tu",
@@ -9528,7 +9528,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c30_l4",
               "original": "Il mio nome e la vita insiem ti dono!",
-              "literal": "My name and life together I give to you!",
+              "literal": "My name and my life together I give to you!",
               "tokens": [
                 {
                   "word": "Il",
@@ -9754,7 +9754,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c33_l1",
               "original": "Odi! Squillan le trombe!",
-              "literal": "Hear! The trumpets sound!",
+              "literal": "Listen! The trumpets are sounding!",
               "tokens": [
                 {
                   "word": "Odi",
@@ -9846,7 +9846,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c35_l1",
               "original": "Ecco! È l'ora! È l'ora della prova!",
-              "literal": "Here it is! It's time! It's test time!",
+              "literal": "Look! It is the hour! The hour of the trial!",
               "tokens": [
                 {
                   "word": "Ecco",
@@ -9913,7 +9913,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c36_l1",
               "original": "Non la temo!",
-              "literal": "I'm not afraid of it!",
+              "literal": "I do not fear it!",
               "tokens": [
                 {
                   "word": "Non",
@@ -9999,7 +9999,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c38_l1",
               "original": "Hai vinto tu!",
-              "literal": "You won!",
+              "literal": "You have won!",
               "tokens": [
                 {
                   "word": "Hai",
@@ -10073,7 +10073,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c40_l1",
               "original": "Padre augusto, conosco il nome dello straniero!",
-              "literal": "August Father, I know the name of the stranger!",
+              "literal": "August father, I know the stranger's name!",
               "tokens": [
                 {
                   "word": "Padre",
@@ -10122,7 +10122,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c40_l2",
               "original": "Il suo nome è… Amor!",
-              "literal": "His name is… Amor!",
+              "literal": "His name is... Love!",
               "tokens": [
                 {
                   "word": "Il",
@@ -10239,7 +10239,7 @@ export const turandotAct3: Act = {
             {
               "id": "a3_s3_c41_l3",
               "original": "Ride e canta nel sole l'infinità nostra felicità!",
-              "literal": "Our infinite happiness laughs and sings in the sun!",
+              "literal": "Our boundless happiness laughs and sings in the sun!",
               "tokens": [
                 {
                   "word": "Ride",

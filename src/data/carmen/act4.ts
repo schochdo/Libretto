@@ -11,7 +11,7 @@ export const carmenAct4: Act = {
       "title": "À deux cuartos! / Les voici, voici la quadrille!",
       "titleTranslation": "For two cuartos! / Here they are, here is the quadrille!",
       "originalDescription": "La foule en liesse acclame le cortège éclatant de la quadrille des toreros devant les arènes de Séville. Carmen et Escamillo échangent un serment passionné, puis ses amies avertissent Carmen que Don José rôde dans les parages.",
-      "description": "The jubilant crowd hails the glittering procession of the toreador quadrille before the arena of Seville. Carmen and Escamillo exchange a passionate vow of love, whereupon her friends warn Carmen that Don José is lurking nearby.",
+      "description": "The jubilant crowd hails the glittering procession of the toreador quadrille before the arena of Seville. Carmen and Escamillo exchange a passionate vow of love, and then her friends warn Carmen that Don José is lurking nearby.",
       "cues": [
         {
           "id": "a4_s1_c1",

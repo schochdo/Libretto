@@ -1024,7 +1024,7 @@ export const donPasqualeAct2: Act = {
       "title": "Via, da brava / Quando siReady (Scena e Terzetto)",
       "titleTranslation": "Come, be brave / When one is ready (Scene and Trio)",
       "originalDescription": "Malatesta introduce Norina velata e tremante presentandola a Don Pasquale come la virtuosa Sofronia. Don Pasquale rimane folgorato dalla pudica modestia della fanciulla e arde dal desiderio di sposarla all'istante.",
-      "description": "Malatesta introduces Norina veiled and trembling presenting her to Don Pasquale as the virtuous Sofronia. Don Pasquale is bewitched by the maiden's demure modesty and burns with desire to marry her instantly.",
+      "description": "Malatesta introduces Norina veiled and trembling presenting her to Don Pasquale as the virtuous Sofronia. Don Pasquale is charmed by the young woman's demure modesty and is eager to marry her at once.",
       "cues": [
         {
           "id": "a2_s2_c1",
@@ -1471,7 +1471,7 @@ export const donPasqualeAct2: Act = {
       "title": "Fra da una parte / Nel segreto rimirata (Scena del contratto)",
       "titleTranslation": "On one side / In secret beheld (Contract Scene)",
       "originalDescription": "Entra il finto notaio Carlino cugino di Malatesta per redigere il fittizio contratto di matrimonio. Don Pasquale dona generosamente alla sposa la metà dei suoi beni e il pieno governo di tutta la casa.",
-      "description": "The fake notary Carlino cousin of Malatesta enters to draw up the mock marriage contract. Don Pasquale generously bestows upon his bride half of his worldly goods and full control of the entire household.",
+      "description": "The fake notary Carlino cousin of Malatesta enters to draw up the mock marriage contract. Don Pasquale generously gives his bride half of his wealth and full control of the entire household.",
       "cues": [
         {
           "id": "a2_s3_c1",
@@ -5076,7 +5076,7 @@ export const donPasqualeAct2: Act = {
       "title": "Mio nipote Ernesto! (Quartetto)",
       "titleTranslation": "My nephew Ernesto! (Quartet)",
       "originalDescription": "Ernesto entra all'improvviso per congedarsi e riconosce con stupore la sua Norina negli abiti di Sofronia. Malatesta trattiene a fatica il giovane spiegandogli sottovoce l'inganno per evitare che rovini l'intera beffa.",
-      "description": "Ernesto bursts in unexpectedly to say farewell and recognizes with astonishment his Norina in the garments of Sofronia. Malatesta struggles to restrain the young man whispering the secret trick to prevent him from ruining the whole prank.",
+      "description": "Ernesto bursts in unexpectedly to say farewell and recognizes with astonishment his Norina dressed as Sofronia. Malatesta struggles to restrain the young man whispering the secret trick to prevent him from ruining the whole prank.",
       "cues": [
         {
           "id": "a2_s4_c1",

@@ -20,7 +20,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s1_c1_l1",
               "original": "Percorrete le spiagge vicine,",
-              "literal": "Scour the neighboring shores,",
+              "literal": "Search the nearby grounds,",
               "tokens": [
                 {
                   "word": "Percorrete",
@@ -51,7 +51,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s1_c1_l2",
               "original": "Della torre le vaste rovine;",
-              "literal": "the vast ruins of the tower;",
+              "literal": "and the vast ruins of the tower;",
               "tokens": [
                 {
                   "word": "Della",
@@ -88,7 +88,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s1_c1_l3",
               "original": "Cada il vel di sì turpe mistero,",
-              "literal": "Let the veil of so foul a mystery fall,",
+              "literal": "let the veil fall from so shameful a mystery;",
               "tokens": [
                 {
                   "word": "Cada",
@@ -180,7 +180,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s1_c2_l1",
               "original": "Tutto è calma, e nell'aure serene",
-              "literal": "All is calm, and in the serene breezes",
+              "literal": "All is calm, and in the serene air",
               "tokens": [
                 {
                   "word": "Tutto",
@@ -223,7 +223,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s1_c2_l2",
               "original": "Non risuona che il grido di guerra.",
-              "literal": "only the cry of war resounds.",
+              "literal": "nothing echoes but the cry of war.",
               "tokens": [
                 {
                   "word": "Non",
@@ -287,7 +287,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c1_l1",
               "original": "Tu sei turbato!",
-              "literal": "You are upset!",
+              "literal": "You are troubled!",
               "tokens": [
                 {
                   "word": "Tu",
@@ -318,7 +318,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c2_l1",
               "original": "E n'ho ben donde. – Il sai:",
-              "literal": "I have good reason for it. – You know:",
+              "literal": "And with good reason. You know it:",
               "tokens": [
                 {
                   "word": "E n'ho",
@@ -361,7 +361,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c2_l2",
               "original": "Del mio destin si ottenebrò la stella ...",
-              "literal": "The star of my destiny darkened...",
+              "literal": "the star of my destiny has darkened...",
               "tokens": [
                 {
                   "word": "Del",
@@ -410,7 +410,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c2_l3",
               "original": "Intanto Edgardo ... quel mortal nemico",
-              "literal": "Meanwhile Edgardo... that mortal enemy",
+              "literal": "Meanwhile Edgardo—that mortal enemy",
               "tokens": [
                 {
                   "word": "Intanto",
@@ -447,7 +447,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c2_l4",
               "original": "Di mia prosapia, dalle sue rovine",
-              "literal": "Of my lineage, from its ruins",
+              "literal": "of my house—from his own ruins",
               "tokens": [
                 {
                   "word": "Di",
@@ -490,7 +490,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c2_l5",
               "original": "Erge la fronte baldanzosa e ride!",
-              "literal": "He raises his bold brow and laughs!",
+              "literal": "raises his haughty brow and laughs!",
               "tokens": [
                 {
                   "word": "Erge",
@@ -533,7 +533,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c2_l6",
               "original": "Sola una mano raffermar mi puote",
-              "literal": "Only one hand can strengthen me",
+              "literal": "Only one hand can steady me",
               "tokens": [
                 {
                   "word": "Sola",
@@ -576,7 +576,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c2_l7",
               "original": "Nel vacillante mio poter ... Lucia",
-              "literal": "In my wavering power... Lucia",
+              "literal": "in my tottering power... Lucia",
               "tokens": [
                 {
                   "word": "Nel",
@@ -613,7 +613,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c2_l8",
               "original": "Osa respinger quella mano ... Ah! suora",
-              "literal": "Dares to push away that hand... Ah! sister",
+              "literal": "dares to reject that hand... Ah, she is",
               "tokens": [
                 {
                   "word": "Osa",
@@ -656,7 +656,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c2_l9",
               "original": "Non m' è colei!",
-              "literal": "She's not the one for me!",
+              "literal": "no sister of mine!",
               "tokens": [
                 {
                   "word": "Non",
@@ -693,7 +693,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c3_l1",
               "original": "Dolente",
-              "literal": "Sore",
+              "literal": "A grieving",
               "tokens": [
                 {
                   "word": "Dolente",
@@ -706,7 +706,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c3_l2",
               "original": "Vergin, che geme sull' urna recente",
-              "literal": "Virgin, moaning on the recent urn",
+              "literal": "maiden, mourning at the fresh tomb",
               "tokens": [
                 {
                   "word": "Vergin",
@@ -749,7 +749,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c3_l3",
               "original": "Di cara madre, al talamo potria",
-              "literal": "From dear mother, to the bed we may",
+              "literal": "of her dear mother—could she turn her gaze",
               "tokens": [
                 {
                   "word": "Di",
@@ -792,7 +792,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c3_l4",
               "original": "Volger lo sguardo? Ah! rispettiam un core,",
-              "literal": "Turn your gaze away? Ah! we respect a heart,",
+              "literal": "toward the bridal bed? Ah, let us respect a heart",
               "tokens": [
                 {
                   "word": "Volger",
@@ -841,7 +841,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c3_l5",
               "original": "Che trafitto dal duol schivo è d'amore.",
-              "literal": "Which is pierced by shy pain of love.",
+              "literal": "that, pierced by grief, shrinks from love.",
               "tokens": [
                 {
                   "word": "Che",
@@ -902,7 +902,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c4_l1",
               "original": "Schivo d' amor? Lucia",
-              "literal": "Averse to love? Lucia",
+              "literal": "Shrinks from love? Lucia",
               "tokens": [
                 {
                   "word": "Schivo",
@@ -933,7 +933,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c4_l2",
               "original": "D' amore avvampa.",
-              "literal": "It burns with love.",
+              "literal": "burns with love.",
               "tokens": [
                 {
                   "word": "D",
@@ -964,7 +964,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c5_l1",
               "original": "Che favelli ...",
-              "literal": "What nonsense...",
+              "literal": "What are you saying...",
               "tokens": [
                 {
                   "word": "Che",
@@ -989,7 +989,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c6_l1",
               "original": "Ho detto! ...",
-              "literal": "I have spoken! ...",
+              "literal": "I have spoken!...",
               "tokens": [
                 {
                   "word": "Ho",
@@ -1014,7 +1014,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c7_l1",
               "original": "M' udite. Ella sen gía colà, del parco",
-              "literal": "Listen to me. She was going there, in the park",
+              "literal": "Hear me. She was walking yonder, in the park",
               "tokens": [
                 {
                   "word": "M",
@@ -1069,7 +1069,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c7_l2",
               "original": "Nel solingo vial, dove la madre",
-              "literal": "In the lonely alley, where the mother",
+              "literal": "along the lonely path where her mother",
               "tokens": [
                 {
                   "word": "Nel",
@@ -1112,7 +1112,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c7_l3",
               "original": "Giace sepolta: impetuoso toro",
-              "literal": "Lies buried: impetuous bull",
+              "literal": "lies buried: a charging bull",
               "tokens": [
                 {
                   "word": "Giace",
@@ -1143,7 +1143,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c7_l4",
               "original": "Ecco su lei si avventa ...",
-              "literal": "Here she pounces...",
+              "literal": "suddenly lunges at her...",
               "tokens": [
                 {
                   "word": "Ecco",
@@ -1180,7 +1180,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c7_l5",
               "original": "Quando per l'aere sibilar si sente",
-              "literal": "When hissing is heard in the air",
+              "literal": "when through the air is heard the whistle",
               "tokens": [
                 {
                   "word": "Quando",
@@ -1229,7 +1229,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c7_l6",
               "original": "Un colpo, e al suoi repente",
-              "literal": "One shot, and suddenly",
+              "literal": "of a shot, and at her feet",
               "tokens": [
                 {
                   "word": "Un",
@@ -1272,7 +1272,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c7_l7",
               "original": "Cade la belva.",
-              "literal": "The beast falls.",
+              "literal": "the beast drops dead.",
               "tokens": [
                 {
                   "word": "Cade",
@@ -1303,7 +1303,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c8_l1",
               "original": "E chi vibrò quel colpo?",
-              "literal": "And who struck that blow?",
+              "literal": "And who fired that shot?",
               "tokens": [
                 {
                   "word": "E",
@@ -1346,7 +1346,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c9_l1",
               "original": "Tal ... che il suo nome ricoprì d' un velo.",
-              "literal": "So ... that his name covered with a veil.",
+              "literal": "Someone... who kept his name hidden behind a veil.",
               "tokens": [
                 {
                   "word": "Tal",
@@ -1413,7 +1413,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c10_l1",
               "original": "Lucia forse? ...",
-              "literal": "Lucia perhaps? ...",
+              "literal": "Lucia perhaps?...",
               "tokens": [
                 {
                   "word": "Lucia",
@@ -1438,7 +1438,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c11_l1",
               "original": "L' amò.",
-              "literal": "He loved her.",
+              "literal": "Loved him.",
               "tokens": [
                 {
                   "word": "L",
@@ -1463,7 +1463,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c12_l1",
               "original": "Dunque il rivide?",
-              "literal": "So did you see him again?",
+              "literal": "So she saw him again?",
               "tokens": [
                 {
                   "word": "Dunque",
@@ -1544,7 +1544,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c15_l1",
               "original": "In quel viale.",
-              "literal": "In that avenue.",
+              "literal": "In that path.",
               "tokens": [
                 {
                   "word": "In",
@@ -1575,7 +1575,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c16_l1",
               "original": "Io fremo!",
-              "literal": "I'm shaking!",
+              "literal": "I shudder!",
               "tokens": [
                 {
                   "word": "Io",
@@ -1594,7 +1594,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c16_l2",
               "original": "Ne tu scovristi il seduttor?",
-              "literal": "Nor did you discover the seducer?",
+              "literal": "And did you not uncover the seducer?",
               "tokens": [
                 {
                   "word": "Ne",
@@ -1637,7 +1637,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c17_l1",
               "original": "Sospetto",
-              "literal": "Suspicion",
+              "literal": "I have only",
               "tokens": [
                 {
                   "word": "Sospetto",
@@ -1650,7 +1650,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c17_l2",
               "original": "Io n' ho soltanto",
-              "literal": "I only have one",
+              "literal": "a suspicion.",
               "tokens": [
                 {
                   "word": "Io",
@@ -1687,7 +1687,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c18_l1",
               "original": "Ah! parla.",
-              "literal": "Ah! speak.",
+              "literal": "Ah, speak!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -1799,7 +1799,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c22_l1",
               "original": "Esser potrebbe! ... Edgardo?",
-              "literal": "It could be! ... Edgardo?",
+              "literal": "Could it be!... Edgardo?",
               "tokens": [
                 {
                   "word": "Esser",
@@ -1849,7 +1849,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c24_l1",
               "original": "Lo dicesti",
-              "literal": "You said it",
+              "literal": "You said it.",
               "tokens": [
                 {
                   "word": "Lo",
@@ -1874,7 +1874,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c25_l1",
               "original": "Cruda ... funesta, smania",
-              "literal": "Crude... baleful, longing",
+              "literal": "A cruel, deadly frenzy",
               "tokens": [
                 {
                   "word": "Cruda",
@@ -1899,7 +1899,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c25_l2",
               "original": "Tu m' hai destata in petto!",
-              "literal": "You awakened in my chest!",
+              "literal": "you have awakened in my breast!",
               "tokens": [
                 {
                   "word": "Tu",
@@ -1942,7 +1942,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c25_l3",
               "original": "E troppo, è troppo orribile",
-              "literal": "And too much, it's too horrible",
+              "literal": "It is too, too horrible,",
               "tokens": [
                 {
                   "word": "E",
@@ -1979,7 +1979,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c25_l4",
               "original": "Questo fatal sospetto!",
-              "literal": "This fatal suspicion!",
+              "literal": "this fatal suspicion!",
               "tokens": [
                 {
                   "word": "Questo",
@@ -2004,7 +2004,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c25_l5",
               "original": "Mi fa gelare e fremere!",
-              "literal": "It makes me freeze and shiver!",
+              "literal": "It makes me freeze and tremble!",
               "tokens": [
                 {
                   "word": "Mi",
@@ -2078,7 +2078,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c25_l7",
               "original": "Colma di tanto obbrobrio",
-              "literal": "Filled with so much opprobrium",
+              "literal": "Covered in such disgrace,",
               "tokens": [
                 {
                   "word": "Colma",
@@ -2109,7 +2109,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c25_l8",
               "original": "Chi suora mia nascéa! –",
-              "literal": "She who was born my sister! –",
+              "literal": "she who was born my sister!",
               "tokens": [
                 {
                   "word": "Chi",
@@ -2146,7 +2146,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c25_l9",
               "original": "Pria che d' amor si perfido",
-              "literal": "Before love becomes treacherous",
+              "literal": "Before you reveal yourself guilty",
               "tokens": [
                 {
                   "word": "Pria",
@@ -2189,7 +2189,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c25_l10",
               "original": "A me svelarti rea",
-              "literal": "Reveal your crime to me",
+              "literal": "to me of so treacherous a love,",
               "tokens": [
                 {
                   "word": "A",
@@ -2220,7 +2220,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c25_l11",
               "original": "Se ti colpisse un fulmine;",
-              "literal": "If lightning struck you;",
+              "literal": "if a lightning bolt struck you,",
               "tokens": [
                 {
                   "word": "Se",
@@ -2257,7 +2257,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c25_l12",
               "original": "Fora men rio dolor.",
-              "literal": "It would be a less cruel grief.",
+              "literal": "it would be a less bitter grief.",
               "tokens": [
                 {
                   "word": "Fora",
@@ -2294,7 +2294,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c26_l1",
               "original": "Pietoso al tuo decoro,",
-              "literal": "Compassionate to your decorum,",
+              "literal": "Out of regard for your honor,",
               "tokens": [
                 {
                   "word": "Pietoso",
@@ -2368,7 +2368,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c27_l1",
               "original": "La tua clemenza imploro.",
-              "literal": "Your mercy I beg.",
+              "literal": "I implore your mercy.",
               "tokens": [
                 {
                   "word": "La",
@@ -2399,7 +2399,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s2_c27_l2",
               "original": "Tu lo smentisci, o ciel!",
-              "literal": "You deny it, oh heaven!",
+              "literal": "Prove him wrong, O heaven!",
               "tokens": [
                 {
                   "word": "Tu",
@@ -2442,7 +2442,7 @@ export const luciaDiLammermoorAct1: Act = {
       "title": "Regnava nel silenzio",
       "titleTranslation": "Reigned in silence",
       "originalDescription": "Una fonte solitaria nel parco del castello al tramonto. Lucia racconta all'ancella Alisa l'apparizione dello spettro insanguinato di una fanciulla assassinata nelle acque della fonte.",
-      "description": "A secluded fountain in the castle grounds at dusk. Lucia recounts to her maid Alisa the apparition of the bloodstained ghost of a murdered maiden in the waters of the fountain.",
+      "description": "A secluded fountain in the castle grounds at dusk. Lucia recounts to her maid Alisa the apparition of the bloodstained ghost of a murdered young woman in the waters of the fountain.",
       "cues": [
         {
           "id": "a1_s3_c1",
@@ -2525,7 +2525,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c3_l1",
               "original": "Narrate.",
-              "literal": "Narrate.",
+              "literal": "Tell us.",
               "tokens": [
                 {
                   "word": "Narrate",
@@ -2544,7 +2544,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c4_l1",
               "original": "Oh giorno!",
-              "literal": "Oh day!",
+              "literal": "O day!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -2569,7 +2569,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c5_l1",
               "original": "Come vinti da stanchezza,",
-              "literal": "As if overcome by tiredness,",
+              "literal": "Overcome with weariness,",
               "tokens": [
                 {
                   "word": "Come",
@@ -2600,7 +2600,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c5_l2",
               "original": "Dopo lungo errar d'intorno,",
-              "literal": "After a long wandering around,",
+              "literal": "after long wandering about,",
               "tokens": [
                 {
                   "word": "Dopo",
@@ -2637,7 +2637,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c5_l3",
               "original": "Noi posammo della torre",
-              "literal": "We posed of the tower",
+              "literal": "we rested in the crumbling",
               "tokens": [
                 {
                   "word": "Noi",
@@ -2668,7 +2668,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c5_l4",
               "original": "Nel vestibolo cadente:",
-              "literal": "In the crumbling vestibule:",
+              "literal": "vestibule of the tower:",
               "tokens": [
                 {
                   "word": "Nel",
@@ -2693,7 +2693,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c5_l5",
               "original": "Ecco tosto lo trascorre",
-              "literal": "Here he quickly passes it",
+              "literal": "suddenly there passes through it",
               "tokens": [
                 {
                   "word": "Ecco",
@@ -2724,7 +2724,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c5_l6",
               "original": "Un uom pallido e tacente.",
-              "literal": "A pale and silent man.",
+              "literal": "a pale and silent man.",
               "tokens": [
                 {
                   "word": "Un",
@@ -2761,7 +2761,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c5_l7",
               "original": "Quando appresso ei n' è venuto",
-              "literal": "When next he came",
+              "literal": "When he came close to us,",
               "tokens": [
                 {
                   "word": "Quando",
@@ -2804,7 +2804,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c5_l8",
               "original": "Ravvissiam lo sconosciuto, –",
-              "literal": "We recognize the unknown, –",
+              "literal": "we recognized the stranger—",
               "tokens": [
                 {
                   "word": "Ravvissiam",
@@ -2835,7 +2835,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c5_l9",
               "original": "Ei sù celere destriero",
-              "literal": "He upon a swift steed",
+              "literal": "on a swift steed",
               "tokens": [
                 {
                   "word": "Ei",
@@ -2866,7 +2866,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c5_l10",
               "original": "S'involò dal nostro sguardo",
-              "literal": "He flew away from our gaze",
+              "literal": "he vanished from our sight;",
               "tokens": [
                 {
                   "word": "S",
@@ -2903,7 +2903,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c5_l11",
               "original": "Ci fé' noto un falconiero",
-              "literal": "A falconer was known to us",
+              "literal": "a falconer made known to us",
               "tokens": [
                 {
                   "word": "Ci",
@@ -2940,7 +2940,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c5_l12",
               "original": "Il suo nome.",
-              "literal": "His name.",
+              "literal": "his name.",
               "tokens": [
                 {
                   "word": "Il",
@@ -2971,7 +2971,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c6_l1",
               "original": "E quale?",
-              "literal": "And which one?",
+              "literal": "And what was it?",
               "tokens": [
                 {
                   "word": "E",
@@ -3015,7 +3015,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c8_l1",
               "original": "Egli! ... Oh rabbia che m'accendi,",
-              "literal": "He! ... Oh anger that lights me up,",
+              "literal": "He!... O rage that inflames me,",
               "tokens": [
                 {
                   "word": "Egli",
@@ -3058,7 +3058,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c8_l2",
               "original": "Contenersi un cor non può!",
-              "literal": "A heart cannot contain itself!",
+              "literal": "a heart cannot contain itself!",
               "tokens": [
                 {
                   "word": "Contenersi",
@@ -3101,7 +3101,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c9_l1",
               "original": "Ah no! non credere! sospendi ...",
-              "literal": "Oh no! don't believe! suspend ...",
+              "literal": "Ah no! Do not believe it! Hold back...",
               "tokens": [
                 {
                   "word": "Ah",
@@ -3144,7 +3144,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c10_l1",
               "original": "La pietade in suo favore",
-              "literal": "Mercy in his favor",
+              "literal": "Pity in his favor",
               "tokens": [
                 {
                   "word": "La",
@@ -3182,7 +3182,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c10_l2",
               "original": "Miti sensi invan mi detta ...",
-              "literal": "Mild senses tell me in vain...",
+              "literal": "speaks gentle feelings to me in vain...",
               "tokens": [
                 {
                   "word": "Miti",
@@ -3219,7 +3219,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c10_l3",
               "original": "Chi mi parla di vendetta",
-              "literal": "Who talks to me about revenge",
+              "literal": "Whoever speaks to me of vengeance,",
               "tokens": [
                 {
                   "word": "Chi",
@@ -3256,7 +3256,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c10_l4",
               "original": "Solo intendere potrò. –",
-              "literal": "I will only be able to understand. –",
+              "literal": "him alone will I be able to hear.",
               "tokens": [
                 {
                   "word": "Solo",
@@ -3287,7 +3287,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c10_l5",
               "original": "Sciagurati! ... il mio furore",
-              "literal": "Wretches! ... my fury",
+              "literal": "Wretches!... my fury",
               "tokens": [
                 {
                   "word": "Sciagurati",
@@ -3318,7 +3318,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c10_l6",
               "original": "Già su voi tremendo rugge ...",
-              "literal": "A terrible roar is already upon you...",
+              "literal": "already roars terribly over you...",
               "tokens": [
                 {
                   "word": "Già",
@@ -3398,7 +3398,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c10_l8",
               "original": "Io col sangue spegnerò.",
-              "literal": "I will extinguish it with blood.",
+              "literal": "I will quench with blood.",
               "tokens": [
                 {
                   "word": "Io",
@@ -3474,7 +3474,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c11_l2",
               "original": "Questa casa circondò.",
-              "literal": "This house surrounded.",
+              "literal": "has surrounded this house.",
               "tokens": [
                 {
                   "word": "Questa",
@@ -3499,7 +3499,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c11_l3",
               "original": "NORMANNO e CORO",
-              "literal": "NORMAN and CHORUS",
+              "literal": "(NORMANNO and CHORUS)",
               "tokens": [
                 {
                   "word": "NORMANNO",
@@ -3524,7 +3524,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c11_l4",
               "original": "Quell' indegno al nuovo albore",
-              "literal": "That unworthy one at the new dawn",
+              "literal": "At the new dawn, that wretch",
               "tokens": [
                 {
                   "word": "Quell",
@@ -3561,7 +3561,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c11_l5",
               "original": "L'ira tua fuggir non può.",
-              "literal": "Your anger cannot escape.",
+              "literal": "cannot escape your wrath.",
               "tokens": [
                 {
                   "word": "L",
@@ -3605,7 +3605,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c11_l6",
               "original": "Ah' qual nembo di terrore",
-              "literal": "Ah, what a cloud of terror",
+              "literal": "Ah, what a storm-cloud of terror",
               "tokens": [
                 {
                   "word": "Ah",
@@ -3642,7 +3642,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s3_c11_l7",
               "original": "Questa casa circondò.",
-              "literal": "This house surrounded.",
+              "literal": "has surrounded this house.",
               "tokens": [
                 {
                   "word": "Questa",
@@ -3682,7 +3682,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c1_l1",
               "original": "Quella fonte mai,",
-              "literal": "That source never,",
+              "literal": "I never look at that fountain",
               "tokens": [
                 {
                   "word": "Quella",
@@ -3707,7 +3707,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c1_l2",
               "original": "Senza tremar, non veggo ... Ah tu lo sai",
-              "literal": "Without trembling, I can't see... Ah you know it",
+              "literal": "without trembling... Ah, you know it:",
               "tokens": [
                 {
                   "word": "Senzar",
@@ -3762,7 +3762,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c1_l3",
               "original": "Un Ravenswood, ardendo",
-              "literal": "A Ravenswood, blazing",
+              "literal": "a Ravenswood, burning",
               "tokens": [
                 {
                   "word": "Un",
@@ -3787,7 +3787,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c1_l4",
               "original": "Di geloso furor, l' amata donna",
-              "literal": "Of jealous fury, the beloved woman",
+              "literal": "with jealous fury, stabbed his beloved",
               "tokens": [
                 {
                   "word": "Dì",
@@ -3830,7 +3830,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c1_l5",
               "original": "Colà trafisse: l'infelice cadde",
-              "literal": "There he pierced: the unfortunate man fell",
+              "literal": "there: the unhappy woman fell",
               "tokens": [
                 {
                   "word": "Colà",
@@ -3867,7 +3867,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c1_l6",
               "original": "Nell' onda, ed ivi rimanea sepolta ...",
-              "literal": "In the wave, and there it remained buried...",
+              "literal": "into the water, and there remained buried...",
               "tokens": [
                 {
                   "word": "Nell",
@@ -3910,7 +3910,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c1_l7",
               "original": "M' appare l' ombra sua ...",
-              "literal": "His shadow appears to me...",
+              "literal": "Her ghost appears to me...",
               "tokens": [
                 {
                   "word": "M",
@@ -3991,7 +3991,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c3_l2",
               "original": "Regnava nel silenzio",
-              "literal": "He reigned in silence",
+              "literal": "Silence reigned",
               "tokens": [
                 {
                   "word": "Regnava",
@@ -4017,7 +4017,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c3_l3",
               "original": "Alta la notte e bruna ...",
-              "literal": "The night is high and dark...",
+              "literal": "deep in the dark night...",
               "tokens": [
                 {
                   "word": "Alta",
@@ -4054,7 +4054,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c3_l4",
               "original": "Colpià la fonte un pallido",
-              "literal": "It hits the source a pale",
+              "literal": "A pale ray of a gloomy moon",
               "tokens": [
                 {
                   "word": "Colpià",
@@ -4091,7 +4091,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c3_l5",
               "original": "Raggio di tetra luna ...",
-              "literal": "Ray of dark moon...",
+              "literal": "struck the fountain...",
               "tokens": [
                 {
                   "word": "Raggio",
@@ -4122,7 +4122,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c3_l6",
               "original": "Quando sommesso gemito",
-              "literal": "When soft moan",
+              "literal": "when a low groan",
               "tokens": [
                 {
                   "word": "Quando",
@@ -4147,7 +4147,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c3_l7",
               "original": "Fra l'aure udir si fè;",
-              "literal": "Among the winds hearing was done;",
+              "literal": "made itself heard upon the breeze;",
               "tokens": [
                 {
                   "word": "Fra",
@@ -4190,7 +4190,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c3_l8",
               "original": "Ed ecco su quel margine",
-              "literal": "And here's on that margin",
+              "literal": "and there upon that bank",
               "tokens": [
                 {
                   "word": "Ed",
@@ -4227,7 +4227,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c3_l9",
               "original": "L'ombra mostrarsi a mé!",
-              "literal": "The shadow show itself to me!",
+              "literal": "the ghost appeared to me!",
               "tokens": [
                 {
                   "word": "L",
@@ -4264,7 +4264,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c3_l10",
               "original": "Qual di chi parla, muoversi,",
-              "literal": "Which of those who speak, move,",
+              "literal": "Like one who speaks,",
               "tokens": [
                 {
                   "word": "Qual",
@@ -4301,7 +4301,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c3_l11",
               "original": "Il labbro suo vedèa,",
-              "literal": "I saw his lip,",
+              "literal": "I saw her lips move,",
               "tokens": [
                 {
                   "word": "Il",
@@ -4332,7 +4332,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c3_l12",
               "original": "E con la mano esanime",
-              "literal": "And with a lifeless hand",
+              "literal": "and with her lifeless hand",
               "tokens": [
                 {
                   "word": "E",
@@ -4369,7 +4369,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c3_l13",
               "original": "Chiamarmi a se parèa,",
-              "literal": "Call me if it seems right,",
+              "literal": "she seemed to beckon me to her;",
               "tokens": [
                 {
                   "word": "Chiamarmi",
@@ -4400,7 +4400,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c3_l14",
               "original": "Stette un momento immobile,",
-              "literal": "He stood still for a moment,",
+              "literal": "she stood a moment motionless,",
               "tokens": [
                 {
                   "word": "Stette",
@@ -4431,7 +4431,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c3_l15",
               "original": "Poi rapida sgombrò,",
-              "literal": "Then he quickly left,",
+              "literal": "then swiftly vanished,",
               "tokens": [
                 {
                   "word": "Poi",
@@ -4456,7 +4456,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c3_l16",
               "original": "E l' onda pria si limpida,",
-              "literal": "And the wave first becomes clear,",
+              "literal": "and the water, before so clear,",
               "tokens": [
                 {
                   "word": "E",
@@ -4499,7 +4499,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c3_l17",
               "original": "Di sangue rosseggiò!",
-              "literal": "He blushed with blood!",
+              "literal": "turned red with blood!",
               "tokens": [
                 {
                   "word": "Di",
@@ -4530,7 +4530,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c4_l1",
               "original": "Chiari, oh ciel! ben chiari e tristi",
-              "literal": "Clear, oh heaven! very clear and sad",
+              "literal": "Clear, O heaven, all too clear and sad",
               "tokens": [
                 {
                   "word": "Chiari",
@@ -4579,7 +4579,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c4_l2",
               "original": "Nel tuo dir presagi intendo!",
-              "literal": "In your saying omens I mean!",
+              "literal": "omens I hear in your words!",
               "tokens": [
                 {
                   "word": "Nel",
@@ -4616,7 +4616,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c4_l3",
               "original": "Ah Lucia, Lucia desisti",
-              "literal": "Ah Lucia, Lucia, desist",
+              "literal": "Ah Lucia, Lucia, turn away",
               "tokens": [
                 {
                   "word": "Ah",
@@ -4647,7 +4647,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c4_l4",
               "original": "Da un amor cosi tremendo.",
-              "literal": "From such a tremendous love.",
+              "literal": "from so terrible a love.",
               "tokens": [
                 {
                   "word": "Da",
@@ -4690,7 +4690,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c5_l1",
               "original": "Egli è luce a' giorni miei,",
-              "literal": "He is light in my days,",
+              "literal": "He is the light of my days,",
               "tokens": [
                 {
                   "word": "Egli",
@@ -4733,7 +4733,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c5_l2",
               "original": "E conforto al mio penar.",
-              "literal": "And comfort to my suffering.",
+              "literal": "and comfort in my suffering.",
               "tokens": [
                 {
                   "word": "E",
@@ -4770,7 +4770,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c5_l3",
               "original": "Quando rapita in estasi",
-              "literal": "When enraptured in ecstasy",
+              "literal": "When, carried away in ecstasy",
               "tokens": [
                 {
                   "word": "Quando",
@@ -4801,7 +4801,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c5_l4",
               "original": "Del più cocente ardore",
-              "literal": "Of the hottest ardor",
+              "literal": "by the most ardent passion,",
               "tokens": [
                 {
                   "word": "Del",
@@ -4832,7 +4832,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c5_l5",
               "original": "Col favellar del core",
-              "literal": "With the speech of the heart",
+              "literal": "speaking from the heart",
               "tokens": [
                 {
                   "word": "Col",
@@ -4863,7 +4863,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c5_l6",
               "original": "Mi giura eterna fê,",
-              "literal": "He swears eternal faith to me,",
+              "literal": "he swears eternal faith to me,",
               "tokens": [
                 {
                   "word": "Mi",
@@ -4894,7 +4894,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c5_l7",
               "original": "Gli affanni miei dimentico,",
-              "literal": "I forget my worries,",
+              "literal": "I forget my troubles,",
               "tokens": [
                 {
                   "word": "Gli",
@@ -4925,7 +4925,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c5_l8",
               "original": "Gioja diviene il pianto,",
-              "literal": "Joy becomes the cry,",
+              "literal": "weeping turns to joy,",
               "tokens": [
                 {
                   "word": "Gioja",
@@ -4956,7 +4956,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c5_l9",
               "original": "Parmi che a lui d'accanto,",
-              "literal": "It seems to me that next to him,",
+              "literal": "and it seems to me that beside him",
               "tokens": [
                 {
                   "word": "Parmi",
@@ -4999,7 +4999,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c5_l10",
               "original": "Si schiuda il ciel per me.",
-              "literal": "Heaven opens for me.",
+              "literal": "heaven opens for me.",
               "tokens": [
                 {
                   "word": "Sì",
@@ -5048,7 +5048,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c6_l1",
               "original": "Giorni d' amaro pianto",
-              "literal": "Days of bitter tears",
+              "literal": "Days of bitter weeping",
               "tokens": [
                 {
                   "word": "Giorni",
@@ -5079,7 +5079,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s4_c6_l2",
               "original": "S' apprestano per te.",
-              "literal": "They are getting ready for you.",
+              "literal": "are preparing for you.",
               "tokens": [
                 {
                   "word": "S",
@@ -5144,7 +5144,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c1_l2",
               "original": "Se ad ora inusitata",
-              "literal": "If unusual at the moment",
+              "literal": "if at an unusual hour",
               "tokens": [
                 {
                   "word": "Se",
@@ -5175,7 +5175,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c1_l3",
               "original": "Io vederti chiede: a ragion possente",
-              "literal": "I see you asks: with powerful reason",
+              "literal": "I asked to see you: a weighty reason",
               "tokens": [
                 {
                   "word": "Io",
@@ -5218,7 +5218,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c1_l4",
               "original": "A ciò mi trasse. Pria che in ciel biancheggi",
-              "literal": "To this he drew me. Before the sky turns white",
+              "literal": "drove me to it. Before the new dawn",
               "tokens": [
                 {
                   "word": "A",
@@ -5279,7 +5279,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c1_l5",
               "original": "L' alba novella, dalle patrie sponde",
-              "literal": "The new dawn, from the homeland shores",
+              "literal": "whitens the sky, from my native shores",
               "tokens": [
                 {
                   "word": "L",
@@ -5322,7 +5322,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c1_l6",
               "original": "Lungi sarò.",
-              "literal": "I will be far away.",
+              "literal": "I shall be far away.",
               "tokens": [
                 {
                   "word": "Lungi",
@@ -5372,7 +5372,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c3_l1",
               "original": "Pe' franchi lidi amici",
-              "literal": "Toward friendly French shores",
+              "literal": "For the friendly French shores",
               "tokens": [
                 {
                   "word": "Pè",
@@ -5403,7 +5403,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c3_l2",
               "original": "Sciolgo le vele; ivi trattar m' e dato",
-              "literal": "I untie the sails; treatment was given to me there",
+              "literal": "I set sail; there it is granted me to negotiate",
               "tokens": [
                 {
                   "word": "Sciolgo",
@@ -5458,7 +5458,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c3_l3",
               "original": "Le sorti della Scozia.",
-              "literal": "The fate of Scotland.",
+              "literal": "the fate of Scotland.",
               "tokens": [
                 {
                   "word": "Le",
@@ -5495,7 +5495,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c4_l1",
               "original": "E me nel pianto",
-              "literal": "And me in tears",
+              "literal": "And you abandon me",
               "tokens": [
                 {
                   "word": "E",
@@ -5526,7 +5526,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c4_l2",
               "original": "Abbandoni così!",
-              "literal": "You abandon yourself like this!",
+              "literal": "in tears like this!",
               "tokens": [
                 {
                   "word": "Abbandoni",
@@ -5551,7 +5551,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c5_l1",
               "original": "Pria di lasciarti",
-              "literal": "Before leaving you",
+              "literal": "Before leaving you,",
               "tokens": [
                 {
                   "word": "Pria",
@@ -5576,7 +5576,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c5_l2",
               "original": "Asthon mi vegga io stenderò placato",
-              "literal": "Let Ashton see me; appeased, I will extend",
+              "literal": "let Ashton see me: appeased, I will extend",
               "tokens": [
                 {
                   "word": "Asthon",
@@ -5619,7 +5619,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c5_l3",
               "original": "A lui la destra, e la tua destra, pegno",
-              "literal": "His right, and your right, pledge",
+              "literal": "my right hand to him, and your hand, as a pledge",
               "tokens": [
                 {
                   "word": "A",
@@ -5680,7 +5680,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c5_l4",
               "original": "Fra noi di pace, chiederò.",
-              "literal": "Between us for peace, I will ask.",
+              "literal": "of peace between us, I will ask for.",
               "tokens": [
                 {
                   "word": "Fra",
@@ -5723,7 +5723,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c6_l1",
               "original": "Che ascolto!..",
-              "literal": "What do I hear!..",
+              "literal": "What do I hear!...",
               "tokens": [
                 {
                   "word": "Che",
@@ -5742,7 +5742,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c6_l2",
               "original": "Ah! no ... rimanga nel silenzio sepolto",
-              "literal": "Ah! no... remain in buried silence",
+              "literal": "Ah, no... let our secret affection remain",
               "tokens": [
                 {
                   "word": "Ah",
@@ -5785,7 +5785,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c6_l3",
               "original": "Per or l'arcano affetto ...",
-              "literal": "For now, our secret love...",
+              "literal": "buried in silence for now...",
               "tokens": [
                 {
                   "word": "Peror",
@@ -5822,7 +5822,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c7_l1",
               "original": "Intendo! Di mia stirpe",
-              "literal": "I understand! Of my lineage",
+              "literal": "I understand! The wicked persecutor",
               "tokens": [
                 {
                   "word": "Intendo",
@@ -5853,7 +5853,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c7_l2",
               "original": "Il reo persecutor",
-              "literal": "The criminal persecutor",
+              "literal": "of my race,",
               "tokens": [
                 {
                   "word": "Il",
@@ -5878,7 +5878,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c7_l3",
               "original": "De mali miei",
-              "literal": "Of my evils",
+              "literal": "the author of my woes,",
               "tokens": [
                 {
                   "word": "De",
@@ -5903,7 +5903,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c7_l4",
               "original": "Ancor pago non è! Mi tolse il padre ...",
-              "literal": "He is not yet satisfied! He took my father from me...",
+              "literal": "is not yet satisfied! He took my father from me...",
               "tokens": [
                 {
                   "word": "Ancor",
@@ -5958,7 +5958,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c7_l5",
               "original": "Il mio retaggio avito ... Nè basta?",
-              "literal": "My ancestral heritage... Isn't that enough?",
+              "literal": "my ancestral heritage... Is that not enough?",
               "tokens": [
                 {
                   "word": "Il",
@@ -6001,7 +6001,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c7_l6",
               "original": "Che brama ancor?",
-              "literal": "What do you still crave?",
+              "literal": "What more does he crave,",
               "tokens": [
                 {
                   "word": "Che",
@@ -6026,7 +6026,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c7_l7",
               "original": "Quel cor feroce, e rio?",
-              "literal": "That ferocious and wicked heart?",
+              "literal": "that fierce and wicked heart?",
               "tokens": [
                 {
                   "word": "Quel",
@@ -6063,7 +6063,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c7_l8",
               "original": "La mia perdita intera, il sangue mio?",
-              "literal": "My entire loss, my blood?",
+              "literal": "My utter ruin, my blood?",
               "tokens": [
                 {
                   "word": "La",
@@ -6112,7 +6112,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c7_l9",
               "original": "Ei mi abborre ...",
-              "literal": "He hates me...",
+              "literal": "He abhors me...",
               "tokens": [
                 {
                   "word": "Ei",
@@ -6137,7 +6137,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c7_l10",
               "original": "LUCIA",
-              "literal": "LUCIA",
+              "literal": "(LUCIA)",
               "tokens": [
                 {
                   "word": "LUCIA",
@@ -6150,7 +6150,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c7_l11",
               "original": "Calma, o ciel! quell' ira estrema.",
-              "literal": "Calm, oh heaven! that extreme anger.",
+              "literal": "Calm, O heaven, that extreme wrath!",
               "tokens": [
                 {
                   "word": "Calma",
@@ -6199,7 +6199,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c8_l1",
               "original": "Fiamma ardente in sen mi scorre!",
-              "literal": "Burning flame flows through me!",
+              "literal": "A burning flame courses through my breast!",
               "tokens": [
                 {
                   "word": "Fiamma",
@@ -6267,7 +6267,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c9_l1",
               "original": "Edgardo! ...",
-              "literal": "Edgardo! ...",
+              "literal": "Edgardo!...",
               "tokens": [
                 {
                   "word": "Edgardo",
@@ -6317,7 +6317,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c10_l2",
               "original": "Sulla tomba che rinserra",
-              "literal": "On the tomb that holds",
+              "literal": "Upon the tomb that encloses",
               "tokens": [
                 {
                   "word": "Sulla",
@@ -6349,7 +6349,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c10_l3",
               "original": "Il tradito genitore,",
-              "literal": "The betrayed parent,",
+              "literal": "my betrayed father,",
               "tokens": [
                 {
                   "word": "Il",
@@ -6374,7 +6374,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c10_l4",
               "original": "Al tuo sangue eterna guerra",
-              "literal": "Eternal war on your blood",
+              "literal": "eternal war against your blood",
               "tokens": [
                 {
                   "word": "Al",
@@ -6448,7 +6448,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c10_l6",
               "original": "Ma ti vidi ... in cor mi nacque",
-              "literal": "But I saw you... it was born in my heart",
+              "literal": "but I saw you... in my heart was born",
               "tokens": [
                 {
                   "word": "Ma",
@@ -6497,7 +6497,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c10_l7",
               "original": "Altro affetto, e l'ira tacque ...",
-              "literal": "More affection, and the anger was silent...",
+              "literal": "another feeling, and wrath fell silent...",
               "tokens": [
                 {
                   "word": "Altro",
@@ -6540,7 +6540,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c10_l8",
               "original": "Pur quel voto non è infranto ...",
-              "literal": "Even that vow is not broken...",
+              "literal": "Yet that vow is not broken...",
               "tokens": [
                 {
                   "word": "Pur",
@@ -6583,7 +6583,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c10_l9",
               "original": "Io potrei compirlo ancor",
-              "literal": "I could still do it",
+              "literal": "I could still fulfill it.",
               "tokens": [
                 {
                   "word": "Io",
@@ -6620,7 +6620,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c11_l1",
               "original": "Deh! ti placa ... deh! ti frena ...",
-              "literal": "Oh! it calms you down... oh! it stops you...",
+              "literal": "Ah, calm yourself... ah, restrain yourself...",
               "tokens": [
                 {
                   "word": "Deh",
@@ -6663,7 +6663,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c11_l2",
               "original": "Può tradirne un solo accento!",
-              "literal": "A single accent can betray it!",
+              "literal": "A single word could betray us!",
               "tokens": [
                 {
                   "word": "Può",
@@ -6700,7 +6700,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c11_l3",
               "original": "Non ti basta la mia pena?",
-              "literal": "Isn't my pain enough for you?",
+              "literal": "Is my suffering not enough for you?",
               "tokens": [
                 {
                   "word": "Non",
@@ -6786,7 +6786,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c11_l5",
               "original": "Ceda, ceda ogn' altro affetto:",
-              "literal": "Give in, give in to every other affection:",
+              "literal": "Let every other feeling yield, yield:",
               "tokens": [
                 {
                   "word": "Ceda",
@@ -6823,7 +6823,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c11_l6",
               "original": "Solo amor t'infiammi il petto ...",
-              "literal": "Only love sets your chest on fire...",
+              "literal": "let love alone inflame your breast...",
               "tokens": [
                 {
                   "word": "Solo",
@@ -6866,7 +6866,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c11_l7",
               "original": "Ah! il più nobile il piû santo",
-              "literal": "Ah! the noblest the holiest",
+              "literal": "Ah, the noblest, the holiest",
               "tokens": [
                 {
                   "word": "Ah",
@@ -6915,7 +6915,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c11_l8",
               "original": "De' tuoi voti è un puro amor.",
-              "literal": "Of your vows is a pure love.",
+              "literal": "of your vows is a pure love.",
               "tokens": [
                 {
                   "word": "De",
@@ -6970,7 +6970,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c12_l1",
               "original": "Qui, di sposa eterna fede",
-              "literal": "Here, of eternal faith",
+              "literal": "Here, swear to me eternal fidelity as a bride",
               "tokens": [
                 {
                   "word": "Qui",
@@ -7007,7 +7007,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c12_l2",
               "original": "Qui mi giura, al cielo innante",
-              "literal": "Here he swears to me, to the heavens before",
+              "literal": "here, before heaven:",
               "tokens": [
                 {
                   "word": "Qui",
@@ -7093,7 +7093,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c12_l4",
               "original": "Tempio, ed ara è un core amante;",
-              "literal": "Temple, and altar is a loving heart;",
+              "literal": "A loving heart is temple and altar;",
               "tokens": [
                 {
                   "word": "Tempio",
@@ -7142,7 +7142,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c12_l5",
               "original": "Al tuo fato unisco il mio.",
-              "literal": "To your fate I join mine.",
+              "literal": "to your fate I unite mine.",
               "tokens": [
                 {
                   "word": "Al",
@@ -7216,7 +7216,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c13_l1",
               "original": "E tua son io.",
-              "literal": "And I'm yours.",
+              "literal": "And I am yours.",
               "tokens": [
                 {
                   "word": "E",
@@ -7247,7 +7247,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c13_l2",
               "original": "A miei voti amore invoco.",
-              "literal": "To my vows I invoke love.",
+              "literal": "I invoke love upon my vows.",
               "tokens": [
                 {
                   "word": "A",
@@ -7290,7 +7290,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c14_l1",
               "original": "A miei voti invoco il ciel.",
-              "literal": "In my vows I invoke heaven.",
+              "literal": "I invoke heaven upon my vows.",
               "tokens": [
                 {
                   "word": "A",
@@ -7339,7 +7339,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c15_l1",
               "original": "Porrà fine al nostro foco",
-              "literal": "He will put an end to our fire",
+              "literal": "Only the cold chill of death",
               "tokens": [
                 {
                   "word": "Porrà",
@@ -7376,7 +7376,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c15_l2",
               "original": "Sol di morte il freddo gel.",
-              "literal": "Only the cold freezes with death.",
+              "literal": "will put an end to our fire.",
               "tokens": [
                 {
                   "word": "Sol",
@@ -7425,7 +7425,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c16_l1",
               "original": "Separarci omai conviene.",
-              "literal": "It's better to separate now.",
+              "literal": "Now we must part.",
               "tokens": [
                 {
                   "word": "Separarci",
@@ -7456,7 +7456,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c17_l1",
               "original": "Oh parola a me funesta!",
-              "literal": "Oh word that is fatal to me!",
+              "literal": "O fatal word to me!",
               "tokens": [
                 {
                   "word": "Oh",
@@ -7548,7 +7548,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c18_l1",
               "original": "Il mio cor con te qui resta.",
-              "literal": "My heart remains with you here.",
+              "literal": "My heart stays here with you.",
               "tokens": [
                 {
                   "word": "Il",
@@ -7603,7 +7603,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c19_l1",
               "original": "Ah! talor del tuo pensiero",
-              "literal": "Ah! sometimes of your thoughts",
+              "literal": "Ah, sometimes let a letter",
               "tokens": [
                 {
                   "word": "Ah",
@@ -7640,7 +7640,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c19_l2",
               "original": "Venga un foglio messaggiero,",
-              "literal": "Come a message sheet,",
+              "literal": "come as a messenger of your thoughts,",
               "tokens": [
                 {
                   "word": "Venga",
@@ -7671,7 +7671,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c19_l3",
               "original": "E la vita fuggitiva",
-              "literal": "And the fugitive life",
+              "literal": "and my fleeting life",
               "tokens": [
                 {
                   "word": "E",
@@ -7702,7 +7702,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c19_l4",
               "original": "Di speranza nudrirò.",
-              "literal": "I will feed on hope.",
+              "literal": "I will nourish with hope.",
               "tokens": [
                 {
                   "word": "Di",
@@ -7733,7 +7733,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c20_l1",
               "original": "Io di te memoria viva",
-              "literal": "I have a living memory of you",
+              "literal": "I will always keep a living memory",
               "tokens": [
                 {
                   "word": "Io",
@@ -7770,7 +7770,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c20_l2",
               "original": "Sempre, o cara, serberò.",
-              "literal": "Always, oh dear, I will keep.",
+              "literal": "of you, O dearest.",
               "tokens": [
                 {
                   "word": "Sempre",
@@ -7807,7 +7807,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c21_l1",
               "original": "Verranno a te sull'aure",
-              "literal": "They will come to you on the breezes",
+              "literal": "My ardent sighs will come to you",
               "tokens": [
                 {
                   "word": "Veranno",
@@ -7844,7 +7844,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c21_l2",
               "original": "I miei sospiri ardenti,",
-              "literal": "My ardent sighs,",
+              "literal": "upon the breezes;",
               "tokens": [
                 {
                   "word": "I",
@@ -7875,7 +7875,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c21_l3",
               "original": "Udrai nel mar che mormora",
-              "literal": "You will hear the whispering sea",
+              "literal": "you will hear in the murmuring sea",
               "tokens": [
                 {
                   "word": "Udrai",
@@ -7912,7 +7912,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c21_l4",
               "original": "L' eco de' miei lamenti ...",
-              "literal": "The echo of my laments...",
+              "literal": "the echo of my laments...",
               "tokens": [
                 {
                   "word": "L",
@@ -7949,7 +7949,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c21_l5",
               "original": "Pensando ch' io di gemiti",
-              "literal": "Thinking that I moan",
+              "literal": "Thinking that I feed",
               "tokens": [
                 {
                   "word": "Pensando",
@@ -7986,7 +7986,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c21_l6",
               "original": "Mi pasco, e di dolor.",
-              "literal": "I feed myself with pain.",
+              "literal": "on groans and on grief,",
               "tokens": [
                 {
                   "word": "Mi",
@@ -8023,7 +8023,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c21_l7",
               "original": "Spargi una mesta lagrima",
-              "literal": "Shed a sad tear",
+              "literal": "shed a sad tear",
               "tokens": [
                 {
                   "word": "Spargi",
@@ -8054,7 +8054,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c21_l8",
               "original": "Su questo pegno allor.",
-              "literal": "On this pledge then.",
+              "literal": "upon this pledge then.",
               "tokens": [
                 {
                   "word": "Su",
@@ -8091,7 +8091,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c22_l1",
               "original": "Io parto ...",
-              "literal": "I'm leaving...",
+              "literal": "I am leaving...",
               "tokens": [
                 {
                   "word": "Io",
@@ -8116,7 +8116,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c23_l1",
               "original": "Addio ...",
-              "literal": "Goodbye...",
+              "literal": "Farewell...",
               "tokens": [
                 {
                   "word": "Addio",
@@ -8148,7 +8148,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c24_l2",
               "original": "Ne stringe il cielo! ...",
-              "literal": "Heaven binds us! ...",
+              "literal": "Heaven binds us!...",
               "tokens": [
                 {
                   "word": "Ne",
@@ -8185,7 +8185,7 @@ export const luciaDiLammermoorAct1: Act = {
             {
               "id": "a1_s5_c25_l1",
               "original": "Addio.\n",
-              "literal": "Goodbye.",
+              "literal": "Farewell.",
               "tokens": [
                 {
                   "word": "Addio",

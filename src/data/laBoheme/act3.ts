@@ -1796,7 +1796,7 @@ export const laBohemeAct3: Act = {
             {
               "id": "a3_s2_c16_l5",
               "original": "Onde corrucci ed ire.",
-              "literal": "Whence reproaches and furies.",
+              "literal": "Which brings on reproaches and outbursts.",
               "tokens": [
                 {
                   "word": "Onde",
@@ -1870,7 +1870,7 @@ export const laBohemeAct3: Act = {
             {
               "id": "a3_s2_c16_l7",
               "original": "e in me lo sento fiso",
-              "literal": "and I feel his gaze fixed upon me,",
+              "literal": "and I feel his gaze fixed on me,",
               "tokens": [
                 {
                   "word": "e",
@@ -1913,7 +1913,7 @@ export const laBohemeAct3: Act = {
             {
               "id": "a3_s2_c16_l8",
               "original": "spiarmi i sogni in viso.",
-              "literal": "spying my dreams upon my face.",
+              "literal": "searching for my dreams on my face.",
               "tokens": [
                 {
                   "word": "spiarmi",
@@ -2042,7 +2042,7 @@ export const laBohemeAct3: Act = {
             {
               "id": "a3_s2_c16_l11",
               "original": "Ahimè! In lui parla il rovello;",
-              "literal": "Alas! In him his torment speaks;",
+              "literal": "Sadly, it is his torment speaking in him;",
               "tokens": [
                 {
                   "word": "Ahimè",
@@ -2305,7 +2305,7 @@ export const laBohemeAct3: Act = {
             {
               "id": "a3_s2_c17_l4",
               "original": "Canti e risa, ecco il fior",
-              "literal": "Songs and laughter, behold the flower",
+              "literal": "Songs and laughter, here is the flower",
               "tokens": [
                 {
                   "word": "Canti",
@@ -2663,7 +2663,7 @@ export const laBohemeAct3: Act = {
             {
               "id": "a3_s2_c21_l3",
               "original": "sopra una panca.",
-              "literal": "upon a bench.",
+              "literal": "on a bench.",
               "tokens": [
                 {
                   "word": "sopra",
@@ -3371,7 +3371,7 @@ export const laBohemeAct3: Act = {
             {
               "id": "a3_s2_c28_l4",
               "original": "Ora il tedio l'assale.",
-              "literal": "Now weary tedium assails it.",
+              "literal": "Now tired boredom weighs on it.",
               "tokens": [
                 {
                   "word": "Ora",
@@ -4590,7 +4590,7 @@ export const laBohemeAct3: Act = {
             {
               "id": "a3_s3_c6_l1",
               "original": "Ahimè, morire!",
-              "literal": "Alas, to die!",
+              "literal": "Oh, to die!",
               "tokens": [
                 {
                   "word": "Ahimè",
@@ -5145,7 +5145,7 @@ export const laBohemeAct3: Act = {
             {
               "id": "a3_s3_c9_l2",
               "original": "Ahimè! È finita",
-              "literal": "Alas! It is over.",
+              "literal": "Oh, it is over!",
               "tokens": [
                 {
                   "word": "Ahimè",
@@ -5207,7 +5207,7 @@ export const laBohemeAct3: Act = {
             {
               "id": "a3_s3_c9_l4",
               "original": "Ahimè, morir!",
-              "literal": "Alas, to die!",
+              "literal": "Oh, to die!",
               "tokens": [
                 {
                   "word": "Ahimè",
@@ -5659,7 +5659,7 @@ export const laBohemeAct3: Act = {
             {
               "id": "a3_s4_c1_l1",
               "original": "D'onde lieta uscì",
-              "literal": "Whence she happily departed",
+              "literal": "From which she happily left",
               "tokens": [
                 {
                   "word": "D",
@@ -7887,7 +7887,7 @@ export const laBohemeAct3: Act = {
             {
               "id": "a3_s4_c29_l1",
               "original": "Balsami stende sulle doglie umane.",
-              "literal": "Spreading balms upon human sorrows.",
+              "literal": "Spreading comfort over human sorrows.",
               "tokens": [
                 {
                   "word": "Balsami",

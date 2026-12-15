@@ -47,7 +47,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c1_l2",
               "original": "Bière ou vin,",
-              "literal": "Beer or wine,",
+              "literal": "beer or wine,",
               "tokens": [
                 {
                   "word": "Bière",
@@ -72,7 +72,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c1_l3",
               "original": "Que mon verre",
-              "literal": "May my glass",
+              "literal": "may my glass",
               "tokens": [
                 {
                   "word": "Que",
@@ -97,7 +97,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c1_l4",
               "original": "Soit plein!",
-              "literal": "Be full!",
+              "literal": "be full!",
               "tokens": [
                 {
                   "word": "Soit",
@@ -116,7 +116,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c1_l5",
               "original": "Sans vergogne,",
-              "literal": "Shamelessly,",
+              "literal": "Without shame,",
               "tokens": [
                 {
                   "word": "Sans",
@@ -135,7 +135,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c1_l6",
               "original": "Coup sur coup,",
-              "literal": "In quick succession,",
+              "literal": "drink after drink,",
               "tokens": [
                 {
                   "word": "Coup",
@@ -160,7 +160,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c1_l7",
               "original": "Un ivrogne",
-              "literal": "A drunk",
+              "literal": "a drunkard",
               "tokens": [
                 {
                   "word": "Un",
@@ -179,7 +179,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c1_l8",
               "original": "Boit tout!",
-              "literal": "Drinks it all!",
+              "literal": "drinks it all!",
               "tokens": [
                 {
                   "word": "Boit",
@@ -204,7 +204,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c2_l1",
               "original": "Jeune adepte",
-              "literal": "Young follower",
+              "literal": "Young devotee",
               "tokens": [
                 {
                   "word": "Jeune",
@@ -223,7 +223,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c2_l2",
               "original": "Du tonneau,",
-              "literal": "From the barrel,",
+              "literal": "of the barrel,",
               "tokens": [
                 {
                   "word": "Du",
@@ -242,7 +242,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c2_l3",
               "original": "N'en excepte",
-              "literal": "Do not except",
+              "literal": "exclude nothing from it",
               "tokens": [
                 {
                   "word": "N",
@@ -267,7 +267,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c2_l4",
               "original": "Que l'eau!",
-              "literal": "Only water!",
+              "literal": "except water!",
               "tokens": [
                 {
                   "word": "Que",
@@ -317,7 +317,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c2_l6",
               "original": "Tes amours,",
-              "literal": "Your loves,",
+              "literal": "your loves,",
               "tokens": [
                 {
                   "word": "Tes",
@@ -336,7 +336,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c2_l7",
               "original": "Soient de boire",
-              "literal": "Be to drink",
+              "literal": "be to drink",
               "tokens": [
                 {
                   "word": "Soient",
@@ -361,7 +361,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c2_l8",
               "original": "Toujours!",
-              "literal": "Always!",
+              "literal": "forever!",
               "tokens": [
                 {
                   "word": "Toujours",
@@ -382,7 +382,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c3_l1",
               "original": "Jeune adepte du tonneau,",
-              "literal": "Young disciple of the cask,",
+              "literal": "Young devotee of the barrel,",
               "tokens": [
                 {
                   "word": "Jeune",
@@ -413,7 +413,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c3_l2",
               "original": "n'y rajoute pas d'eau!",
-              "literal": "do not add water to it!",
+              "literal": "don't add any water to it!",
               "tokens": [
                 {
                   "word": "n",
@@ -462,7 +462,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c4_l1",
               "original": "Filles ou forteresses,",
-              "literal": "Daughters or fortresses,",
+              "literal": "Girls or fortresses,",
               "tokens": [
                 {
                   "word": "Filles",
@@ -487,7 +487,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c4_l2",
               "original": "C'est tout un, morbleu!",
-              "literal": "It's all one, by Jove!",
+              "literal": "it's all the same, by God!",
               "tokens": [
                 {
                   "word": "C",
@@ -524,7 +524,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c4_l3",
               "original": "Vieux burgs, jeunes maîtresses",
-              "literal": "Old towns, young mistresses",
+              "literal": "Old castles, young mistresses",
               "tokens": [
                 {
                   "word": "Vieux",
@@ -555,7 +555,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c4_l4",
               "original": "Sont pour nous un jeu!",
-              "literal": "Are for us a game!",
+              "literal": "are just a game to us!",
               "tokens": [
                 {
                   "word": "Sont",
@@ -592,7 +592,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c4_l5",
               "original": "Celui qui sait s'y prendre",
-              "literal": "The one who knows how to do it",
+              "literal": "He who knows how to go about it",
               "tokens": [
                 {
                   "word": "Celui",
@@ -635,7 +635,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c4_l6",
               "original": "Sans trop de façon,",
-              "literal": "Without much fuss,",
+              "literal": "without too much fuss",
               "tokens": [
                 {
                   "word": "Sans",
@@ -666,7 +666,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c4_l7",
               "original": "Les oblige à se rendre",
-              "literal": "Forces them to surrender",
+              "literal": "forces them to surrender",
               "tokens": [
                 {
                   "word": "Les",
@@ -703,7 +703,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c4_l8",
               "original": "En payant rançon!",
-              "literal": "By paying ransom!",
+              "literal": "and pay ransom!",
               "tokens": [
                 {
                   "word": "En",
@@ -785,7 +785,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c5_l2",
               "original": "J'aime à parler guerre et combats:",
-              "literal": "I like to talk about war and fighting:",
+              "literal": "I like to talk of war and battles:",
               "tokens": [
                 {
                   "word": "J",
@@ -834,7 +834,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c5_l3",
               "original": "Tandis que les peuples là-bas",
-              "literal": "While the peoples there",
+              "literal": "while the peoples over there",
               "tokens": [
                 {
                   "word": "Tandis",
@@ -871,7 +871,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c5_l4",
               "original": "Se cassent la tête.",
-              "literal": "Break their heads.",
+              "literal": "crack each other's heads.",
               "tokens": [
                 {
                   "word": "Se",
@@ -902,7 +902,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c5_l5",
               "original": "Je vais m'asseoir sur les coteaux",
-              "literal": "I'll sit on the hillsides",
+              "literal": "I go sit on the hillsides",
               "tokens": [
                 {
                   "word": "Je",
@@ -951,7 +951,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c5_l6",
               "original": "Qui sont voisins de la rivière,",
-              "literal": "Who are neighbors of the river,",
+              "literal": "that border the river,",
               "tokens": [
                 {
                   "word": "Qui",
@@ -994,7 +994,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c5_l7",
               "original": "Et je vois passer les bateaux",
-              "literal": "And I see the boats passing",
+              "literal": "and I watch the boats pass by",
               "tokens": [
                 {
                   "word": "Et",
@@ -1037,7 +1037,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c5_l8",
               "original": "En vidant mon verre !",
-              "literal": "By emptying my glass!",
+              "literal": "while emptying my glass!",
               "tokens": [
                 {
                   "word": "En",
@@ -1076,7 +1076,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c6_l1",
               "original": "Voyez ces hardis compères",
-              "literal": "See these bold friends",
+              "literal": "Look at those bold fellows",
               "tokens": [
                 {
                   "word": "Voyez",
@@ -1107,7 +1107,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c6_l2",
               "original": "Qui viennent là-bas;",
-              "literal": "Who come there;",
+              "literal": "coming over there;",
               "tokens": [
                 {
                   "word": "Qui",
@@ -1132,7 +1132,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c6_l3",
               "original": "Ne soyons pas trop sévères,",
-              "literal": "Let's not be too harsh,",
+              "literal": "let's not be too strict,",
               "tokens": [
                 {
                   "word": "Ne",
@@ -1169,7 +1169,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c6_l4",
               "original": "Retardons le pas.",
-              "literal": "Let's delay.",
+              "literal": "let's slow our pace.",
               "tokens": [
                 {
                   "word": "Retardons",
@@ -1200,7 +1200,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c7_l1",
               "original": "Voyez ces mines gaillardes",
-              "literal": "See these cheerful faces",
+              "literal": "Look at those cheerful faces",
               "tokens": [
                 {
                   "word": "Voyez",
@@ -1231,7 +1231,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c7_l2",
               "original": "Et ces airs vainqueurs!",
-              "literal": "And those winning tunes!",
+              "literal": "and those conquering airs!",
               "tokens": [
                 {
                   "word": "Et",
@@ -1262,7 +1262,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c7_l3",
               "original": "Amis, soyons sur nos gardes,",
-              "literal": "Friends, let us be on our guard,",
+              "literal": "Friends, let's be on our guard,",
               "tokens": [
                 {
                   "word": "Amis",
@@ -1299,7 +1299,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c7_l4",
               "original": "Tenons bien nos cœurs!",
-              "literal": "Let's hold our hearts tight!",
+              "literal": "let's hold tight to our hearts!",
               "tokens": [
                 {
                   "word": "Tenons",
@@ -1338,7 +1338,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c8_l1",
               "original": "Voyez après ces donzelles",
-              "literal": "See after these ladies",
+              "literal": "Look at these gentlemen",
               "tokens": [
                 {
                   "word": "Voyez",
@@ -1369,7 +1369,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c8_l2",
               "original": "Courir ces messieurs!",
-              "literal": "Run these gentlemen!",
+              "literal": "chasing after those hussies!",
               "tokens": [
                 {
                   "word": "Courir",
@@ -1394,7 +1394,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c8_l3",
               "original": "Nous sommes aussi bien qu'elles,",
-              "literal": "We are as good as them,",
+              "literal": "We are just as good as they are,",
               "tokens": [
                 {
                   "word": "Nous",
@@ -1437,7 +1437,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c8_l4",
               "original": "Sinon beaucoup mieux!",
-              "literal": "Otherwise much better!",
+              "literal": "if not much better!",
               "tokens": [
                 {
                   "word": "Sinon",
@@ -1495,7 +1495,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c9_l2",
               "original": "Qui me viens de ma sœur,",
-              "literal": "Which comes to me from my sister,",
+              "literal": "that comes to me from my sister,",
               "tokens": [
                 {
                   "word": "Qui",
@@ -1538,7 +1538,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c9_l3",
               "original": "Au jour de la bataille,",
-              "literal": "On the day of battle,",
+              "literal": "on the day of battle,",
               "tokens": [
                 {
                   "word": "Au",
@@ -1575,7 +1575,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c9_l4",
               "original": "Pour écarter la mort,",
-              "literal": "To ward off death,",
+              "literal": "to ward off death,",
               "tokens": [
                 {
                   "word": "Pour",
@@ -1606,7 +1606,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c9_l5",
               "original": "Reste là sur mon cœur!",
-              "literal": "Stay there on my heart!",
+              "literal": "stay there upon my heart!",
               "tokens": [
                 {
                   "word": "Reste",
@@ -1649,7 +1649,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c10_l1",
               "original": "Ah! voici Valentin qui nous cherche sans doute!",
-              "literal": "Ah! here is Valentin who is undoubtedly looking for us!",
+              "literal": "Ah! Here is Valentin, no doubt looking for us!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -1710,7 +1710,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c11_l1",
               "original": "Un dernier coup, messieurs, et mettons-nous en route!",
-              "literal": "One last shot, gentlemen, and let's get going!",
+              "literal": "One last drink, gentlemen, and let's be on our way!",
               "tokens": [
                 {
                   "word": "Un",
@@ -1771,7 +1771,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c12_l1",
               "original": "Qu'as-tu donc?",
-              "literal": "So what do you have?",
+              "literal": "What is the matter with you?",
               "tokens": [
                 {
                   "word": "Qu",
@@ -1796,7 +1796,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c12_l2",
               "original": "Quels regrets attristent nos adieux?",
-              "literal": "What regrets sadden our goodbyes?",
+              "literal": "What regrets sadden our farewells?",
               "tokens": [
                 {
                   "word": "Quels",
@@ -1839,7 +1839,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c13_l1",
               "original": "Comme vous, pour longtemps, je vais quitter ces lieux;",
-              "literal": "Like you, for a long time, I will leave these places;",
+              "literal": "Like you, for a long time, I am leaving this place;",
               "tokens": [
                 {
                   "word": "Comme",
@@ -1900,7 +1900,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c13_l2",
               "original": "J'y laisse Marguerite, et, pour veiller sur elle,",
-              "literal": "I leave Marguerite there, and, to watch over her,",
+              "literal": "I leave Marguerite behind, and to watch over her,",
               "tokens": [
                 {
                   "word": "J",
@@ -1961,7 +1961,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c13_l3",
               "original": "Ma mère n'est plus là!",
-              "literal": "My mother is no longer here!",
+              "literal": "my mother is no longer here!",
               "tokens": [
                 {
                   "word": "Ma",
@@ -2047,7 +2047,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c14_l2",
               "original": "Saura te remplacer à ses côtés!",
-              "literal": "Will know how to replace you at her side!",
+              "literal": "will know how to take your place at her side!",
               "tokens": [
                 {
                   "word": "Saura",
@@ -2096,7 +2096,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c15_l1",
               "original": "Merci!",
-              "literal": "Thanks!",
+              "literal": "Thank you!",
               "tokens": [
                 {
                   "word": "Merci",
@@ -2204,7 +2204,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c17_l1",
               "original": "Avant de quitter ces lieux,",
-              "literal": "Before leaving these places,",
+              "literal": "Before leaving this place,",
               "tokens": [
                 {
                   "word": "Avant",
@@ -2242,7 +2242,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c17_l2",
               "original": "Sol natal de mes aïeux",
-              "literal": "Native soil of my ancestors",
+              "literal": "native soil of my ancestors,",
               "tokens": [
                 {
                   "word": "Sol",
@@ -2279,7 +2279,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c17_l3",
               "original": "A toi, seigneur et Roi des cieux",
-              "literal": "To you, lord and King of heaven",
+              "literal": "to You, Lord and King of heaven,",
               "tokens": [
                 {
                   "word": "A",
@@ -2328,7 +2328,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c17_l4",
               "original": "Ma sœur je confie,",
-              "literal": "My sister I confide,",
+              "literal": "I entrust my sister;",
               "tokens": [
                 {
                   "word": "Ma",
@@ -2359,7 +2359,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c17_l5",
               "original": "Daigne de tout danger",
-              "literal": "Deign of all danger",
+              "literal": "deign from every danger",
               "tokens": [
                 {
                   "word": "Daigne",
@@ -2390,7 +2390,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c17_l6",
               "original": "Toujours, toujours la protéger",
-              "literal": "Always, always protect her",
+              "literal": "always, always to protect her,",
               "tokens": [
                 {
                   "word": "Toujours",
@@ -2421,7 +2421,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c17_l7",
               "original": "Cette sœur si chérie!",
-              "literal": "This dear sister!",
+              "literal": "this sister so dear!",
               "tokens": [
                 {
                   "word": "Cette",
@@ -2452,7 +2452,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c17_l8",
               "original": "Délivré d'une triste pensée",
-              "literal": "Delivered from a sad thought",
+              "literal": "Freed from a sad thought,",
               "tokens": [
                 {
                   "word": "Délivré",
@@ -2489,7 +2489,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c17_l9",
               "original": "J'irai chercher la gloire, la gloire au sein des ennemis,",
-              "literal": "I will seek glory, glory in the bosom of enemies,",
+              "literal": "I will go seek glory, glory in the midst of the enemy,",
               "tokens": [
                 {
                   "word": "J",
@@ -2562,7 +2562,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c17_l10",
               "original": "Le premier, le plus brave au fort de la mêlée,",
-              "literal": "The first, the bravest in the thick of the fray,",
+              "literal": "the first, the bravest in the thick of the fray,",
               "tokens": [
                 {
                   "word": "Le",
@@ -2672,7 +2672,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c17_l12",
               "original": "Et si vers lui, Dieu me rappelle,",
-              "literal": "And if God calls me back to him,",
+              "literal": "And if God calls me back to Him,",
               "tokens": [
                 {
                   "word": "Et",
@@ -2721,7 +2721,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c17_l13",
               "original": "Je veillerai sur toi fidèle,",
-              "literal": "I will watch over you faithful,",
+              "literal": "I will watch over you faithfully,",
               "tokens": [
                 {
                   "word": "Je",
@@ -2777,7 +2777,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c17_l15",
               "original": "Avant de quitter ces lieux,",
-              "literal": "Before leaving these places,",
+              "literal": "Before leaving this place,",
               "tokens": [
                 {
                   "word": "Avant",
@@ -2815,7 +2815,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c17_l16",
               "original": "Sol natal de mes aïeux,",
-              "literal": "Native soil of my ancestors,",
+              "literal": "native soil of my ancestors,",
               "tokens": [
                 {
                   "word": "Sol",
@@ -2852,7 +2852,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c17_l17",
               "original": "A toi, seigneur et Roi des cieux,",
-              "literal": "To you, lord and King of heaven,",
+              "literal": "to You, Lord and King of heaven,",
               "tokens": [
                 {
                   "word": "A",
@@ -2901,7 +2901,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c17_l18",
               "original": "Ma sœur je confie!",
-              "literal": "My sister I confide!",
+              "literal": "I entrust my sister!",
               "tokens": [
                 {
                   "word": "Ma",
@@ -2932,7 +2932,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c17_l19",
               "original": "O Roi des cieux, jette les yeux,",
-              "literal": "O King of heaven, cast your eyes,",
+              "literal": "O King of heaven, cast Your eyes down,",
               "tokens": [
                 {
                   "word": "O",
@@ -2981,7 +2981,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c17_l20",
               "original": "Protège Marguerite, Roi des cieux!",
-              "literal": "Protect Marguerite, King of Heaven!",
+              "literal": "protect Marguerite, King of heaven!",
               "tokens": [
                 {
                   "word": "Protège",
@@ -3024,7 +3024,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c18_l1",
               "original": "Allons, amis! point de vaines alarmes!",
-              "literal": "Come on, friends! no vain alarms!",
+              "literal": "Come, friends! No vain alarms!",
               "tokens": [
                 {
                   "word": "Allons",
@@ -3067,7 +3067,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c18_l2",
               "original": "A ce bon vin ne mêlons pas de larmes!",
-              "literal": "Let us not add tears to this good wine!",
+              "literal": "Let us not mix tears with this good wine!",
               "tokens": [
                 {
                   "word": "A",
@@ -3128,7 +3128,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c18_l3",
               "original": "Buvons, trinquons, et qu'un joyeux refrain",
-              "literal": "Let's drink, let's toast, and may a joyous refrain",
+              "literal": "Let us drink, clink glasses, and let a merry refrain",
               "tokens": [
                 {
                   "word": "Buvons",
@@ -3177,7 +3177,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c18_l4",
               "original": "Nous mette en train!",
-              "literal": "Get us going!",
+              "literal": "get us going!",
               "tokens": [
                 {
                   "word": "Nous",
@@ -3221,7 +3221,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c18_l6",
               "original": "Buvons, trinquons, et qu'un joyeux refrain",
-              "literal": "Let's drink, let's toast, and may a joyous refrain",
+              "literal": "Let us drink, clink glasses, and let a merry refrain",
               "tokens": [
                 {
                   "word": "Buvons",
@@ -3270,7 +3270,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c18_l7",
               "original": "Nous mette en train!",
-              "literal": "Get us going!",
+              "literal": "get us going!",
               "tokens": [
                 {
                   "word": "Nous",
@@ -3350,7 +3350,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c19_l2",
               "original": "Et plus laid que beau,",
-              "literal": "And more ugly than beautiful,",
+              "literal": "and uglier than handsome,",
               "tokens": [
                 {
                   "word": "Et",
@@ -3387,7 +3387,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c19_l3",
               "original": "Logeait au fond d'une cave,",
-              "literal": "Stayed at the bottom of a cellar,",
+              "literal": "lived at the bottom of a cellar,",
               "tokens": [
                 {
                   "word": "Logeait",
@@ -3430,7 +3430,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c19_l4",
               "original": "Sous un vieux tonneau,",
-              "literal": "Under an old barrel,",
+              "literal": "under an old barrel.",
               "tokens": [
                 {
                   "word": "Sous",
@@ -3486,7 +3486,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c20_l1",
               "original": "Pardon!",
-              "literal": "Sorry!",
+              "literal": "Pardon me!",
               "tokens": [
                 {
                   "word": "Pardon",
@@ -3505,7 +3505,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c21_l1",
               "original": "Hein! ...",
-              "literal": "Huh! ...",
+              "literal": "What?!...",
               "tokens": [
                 {
                   "word": "Hein",
@@ -3524,7 +3524,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c22_l1",
               "original": "Parmi vous, de grâce,",
-              "literal": "Among you, please,",
+              "literal": "Among you, if you please,",
               "tokens": [
                 {
                   "word": "Parmi",
@@ -3555,7 +3555,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c22_l2",
               "original": "Permettez-moi de prendre place!",
-              "literal": "Allow me to take a seat!",
+              "literal": "allow me to take a seat!",
               "tokens": [
                 {
                   "word": "Permettez-moi",
@@ -3641,7 +3641,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c22_l4",
               "original": "Moi, je vous en promets plusieurs de ma façon.",
-              "literal": "I promise you several in my own way.",
+              "literal": "As for me, I promise you several of my own.",
               "tokens": [
                 {
                   "word": "Moi",
@@ -3708,7 +3708,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c23_l1",
               "original": "Une seule suffit, pourvu qu'elle soit bonne!",
-              "literal": "Just one is enough, as long as it's good!",
+              "literal": "A single one will do, provided it is good!",
               "tokens": [
                 {
                   "word": "Une",
@@ -3763,7 +3763,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c24_l1",
               "original": "Je ferai de mon mieux -",
-              "literal": "I will do my best",
+              "literal": "I will do my best —",
               "tokens": [
                 {
                   "word": "Je",
@@ -3800,7 +3800,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s1_c24_l2",
               "original": "Pour n'ennuyer personne!",
-              "literal": "So as not to bore anyone!",
+              "literal": "to bore no one!",
               "tokens": [
                 {
                   "word": "Pour",
@@ -3896,7 +3896,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c1_l2",
               "original": "On encense",
-              "literal": "People worship",
+              "literal": "Men burn incense to",
               "tokens": [
                 {
                   "word": "On",
@@ -3915,7 +3915,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c1_l3",
               "original": "Sa puissance,",
-              "literal": "His power,",
+              "literal": "its power,",
               "tokens": [
                 {
                   "word": "Sa",
@@ -3934,7 +3934,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c1_l4",
               "original": "D'un bout du monde à l'autre bout!",
-              "literal": "From one end of the world to the other!",
+              "literal": "from one end of the world to the other!",
               "tokens": [
                 {
                   "word": "D",
@@ -3995,7 +3995,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c1_l5",
               "original": "Pour fêter l'infâme idole",
-              "literal": "To celebrate the infamous idol",
+              "literal": "To celebrate the infamous idol,",
               "tokens": [
                 {
                   "word": "Pour",
@@ -4032,7 +4032,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c1_l6",
               "original": "Roi et peuples confondus,",
-              "literal": "King and peoples combined,",
+              "literal": "kings and peoples mingled together,",
               "tokens": [
                 {
                   "word": "Roi",
@@ -4063,7 +4063,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c1_l7",
               "original": "Au bruit sombre des écus,",
-              "literal": "To the dark sound of coins,",
+              "literal": "to the dark clinking of coins,",
               "tokens": [
                 {
                   "word": "Au",
@@ -4100,7 +4100,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c1_l8",
               "original": "Dansent une ronde folle",
-              "literal": "Dance a crazy round",
+              "literal": "dance a mad round",
               "tokens": [
                 {
                   "word": "Dansent",
@@ -4131,7 +4131,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c1_l9",
               "original": "Autour de son piédestal!…",
-              "literal": "Around its pedestal!…",
+              "literal": "around its pedestal!...",
               "tokens": [
                 {
                   "word": "Autour",
@@ -4162,7 +4162,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c1_l10",
               "original": "Et Satan conduit le bal!",
-              "literal": "And Satan leads the dance!",
+              "literal": "And Satan leads the ball!",
               "tokens": [
                 {
                   "word": "Et",
@@ -4212,7 +4212,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c1_l12",
               "original": "Et Satan conduit le bal!",
-              "literal": "And Satan leads the dance!",
+              "literal": "And Satan leads the ball!",
               "tokens": [
                 {
                   "word": "Et",
@@ -4255,7 +4255,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c2_l1",
               "original": "Le veau d'or est vainqueur des dieux!",
-              "literal": "The golden calf is vanquishing gods!",
+              "literal": "The golden calf is conqueror of the gods!",
               "tokens": [
                 {
                   "word": "Le",
@@ -4310,7 +4310,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c2_l2",
               "original": "Dans sa gloire",
-              "literal": "In his glory",
+              "literal": "In its",
               "tokens": [
                 {
                   "word": "Dans",
@@ -4335,7 +4335,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c2_l3",
               "original": "Dérisoire",
-              "literal": "Paltry",
+              "literal": "derisive glory,",
               "tokens": [
                 {
                   "word": "Dérisoire",
@@ -4348,7 +4348,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c2_l4",
               "original": "Le monstre abject insulte aux cieux",
-              "literal": "The abject monster insults the heavens",
+              "literal": "the abject monster insults the heavens.",
               "tokens": [
                 {
                   "word": "Le",
@@ -4391,7 +4391,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c2_l5",
               "original": "Il contemple, ô rage étrange!",
-              "literal": "He contemplates, oh strange rage!",
+              "literal": "It beholds, O strange frenzy,",
               "tokens": [
                 {
                   "word": "Il",
@@ -4428,7 +4428,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c2_l6",
               "original": "A ses pieds le genre humain",
-              "literal": "At his feet the human race",
+              "literal": "at its feet the human race",
               "tokens": [
                 {
                   "word": "A",
@@ -4471,7 +4471,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c2_l7",
               "original": "Se ruant, le fer en main,",
-              "literal": "Rushing, iron in hand,",
+              "literal": "rushing, sword in hand,",
               "tokens": [
                 {
                   "word": "Se",
@@ -4514,7 +4514,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c2_l8",
               "original": "Dans le sang et dans la fange",
-              "literal": "In blood and in mire",
+              "literal": "through the blood and the mire",
               "tokens": [
                 {
                   "word": "Dans",
@@ -4563,7 +4563,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c2_l9",
               "original": "Où brille l'ardent métal!",
-              "literal": "Where the fiery metal shines!",
+              "literal": "where the gleaming metal shines!",
               "tokens": [
                 {
                   "word": "Où",
@@ -4600,7 +4600,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c2_l10",
               "original": "Et Satan conduit le bal!",
-              "literal": "And Satan leads the dance!",
+              "literal": "And Satan leads the ball!",
               "tokens": [
                 {
                   "word": "Et",
@@ -4650,7 +4650,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c2_l12",
               "original": "Et Satan conduit le bal!",
-              "literal": "And Satan leads the dance!",
+              "literal": "And Satan leads the ball!",
               "tokens": [
                 {
                   "word": "Et",
@@ -4737,7 +4737,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c3_l1",
               "original": "Singulier personnage!",
-              "literal": "Singular character!",
+              "literal": "A singular character!",
               "tokens": [
                 {
                   "word": "Singulier",
@@ -4762,7 +4762,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c4_l1",
               "original": "Nous ferez-vous l'honneur de trinquer avec nous?",
-              "literal": "Will you do us the honor of toasting with us?",
+              "literal": "Will you do us the honor of drinking with us?",
               "tokens": [
                 {
                   "word": "Nous",
@@ -4825,7 +4825,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c5_l1",
               "original": "Volontiers! …",
-              "literal": "Gladly! …",
+              "literal": "Gladly!...",
               "tokens": [
                 {
                   "word": "Volontiers",
@@ -4838,7 +4838,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c5_l2",
               "original": "Ah, voici qui m'attriste pour vous!",
-              "literal": "Ah, this saddens me for you!",
+              "literal": "Ah, here is something that saddens me for you!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -4887,7 +4887,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c5_l3",
               "original": "Vous voyez cette ligne?",
-              "literal": "See this line?",
+              "literal": "Do you see this line?",
               "tokens": [
                 {
                   "word": "Vous",
@@ -4949,7 +4949,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c7_l1",
               "original": "Fâcheux présage!",
-              "literal": "An unfortunate omen!",
+              "literal": "An ill omen!",
               "tokens": [
                 {
                   "word": "Fâcheux",
@@ -4968,7 +4968,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c7_l2",
               "original": "Vous vous ferez tuer en montant à l'assaut!",
-              "literal": "You will be killed if you attack!",
+              "literal": "You will get yourself killed storming the walls!",
               "tokens": [
                 {
                   "word": "Vous",
@@ -5035,7 +5035,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c8_l1",
               "original": "Vous êtes donc sorcier?",
-              "literal": "So you are a wizard?",
+              "literal": "Are you a sorcerer, then?",
               "tokens": [
                 {
                   "word": "Vous",
@@ -5074,7 +5074,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c9_l1",
               "original": "Tout juste autant qu'il faut",
-              "literal": "Just as much as needed",
+              "literal": "Just enough",
               "tokens": [
                 {
                   "word": "Tout",
@@ -5117,7 +5117,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c9_l2",
               "original": "Pour lire dans ta main",
-              "literal": "To read in your hand",
+              "literal": "to read in your hand",
               "tokens": [
                 {
                   "word": "Pour",
@@ -5154,7 +5154,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c9_l3",
               "original": "Que le ciel te condamne",
-              "literal": "May heaven condemn you",
+              "literal": "that heaven condemns you",
               "tokens": [
                 {
                   "word": "Que",
@@ -5191,7 +5191,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c9_l4",
               "original": "A ne plus toucher une fleur",
-              "literal": "To no longer touch a flower",
+              "literal": "never again to touch a flower",
               "tokens": [
                 {
                   "word": "A",
@@ -5234,7 +5234,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c9_l5",
               "original": "Sans qu'elle se fane!",
-              "literal": "Without it fading!",
+              "literal": "without it withering!",
               "tokens": [
                 {
                   "word": "Sans",
@@ -5339,7 +5339,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c12_l1",
               "original": "Ma sœur! ...",
-              "literal": "My sister! ...",
+              "literal": "My sister!...",
               "tokens": [
                 {
                   "word": "Ma",
@@ -5409,7 +5409,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c13_l1",
               "original": "Prenez garde, mon brave!",
-              "literal": "Take care, my brave man!",
+              "literal": "Be careful, my brave fellow!",
               "tokens": [
                 {
                   "word": "Prenez",
@@ -5440,7 +5440,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c13_l2",
               "original": "Vous vous ferez tuer par quelqu'un que je sais!",
-              "literal": "You'll get killed by someone I know!",
+              "literal": "You will be killed by someone I know!",
               "tokens": [
                 {
                   "word": "Vous",
@@ -5526,7 +5526,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c13_l4",
               "original": "Peuh! que ton vin est mauvais! …",
-              "literal": "Pooh! how bad your wine is! …",
+              "literal": "Bah! How bad your wine is!...",
               "tokens": [
                 {
                   "word": "Peuh",
@@ -5624,7 +5624,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c13_l6",
               "original": "Holà! Seigneur Bacchus! A boire! ...",
-              "literal": "Ho there! Lord Bacchus! Bring drink! ...",
+              "literal": "Ho there! Lord Bacchus! Something to drink!...",
               "tokens": [
                 {
                   "word": "Holà",
@@ -5661,7 +5661,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c13_l7",
               "original": "Approchez-vous!",
-              "literal": "Come closer!",
+              "literal": "Step up!",
               "tokens": [
                 {
                   "word": "Approchez-vous",
@@ -5674,7 +5674,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c13_l8",
               "original": "Chacun sera servi selon ses goûts!",
-              "literal": "Everyone will be served according to their tastes!",
+              "literal": "Everyone will be served according to his taste!",
               "tokens": [
                 {
                   "word": "Chacun",
@@ -5717,7 +5717,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c13_l9",
               "original": "A la santé que tout à l'heure",
-              "literal": "To the health that just now",
+              "literal": "To the health that just a moment ago",
               "tokens": [
                 {
                   "word": "A",
@@ -5772,7 +5772,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c13_l10",
               "original": "Vous portiez, mes amis, à Marguerite!",
-              "literal": "You were drinking, my friends, to Marguerite!",
+              "literal": "you were drinking, my friends, to Marguerite!",
               "tokens": [
                 {
                   "word": "Vous",
@@ -5836,7 +5836,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c14_l2",
               "original": "Si je ne te fais taire à l'instant,",
-              "literal": "If I don't shut you up right now,",
+              "literal": "If I do not silence you this instant,",
               "tokens": [
                 {
                   "word": "Si",
@@ -5897,7 +5897,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c14_l3",
               "original": "Que je meure!",
-              "literal": "Let me die!",
+              "literal": "may I die!",
               "tokens": [
                 {
                   "word": "Que",
@@ -5953,7 +5953,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c14_l5",
               "original": "Holà!…",
-              "literal": "Ho there!…",
+              "literal": "Hold on!...",
               "tokens": [
                 {
                   "word": "Holà",
@@ -6025,7 +6025,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c16_l1",
               "original": "Mon fer, ô surprise!",
-              "literal": "My iron, oh surprise!",
+              "literal": "My blade, O surprise!",
               "tokens": [
                 {
                   "word": "Mon",
@@ -6056,7 +6056,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c16_l2",
               "original": "Dans les airs se brise!",
-              "literal": "In the air breaks!",
+              "literal": "shatters in mid-air!",
               "tokens": [
                 {
                   "word": "Dans",
@@ -6093,7 +6093,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c16_l3",
               "original": "SIEBEL, VALENTIN, WAGNER, CHŒUR",
-              "literal": "SIEBEL, VALENTIN, WAGNER, CHOIR",
+              "literal": "SIEBEL, VALENTIN, WAGNER, CHORUS",
               "tokens": [
                 {
                   "word": "SIEBEL",
@@ -6124,7 +6124,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s2_c16_l4",
               "original": "De",
-              "literal": "De",
+              "literal": "Of",
               "tokens": [
                 {
                   "word": "De",
@@ -6152,7 +6152,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s3_c1_l1",
               "original": "Mais puisque tu brises le fer,",
-              "literal": "But since you break the iron,",
+              "literal": "But since you shatter iron,",
               "tokens": [
                 {
                   "word": "Mais",
@@ -6195,7 +6195,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s3_c1_l2",
               "original": "Regarde! ...",
-              "literal": "Look! ...",
+              "literal": "look!...",
               "tokens": [
                 {
                   "word": "Regarde",
@@ -6208,7 +6208,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s3_c1_l3",
               "original": "C'est une croix qui, de l'enfer,",
-              "literal": "It is a cross which, from hell,",
+              "literal": "It is a cross that from hell",
               "tokens": [
                 {
                   "word": "C",
@@ -6263,7 +6263,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s3_c1_l4",
               "original": "Nous garde!",
-              "literal": "Guard us!",
+              "literal": "guards us!",
               "tokens": [
                 {
                   "word": "Nous",
@@ -6290,7 +6290,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s3_c2_l1",
               "original": "Nous nous retrouverons, mes amis! -",
-              "literal": "We will meet again, my friends!",
+              "literal": "We shall meet again, my friends! —",
               "tokens": [
                 {
                   "word": "Nous",
@@ -6327,7 +6327,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s3_c2_l2",
               "original": "Serviteur!",
-              "literal": "Servant!",
+              "literal": "Your servant!",
               "tokens": [
                 {
                   "word": "Serviteur",
@@ -6348,7 +6348,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s3_c3_l1",
               "original": "Qu'as-tu donc?",
-              "literal": "So what do you have?",
+              "literal": "What is the matter with you?",
               "tokens": [
                 {
                   "word": "Qu",
@@ -6379,7 +6379,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s3_c4_l1",
               "original": "Rien! - A nous deux, cher Docteur,",
-              "literal": "Nothing! - Between the two of us, dear Doctor,",
+              "literal": "Nothing! — Now to us two, dear Doctor,",
               "tokens": [
                 {
                   "word": "Rien",
@@ -6422,7 +6422,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s3_c4_l2",
               "original": "Qu'attendez-vous de moi?",
-              "literal": "What do you expect from me?",
+              "literal": "what do you expect of me?",
               "tokens": [
                 {
                   "word": "Qu",
@@ -6453,7 +6453,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s3_c4_l3",
               "original": "Par où commencerai-je?",
-              "literal": "Where will I start?",
+              "literal": "Where shall I begin?",
               "tokens": [
                 {
                   "word": "Par",
@@ -6484,7 +6484,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s3_c5_l1",
               "original": "Où se cache la belle enfant",
-              "literal": "Where does the beautiful child hide?",
+              "literal": "Where is the fair child hiding",
               "tokens": [
                 {
                   "word": "Où",
@@ -6527,7 +6527,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s3_c5_l2",
               "original": "Que ton art m'a fait voir? -",
-              "literal": "What did your art make me see?",
+              "literal": "whom your art showed me? —",
               "tokens": [
                 {
                   "word": "Que",
@@ -6576,7 +6576,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s3_c5_l3",
               "original": "Est-ce un vain sortilège?",
-              "literal": "Is it a vain spell?",
+              "literal": "Is it an empty spell?",
               "tokens": [
                 {
                   "word": "Est-ce",
@@ -6613,7 +6613,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s3_c6_l1",
               "original": "Non pas, mais contre nous sa vertu la protège;",
-              "literal": "No, but against us her virtue protects her;",
+              "literal": "Not at all, but her virtue protects her against us;",
               "tokens": [
                 {
                   "word": "Non",
@@ -6674,7 +6674,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s3_c6_l2",
               "original": "Et le ciel même la défend.",
-              "literal": "And even heaven defends her.",
+              "literal": "and heaven itself defends her.",
               "tokens": [
                 {
                   "word": "Et",
@@ -6723,7 +6723,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s3_c7_l1",
               "original": "Qu'importe? Je le veux! Viens!",
-              "literal": "What does it matter? I want it! Come!",
+              "literal": "What does it matter? I want her! Come!",
               "tokens": [
                 {
                   "word": "Qu",
@@ -6791,7 +6791,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s3_c7_l3",
               "original": "Ou je me sépare de toi.",
-              "literal": "Or I separate from you.",
+              "literal": "Or I part ways with you.",
               "tokens": [
                 {
                   "word": "Ou",
@@ -6840,7 +6840,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s3_c8_l1",
               "original": "Il suffit! ... je tiens trop à mon nouvel emploi",
-              "literal": "It's enough! ...I care too much about my new job",
+              "literal": "Say no more!... I value my new post too much",
               "tokens": [
                 {
                   "word": "Il",
@@ -6901,7 +6901,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s3_c8_l2",
               "original": "Pour vous laisser douter un instant de mon zèle!",
-              "literal": "To let you doubt my zeal for a moment!",
+              "literal": "to let you doubt my zeal for a single instant!",
               "tokens": [
                 {
                   "word": "Pour",
@@ -6962,7 +6962,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s3_c8_l3",
               "original": "Attendons! ... Ici même, à ce signal joyeux,",
-              "literal": "Let's wait! ... Right here, at this joyful signal,",
+              "literal": "Let us wait!... Right here, at this joyful signal,",
               "tokens": [
                 {
                   "word": "Attendons",
@@ -7011,7 +7011,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s3_c8_l4",
               "original": "La belle et chaste enfant va paraître à vos yeux!",
-              "literal": "The beautiful and chaste child will appear before your eyes!",
+              "literal": "the fair and chaste child will appear before your eyes!",
               "tokens": [
                 {
                   "word": "La",
@@ -7095,7 +7095,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s4_c1_l1",
               "original": "Vois ces filles",
-              "literal": "See these girls",
+              "literal": "See these",
               "tokens": [
                 {
                   "word": "Vois",
@@ -7120,7 +7120,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s4_c1_l2",
               "original": "Gentilles!",
-              "literal": "Nice ones!",
+              "literal": "pretty girls!",
               "tokens": [
                 {
                   "word": "Gentilles",
@@ -7158,7 +7158,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s4_c1_l4",
               "original": "Aux plus belles",
-              "literal": "To the most beautiful",
+              "literal": "to the loveliest",
               "tokens": [
                 {
                   "word": "Aux",
@@ -7183,7 +7183,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s4_c1_l5",
               "original": "D'entre elles",
-              "literal": "Of them",
+              "literal": "among them",
               "tokens": [
                 {
                   "word": "D",
@@ -7208,7 +7208,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s4_c1_l6",
               "original": "Offrir ton bras?",
-              "literal": "Offer your arm?",
+              "literal": "to offer your arm?",
               "tokens": [
                 {
                   "word": "Offrir",
@@ -7239,7 +7239,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s4_c2_l1",
               "original": "Non, fais trêve",
-              "literal": "No, make a truce",
+              "literal": "No, put an end",
               "tokens": [
                 {
                   "word": "Non",
@@ -7264,7 +7264,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s4_c2_l2",
               "original": "A ce ton moqueur!",
-              "literal": "At this mocking tone!",
+              "literal": "to that mocking tone!",
               "tokens": [
                 {
                   "word": "A",
@@ -7326,7 +7326,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s4_c2_l4",
               "original": "A son rêve! ...",
-              "literal": "To its dream! ...",
+              "literal": "to its dream!...",
               "tokens": [
                 {
                   "word": "A",
@@ -7357,7 +7357,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s4_c3_l1",
               "original": "C'est par ici que doit passer Marguerite!",
-              "literal": "This is where Marguerite must go!",
+              "literal": "This is where Marguerite must pass by!",
               "tokens": [
                 {
                   "word": "C",
@@ -7420,7 +7420,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s4_c4_l1",
               "original": "Faut-il qu'une fille à danser vous invite?",
-              "literal": "Should a girl invite you to dance?",
+              "literal": "Must a girl invite you to dance?",
               "tokens": [
                 {
                   "word": "Faut-il",
@@ -7483,7 +7483,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s4_c5_l1",
               "original": "Non! ... non! ... je ne veux pas valser! ...",
-              "literal": "No! ... No! ...I don't want to waltz! ...",
+              "literal": "No!... no!... I don't want to waltz!...",
               "tokens": [
                 {
                   "word": "Non",
@@ -7545,7 +7545,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s4_c5_l3",
               "original": "Ainsi que la brise légère",
-              "literal": "As well as the light breeze",
+              "literal": "Just as the light breeze",
               "tokens": [
                 {
                   "word": "Ainsi",
@@ -7582,7 +7582,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s4_c5_l4",
               "original": "Soulève en épais tourbillons",
-              "literal": "Lifts in thick swirls",
+              "literal": "lifts in thick swirls",
               "tokens": [
                 {
                   "word": "Soulève",
@@ -7613,7 +7613,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s4_c5_l5",
               "original": "La poussière",
-              "literal": "Dust",
+              "literal": "the dust",
               "tokens": [
                 {
                   "word": "La",
@@ -7632,7 +7632,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s4_c5_l6",
               "original": "Des sillons,",
-              "literal": "Furrows,",
+              "literal": "of the furrows,",
               "tokens": [
                 {
                   "word": "Des",
@@ -7651,7 +7651,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s4_c5_l7",
               "original": "Que la valse vous entraîne!",
-              "literal": "Let the waltz carry you away!",
+              "literal": "let the waltz sweep you away!",
               "tokens": [
                 {
                   "word": "Que",
@@ -7719,7 +7719,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s4_c5_l9",
               "original": "De l'éclat de vos chansons!",
-              "literal": "From the brilliance of your songs!",
+              "literal": "with the burst of your songs!",
               "tokens": [
                 {
                   "word": "De",
@@ -7768,7 +7768,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s4_c6_l1",
               "original": "La voici! ... C'est elle! ...",
-              "literal": "Here she is! ... It's her! ...",
+              "literal": "Here she is!... It is she!...",
               "tokens": [
                 {
                   "word": "La",
@@ -7811,7 +7811,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s4_c7_l1",
               "original": "Eh bien, aborde-la!",
-              "literal": "Well, approach her!",
+              "literal": "Well then, approach her!",
               "tokens": [
                 {
                   "word": "Eh",
@@ -7844,7 +7844,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s4_c8_l1",
               "original": "Marguerite! ...",
-              "literal": "Marguerite! ...",
+              "literal": "Marguerite!...",
               "tokens": [
                 {
                   "word": "Marguerite",
@@ -7865,7 +7865,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s4_c9_l1",
               "original": "Plaît-il?",
-              "literal": "Pardon?",
+              "literal": "Your pleasure?",
               "tokens": [
                 {
                   "word": "Plaît-il",
@@ -7884,7 +7884,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s4_c10_l1",
               "original": "Maudit homme! encor là! ...",
-              "literal": "Damned man! still there! ...",
+              "literal": "Cursed man! Still here!...",
               "tokens": [
                 {
                   "word": "Maudit",
@@ -7921,7 +7921,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s4_c11_l1",
               "original": "Eh quoi, mon ami! vous voilà! ...",
-              "literal": "What, my friend! here you are! ...",
+              "literal": "What, my friend! Here you are!...",
               "tokens": [
                 {
                   "word": "Eh",
@@ -7964,7 +7964,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s4_c11_l2",
               "original": "Ah! ah! vraiment! mon ami! vous voilà!",
-              "literal": "Ah! ah! Really! my friend! here you are!",
+              "literal": "Ah! ah! really! my friend! Here you are!",
               "tokens": [
                 {
                   "word": "Ah",
@@ -8030,7 +8030,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s5_c1_l1",
               "original": "Non, monsieur! je ne suis demoiselle, ni belle,",
-              "literal": "No, sir! I am not a young lady, nor beautiful,",
+              "literal": "No, sir! I am neither a fine lady nor beautiful,",
               "tokens": [
                 {
                   "word": "Non",
@@ -8085,7 +8085,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s5_c1_l2",
               "original": "Et je n'ai pas besoin qu'on me donne la main!",
-              "literal": "And I don't need anyone's hand!",
+              "literal": "and I have no need of anyone's arm!",
               "tokens": [
                 {
                   "word": "Et",
@@ -8170,7 +8170,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s5_c2_l1",
               "original": "Par le ciel! que de grâce ... et quelle modestie!",
-              "literal": "By heaven! what grace... and what modesty!",
+              "literal": "By heaven! What grace... and what modesty!",
               "tokens": [
                 {
                   "word": "Par",
@@ -8231,7 +8231,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s5_c2_l2",
               "original": "O belle enfant, je t'aime ...",
-              "literal": "O beautiful child, I love you...",
+              "literal": "O fair child, I love you...",
               "tokens": [
                 {
                   "word": "O",
@@ -8280,7 +8280,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s5_c3_l1",
               "original": "Elle est partie!",
-              "literal": "She's gone!",
+              "literal": "She is gone!",
               "tokens": [
                 {
                   "word": "Elle",
@@ -8338,7 +8338,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s5_c5_l1",
               "original": "Eh bien! On me repousse!",
-              "literal": "Well! I'm being pushed away!",
+              "literal": "Well! I am rejected!",
               "tokens": [
                 {
                   "word": "Eh",
@@ -8383,7 +8383,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s5_c6_l1",
               "original": "Allons! à tes amours",
-              "literal": "Come on! to your loves",
+              "literal": "Come now! To your love affair,",
               "tokens": [
                 {
                   "word": "Allons",
@@ -8414,7 +8414,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s5_c6_l2",
               "original": "Je le vois, cher docteur, il faut prêter secours!",
-              "literal": "I see it, dear doctor, we must help!",
+              "literal": "I see, dear doctor, I must lend a hand!",
               "tokens": [
                 {
                   "word": "Je",
@@ -8481,7 +8481,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s5_c7_l1",
               "original": "Qu'est-ce donc?",
-              "literal": "So what is it?",
+              "literal": "What is it then?",
               "tokens": [
                 {
                   "word": "Qu",
@@ -8525,7 +8525,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s5_c8_l2",
               "original": "Qui de ce beau seigneur refuse la conduite! ...",
-              "literal": "Who refuses the escort of this handsome lord! ...",
+              "literal": "who refuses the escort of this handsome lord!...",
               "tokens": [
                 {
                   "word": "Qui",
@@ -8586,7 +8586,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s5_c9_l1",
               "original": "Valsons encor! ...",
-              "literal": "Let's dance again! ...",
+              "literal": "Let's waltz again!...",
               "tokens": [
                 {
                   "word": "Valsons",
@@ -8611,7 +8611,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s5_c10_l1",
               "original": "Valsons toujours! ...",
-              "literal": "Let's always waltz! ...",
+              "literal": "Let's waltz forever!...",
               "tokens": [
                 {
                   "word": "Valsons",
@@ -8643,7 +8643,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s5_c10_l3",
               "original": "Ainsi que la brise légère",
-              "literal": "As well as the light breeze",
+              "literal": "Just as the light breeze",
               "tokens": [
                 {
                   "word": "Ainsi",
@@ -8680,7 +8680,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s5_c10_l4",
               "original": "Soulève en épais tourbillons",
-              "literal": "Lifts in thick swirls",
+              "literal": "lifts in thick swirls",
               "tokens": [
                 {
                   "word": "Soulève",
@@ -8711,7 +8711,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s5_c10_l5",
               "original": "La poussière",
-              "literal": "Dust",
+              "literal": "the dust",
               "tokens": [
                 {
                   "word": "La",
@@ -8730,7 +8730,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s5_c10_l6",
               "original": "Des sillons.",
-              "literal": "Furrows.",
+              "literal": "of the furrows.",
               "tokens": [
                 {
                   "word": "Des",
@@ -8749,7 +8749,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s5_c10_l7",
               "original": "Que la valse vous entraîne",
-              "literal": "May the waltz carry you away",
+              "literal": "Let the waltz sweep you away,",
               "tokens": [
                 {
                   "word": "Que",
@@ -8786,7 +8786,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s5_c10_l8",
               "original": "Faites retentir la plaine",
-              "literal": "Make the plain ring",
+              "literal": "make the plain ring",
               "tokens": [
                 {
                   "word": "Faites",
@@ -8817,7 +8817,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s5_c10_l9",
               "original": "De l'éclat de vos chansons.",
-              "literal": "From the brilliance of your songs.",
+              "literal": "with the burst of your songs.",
               "tokens": [
                 {
                   "word": "De",
@@ -8860,7 +8860,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s5_c10_l10",
               "original": "Jusqu'à perdre haleine! ...",
-              "literal": "Until you lose your breath! ...",
+              "literal": "Until we lose our breath!...",
               "tokens": [
                 {
                   "word": "Jusqu",
@@ -8947,7 +8947,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s5_c10_l13",
               "original": "C'est le plaisir! ...",
-              "literal": "It's fun! ...",
+              "literal": "it is pleasure!...",
               "tokens": [
                 {
                   "word": "C",
@@ -8978,7 +8978,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s5_c10_l14",
               "original": "La terre tournoie!",
-              "literal": "The earth is spinning!",
+              "literal": "The earth spins!",
               "tokens": [
                 {
                   "word": "La",
@@ -9071,7 +9071,7 @@ export const faustAct2: Act = {
             {
               "id": "a2_s5_c10_l17",
               "original": "Dans tous les yeux!",
-              "literal": "In all eyes!",
+              "literal": "in every eye!",
               "tokens": [
                 {
                   "word": "Dans",
