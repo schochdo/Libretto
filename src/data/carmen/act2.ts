@@ -174,7 +174,7 @@ export const carmenAct2: Act = {
                   "word": "basque",
                   "lemma": "basque",
                   "pos": "adjective",
-                  "meaning": "Basque"
+                  "meaning": "Basque (tambour de basque: tambourine)"
                 },
                 {
                   "word": "allaient",
@@ -452,7 +452,7 @@ export const carmenAct2: Act = {
                   "word": "orange",
                   "lemma": "orange",
                   "pos": "noun",
-                  "meaning": "orange"
+                  "meaning": "orange (color)"
                 },
                 {
                   "word": "ou",
@@ -2031,7 +2031,7 @@ export const carmenAct2: Act = {
                   "word": "minutes",
                   "lemma": "minute",
                   "pos": "noun",
-                  "meaning": "minutes"
+                  "meaning": "minutes (time)"
                 }
               ]
             }
@@ -2171,7 +2171,7 @@ export const carmenAct2: Act = {
                   "word": "lieutenant",
                   "lemma": "lieutenant",
                   "pos": "noun",
-                  "meaning": "lieutenant"
+                  "meaning": "lieutenant (officer)"
                 }
               ]
             }
@@ -2723,7 +2723,7 @@ export const carmenAct2: Act = {
                   "word": "lieutenant",
                   "lemma": "lieutenant",
                   "pos": "noun",
-                  "meaning": "lieutenant"
+                  "meaning": "lieutenant (officer)"
                 },
                 {
                   "word": "je",
@@ -5475,7 +5475,7 @@ export const carmenAct2: Act = {
                   "word": "invitation",
                   "lemma": "invitation",
                   "pos": "noun",
-                  "meaning": "invitation"
+                  "meaning": "invitation (welcome)"
                 },
                 {
                   "word": "Nous",
@@ -7718,7 +7718,7 @@ export const carmenAct2: Act = {
                   "word": "lieutenant",
                   "lemma": "lieutenant",
                   "pos": "noun",
-                  "meaning": "lieutenant"
+                  "meaning": "lieutenant (officer)"
                 }
               ]
             }
@@ -8930,7 +8930,7 @@ export const carmenAct2: Act = {
                   "word": "Gibraltar",
                   "lemma": "Gibraltar",
                   "pos": "noun",
-                  "meaning": "Gibraltar"
+                  "meaning": "Gibraltar (port city)"
                 }
               ]
             }
@@ -8961,7 +8961,7 @@ export const carmenAct2: Act = {
                   "word": "Gibraltar",
                   "lemma": "Gibraltar",
                   "pos": "noun",
-                  "meaning": "Gibraltar"
+                  "meaning": "Gibraltar (port city)"
                 },
                 {
                   "word": "on",
@@ -9209,7 +9209,7 @@ export const carmenAct2: Act = {
                   "word": "Gibraltar",
                   "lemma": "Gibraltar",
                   "pos": "noun",
-                  "meaning": "Gibraltar"
+                  "meaning": "Gibraltar (port city)"
                 },
                 {
                   "word": "nous",
@@ -11605,9 +11605,9 @@ export const carmenAct2: Act = {
                 },
                 {
                   "word": "a-t-elle",
-                  "lemma": "a",
+                  "lemma": "avoir",
                   "pos": "verb",
-                  "meaning": "a-t-elle"
+                  "meaning": "did she (auxiliary)"
                 },
                 {
                   "word": "dit",
@@ -16721,7 +16721,7 @@ export const carmenAct2: Act = {
                   "word": "crime",
                   "lemma": "crime",
                   "pos": "noun",
-                  "meaning": "crime"
+                  "meaning": "crime / offense"
                 },
                 {
                   "word": "Oh",
@@ -17206,7 +17206,7 @@ export const carmenAct2: Act = {
                   "word": "fruits",
                   "lemma": "fruit",
                   "pos": "noun",
-                  "meaning": "fruits"
+                  "meaning": "fruit (candied)"
                 },
                 {
                   "word": "confits",
@@ -17248,7 +17248,7 @@ export const carmenAct2: Act = {
                   "word": "oranges",
                   "lemma": "orange",
                   "pos": "noun",
-                  "meaning": "oranges"
+                  "meaning": "oranges (fruit)"
                 },
                 {
                   "word": "apporte-nous",
@@ -18260,7 +18260,7 @@ export const carmenAct2: Act = {
                   "word": "six",
                   "lemma": "six",
                   "pos": "adjective",
-                  "meaning": "six"
+                  "meaning": "six (number)"
                 },
                 {
                   "word": "ans",
@@ -18327,7 +18327,7 @@ export const carmenAct2: Act = {
                   "word": "lieutenant",
                   "lemma": "lieutenant",
                   "pos": "noun",
-                  "meaning": "lieutenant"
+                  "meaning": "lieutenant (officer)"
                 },
                 {
                   "word": "était",
@@ -18527,7 +18527,7 @@ export const carmenAct2: Act = {
                   "word": "lieutenant",
                   "lemma": "lieutenant",
                   "pos": "noun",
-                  "meaning": "lieutenant"
+                  "meaning": "lieutenant (officer)"
                 },
                 {
                   "word": "s",
@@ -23437,10 +23437,10 @@ export const carmenAct2: Act = {
                   "meaning": "for / in order to"
                 },
                 {
-                  "word": "toi",
-                  "lemma": "toi",
-                  "pos": "pronoun",
-                  "meaning": "you (disjunctive / tonic pronoun)"
+                  "word": "ta",
+                  "lemma": "ton",
+                  "pos": "adjective",
+                  "meaning": "your (fem. sg.)"
                 },
                 {
                   "word": "la",

@@ -119,7 +119,7 @@ export const carmenAct4: Act = {
                   "word": "oranges",
                   "lemma": "orange",
                   "pos": "noun",
-                  "meaning": "oranges"
+                  "meaning": "oranges (fruit)"
                 },
                 {
                   "word": "pour",
@@ -234,7 +234,7 @@ export const carmenAct4: Act = {
                   "word": "oranges",
                   "lemma": "orange",
                   "pos": "noun",
-                  "meaning": "oranges"
+                  "meaning": "oranges (fruit)"
                 },
                 {
                   "word": "vite",
@@ -767,7 +767,7 @@ export const carmenAct4: Act = {
                   "word": "oranges",
                   "lemma": "orange",
                   "pos": "noun",
-                  "meaning": "oranges"
+                  "meaning": "oranges (fruit)"
                 },
                 {
                   "word": "pour",
@@ -1262,7 +1262,7 @@ export const carmenAct4: Act = {
                   "word": "village",
                   "lemma": "village",
                   "pos": "noun",
-                  "meaning": "village"
+                  "meaning": "village / hometown"
                 },
                 {
                   "word": "où",

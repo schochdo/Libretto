@@ -417,7 +417,7 @@ export const aidaAct1: Act = {
                   "word": "Reco",
                   "lemma": "recare",
                   "pos": "verb",
-                  "meaning": "Reco"
+                  "meaning": "I bring"
                 },
                 {
                   "word": "i",
@@ -707,7 +707,7 @@ export const aidaAct1: Act = {
                   "word": "lauri",
                   "lemma": "lauro",
                   "pos": "noun",
-                  "meaning": "lauri"
+                  "meaning": "laurels"
                 },
                 {
                   "word": "cinto",
@@ -981,10 +981,10 @@ export const aidaAct1: Act = {
                   "meaning": "I would like"
                 },
                 {
-                  "word": "redarti",
-                  "lemma": "redare",
+                  "word": "ridarti",
+                  "lemma": "ridare",
                   "pos": "verb",
-                  "meaning": "to inherit / to be heir to (ti: thee / you)"
+                  "meaning": "to give back to you"
                 }
               ]
             },
@@ -1049,10 +1049,10 @@ export const aidaAct1: Act = {
                   "meaning": "pertaining to a king or kingdom; royal, regal"
                 },
                 {
-                  "word": "serta",
-                  "lemma": "serta",
+                  "word": "serto",
+                  "lemma": "serto",
                   "pos": "noun",
-                  "meaning": "serta"
+                  "meaning": "crown / garland"
                 },
                 {
                   "word": "sul",
@@ -1062,9 +1062,9 @@ export const aidaAct1: Act = {
                 },
                 {
                   "word": "crin",
-                  "lemma": "crin",
+                  "lemma": "crine",
                   "pos": "noun",
-                  "meaning": "crin"
+                  "meaning": "hair"
                 },
                 {
                   "word": "posarti",
@@ -1478,7 +1478,7 @@ export const aidaAct1: Act = {
                   "word": "Saria",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "Saria"
+                  "meaning": "would be"
                 },
                 {
                   "word": "la",
@@ -1898,10 +1898,10 @@ export const aidaAct1: Act = {
                   "meaning": "you / to-you"
                 },
                 {
-                  "word": "parl`o",
-                  "lemma": "parl`o",
-                  "pos": "noun",
-                  "meaning": "he spoke"
+                  "word": "parlò",
+                  "lemma": "parlare",
+                  "pos": "verb",
+                  "meaning": "spoke"
                 },
                 {
                   "word": "Non",
@@ -2275,9 +2275,9 @@ export const aidaAct1: Act = {
                 },
                 {
                   "word": "mister",
-                  "lemma": "mister",
+                  "lemma": "mistero",
                   "pos": "noun",
-                  "meaning": "mister"
+                  "meaning": "secret / mystery"
                 }
               ]
             }
@@ -2335,7 +2335,7 @@ export const aidaAct1: Act = {
                   "word": "Dessa",
                   "lemma": "desso",
                   "pos": "pronoun",
-                  "meaning": "Dessa"
+                  "meaning": "she herself / it is her"
                 }
               ]
             }
@@ -2461,7 +2461,7 @@ export const aidaAct1: Act = {
                   "word": "saria",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "saria"
+                  "meaning": "would be"
                 },
                 {
                   "word": "costei",
@@ -2832,7 +2832,7 @@ export const aidaAct1: Act = {
                   "word": "Favelli",
                   "lemma": "favellare",
                   "pos": "verb",
-                  "meaning": "Favelli"
+                  "meaning": "do you speak / tell"
                 },
                 {
                   "word": "il",
@@ -3015,10 +3015,10 @@ export const aidaAct1: Act = {
                   "meaning": "guilty / wicked (fem.)"
                 },
                 {
-                  "word": "schiave",
-                  "lemma": "schiavo",
-                  "pos": "adjective",
-                  "meaning": "slaves"
+                  "word": "schiava",
+                  "lemma": "schiava",
+                  "pos": "noun",
+                  "meaning": "slave (female)"
                 },
                 {
                   "word": "trema",
@@ -3464,10 +3464,10 @@ export const aidaAct1: Act = {
                   "meaning": "of / by"
                 },
                 {
-                  "word": "sverturato",
-                  "lemma": "sverturato",
-                  "pos": "noun",
-                  "meaning": "wretched"
+                  "word": "sventurato",
+                  "lemma": "sventurato",
+                  "pos": "adjective",
+                  "meaning": "doomed / unfortunate"
                 },
                 {
                   "word": "amor",
@@ -4149,9 +4149,9 @@ export const aidaAct1: Act = {
                 },
                 {
                   "word": "messi",
-                  "lemma": "messo",
+                  "lemma": "messe",
                   "pos": "noun",
-                  "meaning": "messi"
+                  "meaning": "crops / harvests"
                 },
                 {
                   "word": "e",
@@ -4210,10 +4210,10 @@ export const aidaAct1: Act = {
               "literal": "are already marching on Thebes!",
               "tokens": [
                 {
-                  "word": "Gi`a",
-                  "lemma": "Gi`a",
-                  "pos": "noun",
-                  "meaning": "Yes"
+                  "word": "Già",
+                  "lemma": "già",
+                  "pos": "adverb",
+                  "meaning": "already"
                 },
                 {
                   "word": "marciano",
@@ -4677,9 +4677,9 @@ export const aidaAct1: Act = {
                 },
                 {
                   "word": "Sien",
-                  "lemma": "sien",
+                  "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "Sien"
+                  "meaning": "may there be / be (subjunctive)"
                 },
                 {
                   "word": "grazie",
@@ -5213,9 +5213,9 @@ export const aidaAct1: Act = {
                 },
                 {
                   "word": "de'Numi",
-                  "lemma": "de'numi",
+                  "lemma": "di + i + nume",
                   "pos": "noun",
-                  "meaning": "de'numi"
+                  "meaning": "of the gods"
                 },
                 {
                   "word": "solo",
@@ -5232,9 +5232,9 @@ export const aidaAct1: Act = {
               "tokens": [
                 {
                   "word": "Stan",
-                  "lemma": "stan",
-                  "pos": "noun",
-                  "meaning": "stan"
+                  "lemma": "stare",
+                  "pos": "verb",
+                  "meaning": "lie / rest"
                 },
                 {
                   "word": "le",
@@ -5318,9 +5318,9 @@ export const aidaAct1: Act = {
                 },
                 {
                   "word": "de'Numi",
-                  "lemma": "de'numi",
+                  "lemma": "di + i + nume",
                   "pos": "noun",
-                  "meaning": "de'numi"
+                  "meaning": "of the gods"
                 },
                 {
                   "word": "solo",
@@ -5337,9 +5337,9 @@ export const aidaAct1: Act = {
               "tokens": [
                 {
                   "word": "Stan",
-                  "lemma": "stan",
-                  "pos": "noun",
-                  "meaning": "stan"
+                  "lemma": "stare",
+                  "pos": "verb",
+                  "meaning": "lie / rest"
                 },
                 {
                   "word": "le",
@@ -5798,9 +5798,9 @@ export const aidaAct1: Act = {
               "tokens": [
                 {
                   "word": "Deggio",
-                  "lemma": "deggio",
+                  "lemma": "dovere",
                   "pos": "verb",
-                  "meaning": "Deggio"
+                  "meaning": "I must"
                 },
                 {
                   "word": "amarlo",
@@ -6804,10 +6804,10 @@ export const aidaAct1: Act = {
               "literal": "(I can't help loving him, yet I see in him",
               "tokens": [
                 {
-                  "word": "Deggia",
-                  "lemma": "deggia",
+                  "word": "Deggio",
+                  "lemma": "dovere",
                   "pos": "verb",
-                  "meaning": "Deggia"
+                  "meaning": "I must"
                 },
                 {
                   "word": "amarlo",
@@ -6896,10 +6896,10 @@ export const aidaAct1: Act = {
                   "meaning": "war"
                 },
                 {
-                  "word": "Stermino",
-                  "lemma": "sterminare",
-                  "pos": "verb",
-                  "meaning": "I exterminate"
+                  "word": "Sterminio",
+                  "lemma": "sterminio",
+                  "pos": "noun",
+                  "meaning": "destruction / extermination"
                 },
                 {
                   "word": "all",
@@ -7260,10 +7260,10 @@ export const aidaAct1: Act = {
               "literal": "over my brothers... so that I'll see him, stained",
               "tokens": [
                 {
-                  "word": "De",
-                  "lemma": "de",
+                  "word": "De'",
+                  "lemma": "di + i",
                   "pos": "preposition",
-                  "meaning": "De"
+                  "meaning": "of the"
                 },
                 {
                   "word": "miei",
@@ -9601,8 +9601,8 @@ export const aidaAct1: Act = {
                 {
                   "word": "oppressor",
                   "lemma": "oppressore",
-                  "pos": "noun",
-                  "meaning": "oppressor"
+                  "pos": "adjective",
+                  "meaning": "oppressing"
                 }
               ]
             }

@@ -963,9 +963,9 @@ export const barbiereDiSivigliaAct2: Act = {
                 },
                 {
                   "word": "novel",
-                  "lemma": "novel",
-                  "pos": "noun",
-                  "meaning": "novel"
+                  "lemma": "novello",
+                  "pos": "adjective",
+                  "meaning": "new"
                 },
                 {
                   "word": "travestimento",
@@ -1088,10 +1088,10 @@ export const barbiereDiSivigliaAct2: Act = {
               "literal": "Oh heavens! What a nuisance!",
               "tokens": [
                 {
-                  "word": "Oli",
-                  "lemma": "olio",
-                  "pos": "noun",
-                  "meaning": "Oils"
+                  "word": "Oh",
+                  "lemma": "oh",
+                  "pos": "interjection",
+                  "meaning": "oh"
                 },
                 {
                   "word": "ciel",
@@ -1564,7 +1564,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "Alonso",
                   "lemma": "Alonso",
                   "pos": "noun",
-                  "meaning": "Alonso"
+                  "meaning": "Alonso (Almaviva's disguise)"
                 }
               ]
             },
@@ -2132,7 +2132,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "Alonso",
                   "lemma": "Alonso",
                   "pos": "noun",
-                  "meaning": "Alonso"
+                  "meaning": "Alonso (Almaviva's disguise)"
                 },
                 {
                   "word": "apprenderete",
@@ -2955,10 +2955,10 @@ export const barbiereDiSivigliaAct2: Act = {
               "literal": "that the Count is making a fool of Rosina.",
               "tokens": [
                 {
-                  "word": "die",
-                  "lemma": "die",
-                  "pos": "particle",
-                  "meaning": "day"
+                  "word": "che",
+                  "lemma": "che",
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "il",
@@ -3471,10 +3471,10 @@ export const barbiereDiSivigliaAct2: Act = {
               "literal": "I would have had to leave like a fool.",
               "tokens": [
                 {
-                  "word": "mit",
-                  "lemma": "mit",
-                  "pos": "preposition",
-                  "meaning": "mit"
+                  "word": "mi",
+                  "lemma": "mi",
+                  "pos": "pronoun",
+                  "meaning": "to me"
                 },
                 {
                   "word": "toccava",
@@ -3716,7 +3716,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "Alonso",
                   "lemma": "Alonso",
                   "pos": "noun",
-                  "meaning": "Alonso"
+                  "meaning": "Alonso (Almaviva's disguise)"
                 }
               ]
             },
@@ -4981,8 +4981,8 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "idea",
                   "lemma": "idea",
-                  "pos": "verb",
-                  "meaning": "idea"
+                  "pos": "noun",
+                  "meaning": "thought / idea"
                 },
                 {
                   "word": "d",
@@ -5341,7 +5341,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "Caffariello",
                   "lemma": "Caffariello",
                   "pos": "noun",
-                  "meaning": "Caffariello"
+                  "meaning": "Caffariello (famous 18th-c. castrato)"
                 }
               ]
             },
@@ -5409,7 +5409,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "Alonso",
                   "lemma": "Alonso",
                   "pos": "noun",
-                  "meaning": "Alonso"
+                  "meaning": "Alonso (Almaviva's disguise)"
                 },
                 {
                   "word": "eccola",
@@ -6165,7 +6165,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "Andronica",
                   "lemma": "Andronica",
                   "pos": "noun",
-                  "meaning": "Andronica"
+                  "meaning": "Andronica (proper name)"
                 }
               ]
             },
@@ -6287,9 +6287,9 @@ export const barbiereDiSivigliaAct2: Act = {
                 },
                 {
                   "word": "Bernardone",
-                  "lemma": "bernardo",
-                  "pos": "verb",
-                  "meaning": "Bernardone"
+                  "lemma": "Bernardone",
+                  "pos": "noun",
+                  "meaning": "Bernardone (proper name)"
                 }
               ]
             },
@@ -8969,10 +8969,10 @@ export const barbiereDiSivigliaAct2: Act = {
                   "meaning": "and"
                 },
                 {
-                  "word": "ii",
-                  "lemma": "ii",
-                  "pos": "noun",
-                  "meaning": "ii"
+                  "word": "il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "Curiale",
@@ -11497,10 +11497,10 @@ export const barbiereDiSivigliaAct2: Act = {
               "literal": "that will clasp me to you.",
               "tokens": [
                 {
-                  "word": "die",
-                  "lemma": "die",
-                  "pos": "particle",
-                  "meaning": "day"
+                  "word": "che",
+                  "lemma": "che",
+                  "pos": "pronoun",
+                  "meaning": "that / which"
                 },
                 {
                   "word": "a",
@@ -11737,7 +11737,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "Alonso",
                   "lemma": "Alonso",
                   "pos": "noun",
-                  "meaning": "Alonso"
+                  "meaning": "Alonso (Almaviva's disguise)"
                 },
                 {
                   "word": "bravo",
@@ -12455,10 +12455,10 @@ export const barbiereDiSivigliaAct2: Act = {
                   "meaning": "of / by"
                 },
                 {
-                  "word": "lé",
-                  "lemma": "lé",
-                  "pos": "noun",
-                  "meaning": "lé"
+                  "word": "là",
+                  "lemma": "là",
+                  "pos": "adverb",
+                  "meaning": "there"
                 },
                 {
                   "word": "Chi",
@@ -13763,7 +13763,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "Alonso",
                   "lemma": "Alonso",
                   "pos": "noun",
-                  "meaning": "Alonso"
+                  "meaning": "Alonso (Almaviva's disguise)"
                 }
               ]
             },
@@ -14146,10 +14146,10 @@ export const barbiereDiSivigliaAct2: Act = {
               "literal": "that he is making sport of you in the arms of another mistress.",
               "tokens": [
                 {
-                  "word": "th'ei",
-                  "lemma": "th'ei",
-                  "pos": "noun",
-                  "meaning": "th'ei"
+                  "word": "ch'ei",
+                  "lemma": "che + egli",
+                  "pos": "conjunction",
+                  "meaning": "that he"
                 },
                 {
                   "word": "si",
@@ -14286,7 +14286,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "Vegga",
                   "lemma": "vedere",
                   "pos": "verb",
-                  "meaning": "Vegga"
+                  "meaning": "look (formal imperative)"
                 }
               ]
             }
@@ -14369,9 +14369,9 @@ export const barbiereDiSivigliaAct2: Act = {
                   "meaning": "is"
                 },
                 {
-                  "word": "crudei",
-                  "lemma": "crudei",
-                  "pos": "noun",
+                  "word": "crudel",
+                  "lemma": "crudele",
+                  "pos": "adjective",
                   "meaning": "cruel"
                 },
                 {
@@ -16163,9 +16163,9 @@ export const barbiereDiSivigliaAct2: Act = {
               "tokens": [
                 {
                   "word": "idol",
-                  "lemma": "idol",
+                  "lemma": "idolo",
                   "pos": "noun",
-                  "meaning": "idol"
+                  "meaning": "beloved / idol"
                 },
                 {
                   "word": "mio",
@@ -16434,15 +16434,15 @@ export const barbiereDiSivigliaAct2: Act = {
                 },
                 {
                   "word": "fin",
-                  "lemma": "fin",
+                  "lemma": "fine",
                   "pos": "noun",
-                  "meaning": "fin"
+                  "meaning": "end"
                 },
                 {
-                  "word": "de",
-                  "lemma": "de",
+                  "word": "de'",
+                  "lemma": "di + i",
                   "pos": "preposition",
-                  "meaning": "de"
+                  "meaning": "of the"
                 },
                 {
                   "word": "miei",
@@ -18657,10 +18657,10 @@ export const barbiereDiSivigliaAct2: Act = {
                   "meaning": "but"
                 },
                 {
-                  "word": "insomnia",
-                  "lemma": "insomnia",
-                  "pos": "noun",
-                  "meaning": "insomnia"
+                  "word": "insomma",
+                  "lemma": "insomma",
+                  "pos": "adverb",
+                  "meaning": "in short"
                 },
                 {
                   "word": "io",
@@ -19169,7 +19169,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "serbiam",
                   "lemma": "serbare",
                   "pos": "verb",
-                  "meaning": "serbiam"
+                  "meaning": "let us keep"
                 },
                 {
                   "word": "memoria",
@@ -19333,10 +19333,10 @@ export const barbiereDiSivigliaAct2: Act = {
               "literal": "at last this loving soul",
               "tokens": [
                 {
-                  "word": "alhn",
-                  "lemma": "alhn",
-                  "pos": "noun",
-                  "meaning": "alhn"
+                  "word": "alfin",
+                  "lemma": "alfine",
+                  "pos": "adverb",
+                  "meaning": "at last"
                 },
                 {
                   "word": "quest",

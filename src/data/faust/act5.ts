@@ -242,7 +242,7 @@ export const faustAct5: Act = {
                   "word": "Walpurgis",
                   "lemma": "Walpurgis",
                   "pos": "noun",
-                  "meaning": "Walpurgis"
+                  "meaning": "Walpurgis (Witches' Sabbath)"
                 }
               ]
             },
@@ -292,13 +292,13 @@ export const faustAct5: Act = {
                   "word": "Walpurgis",
                   "lemma": "Walpurgis",
                   "pos": "noun",
-                  "meaning": "Walpurgis"
+                  "meaning": "Walpurgis (Witches' Sabbath)"
                 },
                 {
                   "word": "Hou",
-                  "lemma": "Hou",
-                  "pos": "noun",
-                  "meaning": "Hou"
+                  "lemma": "hou",
+                  "pos": "interjection",
+                  "meaning": "hoo! (witch's cry)"
                 },
                 {
                   "word": "hou",
@@ -1775,7 +1775,7 @@ export const faustAct5: Act = {
                   "word": "regrets",
                   "lemma": "regret",
                   "pos": "noun",
-                  "meaning": "regrets"
+                  "meaning": "regrets / sorrows"
                 },
                 {
                   "word": "et",
@@ -2086,7 +2086,7 @@ export const faustAct5: Act = {
                   "word": "Walpurgis",
                   "lemma": "Walpurgis",
                   "pos": "noun",
-                  "meaning": "Walpurgis"
+                  "meaning": "Walpurgis (Witches' Sabbath)"
                 }
               ]
             },
@@ -2136,13 +2136,13 @@ export const faustAct5: Act = {
                   "word": "Walpurgis",
                   "lemma": "Walpurgis",
                   "pos": "noun",
-                  "meaning": "Walpurgis"
+                  "meaning": "Walpurgis (Witches' Sabbath)"
                 },
                 {
                   "word": "Hou",
-                  "lemma": "Hou",
-                  "pos": "noun",
-                  "meaning": "Hou"
+                  "lemma": "hou",
+                  "pos": "interjection",
+                  "meaning": "hoo! (witch's cry)"
                 },
                 {
                   "word": "hou",
@@ -3591,7 +3591,7 @@ export const faustAct5: Act = {
                   "word": "regrets",
                   "lemma": "regret",
                   "pos": "noun",
-                  "meaning": "regrets"
+                  "meaning": "regrets / sorrows"
                 },
                 {
                   "word": "et",
@@ -3738,7 +3738,7 @@ export const faustAct5: Act = {
                   "word": "vile",
                   "lemma": "vil",
                   "pos": "adjective",
-                  "meaning": "vile"
+                  "meaning": "vile / wretched"
                 },
                 {
                   "word": "criminelle",
@@ -5898,10 +5898,10 @@ export const faustAct5: Act = {
                   "meaning": "let's save her"
                 },
                 {
-                  "word": "Peut'être",
-                  "lemma": "Peut'être",
-                  "pos": "noun",
-                  "meaning": "Maybe"
+                  "word": "Peut-être",
+                  "lemma": "peut-être",
+                  "pos": "adverb",
+                  "meaning": "perhaps / maybe"
                 },
                 {
                   "word": "il",
@@ -6083,10 +6083,10 @@ export const faustAct5: Act = {
                   "meaning": "Angels"
                 },
                 {
-                  "word": "pure",
+                  "word": "purs",
                   "lemma": "pur",
                   "pos": "adjective",
-                  "meaning": "pure"
+                  "meaning": "pure (masc. pl.)"
                 },
                 {
                   "word": "anges",
@@ -6311,10 +6311,10 @@ export const faustAct5: Act = {
                   "meaning": "Angels"
                 },
                 {
-                  "word": "pure",
+                  "word": "purs",
                   "lemma": "pur",
                   "pos": "adjective",
-                  "meaning": "pure"
+                  "meaning": "pure (masc. pl.)"
                 },
                 {
                   "word": "anges",
@@ -6951,10 +6951,10 @@ export const faustAct5: Act = {
                   "meaning": "Angels"
                 },
                 {
-                  "word": "pure",
+                  "word": "purs",
                   "lemma": "pur",
                   "pos": "adjective",
-                  "meaning": "pure"
+                  "meaning": "pure (masc. pl.)"
                 },
                 {
                   "word": "anges",
@@ -7338,7 +7338,7 @@ export const faustAct5: Act = {
                   "word": "disciples",
                   "lemma": "disciple",
                   "pos": "noun",
-                  "meaning": "disciples"
+                  "meaning": "disciples / followers"
                 },
                 {
                   "word": "du",

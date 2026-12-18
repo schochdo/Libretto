@@ -5039,7 +5039,7 @@ export const carmenAct1: Act = {
                   "word": "lieutenant",
                   "lemma": "lieutenant",
                   "pos": "noun",
-                  "meaning": "lieutenant"
+                  "meaning": "lieutenant (officer)"
                 }
               ]
             }
@@ -5351,7 +5351,7 @@ export const carmenAct1: Act = {
                   "word": "lieutenant",
                   "lemma": "lieutenant",
                   "pos": "noun",
-                  "meaning": "lieutenant"
+                  "meaning": "lieutenant (officer)"
                 },
                 {
                   "word": "Elles",
@@ -5635,7 +5635,7 @@ export const carmenAct1: Act = {
                   "word": "cents",
                   "lemma": "cent",
                   "pos": "adjective",
-                  "meaning": "cents"
+                  "meaning": "hundred"
                 },
                 {
                   "word": "qui",
@@ -6031,7 +6031,7 @@ export const carmenAct1: Act = {
                   "word": "lieutenant",
                   "lemma": "lieutenant",
                   "pos": "noun",
-                  "meaning": "lieutenant"
+                  "meaning": "lieutenant (officer)"
                 }
               ]
             }
@@ -6617,7 +6617,7 @@ export const carmenAct1: Act = {
                   "word": "lieutenant",
                   "lemma": "lieutenant",
                   "pos": "noun",
-                  "meaning": "lieutenant"
+                  "meaning": "lieutenant (officer)"
                 },
                 {
                   "word": "a",
@@ -7558,9 +7558,9 @@ export const carmenAct1: Act = {
                 },
                 {
                   "word": "a-t-elle",
-                  "lemma": "a",
+                  "lemma": "avoir",
                   "pos": "verb",
-                  "meaning": "a-t-elle"
+                  "meaning": "does she have (is she)"
                 },
                 {
                   "word": "la",
@@ -7836,7 +7836,7 @@ export const carmenAct1: Act = {
                   "word": "lieutenant",
                   "lemma": "lieutenant",
                   "pos": "noun",
-                  "meaning": "lieutenant"
+                  "meaning": "lieutenant (officer)"
                 },
                 {
                   "word": "et",
@@ -8264,7 +8264,7 @@ export const carmenAct1: Act = {
                   "word": "cigarette",
                   "lemma": "cigarette",
                   "pos": "noun",
-                  "meaning": "cigarette"
+                  "meaning": "cigarette (tobacco)"
                 }
               ]
             }
@@ -13189,9 +13189,9 @@ export const carmenAct1: Act = {
                 },
                 {
                   "word": "a-t-elle",
-                  "lemma": "a",
+                  "lemma": "avoir",
                   "pos": "verb",
-                  "meaning": "a-t-elle"
+                  "meaning": "did she (auxiliary)"
                 },
                 {
                   "word": "dit",
@@ -13966,7 +13966,7 @@ export const carmenAct1: Act = {
                   "word": "village",
                   "lemma": "village",
                   "pos": "noun",
-                  "meaning": "village"
+                  "meaning": "village / hometown"
                 }
               ]
             },
@@ -14207,7 +14207,7 @@ export const carmenAct1: Act = {
                   "word": "village",
                   "lemma": "village",
                   "pos": "noun",
-                  "meaning": "village"
+                  "meaning": "village / hometown"
                 }
               ]
             },
@@ -14329,7 +14329,7 @@ export const carmenAct1: Act = {
                   "word": "village",
                   "lemma": "village",
                   "pos": "noun",
-                  "meaning": "village"
+                  "meaning": "village / hometown"
                 }
               ]
             },
@@ -15532,7 +15532,7 @@ export const carmenAct1: Act = {
                   "word": "village",
                   "lemma": "village",
                   "pos": "noun",
-                  "meaning": "village"
+                  "meaning": "village / hometown"
                 }
               ]
             },
@@ -15648,7 +15648,7 @@ export const carmenAct1: Act = {
                   "word": "village",
                   "lemma": "village",
                   "pos": "noun",
-                  "meaning": "village"
+                  "meaning": "village / hometown"
                 }
               ]
             },
@@ -17822,7 +17822,7 @@ export const carmenAct1: Act = {
                   "word": "Manuelita",
                   "lemma": "Manuelita",
                   "pos": "noun",
-                  "meaning": "Manuelita"
+                  "meaning": "Manuelita (factory worker)"
                 },
                 {
                   "word": "disait",
@@ -18096,7 +18096,7 @@ export const carmenAct1: Act = {
                   "word": "Manuelita",
                   "lemma": "Manuelita",
                   "pos": "noun",
-                  "meaning": "Manuelita"
+                  "meaning": "Manuelita (factory worker)"
                 },
                 {
                   "word": "riposta",
@@ -18864,7 +18864,7 @@ export const carmenAct1: Act = {
                   "word": "Manuelita",
                   "lemma": "Manuelita",
                   "pos": "noun",
-                  "meaning": "Manuelita"
+                  "meaning": "Manuelita (factory worker)"
                 },
                 {
                   "word": "disait",
@@ -19012,7 +19012,7 @@ export const carmenAct1: Act = {
                   "word": "Carmencita",
                   "lemma": "Carmencita",
                   "pos": "noun",
-                  "meaning": "Carmencita"
+                  "meaning": "Carmencita (Carmen)"
                 }
               ]
             },
@@ -19360,7 +19360,7 @@ export const carmenAct1: Act = {
                   "word": "cents",
                   "lemma": "cent",
                   "pos": "adjective",
-                  "meaning": "cents"
+                  "meaning": "hundred"
                 },
                 {
                   "word": "femmes",
@@ -19540,13 +19540,13 @@ export const carmenAct1: Act = {
                   "word": "Confession",
                   "lemma": "confession",
                   "pos": "noun",
-                  "meaning": "confession"
+                  "meaning": "confession (last rites)"
                 },
                 {
                   "word": "confession",
                   "lemma": "confession",
                   "pos": "noun",
-                  "meaning": "confession"
+                  "meaning": "confession (last rites)"
                 },
                 {
                   "word": "je",
@@ -19840,7 +19840,7 @@ export const carmenAct1: Act = {
                   "word": "lieutenant",
                   "lemma": "lieutenant",
                   "pos": "noun",
-                  "meaning": "lieutenant"
+                  "meaning": "lieutenant (officer)"
                 }
               ]
             }
@@ -19950,7 +19950,7 @@ export const carmenAct1: Act = {
                   "word": "lieutenant",
                   "lemma": "lieutenant",
                   "pos": "noun",
-                  "meaning": "lieutenant"
+                  "meaning": "lieutenant (officer)"
                 },
                 {
                   "word": "elle",
@@ -20225,7 +20225,7 @@ export const carmenAct1: Act = {
                   "word": "pu",
                   "lemma": "pouvoir",
                   "pos": "verb",
-                  "meaning": "pu"
+                  "meaning": "been able (past participle)"
                 },
                 {
                   "word": "comprendre",
@@ -20487,9 +20487,9 @@ export const carmenAct1: Act = {
                 },
                 {
                   "word": "Saint-André",
-                  "lemma": "saint",
-                  "pos": "verb",
-                  "meaning": "Saint-André"
+                  "lemma": "Saint-André",
+                  "pos": "noun",
+                  "meaning": "Saint Andrew"
                 },
                 {
                   "word": "sur",
@@ -20842,7 +20842,7 @@ export const carmenAct1: Act = {
                   "word": "lieutenant",
                   "lemma": "lieutenant",
                   "pos": "noun",
-                  "meaning": "lieutenant"
+                  "meaning": "lieutenant (officer)"
                 },
                 {
                   "word": "deux",
@@ -21081,7 +21081,7 @@ export const carmenAct1: Act = {
                   "word": "lieutenant",
                   "lemma": "lieutenant",
                   "pos": "noun",
-                  "meaning": "lieutenant"
+                  "meaning": "lieutenant (officer)"
                 }
               ]
             }
@@ -21901,7 +21901,7 @@ export const carmenAct1: Act = {
                   "word": "lieutenant",
                   "lemma": "lieutenant",
                   "pos": "noun",
-                  "meaning": "lieutenant"
+                  "meaning": "lieutenant (officer)"
                 }
               ]
             }
@@ -22651,7 +22651,7 @@ export const carmenAct1: Act = {
                   "word": "lieutenant",
                   "lemma": "lieutenant",
                   "pos": "noun",
-                  "meaning": "lieutenant"
+                  "meaning": "lieutenant (officer)"
                 },
                 {
                   "word": "m",
@@ -23164,7 +23164,7 @@ export const carmenAct1: Act = {
                   "word": "Provinces",
                   "lemma": "province",
                   "pos": "noun",
-                  "meaning": "provinces"
+                  "meaning": "Basque Provinces"
                 }
               ]
             }
@@ -23687,7 +23687,7 @@ export const carmenAct1: Act = {
                   "word": "oranges",
                   "lemma": "orange",
                   "pos": "noun",
-                  "meaning": "oranges"
+                  "meaning": "oranges (fruit)"
                 },
                 {
                   "word": "pourries",
@@ -25512,7 +25512,7 @@ export const carmenAct1: Act = {
                   "word": "consolable",
                   "lemma": "consolable",
                   "pos": "adjective",
-                  "meaning": "consolable"
+                  "meaning": "easily consoled"
                 }
               ]
             },
@@ -26554,7 +26554,7 @@ export const carmenAct1: Act = {
                   "word": "lieutenant",
                   "lemma": "lieutenant",
                   "pos": "noun",
-                  "meaning": "lieutenant"
+                  "meaning": "lieutenant (officer)"
                 },
                 {
                   "word": "il",
@@ -27043,7 +27043,7 @@ export const carmenAct1: Act = {
                   "word": "lieutenant",
                   "lemma": "lieutenant",
                   "pos": "noun",
-                  "meaning": "lieutenant"
+                  "meaning": "lieutenant (officer)"
                 },
                 {
                   "word": "Prenez",

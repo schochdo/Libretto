@@ -534,9 +534,9 @@ export const faustAct2: Act = {
                 },
                 {
                   "word": "burgs",
-                  "lemma": "burgs",
+                  "lemma": "burg",
                   "pos": "noun",
-                  "meaning": "burgs"
+                  "meaning": "old castles / fortresses"
                 },
                 {
                   "word": "jeunes",
@@ -1808,7 +1808,7 @@ export const faustAct2: Act = {
                   "word": "regrets",
                   "lemma": "regret",
                   "pos": "noun",
-                  "meaning": "regrets"
+                  "meaning": "regrets / sorrows"
                 },
                 {
                   "word": "attristent",
@@ -2442,10 +2442,10 @@ export const faustAct2: Act = {
                   "meaning": "if / whether / so"
                 },
                 {
-                  "word": "cherie",
-                  "lemma": "cherie",
-                  "pos": "noun",
-                  "meaning": "darling"
+                  "word": "chérie",
+                  "lemma": "chéri",
+                  "pos": "adjective",
+                  "meaning": "beloved / dear"
                 }
               ]
             },
@@ -2540,10 +2540,10 @@ export const faustAct2: Act = {
                   "meaning": "to the / at the (masc.)"
                 },
                 {
-                  "word": "seins",
+                  "word": "sein",
                   "lemma": "sein",
                   "pos": "noun",
-                  "meaning": "tits"
+                  "meaning": "midst / bosom (au sein de: in the midst of)"
                 },
                 {
                   "word": "des",
@@ -3100,10 +3100,10 @@ export const faustAct2: Act = {
                   "meaning": "not (first negative particle)"
                 },
                 {
-                  "word": "melons",
-                  "lemma": "melon",
-                  "pos": "noun",
-                  "meaning": "melons"
+                  "word": "mêlons",
+                  "lemma": "mêler",
+                  "pos": "verb",
+                  "meaning": "let us mix / mingle"
                 },
                 {
                   "word": "pas",
@@ -4288,10 +4288,10 @@ export const faustAct2: Act = {
                   "meaning": "is (3rd sg. pres.)"
                 },
                 {
-                  "word": "vainquer",
-                  "lemma": "vainquer",
+                  "word": "vainqueur",
+                  "lemma": "vainqueur",
                   "pos": "noun",
-                  "meaning": "conquer"
+                  "meaning": "conqueror / victor"
                 },
                 {
                   "word": "des",
@@ -4363,10 +4363,10 @@ export const faustAct2: Act = {
                   "meaning": "monster / hideous person, fiend"
                 },
                 {
-                  "word": "abjecte",
+                  "word": "abject",
                   "lemma": "abject",
                   "pos": "adjective",
-                  "meaning": "abject"
+                  "meaning": "abject / vile"
                 },
                 {
                   "word": "insulte",
@@ -5314,7 +5314,7 @@ export const faustAct2: Act = {
                   "word": "bouquets",
                   "lemma": "bouquet",
                   "pos": "noun",
-                  "meaning": "bouquets"
+                  "meaning": "bouquets / bunches of flowers"
                 },
                 {
                   "word": "à",
@@ -5642,7 +5642,7 @@ export const faustAct2: Act = {
                   "word": "Bacchus",
                   "lemma": "Bacchus",
                   "pos": "noun",
-                  "meaning": "Bacchus"
+                  "meaning": "Bacchus (god of wine)"
                 },
                 {
                   "word": "A",
@@ -6022,7 +6022,7 @@ export const faustAct2: Act = {
                   "word": "surprise",
                   "lemma": "surprise",
                   "pos": "noun",
-                  "meaning": "surprise"
+                  "meaning": "surprise / astonishment"
                 }
               ]
             },
@@ -6657,10 +6657,10 @@ export const faustAct2: Act = {
                   "meaning": "la (sung syllable)"
                 },
                 {
-                  "word": "dèfend",
-                  "lemma": "dèfend",
-                  "pos": "noun",
-                  "meaning": "defends"
+                  "word": "défend",
+                  "lemma": "défendre",
+                  "pos": "verb",
+                  "meaning": "defends / protects"
                 }
               ]
             }
@@ -6719,10 +6719,10 @@ export const faustAct2: Act = {
               "literal": "Lead me to her!",
               "tokens": [
                 {
-                  "word": "Conduit-moi",
-                  "lemma": "conduit",
+                  "word": "Conduis-moi",
+                  "lemma": "conduire",
                   "pos": "verb",
-                  "meaning": "conduit / a conductus (conduit-moi)"
+                  "meaning": "lead me (imperative)"
                 },
                 {
                   "word": "vers",
@@ -6948,7 +6948,7 @@ export const faustAct2: Act = {
                   "word": "signal",
                   "lemma": "signal",
                   "pos": "noun",
-                  "meaning": "signal"
+                  "meaning": "signal / cue"
                 },
                 {
                   "word": "joyeux",

@@ -202,9 +202,9 @@ export const aidaAct2: Act = {
                 },
                 {
                   "word": "crin",
-                  "lemma": "crin",
+                  "lemma": "crine",
                   "pos": "noun",
-                  "meaning": "crin"
+                  "meaning": "hair"
                 },
                 {
                   "word": "ti",
@@ -241,7 +241,7 @@ export const aidaAct2: Act = {
                   "word": "lauri",
                   "lemma": "lauro",
                   "pos": "noun",
-                  "meaning": "lauri"
+                  "meaning": "laurels"
                 },
                 {
                   "word": "i",
@@ -758,9 +758,9 @@ export const aidaAct2: Act = {
                 },
                 {
                   "word": "crin",
-                  "lemma": "crin",
+                  "lemma": "crine",
                   "pos": "noun",
-                  "meaning": "crin"
+                  "meaning": "hair"
                 },
                 {
                   "word": "ti",
@@ -797,7 +797,7 @@ export const aidaAct2: Act = {
                   "word": "lauri",
                   "lemma": "lauro",
                   "pos": "noun",
-                  "meaning": "lauri"
+                  "meaning": "laurels"
                 },
                 {
                   "word": "i",
@@ -1560,10 +1560,10 @@ export const aidaAct2: Act = {
                   "meaning": "you / to-you"
                 },
                 {
-                  "word": "compagnio",
-                  "lemma": "compagnio",
-                  "pos": "noun",
-                  "meaning": "companion"
+                  "word": "compiango",
+                  "lemma": "compiangere",
+                  "pos": "verb",
+                  "meaning": "I pity"
                 },
                 {
                   "word": "pure",
@@ -1812,10 +1812,10 @@ export const aidaAct2: Act = {
               "literal": "In your pains I feel life itself,",
               "tokens": [
                 {
-                  "word": "Ne",
-                  "lemma": "ne",
-                  "pos": "noun",
-                  "meaning": "of-it / of-them"
+                  "word": "Ne'",
+                  "lemma": "in + i",
+                  "pos": "preposition",
+                  "meaning": "in the"
                 },
                 {
                   "word": "tuoi",
@@ -1958,7 +1958,7 @@ export const aidaAct2: Act = {
                   "word": "Svelan",
                   "lemma": "svelare",
                   "pos": "verb",
-                  "meaning": "Svelan"
+                  "meaning": "they reveal / betray"
                 },
                 {
                   "word": "l",
@@ -2722,9 +2722,9 @@ export const aidaAct2: Act = {
                 },
                 {
                   "word": "han",
-                  "lemma": "han",
-                  "pos": "noun",
-                  "meaning": "han"
+                  "lemma": "avere",
+                  "pos": "verb",
+                  "meaning": "have"
                 },
                 {
                   "word": "vendicata",
@@ -4081,9 +4081,9 @@ export const aidaAct2: Act = {
               "tokens": [
                 {
                   "word": "Sien",
-                  "lemma": "sien",
+                  "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "Sien"
+                  "meaning": "let be / may they be"
                 },
                 {
                   "word": "barriera",
@@ -4289,10 +4289,10 @@ export const aidaAct2: Act = {
                   "meaning": "in-the"
                 },
                 {
-                  "word": "povere",
-                  "lemma": "povero",
-                  "pos": "adjective",
-                  "meaning": "poor"
+                  "word": "polvere",
+                  "lemma": "polvere",
+                  "pos": "noun",
+                  "meaning": "dust"
                 }
               ]
             },
@@ -5184,9 +5184,9 @@ export const aidaAct2: Act = {
                 },
                 {
                   "word": "Delta",
-                  "lemma": "delta",
+                  "lemma": "Delta",
                   "pos": "noun",
-                  "meaning": "delta"
+                  "meaning": "Nile Delta"
                 },
                 {
                   "word": "regge",
@@ -5333,9 +5333,9 @@ export const aidaAct2: Act = {
                 },
                 {
                   "word": "crin",
-                  "lemma": "crin",
+                  "lemma": "crine",
                   "pos": "noun",
-                  "meaning": "crin"
+                  "meaning": "hair / brow"
                 },
                 {
                   "word": "dei",
@@ -5987,7 +5987,7 @@ export const aidaAct2: Act = {
                   "word": "lauri",
                   "lemma": "lauro",
                   "pos": "noun",
-                  "meaning": "lauri"
+                  "meaning": "laurels"
                 },
                 {
                   "word": "i",
@@ -6005,7 +6005,7 @@ export const aidaAct2: Act = {
                   "word": "versiam",
                   "lemma": "versare",
                   "pos": "verb",
-                  "meaning": "versiam"
+                  "meaning": "we scatter / pour"
                 }
               ]
             },
@@ -6476,9 +6476,9 @@ export const aidaAct2: Act = {
                 },
                 {
                   "word": "pei",
-                  "lemma": "pei",
-                  "pos": "verb",
-                  "meaning": "pei"
+                  "lemma": "per + i",
+                  "pos": "preposition",
+                  "meaning": "by the"
                 },
                 {
                   "word": "sacri",
@@ -6551,9 +6551,9 @@ export const aidaAct2: Act = {
                 },
                 {
                   "word": "sien",
-                  "lemma": "sien",
+                  "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "sien"
+                  "meaning": "may be"
                 },
                 {
                   "word": "tratti",
@@ -7473,7 +7473,7 @@ export const aidaAct2: Act = {
                   "word": "potria",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "potria"
+                  "meaning": "could"
                 },
                 {
                   "word": "il",
@@ -7804,7 +7804,7 @@ export const aidaAct2: Act = {
                   "word": "potria",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "potria"
+                  "meaning": "could"
                 },
                 {
                   "word": "il",
@@ -7974,9 +7974,9 @@ export const aidaAct2: Act = {
                 },
                 {
                   "word": "de'Numi",
-                  "lemma": "de'numi",
+                  "lemma": "di + i + nume",
                   "pos": "noun",
-                  "meaning": "de'numi"
+                  "meaning": "of the gods"
                 },
                 {
                   "word": "si",
@@ -8179,7 +8179,7 @@ export const aidaAct2: Act = {
                   "word": "potria",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "potria"
+                  "meaning": "could"
                 },
                 {
                   "word": "il",
@@ -8510,7 +8510,7 @@ export const aidaAct2: Act = {
                   "word": "potria",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "potria"
+                  "meaning": "could"
                 },
                 {
                   "word": "il",
@@ -8679,10 +8679,10 @@ export const aidaAct2: Act = {
                   "meaning": "gold / now"
                 },
                 {
-                  "word": "de",
-                  "lemma": "de",
+                  "word": "de'",
+                  "lemma": "di + i",
                   "pos": "preposition",
-                  "meaning": "de"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Numi",
@@ -8989,7 +8989,7 @@ export const aidaAct2: Act = {
                   "word": "clementi",
                   "lemma": "clemente",
                   "pos": "adjective",
-                  "meaning": "Clementi"
+                  "meaning": "merciful"
                 }
               ]
             }
@@ -9285,7 +9285,7 @@ export const aidaAct2: Act = {
                   "word": "potria",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "potria"
+                  "meaning": "could"
                 },
                 {
                   "word": "il",
@@ -9833,7 +9833,7 @@ export const aidaAct2: Act = {
                   "word": "clementi",
                   "lemma": "clemente",
                   "pos": "adjective",
-                  "meaning": "Clementi"
+                  "meaning": "merciful"
                 }
               ]
             },
@@ -9899,9 +9899,9 @@ export const aidaAct2: Act = {
                 },
                 {
                   "word": "de'prenci",
-                  "lemma": "de'prenci",
+                  "lemma": "di + i + prence",
                   "pos": "noun",
-                  "meaning": "de'prenci"
+                  "meaning": "of the rulers / princes"
                 },
                 {
                   "word": "il",
@@ -10000,7 +10000,7 @@ export const aidaAct2: Act = {
                   "word": "potria",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "potria"
+                  "meaning": "could"
                 },
                 {
                   "word": "il",
@@ -10361,10 +10361,10 @@ export const aidaAct2: Act = {
                   "meaning": "accomplish"
                 },
                 {
-                  "word": "de",
-                  "lemma": "de",
+                  "word": "de'",
+                  "lemma": "di + i",
                   "pos": "preposition",
-                  "meaning": "de"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Numi",
@@ -11147,9 +11147,9 @@ export const aidaAct2: Act = {
                 },
                 {
                   "word": "pei",
-                  "lemma": "pei",
-                  "pos": "verb",
-                  "meaning": "pei"
+                  "lemma": "per + i",
+                  "pos": "preposition",
+                  "meaning": "by the"
                 },
                 {
                   "word": "sacri",
@@ -11295,9 +11295,9 @@ export const aidaAct2: Act = {
                 },
                 {
                   "word": "pei",
-                  "lemma": "pei",
-                  "pos": "verb",
-                  "meaning": "pei"
+                  "lemma": "per + i",
+                  "pos": "preposition",
+                  "meaning": "for the"
                 },
                 {
                   "word": "prigionieri",
@@ -12350,9 +12350,9 @@ export const aidaAct2: Act = {
                 },
                 {
                   "word": "crin",
-                  "lemma": "crin",
+                  "lemma": "crine",
                   "pos": "noun",
-                  "meaning": "crin"
+                  "meaning": "hair / brow"
                 },
                 {
                   "word": "del",
@@ -12636,7 +12636,7 @@ export const aidaAct2: Act = {
                   "word": "Fausti",
                   "lemma": "fausto",
                   "pos": "adjective",
-                  "meaning": "Fausti"
+                  "meaning": "favorable / auspicious"
                 },
                 {
                   "word": "alla",
@@ -12996,10 +12996,10 @@ export const aidaAct2: Act = {
                   "meaning": "unexpected, sudden, unforeseen, untimely"
                 },
                 {
-                  "word": "giublio",
-                  "lemma": "giublio",
+                  "word": "giubilo",
+                  "lemma": "giubilo",
                   "pos": "noun",
-                  "meaning": "jubilation"
+                  "meaning": "jubilation / joy"
                 }
               ]
             },
@@ -13160,7 +13160,7 @@ export const aidaAct2: Act = {
                   "word": "Fausti",
                   "lemma": "fausto",
                   "pos": "adjective",
-                  "meaning": "Fausti"
+                  "meaning": "favorable / auspicious"
                 },
                 {
                   "word": "alla",
@@ -13769,10 +13769,10 @@ export const aidaAct2: Act = {
                   "meaning": "unexpected, sudden, unforeseen, untimely"
                 },
                 {
-                  "word": "guadio",
-                  "lemma": "guadio",
+                  "word": "gaudio",
+                  "lemma": "gaudio",
                   "pos": "noun",
-                  "meaning": "Ford"
+                  "meaning": "joy / happiness"
                 }
               ]
             },

@@ -153,10 +153,10 @@ export const donPasqualeAct3: Act = {
               "literal": "Her fan, her veil,",
               "tokens": [
                 {
-                  "word": "II",
-                  "lemma": "Ii",
-                  "pos": "noun",
-                  "meaning": "Ii"
+                  "word": "Il",
+                  "lemma": "il",
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "ventaglio",
@@ -721,9 +721,9 @@ export const donPasqualeAct3: Act = {
                 },
                 {
                   "word": "grangala",
-                  "lemma": "grangala",
+                  "lemma": "gran gala",
                   "pos": "noun",
-                  "meaning": "grangala"
+                  "meaning": "full dress / grand gala attire"
                 }
               ]
             },
@@ -1275,7 +1275,7 @@ export const donPasqualeAct3: Act = {
                   "word": "potria",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "potria"
+                  "meaning": "might / could (poetic for potrebbe)"
                 },
                 {
                   "word": "talvolta",
@@ -3436,9 +3436,9 @@ export const donPasqualeAct3: Act = {
                 },
                 {
                   "word": "daran",
-                  "lemma": "daran",
+                  "lemma": "dare",
                   "pos": "verb",
-                  "meaning": "daran"
+                  "meaning": "they will give"
                 },
                 {
                   "word": "ricetto",
@@ -3633,10 +3633,10 @@ export const donPasqualeAct3: Act = {
                   "meaning": "me / to-me"
                 },
                 {
-                  "word": "vuoi",
-                  "lemma": "vuoi",
-                  "pos": "noun",
-                  "meaning": "wantest"
+                  "word": "vuol",
+                  "lemma": "volere",
+                  "pos": "verb",
+                  "meaning": "wants"
                 },
                 {
                   "word": "morto",
@@ -4215,34 +4215,16 @@ export const donPasqualeAct3: Act = {
               "literal": "'You must stay home.'",
               "tokens": [
                 {
-                  "word": "Dice",
-                  "lemma": "dire",
-                  "pos": "verb",
-                  "meaning": "says"
-                },
-                {
-                  "word": "il",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
-                  "word": "marito",
-                  "lemma": "marito",
-                  "pos": "noun",
-                  "meaning": "husband"
-                },
-                {
                   "word": "Restar",
                   "lemma": "restar",
                   "pos": "noun",
                   "meaning": "Stay"
                 },
                 {
-                  "word": "conviene>",
-                  "lemma": "conviene>",
-                  "pos": "noun",
-                  "meaning": "is convenient>"
+                  "word": "conviene",
+                  "lemma": "convenire",
+                  "pos": "verb",
+                  "meaning": "is fitting / one must"
                 }
               ]
             },
@@ -4252,22 +4234,10 @@ export const donPasqualeAct3: Act = {
               "literal": "'I'm going out.'",
               "tokens": [
                 {
-                  "word": "Dice",
-                  "lemma": "dire",
+                  "word": "Sortire",
+                  "lemma": "sortire",
                   "pos": "verb",
-                  "meaning": "says"
-                },
-                {
-                  "word": "la",
-                  "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
-                },
-                {
-                  "word": "sposa:>,Sortire",
-                  "lemma": "sposa:>,sortire",
-                  "pos": "noun",
-                  "meaning": "bride:>,Sortire"
+                  "meaning": "to go out"
                 },
                 {
                   "word": "io",
@@ -5572,10 +5542,10 @@ export const donPasqualeAct3: Act = {
                   "meaning": "a thousand"
                 },
                 {
-                  "word": "Norme",
-                  "lemma": "norma",
+                  "word": "Norine",
+                  "lemma": "Norina",
                   "pos": "noun",
-                  "meaning": "Standards"
+                  "meaning": "Norinas (plural of Norina)"
                 },
                 {
                   "word": "avessi",
@@ -6459,9 +6429,9 @@ export const donPasqualeAct3: Act = {
                 },
                 {
                   "word": "parmi",
-                  "lemma": "par",
+                  "lemma": "parere",
                   "pos": "verb",
-                  "meaning": "parmi"
+                  "meaning": "seems to me (pare + mi)"
                 },
                 {
                   "word": "inconvenienza",
@@ -7169,7 +7139,7 @@ export const donPasqualeAct3: Act = {
                   "word": "Cheti",
                   "lemma": "cheto",
                   "pos": "adjective",
-                  "meaning": "Cheti"
+                  "meaning": "quiet / silent (pl.)"
                 },
                 {
                   "word": "cheti",
@@ -12613,10 +12583,10 @@ export const donPasqualeAct3: Act = {
                   "meaning": "to cause  to get married, to give a spouse to, to marry"
                 },
                 {
-                  "word": "que",
-                  "lemma": "que",
-                  "pos": "noun",
-                  "meaning": "que"
+                  "word": "que'",
+                  "lemma": "quello",
+                  "pos": "adjective",
+                  "meaning": "those"
                 },
                 {
                   "word": "due",
@@ -12693,10 +12663,16 @@ export const donPasqualeAct3: Act = {
                   "meaning": "me / to-me"
                 },
                 {
-                  "word": "parvero",
+                  "word": "par",
                   "lemma": "parere",
                   "pos": "verb",
-                  "meaning": "they seemed"
+                  "meaning": "seems"
+                },
+                {
+                  "word": "vero",
+                  "lemma": "vero",
+                  "pos": "adjective",
+                  "meaning": "true"
                 }
               ]
             }
@@ -13583,9 +13559,9 @@ export const donPasqualeAct3: Act = {
                 },
                 {
                   "word": "parmi",
-                  "lemma": "par",
+                  "lemma": "parere",
                   "pos": "verb",
-                  "meaning": "parmi"
+                  "meaning": "seems to me (pare + mi)"
                 }
               ]
             },

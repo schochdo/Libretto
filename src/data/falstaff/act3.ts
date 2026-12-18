@@ -5564,7 +5564,7 @@ export const falstaffAct3: Act = {
                   "word": "Europa",
                   "lemma": "Europa",
                   "pos": "noun",
-                  "meaning": "Europa"
+                  "meaning": "Europa (mythological princess)"
                 },
                 {
                   "word": "trasformasti",
@@ -5793,7 +5793,7 @@ export const falstaffAct3: Act = {
                   "word": "John",
                   "lemma": "John",
                   "pos": "noun",
-                  "meaning": "John"
+                  "meaning": "John (Sir John Falstaff)"
                 }
               ],
               "grammarNote": "Alice arrives pretending to be breathlessly answering his call."
@@ -5851,7 +5851,7 @@ export const falstaffAct3: Act = {
                   "word": "John",
                   "lemma": "John",
                   "pos": "noun",
-                  "meaning": "John"
+                  "meaning": "John (Sir John Falstaff)"
                 }
               ],
               "grammarNote": "Alice arrives pretending to be breathlessly answering his call."
@@ -5973,7 +5973,7 @@ export const falstaffAct3: Act = {
                   "word": "John",
                   "lemma": "John",
                   "pos": "noun",
-                  "meaning": "John"
+                  "meaning": "John (Sir John Falstaff)"
                 }
               ],
               "grammarNote": "Alice arrives pretending to be breathlessly answering his call."

@@ -1251,10 +1251,10 @@ export const dieZauberfloeteAct2: Act = {
               "literal": "and welcome them into your home!",
               "tokens": [
                 {
-                  "word": "aufnehmen in",
+                  "word": "nehmt",
                   "lemma": "aufnehmen",
                   "pos": "verb",
-                  "meaning": "record in"
+                  "meaning": "welcome / receive (with auf)"
                 },
                 {
                   "word": "Wohnsitz",
@@ -1386,10 +1386,10 @@ export const dieZauberfloeteAct2: Act = {
                   "meaning": "think you / do you think"
                 },
                 {
-                  "word": "uns befinden",
+                  "word": "befinden",
                   "lemma": "sich befinden",
                   "pos": "verb",
-                  "meaning": "find ourselves / are located"
+                  "meaning": "we are / find ourselves (with uns)"
                 }
               ],
               "grammarNote": "Subordinate clause with reflexive verb 'sich befinden' in clause-final position."
@@ -1653,7 +1653,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Sey",
                   "lemma": "sein",
                   "pos": "verb",
-                  "meaning": "Sey"
+                  "meaning": "be (imperative)"
                 },
                 {
                   "word": "ein Mann",
@@ -1981,10 +1981,10 @@ export const dieZauberfloeteAct2: Act = {
               "literal": "You'll submit to every trial?",
               "tokens": [
                 {
-                  "word": "unterziehst... dich",
+                  "word": "unterziehst",
                   "lemma": "sich unterziehen",
                   "pos": "verb",
-                  "meaning": "undergo... yourself"
+                  "meaning": "you submit to / undergo (with dich)"
                 },
                 {
                   "word": "jeder Prüfung",
@@ -2731,10 +2731,10 @@ export const dieZauberfloeteAct2: Act = {
               "literal": "On you too, Prince, the gods impose a healing silence; without it, you are both lost.",
               "tokens": [
                 {
-                  "word": "legen... auf",
+                  "word": "legen",
                   "lemma": "auflegen",
                   "pos": "verb",
-                  "meaning": "impose upon (separable verb)"
+                  "meaning": "they impose upon (with auf)"
                 },
                 {
                   "word": "heilsames Stillschweigen",
@@ -2867,10 +2867,10 @@ export const dieZauberfloeteAct2: Act = {
                   "meaning": "erred / went astray"
                 },
                 {
-                  "word": "sich versehen",
+                  "word": "versah sich's",
                   "lemma": "sich versehen",
                   "pos": "idiom",
-                  "meaning": "to expect / be aware of (ehe man sich's versieht)"
+                  "meaning": "expected it / saw it coming"
                 }
               ],
               "grammarNote": "Idiom: 'sich's nicht versehen' = not to expect it / be taken unawares."
@@ -3110,10 +3110,10 @@ export const dieZauberfloeteAct2: Act = {
               "literal": "Never! Never! Never will you get out alive!",
               "tokens": [
                 {
-                  "word": "fortkommen",
+                  "word": "kommt",
                   "lemma": "fortkommen",
                   "pos": "verb",
-                  "meaning": "get away / escape (separable verb)"
+                  "meaning": "you will get away / escape (with fort)"
                 },
                 {
                   "word": "glücklich",
@@ -3315,10 +3315,10 @@ export const dieZauberfloeteAct2: Act = {
               "literal": "What? Really? She's inside the temple?",
               "tokens": [
                 {
-                  "word": "sie soll ... sein",
+                  "word": "soll",
                   "lemma": "sollen",
                   "pos": "verb",
-                  "meaning": "she is said / reported to be (hearsay modal)"
+                  "meaning": "is said to be (hearsay modal)"
                 }
               ],
               "grammarNote": "Modal 'sollen' expressing rumor / report ('she is reportedly in the temple')."
@@ -4353,10 +4353,10 @@ export const dieZauberfloeteAct2: Act = {
                   "meaning": "trifling / insignificant plant [Pamina metaphor]"
                 },
                 {
-                  "word": "um... wegen",
-                  "lemma": "wegen",
+                  "word": "wegen",
+                  "lemma": "um ... wegen",
                   "pos": "preposition",
-                  "meaning": "for... because of"
+                  "meaning": "because of / for the sake of (with um)"
                 },
                 {
                   "word": "Fußsohlen",
@@ -4429,10 +4429,10 @@ export const dieZauberfloeteAct2: Act = {
                   "meaning": "crime / transgression"
                 },
                 {
-                  "word": "mich vergaste",
-                  "lemma": "sich vergasen",
+                  "word": "vergaste",
+                  "lemma": "sich vergaffen",
                   "pos": "verb",
-                  "meaning": "took pleasure"
+                  "meaning": "fell hard for / became infatuated with (with mich)"
                 },
                 {
                   "word": "Blume",
@@ -4517,10 +4517,10 @@ export const dieZauberfloeteAct2: Act = {
                   "meaning": "girl / maiden [Pamina]"
                 },
                 {
-                  "word": "um meinen Verstand bringen",
-                  "lemma": "bringen",
+                  "word": "um meinen Verstand",
+                  "lemma": "Verstand",
                   "pos": "idiom",
-                  "meaning": "to drive out of one's mind / drive mad"
+                  "meaning": "out of my mind (with bringen: drive mad)"
                 }
               ],
               "grammarNote": "'Jemanden um den Verstand bringen' is an idiom meaning 'to drive someone crazy / out of their mind' (literally: 'to bring someone around their intellect')."
@@ -4788,10 +4788,10 @@ export const dieZauberfloeteAct2: Act = {
               "literal": "oh, just close your eyes.",
               "tokens": [
                 {
-                  "word": "zumachen",
+                  "word": "mach",
                   "lemma": "zumachen",
                   "pos": "verb",
-                  "meaning": "close"
+                  "meaning": "close (imperative, with zu)"
                 }
               ]
             }
@@ -5305,10 +5305,10 @@ export const dieZauberfloeteAct2: Act = {
                   "meaning": "sun-circle"
                 },
                 {
-                  "word": "ihm in die Rede fallen",
+                  "word": "ihm in die Rede",
                   "lemma": "Rede",
                   "pos": "idiom",
-                  "meaning": "to interrupt him / cut him short"
+                  "meaning": "interrupted him (with fiel: fell into his speech)"
                 },
                 {
                   "word": "den Geweihten",
@@ -6168,10 +6168,10 @@ export const dieZauberfloeteAct2: Act = {
                   "meaning": "even"
                 },
                 {
-                  "word": "nicht nur... sondern auch",
+                  "word": "sondern auch",
                   "lemma": "sondern",
                   "pos": "conjunction",
-                  "meaning": "not only... but also (correlative)"
+                  "meaning": "but also (paired with nicht nur)"
                 },
                 {
                   "word": "in meiner Hand steht",
@@ -6466,10 +6466,10 @@ export const dieZauberfloeteAct2: Act = {
                   "meaning": "Speak"
                 },
                 {
-                  "word": "auf der Spitze stehen",
+                  "word": "steht auf der Spitze",
                   "lemma": "Spitze",
                   "pos": "idiom",
-                  "meaning": "to hang in the balance / stand on the brink / knife-edge"
+                  "meaning": "hangs by a thread / stands on a knife-edge"
                 }
               ],
               "grammarNote": "'Auf der Spitze stehen' is an idiom meaning 'to hang in the balance / hang by a thread' (literally: 'to stand on the tip/point')."
@@ -6572,10 +6572,10 @@ export const dieZauberfloeteAct2: Act = {
               "literal": "Then die right now!",
               "tokens": [
                 {
-                  "word": "fahr... hin",
+                  "word": "fahr",
                   "lemma": "hinfahren",
-                  "pos": "idiom",
-                  "meaning": "go... there"
+                  "pos": "verb",
+                  "meaning": "perish / die / depart (with hin)"
                 }
               ]
             },
@@ -6762,10 +6762,10 @@ export const dieZauberfloeteAct2: Act = {
               "literal": "Now I'll go find the mother, since the daughter isn't meant for me.",
               "tokens": [
                 {
-                  "word": "such'... auf",
+                  "word": "such'",
                   "lemma": "aufsuchen",
                   "pos": "verb",
-                  "meaning": "seek out / go to (separable verb)"
+                  "meaning": "I seek out / go find (with auf)"
                 },
                 {
                   "word": "die Mutter",
@@ -6813,10 +6813,10 @@ export const dieZauberfloeteAct2: Act = {
                   "meaning": "Sir"
                 },
                 {
-                  "word": "strafe... nicht",
+                  "word": "strafe",
                   "lemma": "strafen",
                   "pos": "verb",
-                  "meaning": "punish... don't"
+                  "meaning": "punish (imperative)"
                 },
                 {
                   "word": "meine Mutter",
@@ -6869,10 +6869,10 @@ export const dieZauberfloeteAct2: Act = {
                   "meaning": "wanders aimlessly / roams"
                 },
                 {
-                  "word": "Rache... kocht",
+                  "word": "kocht",
                   "lemma": "kochen",
                   "pos": "verb",
-                  "meaning": "seethes / brews revenge"
+                  "meaning": "seethes / brews (with Rache: vengeance)"
                 }
               ]
             }
@@ -6900,10 +6900,10 @@ export const dieZauberfloeteAct2: Act = {
                   "meaning": "you shall see"
                 },
                 {
-                  "word": "mich räche",
+                  "word": "räche",
                   "lemma": "sich rächen",
                   "pos": "verb",
-                  "meaning": "avenge myself (with 'an')"
+                  "meaning": "I avenge myself (with mich)"
                 }
               ],
               "grammarNote": "Sarastro defines true 'revenge' not as violent retaliation, but as moral redemption and benevolent forgiveness in the ensuing aria 'In diesen heil'gen Hallen'."
@@ -6991,10 +6991,10 @@ export const dieZauberfloeteAct2: Act = {
               "literal": "vengeance is unknown!",
               "tokens": [
                 {
-                  "word": "kennt man ... nicht",
+                  "word": "kennt man",
                   "lemma": "kennen",
                   "pos": "verb",
-                  "meaning": "one does not know / is unfamiliar with"
+                  "meaning": "one knows (with nicht: is unknown)"
                 }
               ],
               "grammarNote": "Sarastro proclaims: 'In these sacred halls, revenge is unknown' (literally: 'one knows no revenge')."
@@ -10167,10 +10167,10 @@ export const dieZauberfloeteAct2: Act = {
               "literal": "return to my heart!",
               "tokens": [
                 {
-                  "word": "zurückkommen",
+                  "word": "zurück",
                   "lemma": "zurückkommen",
-                  "pos": "verb",
-                  "meaning": "to return (separable verb)"
+                  "pos": "particle",
+                  "meaning": "back (separable prefix of zurückkommen: return)"
                 },
                 {
                   "word": "meinem Herzen",
@@ -11879,10 +11879,10 @@ export const dieZauberfloeteAct2: Act = {
               "literal": "a dark foreboding whispers that to me!",
               "tokens": [
                 {
-                  "word": "einflüstern",
+                  "word": "flüstert",
                   "lemma": "einflüstern",
                   "pos": "verb",
-                  "meaning": "whisper / prompt internally"
+                  "meaning": "whispers / prompts (with ein)"
                 }
               ]
             }
@@ -13243,10 +13243,10 @@ export const dieZauberfloeteAct2: Act = {
               "literal": "is what Papageno wishes for!",
               "tokens": [
                 {
-                  "word": "wünscht ... sich",
+                  "word": "wünscht",
                   "lemma": "sich wünschen",
                   "pos": "verb",
-                  "meaning": "wishes... himself"
+                  "meaning": "wishes for (with sich)"
                 }
               ],
               "grammarNote": "Papageno puts 'A maiden or a little wife' first to highlight his dream: 'Ein Mädchen oder Weibchen wünscht Papageno sich'."
@@ -13303,10 +13303,10 @@ export const dieZauberfloeteAct2: Act = {
               "literal": "then I could measure up to princes,",
               "tokens": [
                 {
-                  "word": "mich messen mit",
+                  "word": "mich messen",
                   "lemma": "sich messen",
                   "pos": "verb",
-                  "meaning": "measure myself against / rival (reflexive)"
+                  "meaning": "measure myself against / rival"
                 },
                 {
                   "word": "Fürsten",
@@ -14734,10 +14734,10 @@ export const dieZauberfloeteAct2: Act = {
               "literal": "return to human hearts again;",
               "tokens": [
                 {
-                  "word": "kehr ... wieder",
+                  "word": "kehr",
                   "lemma": "wiederkehren",
                   "pos": "verb",
-                  "meaning": "return... again"
+                  "meaning": "return (imperative, with wieder)"
                 },
                 {
                   "word": "der Menschen Herzen",
@@ -14914,10 +14914,10 @@ export const dieZauberfloeteAct2: Act = {
                   "meaning": "Fate"
                 },
                 {
-                  "word": "nahegehen",
+                  "word": "geht",
                   "lemma": "nahegehen",
                   "pos": "verb",
-                  "meaning": "approach"
+                  "meaning": "touches deeply / moves (with nah)"
                 }
               ],
               "grammarNote": "Idiom: 'etwas geht jemandem nah' = something deeply affects / moves someone."
@@ -15017,7 +15017,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Gram",
                   "lemma": "Gram",
                   "pos": "noun",
-                  "meaning": "Gram"
+                  "meaning": "grief / sorrow"
                 }
               ]
             }
@@ -15168,10 +15168,10 @@ export const dieZauberfloeteAct2: Act = {
               "literal": "Dear girl, look at us!",
               "tokens": [
                 {
-                  "word": "sieh ... an",
+                  "word": "sieh",
                   "lemma": "ansehen",
                   "pos": "verb",
-                  "meaning": "look..."
+                  "meaning": "look at (imperative, with an)"
                 }
               ]
             }
@@ -15268,10 +15268,10 @@ export const dieZauberfloeteAct2: Act = {
               "literal": "God punishes suicide!",
               "tokens": [
                 {
-                  "word": "strafet ... an",
+                  "word": "strafet",
                   "lemma": "strafen",
                   "pos": "verb",
-                  "meaning": "punishes / avenges in"
+                  "meaning": "punishes / avenges"
                 }
               ]
             }
@@ -15452,10 +15452,10 @@ export const dieZauberfloeteAct2: Act = {
               "literal": "If your young man saw this,",
               "tokens": [
                 {
-                  "word": "Sollte ... sehen",
-                  "lemma": "sehen",
+                  "word": "Sollte",
+                  "lemma": "sollen",
                   "pos": "verb",
-                  "meaning": "Should... see"
+                  "meaning": "if ... should (conditional)"
                 }
               ]
             },
@@ -15649,10 +15649,10 @@ export const dieZauberfloeteAct2: Act = {
               "literal": "Two hearts that burn with love",
               "tokens": [
                 {
-                  "word": "brennen von",
+                  "word": "brennen",
                   "lemma": "brennen",
                   "pos": "verb",
-                  "meaning": "burn with"
+                  "meaning": "burn (with von: burn with)"
                 }
               ]
             },
@@ -15866,7 +15866,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Paminens",
                   "lemma": "Pamina",
                   "pos": "noun",
-                  "meaning": "Paminens"
+                  "meaning": "Pamina's (genitive)"
                 }
               ],
               "grammarNote": "Classical German feminine genitive ending '-ns' for names ending in -a."
@@ -16202,10 +16202,10 @@ export const dieZauberfloeteAct2: Act = {
               "literal": "Play the magic flute now,",
               "tokens": [
                 {
-                  "word": "anspielen",
+                  "word": "Spiel",
                   "lemma": "anspielen",
                   "pos": "verb",
-                  "meaning": "play"
+                  "meaning": "play (imperative, with an)"
                 }
               ]
             },
@@ -16679,10 +16679,10 @@ export const dieZauberfloeteAct2: Act = {
               "literal": "Because you treat me so badly",
               "tokens": [
                 {
-                  "word": "handeln an",
+                  "word": "handelst",
                   "lemma": "handeln",
                   "pos": "verb",
-                  "meaning": "treat / deal with"
+                  "meaning": "you treat / deal with (with an)"
                 }
               ]
             },
@@ -16692,10 +16692,10 @@ export const dieZauberfloeteAct2: Act = {
               "literal": "and won't hand over a pretty girl to me,",
               "tokens": [
                 {
-                  "word": "zubandeln",
-                  "lemma": "anbandeln",
+                  "word": "zubandelst",
+                  "lemma": "zubandeln",
                   "pos": "verb",
-                  "meaning": "procure / match up with (Austrian/Viennese dialect)"
+                  "meaning": "you match up / hand over (Austrian dialect)"
                 }
               ],
               "grammarNote": "Viennese colloquialism: 'anbandeln / zubandeln' = to match make / pair up with."
@@ -16741,10 +16741,10 @@ export const dieZauberfloeteAct2: Act = {
                   "meaning": "hang (from the gallows/tree)"
                 },
                 {
-                  "word": "sich erbarmen",
+                  "word": "erbarmen",
                   "lemma": "sich erbarmen",
                   "pos": "verb",
-                  "meaning": "have mercy / take pity (governs über/um)"
+                  "meaning": "have mercy / take pity"
                 }
               ]
             },
@@ -16754,10 +16754,10 @@ export const dieZauberfloeteAct2: Act = {
               "literal": "all right, I'll skip it this time!",
               "tokens": [
                 {
-                  "word": "sein lassen",
-                  "lemma": "lassen",
-                  "pos": "idiom",
-                  "meaning": "to let be / refrain from doing"
+                  "word": "laß",
+                  "lemma": "sein lassen",
+                  "pos": "verb",
+                  "meaning": "I leave / skip (with sein: let be)"
                 }
               ],
               "grammarNote": "Idiom: 'etwas sein lassen' = to refrain from / not do something."
@@ -16922,10 +16922,10 @@ export const dieZauberfloeteAct2: Act = {
               "literal": "Then let your little bells ring out;",
               "tokens": [
                 {
-                  "word": "lasse ... klingen",
+                  "word": "lasse",
                   "lemma": "lassen",
                   "pos": "verb",
-                  "meaning": "let chime / ring"
+                  "meaning": "let (imperative, with klingen: let ring)"
                 }
               ]
             },
@@ -17000,10 +17000,10 @@ export const dieZauberfloeteAct2: Act = {
               "literal": "bring my girl here!",
               "tokens": [
                 {
-                  "word": "herschaffen",
+                  "word": "schafft",
                   "lemma": "herschaffen",
                   "pos": "verb",
-                  "meaning": "procure / bring hither"
+                  "meaning": "bring here / procure (imperative, with her)"
                 }
               ]
             },
@@ -17567,7 +17567,7 @@ export const dieZauberfloeteAct2: Act = {
                   "word": "Dir",
                   "lemma": "du",
                   "pos": "pronoun",
-                  "meaning": "Dir"
+                  "meaning": "to you (dative)"
                 }
               ]
             },

@@ -1267,7 +1267,7 @@ export const carmenAct3: Act = {
                   "word": "pu",
                   "lemma": "pouvoir",
                   "pos": "verb",
-                  "meaning": "pu"
+                  "meaning": "been able / may have"
                 },
                 {
                   "word": "se",
@@ -1327,7 +1327,7 @@ export const carmenAct3: Act = {
                   "word": "pu",
                   "lemma": "pouvoir",
                   "pos": "verb",
-                  "meaning": "pu"
+                  "meaning": "been able / may have"
                 },
                 {
                   "word": "être",
@@ -2571,7 +2571,7 @@ export const carmenAct3: Act = {
                   "word": "village",
                   "lemma": "village",
                   "pos": "noun",
-                  "meaning": "village"
+                  "meaning": "village / hometown"
                 },
                 {
                   "word": "et",
@@ -2595,7 +2595,7 @@ export const carmenAct3: Act = {
                   "word": "village",
                   "lemma": "village",
                   "pos": "noun",
-                  "meaning": "village"
+                  "meaning": "village / hometown"
                 },
                 {
                   "word": "une",
@@ -2610,10 +2610,10 @@ export const carmenAct3: Act = {
                   "meaning": "good / kind (fem.)"
                 },
                 {
-                  "word": "vielle",
-                  "lemma": "vielle",
-                  "pos": "noun",
-                  "meaning": "hurdy-gurdy (vielle à roue)"
+                  "word": "vieille",
+                  "lemma": "vieux",
+                  "pos": "adjective",
+                  "meaning": "old"
                 },
                 {
                   "word": "femme",
@@ -6392,13 +6392,13 @@ export const carmenAct3: Act = {
                   "word": "Eusebio",
                   "lemma": "Eusebio",
                   "pos": "noun",
-                  "meaning": "Eusebio"
+                  "meaning": "Eusebio (customs officer)"
                 },
                 {
                   "word": "Perez",
                   "lemma": "Perez",
                   "pos": "noun",
-                  "meaning": "Perez"
+                  "meaning": "Perez (customs officer)"
                 },
                 {
                   "word": "et",
@@ -6430,7 +6430,7 @@ export const carmenAct3: Act = {
                   "word": "Eusebio",
                   "lemma": "Eusebio",
                   "pos": "noun",
-                  "meaning": "Eusebio"
+                  "meaning": "Eusebio (customs officer)"
                 }
               ]
             }
@@ -6449,7 +6449,7 @@ export const carmenAct3: Act = {
                   "word": "Perez",
                   "lemma": "Perez",
                   "pos": "noun",
-                  "meaning": "Perez"
+                  "meaning": "Perez (customs officer)"
                 }
               ]
             }
@@ -11425,10 +11425,10 @@ export const carmenAct3: Act = {
                   "meaning": "to / at / in"
                 },
                 {
-                  "word": "cents",
+                  "word": "cent",
                   "lemma": "cent",
                   "pos": "adjective",
-                  "meaning": "cents"
+                  "meaning": "hundred"
                 },
                 {
                   "word": "pas",
@@ -12819,7 +12819,7 @@ export const carmenAct3: Act = {
                   "word": "six",
                   "lemma": "six",
                   "pos": "adjective",
-                  "meaning": "six"
+                  "meaning": "six (number)"
                 },
                 {
                   "word": "mois",
@@ -15780,7 +15780,7 @@ export const carmenAct3: Act = {
                   "word": "surprise",
                   "lemma": "surprise",
                   "pos": "noun",
-                  "meaning": "surprise"
+                  "meaning": "surprise (unexpected meeting)"
                 },
                 {
                   "word": "est",

@@ -991,9 +991,9 @@ export const donPasqualeAct1: Act = {
                 },
                 {
                   "word": "cape",
-                  "lemma": "capa",
-                  "pos": "noun",
-                  "meaning": "cape"
+                  "lemma": "capere",
+                  "pos": "verb",
+                  "meaning": "fits / is contained (archaic)"
                 },
                 {
                   "word": "in",
@@ -1195,10 +1195,10 @@ export const donPasqualeAct1: Act = {
                   "meaning": "the"
                 },
                 {
-                  "word": "cel",
-                  "lemma": "cel",
+                  "word": "ciel",
+                  "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "cel"
+                  "meaning": "heaven / sky"
                 },
                 {
                   "word": "l",
@@ -3281,10 +3281,10 @@ export const donPasqualeAct1: Act = {
                   "meaning": "my"
                 },
                 {
-                  "word": "fed",
-                  "lemma": "fed",
+                  "word": "fed'",
+                  "lemma": "fede",
                   "pos": "noun",
-                  "meaning": "fed"
+                  "meaning": "faith / word / pledge"
                 },
                 {
                   "word": "è",
@@ -4485,10 +4485,10 @@ export const donPasqualeAct1: Act = {
               "literal": "of my young years, goodbye.",
               "tokens": [
                 {
-                  "word": "de",
-                  "lemma": "de",
+                  "word": "de'",
+                  "lemma": "di + i",
                   "pos": "preposition",
-                  "meaning": "de"
+                  "meaning": "of the"
                 },
                 {
                   "word": "miei",
@@ -4519,7 +4519,7 @@ export const donPasqualeAct1: Act = {
                   "word": "Bramai",
                   "lemma": "bramare",
                   "pos": "verb",
-                  "meaning": "Bramai"
+                  "meaning": "I longed for / coveted"
                 },
                 {
                   "word": "ricchezze",
@@ -4943,10 +4943,10 @@ export const donPasqualeAct1: Act = {
                   "meaning": "of-it / of-them"
                 },
                 {
-                  "word": "de",
-                  "lemma": "de",
-                  "pos": "preposition",
-                  "meaning": "de"
+                  "word": "de'",
+                  "lemma": "dovere",
+                  "pos": "verb",
+                  "meaning": "must / ought (poetic for deve)"
                 }
               ]
             }
@@ -6055,7 +6055,7 @@ export const donPasqualeAct1: Act = {
                   "word": "roda",
                   "lemma": "rodere",
                   "pos": "verb",
-                  "meaning": "roda"
+                  "meaning": "gnaw / stew with rage (subjunctive)"
                 },
                 {
                   "word": "gli",
@@ -8216,10 +8216,10 @@ export const donPasqualeAct1: Act = {
                   "meaning": "your"
                 },
                 {
-                  "word": "Ernesto.>",
-                  "lemma": "Ernesto.>",
+                  "word": "Ernesto",
+                  "lemma": "Ernesto",
                   "pos": "noun",
-                  "meaning": "Ernesto.>"
+                  "meaning": "Ernesto (Don Pasquale's nephew)"
                 }
               ]
             },
@@ -8686,9 +8686,9 @@ export const donPasqualeAct1: Act = {
                 },
                 {
                   "word": "mel",
-                  "lemma": "mela",
-                  "pos": "noun",
-                  "meaning": "mel"
+                  "lemma": "me lo",
+                  "pos": "pronoun",
+                  "meaning": "it to me (me + lo)"
                 },
                 {
                   "word": "diceste",
@@ -8888,10 +8888,10 @@ export const donPasqualeAct1: Act = {
                   "meaning": "to / at"
                 },
                 {
-                  "word": "secondario",
-                  "lemma": "secondario",
-                  "pos": "adjective",
-                  "meaning": "secondary"
+                  "word": "secondarlo",
+                  "lemma": "secondare",
+                  "pos": "verb",
+                  "meaning": "to humor / play along with him"
                 }
               ]
             },
@@ -9186,10 +9186,10 @@ export const donPasqualeAct1: Act = {
               "literal": "My cousin Carlotto",
               "tokens": [
                 {
-                  "word": "Canotto",
-                  "lemma": "canotto",
+                  "word": "Carlotto",
+                  "lemma": "Carlotto",
                   "pos": "noun",
-                  "meaning": "dinghy"
+                  "meaning": "Carlotto (Malatesta's cousin)"
                 },
                 {
                   "word": "mio",

@@ -2602,12 +2602,6 @@ export const falstaffAct1: Act = {
                   "lemma": "frugare",
                   "pos": "verb",
                   "meaning": "rummage / search thoroughly"
-                },
-                {
-                  "word": "frugare",
-                  "lemma": "frugare",
-                  "pos": "verb",
-                  "meaning": "to search through / rummage"
                 }
               ],
               "grammarNote": "Falstaff orders Bardolfo to rummage through their pockets and tavern purse to find money for the bill. 'Fruga' is the second-person singular imperative of 'frugare' (to search thoroughly)."
@@ -2654,12 +2648,6 @@ export const falstaffAct1: Act = {
                   "lemma": "frugare",
                   "pos": "verb",
                   "meaning": "rummage! / search! (imperative)"
-                },
-                {
-                  "word": "frugare",
-                  "lemma": "frugare",
-                  "pos": "verb",
-                  "meaning": "to search thoroughly / rummage"
                 }
               ],
               "grammarNote": "Falstaff refuses to accept that they are completely broke and furiously repeats the command: 'Search again!'"
@@ -3212,12 +3200,6 @@ export const falstaffAct1: Act = {
                   "lemma": "assottigliare",
                   "pos": "verb",
                   "meaning": "let us sharpen / refine (1st person plural hortative, apocopated)"
-                },
-                {
-                  "word": "assottigliare",
-                  "lemma": "assottigliare",
-                  "pos": "verb",
-                  "meaning": "to make keen / sharpen / refine"
                 }
               ],
               "grammarNote": "Pistola and Bardolfo eagerly agree: 'Let us sharpen our wits!' First-person plural hortative subjunctive with shortened form from 'assottigliamo', echoing Falstaff's idiom 'assottigliar l'ingegno'."
@@ -3855,12 +3837,6 @@ export const falstaffAct1: Act = {
                   "lemma": "punto",
                   "pos": "noun",
                   "meaning": "period / full stop (punctuation mark)"
-                },
-                {
-                  "word": "punto fermo",
-                  "lemma": "punto fermo",
-                  "pos": "idiom",
-                  "meaning": "full stop / period"
                 }
               ],
               "grammarNote": "Bardolfo cuts through Falstaff's romantic daydream by dryly acting as a scribe, announcing a punctuation full stop ('period')."
@@ -4265,12 +4241,6 @@ export const falstaffAct1: Act = {
                   "lemma": "saltimbanco",
                   "pos": "noun",
                   "meaning": "mountebank / charlatan / street acrobat"
-                },
-                {
-                  "word": "saltare in banco",
-                  "lemma": "saltare in banco",
-                  "pos": "idiom",
-                  "meaning": "to mount a bench (etymological origin of saltimbanco)"
                 }
               ],
               "grammarNote": "Falstaff hurls an insult at Pistola, calling him a mountebank or cheap street performer. Derived etymologically from 'salta in banco' (one who climbs a bench to pitch snake oil)."
@@ -4668,7 +4638,7 @@ export const falstaffAct1: Act = {
                   "meaning": "sometimes / at times (apocopated from talora)"
                 },
                 {
-                  "word": "porre da un lato",
+                  "word": "da un lato porre",
                   "lemma": "porre da un lato",
                   "pos": "idiom",
                   "meaning": "to set aside / put aside"
@@ -5322,12 +5292,6 @@ export const falstaffAct1: Act = {
                   "lemma": "Alice",
                   "pos": "noun",
                   "meaning": "Alice (Mrs. Alice Ford)"
-                },
-                {
-                  "word": "comare",
-                  "lemma": "comare",
-                  "pos": "noun",
-                  "meaning": "neighbor / gossip / female companion"
                 }
               ],
               "grammarNote": "Meg Page calls out cheerfully to greet her friend Alice Ford outside Ford's house in Windsor."
@@ -5378,12 +5342,6 @@ export const falstaffAct1: Act = {
                   "lemma": "Nannetta",
                   "pos": "noun",
                   "meaning": "Nannetta (Alice's daughter)"
-                },
-                {
-                  "word": "fanciulla",
-                  "lemma": "fanciulla",
-                  "pos": "noun",
-                  "meaning": "young girl / maiden"
                 }
               ],
               "grammarNote": "Meg greets Alice's young daughter Nannetta."
@@ -5676,12 +5634,6 @@ export const falstaffAct1: Act = {
                   "lemma": "che",
                   "pos": "pronoun",
                   "meaning": "what (interrogative pronoun)"
-                },
-                {
-                  "word": "cosa",
-                  "lemma": "cosa",
-                  "pos": "noun",
-                  "meaning": "thing / matter"
                 }
               ],
               "grammarNote": "Mrs. Quickly's sharp interjection, intensely curious to hear the gossip."
@@ -5803,12 +5755,6 @@ export const falstaffAct1: Act = {
                   "lemma": "promessa",
                   "pos": "noun",
                   "meaning": "promise / pledge"
-                },
-                {
-                  "word": "promettere",
-                  "lemma": "promettere",
-                  "pos": "verb",
-                  "meaning": "to promise / pledge"
                 }
               ],
               "grammarNote": "Alice demands a solemn pledge of secrecy before revealing the scandalous letter. Enjambs into the next line."
@@ -6053,12 +5999,6 @@ export const falstaffAct1: Act = {
                   "lemma": "motteggiare",
                   "pos": "verb",
                   "meaning": "you jest / joke / banter (2nd person singular present)"
-                },
-                {
-                  "word": "motteggiare",
-                  "lemma": "motteggiare",
-                  "pos": "verb",
-                  "meaning": "to jest / make witty remarks / banter"
                 }
               ],
               "grammarNote": "'Motteggiare' means to banter, tease, or speak in jest. Alice cannot believe Meg could have had the same experience."
@@ -6205,12 +6145,6 @@ export const falstaffAct1: Act = {
                   "lemma": "oh",
                   "pos": "interjection",
                   "meaning": "oh! (exclamation of surprise / shock)"
-                },
-                {
-                  "word": "esclamazione",
-                  "lemma": "esclamazione",
-                  "pos": "noun",
-                  "meaning": "exclamation / outcry"
                 }
               ],
               "grammarNote": "A collective exclamation of astonishment as Alice reveals she also has a letter in her pocket."
@@ -6233,12 +6167,6 @@ export const falstaffAct1: Act = {
                   "lemma": "leggere",
                   "pos": "verb",
                   "meaning": "read (imperative 2nd person singular)"
-                },
-                {
-                  "word": "leggere",
-                  "lemma": "leggere",
-                  "pos": "verb",
-                  "meaning": "to read"
                 }
               ],
               "grammarNote": "Alice hands her letter to Meg with a crisp imperative: 'Leggi' (Read it)."
@@ -6261,12 +6189,6 @@ export const falstaffAct1: Act = {
                   "lemma": "leggere",
                   "pos": "verb",
                   "meaning": "read (imperative 2nd person singular)"
-                },
-                {
-                  "word": "leggere",
-                  "lemma": "leggere",
-                  "pos": "verb",
-                  "meaning": "to read"
                 }
               ],
               "grammarNote": "Alice hands her letter to Meg with a crisp imperative: 'Leggi' (Read it)."
@@ -6471,12 +6393,6 @@ export const falstaffAct1: Act = {
                   "lemma": "bramare",
                   "pos": "verb",
                   "meaning": "I crave / yearn for / passionately desire"
-                },
-                {
-                  "word": "bramare",
-                  "lemma": "bramare",
-                  "pos": "verb",
-                  "meaning": "to long for / crave"
                 }
               ],
               "grammarNote": "Meg reads the next clause of the letter: 'amor bramo' (I crave love), showing Falstaff's carnal appetite."
@@ -6621,12 +6537,6 @@ export const falstaffAct1: Act = {
                   "lemma": "amare",
                   "pos": "verb",
                   "meaning": "I love you (ti + amo)"
-                },
-                {
-                  "word": "amare",
-                  "lemma": "amare",
-                  "pos": "verb",
-                  "meaning": "to love"
                 }
               ],
               "grammarNote": "Alice finishes reading the sentence: 'dimmi: t'amo' (tell me: I love you)."
@@ -6956,12 +6866,6 @@ export const falstaffAct1: Act = {
                   "lemma": "già",
                   "pos": "adverb",
                   "meaning": "already / indeed / yes"
-                },
-                {
-                  "word": "davvero",
-                  "lemma": "davvero",
-                  "pos": "adverb",
-                  "meaning": "truly / really"
                 }
               ],
               "grammarNote": "Alice utters a sarcastic, dry monosyllable ('Già') scoffing at the thought of pairing with Falstaff."
@@ -7117,12 +7021,6 @@ export const falstaffAct1: Act = {
                   "lemma": "appariscente",
                   "pos": "adjective",
                   "meaning": "striking / imposing / conspicuous / eye-catching"
-                },
-                {
-                  "word": "apparire",
-                  "lemma": "apparire",
-                  "pos": "verb",
-                  "meaning": "to appear / show oneself"
                 }
               ],
               "grammarNote": "The comic climax of Falstaff's vanity: he describes his gargantuan, waddling frame as 'appariscente' (striking / handsome)."
@@ -7221,12 +7119,6 @@ export const falstaffAct1: Act = {
                   "lemma": "ah",
                   "pos": "interjection",
                   "meaning": "ha! / ah! (expression of laughter)"
-                },
-                {
-                  "word": "risata",
-                  "lemma": "risata",
-                  "pos": "noun",
-                  "meaning": "laughter / laugh"
                 }
               ],
               "grammarNote": "The four women dissolve into uncontrollable, ringing laughter at the preposterous letter."
@@ -7313,12 +7205,6 @@ export const falstaffAct1: Act = {
                   "lemma": "mostro",
                   "pos": "noun",
                   "meaning": "monster / prodigy / beast"
-                },
-                {
-                  "word": "mostruoso",
-                  "lemma": "mostruoso",
-                  "pos": "adjective",
-                  "meaning": "monstrous / grotesque"
                 }
               ],
               "grammarNote": "Quickly gasps in comic horror at Falstaff's audacity."
@@ -7345,12 +7231,6 @@ export const falstaffAct1: Act = {
                   "lemma": "gabbare",
                   "pos": "verb",
                   "meaning": "to trick him / fool him (gabbare + clitic lo)"
-                },
-                {
-                  "word": "gabbare",
-                  "lemma": "gabbare",
-                  "pos": "verb",
-                  "meaning": "to deceive / trick / mock"
                 }
               ],
               "grammarNote": "'Gabbare' is the classic Tuscan verb for playing a practical joke or beffa on someone. Alice decrees that Falstaff must be punished."
@@ -7377,12 +7257,6 @@ export const falstaffAct1: Act = {
                   "lemma": "chiasso",
                   "pos": "noun",
                   "meaning": "uproar / fuss / noisy clamor"
-                },
-                {
-                  "word": "far chiasso",
-                  "lemma": "far chiasso",
-                  "pos": "idiom",
-                  "meaning": "to cause a sensation / make a great fuss"
                 }
               ],
               "grammarNote": "Nannetta wants to make a public racket and spectacle of the trick ('farne chiasso')."
@@ -7415,12 +7289,6 @@ export const falstaffAct1: Act = {
                   "lemma": "burletta",
                   "pos": "noun",
                   "meaning": "farce / laughingstock / mockery"
-                },
-                {
-                  "word": "mettere in burletta",
-                  "lemma": "mettere in burletta",
-                  "pos": "idiom",
-                  "meaning": "to turn into a joke / make fun of"
                 }
               ],
               "grammarNote": "'Mettere in burletta' means to turn something into a laughingstock or comic farce (diminutive of 'burla', practical joke)."
@@ -7527,12 +7395,6 @@ export const falstaffAct1: Act = {
                   "lemma": "insieme",
                   "pos": "adverb",
                   "meaning": "together / simultaneously"
-                },
-                {
-                  "word": "assieme",
-                  "lemma": "assieme",
-                  "pos": "adverb",
-                  "meaning": "together"
                 }
               ],
               "grammarNote": "Performance direction in the score marking the ensemble whispering passage between Ford, Dr. Caius, Bardolfo, and Pistola."
@@ -8201,12 +8063,6 @@ export const falstaffAct1: Act = {
                   "lemma": "senno",
                   "pos": "noun",
                   "meaning": "senses / judgment / wits"
-                },
-                {
-                  "word": "perdere il senno",
-                  "lemma": "perdere il senno",
-                  "pos": "idiom",
-                  "meaning": "to lose one's head / wits"
                 }
               ],
               "grammarNote": "'Perdere il senno' is the classic literary idiom for losing one's reason or sanity (echoing Orlando's madness in Ariosto)."
@@ -9441,12 +9297,6 @@ export const falstaffAct1: Act = {
                   "lemma": "insieme",
                   "pos": "adverb",
                   "meaning": "together / simultaneously"
-                },
-                {
-                  "word": "assieme",
-                  "lemma": "assieme",
-                  "pos": "adverb",
-                  "meaning": "together"
                 }
               ],
               "grammarNote": "Performance direction in the score marking the ensemble whispering passage between Ford, Dr. Caius, Bardolfo, and Pistola."
@@ -10073,10 +9923,10 @@ export const falstaffAct1: Act = {
                   "meaning": "half"
                 },
                 {
-                  "word": "non... che",
+                  "word": "che",
                   "lemma": "non... che",
-                  "pos": "idiom",
-                  "meaning": "only / nothing but (restrictive negative)"
+                  "pos": "conjunction",
+                  "meaning": "only / nothing but (with non)"
                 }
               ],
               "grammarNote": "Completes the proverb: being warned is not enough ('non è salvo che a metà')—Ford must take active counter-measures."
@@ -10529,12 +10379,6 @@ export const falstaffAct1: Act = {
                   "meaning": "honor (shortened form of onore)"
                 },
                 {
-                  "word": "si tratta di",
-                  "lemma": "trattarsi di",
-                  "pos": "idiom",
-                  "meaning": "it is a question of / it concerns"
-                },
-                {
                   "word": "Qui",
                   "lemma": "qui",
                   "pos": "adverb",
@@ -10749,12 +10593,6 @@ export const falstaffAct1: Act = {
                   "lemma": "iperbolico",
                   "pos": "adjective",
                   "meaning": "hyperbolic / gigantic / exaggerated"
-                },
-                {
-                  "word": "apoplettico",
-                  "lemma": "apoplettico",
-                  "pos": "adjective",
-                  "meaning": "apoplectic / congested with blood"
                 }
               ],
               "grammarNote": "Boito's magnificent compound portmanteau: 'iperbolico' (hyperbolic, astronomical) + 'apoplettico' (apoplectic, suffused with blood). An 8-syllable sdrucciolo tour de force rhyming with 'solletica'."
@@ -10905,12 +10743,6 @@ export const falstaffAct1: Act = {
                   "lemma": "ripetere",
                   "pos": "verb",
                   "meaning": "repeat (2nd person singular imperative)"
-                },
-                {
-                  "word": "ripetere",
-                  "lemma": "ripetere",
-                  "pos": "verb",
-                  "meaning": "to repeat / say again"
                 }
               ],
               "grammarNote": "Bewildered by the simultaneous shouting from all sides, Ford demands a clear, singular repetition of the allegations."
@@ -11145,12 +10977,6 @@ export const falstaffAct1: Act = {
                   "lemma": "guaio",
                   "pos": "noun",
                   "meaning": "troubles / woes / misfortunes"
-                },
-                {
-                  "word": "guaio",
-                  "lemma": "guaio",
-                  "pos": "noun",
-                  "meaning": "trouble / mishap / calamity"
                 }
               ],
               "grammarNote": "Ford gasps in dismay as suspicion grips him: 'Quanti guai!' ('What a mountain of trouble!'). Exclamatory adjective 'quanti' + plural noun 'guai'."
@@ -11245,12 +11071,6 @@ export const falstaffAct1: Act = {
                   "lemma": "ricusare",
                   "pos": "verb",
                   "meaning": "I refused / rejected (passato remoto 1st person singular)"
-                },
-                {
-                  "word": "ricusare",
-                  "lemma": "ricusare",
-                  "pos": "verb",
-                  "meaning": "to refuse / decline / reject"
                 }
               ],
               "grammarNote": "Pistola proudly claims that he refused to deliver Falstaff's love letter. Lowercase initial matches the original."
@@ -11271,12 +11091,6 @@ export const falstaffAct1: Act = {
                   "lemma": "ricusare",
                   "pos": "verb",
                   "meaning": "I refused / rejected (passato remoto 1st person singular)"
-                },
-                {
-                  "word": "ricusare",
-                  "lemma": "ricusare",
-                  "pos": "verb",
-                  "meaning": "to refuse / decline / reject"
                 }
               ],
               "grammarNote": "Bardolfo echoes Pistola with identical words, claiming his own share of virtue. Uppercase initial matches the original."
@@ -11329,12 +11143,6 @@ export const falstaffAct1: Act = {
                   "lemma": "badare",
                   "pos": "verb",
                   "meaning": "watch out / pay attention (2nd person plural imperative)"
-                },
-                {
-                  "word": "badare",
-                  "lemma": "badare",
-                  "pos": "verb",
-                  "meaning": "to pay attention / heed / be on guard"
                 }
               ],
               "grammarNote": "Bardolfo urgently warns Ford to be on guard. Second-person plural imperative of 'badare' (to heed, watch out). Having been expelled by Falstaff for refusing to carry the letters on grounds of 'honor', Bardolfo cynically betrays his master to Ford for profit."
@@ -11941,12 +11749,6 @@ export const falstaffAct1: Act = {
                   "lemma": "guaio",
                   "pos": "noun",
                   "meaning": "troubles / woes / disaster (plural used interjectionally)"
-                },
-                {
-                  "word": "guaio",
-                  "lemma": "guaio",
-                  "pos": "noun",
-                  "meaning": "trouble / woe / calamity"
                 }
               ],
               "grammarNote": "Nannetta gasps in dread. 'Guai' (plural of 'guaio') functions as an alarming exclamation warning of ruinous consequences should Ford discover what has transpired."
@@ -12185,12 +11987,6 @@ export const falstaffAct1: Act = {
                   "lemma": "sss",
                   "pos": "interjection",
                   "meaning": "shh / hush (sibilant sound urging silence)"
-                },
-                {
-                  "word": "silenzio",
-                  "lemma": "silenzio",
-                  "pos": "noun",
-                  "meaning": "silence / hush"
                 }
               ],
               "grammarNote": "Nannetta's cautionary sibilant response, warning Fenton to be careful even as she yields to his presence."
@@ -12239,12 +12035,6 @@ export const falstaffAct1: Act = {
                   "lemma": "tacere",
                   "pos": "verb",
                   "meaning": "be quiet / hush (2nd person singular imperative)"
-                },
-                {
-                  "word": "tacere",
-                  "lemma": "tacere",
-                  "pos": "verb",
-                  "meaning": "to be silent / keep quiet"
                 }
               ],
               "grammarNote": "Second-person singular imperative of 'tacere' (to be silent). Nannetta shushes Fenton playfully while leaning in close."
@@ -12698,12 +12488,6 @@ export const falstaffAct1: Act = {
                   "lemma": "amare",
                   "pos": "verb",
                   "meaning": "I love you (clitic ti + 1st sing. present amo)"
-                },
-                {
-                  "word": "amare",
-                  "lemma": "amare",
-                  "pos": "verb",
-                  "meaning": "to love"
                 }
               ],
               "grammarNote": "Fenton's passionate echo right as Ford turns around and catches them in the act."
@@ -12811,12 +12595,6 @@ export const falstaffAct1: Act = {
                   "lemma": "bastare",
                   "pos": "verb",
                   "meaning": "it suffices / that is enough (3rd person singular present)"
-                },
-                {
-                  "word": "bastare",
-                  "lemma": "bastare",
-                  "pos": "verb",
-                  "meaning": "to suffice / be enough"
                 }
               ],
               "grammarNote": "Third-person singular present of impersonal verb 'bastare', used as an imperative command: 'That's enough!'"
@@ -12857,12 +12635,6 @@ export const falstaffAct1: Act = {
                   "lemma": "tanto",
                   "pos": "adverb",
                   "meaning": "so much / greatly"
-                },
-                {
-                  "word": "molto",
-                  "lemma": "molto",
-                  "pos": "adverb",
-                  "meaning": "very / much"
                 }
               ],
               "grammarNote": "Adverb of quantity modifying 'mi piaci' ('I like you so much!'). Lowercase reflects continuation from the previous line."
@@ -13355,12 +13127,6 @@ export const falstaffAct1: Act = {
                   "lemma": "prima",
                   "pos": "adverb",
                   "meaning": "first / first of all / beforehand"
-                },
-                {
-                  "word": "dapprima",
-                  "lemma": "dapprima",
-                  "pos": "adverb",
-                  "meaning": "initially / at first"
                 }
               ],
               "grammarNote": "Alice outlines the two steps of their plan: first stroke his ego, then humble him."
@@ -14018,12 +13784,6 @@ export const falstaffAct1: Act = {
                   "lemma": "ferire",
                   "pos": "verb",
                   "meaning": "strike! / wound! (2nd person singular imperative)"
-                },
-                {
-                  "word": "ferire",
-                  "lemma": "ferire",
-                  "pos": "verb",
-                  "meaning": "to wound / strike / pierce"
                 }
               ],
               "grammarNote": "Second-person singular imperative of 'ferire' (to strike or wound). Nannetta issues a spirited fencing challenge to Fenton."
@@ -14044,12 +13804,6 @@ export const falstaffAct1: Act = {
                   "lemma": "parare",
                   "pos": "verb",
                   "meaning": "parry! / ward off! (2nd person singular imperative)"
-                },
-                {
-                  "word": "parare",
-                  "lemma": "parare",
-                  "pos": "verb",
-                  "meaning": "to parry / ward off / block"
                 }
               ],
               "grammarNote": "Second-person singular imperative of 'parare' (to parry in fencing). Fenton lunges in for a kiss, daring her to defend herself."
@@ -14227,12 +13981,6 @@ export const falstaffAct1: Act = {
                   "lemma": "varco",
                   "pos": "noun",
                   "meaning": "pass / passage / gateway"
-                },
-                {
-                  "word": "aspettare al varco",
-                  "lemma": "aspettare al varco",
-                  "pos": "idiom",
-                  "meaning": "to wait in ambush / await someone at a decisive pass"
                 }
               ],
               "grammarNote": "Idiomatic expression 'aspettare al varco' (literally to wait at a narrow pass or crossing), meaning to lie in wait for someone at the crucial juncture to catch them."
@@ -14424,12 +14172,6 @@ export const falstaffAct1: Act = {
                   "lemma": "avvincere",
                   "pos": "verb",
                   "meaning": "bound / clasped / entwined (past participle)"
-                },
-                {
-                  "word": "avvincere",
-                  "lemma": "avvincere",
-                  "pos": "verb",
-                  "meaning": "to bind / enchain / embrace"
                 }
               ],
               "grammarNote": "Presentative adverb 'ecco' merges with the 2nd-person clitic pronoun 'ti'. Nannetta wittily turns Fenton's combat metaphor around, declaring him bound fast in her embrace ('avvinto', past participle of 'avvincere')."
@@ -14456,12 +14198,6 @@ export const falstaffAct1: Act = {
                   "lemma": "vita",
                   "pos": "noun",
                   "meaning": "life"
-                },
-                {
-                  "word": "chiedere la vita",
-                  "lemma": "chiedere la vita",
-                  "pos": "idiom",
-                  "meaning": "to beg for mercy / yield in combat"
                 }
               ],
               "grammarNote": "Fenton feigns knightly surrender: 'chiedere la vita' is traditional chivalric combat terminology used by a defeated knight yielding to his conqueror."
@@ -14546,12 +14282,6 @@ export const falstaffAct1: Act = {
                   "lemma": "fare",
                   "pos": "verb",
                   "meaning": "let us make / we make (1st plural hortative/present)"
-                },
-                {
-                  "word": "fare la pace",
-                  "lemma": "fare la pace",
-                  "pos": "idiom",
-                  "meaning": "to make peace / reconcile"
                 }
               ],
               "grammarNote": "Fenton cries for clemency ('Pietà!'). 'Facciamo' is 1st-person plural hortative subjunctive of 'fare', beginning the reconciliation idiom 'fare la pace'."
@@ -14636,12 +14366,6 @@ export const falstaffAct1: Act = {
                   "lemma": "volere",
                   "pos": "verb",
                   "meaning": "you want / wish (2nd sing. present)"
-                },
-                {
-                  "word": "volere",
-                  "lemma": "volere",
-                  "pos": "verb",
-                  "meaning": "to want / wish"
                 }
               ],
               "grammarNote": "Conditional conjunction 'se' with 2nd-person singular present of 'volere'. Fenton makes his romantic proposal conditional upon Nannetta's consent."
@@ -14656,12 +14380,6 @@ export const falstaffAct1: Act = {
                   "lemma": "ricominciare",
                   "pos": "verb",
                   "meaning": "we begin again / let us restart (1st plural)"
-                },
-                {
-                  "word": "ricominciare",
-                  "lemma": "ricominciare",
-                  "pos": "verb",
-                  "meaning": "to begin anew / restart"
                 }
               ],
               "grammarNote": "1st-person plural hortative/present indicative of 'ricominciare'. Fenton's playful terms of truce: immediately recommencing the game of kissing from scratch."
@@ -14740,12 +14458,6 @@ export const falstaffAct1: Act = {
                   "lemma": "bastare",
                   "pos": "verb",
                   "meaning": "it suffices / that is enough (3rd person singular present)"
-                },
-                {
-                  "word": "bastare",
-                  "lemma": "bastare",
-                  "pos": "verb",
-                  "meaning": "to suffice / be enough"
                 }
               ],
               "grammarNote": "Third-person singular present of impersonal verb 'bastare', used as an imperative command: 'That's enough!'"
@@ -14772,12 +14484,6 @@ export const falstaffAct1: Act = {
                   "lemma": "mio",
                   "pos": "adjective",
                   "meaning": "my (possessive adjective)"
-                },
-                {
-                  "word": "amore",
-                  "lemma": "amore",
-                  "pos": "noun",
-                  "meaning": "love / darling"
                 }
               ],
               "grammarNote": "Poetic shortened form 'amor' from 'amore'. Fenton breathes a tender exclamation of affection before being forced to separate."
@@ -15440,12 +15146,6 @@ export const falstaffAct1: Act = {
                   "lemma": "sordo",
                   "pos": "adjective",
                   "meaning": "deaf"
-                },
-                {
-                  "word": "essere sordo e muto",
-                  "lemma": "essere sordo e muto",
-                  "pos": "idiom",
-                  "meaning": "to be deaf and dumb / utterly discreet"
                 }
               ],
               "grammarNote": "Shortened poetic form 'son' from 'sono'. Pistola invokes the traditional idiom of absolute secrecy: being 'sordo e muto' (deaf and dumb)."
@@ -15544,12 +15244,6 @@ export const falstaffAct1: Act = {
                   "lemma": "mano",
                   "pos": "noun",
                   "meaning": "hand"
-                },
-                {
-                  "word": "dare la mano",
-                  "lemma": "dare la mano",
-                  "pos": "idiom",
-                  "meaning": "to shake hands / seal an agreement"
                 }
               ],
               "grammarNote": "Elliptical colloquial idiom: 'Qua la mano!' ([Put] the hand here! / Shake hands!). Ford binds the conspirators through a physical handshake."
@@ -15596,12 +15290,6 @@ export const falstaffAct1: Act = {
                   "lemma": "insieme",
                   "pos": "adverb",
                   "meaning": "together / simultaneously"
-                },
-                {
-                  "word": "assieme",
-                  "lemma": "assieme",
-                  "pos": "adverb",
-                  "meaning": "together"
                 }
               ],
               "grammarNote": "Performance direction in the score marking the ensemble whispering passage between Ford, Dr. Caius, Bardolfo, and Pistola."
@@ -15966,12 +15654,6 @@ export const falstaffAct1: Act = {
                   "lemma": "bandolo",
                   "pos": "noun",
                   "meaning": "thread-end / clue / key"
-                },
-                {
-                  "word": "trovare il bandolo",
-                  "lemma": "trovare il bandolo",
-                  "pos": "idiom",
-                  "meaning": "to find the key / unravel a tangled mystery"
                 }
               ],
               "grammarNote": "Famous Italian idiom: 'trovare il bandolo della matassa' (finding the unraveling thread-end of the skein). Pistola advises Ford to extract the key confession from Sir John."
@@ -16620,12 +16302,6 @@ export const falstaffAct1: Act = {
                   "lemma": "insieme",
                   "pos": "adverb",
                   "meaning": "together / simultaneously"
-                },
-                {
-                  "word": "assieme",
-                  "lemma": "assieme",
-                  "pos": "adverb",
-                  "meaning": "together"
                 }
               ],
               "grammarNote": "Performance direction in the score marking the ensemble whispering passage between Ford, Dr. Caius, Bardolfo, and Pistola."
@@ -17202,12 +16878,6 @@ export const falstaffAct1: Act = {
                   "lemma": "tuo",
                   "pos": "adjective",
                   "meaning": "your (possessive adjective)"
-                },
-                {
-                  "word": "ufficio tuo",
-                  "lemma": "ufficio tuo",
-                  "pos": "idiom",
-                  "meaning": "your appointed task / your duty"
                 }
               ],
               "grammarNote": "Completes the imperative phrase 'all'ufficio tuo' (to your appointed task). Postpositive possessive emphasizes Quickly's specialized diplomatic assignment."
@@ -17300,12 +16970,6 @@ export const falstaffAct1: Act = {
                   "lemma": "intendere",
                   "pos": "verb",
                   "meaning": "understood / agreed upon (past participle as adjective)"
-                },
-                {
-                  "word": "essere intesa",
-                  "lemma": "essere intesa",
-                  "pos": "idiom",
-                  "meaning": "to be agreed upon / settled"
                 }
               ],
               "grammarNote": "Alice's brisk confirmation: 'È intesa' (It is understood / agreed upon), sealing the plan to send Quickly to Falstaff at the Garter Inn."
@@ -17352,12 +17016,6 @@ export const falstaffAct1: Act = {
                   "lemma": "dire",
                   "pos": "verb",
                   "meaning": "said / settled (past participle as adjective)"
-                },
-                {
-                  "word": "detto, fatto",
-                  "lemma": "detto, fatto",
-                  "pos": "idiom",
-                  "meaning": "no sooner said than done"
                 }
               ],
               "grammarNote": "Nannetta chimes in with rhythmic symmetry: 'È detta' (It is spoken / decreed), mirroring Alice's 'È intesa'."
@@ -17378,12 +17036,6 @@ export const falstaffAct1: Act = {
                   "lemma": "domani",
                   "pos": "adverb",
                   "meaning": "tomorrow"
-                },
-                {
-                  "word": "a domani",
-                  "lemma": "a domani",
-                  "pos": "idiom",
-                  "meaning": "until tomorrow / see you tomorrow"
                 }
               ],
               "grammarNote": "Alice sets the exact deadline for the prank: tomorrow, when Falstaff will be summoned to Ford's house between two and three."
@@ -17404,12 +17056,6 @@ export const falstaffAct1: Act = {
                   "lemma": "sì",
                   "pos": "adverb",
                   "meaning": "yes"
-                },
-                {
-                  "word": "sì sì",
-                  "lemma": "sì",
-                  "pos": "idiom",
-                  "meaning": "yes indeed / absolutely"
                 }
               ],
               "grammarNote": "Quickly enthusiastically accepts the commission with double affirmation, ready to deploy her reverent 'Reverenza!' bows the next morning."
@@ -17462,12 +17108,6 @@ export const falstaffAct1: Act = {
                   "lemma": "Nannetta",
                   "pos": "noun",
                   "meaning": "Nannetta (proper name)"
-                },
-                {
-                  "word": "Anna",
-                  "lemma": "Anna",
-                  "pos": "noun",
-                  "meaning": "Anne / Anna (etymological root)"
                 }
               ],
               "grammarNote": "Mistress Quickly turns to Alice's young daughter Nannetta with warm maternal affection."
@@ -17488,12 +17128,6 @@ export const falstaffAct1: Act = {
                   "lemma": "dì",
                   "pos": "noun",
                   "meaning": "day"
-                },
-                {
-                  "word": "buondì",
-                  "lemma": "buondì",
-                  "pos": "noun",
-                  "meaning": "good day / good morning"
                 }
               ],
               "grammarNote": "Quickly concludes her parting greeting to Nannetta: 'buon dì'."
@@ -17540,12 +17174,6 @@ export const falstaffAct1: Act = {
                   "lemma": "dì",
                   "pos": "noun",
                   "meaning": "day"
-                },
-                {
-                  "word": "buono",
-                  "lemma": "buono",
-                  "pos": "adjective",
-                  "meaning": "good / kind"
                 }
               ],
               "grammarNote": "Meg Page's merry parting reply as the women prepare to disperse."
@@ -17632,12 +17260,6 @@ export const falstaffAct1: Act = {
                   "lemma": "si",
                   "pos": "pronoun",
                   "meaning": "itself (reflexive clitic)"
-                },
-                {
-                  "word": "gonfiare",
-                  "lemma": "gonfiare",
-                  "pos": "verb",
-                  "meaning": "to inflate / swell"
                 }
               ],
               "grammarNote": "Present reflexive of 'gonfiarsi'. Alice sets off the mounting vocal excitement with rapid staccato syllables."
@@ -17664,12 +17286,6 @@ export const falstaffAct1: Act = {
                   "lemma": "si",
                   "pos": "pronoun",
                   "meaning": "itself (reflexive clitic)"
-                },
-                {
-                  "word": "gonfiarsi",
-                  "lemma": "gonfiarsi",
-                  "pos": "verb",
-                  "meaning": "to swell up / become bloated"
                 }
               ],
               "grammarNote": "Meg joins Alice in doubling the motif 'Si gonfia', increasing dynamic intensity as their laughter mounts."

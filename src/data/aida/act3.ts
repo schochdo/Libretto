@@ -137,9 +137,9 @@ export const aidaAct3: Act = {
               "tokens": [
                 {
                   "word": "Desti",
-                  "lemma": "dare",
+                  "lemma": "destare",
                   "pos": "verb",
-                  "meaning": "Desti"
+                  "meaning": "you awaken"
                 },
                 {
                   "word": "agli",
@@ -366,10 +366,10 @@ export const aidaAct3: Act = {
               "literal": "into the hearts of mortals; every human",
               "tokens": [
                 {
-                  "word": "De",
-                  "lemma": "de",
+                  "word": "De'",
+                  "lemma": "di + i",
                   "pos": "preposition",
-                  "meaning": "De"
+                  "meaning": "of the"
                 },
                 {
                   "word": "mortali",
@@ -930,9 +930,9 @@ export const aidaAct3: Act = {
                 },
                 {
                   "word": "daran",
-                  "lemma": "daran",
+                  "lemma": "dare",
                   "pos": "verb",
-                  "meaning": "daran"
+                  "meaning": "they will give"
                 },
                 {
                   "word": "tomba",
@@ -1014,10 +1014,10 @@ export const aidaAct3: Act = {
                   "meaning": "you / to-you"
                 },
                 {
-                  "word": "revedrò",
-                  "lemma": "revedrò",
-                  "pos": "noun",
-                  "meaning": "I'll see again"
+                  "word": "rivedrò",
+                  "lemma": "rivedere",
+                  "pos": "verb",
+                  "meaning": "I will see again"
                 }
               ],
               "grammarNote": "'O my homeland, nevermore shall I see you again!' Aida's poignant romanza on the banks of the Nile."
@@ -1067,7 +1067,7 @@ export const aidaAct3: Act = {
                   "word": "native",
                   "lemma": "nativo",
                   "pos": "adjective",
-                  "meaning": "native"
+                  "meaning": "native / of my homeland"
                 }
               ]
             },
@@ -1095,10 +1095,10 @@ export const aidaAct3: Act = {
                   "meaning": "the"
                 },
                 {
-                  "word": "nio",
-                  "lemma": "nio",
-                  "pos": "noun",
-                  "meaning": "nio"
+                  "word": "mio",
+                  "lemma": "mio",
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "mattin",
@@ -1199,10 +1199,10 @@ export const aidaAct3: Act = {
                   "meaning": "you / to-you"
                 },
                 {
-                  "word": "revedrò",
-                  "lemma": "revedrò",
-                  "pos": "noun",
-                  "meaning": "I'll see again"
+                  "word": "rivedrò",
+                  "lemma": "rivedere",
+                  "pos": "verb",
+                  "meaning": "I will see again"
                 }
               ],
               "grammarNote": "'O my homeland, nevermore shall I see you again!' Aida's poignant romanza on the banks of the Nile."
@@ -1884,8 +1884,8 @@ export const aidaAct3: Act = {
                 {
                   "word": "rival",
                   "lemma": "rivale",
-                  "pos": "adjective",
-                  "meaning": "rival"
+                  "pos": "noun",
+                  "meaning": "rival (competitor)"
                 },
                 {
                   "word": "tu",
@@ -2203,9 +2203,9 @@ export const aidaAct3: Act = {
               "tokens": [
                 {
                   "word": "Tripudii",
-                  "lemma": "Tripudii",
+                  "lemma": "tripudio",
                   "pos": "noun",
-                  "meaning": "Tripudii"
+                  "meaning": "delights / raptures"
                 },
                 {
                   "word": "immensi",
@@ -2459,9 +2459,9 @@ export const aidaAct3: Act = {
                 },
                 {
                   "word": "are",
-                  "lemma": "are",
+                  "lemma": "ara",
                   "pos": "noun",
-                  "meaning": "are"
+                  "meaning": "altars"
                 },
                 {
                   "word": "profanò",
@@ -2480,7 +2480,7 @@ export const aidaAct3: Act = {
                   "word": "Trasse",
                   "lemma": "trarre",
                   "pos": "verb",
-                  "meaning": "Trasse"
+                  "meaning": "dragged away"
                 },
                 {
                   "word": "in",
@@ -2691,10 +2691,10 @@ export const aidaAct3: Act = {
                   "meaning": "for / through"
                 },
                 {
-                  "word": "soi",
-                  "lemma": "soiare",
-                  "pos": "verb",
-                  "meaning": "soi"
+                  "word": "noi",
+                  "lemma": "noi",
+                  "pos": "pronoun",
+                  "meaning": "us"
                 },
                 {
                   "word": "ritorni",
@@ -2983,7 +2983,7 @@ export const aidaAct3: Act = {
                   "word": "potria",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "potria"
+                  "meaning": "could"
                 },
                 {
                   "word": "Chi",
@@ -3385,10 +3385,10 @@ export const aidaAct3: Act = {
                   "meaning": "your"
                 },
                 {
-                  "word": "fuore",
-                  "lemma": "fuore",
-                  "pos": "preposition",
-                  "meaning": "out"
+                  "word": "furore",
+                  "lemma": "furore",
+                  "pos": "noun",
+                  "meaning": "fury"
                 }
               ]
             },
@@ -3680,7 +3680,7 @@ export const aidaAct3: Act = {
                   "word": "additan",
                   "lemma": "additare",
                   "pos": "verb",
-                  "meaning": "additan"
+                  "meaning": "point at"
                 },
                 {
                   "word": "essi",
@@ -4561,10 +4561,10 @@ export const aidaAct3: Act = {
               "literal": "Courage! He's coming... from there I'll hear everything.",
               "tokens": [
                 {
-                  "word": "Coraggia",
-                  "lemma": "Coraggia",
+                  "word": "Coraggio",
+                  "lemma": "coraggio",
                   "pos": "noun",
-                  "meaning": "Courage"
+                  "meaning": "courage"
                 },
                 {
                   "word": "ei",
@@ -4801,10 +4801,10 @@ export const aidaAct3: Act = {
                   "meaning": "of"
                 },
                 {
-                  "word": "um",
-                  "lemma": "um",
-                  "pos": "preposition",
-                  "meaning": "um"
+                  "word": "un",
+                  "lemma": "uno",
+                  "pos": "particle",
+                  "meaning": "a / an"
                 },
                 {
                   "word": "altro",
@@ -4906,10 +4906,10 @@ export const aidaAct3: Act = {
                   "meaning": "you"
                 },
                 {
-                  "word": "deggia",
-                  "lemma": "deggia",
+                  "word": "deggio",
+                  "lemma": "dovere",
                   "pos": "verb",
-                  "meaning": "deggia"
+                  "meaning": "I must"
                 },
                 {
                   "word": "amar",
@@ -6371,9 +6371,9 @@ export const aidaAct3: Act = {
                 },
                 {
                   "word": "are",
-                  "lemma": "are",
+                  "lemma": "ara",
                   "pos": "noun",
-                  "meaning": "are"
+                  "meaning": "altars"
                 },
                 {
                   "word": "dei",
@@ -6971,9 +6971,9 @@ export const aidaAct3: Act = {
                 },
                 {
                   "word": "are",
-                  "lemma": "are",
+                  "lemma": "ara",
                   "pos": "noun",
-                  "meaning": "are"
+                  "meaning": "altars"
                 },
                 {
                   "word": "dei",
@@ -7789,10 +7789,10 @@ export const aidaAct3: Act = {
               "literal": "of my fathers, heaven awaits us;",
               "tokens": [
                 {
-                  "word": "De",
-                  "lemma": "de",
+                  "word": "De'",
+                  "lemma": "di + i",
                   "pos": "preposition",
-                  "meaning": "De"
+                  "meaning": "of the"
                 },
                 {
                   "word": "miei",
@@ -8273,10 +8273,10 @@ export const aidaAct3: Act = {
                   "meaning": "the"
                 },
                 {
-                  "word": "sciere",
-                  "lemma": "sciere",
+                  "word": "schiere",
+                  "lemma": "schiera",
                   "pos": "noun",
-                  "meaning": "sciere"
+                  "meaning": "ranks / troops"
                 }
               ]
             },
@@ -8483,7 +8483,7 @@ export const aidaAct3: Act = {
                   "word": "Napata",
                   "lemma": "Napata",
                   "pos": "noun",
-                  "meaning": "Napata"
+                  "meaning": "Napata (ancient Nubian city)"
                 }
               ]
             }
@@ -8508,7 +8508,7 @@ export const aidaAct3: Act = {
                   "word": "Napata",
                   "lemma": "Napata",
                   "pos": "noun",
-                  "meaning": "Napata"
+                  "meaning": "Napata (ancient Nubian city)"
                 },
                 {
                   "word": "le",
@@ -9340,9 +9340,9 @@ export const aidaAct3: Act = {
                 },
                 {
                   "word": "Nil",
-                  "lemma": "Nil",
+                  "lemma": "Nilo",
                   "pos": "noun",
-                  "meaning": "Nil"
+                  "meaning": "Nile"
                 },
                 {
                   "word": "ne",
@@ -9533,8 +9533,8 @@ export const aidaAct3: Act = {
                 {
                   "word": "rival",
                   "lemma": "rivale",
-                  "pos": "adjective",
-                  "meaning": "rival"
+                  "pos": "noun",
+                  "meaning": "rival (competitor)"
                 }
               ]
             }

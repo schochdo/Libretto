@@ -862,10 +862,10 @@ export const aidaAct4: Act = {
                   "meaning": "not"
                 },
                 {
-                  "word": "urdan",
-                  "lemma": "urdan",
-                  "pos": "noun",
-                  "meaning": "urdan"
+                  "word": "udran",
+                  "lemma": "udire",
+                  "pos": "verb",
+                  "meaning": "they will hear"
                 },
                 {
                   "word": "l",
@@ -1240,10 +1240,10 @@ export const aidaAct4: Act = {
                   "meaning": "the / her / it"
                 },
                 {
-                  "word": "fante",
-                  "lemma": "fante",
+                  "word": "fonte",
+                  "lemma": "fonte",
                   "pos": "noun",
-                  "meaning": "infantryman / jack, knave"
+                  "meaning": "source / spring"
                 },
                 {
                   "word": "inaridita",
@@ -2043,10 +2043,10 @@ export const aidaAct4: Act = {
               "literal": "In the desperate rout",
               "tokens": [
                 {
-                  "word": "Nei",
-                  "lemma": "nei",
-                  "pos": "noun",
-                  "meaning": "in-the"
+                  "word": "Nel",
+                  "lemma": "in + il",
+                  "pos": "preposition",
+                  "meaning": "in the"
                 },
                 {
                   "word": "disperato",
@@ -2232,7 +2232,7 @@ export const aidaAct4: Act = {
                   "word": "adducano",
                   "lemma": "addurre",
                   "pos": "verb",
-                  "meaning": "adducano"
+                  "meaning": "may they lead / bring"
                 }
               ]
             },
@@ -2860,10 +2860,10 @@ export const aidaAct4: Act = {
               "literal": "Heaven will now carry out",
               "tokens": [
                 {
-                  "word": "De",
-                  "lemma": "de",
+                  "word": "De'",
+                  "lemma": "di + i",
                   "pos": "preposition",
-                  "meaning": "De"
+                  "meaning": "of the"
                 },
                 {
                   "word": "miei",
@@ -3070,9 +3070,9 @@ export const aidaAct4: Act = {
               "tokens": [
                 {
                   "word": "Gaudii",
-                  "lemma": "Gaudii",
+                  "lemma": "gaudio",
                   "pos": "noun",
-                  "meaning": "Gaudii"
+                  "meaning": "joys / delights"
                 },
                 {
                   "word": "immensi",
@@ -3225,10 +3225,10 @@ export const aidaAct4: Act = {
               "literal": "Heaven will now carry out",
               "tokens": [
                 {
-                  "word": "De",
-                  "lemma": "de",
+                  "word": "De'",
+                  "lemma": "di + i",
                   "pos": "preposition",
-                  "meaning": "De"
+                  "meaning": "of the"
                 },
                 {
                   "word": "miei",
@@ -3583,8 +3583,8 @@ export const aidaAct4: Act = {
                   "meaning": "The unrelenting"
                 },
                 {
-                  "word": "minstri",
-                  "lemma": "minstri",
+                  "word": "ministri",
+                  "lemma": "ministro",
                   "pos": "noun",
                   "meaning": "ministers"
                 },
@@ -4121,10 +4121,10 @@ export const aidaAct4: Act = {
                   "meaning": "to die"
                 },
                 {
-                  "word": "Ohim`e",
-                  "lemma": "Ohim`e",
-                  "pos": "noun",
-                  "meaning": "Alas"
+                  "word": "Ohimè",
+                  "lemma": "ohimè",
+                  "pos": "interjection",
+                  "meaning": "alas / oh no"
                 }
               ]
             }
@@ -4611,9 +4611,9 @@ export const aidaAct4: Act = {
                 },
                 {
                   "word": "fè",
-                  "lemma": "fè",
+                  "lemma": "fede",
                   "pos": "noun",
-                  "meaning": "fè"
+                  "meaning": "oath / faith"
                 },
                 {
                   "word": "violasti",
@@ -4981,9 +4981,9 @@ export const aidaAct4: Act = {
                 },
                 {
                   "word": "avel",
-                  "lemma": "avel",
+                  "lemma": "avello",
                   "pos": "noun",
-                  "meaning": "avel"
+                  "meaning": "tomb"
                 }
               ]
             }
@@ -6132,10 +6132,10 @@ export const aidaAct4: Act = {
                   "meaning": "not"
                 },
                 {
-                  "word": "revedrò",
-                  "lemma": "revedrò",
-                  "pos": "noun",
-                  "meaning": "I'll see again"
+                  "word": "rivedrò",
+                  "lemma": "rivedere",
+                  "pos": "verb",
+                  "meaning": "I will see again"
                 },
                 {
                   "word": "più",
@@ -7876,10 +7876,10 @@ export const aidaAct4: Act = {
                   "meaning": "of-the"
                 },
                 {
-                  "word": "interno",
-                  "lemma": "interno",
+                  "word": "eterno",
+                  "lemma": "eterno",
                   "pos": "adjective",
-                  "meaning": "inside, indoor; internal, interior, inner"
+                  "meaning": "eternal"
                 },
                 {
                   "word": "dì",
@@ -8199,9 +8199,9 @@ export const aidaAct4: Act = {
               "tokens": [
                 {
                   "word": "Isi",
-                  "lemma": "i",
-                  "pos": "verb",
-                  "meaning": "Isi"
+                  "lemma": "Iside",
+                  "pos": "noun",
+                  "meaning": "Isis (Egyptian goddess)"
                 },
                 {
                   "word": "placata",
@@ -8285,9 +8285,9 @@ export const aidaAct4: Act = {
               "tokens": [
                 {
                   "word": "Isi",
-                  "lemma": "i",
-                  "pos": "verb",
-                  "meaning": "Isi"
+                  "lemma": "Iside",
+                  "pos": "noun",
+                  "meaning": "Isis (Egyptian goddess)"
                 },
                 {
                   "word": "placata",

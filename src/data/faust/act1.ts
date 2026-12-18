@@ -290,10 +290,10 @@ export const faustAct1: Act = {
               "literal": "that still ties me to this earth!",
               "tokens": [
                 {
-                  "word": "Oui",
-                  "lemma": "oui",
-                  "pos": "adverb",
-                  "meaning": "yes"
+                  "word": "Qui",
+                  "lemma": "qui",
+                  "pos": "pronoun",
+                  "meaning": "which / that"
                 },
                 {
                   "word": "m",
@@ -1079,10 +1079,10 @@ export const faustAct1: Act = {
                   "meaning": "dawn, sunrise, daybreak / beginning"
                 },
                 {
-                  "word": "carressante",
-                  "lemma": "carressante",
-                  "pos": "noun",
-                  "meaning": "caressing"
+                  "word": "caressante",
+                  "lemma": "caressant",
+                  "pos": "adjective",
+                  "meaning": "caressing / gentle"
                 }
               ]
             },
@@ -1469,10 +1469,10 @@ export const faustAct1: Act = {
                   "meaning": "we / us / to us"
                 },
                 {
-                  "word": "rapelle",
-                  "lemma": "rapelle",
-                  "pos": "noun",
-                  "meaning": "reminds"
+                  "word": "rappelle",
+                  "lemma": "rappeler",
+                  "pos": "verb",
+                  "meaning": "calls back / summons"
                 }
               ]
             },
@@ -1525,10 +1525,10 @@ export const faustAct1: Act = {
               "literal": "that flies and dives with a stroke of its wing",
               "tokens": [
                 {
-                  "word": "Oui",
-                  "lemma": "oui",
-                  "pos": "adverb",
-                  "meaning": "yes"
+                  "word": "Qui",
+                  "lemma": "qui",
+                  "pos": "pronoun",
+                  "meaning": "which / that"
                 },
                 {
                   "word": "vole",
@@ -1714,10 +1714,10 @@ export const faustAct1: Act = {
                   "meaning": "we / us / to us"
                 },
                 {
-                  "word": "rapelle",
-                  "lemma": "rapelle",
-                  "pos": "noun",
-                  "meaning": "reminds"
+                  "word": "rappelle",
+                  "lemma": "rappeler",
+                  "pos": "verb",
+                  "meaning": "calls back / summons"
                 }
               ]
             },
@@ -1727,10 +1727,10 @@ export const faustAct1: Act = {
               "literal": "Blessed be God!",
               "tokens": [
                 {
-                  "word": "Beni",
-                  "lemma": "Beni",
-                  "pos": "noun",
-                  "meaning": "Beni"
+                  "word": "Béni",
+                  "lemma": "bénir",
+                  "pos": "adjective",
+                  "meaning": "blessed"
                 },
                 {
                   "word": "soit",
@@ -1965,10 +1965,10 @@ export const faustAct1: Act = {
               "literal": "that make me crawl here below!",
               "tokens": [
                 {
-                  "word": "Oui",
-                  "lemma": "oui",
-                  "pos": "adverb",
-                  "meaning": "yes"
+                  "word": "Qui",
+                  "lemma": "qui",
+                  "pos": "pronoun",
+                  "meaning": "which / that"
                 },
                 {
                   "word": "me",
@@ -2216,8 +2216,8 @@ export const faustAct1: Act = {
                   "meaning": "la (sung syllable)"
                 },
                 {
-                  "word": "foit",
-                  "lemma": "foit",
+                  "word": "foi",
+                  "lemma": "foi",
                   "pos": "noun",
                   "meaning": "faith"
                 }
@@ -3237,9 +3237,9 @@ export const faustAct1: Act = {
                 },
                 {
                   "word": "caresses",
-                  "lemma": "caresser",
-                  "pos": "verb",
-                  "meaning": "caresses"
+                  "lemma": "caresse",
+                  "pos": "noun",
+                  "meaning": "caresses / embraces"
                 }
               ]
             },
@@ -3320,7 +3320,7 @@ export const faustAct1: Act = {
                   "word": "instincts",
                   "lemma": "instinct",
                   "pos": "noun",
-                  "meaning": "instincts"
+                  "meaning": "instincts / urges"
                 },
                 {
                   "word": "puissants",
@@ -4289,7 +4289,7 @@ export const faustAct1: Act = {
                   "word": "adorable",
                   "lemma": "adorable",
                   "pos": "adjective",
-                  "meaning": "adorable"
+                  "meaning": "adorable / lovely"
                 },
                 {
                   "word": "et",
