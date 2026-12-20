@@ -892,7 +892,7 @@ export const rigolettoAct2: Act = {
                   "word": "vorria",
                   "lemma": "volere",
                   "pos": "verb",
-                  "meaning": "vorria"
+                  "meaning": "would want"
                 },
                 {
                   "word": "coll",
@@ -1871,7 +1871,7 @@ export const rigolettoAct2: Act = {
                   "word": "dessa",
                   "lemma": "desso",
                   "pos": "pronoun",
-                  "meaning": "dessa"
+                  "meaning": "she herself"
                 },
                 {
                   "word": "la",
@@ -2569,7 +2569,7 @@ export const rigolettoAct2: Act = {
                   "word": "Han",
                   "lemma": "han",
                   "pos": "noun",
-                  "meaning": "han"
+                  "meaning": "they have"
                 },
                 {
                   "word": "tutti",
@@ -3971,16 +3971,16 @@ export const rigolettoAct2: Act = {
               "literal": "I want my daughter!",
               "tokens": [
                 {
-                  "word": "lo",
-                  "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "word": "Io",
+                  "lemma": "io",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
-                  "word": "vo'mia",
-                  "lemma": "vo'mia",
+                  "word": "vo'",
+                  "lemma": "volere",
                   "pos": "noun",
-                  "meaning": "vo'mia"
+                  "meaning": "I want"
                 },
                 {
                   "word": "figlia",
@@ -5351,10 +5351,10 @@ export const rigolettoAct2: Act = {
               "literal": "I, who was weeping too, am laughing now...",
               "tokens": [
                 {
-                  "word": "lo",
-                  "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "word": "Io",
+                  "lemma": "io",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "che",
@@ -5565,7 +5565,7 @@ export const rigolettoAct2: Act = {
                   "word": "Ite",
                   "lemma": "Ite",
                   "pos": "noun",
-                  "meaning": "Ite"
+                  "meaning": "go! (plural imperative)"
                 },
                 {
                   "word": "di",
@@ -6438,7 +6438,7 @@ export const rigolettoAct2: Act = {
                   "word": "han",
                   "lemma": "han",
                   "pos": "noun",
-                  "meaning": "han"
+                  "meaning": "they have"
                 },
                 {
                   "word": "rapita",
@@ -7125,7 +7125,7 @@ export const rigolettoAct2: Act = {
                   "word": "ire",
                   "lemma": "ire",
                   "pos": "verb",
-                  "meaning": "ire"
+                  "meaning": "wrath / anger"
                 },
                 {
                   "word": "al",
@@ -7149,7 +7149,7 @@ export const rigolettoAct2: Act = {
                   "word": "dee",
                   "lemma": "dea",
                   "pos": "noun",
-                  "meaning": "dee"
+                  "meaning": "must"
                 }
               ]
             }

@@ -408,10 +408,20 @@ export const getMuted = (): boolean => {
   }
 };
 
+let activeOnEnd: (() => void) | null = null;
+
+const finishActiveSpeech = (): void => {
+  const cb = activeOnEnd;
+  activeOnEnd = null;
+  if (cb) cb();
+};
+
 export const stopSpeech = (): void => {
   if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
     window.speechSynthesis.cancel();
   }
+  activeUtterances.clear();
+  finishActiveSpeech();
 };
 
 export const setMuted = (muted: boolean): void => {
@@ -433,7 +443,8 @@ export const speakText = (
   rate: number = 0.85,
   explicitVoice?: SpeechSynthesisVoice,
   fallbackPhoneticText?: string,
-  gender?: 'male' | 'female'
+  gender?: 'male' | 'female',
+  onEnd?: () => void
 ): boolean => {
   if (getMuted()) {
     return false;
@@ -446,10 +457,12 @@ export const speakText = (
   const cleanText = text.replace(/[«»""„“()\[\]]/g, '').trim();
   if (!cleanText) return false;
 
-  // Stop any active speech cleanly
+  // Stop any active speech cleanly and notify previous caller
   if (window.speechSynthesis.speaking || window.speechSynthesis.pending) {
     window.speechSynthesis.cancel();
   }
+  finishActiveSpeech();
+  activeOnEnd = onEnd || null;
 
   const allVoices = getSafeVoices();
   const targetBcp47 = TARGET_LANG_CODE[language] || 'en-GB';
@@ -497,9 +510,13 @@ export const speakText = (
       });
 
       activeUtterances.add(phoneticUtterance);
-      phoneticUtterance.onend = () => activeUtterances.delete(phoneticUtterance);
+      phoneticUtterance.onend = () => {
+        activeUtterances.delete(phoneticUtterance);
+        if (activeOnEnd === onEnd) finishActiveSpeech();
+      };
       phoneticUtterance.onerror = (e) => {
         activeUtterances.delete(phoneticUtterance);
+        if (activeOnEnd === onEnd) finishActiveSpeech();
         console.error('[Libretto TTS Error]', e);
       };
 
@@ -520,6 +537,7 @@ export const speakText = (
     if (!isIOS()) {
       if (!voiceToUse || !voiceLangPrefix.startsWith(prefix) || isStubVoice(voiceToUse.name)) {
         console.error(`[Libretto TTS BLOCKED] Refusing to speak ${language} using stub or mismatched voice "${voiceToUse?.name}".`);
+        finishActiveSpeech();
         notifyListeners({
           voiceName: `No working ${language.toUpperCase()} voice ready`,
           lang: targetBcp47,
@@ -574,9 +592,11 @@ export const speakText = (
   activeUtterances.add(utterance);
   utterance.onend = () => {
     activeUtterances.delete(utterance);
+    if (activeOnEnd === onEnd) finishActiveSpeech();
   };
   utterance.onerror = (e) => {
     activeUtterances.delete(utterance);
+    if (activeOnEnd === onEnd) finishActiveSpeech();
     console.error('[Libretto TTS Error]', e);
   };
 

@@ -13021,10 +13021,10 @@ export const donGiovanniAct1: Act = {
               "literal": "Since that's how you want it,",
               "tokens": [
                 {
-                  "word": "Giacch´",
-                  "lemma": "Giacch´",
-                  "pos": "noun",
-                  "meaning": "Yes"
+                  "word": "Giacché",
+                  "lemma": "giacché",
+                  "pos": "conjunction",
+                  "meaning": "since / seeing that"
                 },
                 {
                   "word": "piace",

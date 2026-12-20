@@ -9657,12 +9657,6 @@ export const carmenAct1: Act = {
                   "meaning": "never / ever"
                 },
                 {
-                  "word": "peut-être",
-                  "lemma": "peut-être",
-                  "pos": "adverb",
-                  "meaning": "perhaps / maybe"
-                },
-                {
                   "word": "demain",
                   "lemma": "demain",
                   "pos": "adverb",
@@ -18718,12 +18712,6 @@ export const carmenAct1: Act = {
                   "lemma": "écouter",
                   "pos": "verb",
                   "meaning": "listen to us (écouter + nous)"
-                },
-                {
-                  "word": "écoutez-nous",
-                  "lemma": "écouter",
-                  "pos": "verb",
-                  "meaning": "listen to us (écouter + nous)"
                 }
               ]
             }
@@ -18804,12 +18792,6 @@ export const carmenAct1: Act = {
               "tokens": [
                 {
                   "word": "Écoutez-nous",
-                  "lemma": "écouter",
-                  "pos": "verb",
-                  "meaning": "listen to us (écouter + nous)"
-                },
-                {
-                  "word": "écoutez-nous",
                   "lemma": "écouter",
                   "pos": "verb",
                   "meaning": "listen to us (écouter + nous)"

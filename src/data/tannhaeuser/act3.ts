@@ -842,7 +842,7 @@ export const tannhaeuserAct3: Act = {
                   "word": "dem",
                   "lemma": "der",
                   "pos": "pronoun",
-                  "meaning": "dem"
+                  "meaning": "to the (dative)"
                 },
                 {
                   "word": "Herze",
@@ -2045,10 +2045,10 @@ export const tannhaeuserAct3: Act = {
                   "meaning": "her"
                 },
                 {
-                  "word": "vorbeizieht",
+                  "word": "vorbei",
                   "lemma": "vorbeiziehen",
                   "pos": "verb",
-                  "meaning": "passes by"
+                  "meaning": "passes by (separable: vorbei ... zieht)"
                 }
               ],
               "grammarNote": "Wolfram charges the evening star to greet Elisabeth on her journey to the afterlife."
@@ -3720,7 +3720,7 @@ export const tannhaeuserAct3: Act = {
                   "word": "Augs",
                   "lemma": "Auge",
                   "pos": "noun",
-                  "meaning": "Augs"
+                  "meaning": "of the eye"
                 },
                 {
                   "word": "Wunder",
@@ -3810,7 +3810,7 @@ export const tannhaeuserAct3: Act = {
                   "word": "Engels",
                   "lemma": "Engel",
                   "pos": "noun",
-                  "meaning": "Engels"
+                  "meaning": "of the angel"
                 },
                 {
                   "word": "Tränen",
@@ -4172,7 +4172,7 @@ export const tannhaeuserAct3: Act = {
                   "word": "Lust",
                   "lemma": "Lust",
                   "pos": "noun",
-                  "meaning": "Lust"
+                  "meaning": "desire / pleasure"
                 },
                 {
                   "word": "Sinn'",
@@ -4733,7 +4733,7 @@ export const tannhaeuserAct3: Act = {
                   "word": "Lust",
                   "lemma": "Lust",
                   "pos": "noun",
-                  "meaning": "Lust"
+                  "meaning": "desire / pleasure"
                 }
               ],
               "grammarNote": "Partitive phrase 'der Wonn' und Lust' dependent on 'so viel' in line 166."
@@ -5627,7 +5627,7 @@ export const tannhaeuserAct3: Act = {
                   "word": "Reinen",
                   "lemma": "Reine",
                   "pos": "noun",
-                  "meaning": "Reinen"
+                  "meaning": "of the pure one"
                 },
                 {
                   "word": "Sinn",
@@ -6338,7 +6338,7 @@ export const tannhaeuserAct3: Act = {
                   "word": "ward",
                   "lemma": "werden",
                   "pos": "verb",
-                  "meaning": "ward"
+                  "meaning": "became"
                 },
                 {
                   "word": "Engel",
@@ -6520,7 +6520,7 @@ export const tannhaeuserAct3: Act = {
                   "word": "dem",
                   "lemma": "der",
                   "pos": "pronoun",
-                  "meaning": "dem"
+                  "meaning": "to the (dative)"
                 },
                 {
                   "word": "geweint",
@@ -6540,7 +6540,7 @@ export const tannhaeuserAct3: Act = {
                   "word": "dem",
                   "lemma": "der",
                   "pos": "pronoun",
-                  "meaning": "dem"
+                  "meaning": "to the (dative)"
                 },
                 {
                   "word": "des Himmels",

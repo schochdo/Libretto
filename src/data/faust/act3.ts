@@ -10319,12 +10319,6 @@ export const faustAct3: Act = {
                   "meaning": "leave me / let me (laisser + moi)"
                 },
                 {
-                  "word": "laisse-moi",
-                  "lemma": "laisser",
-                  "pos": "verb",
-                  "meaning": "leave me / let me (laisser + moi)"
-                },
-                {
                   "word": "contempler",
                   "lemma": "contempler",
                   "pos": "verb",
@@ -11026,10 +11020,10 @@ export const faustAct3: Act = {
               "literal": "Let it be for your heart the oracle of heaven itself!",
               "tokens": [
                 {
-                  "word": "Quelle",
-                  "lemma": "quel",
-                  "pos": "adjective",
-                  "meaning": "what / which (fem.)"
+                  "word": "Qu'elle",
+                  "lemma": "que + elle",
+                  "pos": "pronoun",
+                  "meaning": "may she / it"
                 },
                 {
                   "word": "soit",
@@ -11652,7 +11646,7 @@ export const faustAct3: Act = {
                   "word": "Cruelle",
                   "lemma": "cruel",
                   "pos": "adjective",
-                  "meaning": "Cruel"
+                  "meaning": "cruel"
                 }
               ]
             }

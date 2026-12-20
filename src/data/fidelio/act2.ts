@@ -546,8 +546,8 @@ export const fidelioAct2: Act = {
           "lines": [
             {
               "id": "a2_s2_c3_l1",
-              "original": "Ich glaubte schon, wir würden den Eingang gar nicht",
-              "literal": "I was starting to think we wouldn't find the entrance",
+              "original": "Ich glaubte schon, wir würden den Eingang gar nicht finden.",
+              "literal": "I was starting to think we wouldn't find the entrance at all.",
               "tokens": [
                 {
                   "word": "Ich",
@@ -566,14 +566,7 @@ export const fidelioAct2: Act = {
                   "lemma": "wir",
                   "pos": "pronoun",
                   "meaning": "we"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c3_l2",
-              "original": "finden.",
-              "literal": "at all.",
-              "tokens": [
+                },
                 {
                   "word": "finden",
                   "lemma": "finden",
@@ -713,8 +706,8 @@ export const fidelioAct2: Act = {
           "lines": [
             {
               "id": "a2_s2_c9_l1",
-              "original": "Nein, nein, er schläft. Das müssen wir benützen und",
-              "literal": "No, no, he's asleep. We have to take advantage of this and",
+              "original": "Nein, nein, er schläft. Das müssen wir benützen und gleich ans Werk gehen, wir haben keine Zeit zu verlieren.",
+              "literal": "No, no, he's asleep. We have to take advantage of this and get straight to work; we have no time to lose.",
               "tokens": [
                 {
                   "word": "Nein",
@@ -739,14 +732,7 @@ export const fidelioAct2: Act = {
                   "lemma": "der",
                   "pos": "particle",
                   "meaning": "the (neut.) / that"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c9_l2",
-              "original": "gleich ans Werk gehen, wir haben keine Zeit zu verlieren.",
-              "literal": "get straight to work; we have no time to lose.",
-              "tokens": [
+                },
                 {
                   "word": "gleich",
                   "lemma": "gleich",
@@ -790,8 +776,8 @@ export const fidelioAct2: Act = {
           "lines": [
             {
               "id": "a2_s2_c10_l1",
-              "original": "Es ist unmöglich, seine Züge zu unterscheiden. Gott",
-              "literal": "It's impossible to make out his features. God",
+              "original": "Es ist unmöglich, seine Züge zu unterscheiden. Gott steh' mir bei, wenn er es ist!",
+              "literal": "It's impossible to make out his features. God stand by me if it's him!",
               "tokens": [
                 {
                   "word": "Es",
@@ -810,14 +796,7 @@ export const fidelioAct2: Act = {
                   "lemma": "sein",
                   "pos": "verb",
                   "meaning": "his / its"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c10_l2",
-              "original": "steh' mir bei, wenn er es ist!",
-              "literal": "stand by me if it's him!",
-              "tokens": [
+                },
                 {
                   "word": "mir",
                   "lemma": "ich",
@@ -853,8 +832,8 @@ export const fidelioAct2: Act = {
           "lines": [
             {
               "id": "a2_s2_c11_l1",
-              "original": "Hier unter diesen Trümmern ist die Zisterne, von der",
-              "literal": "Here under this rubble is the cistern I",
+              "original": "Hier unter diesen Trümmern ist die Zisterne, von der ich dir gesagt habe. Wir brauchen nicht viel zu graben, um an die Öffnung zu kommen. Gib mir die Haue und du, stelle dich hierher.",
+              "literal": "Here under this rubble is the cistern I told you about. We don't need to dig much to reach the opening. Hand me the pickaxe, and you stand over here.",
               "tokens": [
                 {
                   "word": "Hier",
@@ -879,14 +858,7 @@ export const fidelioAct2: Act = {
                   "lemma": "sein",
                   "pos": "verb",
                   "meaning": "is"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c11_l2",
-              "original": "ich dir gesagt habe. Wir brauchen nicht viel zu",
-              "literal": "told you about. We don't need to dig much",
-              "tokens": [
+                },
                 {
                   "word": "ich",
                   "lemma": "ich",
@@ -916,14 +888,7 @@ export const fidelioAct2: Act = {
                   "lemma": "wir",
                   "pos": "pronoun",
                   "meaning": "we"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c11_l3",
-              "original": "graben, um an die Öffnung zu kommen. Gib mir die",
-              "literal": "to reach the opening. Hand me the",
-              "tokens": [
+                },
                 {
                   "word": "graben",
                   "lemma": "graben",
@@ -947,14 +912,7 @@ export const fidelioAct2: Act = {
                   "lemma": "der",
                   "pos": "verb",
                   "meaning": "the (fem. / plur.)"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c11_l4",
-              "original": "Haue und du, stelle dich hierher.",
-              "literal": "pickaxe, and you stand over here.",
-              "tokens": [
+                },
                 {
                   "word": "Haue",
                   "lemma": "haue",
@@ -1126,10 +1084,10 @@ export const fidelioAct2: Act = {
                   "meaning": "lasts / endures"
                 },
                 {
-                  "word": "hereinkommen",
-                  "lemma": "hereinkommen",
-                  "pos": "verb",
-                  "meaning": "come in / enter"
+                  "word": "herein",
+                  "lemma": "herein",
+                  "pos": "adverb",
+                  "meaning": "in / inside (with kommt: comes in)"
                 }
               ]
             }
@@ -1548,10 +1506,10 @@ export const fidelioAct2: Act = {
                   "meaning": "lasts / endures"
                 },
                 {
-                  "word": "hereinkommen",
-                  "lemma": "hereinkommen",
-                  "pos": "verb",
-                  "meaning": "come in / enter"
+                  "word": "herein",
+                  "lemma": "herein",
+                  "pos": "adverb",
+                  "meaning": "in / inside (with kommt: comes in)"
                 }
               ]
             }
@@ -2138,8 +2096,8 @@ export const fidelioAct2: Act = {
           "lines": [
             {
               "id": "a2_s2_c37_l1",
-              "original": "Ohne Zweifel wird er wieder tausend Fragen an mich",
-              "literal": "No doubt he'll ask me a thousand questions",
+              "original": "Ohne Zweifel wird er wieder tausend Fragen an mich stellen. Ich muß allein mit ihm reden. Steig du statt meiner hinauf.",
+              "literal": "No doubt he'll ask me a thousand questions again. I need to speak with him alone. Climb up in my place,",
               "tokens": [
                 {
                   "word": "Ohne",
@@ -2164,14 +2122,7 @@ export const fidelioAct2: Act = {
                   "lemma": "wieder",
                   "pos": "adverb",
                   "meaning": "again"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c37_l2",
-              "original": "stellen. Ich muß allein mit ihm reden. Steig du statt meiner hinauf.",
-              "literal": "again. I need to speak with him alone. Climb up in my place,",
-              "tokens": [
+                },
                 {
                   "word": "Ich",
                   "lemma": "ich",
@@ -2200,8 +2151,8 @@ export const fidelioAct2: Act = {
             },
             {
               "id": "a2_s2_c37_l3",
-              "original": "meiner hinab und räume noch so viel hinweg, daß",
-              "literal": "down in my place, and clear away enough so that",
+              "original": "meiner hinab und räume noch so viel hinweg, daß man die Zisterne leicht öffnen kann.",
+              "literal": "down in my place, and clear away enough so that the cistern can be opened easily.",
               "tokens": [
                 {
                   "word": "meiner",
@@ -2226,14 +2177,7 @@ export const fidelioAct2: Act = {
                   "lemma": "noch",
                   "pos": "adverb",
                   "meaning": "still / yet"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c37_l4",
-              "original": "man die Zisterne leicht öffnen kann.",
-              "literal": "the cistern can be opened easily.",
-              "tokens": [
+                },
                 {
                   "word": "die",
                   "lemma": "der",
@@ -2383,8 +2327,8 @@ export const fidelioAct2: Act = {
           "lines": [
             {
               "id": "a2_s2_c41_l1",
-              "original": "Diese Stimme! Wenn ich nur einen Augenblick sein",
-              "literal": "That voice! If only I could see his face",
+              "original": "Diese Stimme! Wenn ich nur einen Augenblick sein Gesicht sehen könnte.",
+              "literal": "That voice! If only I could see his face for just one moment.",
               "tokens": [
                 {
                   "word": "Diese",
@@ -2415,14 +2359,7 @@ export const fidelioAct2: Act = {
                   "lemma": "nur",
                   "pos": "adverb",
                   "meaning": "only / just"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c41_l2",
-              "original": "Gesicht sehen könnte.",
-              "literal": "for just one moment.",
-              "tokens": [
+                },
                 {
                   "word": "sehen",
                   "lemma": "sehen",
@@ -2520,8 +2457,8 @@ export const fidelioAct2: Act = {
           "lines": [
             {
               "id": "a2_s2_c46_l1",
-              "original": "Sagt mir endlich einmal, wer ist der Gouverneur",
-              "literal": "Tell me at last, who is the governor",
+              "original": "Sagt mir endlich einmal, wer ist der Gouverneur dieses Gefängnisses?",
+              "literal": "Tell me at last, who is the governor of this prison?",
               "tokens": [
                 {
                   "word": "Sagt",
@@ -2540,14 +2477,7 @@ export const fidelioAct2: Act = {
                   "lemma": "wer",
                   "pos": "pronoun",
                   "meaning": "who"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c46_l2",
-              "original": "dieses Gefängnisses?",
-              "literal": "of this prison?",
-              "tokens": [
+                },
                 {
                   "word": "dieses",
                   "lemma": "dieser",
@@ -2637,8 +2567,8 @@ export const fidelioAct2: Act = {
           "lines": [
             {
               "id": "a2_s2_c49_l1",
-              "original": "O Barbar! Deine Grausamkeit gibt mir meine Kräfte",
-              "literal": "Oh, savage! Your cruelty gives me back my",
+              "original": "O Barbar! Deine Grausamkeit gibt mir meine Kräfte wieder.",
+              "literal": "Oh, savage! Your cruelty gives me back my strength.",
               "tokens": [
                 {
                   "word": "Deine",
@@ -2651,14 +2581,7 @@ export const fidelioAct2: Act = {
                   "lemma": "geben",
                   "pos": "verb",
                   "meaning": "gives"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c49_l2",
-              "original": "wieder.",
-              "literal": "strength.",
-              "tokens": [
+                },
                 {
                   "word": "wieder",
                   "lemma": "wieder",
@@ -2676,8 +2599,8 @@ export const fidelioAct2: Act = {
           "lines": [
             {
               "id": "a2_s2_c50_l1",
-              "original": "O schickt so bald wie möglich nach Sevilla, fragt",
-              "literal": "Oh, send word to Seville as soon as possible; ask",
+              "original": "O schickt so bald wie möglich nach Sevilla, fragt nach Leonore Florestan.",
+              "literal": "Oh, send word to Seville as soon as possible; ask for Leonore Florestan.",
               "tokens": [
                 {
                   "word": "so",
@@ -2696,14 +2619,7 @@ export const fidelioAct2: Act = {
                   "lemma": "wie",
                   "pos": "adverb",
                   "meaning": "how / as"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c50_l2",
-              "original": "nach Leonore Florestan.",
-              "literal": "for Leonore Florestan.",
-              "tokens": [
+                },
                 {
                   "word": "nach",
                   "lemma": "nach",
@@ -2803,8 +2719,8 @@ export const fidelioAct2: Act = {
           "lines": [
             {
               "id": "a2_s2_c53_l1",
-              "original": "Es ist unmöglich, sag' ich Euch. Ich würde mich ins",
-              "literal": "It's impossible, I tell you. I would bring",
+              "original": "Es ist unmöglich, sag' ich Euch. Ich würde mich ins Verderben stürzen, ohne Euch genützt zu haben.",
+              "literal": "It's impossible, I tell you. I would bring ruin on myself without having done you any good.",
               "tokens": [
                 {
                   "word": "Es",
@@ -2823,14 +2739,7 @@ export const fidelioAct2: Act = {
                   "lemma": "ich",
                   "pos": "pronoun",
                   "meaning": "I"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c53_l2",
-              "original": "Verderben stürzen, ohne Euch genützt zu haben.",
-              "literal": "ruin on myself without having done you any good.",
-              "tokens": [
+                },
                 {
                   "word": "Verderben",
                   "lemma": "verderben",
@@ -2860,8 +2769,8 @@ export const fidelioAct2: Act = {
           "lines": [
             {
               "id": "a2_s2_c54_l1",
-              "original": "Wenn ich denn verdammt bin, hier mein Leben zu",
-              "literal": "If I'm condemned to end my life",
+              "original": "Wenn ich denn verdammt bin, hier mein Leben zu enden, so laßt mich nicht langsam verschmachten.",
+              "literal": "If I'm condemned to end my life here, then don't let me waste away slowly.",
               "tokens": [
                 {
                   "word": "Wenn",
@@ -2886,14 +2795,7 @@ export const fidelioAct2: Act = {
                   "lemma": "sein",
                   "pos": "verb",
                   "meaning": "am"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c54_l2",
-              "original": "enden, so laßt mich nicht langsam verschmachten.",
-              "literal": "here, then don't let me waste away slowly.",
-              "tokens": [
+                },
                 {
                   "word": "so",
                   "lemma": "so",
@@ -3338,8 +3240,8 @@ export const fidelioAct2: Act = {
           "lines": [
             {
               "id": "a2_s2_c64_l1",
-              "original": "Es ist freilich nur wenig Wein, aber ich gebe ihn Euch",
-              "literal": "It's only a little wine, of course, but I give it to you",
+              "original": "Es ist freilich nur wenig Wein, aber ich gebe ihn Euch gerne.",
+              "literal": "It's only a little wine, of course, but I give it to you gladly.",
               "tokens": [
                 {
                   "word": "Es",
@@ -3370,14 +3272,7 @@ export const fidelioAct2: Act = {
                   "lemma": "wenig",
                   "pos": "adverb",
                   "meaning": "little"
-                }
-              ]
-            },
-            {
-              "id": "a2_s2_c64_l2",
-              "original": "gerne.",
-              "literal": "gladly.",
-              "tokens": [
+                },
                 {
                   "word": "gerne",
                   "lemma": "gern",
@@ -5132,8 +5027,8 @@ export const fidelioAct2: Act = {
           "lines": [
             {
               "id": "a2_s3_c29_l1",
-              "original": "Sei ruhig, sag' ich dir. Was du auch hören und sehen",
-              "literal": "Stay calm, I'm telling you. Whatever you may hear and",
+              "original": "Sei ruhig, sag' ich dir. Was du auch hören und sehen magst, vergiß nicht, daß überall eine Vorsehung herrscht. Ja, ja, es gibt eine Vorsehung!",
+              "literal": "Stay calm, I'm telling you. Whatever you may hear and see, don't forget that Providence rules everywhere. Yes, yes, there is a Providence!",
               "tokens": [
                 {
                   "word": "Sei",
@@ -5158,14 +5053,7 @@ export const fidelioAct2: Act = {
                   "lemma": "du",
                   "pos": "pronoun",
                   "meaning": "to-you (dat.)"
-                }
-              ]
-            },
-            {
-              "id": "a2_s3_c29_l2",
-              "original": "magst, vergiß nicht, daß überall eine Vorsehung",
-              "literal": "see, don't forget that Providence rules",
-              "tokens": [
+                },
                 {
                   "word": "magst",
                   "lemma": "mögen",
@@ -5183,22 +5071,9 @@ export const fidelioAct2: Act = {
                   "lemma": "daß",
                   "pos": "conjunction",
                   "meaning": "that"
-                }
-              ]
-            },
-            {
-              "id": "a2_s3_c29_l3",
-              "original": "herrscht. Ja, ja, es gibt eine Vorsehung!",
-              "literal": "everywhere. Yes, yes, there is a Providence!",
-              "tokens": [
-                {
-                  "word": "Ja",
-                  "lemma": "ja",
-                  "pos": "particle",
-                  "meaning": "yes / indeed"
                 },
                 {
-                  "word": "ja",
+                  "word": "Ja",
                   "lemma": "ja",
                   "pos": "particle",
                   "meaning": "yes / indeed"
@@ -5312,8 +5187,8 @@ export const fidelioAct2: Act = {
           "lines": [
             {
               "id": "a2_s3_c33_l1",
-              "original": "Nein, aber schließe ihn vom Stein los. Die Zeit",
-              "literal": "No, just unchain him from the rock. Time",
+              "original": "Nein, aber schließe ihn vom Stein los. Die Zeit drängt!",
+              "literal": "No, just unchain him from the rock. Time is pressing!",
               "tokens": [
                 {
                   "word": "Nein",
@@ -5340,12 +5215,6 @@ export const fidelioAct2: Act = {
                   "meaning": "from-the"
                 }
               ]
-            },
-            {
-              "id": "a2_s3_c33_l2",
-              "original": "drängt!",
-              "literal": "is pressing!",
-              "tokens": []
             }
           ]
         },
@@ -5406,7 +5275,7 @@ export const fidelioAct2: Act = {
                   "word": "wes",
                   "lemma": "wer",
                   "pos": "pronoun",
-                  "meaning": "wes"
+                  "meaning": "what / of which"
                 },
                 {
                   "word": "zerfleischt",
@@ -5811,7 +5680,14 @@ export const fidelioAct2: Act = {
               "id": "a2_s4_c9_l1",
               "original": "Durchbohren",
               "literal": "You must pierce",
-              "tokens": []
+              "tokens": [
+                {
+                  "word": "Durchbohren",
+                  "lemma": "durchbohren",
+                  "pos": "verb",
+                  "meaning": "to pierce through"
+                }
+              ]
             },
             {
               "id": "a2_s4_c9_l2",
@@ -5911,7 +5787,14 @@ export const fidelioAct2: Act = {
               "id": "a2_s4_c10_l1",
               "original": "Wahnsinniger!",
               "literal": "You madman!",
-              "tokens": []
+              "tokens": [
+                {
+                  "word": "Wahnsinniger",
+                  "lemma": "wahnsinnig",
+                  "pos": "noun",
+                  "meaning": "madman"
+                }
+              ]
             }
           ]
         },
@@ -6955,8 +6838,8 @@ export const fidelioAct2: Act = {
           "lines": [
             {
               "id": "a2_s4_c38_l1",
-              "original": "Vater Rocco! Vater Rocco! Der Herr Minister ist",
-              "literal": "Father Rocco! Father Rocco! The Minister has",
+              "original": "Vater Rocco! Vater Rocco! Der Herr Minister ist angekommen. Sein Gefolge wartet schon im Schloßhof.",
+              "literal": "Father Rocco! Father Rocco! The Minister has arrived. His retinue is already waiting in the castle courtyard.",
               "tokens": [
                 {
                   "word": "Vater",
@@ -6975,14 +6858,7 @@ export const fidelioAct2: Act = {
                   "lemma": "der",
                   "pos": "particle",
                   "meaning": "the (masc. nom. / fem. dat./gen.)"
-                }
-              ]
-            },
-            {
-              "id": "a2_s4_c38_l2",
-              "original": "angekommen. Sein Gefolge wartet schon im",
-              "literal": "arrived. His retinue is already waiting in the",
-              "tokens": [
+                },
                 {
                   "word": "Sein",
                   "lemma": "sein",
@@ -7002,12 +6878,6 @@ export const fidelioAct2: Act = {
                   "meaning": "already"
                 }
               ]
-            },
-            {
-              "id": "a2_s4_c38_l3",
-              "original": "Schloßhof.",
-              "literal": "castle courtyard.",
-              "tokens": []
             }
           ]
         },
@@ -7048,8 +6918,8 @@ export const fidelioAct2: Act = {
           "lines": [
             {
               "id": "a2_s4_c40_l1",
-              "original": "Wir kommen; ja, wir kommen augenblicklich! Und",
-              "literal": "We're coming; yes, we're coming right away! And",
+              "original": "Wir kommen; ja, wir kommen augenblicklich! Und diese Leute mit Fackeln sollen heruntersteigen und den Herrn Gouverneur hinaufbegleiten..",
+              "literal": "We're coming; yes, we're coming right away! And these men with torches should come down and escort the Governor upstairs.",
               "tokens": [
                 {
                   "word": "Wir",
@@ -7080,14 +6950,7 @@ export const fidelioAct2: Act = {
                   "lemma": "kommen",
                   "pos": "verb",
                   "meaning": "to come"
-                }
-              ]
-            },
-            {
-              "id": "a2_s4_c40_l2",
-              "original": "diese Leute mit Fackeln sollen heruntersteigen und",
-              "literal": "these men with torches should come down and",
-              "tokens": [
+                },
                 {
                   "word": "diese",
                   "lemma": "dieser",
@@ -7111,14 +6974,7 @@ export const fidelioAct2: Act = {
                   "lemma": "sollen",
                   "pos": "verb",
                   "meaning": "shall / ought"
-                }
-              ]
-            },
-            {
-              "id": "a2_s4_c40_l3",
-              "original": "den Herrn Gouverneur hinaufbegleiten..",
-              "literal": "escort the Governor upstairs.",
-              "tokens": [
+                },
                 {
                   "word": "den",
                   "lemma": "der",
@@ -8077,7 +7933,20 @@ export const fidelioAct2: Act = {
               "id": "a2_s5_c11_l1",
               "original": "O himmlisches Entzücken!",
               "literal": "Oh, heavenly delight!",
-              "tokens": []
+              "tokens": [
+                {
+                  "word": "himmlisches",
+                  "lemma": "himmlisch",
+                  "pos": "adjective",
+                  "meaning": "heavenly"
+                },
+                {
+                  "word": "Entzücken",
+                  "lemma": "Entzücken",
+                  "pos": "noun",
+                  "meaning": "delight / rapture"
+                }
+              ]
             },
             {
               "id": "a2_s5_c11_l2",

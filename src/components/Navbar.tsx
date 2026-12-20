@@ -489,7 +489,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   };
 
   return (
-    <header className={`sticky top-0 z-30 shrink-0 border-b transition-all ${isFullscreen ? 'py-1 sm:py-1.5' : 'py-2 sm:py-2.5'}`}
+    <header className={`relative z-30 shrink-0 border-b transition-all ${isFullscreen ? 'py-1 sm:py-1.5' : 'py-2 sm:py-2.5'}`}
       style={{
         backgroundColor: 'var(--bg-secondary)',
         borderColor: 'var(--border-color)',

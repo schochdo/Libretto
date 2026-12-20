@@ -11465,7 +11465,7 @@ export const falstaffAct3: Act = {
                   "word": "sir",
                   "lemma": "sir",
                   "pos": "noun",
-                  "meaning": "Sir"
+                  "meaning": "sir"
                 },
                 {
                   "word": "dite",

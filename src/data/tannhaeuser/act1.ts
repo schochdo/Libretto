@@ -1186,7 +1186,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "ward",
                   "lemma": "werden",
                   "pos": "verb",
-                  "meaning": "ward"
+                  "meaning": "became"
                 }
               ],
               "grammarNote": "Causal 'da' clause; archaic past tense 'ward'."
@@ -1209,7 +1209,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "Dir",
                   "lemma": "du",
                   "pos": "pronoun",
-                  "meaning": "Dir"
+                  "meaning": "to you"
                 },
                 {
                   "word": "töne",
@@ -2260,7 +2260,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "Sange",
                   "lemma": "Sang",
                   "pos": "noun",
-                  "meaning": "Sange"
+                  "meaning": "song"
                 }
               ],
               "grammarNote": "Diminutive 'Vöglein' in preposed genitive position."
@@ -3077,7 +3077,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "holder",
                   "lemma": "hold",
                   "pos": "adjective",
-                  "meaning": "holder"
+                  "meaning": "gracious / sweet"
                 },
                 {
                   "word": "Ferne",
@@ -5565,7 +5565,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "des",
                   "lemma": "das",
                   "pos": "pronoun",
-                  "meaning": "des"
+                  "meaning": "of the (genitive)"
                 },
                 {
                   "word": "mich",
@@ -5727,7 +5727,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "wich",
                   "lemma": "weichen",
                   "pos": "verb",
-                  "meaning": "wich"
+                  "meaning": "yielded / departed"
                 }
               ],
               "grammarNote": "Relative clause describing a world abandoned by the goddess of love."
@@ -5768,7 +5768,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "Trau",
                   "lemma": "trauen",
                   "pos": "verb",
-                  "meaning": "Trau"
+                  "meaning": "trust!"
                 },
                 {
                   "word": "meiner Huld",
@@ -6444,7 +6444,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "Auen",
                   "lemma": "Aue",
                   "pos": "noun",
-                  "meaning": "Auen"
+                  "meaning": "meadows"
                 }
               ],
               "grammarNote": "Traditional poetic pair 'Fluren und Auen'."
@@ -6603,10 +6603,10 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "warmly"
                 },
                 {
-                  "word": "Sonnen",
+                  "word": "Sonne",
                   "lemma": "Sonne",
                   "pos": "noun",
-                  "meaning": "Suns"
+                  "meaning": "sun"
                 }
               ],
               "grammarNote": "Archaic/dialectal weak form 'die Sonnen' for feminine nominative singular."
@@ -7647,10 +7647,10 @@ export const tannhaeuserAct1: Act = {
                   "meaning": "that one there / he there"
                 },
                 {
-                  "word": "brunstigem",
-                  "lemma": "brunstig",
+                  "word": "brünstigem",
+                  "lemma": "brünstig",
                   "pos": "adjective",
-                  "meaning": "in heat"
+                  "meaning": "fervent / ardent"
                 },
                 {
                   "word": "Gebete",
@@ -10280,12 +10280,6 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "Lenz",
                   "pos": "noun",
                   "meaning": "spring (poetic word for Frühling)"
-                },
-                {
-                  "word": "der Lenz",
-                  "lemma": "Lenz",
-                  "pos": "noun",
-                  "meaning": "the spring (repeated for ecstatic emphasis)"
                 }
               ],
               "grammarNote": "Poetic personification of spring repeated for ecstatic emphasis."
@@ -10311,7 +10305,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "holden",
                   "lemma": "hold",
                   "pos": "adjective",
-                  "meaning": "holden"
+                  "meaning": "gentle / gracious"
                 },
                 {
                   "word": "Klängen",

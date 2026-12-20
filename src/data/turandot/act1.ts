@@ -631,12 +631,6 @@ export const turandotAct1: Act = {
                   "lemma": "Pu-tin-pao",
                   "pos": "noun",
                   "meaning": "Pu-tin-pao"
-                },
-                {
-                  "word": "Pu-Tin-Pao",
-                  "lemma": "Pu-tin-pao",
-                  "pos": "noun",
-                  "meaning": "Pu-tin-pao"
                 }
               ]
             },
@@ -2833,10 +2827,10 @@ export const turandotAct1: Act = {
               "literal": "Oil it! Sharpen it!",
               "tokens": [
                 {
-                  "word": "Ingi",
-                  "lemma": "Ingi",
+                  "word": "Ungi",
+                  "lemma": "ungere",
                   "pos": "noun",
-                  "meaning": "Ingi"
+                  "meaning": "grease! / oil!"
                 },
                 {
                   "word": "Arrota",
@@ -4749,7 +4743,7 @@ export const turandotAct1: Act = {
                   "word": "april",
                   "lemma": "april",
                   "pos": "noun",
-                  "meaning": "april"
+                  "meaning": "April"
                 },
                 {
                   "word": "non",
@@ -5004,12 +4998,6 @@ export const turandotAct1: Act = {
                   "lemma": "dolce",
                   "pos": "adjective",
                   "meaning": "sweet / tender"
-                },
-                {
-                  "word": "com'è",
-                  "lemma": "com'è",
-                  "pos": "noun",
-                  "meaning": "how is"
                 },
                 {
                   "word": "dolce",
@@ -5646,8 +5634,8 @@ export const turandotAct1: Act = {
                   "meaning": "divine"
                 },
                 {
-                  "word": "belezza",
-                  "lemma": "belezza",
+                  "word": "bellezza",
+                  "lemma": "bellezza",
                   "pos": "noun",
                   "meaning": "beauty"
                 }
@@ -5942,8 +5930,8 @@ export const turandotAct1: Act = {
                   "meaning": "divine"
                 },
                 {
-                  "word": "belezza",
-                  "lemma": "belezza",
+                  "word": "bellezza",
+                  "lemma": "bellezza",
                   "pos": "noun",
                   "meaning": "beauty"
                 },
@@ -6546,8 +6534,8 @@ export const turandotAct1: Act = {
                   "meaning": "his / her / its"
                 },
                 {
-                  "word": "belezza",
-                  "lemma": "belezza",
+                  "word": "bellezza",
+                  "lemma": "bellezza",
                   "pos": "noun",
                   "meaning": "beauty"
                 }
@@ -9611,7 +9599,7 @@ export const turandotAct1: Act = {
                   "word": "citrulli",
                   "lemma": "citrullo",
                   "pos": "adjective",
-                  "meaning": "citrulli"
+                  "meaning": "fools / idiots"
                 },
                 {
                   "word": "tuoi",
@@ -9770,7 +9758,7 @@ export const turandotAct1: Act = {
                   "word": "citrulli",
                   "lemma": "citrullo",
                   "pos": "adjective",
-                  "meaning": "citrulli"
+                  "meaning": "fools / idiots"
                 },
                 {
                   "word": "tuoi",
@@ -9838,7 +9826,7 @@ export const turandotAct1: Act = {
                   "word": "citrulli",
                   "lemma": "citrullo",
                   "pos": "adjective",
-                  "meaning": "citrulli"
+                  "meaning": "fools / idiots"
                 },
                 {
                   "word": "tuoi",
@@ -10498,7 +10486,7 @@ export const turandotAct1: Act = {
                   "word": "morrem",
                   "lemma": "morrem",
                   "pos": "verb",
-                  "meaning": "morrem"
+                  "meaning": "we shall die"
                 },
                 {
                   "word": "sulla",
@@ -10909,7 +10897,7 @@ export const turandotAct1: Act = {
                   "word": "morrem",
                   "lemma": "morrem",
                   "pos": "verb",
-                  "meaning": "morrem"
+                  "meaning": "we shall die"
                 },
                 {
                   "word": "sulla",
@@ -10958,7 +10946,7 @@ export const turandotAct1: Act = {
                   "word": "morrem",
                   "lemma": "morrem",
                   "pos": "verb",
-                  "meaning": "morrem"
+                  "meaning": "we shall die"
                 }
               ]
             }
@@ -11284,7 +11272,7 @@ export const turandotAct1: Act = {
                   "word": "Abbi",
                   "lemma": "abbi",
                   "pos": "noun",
-                  "meaning": "Abbi"
+                  "meaning": "have! (imperative)"
                 },
                 {
                   "word": "di",
@@ -11321,7 +11309,7 @@ export const turandotAct1: Act = {
                   "word": "Abbi",
                   "lemma": "abbi",
                   "pos": "noun",
-                  "meaning": "Abbi"
+                  "meaning": "have! (imperative)"
                 },
                 {
                   "word": "di",
@@ -11358,7 +11346,7 @@ export const turandotAct1: Act = {
                   "word": "Abbi",
                   "lemma": "abbi",
                   "pos": "noun",
-                  "meaning": "Abbi"
+                  "meaning": "have! (imperative)"
                 },
                 {
                   "word": "di",
@@ -11966,7 +11954,7 @@ export const turandotAct1: Act = {
                   "word": "Abbi",
                   "lemma": "abbi",
                   "pos": "noun",
-                  "meaning": "Abbi"
+                  "meaning": "have! (imperative)"
                 },
                 {
                   "word": "pietà",
@@ -12718,10 +12706,10 @@ export const turandotAct1: Act = {
                   "meaning": "the / her / it"
                 },
                 {
-                  "word": "spiada",
-                  "lemma": "spiada",
+                  "word": "spada",
+                  "lemma": "spada",
                   "pos": "noun",
-                  "meaning": "spy"
+                  "meaning": "sword"
                 },
                 {
                   "word": "piombò",
@@ -12999,10 +12987,10 @@ export const turandotAct1: Act = {
                   "meaning": "of-the"
                 },
                 {
-                  "word": "bioa",
-                  "lemma": "bioa",
+                  "word": "boia",
+                  "lemma": "boia",
                   "pos": "noun",
-                  "meaning": "bioa"
+                  "meaning": "executioner"
                 },
                 {
                   "word": "laggiù",

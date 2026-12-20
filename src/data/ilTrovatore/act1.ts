@@ -145,7 +145,7 @@ export const trovatoreAct1: Act = {
                   "word": "veroni",
                   "lemma": "verone",
                   "pos": "noun",
-                  "meaning": "veroni"
+                  "meaning": "balconies"
                 }
               ]
             },
@@ -318,7 +318,7 @@ export const trovatoreAct1: Act = {
                   "word": "move",
                   "lemma": "move",
                   "pos": "noun",
-                  "meaning": "move"
+                  "meaning": "moves"
                 }
               ]
             },
@@ -2028,7 +2028,7 @@ export const trovatoreAct1: Act = {
                   "word": "Ov'arsa",
                   "lemma": "Ov'arsa",
                   "pos": "noun",
-                  "meaning": "Ov'arsa"
+                  "meaning": "where burned"
                 },
                 {
                   "word": "un",
@@ -4423,7 +4423,7 @@ export const trovatoreAct1: Act = {
                   "word": "Tacea",
                   "lemma": "Tacea",
                   "pos": "noun",
-                  "meaning": "Tacea"
+                  "meaning": "was silent"
                 },
                 {
                   "word": "la",
@@ -5825,8 +5825,8 @@ export const trovatoreAct1: Act = {
                   "meaning": "a / an"
                 },
                 {
-                  "word": "giomo",
-                  "lemma": "giomo",
+                  "word": "giorno",
+                  "lemma": "giorno",
                   "pos": "noun",
                   "meaning": "day"
                 },
@@ -6018,7 +6018,7 @@ export const trovatoreAct1: Act = {
                   "word": "mel",
                   "lemma": "mela",
                   "pos": "noun",
-                  "meaning": "mel"
+                  "meaning": "it to me"
                 },
                 {
                   "word": "dice",
@@ -6414,10 +6414,10 @@ export const trovatoreAct1: Act = {
                   "meaning": "alone"
                 },
                 {
-                  "word": "spese",
-                  "lemma": "spese",
-                  "pos": "verb",
-                  "meaning": "expenses"
+                  "word": "speme",
+                  "lemma": "speme",
+                  "pos": "noun",
+                  "meaning": "hope (poetic)"
                 },
                 {
                   "word": "un",
@@ -7410,7 +7410,7 @@ export const trovatoreAct1: Act = {
                   "word": "discovriti",
                   "lemma": "discovriti",
                   "pos": "noun",
-                  "meaning": "discovriti"
+                  "meaning": "reveal yourself"
                 }
               ]
             }
@@ -7448,7 +7448,7 @@ export const trovatoreAct1: Act = {
                   "word": "Palesa",
                   "lemma": "palesare",
                   "pos": "verb",
-                  "meaning": "Palesa"
+                  "meaning": "reveal!"
                 },
                 {
                   "word": "il",
@@ -7663,7 +7663,7 @@ export const trovatoreAct1: Act = {
                   "word": "regie",
                   "lemma": "regia",
                   "pos": "noun",
-                  "meaning": "regie"
+                  "meaning": "royal"
                 },
                 {
                   "word": "porte",

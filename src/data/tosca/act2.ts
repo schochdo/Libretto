@@ -457,7 +457,7 @@ export const toscaAct2: Act = {
                   "word": "gavotte",
                   "lemma": "gavotta",
                   "pos": "noun",
-                  "meaning": "gavotte"
+                  "meaning": "gavotte (dance)"
                 }
               ]
             },
@@ -1668,7 +1668,7 @@ export const toscaAct2: Act = {
                   "word": "fratte",
                   "lemma": "fratta",
                   "pos": "noun",
-                  "meaning": "fratte"
+                  "meaning": "thickets / bushes"
                 },
                 {
                   "word": "perduta",
@@ -1803,7 +1803,7 @@ export const toscaAct2: Act = {
                   "word": "cagnotti",
                   "lemma": "cagnotto",
                   "pos": "noun",
-                  "meaning": "cagnotti"
+                  "meaning": "henchmen / thugs"
                 }
               ]
             },
@@ -8201,10 +8201,10 @@ export const toscaAct2: Act = {
                   "meaning": "hast"
                 },
                 {
-                  "word": "penalo",
-                  "lemma": "pena",
+                  "word": "penato",
+                  "lemma": "penare",
                   "pos": "verb",
-                  "meaning": "pain / sorrow (lo: him / it)"
+                  "meaning": "suffered"
                 }
               ]
             },
@@ -9064,7 +9064,7 @@ export const toscaAct2: Act = {
                   "word": "Braveggia",
                   "lemma": "Braveggia",
                   "pos": "noun",
-                  "meaning": "Braveggia"
+                  "meaning": "boast! / bluster!"
                 },
                 {
                   "word": "urla",
@@ -10567,10 +10567,10 @@ export const toscaAct2: Act = {
                   "meaning": "you are"
                 },
                 {
-                  "word": "liberai",
-                  "lemma": "liberare",
-                  "pos": "verb",
-                  "meaning": "I freed"
+                  "word": "libera",
+                  "lemma": "libero",
+                  "pos": "adjective",
+                  "meaning": "free"
                 }
               ]
             },
@@ -10836,7 +10836,7 @@ export const toscaAct2: Act = {
                   "word": "vile",
                   "lemma": "vile",
                   "pos": "verb",
-                  "meaning": "vile"
+                  "meaning": "cowardly / base"
                 }
               ]
             }
@@ -10925,7 +10925,7 @@ export const toscaAct2: Act = {
                   "word": "Vile",
                   "lemma": "vile",
                   "pos": "verb",
-                  "meaning": "vile"
+                  "meaning": "cowardly / base"
                 }
               ]
             }
@@ -10967,7 +10967,7 @@ export const toscaAct2: Act = {
                   "word": "Vile",
                   "lemma": "vile",
                   "pos": "verb",
-                  "meaning": "vile"
+                  "meaning": "cowardly / base"
                 }
               ]
             }

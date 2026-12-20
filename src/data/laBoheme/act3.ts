@@ -301,7 +301,7 @@ export const laBohemeAct3: Act = {
                   "word": "ardor",
                   "lemma": "ardor",
                   "pos": "noun",
-                  "meaning": "ardor"
+                  "meaning": "ardor / passion"
                 }
               ]
             },
@@ -1373,7 +1373,7 @@ export const laBohemeAct3: Act = {
                   "word": "pingo",
                   "lemma": "pingo",
                   "pos": "verb",
-                  "meaning": "pingo"
+                  "meaning": "I paint"
                 },
                 {
                   "word": "quel",
@@ -1820,7 +1820,7 @@ export const laBohemeAct3: Act = {
                   "word": "ire",
                   "lemma": "ire",
                   "pos": "verb",
-                  "meaning": "ire"
+                  "meaning": "wrath / anger"
                 }
               ]
             },
@@ -1906,7 +1906,7 @@ export const laBohemeAct3: Act = {
                   "word": "fiso",
                   "lemma": "fiso",
                   "pos": "verb",
-                  "meaning": "fiso"
+                  "meaning": "fixed / intently"
                 }
               ]
             },
@@ -2078,7 +2078,7 @@ export const laBohemeAct3: Act = {
                   "word": "rovello",
                   "lemma": "rovello",
                   "pos": "verb",
-                  "meaning": "rovello"
+                  "meaning": "rage / vexation"
                 }
               ]
             },
@@ -4519,7 +4519,7 @@ export const laBohemeAct3: Act = {
                   "word": "gote",
                   "lemma": "gote",
                   "pos": "verb",
-                  "meaning": "gote"
+                  "meaning": "cheeks"
                 }
               ]
             },
@@ -5963,7 +5963,7 @@ export const laBohemeAct3: Act = {
                   "word": "stan",
                   "lemma": "stan",
                   "pos": "noun",
-                  "meaning": "stan"
+                  "meaning": "they stand / are"
                 },
                 {
                   "word": "chiusi",
@@ -6955,7 +6955,7 @@ export const laBohemeAct3: Act = {
                   "word": "april",
                   "lemma": "april",
                   "pos": "noun",
-                  "meaning": "april"
+                  "meaning": "April"
                 }
               ]
             }
@@ -7157,7 +7157,7 @@ export const laBohemeAct3: Act = {
                   "word": "Vana",
                   "lemma": "vana",
                   "pos": "verb",
-                  "meaning": "vana"
+                  "meaning": "vain / shallow"
                 },
                 {
                   "word": "frivola",
@@ -7720,7 +7720,7 @@ export const laBohemeAct3: Act = {
                   "word": "stan",
                   "lemma": "stan",
                   "pos": "noun",
-                  "meaning": "stan"
+                  "meaning": "they stand / are"
                 },
                 {
                   "word": "certi",
@@ -7991,7 +7991,7 @@ export const laBohemeAct3: Act = {
                   "word": "Vana",
                   "lemma": "vana",
                   "pos": "verb",
-                  "meaning": "vana"
+                  "meaning": "vain / shallow"
                 },
                 {
                   "word": "frivola",

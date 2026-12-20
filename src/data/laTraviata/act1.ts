@@ -681,10 +681,10 @@ export const laTraviataAct1: Act = {
                   "meaning": "viscount"
                 },
                 {
-                  "word": "merce",
-                  "lemma": "merce",
+                  "word": "mercé",
+                  "lemma": "mercé",
                   "pos": "noun",
-                  "meaning": "goods, wares, merchandise, products, commodities"
+                  "meaning": "thanks / gratitude"
                 },
                 {
                   "word": "di",
@@ -1031,7 +1031,7 @@ export const laTraviataAct1: Act = {
                   "word": "licor",
                   "lemma": "licore",
                   "pos": "noun",
-                  "meaning": "licor"
+                  "meaning": "liquor / drink"
                 }
               ]
             }
@@ -1116,7 +1116,7 @@ export const laTraviataAct1: Act = {
                   "word": "Egra",
                   "lemma": "egro",
                   "pos": "adjective",
-                  "meaning": "Egra"
+                  "meaning": "weary / afflicted"
                 },
                 {
                   "word": "foste",
@@ -4284,7 +4284,7 @@ export const laTraviataAct1: Act = {
                   "word": "cotal",
                   "lemma": "cotal",
                   "pos": "adjective",
-                  "meaning": "cotal"
+                  "meaning": "such a"
                 },
                 {
                   "word": "guisa",
@@ -5141,7 +5141,7 @@ export const laTraviataAct1: Act = {
                   "word": "innante",
                   "lemma": "innante",
                   "pos": "noun",
-                  "meaning": "innante"
+                  "meaning": "before / in front of"
                 }
               ]
             },
@@ -5648,10 +5648,10 @@ export const laTraviataAct1: Act = {
                   "meaning": "oneself / himself / herself / themselves"
                 },
                 {
-                  "word": "foleggiava",
-                  "lemma": "foleggiava",
-                  "pos": "noun",
-                  "meaning": "he was wild"
+                  "word": "folleggiava",
+                  "lemma": "folleggiare",
+                  "pos": "verb",
+                  "meaning": "was reveling / acting wildly"
                 }
               ]
             }
@@ -6347,10 +6347,10 @@ export const laTraviataAct1: Act = {
               "literal": "thank you, kind lady,",
               "tokens": [
                 {
-                  "word": "Merce",
-                  "lemma": "merce",
+                  "word": "Mercé",
+                  "lemma": "mercé",
                   "pos": "noun",
-                  "meaning": "goods, wares, merchandise, products, commodities"
+                  "meaning": "thanks / gratitude"
                 },
                 {
                   "word": "a",
@@ -6461,7 +6461,7 @@ export const laTraviataAct1: Act = {
                   "word": "Volge",
                   "lemma": "volgere",
                   "pos": "verb",
-                  "meaning": "Volge"
+                  "meaning": "turns / passes"
                 },
                 {
                   "word": "il",
@@ -6961,7 +6961,7 @@ export const laTraviataAct1: Act = {
                   "word": "Solinga",
                   "lemma": "solingo",
                   "pos": "adjective",
-                  "meaning": "Solinga"
+                  "meaning": "solitary"
                 },
                 {
                   "word": "ne",
@@ -7086,7 +7086,7 @@ export const laTraviataAct1: Act = {
                   "word": "egre",
                   "lemma": "egro",
                   "pos": "adjective",
-                  "meaning": "egre"
+                  "meaning": "suffering / afflicted"
                 },
                 {
                   "word": "soglie",
@@ -7490,7 +7490,7 @@ export const laTraviataAct1: Act = {
                   "word": "pascea",
                   "lemma": "pascea",
                   "pos": "noun",
-                  "meaning": "pascea"
+                  "meaning": "I fed / nourished"
                 }
               ]
             },
@@ -8002,7 +8002,7 @@ export const laTraviataAct1: Act = {
                   "word": "Pei",
                   "lemma": "pei",
                   "pos": "verb",
-                  "meaning": "pei"
+                  "meaning": "for the / through the"
                 },
                 {
                   "word": "sentieri",

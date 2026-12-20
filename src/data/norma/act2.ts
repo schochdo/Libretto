@@ -146,7 +146,7 @@ export const normaAct2: Act = {
                   "word": "ponno",
                   "lemma": "ponno",
                   "pos": "verb",
-                  "meaning": "ponno"
+                  "meaning": "they can"
                 },
                 {
                   "word": "Qui",
@@ -195,7 +195,7 @@ export const normaAct2: Act = {
                   "word": "avrian",
                   "lemma": "avrian",
                   "pos": "noun",
-                  "meaning": "avrian"
+                  "meaning": "they would have"
                 }
               ]
             },
@@ -339,7 +339,7 @@ export const normaAct2: Act = {
                   "word": "gel",
                   "lemma": "gel",
                   "pos": "noun",
-                  "meaning": "gel"
+                  "meaning": "frost / chill"
                 },
                 {
                   "word": "mi",
@@ -406,7 +406,7 @@ export const normaAct2: Act = {
                   "word": "crin",
                   "lemma": "crin",
                   "pos": "noun",
-                  "meaning": "crin"
+                  "meaning": "hair"
                 }
               ]
             },
@@ -1006,7 +1006,7 @@ export const normaAct2: Act = {
                   "word": "plora",
                   "lemma": "plorare",
                   "pos": "verb",
-                  "meaning": "plora"
+                  "meaning": "weeps"
                 }
               ]
             }
@@ -1343,7 +1343,7 @@ export const normaAct2: Act = {
                   "word": "merta",
                   "lemma": "merta",
                   "pos": "noun",
-                  "meaning": "merta"
+                  "meaning": "deserves"
                 }
               ]
             },
@@ -1591,7 +1591,7 @@ export const normaAct2: Act = {
                   "word": "trar",
                   "lemma": "trar",
                   "pos": "verb",
-                  "meaning": "trar"
+                  "meaning": "to draw / bring"
                 },
                 {
                   "word": "meco",
@@ -1955,7 +1955,7 @@ export const normaAct2: Act = {
                   "word": "Pei",
                   "lemma": "pei",
                   "pos": "verb",
-                  "meaning": "pei"
+                  "meaning": "for the / through the"
                 },
                 {
                   "word": "figli",
@@ -2725,7 +2725,7 @@ export const normaAct2: Act = {
                   "word": "reco",
                   "lemma": "recare",
                   "pos": "verb",
-                  "meaning": "reco"
+                  "meaning": "I bring"
                 },
                 {
                   "word": "i",
@@ -5429,12 +5429,6 @@ export const normaAct2: Act = {
                   "meaning": "feared"
                 },
                 {
-                  "word": "il",
-                  "lemma": "il",
-                  "pos": "particle",
-                  "meaning": "the"
-                },
-                {
                   "word": "e",
                   "lemma": "e",
                   "pos": "noun",
@@ -5778,7 +5772,7 @@ export const normaAct2: Act = {
                   "word": "finger",
                   "lemma": "finger",
                   "pos": "verb",
-                  "meaning": "finger"
+                  "meaning": "to feign / pretend"
                 },
                 {
                   "word": "sempre",
@@ -6039,7 +6033,7 @@ export const normaAct2: Act = {
                   "word": "finger",
                   "lemma": "finger",
                   "pos": "verb",
-                  "meaning": "finger"
+                  "meaning": "to feign / pretend"
                 },
                 {
                   "word": "giovi",
@@ -6229,7 +6223,7 @@ export const normaAct2: Act = {
                   "word": "rieda",
                   "lemma": "rieda",
                   "pos": "noun",
-                  "meaning": "rieda"
+                  "meaning": "may return"
                 }
               ]
             },
@@ -6401,7 +6395,7 @@ export const normaAct2: Act = {
                   "word": "finger",
                   "lemma": "finger",
                   "pos": "verb",
-                  "meaning": "finger"
+                  "meaning": "to feign / pretend"
                 },
                 {
                   "word": "giovi",
@@ -6653,7 +6647,7 @@ export const normaAct2: Act = {
                   "word": "rieda",
                   "lemma": "rieda",
                   "pos": "noun",
-                  "meaning": "rieda"
+                  "meaning": "may return"
                 }
               ]
             },
@@ -7575,7 +7569,7 @@ export const normaAct2: Act = {
                   "word": "Anco",
                   "lemma": "anco",
                   "pos": "adverb",
-                  "meaning": "Anco"
+                  "meaning": "also / even"
                 },
                 {
                   "word": "all",
@@ -7712,7 +7706,7 @@ export const normaAct2: Act = {
                   "word": "roman",
                   "lemma": "romano",
                   "pos": "adjective",
-                  "meaning": "roman"
+                  "meaning": "Roman"
                 }
               ]
             },
@@ -8232,7 +8226,7 @@ export const normaAct2: Act = {
                   "word": "han",
                   "lemma": "han",
                   "pos": "noun",
-                  "meaning": "han"
+                  "meaning": "they have"
                 },
                 {
                   "word": "quercie",
@@ -8312,7 +8306,7 @@ export const normaAct2: Act = {
                   "word": "van",
                   "lemma": "van",
                   "pos": "noun",
-                  "meaning": "van"
+                  "meaning": "they go"
                 },
                 {
                   "word": "essi",
@@ -10030,7 +10024,7 @@ export const normaAct2: Act = {
                   "word": "Ite",
                   "lemma": "Ite",
                   "pos": "noun",
-                  "meaning": "Ite"
+                  "meaning": "go! (plural imperative)"
                 },
                 {
                   "word": "per",
@@ -10178,7 +10172,7 @@ export const normaAct2: Act = {
                   "word": "potria",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "potria"
+                  "meaning": "could / might"
                 },
                 {
                   "word": "spezzar",
@@ -10364,7 +10358,7 @@ export const normaAct2: Act = {
                   "word": "pei",
                   "lemma": "pei",
                   "pos": "verb",
-                  "meaning": "pei"
+                  "meaning": "for the / through the"
                 },
                 {
                   "word": "figli",
@@ -13087,7 +13081,7 @@ export const normaAct2: Act = {
                   "word": "avi",
                   "lemma": "avo",
                   "pos": "noun",
-                  "meaning": "avi"
+                  "meaning": "ancestors"
                 },
                 {
                   "word": "offese",
@@ -13391,7 +13385,7 @@ export const normaAct2: Act = {
                   "word": "dessa",
                   "lemma": "desso",
                   "pos": "pronoun",
-                  "meaning": "dessa"
+                  "meaning": "she herself"
                 }
               ]
             }
@@ -15885,7 +15879,7 @@ export const normaAct2: Act = {
                   "word": "Abbi",
                   "lemma": "abbi",
                   "pos": "noun",
-                  "meaning": "Abbi"
+                  "meaning": "have! (imperative)"
                 },
                 {
                   "word": "di",
@@ -16589,7 +16583,7 @@ export const normaAct2: Act = {
                   "word": "crin",
                   "lemma": "crin",
                   "pos": "noun",
-                  "meaning": "crin"
+                  "meaning": "hair"
                 },
                 {
                   "word": "del",
@@ -16700,7 +16694,7 @@ export const normaAct2: Act = {
                   "word": "mel",
                   "lemma": "mela",
                   "pos": "noun",
-                  "meaning": "mel"
+                  "meaning": "it to me"
                 },
                 {
                   "word": "prometti",

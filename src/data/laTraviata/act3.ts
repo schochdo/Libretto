@@ -2741,7 +2741,7 @@ export const laTraviataAct3: Act = {
                   "word": "Sir",
                   "lemma": "sir",
                   "pos": "noun",
-                  "meaning": "Sir"
+                  "meaning": "sir"
                 },
                 {
                   "word": "della",
@@ -4244,7 +4244,7 @@ export const laTraviataAct3: Act = {
                   "word": "rendé",
                   "lemma": "rendé",
                   "pos": "noun",
-                  "meaning": "rendé"
+                  "meaning": "made / rendered"
                 }
               ]
             }
@@ -6396,7 +6396,7 @@ export const laTraviataAct3: Act = {
                   "word": "spiro",
                   "lemma": "spirare",
                   "pos": "verb",
-                  "meaning": "spiro"
+                  "meaning": "I breathe my last / expire"
                 }
               ]
             },

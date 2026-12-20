@@ -1351,12 +1351,6 @@ export const falstaffAct2: Act = {
                   "lemma": "oibò",
                   "pos": "interjection",
                   "meaning": "fie! / nonsense! / out upon it!"
-                },
-                {
-                  "word": "oibò",
-                  "lemma": "oibò",
-                  "pos": "adverb",
-                  "meaning": "by no means / not at all / heaven forbid"
                 }
               ],
               "grammarNote": "Quickly's instinctive interjection expressing comical outrage and moral dismissal."
@@ -2308,12 +2302,6 @@ export const falstaffAct2: Act = {
                   "lemma": "signore",
                   "pos": "noun",
                   "meaning": "sir / lord / gentleman"
-                },
-                {
-                  "word": "signore",
-                  "lemma": "signore",
-                  "pos": "noun",
-                  "meaning": "sir"
                 }
               ],
               "grammarNote": "Ford greets Falstaff with formal courtesy."
@@ -6425,12 +6413,6 @@ export const falstaffAct2: Act = {
                   "lemma": "bene",
                   "pos": "adverb",
                   "meaning": "well / good / fine"
-                },
-                {
-                  "word": "bene",
-                  "lemma": "bene",
-                  "pos": "noun",
-                  "meaning": "good / blessing / benefit"
                 }
               ],
               "grammarNote": "Alice and Meg exclaim in unison, pleased that their trap is closing around Falstaff."
@@ -7051,12 +7033,6 @@ export const falstaffAct2: Act = {
                   "lemma": "quando",
                   "pos": "adverb",
                   "meaning": "when / at what time"
-                },
-                {
-                  "word": "quando",
-                  "lemma": "quando",
-                  "pos": "conjunction",
-                  "meaning": "when / whenever"
                 }
               ],
               "grammarNote": "Alice abruptly cuts in to nail down the tactical logistics of the trap."
@@ -7613,12 +7589,6 @@ export const falstaffAct2: Act = {
                   "lemma": "oibò",
                   "pos": "interjection",
                   "meaning": "fie! / nonsense! / out upon it!"
-                },
-                {
-                  "word": "oibò",
-                  "lemma": "oibò",
-                  "pos": "adverb",
-                  "meaning": "by no means / not at all / heaven forbid"
                 }
               ],
               "grammarNote": "Quickly's instinctive interjection expressing comical outrage and moral dismissal."
@@ -9177,12 +9147,6 @@ export const falstaffAct2: Act = {
                   "lemma": "presto",
                   "pos": "adverb",
                   "meaning": "quickly / fast / soon"
-                },
-                {
-                  "word": "presto",
-                  "lemma": "presto",
-                  "pos": "adjective",
-                  "meaning": "quick / prompt / early"
                 }
               ],
               "grammarNote": "Nannetta urges everyone to hurry into their designated hiding spots."
@@ -9780,12 +9744,6 @@ export const falstaffAct2: Act = {
                   "lemma": "perché",
                   "pos": "adverb",
                   "meaning": "why / for what reason (interrogative)"
-                },
-                {
-                  "word": "perché",
-                  "lemma": "perché",
-                  "pos": "conjunction",
-                  "meaning": "because / why"
                 }
               ],
               "grammarNote": "Alice feigns innocent incomprehension with a blunt, one-word question, leading Falstaff further into his boastful trap."
@@ -10355,12 +10313,6 @@ export const falstaffAct2: Act = {
                   "lemma": "sirena",
                   "pos": "noun",
                   "meaning": "siren / enchantress"
-                },
-                {
-                  "word": "sirena",
-                  "lemma": "sirena",
-                  "pos": "noun",
-                  "meaning": "siren (mythological seductive creature)"
                 }
               ],
               "grammarNote": "Falstaff cries out 'Sirena!', captivated by Alice's enchanting singing and her seductive display of simple innocence."
@@ -11064,12 +11016,6 @@ export const falstaffAct2: Act = {
                   "lemma": "chi",
                   "pos": "pronoun",
                   "meaning": "who / whom (interrogative pronoun)"
-                },
-                {
-                  "word": "chi",
-                  "lemma": "chi",
-                  "pos": "pronoun",
-                  "meaning": "who / whom"
                 }
               ],
               "grammarNote": "Falstaff is startled by the unexpected suspicion of infidelity, blurting out a quick interrogative."
@@ -11090,12 +11036,6 @@ export const falstaffAct2: Act = {
                   "lemma": "Meg",
                   "pos": "noun",
                   "meaning": "Meg (proper name)"
-                },
-                {
-                  "word": "Meg",
-                  "lemma": "Meg",
-                  "pos": "noun",
-                  "meaning": "Meg Page (character)"
                 }
               ],
               "grammarNote": "Alice springs her trap, naming Meg Page—the very woman to whom Falstaff sent a carbon-copy love letter."
@@ -11852,12 +11792,6 @@ export const falstaffAct2: Act = {
                   "lemma": "misericordia",
                   "pos": "noun",
                   "meaning": "mercy / pity / compassion"
-                },
-                {
-                  "word": "misericordia",
-                  "lemma": "misericordia",
-                  "pos": "interjection",
-                  "meaning": "mercy! / good heavens! (cry of alarm)"
                 }
               ],
               "grammarNote": "Alice acts her role in the charade, crying 'Misericordia!' with mock-pious distress."
@@ -12168,12 +12102,6 @@ export const falstaffAct2: Act = {
                   "lemma": "misericordia",
                   "pos": "noun",
                   "meaning": "mercy / pity / compassion"
-                },
-                {
-                  "word": "misericordia",
-                  "lemma": "misericordia",
-                  "pos": "interjection",
-                  "meaning": "mercy! / good heavens! (cry of alarm)"
                 }
               ],
               "grammarNote": "Alice acts her role in the charade, crying 'Misericordia!' with mock-pious distress."
@@ -12658,12 +12586,6 @@ export const falstaffAct2: Act = {
                   "lemma": "malandrino",
                   "pos": "noun",
                   "meaning": "scoundrel / rogue / highwayman"
-                },
-                {
-                  "word": "malandrino",
-                  "lemma": "malandrino",
-                  "pos": "adjective",
-                  "meaning": "roguish / villainous"
                 }
               ],
               "grammarNote": "Ford's thunderous entrance shout: 'Malandrino!' (scoundrel/brigand), hunting for the seducer he believes is inside."
@@ -15418,12 +15340,6 @@ export const falstaffAct2: Act = {
                   "lemma": "sugliardo",
                   "pos": "noun",
                   "meaning": "filthy swine / slob (archaic French souillard)"
-                },
-                {
-                  "word": "sugliardo",
-                  "lemma": "sugliardo",
-                  "pos": "adjective",
-                  "meaning": "squalid / filthy / base"
                 }
               ],
               "grammarNote": "Boito revitalizes an archaic burlesque insult ('sugliardo', from Old French 'souillard'), painting Falstaff as an unclean scullion."
@@ -15446,12 +15362,6 @@ export const falstaffAct2: Act = {
                   "lemma": "nessuno",
                   "pos": "pronoun",
                   "meaning": "no one / nobody"
-                },
-                {
-                  "word": "nessuno",
-                  "lemma": "nessuno",
-                  "pos": "adjective",
-                  "meaning": "no / not any"
                 }
               ],
               "grammarNote": "Bardolfo and Pistola confirm from the other side of the room that their sweep found nothing."
@@ -17427,12 +17337,6 @@ export const falstaffAct2: Act = {
                   "lemma": "bravo",
                   "pos": "interjection",
                   "meaning": "bravo / well done! (acclamation)"
-                },
-                {
-                  "word": "bravo",
-                  "lemma": "bravo",
-                  "pos": "adjective",
-                  "meaning": "worthy / capable / good"
                 }
               ],
               "grammarNote": "The men murmur hushed approval, eager to participate in Ford's self-important military maneuver."
@@ -17699,12 +17603,6 @@ export const falstaffAct2: Act = {
                   "lemma": "bravo",
                   "pos": "interjection",
                   "meaning": "bravo / well done! (acclamation)"
-                },
-                {
-                  "word": "bravo",
-                  "lemma": "bravo",
-                  "pos": "adjective",
-                  "meaning": "worthy / capable / good"
                 }
               ],
               "grammarNote": "The men murmur hushed approval, eager to participate in Ford's self-important military maneuver."
@@ -17952,12 +17850,6 @@ export const falstaffAct2: Act = {
                   "lemma": "giù",
                   "pos": "adverb",
                   "meaning": "down / downward (spatial direction)"
-                },
-                {
-                  "word": "giù",
-                  "lemma": "giù",
-                  "pos": "interjection",
-                  "meaning": "down! / get down! (imperative exclamation)"
                 }
               ],
               "grammarNote": "Meg punctuates Quickly's threat by bodily shoving Falstaff's head back down into the depths of the laundry basket."
@@ -17978,12 +17870,6 @@ export const falstaffAct2: Act = {
                   "lemma": "giù",
                   "pos": "adverb",
                   "meaning": "down / downward (spatial direction)"
-                },
-                {
-                  "word": "giù",
-                  "lemma": "giù",
-                  "pos": "interjection",
-                  "meaning": "down! / get down! (imperative exclamation)"
                 }
               ],
               "grammarNote": "Meg punctuates Quickly's threat by bodily shoving Falstaff's head back down into the depths of the laundry basket."
@@ -22103,12 +21989,6 @@ export const falstaffAct2: Act = {
                   "lemma": "su",
                   "pos": "interjection",
                   "meaning": "up! / heave! (exhortative interjection)"
-                },
-                {
-                  "word": "su",
-                  "lemma": "su",
-                  "pos": "preposition",
-                  "meaning": "on / upon / upward"
                 }
               ],
               "grammarNote": "The women shout the final coordinated heave to flip the basket over the window ledge."
@@ -22243,12 +22123,6 @@ export const falstaffAct2: Act = {
                   "lemma": "patatrac",
                   "pos": "interjection",
                   "meaning": "crash! / splashdown! (onomatopoeic interjection of collapse)"
-                },
-                {
-                  "word": "patatrac",
-                  "lemma": "patatrac",
-                  "pos": "noun",
-                  "meaning": "crash / sudden catastrophe / breakdown"
                 }
               ],
               "grammarNote": "The famous comic onomatopoeic finale of Act 2, as the entire household dissolves into uncontrollable, roaring laughter."

@@ -842,7 +842,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Landen",
                   "lemma": "Land",
                   "pos": "noun",
-                  "meaning": "Land"
+                  "meaning": "lands"
                 },
                 {
                   "word": "dichtes",
@@ -3514,7 +3514,7 @@ export const tannhaeuserAct2: Act = {
                   "meaning": "question"
                 },
                 {
-                  "word": "stellen",
+                  "word": "stell",
                   "lemma": "stellen",
                   "pos": "verb",
                   "meaning": "put / pose"
@@ -3603,7 +3603,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "fordre",
                   "lemma": "fordern",
                   "pos": "verb",
-                  "meaning": "fordre"
+                  "meaning": "may demand"
                 },
                 {
                   "word": "hoch",
@@ -5518,7 +5518,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Wehret",
                   "lemma": "wehren",
                   "pos": "verb",
-                  "meaning": "Wehret"
+                  "meaning": "restrain! / ward off!"
                 },
                 {
                   "word": "Kühnheit",
@@ -5715,7 +5715,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Dir",
                   "lemma": "du",
                   "pos": "pronoun",
-                  "meaning": "Dir"
+                  "meaning": "to you"
                 },
                 {
                   "word": "hohe",
@@ -5895,7 +5895,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Lande",
                   "lemma": "Land",
                   "pos": "noun",
-                  "meaning": "Land"
+                  "meaning": "lands"
                 }
               ],
               "grammarNote": "Archaic plural form 'Lande' (instead of modern 'Länder')."
@@ -6891,7 +6891,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "dem",
                   "lemma": "der",
                   "pos": "pronoun",
-                  "meaning": "dem"
+                  "meaning": "to the (dative)"
                 },
                 {
                   "word": "Strafe",
@@ -6987,7 +6987,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "dem",
                   "lemma": "der",
                   "pos": "pronoun",
-                  "meaning": "dem"
+                  "meaning": "to the (dative)"
                 },
                 {
                   "word": "Strafe",
@@ -8963,7 +8963,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Landen",
                   "lemma": "Land",
                   "pos": "noun",
-                  "meaning": "Land"
+                  "meaning": "lands"
                 }
               ],
               "grammarNote": "Statale passive 'Versammelt sind' with fronted participle."
@@ -10275,8 +10275,8 @@ export const tannhaeuserAct2: Act = {
                   "meaning": "through / by"
                 },
                 {
-                  "word": "Büss'",
-                  "lemma": "Busse",
+                  "word": "Buss'",
+                  "lemma": "Buße",
                   "pos": "noun",
                   "meaning": "penance"
                 },

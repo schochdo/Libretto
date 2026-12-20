@@ -371,7 +371,7 @@ export const App: React.FC = () => {
   const displayedScene = currentScene;
 
   return (
-    <div className="h-screen h-[100dvh] flex flex-col overflow-hidden transition-colors selection:bg-amber-500/20">
+    <div className="fixed inset-0 flex flex-col overflow-hidden transition-colors selection:bg-amber-500/20">
       
       {/* Top Navigation Bar */}
       <Navbar

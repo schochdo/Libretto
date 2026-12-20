@@ -402,10 +402,10 @@ export const donPasqualeAct1: Act = {
               "literal": "I'm dying of impatience. What about the bride?",
               "tokens": [
                 {
-                  "word": "lo",
-                  "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "word": "Io",
+                  "lemma": "io",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "mi",
@@ -3921,10 +3921,10 @@ export const donPasqualeAct1: Act = {
               "literal": "I, Pasquale da Corneto,",
               "tokens": [
                 {
-                  "word": "lo",
-                  "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "word": "Io",
+                  "lemma": "io",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "Pasquale",
@@ -8396,10 +8396,10 @@ export const donPasqualeAct1: Act = {
               "literal": "on our plot, and he'll stay,",
               "tokens": [
                 {
-                  "word": "lo",
-                  "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "word": "Io",
+                  "lemma": "io",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "metto",
@@ -9809,10 +9809,10 @@ export const donPasqualeAct1: Act = {
               "literal": "Now I'll coach you on your part.",
               "tokens": [
                 {
-                  "word": "lo",
-                  "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "word": "Io",
+                  "lemma": "io",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "la",
@@ -10867,10 +10867,10 @@ export const donPasqualeAct1: Act = {
               "literal": "I've made up my mind and that's enough—",
               "tokens": [
                 {
-                  "word": "lo",
-                  "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "word": "Io",
+                  "lemma": "io",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "l",

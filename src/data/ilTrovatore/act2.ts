@@ -631,7 +631,7 @@ export const trovatoreAct2: Act = {
                   "word": "Stride",
                   "lemma": "stridere",
                   "pos": "verb",
-                  "meaning": "Stride"
+                  "meaning": "screeches / crackles"
                 },
                 {
                   "word": "la",
@@ -896,7 +896,7 @@ export const trovatoreAct2: Act = {
                   "word": "Stride",
                   "lemma": "stridere",
                   "pos": "verb",
-                  "meaning": "Stride"
+                  "meaning": "screeches / crackles"
                 },
                 {
                   "word": "la",
@@ -1416,7 +1416,7 @@ export const trovatoreAct2: Act = {
                   "word": "pan",
                   "lemma": "pan",
                   "pos": "noun",
-                  "meaning": "pan"
+                  "meaning": "bread"
                 },
                 {
                   "word": "su",
@@ -1781,7 +1781,7 @@ export const trovatoreAct2: Act = {
                   "word": "traea",
                   "lemma": "traea",
                   "pos": "noun",
-                  "meaning": "traea"
+                  "meaning": "led / dragged"
                 },
                 {
                   "word": "Dell",
@@ -2569,7 +2569,7 @@ export const trovatoreAct2: Act = {
                   "word": "ardean",
                   "lemma": "ardean",
                   "pos": "noun",
-                  "meaning": "ardean"
+                  "meaning": "were burning"
                 },
                 {
                   "word": "già",
@@ -2743,7 +2743,7 @@ export const trovatoreAct2: Act = {
                   "word": "egri",
                   "lemma": "egro",
                   "pos": "adjective",
-                  "meaning": "egri"
+                  "meaning": "ailing / weary"
                 },
                 {
                   "word": "spirti",
@@ -4069,7 +4069,7 @@ export const trovatoreAct2: Act = {
                   "word": "iscovrì",
                   "lemma": "iscovrì",
                   "pos": "noun",
-                  "meaning": "iscovrì"
+                  "meaning": "uncovered / revealed"
                 },
                 {
                   "word": "nel",
@@ -5321,7 +5321,7 @@ export const trovatoreAct2: Act = {
                   "word": "Sino",
                   "lemma": "sino",
                   "pos": "preposition",
-                  "meaning": "Sino"
+                  "meaning": "until / up to"
                 },
                 {
                   "word": "all",
@@ -5665,7 +5665,7 @@ export const trovatoreAct2: Act = {
                   "word": "reco",
                   "lemma": "recare",
                   "pos": "verb",
-                  "meaning": "reco"
+                  "meaning": "I bring"
                 },
                 {
                   "word": "a",
@@ -6953,7 +6953,7 @@ export const trovatoreAct2: Act = {
                   "word": "han",
                   "lemma": "han",
                   "pos": "noun",
-                  "meaning": "han"
+                  "meaning": "they have"
                 },
                 {
                   "word": "possanza",
@@ -7871,7 +7871,7 @@ export const trovatoreAct2: Act = {
                   "word": "Sperda",
                   "lemma": "sperdere",
                   "pos": "verb",
-                  "meaning": "Sperda"
+                  "meaning": "may dispel / scatter"
                 },
                 {
                   "word": "il",
@@ -8355,7 +8355,7 @@ export const trovatoreAct2: Act = {
                   "word": "mister",
                   "lemma": "mister",
                   "pos": "noun",
-                  "meaning": "mister"
+                  "meaning": "mystery"
                 }
               ]
             },
@@ -9515,7 +9515,7 @@ export const trovatoreAct2: Act = {
                   "word": "Tergete",
                   "lemma": "tergere",
                   "pos": "verb",
-                  "meaning": "Tergete"
+                  "meaning": "wipe away!"
                 },
                 {
                   "word": "i",
@@ -9734,7 +9734,7 @@ export const trovatoreAct2: Act = {
                   "word": "ardìa",
                   "lemma": "ardìa",
                   "pos": "noun",
-                  "meaning": "ardìa"
+                  "meaning": "dared"
                 }
               ]
             }
@@ -10103,12 +10103,6 @@ export const trovatoreAct2: Act = {
                   "meaning": "I"
                 },
                 {
-                  "word": "cor",
-                  "lemma": "cor",
-                  "pos": "noun",
-                  "meaning": "heart"
-                },
-                {
                   "word": "te",
                   "lemma": "te",
                   "pos": "pronoun",
@@ -10297,7 +10291,7 @@ export const trovatoreAct2: Act = {
                   "word": "fransero",
                   "lemma": "frangere",
                   "pos": "verb",
-                  "meaning": "fransero"
+                  "meaning": "they broke / shattered"
                 }
               ]
             },

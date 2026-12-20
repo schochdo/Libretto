@@ -1583,10 +1583,10 @@ export const luciaDiLammermoorAct2: Act = {
                   "meaning": "ran"
                 },
                 {
-                  "word": "por",
-                  "lemma": "por",
-                  "pos": "verb",
-                  "meaning": "por"
+                  "word": "per",
+                  "lemma": "per",
+                  "pos": "preposition",
+                  "meaning": "through"
                 },
                 {
                   "word": "le",
@@ -2265,10 +2265,10 @@ export const luciaDiLammermoorAct2: Act = {
                   "meaning": "your"
                 },
                 {
-                  "word": "soni",
-                  "lemma": "sono",
+                  "word": "sonni",
+                  "lemma": "sonno",
                   "pos": "noun",
-                  "meaning": "son"
+                  "meaning": "dreams / sleep"
                 },
                 {
                   "word": "me",
@@ -2874,12 +2874,6 @@ export const luciaDiLammermoorAct2: Act = {
                   "meaning": "hand"
                 },
                 {
-                  "word": "ini",
-                  "lemma": "ino",
-                  "pos": "adjective",
-                  "meaning": "ini"
-                },
-                {
                   "word": "porgi",
                   "lemma": "porgere",
                   "pos": "verb",
@@ -3307,10 +3301,10 @@ export const luciaDiLammermoorAct2: Act = {
               "literal": "dared to raise his rash gaze",
               "tokens": [
                 {
-                  "word": "Sovv",
-                  "lemma": "Sovv",
-                  "pos": "noun",
-                  "meaning": "Superintendent"
+                  "word": "Sovra",
+                  "lemma": "sovra",
+                  "pos": "preposition",
+                  "meaning": "upon / over"
                 },
                 {
                   "word": "essa",
@@ -3396,7 +3390,7 @@ export const luciaDiLammermoorAct2: Act = {
                   "word": "ardìa",
                   "lemma": "ardìa",
                   "pos": "noun",
-                  "meaning": "ardìa"
+                  "meaning": "dared"
                 }
               ]
             }
@@ -3975,7 +3969,7 @@ export const luciaDiLammermoorAct2: Act = {
                   "word": "fragór",
                   "lemma": "fragór",
                   "pos": "noun",
-                  "meaning": "fragór"
+                  "meaning": "din / crash"
                 }
               ]
             },
@@ -4968,10 +4962,10 @@ export const luciaDiLammermoorAct2: Act = {
                   "meaning": "the"
                 },
                 {
-                  "word": "velò",
-                  "lemma": "velare",
-                  "pos": "verb",
-                  "meaning": "veiled"
+                  "word": "velo",
+                  "lemma": "velo",
+                  "pos": "noun",
+                  "meaning": "veil"
                 }
               ]
             },
@@ -5541,8 +5535,8 @@ export const luciaDiLammermoorAct2: Act = {
                   "meaning": "black / dark / heinous"
                 },
                 {
-                  "word": "sange",
-                  "lemma": "sange",
+                  "word": "sangue",
+                  "lemma": "sangue",
                   "pos": "noun",
                   "meaning": "blood"
                 },
@@ -5609,10 +5603,10 @@ export const luciaDiLammermoorAct2: Act = {
                   "meaning": "the / her / it"
                 },
                 {
-                  "word": "tremanda",
-                  "lemma": "tremanda",
-                  "pos": "noun",
-                  "meaning": "trembles"
+                  "word": "tremenda",
+                  "lemma": "tremendo",
+                  "pos": "adjective",
+                  "meaning": "dreadful / awesome"
                 },
                 {
                   "word": "Maestà",
@@ -5661,7 +5655,7 @@ export const luciaDiLammermoorAct2: Act = {
                   "word": "commando",
                   "lemma": "commando",
                   "pos": "noun",
-                  "meaning": "commando"
+                  "meaning": "I command"
                 }
               ]
             },
@@ -6420,10 +6414,10 @@ export const luciaDiLammermoorAct2: Act = {
                   "meaning": "the"
                 },
                 {
-                  "word": "crelo",
-                  "lemma": "creare",
-                  "pos": "verb",
-                  "meaning": "I believe it"
+                  "word": "cielo",
+                  "lemma": "cielo",
+                  "pos": "noun",
+                  "meaning": "heaven"
                 },
                 {
                   "word": "e",
@@ -6476,10 +6470,10 @@ export const luciaDiLammermoorAct2: Act = {
               "literal": "that made me love you...",
               "tokens": [
                 {
-                  "word": "Ohe",
-                  "lemma": "Ohe",
-                  "pos": "noun",
-                  "meaning": "Ohh"
+                  "word": "Che",
+                  "lemma": "che",
+                  "pos": "pronoun",
+                  "meaning": "who / that"
                 },
                 {
                   "word": "di",
@@ -6650,10 +6644,10 @@ export const luciaDiLammermoorAct2: Act = {
               "literal": "Mad boldness...",
               "tokens": [
                 {
-                  "word": "Inseno",
-                  "lemma": "Inseno",
+                  "word": "Insano",
+                  "lemma": "insano",
                   "pos": "noun",
-                  "meaning": "Inseno"
+                  "meaning": "mad / insane"
                 },
                 {
                   "word": "ardir",
@@ -6926,10 +6920,10 @@ export const luciaDiLammermoorAct2: Act = {
                   "meaning": "blood"
                 },
                 {
-                  "word": "favata",
-                  "lemma": "favata",
-                  "pos": "noun",
-                  "meaning": "a stew of fava beans, sausage, cabbage etc. from Sardinia"
+                  "word": "lavata",
+                  "lemma": "lavare",
+                  "pos": "verb",
+                  "meaning": "washed"
                 },
                 {
                   "word": "sarà",

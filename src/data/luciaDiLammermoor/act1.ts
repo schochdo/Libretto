@@ -216,7 +216,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "serene",
                   "lemma": "sereno",
                   "pos": "adjective",
-                  "meaning": "serene"
+                  "meaning": "serene / calm"
                 }
               ]
             },
@@ -2531,7 +2531,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Narrate",
                   "lemma": "narrare",
                   "pos": "verb",
-                  "meaning": "Narrate"
+                  "meaning": "tell! / recount!"
                 }
               ]
             }
@@ -3691,10 +3691,10 @@ export const luciaDiLammermoorAct1: Act = {
               "literal": "without trembling... Ah, you know it:",
               "tokens": [
                 {
-                  "word": "Senzar",
-                  "lemma": "Senzar",
+                  "word": "Senza",
+                  "lemma": "senza",
                   "pos": "noun",
-                  "meaning": "Senzar"
+                  "meaning": "without"
                 },
                 {
                   "word": "tremar",
@@ -3771,10 +3771,10 @@ export const luciaDiLammermoorAct1: Act = {
               "literal": "with jealous fury, stabbed his beloved",
               "tokens": [
                 {
-                  "word": "Dì",
-                  "lemma": "dì",
-                  "pos": "noun",
-                  "meaning": "day / say!"
+                  "word": "Di",
+                  "lemma": "di",
+                  "pos": "preposition",
+                  "meaning": "of / with"
                 },
                 {
                   "word": "geloso",
@@ -4374,7 +4374,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "parèa",
                   "lemma": "parèa",
                   "pos": "noun",
-                  "meaning": "parèa"
+                  "meaning": "it seemed"
                 }
               ]
             },
@@ -4912,7 +4912,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "Gioja",
                   "lemma": "Gioja",
                   "pos": "noun",
-                  "meaning": "Gioja"
+                  "meaning": "joy"
                 },
                 {
                   "word": "diviene",
@@ -4983,10 +4983,10 @@ export const luciaDiLammermoorAct1: Act = {
               "literal": "heaven opens for me.",
               "tokens": [
                 {
-                  "word": "Sì",
-                  "lemma": "sì",
-                  "pos": "noun",
-                  "meaning": "yes"
+                  "word": "Si",
+                  "lemma": "si",
+                  "pos": "pronoun",
+                  "meaning": "reflexive (let ... open)"
                 },
                 {
                   "word": "schiuda",
@@ -5356,10 +5356,10 @@ export const luciaDiLammermoorAct1: Act = {
               "literal": "For the friendly French shores",
               "tokens": [
                 {
-                  "word": "Pè",
-                  "lemma": "Pè",
-                  "pos": "noun",
-                  "meaning": "Pè"
+                  "word": "Pe'",
+                  "lemma": "per + i",
+                  "pos": "preposition",
+                  "meaning": "through / for the"
                 },
                 {
                   "word": "franchi",
@@ -5769,10 +5769,10 @@ export const luciaDiLammermoorAct1: Act = {
               "literal": "buried in silence for now...",
               "tokens": [
                 {
-                  "word": "Peror",
-                  "lemma": "perorare",
-                  "pos": "verb",
-                  "meaning": "Peror"
+                  "word": "or",
+                  "lemma": "ora",
+                  "pos": "adverb",
+                  "meaning": "now (poetic)"
                 },
                 {
                   "word": "l",
@@ -5852,7 +5852,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "persecutor",
                   "lemma": "persecutore",
                   "pos": "noun",
-                  "meaning": "persecutor"
+                  "meaning": "persecuting"
                 }
               ]
             },
@@ -6225,10 +6225,10 @@ export const luciaDiLammermoorAct1: Act = {
                   "meaning": "me"
                 },
                 {
-                  "word": "odì",
-                  "lemma": "odì",
-                  "pos": "noun",
-                  "meaning": "hate it"
+                  "word": "odi",
+                  "lemma": "udire",
+                  "pos": "verb",
+                  "meaning": "hear! (imperative)"
                 }
               ]
             }
@@ -7017,7 +7017,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "innante",
                   "lemma": "innante",
                   "pos": "noun",
-                  "meaning": "innante"
+                  "meaning": "before / in front of"
                 }
               ]
             },
@@ -7386,7 +7386,7 @@ export const luciaDiLammermoorAct1: Act = {
                   "word": "gel",
                   "lemma": "gel",
                   "pos": "noun",
-                  "meaning": "gel"
+                  "meaning": "frost / chill"
                 }
               ]
             }
@@ -7494,10 +7494,10 @@ export const luciaDiLammermoorAct1: Act = {
                   "meaning": "with"
                 },
                 {
-                  "word": "tè",
-                  "lemma": "tè",
-                  "pos": "noun",
-                  "meaning": "tea / tea"
+                  "word": "te",
+                  "lemma": "te",
+                  "pos": "pronoun",
+                  "meaning": "you"
                 },
                 {
                   "word": "ne",
@@ -7784,10 +7784,10 @@ export const luciaDiLammermoorAct1: Act = {
               "literal": "My ardent sighs will come to you",
               "tokens": [
                 {
-                  "word": "Veranno",
-                  "lemma": "Veranno",
-                  "pos": "noun",
-                  "meaning": "They will come"
+                  "word": "Verranno",
+                  "lemma": "venire",
+                  "pos": "verb",
+                  "meaning": "they will come"
                 },
                 {
                   "word": "a",
@@ -7808,10 +7808,10 @@ export const luciaDiLammermoorAct1: Act = {
                   "meaning": "on-the"
                 },
                 {
-                  "word": "aura",
+                  "word": "aure",
                   "lemma": "aura",
                   "pos": "noun",
-                  "meaning": "breeze"
+                  "meaning": "breezes"
                 }
               ]
             },

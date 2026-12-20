@@ -482,8 +482,8 @@ export const turandotAct2: Act = {
                   "meaning": "misspelling of tè"
                 },
                 {
-                  "word": "zuccero",
-                  "lemma": "zuccero",
+                  "word": "zucchero",
+                  "lemma": "zucchero",
                   "pos": "noun",
                   "meaning": "sugar"
                 }
@@ -1812,12 +1812,6 @@ export const turandotAct2: Act = {
                   "meaning": "beautiful"
                 },
                 {
-                  "word": "non",
-                  "lemma": "non",
-                  "pos": "noun",
-                  "meaning": "not"
-                },
-                {
                   "word": "c",
                   "lemma": "c",
                   "pos": "noun",
@@ -1830,10 +1824,10 @@ export const turandotAct2: Act = {
                   "meaning": "is"
                 },
                 {
-                  "word": "ne",
-                  "lemma": "ne",
-                  "pos": "noun",
-                  "meaning": "of-it / of-them"
+                  "word": "n'è",
+                  "lemma": "ne + essere",
+                  "pos": "verb",
+                  "meaning": "of them there is"
                 }
               ]
             },
@@ -1916,12 +1910,6 @@ export const turandotAct2: Act = {
                   "meaning": "beautiful"
                 },
                 {
-                  "word": "non",
-                  "lemma": "non",
-                  "pos": "noun",
-                  "meaning": "not"
-                },
-                {
                   "word": "c",
                   "lemma": "c",
                   "pos": "noun",
@@ -1934,10 +1922,10 @@ export const turandotAct2: Act = {
                   "meaning": "is"
                 },
                 {
-                  "word": "ne",
-                  "lemma": "ne",
-                  "pos": "noun",
-                  "meaning": "of-it / of-them"
+                  "word": "n'è",
+                  "lemma": "ne + essere",
+                  "pos": "verb",
+                  "meaning": "of them there is"
                 }
               ]
             }
@@ -4013,7 +4001,7 @@ export const turandotAct2: Act = {
                   "word": "ardor",
                   "lemma": "ardor",
                   "pos": "noun",
-                  "meaning": "ardor"
+                  "meaning": "ardor / passion"
                 }
               ]
             },
@@ -4978,7 +4966,7 @@ export const turandotAct2: Act = {
                   "word": "stridon",
                   "lemma": "stridon",
                   "pos": "verb",
-                  "meaning": "stridon"
+                  "meaning": "they squeak / creak"
                 },
                 {
                   "word": "le",
@@ -4990,7 +4978,7 @@ export const turandotAct2: Act = {
                   "word": "infinite",
                   "lemma": "infinito",
                   "pos": "adjective",
-                  "meaning": "infinite"
+                  "meaning": "endless / countless"
                 },
                 {
                   "word": "ciabatte",
@@ -5174,7 +5162,7 @@ export const turandotAct2: Act = {
                   "word": "mister",
                   "lemma": "mister",
                   "pos": "noun",
-                  "meaning": "mister"
+                  "meaning": "mystery"
                 },
                 {
                   "word": "dei",
@@ -8040,7 +8028,7 @@ export const turandotAct2: Act = {
                   "word": "ale",
                   "lemma": "ala",
                   "pos": "noun",
-                  "meaning": "ale"
+                  "meaning": "wings"
                 },
                 {
                   "word": "sulla",
@@ -9207,7 +9195,7 @@ export const turandotAct2: Act = {
                   "word": "vili",
                   "lemma": "vile",
                   "pos": "adjective",
-                  "meaning": "vile"
+                  "meaning": "cowards"
                 }
               ]
             },
@@ -10518,10 +10506,10 @@ export const turandotAct2: Act = {
                   "meaning": "the"
                 },
                 {
-                  "word": "giuramente",
-                  "lemma": "giuramente",
+                  "word": "giuramento",
+                  "lemma": "giuramento",
                   "pos": "noun",
-                  "meaning": "swear"
+                  "meaning": "oath / vow"
                 }
               ]
             },
@@ -10788,10 +10776,10 @@ export const turandotAct2: Act = {
                   "meaning": "the"
                 },
                 {
-                  "word": "giuramente",
-                  "lemma": "giuramente",
+                  "word": "giuramento",
+                  "lemma": "giuramento",
                   "pos": "noun",
-                  "meaning": "swear"
+                  "meaning": "oath / vow"
                 },
                 {
                   "word": "è",
@@ -11293,7 +11281,7 @@ export const turandotAct2: Act = {
                   "word": "prostriam",
                   "lemma": "prostrare",
                   "pos": "verb",
-                  "meaning": "prostriam"
+                  "meaning": "we prostrate ourselves"
                 },
                 {
                   "word": "Luce",

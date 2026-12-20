@@ -3206,7 +3206,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "Finger",
                   "lemma": "finger",
                   "pos": "verb",
-                  "meaning": "Finger"
+                  "meaning": "to feign / pretend"
                 },
                 {
                   "word": "riso",
@@ -3218,7 +3218,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "finger",
                   "lemma": "finger",
                   "pos": "verb",
-                  "meaning": "finger"
+                  "meaning": "to feign / pretend"
                 },
                 {
                   "word": "pianti",
@@ -12861,7 +12861,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "ardor",
                   "lemma": "ardor",
                   "pos": "noun",
-                  "meaning": "ardor"
+                  "meaning": "ardor / passion"
                 },
                 {
                   "word": "mio",
@@ -30835,7 +30835,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "ferraresi",
                   "lemma": "ferrarese",
                   "pos": "adjective",
-                  "meaning": "Ferrarese"
+                  "meaning": "from Ferrara"
                 }
               ]
             },

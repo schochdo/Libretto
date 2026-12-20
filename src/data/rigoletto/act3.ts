@@ -205,7 +205,7 @@ export const rigolettoAct3: Act = {
                   "word": "vile",
                   "lemma": "vile",
                   "pos": "verb",
-                  "meaning": "vile"
+                  "meaning": "cowardly / base"
                 },
                 {
                   "word": "infame",
@@ -1455,7 +1455,7 @@ export const rigolettoAct3: Act = {
                   "word": "dee",
                   "lemma": "dea",
                   "pos": "noun",
-                  "meaning": "dee"
+                  "meaning": "must"
                 },
                 {
                   "word": "o",
@@ -2986,7 +2986,7 @@ export const rigolettoAct3: Act = {
                   "word": "Mel",
                   "lemma": "mela",
                   "pos": "noun",
-                  "meaning": "Mel"
+                  "meaning": "it to me"
                 },
                 {
                   "word": "credete",
@@ -3137,10 +3137,10 @@ export const rigolettoAct3: Act = {
                   "meaning": "even / yet / alas"
                 },
                 {
-                  "word": "intame",
-                  "lemma": "intame",
-                  "pos": "noun",
-                  "meaning": "intimate"
+                  "word": "infame",
+                  "lemma": "infame",
+                  "pos": "adjective",
+                  "meaning": "infamous / vile"
                 },
                 {
                   "word": "ho",
@@ -3420,7 +3420,7 @@ export const rigolettoAct3: Act = {
                   "word": "saprollo",
                   "lemma": "saprollo",
                   "pos": "noun",
-                  "meaning": "saprollo"
+                  "meaning": "I shall know how to"
                 },
                 {
                   "word": "fulminar",
@@ -3519,7 +3519,7 @@ export const rigolettoAct3: Act = {
                   "word": "viril",
                   "lemma": "virile",
                   "pos": "adjective",
-                  "meaning": "virile"
+                  "meaning": "manly / male"
                 },
                 {
                   "word": "che",
@@ -3581,7 +3581,7 @@ export const rigolettoAct3: Act = {
                   "word": "Sarovvi",
                   "lemma": "Sarovvi",
                   "pos": "noun",
-                  "meaning": "Sarovvi"
+                  "meaning": "I will be there"
                 },
                 {
                   "word": "io",
@@ -5280,10 +5280,10 @@ export const rigolettoAct3: Act = {
                   "meaning": "oneself"
                 },
                 {
-                  "word": "ci",
-                  "lemma": "ci",
+                  "word": "ei",
+                  "lemma": "ei",
                   "pos": "pronoun",
-                  "meaning": "us / to-us / there"
+                  "meaning": "he (literary)"
                 },
                 {
                   "word": "dorme",
@@ -5528,10 +5528,10 @@ export const rigolettoAct3: Act = {
                   "meaning": "lieutenant"
                 },
                 {
-                  "word": "vaI",
-                  "lemma": "vai",
-                  "pos": "noun",
-                  "meaning": "goest"
+                  "word": "va'",
+                  "lemma": "andare",
+                  "pos": "verb",
+                  "meaning": "go! (imperative)"
                 }
               ]
             }
@@ -7222,7 +7222,7 @@ export const rigolettoAct3: Act = {
                   "word": "rubello",
                   "lemma": "rubello",
                   "pos": "adjective",
-                  "meaning": "rubello"
+                  "meaning": "rebellious (masc.)"
                 }
               ]
             },
@@ -7465,7 +7465,7 @@ export const rigolettoAct3: Act = {
                   "word": "Asil",
                   "lemma": "Asil",
                   "pos": "noun",
-                  "meaning": "Asil"
+                  "meaning": "shelter / refuge"
                 },
                 {
                   "word": "per",
@@ -9803,7 +9803,7 @@ export const rigolettoAct3: Act = {
                   "word": "dimon",
                   "lemma": "dimon",
                   "pos": "noun",
-                  "meaning": "dimon"
+                  "meaning": "demon"
                 },
                 {
                   "word": "bandito",
@@ -10043,7 +10043,7 @@ export const rigolettoAct3: Act = {
                   "word": "dessa",
                   "lemma": "desso",
                   "pos": "pronoun",
-                  "meaning": "dessa"
+                  "meaning": "she herself"
                 }
               ]
             },
@@ -10560,10 +10560,10 @@ export const rigolettoAct3: Act = {
               "literal": "I deceived you... I was guilty...",
               "tokens": [
                 {
-                  "word": "Vho",
-                  "lemma": "Vho",
-                  "pos": "noun",
-                  "meaning": "Wow"
+                  "word": "V'ho",
+                  "lemma": "vi + avere",
+                  "pos": "verb",
+                  "meaning": "I have ... you"
                 },
                 {
                   "word": "ingannato",

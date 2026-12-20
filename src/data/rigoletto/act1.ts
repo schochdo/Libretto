@@ -75,7 +75,7 @@ export const rigolettoAct1: Act = {
                   "word": "fin",
                   "lemma": "fin",
                   "pos": "noun",
-                  "meaning": "fin"
+                  "meaning": "end / until"
                 },
                 {
                   "word": "dell",
@@ -624,7 +624,7 @@ export const rigolettoAct1: Act = {
                   "word": "potria",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "potria"
+                  "meaning": "could / might"
                 }
               ]
             }
@@ -675,7 +675,7 @@ export const rigolettoAct1: Act = {
                   "word": "saria",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "saria"
+                  "meaning": "would be"
                 }
               ]
             },
@@ -1310,7 +1310,7 @@ export const rigolettoAct1: Act = {
                   "word": "Anco",
                   "lemma": "anco",
                   "pos": "adverb",
-                  "meaning": "Anco"
+                  "meaning": "also / even"
                 },
                 {
                   "word": "d",
@@ -1504,7 +1504,7 @@ export const rigolettoAct1: Act = {
                   "word": "dee",
                   "lemma": "dea",
                   "pos": "noun",
-                  "meaning": "dee"
+                  "meaning": "must"
                 },
                 {
                   "word": "luminoso",
@@ -2286,13 +2286,13 @@ export const rigolettoAct1: Act = {
                   "word": "Narrate",
                   "lemma": "narrare",
                   "pos": "verb",
-                  "meaning": "Narrate"
+                  "meaning": "tell! / recount!"
                 },
                 {
                   "word": "narrate",
                   "lemma": "narrare",
                   "pos": "verb",
-                  "meaning": "narrate"
+                  "meaning": "tell! / recount!"
                 }
               ]
             }
@@ -4160,7 +4160,7 @@ export const rigolettoAct1: Act = {
                   "word": "Pei",
                   "lemma": "pei",
                   "pos": "verb",
-                  "meaning": "pei"
+                  "meaning": "for the / through the"
                 },
                 {
                   "word": "tristi",
@@ -4769,7 +4769,7 @@ export const rigolettoAct1: Act = {
                   "word": "clementi",
                   "lemma": "clemente",
                   "pos": "adjective",
-                  "meaning": "Clementi"
+                  "meaning": "merciful / lenient"
                 },
                 {
                   "word": "invero",
@@ -5407,10 +5407,10 @@ export const rigolettoAct1: Act = {
               "literal": "To set the dog on a dying lion",
               "tokens": [
                 {
-                  "word": "Sianciare",
-                  "lemma": "Sianciare",
+                  "word": "Slanciare",
+                  "lemma": "slanciare",
                   "pos": "noun",
-                  "meaning": "Sianciare"
+                  "meaning": "to hurl / launch"
                 },
                 {
                   "word": "il",
@@ -5459,7 +5459,7 @@ export const rigolettoAct1: Act = {
                   "word": "vile",
                   "lemma": "vile",
                   "pos": "verb",
-                  "meaning": "vile"
+                  "meaning": "cowardly / base"
                 },
                 {
                   "word": "o",
@@ -6808,7 +6808,7 @@ export const rigolettoAct1: Act = {
                   "word": "oprar",
                   "lemma": "oprare",
                   "pos": "verb",
-                  "meaning": "oprar"
+                  "meaning": "to act"
                 }
               ]
             }
@@ -7622,10 +7622,10 @@ export const rigolettoAct1: Act = {
                   "meaning": "laughs"
                 },
                 {
-                  "word": "ci",
-                  "lemma": "ci",
+                  "word": "ei",
+                  "lemma": "ei",
                   "pos": "pronoun",
-                  "meaning": "us / to-us / there"
+                  "meaning": "he (literary)"
                 },
                 {
                   "word": "quel",
@@ -8784,7 +8784,7 @@ export const rigolettoAct1: Act = {
                   "word": "ange",
                   "lemma": "ange",
                   "pos": "noun",
-                  "meaning": "ange"
+                  "meaning": "torments / distresses"
                 },
                 {
                   "word": "tanto",
@@ -10010,7 +10010,7 @@ export const rigolettoAct1: Act = {
                   "word": "asti",
                   "lemma": "astio",
                   "pos": "noun",
-                  "meaning": "asti"
+                  "meaning": "grudges / resentments"
                 }
               ]
             },
@@ -10594,7 +10594,7 @@ export const rigolettoAct1: Act = {
                   "word": "Potrien",
                   "lemma": "Potrien",
                   "pos": "noun",
-                  "meaning": "Potrien"
+                  "meaning": "they could"
                 },
                 {
                   "word": "seguirla",
@@ -11679,7 +11679,7 @@ export const rigolettoAct1: Act = {
                   "word": "confi",
                   "lemma": "confi",
                   "pos": "noun",
-                  "meaning": "confi"
+                  "meaning": "I confide (cutoff)"
                 }
               ]
             },
@@ -11748,7 +11748,7 @@ export const rigolettoAct1: Act = {
                   "word": "novel",
                   "lemma": "novel",
                   "pos": "noun",
-                  "meaning": "novel"
+                  "meaning": "new"
                 },
                 {
                   "word": "sospetto",
@@ -12610,10 +12610,10 @@ export const rigolettoAct1: Act = {
                   "meaning": "tell him"
                 },
                 {
-                  "word": "Uodiate",
-                  "lemma": "Uodiate",
-                  "pos": "noun",
-                  "meaning": "Hey"
+                  "word": "L'odiate",
+                  "lemma": "odiare",
+                  "pos": "verb",
+                  "meaning": "do you hate him"
                 },
                 {
                   "word": "dunque",
@@ -13421,10 +13421,10 @@ export const rigolettoAct1: Act = {
               "literal": "I love you.",
               "tokens": [
                 {
-                  "word": "lo",
-                  "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "word": "Io",
+                  "lemma": "io",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "t",
@@ -14627,7 +14627,7 @@ export const rigolettoAct1: Act = {
                   "word": "ite",
                   "lemma": "ite",
                   "pos": "noun",
-                  "meaning": "ite"
+                  "meaning": "go! (plural imperative)"
                 }
               ]
             }
@@ -14988,10 +14988,10 @@ export const rigolettoAct1: Act = {
                   "meaning": "door / gate"
                 },
                 {
-                  "word": "ondè",
-                  "lemma": "ondè",
-                  "pos": "noun",
-                  "meaning": "so"
+                  "word": "ond'è",
+                  "lemma": "onde + essere",
+                  "pos": "conjunction",
+                  "meaning": "whence / through which ... has"
                 },
                 {
                   "word": "partito",
@@ -15318,7 +15318,7 @@ export const rigolettoAct1: Act = {
                   "word": "fin",
                   "lemma": "fin",
                   "pos": "noun",
-                  "meaning": "fin"
+                  "meaning": "end / until"
                 },
                 {
                   "word": "l",
@@ -16504,7 +16504,7 @@ export const rigolettoAct1: Act = {
                   "word": "dee",
                   "lemma": "dea",
                   "pos": "noun",
-                  "meaning": "dee"
+                  "meaning": "must"
                 },
                 {
                   "word": "mancarci",
@@ -16847,7 +16847,7 @@ export const rigolettoAct1: Act = {
                   "word": "Terrai",
                   "lemma": "tenere",
                   "pos": "verb",
-                  "meaning": "Terrai"
+                  "meaning": "you will hold"
                 },
                 {
                   "word": "la",
@@ -17133,7 +17133,7 @@ export const rigolettoAct1: Act = {
                   "word": "Cheti",
                   "lemma": "cheto",
                   "pos": "adjective",
-                  "meaning": "Cheti"
+                  "meaning": "quiet / silent"
                 },
                 {
                   "word": "cheti",
@@ -17448,7 +17448,7 @@ export const rigolettoAct1: Act = {
                   "word": "Aita",
                   "lemma": "aitare",
                   "pos": "verb",
-                  "meaning": "Aita"
+                  "meaning": "help!"
                 }
               ]
             }
@@ -17475,7 +17475,7 @@ export const rigolettoAct1: Act = {
                   "word": "han",
                   "lemma": "han",
                   "pos": "noun",
-                  "meaning": "han"
+                  "meaning": "they have"
                 },
                 {
                   "word": "finito",

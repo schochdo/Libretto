@@ -9483,10 +9483,10 @@ export const donPasqualeAct2: Act = {
               "literal": "Me? You!",
               "tokens": [
                 {
-                  "word": "lo",
-                  "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "word": "Io",
+                  "lemma": "io",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "Voi",
@@ -12236,10 +12236,10 @@ export const donPasqualeAct2: Act = {
               "literal": "Me? You're the only crazy one here!",
               "tokens": [
                 {
-                  "word": "lo",
-                  "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "word": "Io",
+                  "lemma": "io",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "Voi",
@@ -12273,10 +12273,10 @@ export const donPasqualeAct2: Act = {
               "literal": "I am the master of this house...",
               "tokens": [
                 {
-                  "word": "lo",
-                  "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "word": "Io",
+                  "lemma": "io",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "sono",

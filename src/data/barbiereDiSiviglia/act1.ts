@@ -7508,10 +7508,10 @@ export const barbiereDiSivigliaAct1: Act = {
               "literal": "I do not see it.",
               "tokens": [
                 {
-                  "word": "lo",
-                  "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "word": "Io",
+                  "lemma": "io",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "non",
@@ -9476,10 +9476,10 @@ export const barbiereDiSivigliaAct1: Act = {
               "literal": "I? No, my lord; you yourself must...",
               "tokens": [
                 {
-                  "word": "lo",
-                  "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "word": "Io",
+                  "lemma": "io",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "no",
@@ -32077,10 +32077,10 @@ export const barbiereDiSivigliaAct1: Act = {
               "literal": "I came here, my lord,",
               "tokens": [
                 {
-                  "word": "lo",
-                  "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "word": "Io",
+                  "lemma": "io",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "qua",
@@ -32463,10 +32463,10 @@ export const barbiereDiSivigliaAct1: Act = {
               "literal": "Me under arrest?",
               "tokens": [
                 {
-                  "word": "lo",
-                  "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "word": "Io",
+                  "lemma": "io",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "in",
@@ -32601,12 +32601,6 @@ export const barbiereDiSivigliaAct1: Act = {
                   "lemma": "gli",
                   "pos": "particle",
                   "meaning": "to-him / the"
-                },
-                {
-                  "word": "dì",
-                  "lemma": "dì",
-                  "pos": "noun",
-                  "meaning": "day / say!"
                 },
                 {
                   "word": "a",

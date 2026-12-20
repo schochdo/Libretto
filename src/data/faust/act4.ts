@@ -4272,12 +4272,6 @@ export const faustAct4: Act = {
                   "lemma": "laisser",
                   "pos": "verb",
                   "meaning": "leave me / let me (laisser + moi)"
-                },
-                {
-                  "word": "laisse-moi",
-                  "lemma": "laisser",
-                  "pos": "verb",
-                  "meaning": "leave me / let me (laisser + moi)"
                 }
               ]
             }

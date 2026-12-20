@@ -459,22 +459,27 @@ export const fidelioAct1: Act = {
             },
             {
               "id": "a1_s1_c7_l4",
-              "original": "ich habe zum",
-              "literal": "I've chosen you",
+              "original": "ich habe zum Weib dich gewählet, verstehst du?",
+              "literal": "I have chosen you as my wife, do you understand?",
               "tokens": [
                 {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "habe",
+                  "lemma": "haben",
+                  "pos": "verb",
+                  "meaning": "have"
+                },
+                {
                   "word": "zum",
-                  "lemma": "zu",
+                  "lemma": "zu + dem",
                   "pos": "preposition",
-                  "meaning": "to"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c7_l5",
-              "original": "Weib dich gewählet, verstehst du?",
-              "literal": "to be my wife, do you understand?",
-              "tokens": [
+                  "meaning": "as / to (be)"
+                },
                 {
                   "word": "Weib",
                   "lemma": "Weib",
@@ -491,14 +496,19 @@ export const fidelioAct1: Act = {
                   "word": "gewählet",
                   "lemma": "wählen",
                   "pos": "verb",
-                  "meaning": "chosen",
-                  "notes": "Poetic past participle form of wählen."
+                  "meaning": "chosen"
                 },
                 {
                   "word": "verstehst",
                   "lemma": "verstehen",
                   "pos": "verb",
                   "meaning": "understand"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
                 }
               ],
               "grammarNote": "Perfect tense: 'habe ... gewählet'."
@@ -513,13 +523,37 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s1_c8_l1",
               "original": "Das ist ja doch klar.",
-              "literal": "Well, that much is obvious.",
+              "literal": "That is indeed clear.",
               "tokens": [
+                {
+                  "word": "Das",
+                  "lemma": "das",
+                  "pos": "pronoun",
+                  "meaning": "that"
+                },
+                {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "ja",
+                  "lemma": "ja",
+                  "pos": "particle",
+                  "meaning": "indeed / after all (modal particle)"
+                },
+                {
+                  "word": "doch",
+                  "lemma": "doch",
+                  "pos": "particle",
+                  "meaning": "surely / though (modal particle)"
+                },
                 {
                   "word": "klar",
                   "lemma": "klar",
                   "pos": "adjective",
-                  "meaning": "clear / evident"
+                  "meaning": "clear"
                 }
               ]
             }
@@ -533,21 +567,50 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s1_c9_l1",
               "original": "Und wenn mir dein Jawort nicht fehlet,",
-              "literal": "And if you just say yes to me,",
+              "literal": "And if your consent is not lacking to me,",
               "tokens": [
+                {
+                  "word": "Und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "wenn",
+                  "lemma": "wenn",
+                  "pos": "conjunction",
+                  "meaning": "if"
+                },
+                {
+                  "word": "mir",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "to me"
+                },
+                {
+                  "word": "dein",
+                  "lemma": "dein",
+                  "pos": "pronoun",
+                  "meaning": "your"
+                },
                 {
                   "word": "Jawort",
                   "lemma": "Jawort",
                   "pos": "noun",
-                  "meaning": "consent / saying yes to marriage",
+                  "meaning": "consent / yes",
                   "notes": "Compound noun: ja + Wort."
+                },
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "adverb",
+                  "meaning": "not"
                 },
                 {
                   "word": "fehlet",
                   "lemma": "fehlen",
                   "pos": "verb",
-                  "meaning": "lacks / is missing",
-                  "notes": "Archaic third-person ending '-et'."
+                  "meaning": "is lacking"
                 }
               ],
               "grammarNote": "Subordinate clause word order after 'wenn'."
@@ -1462,8 +1525,8 @@ export const fidelioAct1: Act = {
           "lines": [
             {
               "id": "a1_s1_c32_l1",
-              "original": "Der arme Jaquino dauert mich beinahe. Kann ich es",
-              "literal": "I almost feel sorry for poor Jaquino. Can I",
+              "original": "Der arme Jaquino dauert mich beinahe. Kann ich es aber ändern? Ich war ihm sonst recht gut, da kam",
+              "literal": "I almost feel sorry for poor Jaquino. Can I help it, though? I used to be quite fond of him, then",
               "tokens": [
                 {
                   "word": "Der",
@@ -1488,14 +1551,7 @@ export const fidelioAct1: Act = {
                   "lemma": "ich",
                   "pos": "pronoun",
                   "meaning": "me (acc.)"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c32_l2",
-              "original": "aber ändern? Ich war ihm sonst recht gut, da kam",
-              "literal": "help it, though? I used to be quite fond of him, then",
-              "tokens": [
+                },
                 {
                   "word": "aber",
                   "lemma": "aber",
@@ -1530,8 +1586,8 @@ export const fidelioAct1: Act = {
             },
             {
               "id": "a1_s1_c32_l3",
-              "original": "Fidelio in unser Haus und seit der Zeit ist alles in",
-              "literal": "Fidelio came into our house, and since then everything inside",
+              "original": "Fidelio in unser Haus und seit der Zeit ist alles in mir und um mich verändert.",
+              "literal": "Fidelio came into our house, and since then everything inside me and around me has changed.",
               "tokens": [
                 {
                   "word": "in",
@@ -1556,25 +1612,12 @@ export const fidelioAct1: Act = {
                   "lemma": "und",
                   "pos": "conjunction",
                   "meaning": "and"
-                }
-              ]
-            },
-            {
-              "id": "a1_s1_c32_l4",
-              "original": "mir und um mich verändert.",
-              "literal": "me and around me has changed.",
-              "tokens": [
+                },
                 {
                   "word": "mir",
                   "lemma": "ich",
                   "pos": "pronoun",
                   "meaning": "to-me (dat.)"
-                },
-                {
-                  "word": "und",
-                  "lemma": "und",
-                  "pos": "conjunction",
-                  "meaning": "and"
                 },
                 {
                   "word": "um",
@@ -2372,8 +2415,8 @@ export const fidelioAct1: Act = {
           "lines": [
             {
               "id": "a1_s2_c7_l1",
-              "original": "Ich muß gestehen, ich bin ein wenig ermüdet. Der",
-              "literal": "I have to admit, I am a little tired. The",
+              "original": "Ich muß gestehen, ich bin ein wenig ermüdet. Der Schmied hatte an den Ketten so lange auszubessern, daß ich glaubte, er würde nicht damit fertig werden.",
+              "literal": "I have to admit, I am a little tired. The blacksmith took so long repairing the chains that I thought he'd never get finished with them.",
               "tokens": [
                 {
                   "word": "Ich",
@@ -2398,14 +2441,7 @@ export const fidelioAct1: Act = {
                   "lemma": "sein",
                   "pos": "verb",
                   "meaning": "am"
-                }
-              ]
-            },
-            {
-              "id": "a1_s2_c7_l2",
-              "original": "Schmied hatte an den Ketten so lange",
-              "literal": "blacksmith took so long repairing",
-              "tokens": [
+                },
                 {
                   "word": "Schmied",
                   "lemma": "schmied",
@@ -2435,14 +2471,7 @@ export const fidelioAct1: Act = {
                   "lemma": "Kette",
                   "pos": "noun",
                   "meaning": "chains"
-                }
-              ]
-            },
-            {
-              "id": "a1_s2_c7_l3",
-              "original": "auszubessern, daß ich glaubte, er würde nicht damit",
-              "literal": "the chains that I thought he'd never",
-              "tokens": [
+                },
                 {
                   "word": "auszubessern",
                   "lemma": "auszubessern",
@@ -2456,24 +2485,11 @@ export const fidelioAct1: Act = {
                   "meaning": "that"
                 },
                 {
-                  "word": "ich",
-                  "lemma": "ich",
-                  "pos": "pronoun",
-                  "meaning": "I"
-                },
-                {
                   "word": "er",
                   "lemma": "er",
                   "pos": "pronoun",
                   "meaning": "he"
-                }
-              ]
-            },
-            {
-              "id": "a1_s2_c7_l4",
-              "original": "fertig werden.",
-              "literal": "get finished with them.",
-              "tokens": [
+                },
                 {
                   "word": "werden",
                   "lemma": "werden",
@@ -2535,8 +2551,8 @@ export const fidelioAct1: Act = {
           "lines": [
             {
               "id": "a1_s2_c9_l1",
-              "original": "Gewiß, recht gut und stark. Keiner der Gefangenen",
-              "literal": "Yes, very solid and strong. None of the prisoners",
+              "original": "Gewiß, recht gut und stark. Keiner der Gefangenen wird sie zerbrechen.",
+              "literal": "Yes, very solid and strong. None of the prisoners will break them.",
               "tokens": [
                 {
                   "word": "Gewiß",
@@ -2567,14 +2583,7 @@ export const fidelioAct1: Act = {
                   "lemma": "stark",
                   "pos": "adjective",
                   "meaning": "strong"
-                }
-              ]
-            },
-            {
-              "id": "a1_s2_c9_l2",
-              "original": "wird sie zerbrechen.",
-              "literal": "will break them.",
-              "tokens": [
+                },
                 {
                   "word": "wird",
                   "lemma": "werden",
@@ -2620,8 +2629,8 @@ export const fidelioAct1: Act = {
           "lines": [
             {
               "id": "a1_s2_c11_l1",
-              "original": "Der Schelm gibt sich alle Mühe, offenbar meiner",
-              "literal": "The rascal puts in every effort, clearly on account of my",
+              "original": "Der Schelm gibt sich alle Mühe, offenbar meiner Marzelline wegen.",
+              "literal": "The rascal puts in every effort, clearly on account of my Marzelline.",
               "tokens": [
                 {
                   "word": "Der",
@@ -2646,14 +2655,7 @@ export const fidelioAct1: Act = {
                   "lemma": "all",
                   "pos": "verb",
                   "meaning": "all"
-                }
-              ]
-            },
-            {
-              "id": "a1_s2_c11_l2",
-              "original": "Marzelline wegen.",
-              "literal": "Marzelline.",
-              "tokens": [
+                },
                 {
                   "word": "wegen",
                   "lemma": "wegen",
@@ -2744,12 +2746,6 @@ export const fidelioAct1: Act = {
               "literal": "And I grow fonder of you every day;",
               "tokens": [
                 {
-                  "word": "sein",
-                  "lemma": "sein",
-                  "pos": "verb",
-                  "meaning": "to be"
-                },
-                {
                   "word": "Ich",
                   "lemma": "ich",
                   "pos": "pronoun",
@@ -2774,18 +2770,6 @@ export const fidelioAct1: Act = {
               "original": "und sei versichert, dein Lohn soll auch nicht ausbleiben.",
               "literal": "and rest assured, your reward won't fail to come either.",
               "tokens": [
-                {
-                  "word": "Tage",
-                  "lemma": "Tag",
-                  "pos": "noun",
-                  "meaning": "days"
-                },
-                {
-                  "word": "lieber",
-                  "lemma": "lieb",
-                  "pos": "adverb",
-                  "meaning": "rather / dearer"
-                },
                 {
                   "word": "und",
                   "lemma": "und",
@@ -3336,8 +3320,8 @@ export const fidelioAct1: Act = {
           "lines": [
             {
               "id": "a1_s3_c6_l1",
-              "original": "Höre, Fidelio, weißt du, was ich tue? Ich, ich, mache",
-              "literal": "Listen, Fidelio, do you know what I'm going to do? I—I'm going to make",
+              "original": "Höre, Fidelio, weißt du, was ich tue? Ich, ich, mache dich zu meinem Tochtermann!",
+              "literal": "Listen, Fidelio, do you know what I'm going to do? I—I'm going to make you my son-in-law!",
               "tokens": [
                 {
                   "word": "Höre",
@@ -3362,14 +3346,7 @@ export const fidelioAct1: Act = {
                   "lemma": "was",
                   "pos": "pronoun",
                   "meaning": "what"
-                }
-              ]
-            },
-            {
-              "id": "a1_s3_c6_l2",
-              "original": "dich zu meinem Tochtermann!",
-              "literal": "you my son-in-law!",
-              "tokens": [
+                },
                 {
                   "word": "dich",
                   "lemma": "du",
@@ -3392,8 +3369,8 @@ export const fidelioAct1: Act = {
             },
             {
               "id": "a1_s3_c6_l3",
-              "original": "Nun, meine Kinder, ihr habt euch doch recht herzlich",
-              "literal": "Well, my children, you're truly very fond of each other,",
+              "original": "Nun, meine Kinder, ihr habt euch doch recht herzlich lieb, nicht wahr? Aber das ist noch nicht alles, was zu einer guten, vergnügten Haushaltung gehört; man braucht auch ...",
+              "literal": "Well, my children, you're truly very fond of each other, aren't you? But that's not all it takes for a good, cheerful household; you also need...",
               "tokens": [
                 {
                   "word": "Nun",
@@ -3424,14 +3401,7 @@ export const fidelioAct1: Act = {
                   "lemma": "haben",
                   "pos": "verb",
                   "meaning": "have (pl.)"
-                }
-              ]
-            },
-            {
-              "id": "a1_s3_c6_l4",
-              "original": "lieb, nicht wahr? Aber das ist noch nicht alles, was",
-              "literal": "aren't you? But that's not all it takes",
-              "tokens": [
+                },
                 {
                   "word": "nicht",
                   "lemma": "nicht",
@@ -3455,14 +3425,7 @@ export const fidelioAct1: Act = {
                   "lemma": "der",
                   "pos": "verb",
                   "meaning": "the (neut.) / that"
-                }
-              ]
-            },
-            {
-              "id": "a1_s3_c6_l5",
-              "original": "zu einer guten, vergnügten Haushaltung gehört; man",
-              "literal": "for a good, cheerful household; you",
-              "tokens": [
+                },
                 {
                   "word": "zu",
                   "lemma": "zu",
@@ -3474,14 +3437,7 @@ export const fidelioAct1: Act = {
                   "lemma": "ein",
                   "pos": "verb",
                   "meaning": "of-a / to-a"
-                }
-              ]
-            },
-            {
-              "id": "a1_s3_c6_l6",
-              "original": "braucht auch ...",
-              "literal": "also need...",
-              "tokens": [
+                },
                 {
                   "word": "auch",
                   "lemma": "auch",
@@ -3523,7 +3479,7 @@ export const fidelioAct1: Act = {
                   "word": "Gold",
                   "lemma": "Gold",
                   "pos": "noun",
-                  "meaning": "Gold"
+                  "meaning": "gold"
                 },
                 {
                   "word": "beineben",
@@ -4137,8 +4093,8 @@ export const fidelioAct1: Act = {
             },
             {
               "id": "a1_s4_c2_l2",
-              "original": "ich behaupte, daß die Vereinigung zweier gleichgestimmter Herzen",
-              "literal": "maintain that the union of two like-minded hearts",
+              "original": "ich behaupte, daß die Vereinigung zweier gleichgestimmter Herzen die Quelle des wahren ehelichen Glücks ist.",
+              "literal": "maintain that the union of two like-minded hearts is the source of true married happiness.",
               "tokens": [
                 {
                   "word": "ich",
@@ -4157,25 +4113,6 @@ export const fidelioAct1: Act = {
                   "lemma": "der",
                   "pos": "verb",
                   "meaning": "the (fem. / plur.)"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c2_l3",
-              "original": "die Quelle des wahren ehelichen Glücks ist.",
-              "literal": "is the source of true married happiness.",
-              "tokens": [
-                {
-                  "word": "Herzen",
-                  "lemma": "Herz",
-                  "pos": "noun",
-                  "meaning": "heart (dat.) / hearts"
-                },
-                {
-                  "word": "die",
-                  "lemma": "der",
-                  "pos": "verb",
-                  "meaning": "the (fem. / plur.)"
                 },
                 {
                   "word": "des",
@@ -4187,15 +4124,9 @@ export const fidelioAct1: Act = {
             },
             {
               "id": "a1_s4_c2_l4",
-              "original": "Glückes ist. O, dieses Glück muß der größte Schatz",
-              "literal": "Oh, this happiness must be the greatest treasure",
+              "original": "O, dieses Glück muß der größte Schatz auf Erden sein! Freilich gibt es noch etwas, das mir nicht minder kostbar wäre, aber mit Kummer sehe ich, daß ich es trotz aller meiner Bemühungen nicht erhalten werde.",
+              "literal": "Oh, this happiness must be the greatest treasure on earth! Still, there is one more thing that would be no less precious to me, yet to my sorrow I see that despite all my efforts, I won't be granted it.",
               "tokens": [
-                {
-                  "word": "ist",
-                  "lemma": "sein",
-                  "pos": "verb",
-                  "meaning": "is"
-                },
                 {
                   "word": "dieses",
                   "lemma": "dieser",
@@ -4207,14 +4138,7 @@ export const fidelioAct1: Act = {
                   "lemma": "Glück",
                   "pos": "noun",
                   "meaning": "fortune / happiness"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c2_l5",
-              "original": "auf Erden sein! Freilich gibt es noch etwas, das mir",
-              "literal": "on earth! Still, there is one more thing that would be",
-              "tokens": [
+                },
                 {
                   "word": "auf",
                   "lemma": "auf",
@@ -4238,14 +4162,7 @@ export const fidelioAct1: Act = {
                   "lemma": "geben",
                   "pos": "verb",
                   "meaning": "gives"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c2_l6",
-              "original": "nicht minder kostbar wäre, aber mit Kummer sehe",
-              "literal": "no less precious to me, yet to my sorrow I see",
-              "tokens": [
+                },
                 {
                   "word": "nicht",
                   "lemma": "nicht",
@@ -4275,14 +4192,7 @@ export const fidelioAct1: Act = {
                   "lemma": "aber",
                   "pos": "conjunction",
                   "meaning": "but / however"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c2_l7",
-              "original": "ich, daß ich es trotz aller meiner Bemühungen nicht",
-              "literal": "that despite all my efforts, I won't",
-              "tokens": [
+                },
                 {
                   "word": "ich",
                   "lemma": "ich",
@@ -4296,12 +4206,6 @@ export const fidelioAct1: Act = {
                   "meaning": "that"
                 },
                 {
-                  "word": "ich",
-                  "lemma": "ich",
-                  "pos": "pronoun",
-                  "meaning": "I"
-                },
-                {
                   "word": "es",
                   "lemma": "es",
                   "pos": "pronoun",
@@ -4312,14 +4216,7 @@ export const fidelioAct1: Act = {
                   "lemma": "trotz",
                   "pos": "preposition",
                   "meaning": "despite / in-spite-of"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c2_l8",
-              "original": "erhalten werde.",
-              "literal": "be granted it.",
-              "tokens": [
+                },
                 {
                   "word": "werde",
                   "lemma": "werden",
@@ -4443,8 +4340,8 @@ export const fidelioAct1: Act = {
             },
             {
               "id": "a1_s4_c4_l3",
-              "original": "Gewölben dieses Schloßes ganz außer Atem und",
-              "literal": "vaults of this castle completely out of breath and",
+              "original": "Gewölben dieses Schloßes ganz außer Atem und ermattet zurückkommen. Warum erlaubt Ihr mir nicht, Euch dahin zu begleiten? Es wäre mir so lieb,",
+              "literal": "vaults of this castle completely out of breath and exhausted. Why won't you allow me to go down there with you? I would be so glad",
               "tokens": [
                 {
                   "word": "dieses",
@@ -4463,14 +4360,7 @@ export const fidelioAct1: Act = {
                   "lemma": "außer",
                   "pos": "preposition",
                   "meaning": "except / outside"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c4_l4",
-              "original": "ermattet zurückkommen. Warum erlaubt Ihr mir",
-              "literal": "exhausted. Why won't you allow me",
-              "tokens": [
+                },
                 {
                   "word": "Warum",
                   "lemma": "warum",
@@ -4482,14 +4372,7 @@ export const fidelioAct1: Act = {
                   "lemma": "ihr",
                   "pos": "pronoun",
                   "meaning": "you / her / their"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c4_l5",
-              "original": "nicht, Euch dahin zu begleiten? Es wäre mir so lieb,",
-              "literal": "to go down there with you? I would be so glad",
-              "tokens": [
+                },
                 {
                   "word": "nicht",
                   "lemma": "nicht",
@@ -4512,8 +4395,8 @@ export const fidelioAct1: Act = {
             },
             {
               "id": "a1_s4_c4_l6",
-              "original": "wenn ich Euch bei Eurer Arbeit helfen und Eure",
-              "literal": "if I could help you with your work and share",
+              "original": "wenn ich Euch bei Eurer Arbeit helfen und Eure Beschwerden teilen könnte.",
+              "literal": "if I could help you with your work and share your burdens.",
               "tokens": [
                 {
                   "word": "wenn",
@@ -4538,14 +4421,7 @@ export const fidelioAct1: Act = {
                   "lemma": "bei",
                   "pos": "preposition",
                   "meaning": "at / near / with"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c4_l7",
-              "original": "Beschwerden teilen könnte.",
-              "literal": "your burdens.",
-              "tokens": [
+                },
                 {
                   "word": "Beschwerden",
                   "lemma": "beschwerden",
@@ -4606,8 +4482,8 @@ export const fidelioAct1: Act = {
             },
             {
               "id": "a1_s4_c5_l2",
-              "original": "niemanden, wer es auch sein möge, zu den",
-              "literal": "not to let anyone, whoever it may be, near the",
+              "original": "niemanden, wer es auch sein möge, zu den Staatsgefangenen zu lassen. Auch gibt es ein Gewölbe, in das ich dich wohl nie werde führen dürfen,",
+              "literal": "not to let anyone, whoever it may be, near the state prisoners. And there is one vault where I'll probably never be allowed to take you,",
               "tokens": [
                 {
                   "word": "wer",
@@ -4632,14 +4508,7 @@ export const fidelioAct1: Act = {
                   "lemma": "sein",
                   "pos": "verb",
                   "meaning": "to be"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c5_l3",
-              "original": "Staatsgefangenen zu lassen. Auch gibt es ein",
-              "literal": "state prisoners. And there is one",
-              "tokens": [
+                },
                 {
                   "word": "zu",
                   "lemma": "zu",
@@ -4653,24 +4522,11 @@ export const fidelioAct1: Act = {
                   "meaning": "to let / leave"
                 },
                 {
-                  "word": "Auch",
-                  "lemma": "auch",
-                  "pos": "adverb",
-                  "meaning": "also / even"
-                },
-                {
                   "word": "gibt",
                   "lemma": "geben",
                   "pos": "verb",
                   "meaning": "gives"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c5_l4",
-              "original": "Gewölbe, in das ich dich wohl nie werde führen dürfen,",
-              "literal": "vault where I'll probably never be allowed to take you,",
-              "tokens": [
+                },
                 {
                   "word": "in",
                   "lemma": "in",
@@ -4877,8 +4733,8 @@ export const fidelioAct1: Act = {
           "lines": [
             {
               "id": "a1_s4_c10_l1",
-              "original": "Zwei Jahre, sagt Ihr? Er muß ein großer Verbrecher",
-              "literal": "Two years, you say? He must be a terrible criminal",
+              "original": "Zwei Jahre, sagt Ihr? Er muß ein großer Verbrecher sein!",
+              "literal": "Two years, you say? He must be a terrible criminal then!",
               "tokens": [
                 {
                   "word": "Zwei",
@@ -4909,14 +4765,7 @@ export const fidelioAct1: Act = {
                   "lemma": "er",
                   "pos": "pronoun",
                   "meaning": "he"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c10_l2",
-              "original": "sein!",
-              "literal": "then!",
-              "tokens": [
+                },
                 {
                   "word": "sein",
                   "lemma": "sein",
@@ -4963,12 +4812,6 @@ export const fidelioAct1: Act = {
               "literal": "Well, he won't trouble me much longer; he can't live much longer.",
               "tokens": [
                 {
-                  "word": "auf",
-                  "lemma": "auf",
-                  "pos": "preposition",
-                  "meaning": "on / upon"
-                },
-                {
                   "word": "Nun",
                   "lemma": "nun",
                   "pos": "adverb",
@@ -4980,7 +4823,14 @@ export const fidelioAct1: Act = {
               "id": "a1_s4_c11_l4",
               "original": "dauern.",
               "literal": "last.",
-              "tokens": []
+              "tokens": [
+                {
+                  "word": "dauern",
+                  "lemma": "dauern",
+                  "pos": "verb",
+                  "meaning": "to last / endure"
+                }
+              ]
             }
           ]
         },
@@ -5056,7 +4906,20 @@ export const fidelioAct1: Act = {
               "id": "a1_s4_c13_l2",
               "original": "Strafe verdient?",
               "literal": "punishment?",
-              "tokens": []
+              "tokens": [
+                {
+                  "word": "Strafe",
+                  "lemma": "Strafe",
+                  "pos": "noun",
+                  "meaning": "punishment"
+                },
+                {
+                  "word": "verdient",
+                  "lemma": "verdienen",
+                  "pos": "verb",
+                  "meaning": "deserved"
+                }
+              ]
             }
           ]
         },
@@ -5067,8 +4930,8 @@ export const fidelioAct1: Act = {
           "lines": [
             {
               "id": "a1_s4_c14_l1",
-              "original": "Seit einem Monat schon muß ich auf Pizarros Befehl",
-              "literal": "For a month now, on Pizarro's orders, I've had to",
+              "original": "Seit einem Monat schon muß ich auf Pizarros Befehl seine Portion kleiner machen. Jetzt hat er binnen vierundzwanzig Stunden nicht mehr als zwei Unzen schwarzes Brot und eine halbe Maß Wasser; kein Licht, kein Stroh, nichts, nichts!",
+              "literal": "For a month now, on Pizarro's orders, I've had to cut down his rations. Now, in twenty-four hours, he gets no more than two ounces of black bread and half a pint of water; no light, no straw, nothing, nothing!",
               "tokens": [
                 {
                   "word": "Seit",
@@ -5093,14 +4956,7 @@ export const fidelioAct1: Act = {
                   "lemma": "müssen",
                   "pos": "verb",
                   "meaning": "must"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c14_l2",
-              "original": "seine Portion kleiner machen. Jetzt hat er binnen",
-              "literal": "cut down his rations. Now, in twenty-four",
-              "tokens": [
+                },
                 {
                   "word": "seine",
                   "lemma": "sein",
@@ -5124,14 +4980,7 @@ export const fidelioAct1: Act = {
                   "lemma": "jetzt",
                   "pos": "adverb",
                   "meaning": "now"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c14_l3",
-              "original": "vierundzwanzig Stunden nicht mehr als zwei Unzen",
-              "literal": "hours, he gets no more than two ounces",
-              "tokens": [
+                },
                 {
                   "word": "nicht",
                   "lemma": "nicht",
@@ -5149,14 +4998,7 @@ export const fidelioAct1: Act = {
                   "lemma": "als",
                   "pos": "conjunction",
                   "meaning": "as / than / when"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c14_l4",
-              "original": "schwarzes Brot und eine halbe Maß Wasser; kein",
-              "literal": "of black bread and half a pint of water; no",
-              "tokens": [
+                },
                 {
                   "word": "Brot",
                   "lemma": "Brot",
@@ -5174,14 +5016,7 @@ export const fidelioAct1: Act = {
                   "lemma": "ein",
                   "pos": "verb",
                   "meaning": "a / an (fem.)"
-                }
-              ]
-            },
-            {
-              "id": "a1_s4_c14_l5",
-              "original": "Licht, kein Stroh, nichts, nichts!",
-              "literal": "light, no straw, nothing, nothing!",
-              "tokens": [
+                },
                 {
                   "word": "Licht",
                   "lemma": "Licht",
@@ -5193,12 +5028,6 @@ export const fidelioAct1: Act = {
                   "lemma": "kein",
                   "pos": "verb",
                   "meaning": "no / none"
-                },
-                {
-                  "word": "nichts",
-                  "lemma": "nichts",
-                  "pos": "pronoun",
-                  "meaning": "nothing"
                 },
                 {
                   "word": "nichts",
@@ -6797,8 +6626,8 @@ export const fidelioAct1: Act = {
             },
             {
               "id": "a1_s6_c4_l3",
-              "original": "„Ich gebe Ihnen Nachricht, daß der Minister in",
-              "literal": "\"I am writing to inform you that the Minister has",
+              "original": "„Ich gebe Ihnen Nachricht, daß der Minister in Erfahrung gebracht hat, daß die Staatsgefängnisse,",
+              "literal": "\"I am writing to inform you that the Minister has learned that the state prisons",
               "tokens": [
                 {
                   "word": "Ich",
@@ -6823,14 +6652,7 @@ export const fidelioAct1: Act = {
                   "lemma": "daß",
                   "pos": "conjunction",
                   "meaning": "that"
-                }
-              ]
-            },
-            {
-              "id": "a1_s6_c4_l4",
-              "original": "Erfahrung gebracht hat, daß die Staatsgefängnisse,",
-              "literal": "learned that the state prisons",
-              "tokens": [
+                },
                 {
                   "word": "gebracht",
                   "lemma": "bringen",
@@ -6842,12 +6664,6 @@ export const fidelioAct1: Act = {
                   "lemma": "haben",
                   "pos": "verb",
                   "meaning": "has"
-                },
-                {
-                  "word": "daß",
-                  "lemma": "daß",
-                  "pos": "conjunction",
-                  "meaning": "that"
                 },
                 {
                   "word": "die",
@@ -6872,8 +6688,8 @@ export const fidelioAct1: Act = {
             },
             {
               "id": "a1_s6_c4_l6",
-              "original": "Gewalt enthalten. Er reist morgen ab, um Sie mit",
-              "literal": "power. He is setting out tomorrow to surprise you with",
+              "original": "Gewalt enthalten. Er reist morgen ab, um Sie mit einer Untersuchung zu überraschen. Seien Sie auf Ihrer Hut und suchen Sie sich sicherzustellen.\"",
+              "literal": "power. He is setting out tomorrow to surprise you with an inspection. Be on your guard and see to your own safety.\"",
               "tokens": [
                 {
                   "word": "Er",
@@ -6886,14 +6702,7 @@ export const fidelioAct1: Act = {
                   "lemma": "morgen",
                   "pos": "adverb",
                   "meaning": "tomorrow"
-                }
-              ]
-            },
-            {
-              "id": "a1_s6_c4_l7",
-              "original": "einer Untersuchung zu überraschen. Seien Sie auf",
-              "literal": "an inspection. Be on",
-              "tokens": [
+                },
                 {
                   "word": "einer",
                   "lemma": "ein",
@@ -6917,14 +6726,7 @@ export const fidelioAct1: Act = {
                   "lemma": "sein",
                   "pos": "verb",
                   "meaning": "Be"
-                }
-              ]
-            },
-            {
-              "id": "a1_s6_c4_l8",
-              "original": "Ihrer Hut und suchen Sie sich sicherzustellen.\"",
-              "literal": "your guard and see to your own safety.\"",
-              "tokens": [
+                },
                 {
                   "word": "Hut",
                   "lemma": "hut",
@@ -6947,8 +6749,8 @@ export const fidelioAct1: Act = {
             },
             {
               "id": "a1_s6_c4_l9",
-              "original": "Gott, wenn er entdeckte, daß ich diesen Florestan in",
-              "literal": "God, if he discovered that I have this Florestan",
+              "original": "Gott, wenn er entdeckte, daß ich diesen Florestan in Ketten liegen habe, den er längst tot glaubt, der so oft meine Rache reizte! Doch es gibt ein Mittel! Eine kühne Tat kann alle Besorgnisse zerstreuen!",
+              "literal": "God, if he discovered that I have this Florestan lying in chains—whom he's long believed dead, and who provoked my vengeance so often! Yet there is a way! One bold stroke can scatter all my worries!",
               "tokens": [
                 {
                   "word": "Gott",
@@ -6973,14 +6775,7 @@ export const fidelioAct1: Act = {
                   "lemma": "daß",
                   "pos": "conjunction",
                   "meaning": "that"
-                }
-              ]
-            },
-            {
-              "id": "a1_s6_c4_l10",
-              "original": "Ketten liegen habe, den er längst tot glaubt, der so",
-              "literal": "lying in chains—whom he's long believed dead, and who",
-              "tokens": [
+                },
                 {
                   "word": "Ketten",
                   "lemma": "Kette",
@@ -7005,19 +6800,6 @@ export const fidelioAct1: Act = {
                   "pos": "verb",
                   "meaning": "the (masc. acc. / plur. dat.)"
                 },
-                {
-                  "word": "er",
-                  "lemma": "er",
-                  "pos": "pronoun",
-                  "meaning": "he"
-                }
-              ]
-            },
-            {
-              "id": "a1_s6_c4_l11",
-              "original": "oft meine Rache reizte! Doch es gibt ein Mittel! Eine",
-              "literal": "provoked my vengeance so often! Yet there is a way! One",
-              "tokens": [
                 {
                   "word": "oft",
                   "lemma": "oft",
@@ -7047,14 +6829,7 @@ export const fidelioAct1: Act = {
                   "lemma": "doch",
                   "pos": "particle",
                   "meaning": "yet / nevertheless / indeed"
-                }
-              ]
-            },
-            {
-              "id": "a1_s6_c4_l12",
-              "original": "kühne Tat kann alle Besorgnisse zerstreuen!",
-              "literal": "bold stroke can scatter all my worries!",
-              "tokens": [
+                },
                 {
                   "word": "Tat",
                   "lemma": "Tat",
@@ -7894,8 +7669,8 @@ export const fidelioAct1: Act = {
             },
             {
               "id": "a1_s7_c5_l5",
-              "original": "Hauptmann, besteigen Sie mit einem Trompeter",
-              "literal": "Captain, climb the tower at once with a trumpeter.",
+              "original": "Hauptmann, besteigen Sie mit einem Trompeter sogleich den Turm. Sehen Sie mit der größten",
+              "literal": "Captain, climb the tower at once with a trumpeter. Watch the Seville road with the utmost",
               "tokens": [
                 {
                   "word": "Sie",
@@ -7914,14 +7689,7 @@ export const fidelioAct1: Act = {
                   "lemma": "ein",
                   "pos": "verb",
                   "meaning": "to-a (dat.)"
-                }
-              ]
-            },
-            {
-              "id": "a1_s7_c5_l6",
-              "original": "sogleich den Turm. Sehen Sie mit der größten",
-              "literal": "Watch the Seville road with the utmost",
-              "tokens": [
+                },
                 {
                   "word": "sogleich",
                   "lemma": "sogleich",
@@ -7945,19 +7713,13 @@ export const fidelioAct1: Act = {
                   "lemma": "sehen",
                   "pos": "verb",
                   "meaning": "to see"
-                },
-                {
-                  "word": "Sie",
-                  "lemma": "sie",
-                  "pos": "pronoun",
-                  "meaning": "she / they / you"
                 }
               ]
             },
             {
               "id": "a1_s7_c5_l7",
-              "original": "Achtsamkeit auf die Straße von Sevilla. Sobald Sie",
-              "literal": "attention. As soon as you",
+              "original": "Achtsamkeit auf die Straße von Sevilla. Sobald Sie einen Wagen von Reitern begleitet sehen, lassen Sie augenblicklich durch den Trompeter ein Signal geben.",
+              "literal": "attention. As soon as you see a carriage escorted by riders, have the trumpeter sound a signal immediately.",
               "tokens": [
                 {
                   "word": "auf",
@@ -7976,14 +7738,7 @@ export const fidelioAct1: Act = {
                   "lemma": "von",
                   "pos": "preposition",
                   "meaning": "from / of"
-                }
-              ]
-            },
-            {
-              "id": "a1_s7_c5_l8",
-              "original": "einen Wagen von Reitern begleitet sehen, lassen Sie",
-              "literal": "see a carriage escorted by riders, have",
-              "tokens": [
+                },
                 {
                   "word": "einen",
                   "lemma": "ein",
@@ -7996,19 +7751,6 @@ export const fidelioAct1: Act = {
                   "pos": "verb",
                   "meaning": "to dare / venture / wagon"
                 },
-                {
-                  "word": "von",
-                  "lemma": "von",
-                  "pos": "preposition",
-                  "meaning": "from / of"
-                }
-              ]
-            },
-            {
-              "id": "a1_s7_c5_l9",
-              "original": "augenblicklich durch den Trompeter ein Signal geben.",
-              "literal": "the trumpeter sound a signal immediately.",
-              "tokens": [
                 {
                   "word": "augenblicklich",
                   "lemma": "augenblicklich",
@@ -10132,10 +9874,10 @@ export const fidelioAct1: Act = {
                   "notes": "Substantivized adjective in vocative masculine."
                 },
                 {
-                  "word": "wohin",
-                  "lemma": "wohin",
+                  "word": "hin",
+                  "lemma": "hin",
                   "pos": "adverb",
-                  "meaning": "whither / where to"
+                  "meaning": "toward / away (with wo: where to)"
                 }
               ]
             },
@@ -10145,10 +9887,10 @@ export const fidelioAct1: Act = {
               "literal": "What are you planning in your savage fury?",
               "tokens": [
                 {
-                  "word": "vorhaben",
+                  "word": "vor",
                   "lemma": "vorhaben",
                   "pos": "verb",
-                  "meaning": "to intend / plan"
+                  "meaning": "intend / plan (with hast: what do you intend)"
                 },
                 {
                   "word": "Grimme",
@@ -10756,8 +10498,8 @@ export const fidelioAct1: Act = {
             },
             {
               "id": "a1_s9_c2_l3",
-              "original": "Festungsgarten zu lassen. Heute ist das Wetter so",
-              "literal": "fortress garden. Today the weather is so",
+              "original": "Festungsgarten zu lassen. Heute ist das Wetter so schön! Der Gouverneur kommt um diese Zeit nicht hierher.",
+              "literal": "fortress garden. Today the weather is so beautiful! The Governor doesn't come here at this hour.",
               "tokens": [
                 {
                   "word": "zu",
@@ -10782,14 +10524,7 @@ export const fidelioAct1: Act = {
                   "lemma": "sein",
                   "pos": "verb",
                   "meaning": "is"
-                }
-              ]
-            },
-            {
-              "id": "a1_s9_c2_l4",
-              "original": "schön! Der Gouverneur kommt um diese Zeit nicht",
-              "literal": "beautiful! The Governor doesn't come here",
-              "tokens": [
+                },
                 {
                   "word": "schön",
                   "lemma": "schön",
@@ -10821,12 +10556,6 @@ export const fidelioAct1: Act = {
                   "meaning": "around / for / about"
                 }
               ]
-            },
-            {
-              "id": "a1_s9_c2_l5",
-              "original": "hierher.",
-              "literal": "at this hour.",
-              "tokens": []
             }
           ]
         },
@@ -10901,8 +10630,8 @@ export const fidelioAct1: Act = {
           "lines": [
             {
               "id": "a1_s9_c5_l1",
-              "original": "Aber er sprach so lange mit dir. Vielleicht sollst du",
-              "literal": "But he talked with you for so long. Maybe you're supposed to",
+              "original": "Aber er sprach so lange mit dir. Vielleicht sollst du ihm einen Gefallen tun, und dann wird er es so genau nicht nehmen.",
+              "literal": "But he talked with you for so long. Maybe you're supposed to do him a favor, and then he won't be so strict about it.",
               "tokens": [
                 {
                   "word": "Aber",
@@ -10933,14 +10662,7 @@ export const fidelioAct1: Act = {
                   "lemma": "lange",
                   "pos": "adverb",
                   "meaning": "long"
-                }
-              ]
-            },
-            {
-              "id": "a1_s9_c5_l2",
-              "original": "ihm einen Gefallen tun, und dann wird er es so",
-              "literal": "do him a favor, and then he won't be",
-              "tokens": [
+                },
                 {
                   "word": "ihm",
                   "lemma": "er",
@@ -10970,14 +10692,7 @@ export const fidelioAct1: Act = {
                   "lemma": "und",
                   "pos": "conjunction",
                   "meaning": "and"
-                }
-              ]
-            },
-            {
-              "id": "a1_s9_c5_l3",
-              "original": "genau nicht nehmen.",
-              "literal": "so strict about it.",
-              "tokens": [
+                },
                 {
                   "word": "nicht",
                   "lemma": "nicht",
@@ -11075,8 +10790,8 @@ export const fidelioAct1: Act = {
             },
             {
               "id": "a1_s9_c6_l3",
-              "original": "Fidelio, öffnet die Gefängnisse! Ich aber gehe zu",
-              "literal": "Fidelio, open the cells! As for me, I'll go to",
+              "original": "Fidelio, öffnet die Gefängnisse! Ich aber gehe zu Pizarro und halte ihn zurück, indem ich für dein Bestes rede.",
+              "literal": "Fidelio, open the cells! As for me, I'll go to Pizarro and keep him occupied by speaking up in your best interest.",
               "tokens": [
                 {
                   "word": "öffnet",
@@ -11095,14 +10810,7 @@ export const fidelioAct1: Act = {
                   "lemma": "ich",
                   "pos": "pronoun",
                   "meaning": "I"
-                }
-              ]
-            },
-            {
-              "id": "a1_s9_c6_l4",
-              "original": "Pizarro und halte ihn zurück, indem ich für dein",
-              "literal": "Pizarro and keep him occupied by speaking",
-              "tokens": [
+                },
                 {
                   "word": "und",
                   "lemma": "und",
@@ -11126,14 +10834,7 @@ export const fidelioAct1: Act = {
                   "lemma": "zurück",
                   "pos": "adverb",
                   "meaning": "back"
-                }
-              ]
-            },
-            {
-              "id": "a1_s9_c6_l5",
-              "original": "Bestes rede.",
-              "literal": "up in your best interest.",
-              "tokens": [
+                },
                 {
                   "word": "rede",
                   "lemma": "reden",

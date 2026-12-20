@@ -3054,7 +3054,7 @@ export const faustAct2: Act = {
                   "word": "vaines",
                   "lemma": "vain",
                   "pos": "adjective",
-                  "meaning": "vain"
+                  "meaning": "vain / futile"
                 },
                 {
                   "word": "alarmes",
@@ -3735,10 +3735,10 @@ export const faustAct2: Act = {
                   "meaning": "provided"
                 },
                 {
-                  "word": "quelle",
-                  "lemma": "quel",
-                  "pos": "adjective",
-                  "meaning": "what / which (fem.)"
+                  "word": "qu'elle",
+                  "lemma": "que + elle",
+                  "pos": "pronoun",
+                  "meaning": "that she / it"
                 },
                 {
                   "word": "soit",
@@ -7662,7 +7662,7 @@ export const faustAct2: Act = {
                   "word": "plaine",
                   "lemma": "plain",
                   "pos": "adjective",
-                  "meaning": "plain"
+                  "meaning": "plain / valley"
                 }
               ]
             },
@@ -8760,7 +8760,7 @@ export const faustAct2: Act = {
                   "word": "plaine",
                   "lemma": "plain",
                   "pos": "adjective",
-                  "meaning": "plain"
+                  "meaning": "plain / valley"
                 }
               ]
             },

@@ -2893,12 +2893,6 @@ export const barbiereDiSivigliaAct2: Act = {
                   "meaning": "the / him / it"
                 },
                 {
-                  "word": "die",
-                  "lemma": "die",
-                  "pos": "particle",
-                  "meaning": "day"
-                },
-                {
                   "word": "del",
                   "lemma": "del",
                   "pos": "noun",
@@ -6212,10 +6206,10 @@ export const barbiereDiSivigliaAct2: Act = {
               "literal": "for little Count Bombé",
               "tokens": [
                 {
-                  "word": "ai",
-                  "lemma": "ai",
-                  "pos": "noun",
-                  "meaning": "to-the"
+                  "word": "al",
+                  "lemma": "al",
+                  "pos": "preposition",
+                  "meaning": "to the"
                 },
                 {
                   "word": "contino",
@@ -9494,10 +9488,10 @@ export const barbiereDiSivigliaAct2: Act = {
               "literal": "he does not yet know the affair.",
               "tokens": [
                 {
-                  "word": "ci",
-                  "lemma": "ci",
+                  "word": "ei",
+                  "lemma": "ei",
                   "pos": "pronoun",
-                  "meaning": "us / to-us / there"
+                  "meaning": "he (literary)"
                 },
                 {
                   "word": "l",
@@ -12479,10 +12473,10 @@ export const barbiereDiSivigliaAct2: Act = {
                   "meaning": "of / by"
                 },
                 {
-                  "word": "la",
-                  "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
+                  "word": "là",
+                  "lemma": "là",
+                  "pos": "adverb",
+                  "meaning": "there"
                 }
               ]
             },

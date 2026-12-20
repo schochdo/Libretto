@@ -745,7 +745,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "potria",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "potria"
+                  "meaning": "could / might"
                 }
               ]
             }
@@ -1026,7 +1026,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "vorria",
                   "lemma": "volere",
                   "pos": "verb",
-                  "meaning": "vorria"
+                  "meaning": "would want"
                 }
               ]
             },
@@ -1740,10 +1740,10 @@ export const nozzeDiFigaroAct2: Act = {
                   "meaning": "to-him / the"
                 },
                 {
-                  "word": "fi",
-                  "lemma": "fi",
-                  "pos": "noun",
-                  "meaning": "fi"
+                  "word": "fo",
+                  "lemma": "fare",
+                  "pos": "verb",
+                  "meaning": "I make / do"
                 },
                 {
                   "word": "capitar",
@@ -3127,7 +3127,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "Ito",
                   "lemma": "Ito",
                   "pos": "noun",
-                  "meaning": "Ito"
+                  "meaning": "gone"
                 },
                 {
                   "word": "è",
@@ -7423,7 +7423,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "han",
                   "lemma": "han",
                   "pos": "noun",
-                  "meaning": "han"
+                  "meaning": "they have"
                 },
                 {
                   "word": "certo",
@@ -7610,7 +7610,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "Finiam",
                   "lemma": "finire",
                   "pos": "verb",
-                  "meaning": "Finiam"
+                  "meaning": "let us finish"
                 },
                 {
                   "word": "le",
@@ -9231,7 +9231,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "oseria",
                   "lemma": "oseria",
                   "pos": "noun",
-                  "meaning": "oseria"
+                  "meaning": "would dare"
                 }
               ]
             }
@@ -16343,7 +16343,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "han",
                   "lemma": "han",
                   "pos": "noun",
-                  "meaning": "han"
+                  "meaning": "they have"
                 },
                 {
                   "word": "la",
@@ -16873,7 +16873,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "mertan",
                   "lemma": "mertan",
                   "pos": "noun",
-                  "meaning": "mertan"
+                  "meaning": "they deserve"
                 },
                 {
                   "word": "pietà",
@@ -18018,7 +18018,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "merta",
                   "lemma": "merta",
                   "pos": "noun",
-                  "meaning": "merta"
+                  "meaning": "deserves"
                 }
               ]
             },
@@ -20249,7 +20249,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "Chi'l",
                   "lemma": "Chi'l",
                   "pos": "noun",
-                  "meaning": "Chi'l"
+                  "meaning": "who (it)"
                 },
                 {
                   "word": "fece",
@@ -20458,7 +20458,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "gittar",
                   "lemma": "gittar",
                   "pos": "noun",
-                  "meaning": "gittar"
+                  "meaning": "to throw"
                 },
                 {
                   "word": "veggio",
@@ -20550,7 +20550,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "gittar",
                   "lemma": "gittar",
                   "pos": "noun",
-                  "meaning": "gittar"
+                  "meaning": "to throw"
                 },
                 {
                   "word": "giù",
@@ -20836,16 +20836,10 @@ export const nozzeDiFigaroAct2: Act = {
                   "meaning": "where is"
                 },
                 {
-                  "word": "dov'è",
-                  "lemma": "dov'è",
-                  "pos": "noun",
-                  "meaning": "where is"
-                },
-                {
                   "word": "gito",
                   "lemma": "gito",
                   "pos": "noun",
-                  "meaning": "gito"
+                  "meaning": "gone"
                 }
               ]
             }
@@ -21972,7 +21966,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "Chi'l",
                   "lemma": "Chi'l",
                   "pos": "noun",
-                  "meaning": "Chi'l"
+                  "meaning": "who (it)"
                 },
                 {
                   "word": "direbbe",
@@ -22365,7 +22359,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "Finiam",
                   "lemma": "finire",
                   "pos": "verb",
-                  "meaning": "Finiam"
+                  "meaning": "let us finish"
                 },
                 {
                   "word": "questo",
@@ -22616,7 +22610,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "Tippe",
                   "lemma": "Tippe",
                   "pos": "noun",
-                  "meaning": "Tippe"
+                  "meaning": "tap (tippe tappe)"
                 },
                 {
                   "word": "tappe",
@@ -24360,7 +24354,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "pianin",
                   "lemma": "pianin",
                   "pos": "noun",
-                  "meaning": "pianin"
+                  "meaning": "softly / gently"
                 },
                 {
                   "word": "senza",
@@ -24533,7 +24527,7 @@ export const nozzeDiFigaroAct2: Act = {
                   "word": "deva",
                   "lemma": "deva",
                   "pos": "verb",
-                  "meaning": "deva"
+                  "meaning": "must / should"
                 },
                 {
                   "word": "meco",
@@ -25409,9 +25403,9 @@ export const nozzeDiFigaroAct2: Act = {
                 },
                 {
                   "word": "ci/li",
-                  "lemma": "ci/li",
-                  "pos": "noun",
-                  "meaning": "ci/li"
+                  "lemma": "ci / li",
+                  "pos": "pronoun",
+                  "meaning": "us / them (editorial variant)"
                 },
                 {
                   "word": "ha",

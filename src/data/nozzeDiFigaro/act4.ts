@@ -3002,7 +3002,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "amiam",
                   "lemma": "amare",
                   "pos": "verb",
-                  "meaning": "amiam"
+                  "meaning": "we love"
                 },
                 {
                   "word": "questi",
@@ -3523,7 +3523,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "me'l",
                   "lemma": "me'l",
                   "pos": "noun",
-                  "meaning": "me'l"
+                  "meaning": "it to me"
                 },
                 {
                   "word": "renderà",
@@ -4714,7 +4714,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "han",
                   "lemma": "han",
                   "pos": "noun",
-                  "meaning": "han"
+                  "meaning": "they have"
                 },
                 {
                   "word": "vinto",
@@ -6172,7 +6172,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "dessa",
                   "lemma": "desso",
                   "pos": "pronoun",
-                  "meaning": "dessa"
+                  "meaning": "she herself"
                 },
                 {
                   "word": "non",
@@ -7277,7 +7277,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "senton",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "senton"
+                  "meaning": "they feel / hear"
                 }
               ]
             },
@@ -7296,7 +7296,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "senton",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "senton"
+                  "meaning": "they feel / hear"
                 },
                 {
                   "word": "pietà",
@@ -7605,7 +7605,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "dee",
                   "lemma": "dea",
                   "pos": "noun",
-                  "meaning": "dee"
+                  "meaning": "must"
                 },
                 {
                   "word": "venir",
@@ -9405,7 +9405,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "parmi",
                   "lemma": "par",
                   "pos": "verb",
-                  "meaning": "parmi"
+                  "meaning": "it seems to me"
                 },
                 {
                   "word": "Susanna",
@@ -9497,7 +9497,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "pianin",
                   "lemma": "pianin",
                   "pos": "noun",
-                  "meaning": "pianin"
+                  "meaning": "softly / gently"
                 },
                 {
                   "word": "le",
@@ -9752,7 +9752,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Arditello",
                   "lemma": "Arditello",
                   "pos": "noun",
-                  "meaning": "Arditello"
+                  "meaning": "bold little one"
                 },
                 {
                   "word": "sfacciatello",
@@ -9771,7 +9771,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "ite",
                   "lemma": "ite",
                   "pos": "noun",
-                  "meaning": "ite"
+                  "meaning": "go! (plural imperative)"
                 },
                 {
                   "word": "presto",
@@ -11351,7 +11351,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "ardor",
                   "lemma": "ardor",
                   "pos": "noun",
-                  "meaning": "ardor"
+                  "meaning": "ardor / passion"
                 }
               ]
             }
@@ -12947,7 +12947,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "potria",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "potria"
+                  "meaning": "could / might"
                 },
                 {
                   "word": "farsi",

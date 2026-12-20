@@ -232,10 +232,10 @@ export const aidaAct2: Act = {
                   "meaning": "Contexts"
                 },
                 {
-                  "word": "al",
+                  "word": "ai",
                   "lemma": "al",
-                  "pos": "noun",
-                  "meaning": "to-the"
+                  "pos": "preposition",
+                  "meaning": "to the"
                 },
                 {
                   "word": "lauri",
@@ -1315,10 +1315,10 @@ export const aidaAct2: Act = {
               "literal": "I am your friend...",
               "tokens": [
                 {
-                  "word": "lo",
-                  "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "word": "Io",
+                  "lemma": "io",
+                  "pos": "pronoun",
+                  "meaning": "I"
                 },
                 {
                   "word": "son",
@@ -12830,10 +12830,10 @@ export const aidaAct2: Act = {
               "literal": "(The lightning bolt of a hostile god",
               "tokens": [
                 {
-                  "word": "Davverso",
-                  "lemma": "Davverso",
-                  "pos": "noun",
-                  "meaning": "Indeed"
+                  "word": "D'avverso",
+                  "lemma": "avverso",
+                  "pos": "adjective",
+                  "meaning": "of an adverse / hostile"
                 },
                 {
                   "word": "Nume",

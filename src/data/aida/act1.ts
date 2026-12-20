@@ -4688,10 +4688,10 @@ export const aidaAct1: Act = {
                   "meaning": "thanks / thank you"
                 },
                 {
-                  "word": "at",
-                  "lemma": "at",
-                  "pos": "noun",
-                  "meaning": "at"
+                  "word": "ai",
+                  "lemma": "al",
+                  "pos": "preposition",
+                  "meaning": "to the"
                 },
                 {
                   "word": "Numi",

@@ -70,12 +70,6 @@ export const carmenAct3: Act = {
                   "lemma": "là-bas",
                   "pos": "adverb",
                   "meaning": "over there / yonder / down there"
-                },
-                {
-                  "word": "là-bas",
-                  "lemma": "là-bas",
-                  "pos": "adverb",
-                  "meaning": "over there / yonder / down there"
                 }
               ]
             },
@@ -611,12 +605,6 @@ export const carmenAct3: Act = {
                   "lemma": "être",
                   "pos": "verb",
                   "meaning": "is (3rd sg. pres.)"
-                },
-                {
-                  "word": "là-bas",
-                  "lemma": "là-bas",
-                  "pos": "adverb",
-                  "meaning": "over there / yonder / down there"
                 },
                 {
                   "word": "là-bas",
@@ -7184,7 +7172,7 @@ export const carmenAct3: Act = {
                   "word": "flattez",
                   "lemma": "flatter",
                   "pos": "verb",
-                  "meaning": "flatter"
+                  "meaning": "you flatter"
                 },
                 {
                   "word": "pas",
@@ -11031,12 +11019,6 @@ export const carmenAct3: Act = {
                   "meaning": "protect me (protéger + moi)"
                 },
                 {
-                  "word": "protégez-moi",
-                  "lemma": "protéger",
-                  "pos": "verb",
-                  "meaning": "protect me (protéger + moi)"
-                },
-                {
                   "word": "Seigneur",
                   "lemma": "seigneur",
                   "pos": "noun",
@@ -11359,12 +11341,6 @@ export const carmenAct3: Act = {
               "tokens": [
                 {
                   "word": "Protégez-moi",
-                  "lemma": "protéger",
-                  "pos": "verb",
-                  "meaning": "protect me (protéger + moi)"
-                },
-                {
-                  "word": "protégez-moi",
                   "lemma": "protéger",
                   "pos": "verb",
                   "meaning": "protect me (protéger + moi)"
@@ -16223,12 +16199,6 @@ export const carmenAct3: Act = {
                   "lemma": "en",
                   "pos": "pronoun",
                   "meaning": "of it / from there / in"
-                },
-                {
-                  "word": "va-t",
-                  "lemma": "aller",
-                  "pos": "verb",
-                  "meaning": "goes (va-t-en: go away)"
                 },
                 {
                   "word": "en",

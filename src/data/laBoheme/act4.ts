@@ -977,10 +977,10 @@ export const laBohemeAct4: Act = {
                   "meaning": "dead"
                 },
                 {
-                  "word": "poiché",
-                  "lemma": "poiché",
-                  "pos": "noun",
-                  "meaning": "since"
+                  "word": "poich'è",
+                  "lemma": "poiché + essere",
+                  "pos": "conjunction",
+                  "meaning": "since ... is"
                 },
                 {
                   "word": "morto",
@@ -1762,7 +1762,7 @@ export const laBohemeAct4: Act = {
                   "word": "pan",
                   "lemma": "pan",
                   "pos": "noun",
-                  "meaning": "pan"
+                  "meaning": "bread"
                 }
               ]
             }
@@ -1929,7 +1929,7 @@ export const laBohemeAct4: Act = {
                   "word": "cuccagna",
                   "lemma": "cuccagna",
                   "pos": "verb",
-                  "meaning": "cuccagna"
+                  "meaning": "windfall / plenty"
                 }
               ]
             },
@@ -1948,7 +1948,7 @@ export const laBohemeAct4: Act = {
                   "word": "Berlingaccio",
                   "lemma": "berlingaccio",
                   "pos": "verb",
-                  "meaning": "berlingaccio"
+                  "meaning": "Fat Thursday (carnival)"
                 }
               ]
             }
@@ -2329,7 +2329,7 @@ export const laBohemeAct4: Act = {
                   "word": "mister",
                   "lemma": "mister",
                   "pos": "noun",
-                  "meaning": "mister"
+                  "meaning": "mystery"
                 }
               ]
             },
@@ -2348,7 +2348,7 @@ export const laBohemeAct4: Act = {
                   "word": "mister",
                   "lemma": "mister",
                   "pos": "noun",
-                  "meaning": "mister"
+                  "meaning": "mystery"
                 }
               ]
             }
@@ -2375,7 +2375,7 @@ export const laBohemeAct4: Act = {
                   "word": "mister",
                   "lemma": "mister",
                   "pos": "noun",
-                  "meaning": "mister"
+                  "meaning": "mystery"
                 }
               ]
             }
@@ -2525,7 +2525,7 @@ export const laBohemeAct4: Act = {
                   "word": "nappo",
                   "lemma": "nappo",
                   "pos": "verb",
-                  "meaning": "nappo"
+                  "meaning": "cup / goblet"
                 }
               ]
             }
@@ -2744,7 +2744,7 @@ export const laBohemeAct4: Act = {
                   "word": "gotto",
                   "lemma": "gotto",
                   "pos": "verb",
-                  "meaning": "gotto"
+                  "meaning": "goblet / mug"
                 }
               ]
             }
@@ -3040,7 +3040,7 @@ export const laBohemeAct4: Act = {
                   "word": "Pavanella",
                   "lemma": "pavanella",
                   "pos": "verb",
-                  "meaning": "pavanella"
+                  "meaning": "pavane (dance)"
                 }
               ]
             }
@@ -3059,7 +3059,7 @@ export const laBohemeAct4: Act = {
                   "word": "Fandango",
                   "lemma": "fandango",
                   "pos": "verb",
-                  "meaning": "fandango"
+                  "meaning": "fandango (dance)"
                 }
               ]
             }
@@ -3829,7 +3829,7 @@ export const laBohemeAct4: Act = {
                   "word": "Rigodone",
                   "lemma": "rigodone",
                   "pos": "verb",
-                  "meaning": "rigodone"
+                  "meaning": "rigaudon (dance)"
                 }
               ]
             }
@@ -4407,7 +4407,7 @@ export const laBohemeAct4: Act = {
                   "word": "fin",
                   "lemma": "fin",
                   "pos": "noun",
-                  "meaning": "fin"
+                  "meaning": "end / until"
                 },
                 {
                   "word": "di",
@@ -4670,7 +4670,7 @@ export const laBohemeAct4: Act = {
                   "word": "Sst",
                   "lemma": "sst",
                   "pos": "noun",
-                  "meaning": "sst"
+                  "meaning": "shh!"
                 }
               ]
             }
@@ -5710,7 +5710,7 @@ export const laBohemeAct4: Act = {
                   "word": "cordial",
                   "lemma": "cordial",
                   "pos": "noun",
-                  "meaning": "cordial"
+                  "meaning": "cordial / tonic"
                 },
                 {
                   "word": "manda",
@@ -6294,7 +6294,7 @@ export const laBohemeAct4: Act = {
                   "word": "antri",
                   "lemma": "antri",
                   "pos": "verb",
-                  "meaning": "antri"
+                  "meaning": "caverns"
                 },
                 {
                   "word": "tranquilli",
@@ -8252,7 +8252,7 @@ export const laBohemeAct4: Act = {
                   "word": "cordial",
                   "lemma": "cordial",
                   "pos": "noun",
-                  "meaning": "cordial"
+                  "meaning": "cordial / tonic"
                 }
               ]
             }

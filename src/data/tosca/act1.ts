@@ -72,49 +72,51 @@ export const toscaAct1: Act = {
             {
               "id": "a1_s1_c1_l3",
               "original": "Vedea ceffi di birro in ogni volto.",
-              "literal": "I saw a policeman's sneer in every face.",
+              "literal": "I saw the scowling faces of police spies in every face.",
               "tokens": [
                 {
                   "word": "Vedea",
-                  "lemma": "vedea",
+                  "lemma": "vedere",
                   "pos": "verb",
-                  "meaning": "See"
+                  "meaning": "I saw",
+                  "notes": "Poetic/archaic imperfect form of vedere (modern vedevo)."
                 },
                 {
                   "word": "ceffi",
                   "lemma": "ceffo",
                   "pos": "noun",
-                  "meaning": "guys"
+                  "meaning": "scowling faces / ugly mugs"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "birro",
                   "lemma": "birro",
                   "pos": "noun",
-                  "meaning": "beer"
+                  "meaning": "policeman / police spy",
+                  "notes": "Archaic/pejorative variant of sbirro (police agent/constable); unrelated to birra (beer)."
                 },
                 {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "ogni",
                   "lemma": "ogni",
-                  "pos": "noun",
-                  "meaning": "every / each"
+                  "pos": "adjective",
+                  "meaning": "every"
                 },
                 {
                   "word": "volto",
                   "lemma": "volto",
                   "pos": "noun",
-                  "meaning": "face / visage"
+                  "meaning": "face"
                 }
               ]
             },
@@ -620,7 +622,7 @@ export const toscaAct1: Act = {
                   "word": "Fiat",
                   "lemma": "fieri",
                   "pos": "verb",
-                  "meaning": "Fiat"
+                  "meaning": "let it be (Latin)"
                 },
                 {
                   "word": "mihi",
@@ -1391,7 +1393,7 @@ export const toscaAct1: Act = {
                   "word": "pinsi",
                   "lemma": "pingere",
                   "pos": "verb",
-                  "meaning": "pinsi"
+                  "meaning": "I painted"
                 },
                 {
                   "word": "non",
@@ -1729,7 +1731,7 @@ export const toscaAct1: Act = {
                   "word": "ristà",
                   "lemma": "ristare",
                   "pos": "verb",
-                  "meaning": "ristà"
+                  "meaning": "stops / pauses"
                 },
                 {
                   "word": "di",
@@ -2457,7 +2459,7 @@ export const toscaAct1: Act = {
                   "word": "mandan",
                   "lemma": "mandan",
                   "pos": "verb",
-                  "meaning": "mandan"
+                  "meaning": "they send / give off"
                 },
                 {
                   "word": "tanfo",
@@ -5575,7 +5577,7 @@ export const toscaAct1: Act = {
                   "word": "mister",
                   "lemma": "mister",
                   "pos": "noun",
-                  "meaning": "mister"
+                  "meaning": "mystery"
                 }
               ]
             },
@@ -5780,7 +5782,7 @@ export const toscaAct1: Act = {
                   "word": "franti",
                   "lemma": "franto",
                   "pos": "verb",
-                  "meaning": "franti"
+                  "meaning": "shattered / broken"
                 },
                 {
                   "word": "sepolcreti",
@@ -5960,7 +5962,7 @@ export const toscaAct1: Act = {
                   "word": "palpitate",
                   "lemma": "palpitare",
                   "pos": "verb",
-                  "meaning": "palpitate"
+                  "meaning": "throb! / flutter!"
                 }
               ]
             },
@@ -5979,7 +5981,7 @@ export const toscaAct1: Act = {
                   "word": "marine",
                   "lemma": "marine",
                   "pos": "noun",
-                  "meaning": "marine"
+                  "meaning": "sea (adj.)"
                 },
                 {
                   "word": "nel",
@@ -6475,7 +6477,7 @@ export const toscaAct1: Act = {
                   "word": "cilestrini",
                   "lemma": "cilestrino",
                   "pos": "adjective",
-                  "meaning": "cilestrini"
+                  "meaning": "sky-blue"
                 },
                 {
                   "word": "già",
@@ -7121,7 +7123,7 @@ export const toscaAct1: Act = {
                   "word": "fiso",
                   "lemma": "fiso",
                   "pos": "verb",
-                  "meaning": "fiso"
+                  "meaning": "fixed / intently"
                 }
               ]
             }
@@ -10019,7 +10021,7 @@ export const toscaAct1: Act = {
                   "word": "pei",
                   "lemma": "pei",
                   "pos": "verb",
-                  "meaning": "pei"
+                  "meaning": "for the / through the"
                 },
                 {
                   "word": "campi",
@@ -11734,7 +11736,7 @@ export const toscaAct1: Act = {
                   "word": "Deum",
                   "lemma": "Deum",
                   "pos": "noun",
-                  "meaning": "Deum"
+                  "meaning": "God (Latin, Te Deum)"
                 },
                 {
                   "word": "Gloria",
@@ -11939,7 +11941,7 @@ export const toscaAct1: Act = {
                   "word": "Deum",
                   "lemma": "Deum",
                   "pos": "noun",
-                  "meaning": "Deum"
+                  "meaning": "God (Latin, Te Deum)"
                 }
               ]
             },

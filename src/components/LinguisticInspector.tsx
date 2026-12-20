@@ -275,22 +275,6 @@ export const LinguisticInspector: React.FC<LinguisticInspectorProps> = ({
           </div>
         )}
 
-        {/* Mobile-friendly dismiss button at the bottom of the stream */}
-        <div className="pt-2 pb-1 flex justify-center md:hidden">
-          <button
-            onClick={onClose}
-            className="w-full py-2.5 px-4 rounded-xl border text-xs font-semibold uppercase tracking-wider transition-all hover:opacity-85 active:scale-98 shadow-xs cursor-pointer flex items-center justify-center gap-1.5"
-            style={{
-              backgroundColor: 'var(--bg-primary)',
-              borderColor: 'var(--border-color)',
-              color: 'var(--text-primary)'
-            }}
-          >
-            <X className="w-3.5 h-3.5" />
-            <span>Done / Close Inspector</span>
-          </button>
-        </div>
-
       </div>
     </div>
   );

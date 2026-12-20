@@ -930,12 +930,6 @@ export const faustAct5: Act = {
                   "meaning": "leave us / let us (laisser + nous)"
                 },
                 {
-                  "word": "laissez-nous",
-                  "lemma": "laisser",
-                  "pos": "verb",
-                  "meaning": "leave us / let us (laisser + nous)"
-                },
-                {
                   "word": "au",
                   "lemma": "au",
                   "pos": "preposition",
@@ -2769,12 +2763,6 @@ export const faustAct5: Act = {
               "tokens": [
                 {
                   "word": "Laissez-nous",
-                  "lemma": "laisser",
-                  "pos": "verb",
-                  "meaning": "leave us / let us (laisser + nous)"
-                },
-                {
-                  "word": "laissez-nous",
                   "lemma": "laisser",
                   "pos": "verb",
                   "meaning": "leave us / let us (laisser + nous)"
@@ -5619,10 +5607,10 @@ export const faustAct5: Act = {
                   "meaning": "in / inside / into"
                 },
                 {
-                  "word": "lombre",
-                  "lemma": "lombre",
+                  "word": "l'ombre",
+                  "lemma": "ombre",
                   "pos": "noun",
-                  "meaning": "shadow"
+                  "meaning": "the shadow"
                 }
               ]
             },

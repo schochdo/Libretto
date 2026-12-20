@@ -3407,7 +3407,7 @@ export const faustAct1: Act = {
                   "word": "Ardente",
                   "lemma": "ardent",
                   "pos": "adjective",
-                  "meaning": "Ardent"
+                  "meaning": "ardent / fiery"
                 },
                 {
                   "word": "jeunesse",

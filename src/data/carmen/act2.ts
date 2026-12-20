@@ -3718,12 +3718,6 @@ export const carmenAct2: Act = {
                   "meaning": "boy / lad"
                 },
                 {
-                  "word": "et",
-                  "lemma": "et",
-                  "pos": "conjunction",
-                  "meaning": "and"
-                },
-                {
                   "word": "redevenu",
                   "lemma": "redevenir",
                   "pos": "verb",
@@ -17215,12 +17209,6 @@ export const carmenAct2: Act = {
                   "meaning": "preserved / candied"
                 },
                 {
-                  "word": "apporte-nous",
-                  "lemma": "apporter",
-                  "pos": "verb",
-                  "meaning": "bring us (apporter + nous)"
-                },
-                {
                   "word": "des",
                   "lemma": "un",
                   "pos": "particle",
@@ -17231,12 +17219,6 @@ export const carmenAct2: Act = {
                   "lemma": "bonbon",
                   "pos": "noun",
                   "meaning": "candies / sweets"
-                },
-                {
-                  "word": "apporte-nous",
-                  "lemma": "apporter",
-                  "pos": "verb",
-                  "meaning": "bring us (apporter + nous)"
                 },
                 {
                   "word": "des",
@@ -17251,12 +17233,6 @@ export const carmenAct2: Act = {
                   "meaning": "oranges (fruit)"
                 },
                 {
-                  "word": "apporte-nous",
-                  "lemma": "apporter",
-                  "pos": "verb",
-                  "meaning": "bring us (apporter + nous)"
-                },
-                {
                   "word": "du",
                   "lemma": "du",
                   "pos": "particle",
@@ -17267,12 +17243,6 @@ export const carmenAct2: Act = {
                   "lemma": "Manzanilla",
                   "pos": "noun",
                   "meaning": "Manzanilla (dry sherry wine)"
-                },
-                {
-                  "word": "apporte-nous",
-                  "lemma": "apporter",
-                  "pos": "verb",
-                  "meaning": "bring us (apporter + nous)"
                 },
                 {
                   "word": "de",
@@ -18113,18 +18083,6 @@ export const carmenAct2: Act = {
                   "lemma": "maintenant",
                   "pos": "adverb",
                   "meaning": "now / at present"
-                },
-                {
-                  "word": "sauve-toi",
-                  "lemma": "sauver",
-                  "pos": "verb",
-                  "meaning": "save yourself"
-                },
-                {
-                  "word": "sauve-toi",
-                  "lemma": "sauver",
-                  "pos": "verb",
-                  "meaning": "save yourself"
                 }
               ]
             },
@@ -18650,12 +18608,6 @@ export const carmenAct2: Act = {
                   "lemma": "as",
                   "pos": "noun",
                   "meaning": "ace (in cards)"
-                },
-                {
-                  "word": "Est-ce",
-                  "lemma": "être",
-                  "pos": "verb",
-                  "meaning": "is it / is this (est-ce que: does / is)"
                 },
                 {
                   "word": "que",
@@ -22835,12 +22787,6 @@ export const carmenAct2: Act = {
                   "meaning": "over there / yonder / down there"
                 },
                 {
-                  "word": "là-bas",
-                  "lemma": "là-bas",
-                  "pos": "adverb",
-                  "meaning": "over there / yonder / down there"
-                },
-                {
                   "word": "tu",
                   "lemma": "tu",
                   "pos": "pronoun",
@@ -22892,12 +22838,6 @@ export const carmenAct2: Act = {
               "tokens": [
                 {
                   "word": "Là-bas",
-                  "lemma": "là-bas",
-                  "pos": "adverb",
-                  "meaning": "over there / yonder / down there"
-                },
-                {
-                  "word": "là-bas",
                   "lemma": "là-bas",
                   "pos": "adverb",
                   "meaning": "over there / yonder / down there"
@@ -23094,12 +23034,6 @@ export const carmenAct2: Act = {
                   "meaning": "over there / yonder / down there"
                 },
                 {
-                  "word": "là-bas",
-                  "lemma": "là-bas",
-                  "pos": "adverb",
-                  "meaning": "over there / yonder / down there"
-                },
-                {
                   "word": "si",
                   "lemma": "si",
                   "pos": "conjunction",
@@ -23132,12 +23066,6 @@ export const carmenAct2: Act = {
               "tokens": [
                 {
                   "word": "Là-bas",
-                  "lemma": "là-bas",
-                  "pos": "adverb",
-                  "meaning": "over there / yonder / down there"
-                },
-                {
-                  "word": "là-bas",
                   "lemma": "là-bas",
                   "pos": "adverb",
                   "meaning": "over there / yonder / down there"
@@ -23443,12 +23371,6 @@ export const carmenAct2: Act = {
                   "meaning": "your (fem. sg.)"
                 },
                 {
-                  "word": "la",
-                  "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
-                },
-                {
                   "word": "volonté",
                   "lemma": "volonté",
                   "pos": "noun",
@@ -23536,12 +23458,6 @@ export const carmenAct2: Act = {
                   "meaning": "over there / yonder / down there"
                 },
                 {
-                  "word": "là-bas",
-                  "lemma": "là-bas",
-                  "pos": "adverb",
-                  "meaning": "over there / yonder / down there"
-                },
-                {
                   "word": "si",
                   "lemma": "si",
                   "pos": "conjunction",
@@ -23574,12 +23490,6 @@ export const carmenAct2: Act = {
               "tokens": [
                 {
                   "word": "Là-bas",
-                  "lemma": "là-bas",
-                  "pos": "adverb",
-                  "meaning": "over there / yonder / down there"
-                },
-                {
-                  "word": "là-bas",
                   "lemma": "là-bas",
                   "pos": "adverb",
                   "meaning": "over there / yonder / down there"
@@ -23669,12 +23579,6 @@ export const carmenAct2: Act = {
               "tokens": [
                 {
                   "word": "Là-bas",
-                  "lemma": "là-bas",
-                  "pos": "adverb",
-                  "meaning": "over there / yonder / down there"
-                },
-                {
-                  "word": "là-bas",
                   "lemma": "là-bas",
                   "pos": "adverb",
                   "meaning": "over there / yonder / down there"

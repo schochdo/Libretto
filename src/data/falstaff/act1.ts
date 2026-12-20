@@ -1755,12 +1755,6 @@ export const falstaffAct1: Act = {
                   "lemma": "chi",
                   "pos": "pronoun",
                   "meaning": "who / whom (interrogative pronoun)"
-                },
-                {
-                  "word": "chi",
-                  "lemma": "chi",
-                  "pos": "pronoun",
-                  "meaning": "who / whom"
                 }
               ],
               "grammarNote": "Falstaff is startled by the unexpected suspicion of infidelity, blurting out a quick interrogative."
@@ -4317,12 +4311,6 @@ export const falstaffAct1: Act = {
                   "lemma": "chi",
                   "pos": "pronoun",
                   "meaning": "who / whom (interrogative pronoun)"
-                },
-                {
-                  "word": "chi",
-                  "lemma": "chi",
-                  "pos": "pronoun",
-                  "meaning": "who / whom"
                 }
               ],
               "grammarNote": "Falstaff is startled by the unexpected suspicion of infidelity, blurting out a quick interrogative."
@@ -5314,12 +5302,6 @@ export const falstaffAct1: Act = {
                   "lemma": "Meg",
                   "pos": "noun",
                   "meaning": "Meg (proper name)"
-                },
-                {
-                  "word": "Meg",
-                  "lemma": "Meg",
-                  "pos": "noun",
-                  "meaning": "Meg Page (character)"
                 }
               ],
               "grammarNote": "Alice springs her trap, naming Meg Page—the very woman to whom Falstaff sent a carbon-copy love letter."
@@ -10945,12 +10927,6 @@ export const falstaffAct1: Act = {
                   "lemma": "caspita",
                   "pos": "interjection",
                   "meaning": "good heavens! / gadzooks! / well I never!"
-                },
-                {
-                  "word": "caspita",
-                  "lemma": "caspita",
-                  "pos": "interjection",
-                  "meaning": "my goodness! / wow!"
                 }
               ],
               "grammarNote": "Dr. Caius's classic mild exclamation of shock and outrage (an Italian euphemism for stronger expletives)."
@@ -11349,12 +11325,6 @@ export const falstaffAct1: Act = {
                   "lemma": "come",
                   "pos": "adverb",
                   "meaning": "how / in what manner (interrogative adverb)"
-                },
-                {
-                  "word": "come",
-                  "lemma": "come",
-                  "pos": "conjunction",
-                  "meaning": "how / as"
                 }
               ],
               "grammarNote": "Ford, taken aback by Bardolfo's grandiose classical circumlocution, interrupts in confusion. His query carries over to the next line ('sarebbe a dir?')."
@@ -11833,12 +11803,6 @@ export const falstaffAct1: Act = {
                   "lemma": "assai",
                   "pos": "adverb",
                   "meaning": "very / very much / exceedingly"
-                },
-                {
-                  "word": "assai",
-                  "lemma": "assai",
-                  "pos": "adverb",
-                  "meaning": "greatly / to a high degree"
                 }
               ],
               "grammarNote": "Alice confirms Ford's suspicious nature with succinct, dry understatement: 'Assai' (exceedingly / very much so)."
@@ -11859,12 +11823,6 @@ export const falstaffAct1: Act = {
                   "lemma": "zitto",
                   "pos": "interjection",
                   "meaning": "hush / quiet / silent"
-                },
-                {
-                  "word": "zitto",
-                  "lemma": "zitto",
-                  "pos": "adjective",
-                  "meaning": "silent / still"
                 }
               ],
               "grammarNote": "Mistress Quickly silences the women as the male conspirators cross their path in the garden. 'Zitto' functions as an urgent interjection commanding hush."
@@ -12508,12 +12466,6 @@ export const falstaffAct1: Act = {
                   "lemma": "imprudente",
                   "pos": "adjective",
                   "meaning": "imprudent / reckless / rash"
-                },
-                {
-                  "word": "imprudente",
-                  "lemma": "imprudente",
-                  "pos": "noun",
-                  "meaning": "reckless one / rash person"
                 }
               ],
               "grammarNote": "Nannetta chides Fenton for his boldness in an open garden where her father could appear at any moment. Her tone is affectionate rather than angry."

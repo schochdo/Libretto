@@ -231,7 +231,7 @@ export const trovatoreAct3: Act = {
                   "word": "Han",
                   "lemma": "han",
                   "pos": "noun",
-                  "meaning": "han"
+                  "meaning": "they have"
                 },
                 {
                   "word": "l",
@@ -917,7 +917,7 @@ export const trovatoreAct3: Act = {
                   "word": "opimi",
                   "lemma": "opimo",
                   "pos": "adjective",
-                  "meaning": "opimi"
+                  "meaning": "rich / abundant"
                 },
                 {
                   "word": "la",
@@ -1032,7 +1032,7 @@ export const trovatoreAct3: Act = {
                   "word": "persecutor",
                   "lemma": "persecutore",
                   "pos": "noun",
-                  "meaning": "persecutor"
+                  "meaning": "persecuting"
                 },
                 {
                   "word": "demone",
@@ -1118,7 +1118,7 @@ export const trovatoreAct3: Act = {
                   "word": "Surta",
                   "lemma": "Surta",
                   "pos": "noun",
-                  "meaning": "Surta"
+                  "meaning": "risen"
                 },
                 {
                   "word": "appena",
@@ -1672,7 +1672,7 @@ export const trovatoreAct3: Act = {
                   "word": "Aita",
                   "lemma": "aitare",
                   "pos": "verb",
-                  "meaning": "Aita"
+                  "meaning": "help!"
                 },
                 {
                   "word": "Mi",
@@ -1948,7 +1948,7 @@ export const trovatoreAct3: Act = {
                   "word": "Mover",
                   "lemma": "Mover",
                   "pos": "noun",
-                  "meaning": "Mover"
+                  "meaning": "to move"
                 },
                 {
                   "word": "senza",
@@ -2140,7 +2140,7 @@ export const trovatoreAct3: Act = {
                   "word": "sterili",
                   "lemma": "sterile",
                   "pos": "adjective",
-                  "meaning": "sterile"
+                  "meaning": "barren"
                 },
                 {
                   "word": "montagne",
@@ -3233,7 +3233,7 @@ export const trovatoreAct3: Act = {
                   "word": "dessa",
                   "lemma": "desso",
                   "pos": "pronoun",
-                  "meaning": "dessa"
+                  "meaning": "she herself"
                 }
               ]
             }
@@ -3279,7 +3279,7 @@ export const trovatoreAct3: Act = {
                   "word": "dessa",
                   "lemma": "desso",
                   "pos": "pronoun",
-                  "meaning": "dessa"
+                  "meaning": "she herself"
                 },
                 {
                   "word": "che",
@@ -4499,10 +4499,10 @@ export const trovatoreAct3: Act = {
                   "meaning": "you"
                 },
                 {
-                  "word": "fina",
-                  "lemma": "fino",
-                  "pos": "adjective",
-                  "meaning": "fine"
+                  "word": "fia",
+                  "lemma": "essere",
+                  "pos": "verb",
+                  "meaning": "will be (poetic)"
                 },
                 {
                   "word": "rogo",
@@ -6256,7 +6256,7 @@ export const trovatoreAct3: Act = {
                   "word": "vili",
                   "lemma": "vile",
                   "pos": "adjective",
-                  "meaning": "vile"
+                  "meaning": "cowards"
                 },
                 {
                   "word": "il",

@@ -87,7 +87,7 @@ export const laTraviataAct2: Act = {
                   "word": "Volaron",
                   "lemma": "volaron",
                   "pos": "verb",
-                  "meaning": "Volaron"
+                  "meaning": "they flew by"
                 },
                 {
                   "word": "già",
@@ -1038,7 +1038,7 @@ export const laTraviataAct2: Act = {
                   "word": "spendìo",
                   "lemma": "spendìo",
                   "pos": "noun",
-                  "meaning": "spendìo"
+                  "meaning": "spending / expense"
                 },
                 {
                   "word": "è",
@@ -3764,7 +3764,7 @@ export const laTraviataAct2: Act = {
                   "word": "rendea",
                   "lemma": "rendea",
                   "pos": "noun",
-                  "meaning": "rendea"
+                  "meaning": "rendered / made"
                 }
               ]
             },
@@ -4608,7 +4608,7 @@ export const laTraviataAct2: Act = {
                   "word": "fin",
                   "lemma": "fin",
                   "pos": "noun",
-                  "meaning": "fin"
+                  "meaning": "end / until"
                 },
                 {
                   "word": "ne",
@@ -6887,10 +6887,10 @@ export const laTraviataAct2: Act = {
               "literal": "reward for these tears",
               "tokens": [
                 {
-                  "word": "Merce",
-                  "lemma": "merce",
+                  "word": "Mercé",
+                  "lemma": "mercé",
                   "pos": "noun",
-                  "meaning": "goods, wares, merchandise, products, commodities"
+                  "meaning": "thanks / gratitude"
                 },
                 {
                   "word": "di",
@@ -7044,7 +7044,7 @@ export const laTraviataAct2: Act = {
                   "word": "fin",
                   "lemma": "fin",
                   "pos": "noun",
-                  "meaning": "fin"
+                  "meaning": "end / until"
                 },
                 {
                   "word": "l",
@@ -7545,10 +7545,10 @@ export const laTraviataAct2: Act = {
                   "meaning": "silence"
                 },
                 {
-                  "word": "và",
-                  "lemma": "và",
+                  "word": "va'",
+                  "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "misspelling of va"
+                  "meaning": "go! (imperative)"
                 },
                 {
                   "word": "all",
@@ -9749,10 +9749,10 @@ export const laTraviataAct2: Act = {
                   "meaning": "you / to-you"
                 },
                 {
-                  "word": "cancello",
-                  "lemma": "cancello",
-                  "pos": "noun",
-                  "meaning": "gate, fence"
+                  "word": "cancellò",
+                  "lemma": "cancellare",
+                  "pos": "verb",
+                  "meaning": "erased / blotted out"
                 }
               ],
               "grammarNote": "Germont's tender baritone aria urging his distraught son to return to their native Provence."
@@ -9808,7 +9808,7 @@ export const laTraviataAct2: Act = {
                   "word": "furò",
                   "lemma": "furò",
                   "pos": "noun",
-                  "meaning": "furò"
+                  "meaning": "stole / snatched"
                 }
               ]
             },
@@ -10989,7 +10989,7 @@ export const laTraviataAct2: Act = {
                   "word": "volisi",
                   "lemma": "volo",
                   "pos": "verb",
-                  "meaning": "volisi"
+                  "meaning": "let one fly / hurry"
                 }
               ]
             },
@@ -11372,7 +11372,7 @@ export const laTraviataAct2: Act = {
                   "word": "parean",
                   "lemma": "parean",
                   "pos": "noun",
-                  "meaning": "parean"
+                  "meaning": "they seemed"
                 },
                 {
                   "word": "felici",
@@ -11798,7 +11798,7 @@ export const laTraviataAct2: Act = {
                   "word": "Model",
                   "lemma": "Model",
                   "pos": "noun",
-                  "meaning": "Model"
+                  "meaning": "model"
                 },
                 {
                   "word": "di",
@@ -11911,7 +11911,7 @@ export const laTraviataAct2: Act = {
                   "word": "dianci",
                   "lemma": "dare",
                   "pos": "verb",
-                  "meaning": "dianci"
+                  "meaning": "the devil / what on earth"
                 },
                 {
                   "word": "vi",
@@ -12558,13 +12558,13 @@ export const laTraviataAct2: Act = {
                   "word": "narrate",
                   "lemma": "narrare",
                   "pos": "verb",
-                  "meaning": "narrate"
+                  "meaning": "tell! / recount!"
                 },
                 {
                   "word": "narrate",
                   "lemma": "narrare",
                   "pos": "verb",
-                  "meaning": "narrate"
+                  "meaning": "tell! / recount!"
                 }
               ]
             },
@@ -13093,10 +13093,10 @@ export const laTraviataAct2: Act = {
                   "meaning": "the"
                 },
                 {
-                  "word": "pie",
-                  "lemma": "pie",
+                  "word": "piè",
+                  "lemma": "piede",
                   "pos": "noun",
-                  "meaning": "pie'"
+                  "meaning": "foot"
                 }
               ]
             },
@@ -13381,7 +13381,7 @@ export const laTraviataAct2: Act = {
                   "word": "Colse",
                   "lemma": "cogliere",
                   "pos": "verb",
-                  "meaning": "Colse"
+                  "meaning": "seized / plucked"
                 },
                 {
                   "word": "il",
@@ -14517,10 +14517,10 @@ export const laTraviataAct2: Act = {
                   "meaning": "always"
                 },
                 {
-                  "word": "vincitorel",
-                  "lemma": "vincitorel",
+                  "word": "vincitore",
+                  "lemma": "vincitore",
                   "pos": "noun",
-                  "meaning": "winnerl"
+                  "meaning": "winner / victor"
                 }
               ]
             }
@@ -16102,7 +16102,7 @@ export const laTraviataAct2: Act = {
                   "word": "vile",
                   "lemma": "vile",
                   "pos": "verb",
-                  "meaning": "vile"
+                  "meaning": "cowardly / base"
                 },
                 {
                   "word": "mi",
@@ -16650,7 +16650,7 @@ export const laTraviataAct2: Act = {
                   "word": "innante",
                   "lemma": "innante",
                   "pos": "noun",
-                  "meaning": "innante"
+                  "meaning": "before / in front of"
                 }
               ]
             },
@@ -17402,9 +17402,9 @@ export const laTraviataAct2: Act = {
                 },
                 {
                   "word": "sperdea",
-                  "lemma": "sperdea",
+                  "lemma": "sperdere",
                   "pos": "noun",
-                  "meaning": "wastea"
+                  "meaning": "squandered / wasted"
                 }
               ]
             },
@@ -17429,7 +17429,7 @@ export const laTraviataAct2: Act = {
                   "word": "vile",
                   "lemma": "vile",
                   "pos": "verb",
-                  "meaning": "vile"
+                  "meaning": "cowardly / base"
                 },
                 {
                   "word": "misero",
@@ -19026,8 +19026,8 @@ export const laTraviataAct2: Act = {
                   "meaning": "so much"
                 },
                 {
-                  "word": "orgolio",
-                  "lemma": "orgolio",
+                  "word": "orgoglio",
+                  "lemma": "orgoglio",
                   "pos": "noun",
                   "meaning": "pride"
                 },

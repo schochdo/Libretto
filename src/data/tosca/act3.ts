@@ -94,7 +94,7 @@ export const toscaAct3: Act = {
                   "word": "foje",
                   "lemma": "foje",
                   "pos": "noun",
-                  "meaning": "foje"
+                  "meaning": "leaves (Roman dialect)"
                 }
               ]
             },
@@ -194,7 +194,7 @@ export const toscaAct3: Act = {
                   "word": "Lampene",
                   "lemma": "lampa",
                   "pos": "verb",
-                  "meaning": "Lampene"
+                  "meaning": "lamps"
                 },
                 {
                   "word": "d",
@@ -1563,7 +1563,7 @@ export const toscaAct3: Act = {
                   "word": "lucevan",
                   "lemma": "lucere",
                   "pos": "verb",
-                  "meaning": "lucevan"
+                  "meaning": "were shining"
                 },
                 {
                   "word": "le",
@@ -1730,7 +1730,7 @@ export const toscaAct3: Act = {
                   "word": "cadea",
                   "lemma": "cadea",
                   "pos": "noun",
-                  "meaning": "cadea"
+                  "meaning": "I fell / was falling"
                 },
                 {
                   "word": "fra",
@@ -3701,7 +3701,7 @@ export const toscaAct3: Act = {
                   "word": "secure",
                   "lemma": "securo",
                   "pos": "adjective",
-                  "meaning": "secure"
+                  "meaning": "safe / secure"
                 }
               ]
             },
@@ -5662,7 +5662,7 @@ export const toscaAct3: Act = {
                   "word": "ardor",
                   "lemma": "ardor",
                   "pos": "noun",
-                  "meaning": "ardor"
+                  "meaning": "ardor / passion"
                 }
               ]
             },

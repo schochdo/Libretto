@@ -965,10 +965,10 @@ export const turandotAct3: Act = {
               "literal": "Did you hear the decree? Through the streets of Peking",
               "tokens": [
                 {
-                  "word": "Uddisti",
-                  "lemma": "Uddisti",
-                  "pos": "noun",
-                  "meaning": "Uddists"
+                  "word": "Udisti",
+                  "lemma": "udire",
+                  "pos": "verb",
+                  "meaning": "did you hear"
                 },
                 {
                   "word": "il",
@@ -1303,10 +1303,10 @@ export const turandotAct3: Act = {
                   "meaning": "between / among"
                 },
                 {
-                  "word": "luccenti",
-                  "lemma": "luccenti",
-                  "pos": "noun",
-                  "meaning": "shiny"
+                  "word": "lucenti",
+                  "lemma": "lucente",
+                  "pos": "adjective",
+                  "meaning": "shining / gleaming"
                 },
                 {
                   "word": "veli",
@@ -1491,7 +1491,7 @@ export const turandotAct3: Act = {
                   "word": "Rompon",
                   "lemma": "rompon",
                   "pos": "verb",
-                  "meaning": "Rompon"
+                  "meaning": "they break / pierce"
                 },
                 {
                   "word": "la",
@@ -5275,7 +5275,7 @@ export const turandotAct3: Act = {
                   "word": "gel",
                   "lemma": "gel",
                   "pos": "noun",
-                  "meaning": "gel"
+                  "meaning": "frost / chill"
                 },
                 {
                   "word": "sei",
@@ -9344,7 +9344,7 @@ export const turandotAct3: Act = {
                   "word": "mister",
                   "lemma": "mister",
                   "pos": "noun",
-                  "meaning": "mister"
+                  "meaning": "mystery"
                 }
               ]
             }
@@ -9766,7 +9766,7 @@ export const turandotAct3: Act = {
                   "word": "Squillan",
                   "lemma": "squillan",
                   "pos": "verb",
-                  "meaning": "Squillan"
+                  "meaning": "blare / ring out"
                 },
                 {
                   "word": "le",

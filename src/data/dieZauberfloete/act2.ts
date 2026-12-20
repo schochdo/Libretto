@@ -1184,7 +1184,45 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c26_l1",
               "original": "Stärkt mit Geduld sie in Gefahr.",
-              "literal": "Strengthen them with patience in danger."
+              "literal": "Strengthen them with patience in danger.",
+              "tokens": [
+                {
+                  "word": "Stärkt",
+                  "lemma": "stärken",
+                  "pos": "verb",
+                  "meaning": "strengthens"
+                },
+                {
+                  "word": "mit",
+                  "lemma": "mit",
+                  "pos": "preposition",
+                  "meaning": "with"
+                },
+                {
+                  "word": "Geduld",
+                  "lemma": "Geduld",
+                  "pos": "noun",
+                  "meaning": "patience"
+                },
+                {
+                  "word": "sie",
+                  "lemma": "sie",
+                  "pos": "pronoun",
+                  "meaning": "it [this region]"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in / into"
+                },
+                {
+                  "word": "Gefahr",
+                  "lemma": "Gefahr",
+                  "pos": "noun",
+                  "meaning": "danger"
+                }
+              ]
             }
           ]
         },
@@ -1274,7 +1312,45 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s1_c28_l1",
               "original": "Nehmt sie in euren Wohnsitz auf!",
-              "literal": "Welcome them into your home!"
+              "literal": "Welcome them into your home!",
+              "tokens": [
+                {
+                  "word": "Nehmt",
+                  "lemma": "aufnehmen",
+                  "pos": "verb",
+                  "meaning": "welcome / receive (with auf)"
+                },
+                {
+                  "word": "sie",
+                  "lemma": "sie",
+                  "pos": "pronoun",
+                  "meaning": "it [this region]"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in / into"
+                },
+                {
+                  "word": "euren",
+                  "lemma": "euer",
+                  "pos": "pronoun",
+                  "meaning": "your"
+                },
+                {
+                  "word": "Wohnsitz",
+                  "lemma": "Wohnsitz",
+                  "pos": "noun",
+                  "meaning": "Residence"
+                },
+                {
+                  "word": "auf",
+                  "lemma": "auf",
+                  "pos": "interjection",
+                  "meaning": "up! / arise!"
+                }
+              ]
             }
           ]
         }
@@ -3245,7 +3321,27 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c7_l1",
               "original": "Du hörst doch,",
-              "literal": "You heard them,"
+              "literal": "You heard them,",
+              "tokens": [
+                {
+                  "word": "Du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "hörst",
+                  "lemma": "hören",
+                  "pos": "verb",
+                  "meaning": "hearest"
+                },
+                {
+                  "word": "doch",
+                  "lemma": "doch",
+                  "pos": "particle",
+                  "meaning": "only / indeed (modal wish particle)"
+                }
+              ]
             },
             {
               "id": "a2_s3_c7_l2",
@@ -3271,7 +3367,39 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c8_l1",
               "original": "Stille, sag' ich – schweige still!",
-              "literal": "Quiet, I said—keep quiet!"
+              "literal": "Quiet, I said—keep quiet!",
+              "tokens": [
+                {
+                  "word": "Stille",
+                  "lemma": "still",
+                  "pos": "adverb",
+                  "meaning": "quietly / hush"
+                },
+                {
+                  "word": "sag",
+                  "lemma": "sagen",
+                  "pos": "verb",
+                  "meaning": "Say"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "schweige",
+                  "lemma": "schweigen",
+                  "pos": "verb",
+                  "meaning": "be silent! / I stay silent"
+                },
+                {
+                  "word": "still",
+                  "lemma": "still",
+                  "pos": "adjective",
+                  "meaning": "silent / quiet"
+                }
+              ]
             }
           ]
         },
@@ -3283,7 +3411,27 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c9_l1",
               "original": "Immer still und immer still!",
-              "literal": "Always quiet, always quiet!"
+              "literal": "Always quiet, always quiet!",
+              "tokens": [
+                {
+                  "word": "Immer",
+                  "lemma": "immer",
+                  "pos": "adverb",
+                  "meaning": "always"
+                },
+                {
+                  "word": "still",
+                  "lemma": "still",
+                  "pos": "adjective",
+                  "meaning": "silent / quiet"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                }
+              ]
             }
           ]
         },
@@ -3295,12 +3443,88 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c10_l1",
               "original": "Ganz nah ist euch die Königin,",
-              "literal": "The Queen is very close to you;"
+              "literal": "The Queen is very close to you;",
+              "tokens": [
+                {
+                  "word": "Ganz",
+                  "lemma": "ganz",
+                  "pos": "adverb",
+                  "meaning": "completely / entirely"
+                },
+                {
+                  "word": "nah",
+                  "lemma": "nah",
+                  "pos": "adverb",
+                  "meaning": "near"
+                },
+                {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "euch",
+                  "lemma": "ihr",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "die",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                },
+                {
+                  "word": "Königin",
+                  "lemma": "Königin",
+                  "pos": "noun",
+                  "meaning": "queen"
+                }
+              ]
             },
             {
               "id": "a2_s3_c10_l2",
               "original": "sie drang in Tempel heimlich ein! –",
-              "literal": "she slipped into the temple in secret!"
+              "literal": "she slipped into the temple in secret!",
+              "tokens": [
+                {
+                  "word": "sie",
+                  "lemma": "sie",
+                  "pos": "pronoun",
+                  "meaning": "it [this region]"
+                },
+                {
+                  "word": "drang",
+                  "lemma": "dringen",
+                  "pos": "verb",
+                  "meaning": "penetrated / pressed (past)"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in / into"
+                },
+                {
+                  "word": "Tempel",
+                  "lemma": "Tempel",
+                  "pos": "noun",
+                  "meaning": "temple"
+                },
+                {
+                  "word": "heimlich",
+                  "lemma": "heimlich",
+                  "pos": "adverb",
+                  "meaning": "secretly"
+                },
+                {
+                  "word": "ein",
+                  "lemma": "einführen",
+                  "pos": "particle",
+                  "meaning": "in / into (separable prefix of einführen)"
+                }
+              ]
             }
           ]
         },
@@ -3333,7 +3557,39 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c12_l1",
               "original": "Stille sag' ich – schweige still! –",
-              "literal": "Quiet, I said—keep quiet!"
+              "literal": "Quiet, I said—keep quiet!",
+              "tokens": [
+                {
+                  "word": "Stille",
+                  "lemma": "still",
+                  "pos": "adverb",
+                  "meaning": "quietly / hush"
+                },
+                {
+                  "word": "sag",
+                  "lemma": "sagen",
+                  "pos": "verb",
+                  "meaning": "Say"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "schweige",
+                  "lemma": "schweigen",
+                  "pos": "verb",
+                  "meaning": "be silent! / I stay silent"
+                },
+                {
+                  "word": "still",
+                  "lemma": "still",
+                  "pos": "adjective",
+                  "meaning": "silent / quiet"
+                }
+              ]
             },
             {
               "id": "a2_s3_c12_l2",
@@ -3371,7 +3627,39 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c13_l1",
               "original": "Tamino hör! du bist verloren!",
-              "literal": "Tamino, listen! You're doomed!"
+              "literal": "Tamino, listen! You're doomed!",
+              "tokens": [
+                {
+                  "word": "Tamino",
+                  "lemma": "Tamino",
+                  "pos": "noun",
+                  "meaning": "Tamino"
+                },
+                {
+                  "word": "hör",
+                  "lemma": "hören",
+                  "pos": "verb",
+                  "meaning": "hear"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "bist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "are"
+                },
+                {
+                  "word": "verloren",
+                  "lemma": "verlieren",
+                  "pos": "verb",
+                  "meaning": "lost"
+                }
+              ]
             },
             {
               "id": "a2_s3_c13_l2",
@@ -3501,12 +3789,100 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c15_l3",
               "original": "Man sagt, wer ihrem Bunde schwört,",
-              "literal": "They say whoever swears into their order"
+              "literal": "They say whoever swears into their order",
+              "tokens": [
+                {
+                  "word": "Man",
+                  "lemma": "man",
+                  "pos": "pronoun",
+                  "meaning": "one / someone (indefinite pronoun)"
+                },
+                {
+                  "word": "sagt",
+                  "lemma": "sagen",
+                  "pos": "verb",
+                  "meaning": "says"
+                },
+                {
+                  "word": "wer",
+                  "lemma": "wer",
+                  "pos": "pronoun",
+                  "meaning": "who"
+                },
+                {
+                  "word": "ihrem",
+                  "lemma": "ihr",
+                  "pos": "pronoun",
+                  "meaning": "her / their (dat.)"
+                },
+                {
+                  "word": "Bunde",
+                  "lemma": "Bund",
+                  "pos": "noun",
+                  "meaning": "bond / covenant (dat.)"
+                },
+                {
+                  "word": "schwört",
+                  "lemma": "schwören",
+                  "pos": "verb",
+                  "meaning": "swears / swear!"
+                }
+              ]
             },
             {
               "id": "a2_s3_c15_l4",
               "original": "der fährt zur Höll' mit Haut und Haar.",
-              "literal": "goes straight to hell, skin and bones!"
+              "literal": "goes straight to hell, skin and bones!",
+              "tokens": [
+                {
+                  "word": "der",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "the"
+                },
+                {
+                  "word": "fährt",
+                  "lemma": "fahren",
+                  "pos": "verb",
+                  "meaning": "drives / rides / goes"
+                },
+                {
+                  "word": "zur",
+                  "lemma": "zu",
+                  "pos": "preposition",
+                  "meaning": "to-the (fem.)"
+                },
+                {
+                  "word": "Höll",
+                  "lemma": "Hölle",
+                  "pos": "noun",
+                  "meaning": "hell"
+                },
+                {
+                  "word": "mit",
+                  "lemma": "mit",
+                  "pos": "preposition",
+                  "meaning": "with"
+                },
+                {
+                  "word": "Haut",
+                  "lemma": "Haut",
+                  "pos": "noun",
+                  "meaning": "skin"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "Haar",
+                  "lemma": "Haar",
+                  "pos": "noun",
+                  "meaning": "hair"
+                }
+              ]
             }
           ],
           "stageDirectionTranslation": "The previous characters."
@@ -3532,7 +3908,45 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c16_l2",
               "original": "Sag an, Tamino, ist das wahr?",
-              "literal": "Tell me, Tamino, is that true?"
+              "literal": "Tell me, Tamino, is that true?",
+              "tokens": [
+                {
+                  "word": "Sag",
+                  "lemma": "sagen",
+                  "pos": "verb",
+                  "meaning": "Say"
+                },
+                {
+                  "word": "an",
+                  "lemma": "an",
+                  "pos": "preposition",
+                  "meaning": "at / on"
+                },
+                {
+                  "word": "Tamino",
+                  "lemma": "Tamino",
+                  "pos": "noun",
+                  "meaning": "Tamino"
+                },
+                {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "das",
+                  "lemma": "das",
+                  "pos": "pronoun",
+                  "meaning": "whom / which (relative pronoun referring to Weib)"
+                },
+                {
+                  "word": "wahr",
+                  "lemma": "wahr",
+                  "pos": "adjective",
+                  "meaning": "true"
+                }
+              ]
             }
           ]
         },
@@ -3557,7 +3971,33 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c17_l2",
               "original": "von Heuchlern aber ausgedacht.",
-              "literal": "but invented by hypocrites."
+              "literal": "but invented by hypocrites.",
+              "tokens": [
+                {
+                  "word": "von",
+                  "lemma": "von",
+                  "pos": "preposition",
+                  "meaning": "from / of"
+                },
+                {
+                  "word": "Heuchlern",
+                  "lemma": "Heuchler",
+                  "pos": "noun",
+                  "meaning": "hypocrites (dat.)"
+                },
+                {
+                  "word": "aber",
+                  "lemma": "aber",
+                  "pos": "conjunction",
+                  "meaning": "but"
+                },
+                {
+                  "word": "ausgedacht",
+                  "lemma": "ausdenken",
+                  "pos": "verb",
+                  "meaning": "thought up / devised"
+                }
+              ]
             }
           ]
         },
@@ -3569,7 +4009,45 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c18_l1",
               "original": "Doch sagt es auch die Königin!",
-              "literal": "Yet the Queen says it too!"
+              "literal": "Yet the Queen says it too!",
+              "tokens": [
+                {
+                  "word": "Doch",
+                  "lemma": "doch",
+                  "pos": "particle",
+                  "meaning": "only / indeed (modal wish particle)"
+                },
+                {
+                  "word": "sagt",
+                  "lemma": "sagen",
+                  "pos": "verb",
+                  "meaning": "says"
+                },
+                {
+                  "word": "es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it [the daughter / predicate complement]"
+                },
+                {
+                  "word": "auch",
+                  "lemma": "auch",
+                  "pos": "adverb",
+                  "meaning": "also / likewise"
+                },
+                {
+                  "word": "die",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                },
+                {
+                  "word": "Königin",
+                  "lemma": "Königin",
+                  "pos": "noun",
+                  "meaning": "queen"
+                }
+              ]
             }
           ]
         },
@@ -3607,7 +4085,45 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c19_l3",
               "original": "denk deiner Pflicht, und handle klug.",
-              "literal": "remember your duty, and act wisely."
+              "literal": "remember your duty, and act wisely.",
+              "tokens": [
+                {
+                  "word": "denk",
+                  "lemma": "denken",
+                  "pos": "verb",
+                  "meaning": "think! (imperative)"
+                },
+                {
+                  "word": "deiner",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "yours"
+                },
+                {
+                  "word": "Pflicht",
+                  "lemma": "Pflicht",
+                  "pos": "noun",
+                  "meaning": "duty"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "handle",
+                  "lemma": "handeln",
+                  "pos": "verb",
+                  "meaning": "act! (imperative)"
+                },
+                {
+                  "word": "klug",
+                  "lemma": "klug",
+                  "pos": "adjective",
+                  "meaning": "wise / clever"
+                }
+              ]
             }
           ]
         },
@@ -3634,7 +4150,39 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c20_l2",
               "original": "Auch Papageno schweigt – so rede!",
-              "literal": "Papageno's staying quiet too—speak up!"
+              "literal": "Papageno's staying quiet too—speak up!",
+              "tokens": [
+                {
+                  "word": "Auch",
+                  "lemma": "auch",
+                  "pos": "adverb",
+                  "meaning": "also / likewise"
+                },
+                {
+                  "word": "Papageno",
+                  "lemma": "Papageno",
+                  "pos": "noun",
+                  "meaning": "Papageno (proper name)"
+                },
+                {
+                  "word": "schweigt",
+                  "lemma": "schweigen",
+                  "pos": "verb",
+                  "meaning": "be silent! / is silent"
+                },
+                {
+                  "word": "so",
+                  "lemma": "so",
+                  "pos": "adverb",
+                  "meaning": "then / so"
+                },
+                {
+                  "word": "rede",
+                  "lemma": "reden",
+                  "pos": "verb",
+                  "meaning": "talk"
+                }
+              ]
             }
           ]
         },
@@ -3646,7 +4194,33 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c21_l1",
               "original": "Ich möchte gerne...wohl –",
-              "literal": "I'd love to... well—"
+              "literal": "I'd love to... well—",
+              "tokens": [
+                {
+                  "word": "Ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "möchte",
+                  "lemma": "mögen",
+                  "pos": "verb",
+                  "meaning": "would like (hypothetical / would)"
+                },
+                {
+                  "word": "gerne",
+                  "lemma": "gern",
+                  "pos": "adverb",
+                  "meaning": "gladly"
+                },
+                {
+                  "word": "wohl",
+                  "lemma": "wohl",
+                  "pos": "particle",
+                  "meaning": "perhaps / indeed (modal particle)"
+                }
+              ]
             }
           ]
         },
@@ -3658,7 +4232,15 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c22_l1",
               "original": "Still!",
-              "literal": "Quiet!"
+              "literal": "Quiet!",
+              "tokens": [
+                {
+                  "word": "Still",
+                  "lemma": "still",
+                  "pos": "adjective",
+                  "meaning": "silent / quiet"
+                }
+              ]
             }
           ]
         },
@@ -3670,7 +4252,45 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c23_l1",
               "original": "Ihr seht, daß ich nicht soll! –",
-              "literal": "You can see I'm not supposed to!"
+              "literal": "You can see I'm not supposed to!",
+              "tokens": [
+                {
+                  "word": "Ihr",
+                  "lemma": "sie",
+                  "pos": "pronoun",
+                  "meaning": "her"
+                },
+                {
+                  "word": "seht",
+                  "lemma": "sehen",
+                  "pos": "verb",
+                  "meaning": "see"
+                },
+                {
+                  "word": "daß",
+                  "lemma": "dass",
+                  "pos": "conjunction",
+                  "meaning": "that"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "particle",
+                  "meaning": "is that not so?"
+                },
+                {
+                  "word": "soll",
+                  "lemma": "sollen",
+                  "pos": "verb",
+                  "meaning": "shall / am to"
+                }
+              ]
             }
           ]
         },
@@ -3682,7 +4302,15 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c24_l1",
               "original": "Still!",
-              "literal": "Quiet!"
+              "literal": "Quiet!",
+              "tokens": [
+                {
+                  "word": "Still",
+                  "lemma": "still",
+                  "pos": "adjective",
+                  "meaning": "silent / quiet"
+                }
+              ]
             }
           ]
         },
@@ -3694,12 +4322,94 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c25_l1",
               "original": "Daß ich nicht kann das Plaudern lassen,",
-              "literal": "That I can't stop chattering"
+              "literal": "That I can't stop chattering",
+              "tokens": [
+                {
+                  "word": "Daß",
+                  "lemma": "dass",
+                  "pos": "conjunction",
+                  "meaning": "that"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "particle",
+                  "meaning": "is that not so?"
+                },
+                {
+                  "word": "kann",
+                  "lemma": "können",
+                  "pos": "verb",
+                  "meaning": "can"
+                },
+                {
+                  "word": "das",
+                  "lemma": "das",
+                  "pos": "pronoun",
+                  "meaning": "whom / which (relative pronoun referring to Weib)"
+                },
+                {
+                  "word": "Plaudern",
+                  "lemma": "plaudern",
+                  "pos": "noun",
+                  "meaning": "Chat"
+                },
+                {
+                  "word": "lassen",
+                  "lemma": "lassen",
+                  "pos": "verb",
+                  "meaning": "to cease / refrain from"
+                }
+              ]
             },
             {
               "id": "a2_s3_c25_l2",
               "original": "ist wahrlich eine Schand' für mich!",
-              "literal": "is honestly a disgrace for me!"
+              "literal": "is honestly a disgrace for me!",
+              "tokens": [
+                {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "wahrlich",
+                  "lemma": "wahrlich",
+                  "pos": "adverb",
+                  "meaning": "truly / in truth"
+                },
+                {
+                  "word": "eine",
+                  "lemma": "ein",
+                  "pos": "verb",
+                  "meaning": "a / an (fem.)"
+                },
+                {
+                  "word": "Schand",
+                  "lemma": "Schande",
+                  "pos": "noun",
+                  "meaning": "shame / disgrace"
+                },
+                {
+                  "word": "für",
+                  "lemma": "fürlegen",
+                  "pos": "verb",
+                  "meaning": "separable prefix equivalent to 'vor' (archaic/regional)"
+                },
+                {
+                  "word": "mich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                }
+              ]
             }
           ]
         },
@@ -3783,12 +4493,76 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c28_l1",
               "original": "Sie müssen uns mit Scham verlassen,",
-              "literal": "They have to leave us in shame,"
+              "literal": "They have to leave us in shame,",
+              "tokens": [
+                {
+                  "word": "Sie",
+                  "lemma": "sie",
+                  "pos": "pronoun",
+                  "meaning": "it [this region]"
+                },
+                {
+                  "word": "müssen",
+                  "lemma": "müssen",
+                  "pos": "verb",
+                  "meaning": "must / to have to"
+                },
+                {
+                  "word": "uns",
+                  "lemma": "uns",
+                  "pos": "pronoun",
+                  "meaning": "each other / ourselves"
+                },
+                {
+                  "word": "mit",
+                  "lemma": "mit",
+                  "pos": "preposition",
+                  "meaning": "with"
+                },
+                {
+                  "word": "Scham",
+                  "lemma": "Scham",
+                  "pos": "noun",
+                  "meaning": "Shame"
+                },
+                {
+                  "word": "verlassen",
+                  "lemma": "verlassen",
+                  "pos": "verb",
+                  "meaning": "Leave"
+                }
+              ]
             },
             {
               "id": "a2_s3_c28_l2",
               "original": "es plaudert keiner sicherlich!",
-              "literal": "neither of us is going to talk!"
+              "literal": "neither of us is going to talk!",
+              "tokens": [
+                {
+                  "word": "es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it [the daughter / predicate complement]"
+                },
+                {
+                  "word": "plaudert",
+                  "lemma": "plaudern",
+                  "pos": "verb",
+                  "meaning": "chatters / talks"
+                },
+                {
+                  "word": "keiner",
+                  "lemma": "kein",
+                  "pos": "pronoun",
+                  "meaning": "none / not one"
+                },
+                {
+                  "word": "sicherlich",
+                  "lemma": "sicherlich",
+                  "pos": "adverb",
+                  "meaning": "surely / certainly"
+                }
+              ]
             }
           ]
         },
@@ -3883,7 +4657,15 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c32_l1",
               "original": "O weh! O weh!",
-              "literal": "Oh no! Oh no!"
+              "literal": "Oh no! Oh no!",
+              "tokens": [
+                {
+                  "word": "weh",
+                  "lemma": "weh",
+                  "pos": "interjection",
+                  "meaning": "woe! / alas!"
+                }
+              ]
             }
           ]
         },
@@ -3895,7 +4677,15 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s3_c33_l1",
               "original": "O weh! O weh! O weh!",
-              "literal": "Oh no! Oh no! Oh no!"
+              "literal": "Oh no! Oh no! Oh no!",
+              "tokens": [
+                {
+                  "word": "weh",
+                  "lemma": "weh",
+                  "pos": "interjection",
+                  "meaning": "woe! / alas!"
+                }
+              ]
             }
           ]
         },
@@ -4677,12 +5467,76 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s4_c7_l2",
               "original": "schnäbelt, tändelt, herzet, küßt –",
-              "literal": "billing, flirting, cuddling, kissing—"
+              "literal": "billing, flirting, cuddling, kissing—",
+              "tokens": [
+                {
+                  "word": "schnäbelt",
+                  "lemma": "schnäbeln",
+                  "pos": "verb",
+                  "meaning": "bill and coo!"
+                },
+                {
+                  "word": "tändelt",
+                  "lemma": "tändeln",
+                  "pos": "verb",
+                  "meaning": "dally / trifle playfully"
+                },
+                {
+                  "word": "herzet",
+                  "lemma": "herzen",
+                  "pos": "verb",
+                  "meaning": "embrace / caress!"
+                },
+                {
+                  "word": "küßt",
+                  "lemma": "küssen",
+                  "pos": "verb",
+                  "meaning": "kisses / kiss!"
+                }
+              ]
             },
             {
               "id": "a2_s4_c7_l3",
               "original": "und ich soll die Liebe meiden,",
-              "literal": "and I'm supposed to shun love,"
+              "literal": "and I'm supposed to shun love,",
+              "tokens": [
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "soll",
+                  "lemma": "sollen",
+                  "pos": "verb",
+                  "meaning": "shall / am to"
+                },
+                {
+                  "word": "die",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                },
+                {
+                  "word": "Liebe",
+                  "lemma": "Liebe",
+                  "pos": "noun",
+                  "meaning": "love"
+                },
+                {
+                  "word": "meiden",
+                  "lemma": "meiden",
+                  "pos": "verb",
+                  "meaning": "to avoid / shun"
+                }
+              ]
             },
             {
               "id": "a2_s4_c7_l4",
@@ -4707,22 +5561,150 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s4_c7_l5",
               "original": "Ist mir denn kein Herz gegeben,",
-              "literal": "Wasn't a heart given to me too?"
+              "literal": "Wasn't a heart given to me too?",
+              "tokens": [
+                {
+                  "word": "Ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "mir",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                },
+                {
+                  "word": "denn",
+                  "lemma": "denn",
+                  "pos": "conjunction",
+                  "meaning": "for / because (coordinating conjunction, no inversion)"
+                },
+                {
+                  "word": "kein",
+                  "lemma": "kein",
+                  "pos": "verb",
+                  "meaning": "no / none"
+                },
+                {
+                  "word": "Herz",
+                  "lemma": "Herz",
+                  "pos": "noun",
+                  "meaning": "heart"
+                },
+                {
+                  "word": "gegeben",
+                  "lemma": "geben",
+                  "pos": "verb",
+                  "meaning": "given"
+                }
+              ]
             },
             {
               "id": "a2_s4_c7_l6",
               "original": "bin ich nicht von Fleisch und Blut?",
-              "literal": "Am I not made of flesh and blood?"
+              "literal": "Am I not made of flesh and blood?",
+              "tokens": [
+                {
+                  "word": "bin",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "am"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "particle",
+                  "meaning": "is that not so?"
+                },
+                {
+                  "word": "von",
+                  "lemma": "von",
+                  "pos": "preposition",
+                  "meaning": "from / of"
+                },
+                {
+                  "word": "Fleisch",
+                  "lemma": "Fleisch",
+                  "pos": "noun",
+                  "meaning": "flesh"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "Blut",
+                  "lemma": "Blut",
+                  "pos": "noun",
+                  "meaning": "blood"
+                }
+              ]
             },
             {
               "id": "a2_s4_c7_l7",
               "original": "Immer ohne Weibchen leben",
-              "literal": "Living forever without a woman"
+              "literal": "Living forever without a woman",
+              "tokens": [
+                {
+                  "word": "Immer",
+                  "lemma": "immer",
+                  "pos": "adverb",
+                  "meaning": "always"
+                },
+                {
+                  "word": "ohne",
+                  "lemma": "ohne",
+                  "pos": "preposition",
+                  "meaning": "without"
+                },
+                {
+                  "word": "Weibchen",
+                  "lemma": "Weibchen",
+                  "pos": "noun",
+                  "meaning": "little wife (diminutive)"
+                },
+                {
+                  "word": "leben",
+                  "lemma": "Leben",
+                  "pos": "noun",
+                  "meaning": "life"
+                }
+              ]
             },
             {
               "id": "a2_s4_c7_l8",
               "original": "wäre wahrlich Höllenglut.",
-              "literal": "would truly be the fires of hell."
+              "literal": "would truly be the fires of hell.",
+              "tokens": [
+                {
+                  "word": "wäre",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "would be (hypothetical / would)"
+                },
+                {
+                  "word": "wahrlich",
+                  "lemma": "wahrlich",
+                  "pos": "adverb",
+                  "meaning": "truly / in truth"
+                },
+                {
+                  "word": "Höllenglut",
+                  "lemma": "Höllenglut",
+                  "pos": "noun",
+                  "meaning": "hellfire / blaze of hell"
+                }
+              ]
             },
             {
               "id": "a2_s4_c7_l9",
@@ -4746,27 +5728,181 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s4_c7_l10",
               "original": "schnäbeln, küssen, zärtlich sein! –",
-              "literal": "to bill, kiss, and be affectionate!"
+              "literal": "to bill, kiss, and be affectionate!",
+              "tokens": [
+                {
+                  "word": "schnäbeln",
+                  "lemma": "schnäbeln",
+                  "pos": "verb",
+                  "meaning": "to bill and coo (like birds)"
+                },
+                {
+                  "word": "küssen",
+                  "lemma": "küssen",
+                  "pos": "verb",
+                  "meaning": "to kiss"
+                },
+                {
+                  "word": "zärtlich",
+                  "lemma": "zärtlich",
+                  "pos": "adverb",
+                  "meaning": "tenderly / affectionately"
+                },
+                {
+                  "word": "sein",
+                  "lemma": "sein",
+                  "pos": "pronoun",
+                  "meaning": "his"
+                }
+              ]
             },
             {
               "id": "a2_s4_c7_l11",
               "original": "Lieber, guter Mond, vergebe,",
-              "literal": "Dear, good moon, forgive me,"
+              "literal": "Dear, good moon, forgive me,",
+              "tokens": [
+                {
+                  "word": "Lieber",
+                  "lemma": "gern",
+                  "pos": "adverb",
+                  "meaning": "dear"
+                },
+                {
+                  "word": "guter",
+                  "lemma": "gut",
+                  "pos": "adjective",
+                  "meaning": "good (masc.)"
+                },
+                {
+                  "word": "Mond",
+                  "lemma": "Mond",
+                  "pos": "noun",
+                  "meaning": "moon"
+                },
+                {
+                  "word": "vergebe",
+                  "lemma": "vergeben",
+                  "pos": "verb",
+                  "meaning": "I forgive"
+                }
+              ]
             },
             {
               "id": "a2_s4_c7_l12",
               "original": "eine Weiße nahm mich ein!",
-              "literal": "a white woman has captivated me!"
+              "literal": "a white woman has captivated me!",
+              "tokens": [
+                {
+                  "word": "eine",
+                  "lemma": "ein",
+                  "pos": "verb",
+                  "meaning": "a / an (fem.)"
+                },
+                {
+                  "word": "Weiße",
+                  "lemma": "weiß",
+                  "pos": "adjective",
+                  "meaning": "white"
+                },
+                {
+                  "word": "nahm",
+                  "lemma": "nehmen",
+                  "pos": "verb",
+                  "meaning": "took"
+                },
+                {
+                  "word": "mich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                },
+                {
+                  "word": "ein",
+                  "lemma": "einführen",
+                  "pos": "particle",
+                  "meaning": "in / into (separable prefix of einführen)"
+                }
+              ]
             },
             {
               "id": "a2_s4_c7_l13",
               "original": "Weiß ist schön – ich muß sie küssen.",
-              "literal": "White is beautiful—I have to kiss her."
+              "literal": "White is beautiful—I have to kiss her.",
+              "tokens": [
+                {
+                  "word": "Weiß",
+                  "lemma": "wissen",
+                  "pos": "verb",
+                  "meaning": "know"
+                },
+                {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "schön",
+                  "lemma": "schön",
+                  "pos": "adjective",
+                  "meaning": "beautiful / handsome"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "muß",
+                  "lemma": "müssen",
+                  "pos": "verb",
+                  "meaning": "must"
+                },
+                {
+                  "word": "sie",
+                  "lemma": "sie",
+                  "pos": "pronoun",
+                  "meaning": "it [this region]"
+                },
+                {
+                  "word": "küssen",
+                  "lemma": "küssen",
+                  "pos": "verb",
+                  "meaning": "to kiss"
+                }
+              ]
             },
             {
               "id": "a2_s4_c7_l14",
               "original": "Mond! verstecke dich dazu! –",
-              "literal": "Moon, hide yourself while I do it!"
+              "literal": "Moon, hide yourself while I do it!",
+              "tokens": [
+                {
+                  "word": "Mond",
+                  "lemma": "Mond",
+                  "pos": "noun",
+                  "meaning": "moon"
+                },
+                {
+                  "word": "verstecke",
+                  "lemma": "verstecken",
+                  "pos": "verb",
+                  "meaning": "hide! / I hide"
+                },
+                {
+                  "word": "dich",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "dazu",
+                  "lemma": "dazu",
+                  "pos": "adverb",
+                  "meaning": "for that / in addition"
+                }
+              ]
             },
             {
               "id": "a2_s4_c7_l15",
@@ -5821,7 +6957,45 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c24_l4",
               "original": "so bist du meine Tochter nimmermehr:",
-              "literal": "then you are my daughter no more:"
+              "literal": "then you are my daughter no more:",
+              "tokens": [
+                {
+                  "word": "so",
+                  "lemma": "so",
+                  "pos": "adverb",
+                  "meaning": "then / so"
+                },
+                {
+                  "word": "bist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "are"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "meine",
+                  "lemma": "mein",
+                  "pos": "pronoun",
+                  "meaning": "my (possessive)"
+                },
+                {
+                  "word": "Tochter",
+                  "lemma": "Tochter",
+                  "pos": "noun",
+                  "meaning": "daughter"
+                },
+                {
+                  "word": "nimmermehr",
+                  "lemma": "nimmermehr",
+                  "pos": "adverb",
+                  "meaning": "nevermore / never again"
+                }
+              ]
             },
             {
               "id": "a2_s5_c24_l5",
@@ -5871,17 +7045,95 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s5_c24_l7",
               "original": "wenn nicht durch dich Sarastro wird erblassen! –",
-              "literal": "if Sarastro does not turn pale in death by your hand!"
+              "literal": "if Sarastro does not turn pale in death by your hand!",
+              "tokens": [
+                {
+                  "word": "wenn",
+                  "lemma": "wenn",
+                  "pos": "conjunction",
+                  "meaning": "if"
+                },
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "particle",
+                  "meaning": "is that not so?"
+                },
+                {
+                  "word": "durch",
+                  "lemma": "durch",
+                  "pos": "preposition",
+                  "meaning": "by / through"
+                },
+                {
+                  "word": "dich",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "Sarastro",
+                  "lemma": "Sarastro",
+                  "pos": "noun",
+                  "meaning": "Sarastro (proper name)"
+                },
+                {
+                  "word": "wird",
+                  "lemma": "werden",
+                  "pos": "verb",
+                  "meaning": "will"
+                },
+                {
+                  "word": "erblassen",
+                  "lemma": "erblassen",
+                  "pos": "verb",
+                  "meaning": "pale"
+                }
+              ]
             },
             {
               "id": "a2_s5_c24_l8",
               "original": "Hört, hört, hört! Rachegötter – hört!",
-              "literal": "Hear, hear, hear, gods of vengeance—hear"
+              "literal": "Hear, hear, hear, gods of vengeance—hear",
+              "tokens": [
+                {
+                  "word": "Hört",
+                  "lemma": "hören",
+                  "pos": "verb",
+                  "meaning": "hears"
+                },
+                {
+                  "word": "Rachegötter",
+                  "lemma": "Rachegott",
+                  "pos": "noun",
+                  "meaning": "gods of vengeance"
+                }
+              ]
             },
             {
               "id": "a2_s5_c24_l9",
               "original": "– der Mutter Schwur! –",
-              "literal": "a mother's oath!"
+              "literal": "a mother's oath!",
+              "tokens": [
+                {
+                  "word": "der",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Mutter",
+                  "lemma": "Mutter",
+                  "pos": "noun",
+                  "meaning": "mother"
+                },
+                {
+                  "word": "Schwur",
+                  "lemma": "Schwur",
+                  "pos": "noun",
+                  "meaning": "oath / vow"
+                }
+              ]
             }
           ]
         }
@@ -7054,7 +8306,45 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c31_l6",
               "original": "vergnügt und froh ins bess're Land.",
-              "literal": "content and glad, into a better land."
+              "literal": "content and glad, into a better land.",
+              "tokens": [
+                {
+                  "word": "vergnügt",
+                  "lemma": "vergnügt",
+                  "pos": "adjective",
+                  "meaning": "pleased / cheerful"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "froh",
+                  "lemma": "froh",
+                  "pos": "adjective",
+                  "meaning": "glad / joyful"
+                },
+                {
+                  "word": "ins",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "into-the"
+                },
+                {
+                  "word": "bess're",
+                  "lemma": "besser",
+                  "pos": "adjective",
+                  "meaning": "better"
+                },
+                {
+                  "word": "Land",
+                  "lemma": "Land",
+                  "pos": "noun",
+                  "meaning": "land / country"
+                }
+              ]
             },
             {
               "id": "a2_s6_c31_l7",
@@ -7072,7 +8362,39 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c31_l8",
               "original": "wo Mensch den Menschen liebt –",
-              "literal": "where human loves human—"
+              "literal": "where human loves human—",
+              "tokens": [
+                {
+                  "word": "wo",
+                  "lemma": "wo",
+                  "pos": "adverb",
+                  "meaning": "where"
+                },
+                {
+                  "word": "Mensch",
+                  "lemma": "Mensch",
+                  "pos": "noun",
+                  "meaning": "human being / person"
+                },
+                {
+                  "word": "den",
+                  "lemma": "der",
+                  "pos": "pronoun",
+                  "meaning": "him / that one (accusative)"
+                },
+                {
+                  "word": "Menschen",
+                  "lemma": "Mensch",
+                  "pos": "noun",
+                  "meaning": "people / subjects"
+                },
+                {
+                  "word": "liebt",
+                  "lemma": "lieben",
+                  "pos": "verb",
+                  "meaning": "loves"
+                }
+              ]
             },
             {
               "id": "a2_s6_c31_l9",
@@ -7116,7 +8438,39 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s6_c31_l11",
               "original": "Wen solche Lehren nicht erfreu'n,",
-              "literal": "Whoever isn't gladdened by such teachings"
+              "literal": "Whoever isn't gladdened by such teachings",
+              "tokens": [
+                {
+                  "word": "Wen",
+                  "lemma": "wer",
+                  "pos": "pronoun",
+                  "meaning": "who"
+                },
+                {
+                  "word": "solche",
+                  "lemma": "solcher",
+                  "pos": "pronoun",
+                  "meaning": "such"
+                },
+                {
+                  "word": "Lehren",
+                  "lemma": "Lehre",
+                  "pos": "noun",
+                  "meaning": "teachings / doctrines"
+                },
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "particle",
+                  "meaning": "is that not so?"
+                },
+                {
+                  "word": "erfreu'n",
+                  "lemma": "erfreuen",
+                  "pos": "verb",
+                  "meaning": "to delight / gladden"
+                }
+              ]
             },
             {
               "id": "a2_s6_c31_l12",
@@ -8970,7 +10324,39 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c37_l2",
               "original": "ihr Männer, in Sarastros Reich! –",
-              "literal": "you men, to Sarastro's realm!"
+              "literal": "you men, to Sarastro's realm!",
+              "tokens": [
+                {
+                  "word": "ihr",
+                  "lemma": "sie",
+                  "pos": "pronoun",
+                  "meaning": "her"
+                },
+                {
+                  "word": "Männer",
+                  "lemma": "Mann",
+                  "pos": "noun",
+                  "meaning": "men"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in / into"
+                },
+                {
+                  "word": "Sarastros",
+                  "lemma": "Sarastro",
+                  "pos": "noun",
+                  "meaning": "Sarastro's"
+                },
+                {
+                  "word": "Reich",
+                  "lemma": "Reich",
+                  "pos": "noun",
+                  "meaning": "realm"
+                }
+              ]
             },
             {
               "id": "a2_s7_c37_l3",
@@ -9043,7 +10429,51 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c38_l3",
               "original": "Wenn wir zum dritten Mal uns sehen,",
-              "literal": "When we see each other for the third time,"
+              "literal": "When we see each other for the third time,",
+              "tokens": [
+                {
+                  "word": "Wenn",
+                  "lemma": "wenn",
+                  "pos": "conjunction",
+                  "meaning": "if"
+                },
+                {
+                  "word": "wir",
+                  "lemma": "wir",
+                  "pos": "pronoun",
+                  "meaning": "we"
+                },
+                {
+                  "word": "zum",
+                  "lemma": "zu + dem",
+                  "pos": "preposition",
+                  "meaning": "as / to (be)"
+                },
+                {
+                  "word": "dritten",
+                  "lemma": "dritte",
+                  "pos": "adjective",
+                  "meaning": "third"
+                },
+                {
+                  "word": "Mal",
+                  "lemma": "Mal",
+                  "pos": "noun",
+                  "meaning": "time (ein Mal: once)"
+                },
+                {
+                  "word": "uns",
+                  "lemma": "uns",
+                  "pos": "pronoun",
+                  "meaning": "each other / ourselves"
+                },
+                {
+                  "word": "sehen",
+                  "lemma": "sehen",
+                  "pos": "verb",
+                  "meaning": "see"
+                }
+              ]
             },
             {
               "id": "a2_s7_c38_l4",
@@ -9080,7 +10510,33 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s7_c38_l6",
               "original": "Du Papageno, schweige still! –",
-              "literal": "And you, Papageno, keep quiet!"
+              "literal": "And you, Papageno, keep quiet!",
+              "tokens": [
+                {
+                  "word": "Du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "Papageno",
+                  "lemma": "Papageno",
+                  "pos": "noun",
+                  "meaning": "Papageno (proper name)"
+                },
+                {
+                  "word": "schweige",
+                  "lemma": "schweigen",
+                  "pos": "verb",
+                  "meaning": "be silent! / I stay silent"
+                },
+                {
+                  "word": "still",
+                  "lemma": "still",
+                  "pos": "adjective",
+                  "meaning": "silent / quiet"
+                }
+              ]
             }
           ]
         }
@@ -10154,12 +11610,70 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s8_c13_l2",
               "original": "ewig hin der Liebe Glück! –",
-              "literal": "love's happiness is gone forever!"
+              "literal": "love's happiness is gone forever!",
+              "tokens": [
+                {
+                  "word": "ewig",
+                  "lemma": "ewig",
+                  "pos": "adverb",
+                  "meaning": "eternally / forever"
+                },
+                {
+                  "word": "hin",
+                  "lemma": "hin",
+                  "pos": "adverb",
+                  "meaning": "thither / to what place"
+                },
+                {
+                  "word": "der",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Liebe",
+                  "lemma": "Liebe",
+                  "pos": "noun",
+                  "meaning": "love"
+                },
+                {
+                  "word": "Glück",
+                  "lemma": "Glück",
+                  "pos": "noun",
+                  "meaning": "fortune / happiness"
+                }
+              ]
             },
             {
               "id": "a2_s8_c13_l3",
               "original": "Nimmer kommt ihr Wonnestunden",
-              "literal": "Never again will those hours of bliss"
+              "literal": "Never again will those hours of bliss",
+              "tokens": [
+                {
+                  "word": "Nimmer",
+                  "lemma": "nimmer",
+                  "pos": "adverb",
+                  "meaning": "never"
+                },
+                {
+                  "word": "kommt",
+                  "lemma": "kommen",
+                  "pos": "verb",
+                  "meaning": "Coming"
+                },
+                {
+                  "word": "ihr",
+                  "lemma": "sie",
+                  "pos": "pronoun",
+                  "meaning": "her"
+                },
+                {
+                  "word": "Wonnestunden",
+                  "lemma": "Wonnestunde",
+                  "pos": "noun",
+                  "meaning": "hours of bliss"
+                }
+              ]
             },
             {
               "id": "a2_s8_c13_l4",
@@ -10202,12 +11716,76 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s8_c13_l6",
               "original": "fließen, Trauter, dir allein,",
-              "literal": "flow, my dear, for you alone;"
+              "literal": "flow, my dear, for you alone;",
+              "tokens": [
+                {
+                  "word": "fließen",
+                  "lemma": "fließen",
+                  "pos": "verb",
+                  "meaning": "to flow"
+                },
+                {
+                  "word": "Trauter",
+                  "lemma": "traut",
+                  "pos": "adjective",
+                  "meaning": "dear / beloved / intimate"
+                },
+                {
+                  "word": "dir",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "allein",
+                  "lemma": "allein",
+                  "pos": "adverb",
+                  "meaning": "alone / by myself"
+                }
+              ]
             },
             {
               "id": "a2_s8_c13_l7",
               "original": "fühlst du nicht der Liebe Sehnen –",
-              "literal": "if you don't feel love's longing—"
+              "literal": "if you don't feel love's longing—",
+              "tokens": [
+                {
+                  "word": "fühlst",
+                  "lemma": "fühlen",
+                  "pos": "verb",
+                  "meaning": "you feel"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "particle",
+                  "meaning": "is that not so?"
+                },
+                {
+                  "word": "der",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Liebe",
+                  "lemma": "Liebe",
+                  "pos": "noun",
+                  "meaning": "love"
+                },
+                {
+                  "word": "Sehnen",
+                  "lemma": "Sehnen",
+                  "pos": "noun",
+                  "meaning": "Tendons"
+                }
+              ]
             },
             {
               "id": "a2_s8_c13_l8",
@@ -11179,7 +12757,51 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s9_c12_l2",
               "original": "Die düst're Nacht verscheucht der Glanz der Sonne! –",
-              "literal": "The sunlight drives away the gloomy night!"
+              "literal": "The sunlight drives away the gloomy night!",
+              "tokens": [
+                {
+                  "word": "Die",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                },
+                {
+                  "word": "düst're",
+                  "lemma": "düster",
+                  "pos": "adjective",
+                  "meaning": "gloomy / dark"
+                },
+                {
+                  "word": "Nacht",
+                  "lemma": "Nacht",
+                  "pos": "noun",
+                  "meaning": "night"
+                },
+                {
+                  "word": "verscheucht",
+                  "lemma": "verscheucht",
+                  "pos": "verb",
+                  "meaning": "banishes"
+                },
+                {
+                  "word": "der",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Glanz",
+                  "lemma": "Glanz",
+                  "pos": "noun",
+                  "meaning": "splendor / radiance"
+                },
+                {
+                  "word": "Sonne",
+                  "lemma": "Sonne",
+                  "pos": "noun",
+                  "meaning": "sun"
+                }
+              ]
             },
             {
               "id": "a2_s9_c12_l3",
@@ -11203,7 +12825,51 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s9_c12_l4",
               "original": "bald ist er unser'm Dienste ganz gegeben.",
-              "literal": "soon he will be wholly dedicated to our service."
+              "literal": "soon he will be wholly dedicated to our service.",
+              "tokens": [
+                {
+                  "word": "bald",
+                  "lemma": "bald",
+                  "pos": "adverb",
+                  "meaning": "soon"
+                },
+                {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "er",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "he [Tamino]"
+                },
+                {
+                  "word": "unser'm",
+                  "lemma": "unser",
+                  "pos": "pronoun",
+                  "meaning": "our (dat.)"
+                },
+                {
+                  "word": "Dienste",
+                  "lemma": "Dienst",
+                  "pos": "noun",
+                  "meaning": "service / duty"
+                },
+                {
+                  "word": "ganz",
+                  "lemma": "ganz",
+                  "pos": "adverb",
+                  "meaning": "completely / entirely"
+                },
+                {
+                  "word": "gegeben",
+                  "lemma": "geben",
+                  "pos": "verb",
+                  "meaning": "given"
+                }
+              ]
             },
             {
               "id": "a2_s9_c12_l5",
@@ -11778,7 +13444,39 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c10_l1",
               "original": "Ihr werdet froh euch wiederseh'n! –",
-              "literal": "You will happily see each other again!"
+              "literal": "You will happily see each other again!",
+              "tokens": [
+                {
+                  "word": "Ihr",
+                  "lemma": "sie",
+                  "pos": "pronoun",
+                  "meaning": "her"
+                },
+                {
+                  "word": "werdet",
+                  "lemma": "werden",
+                  "pos": "verb",
+                  "meaning": "you will (pl.)"
+                },
+                {
+                  "word": "froh",
+                  "lemma": "froh",
+                  "pos": "adjective",
+                  "meaning": "glad / joyful"
+                },
+                {
+                  "word": "euch",
+                  "lemma": "ihr",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "wiederseh'n",
+                  "lemma": "Wiedersehen",
+                  "pos": "noun",
+                  "meaning": "reunion / seeing again"
+                }
+              ]
             }
           ]
         },
@@ -11823,7 +13521,39 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c12_l1",
               "original": "Die Götter mögen mich bewahren!",
-              "literal": "May the gods watch over me!"
+              "literal": "May the gods watch over me!",
+              "tokens": [
+                {
+                  "word": "Die",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                },
+                {
+                  "word": "Götter",
+                  "lemma": "Gott",
+                  "pos": "noun",
+                  "meaning": "Gods"
+                },
+                {
+                  "word": "mögen",
+                  "lemma": "mögen",
+                  "pos": "verb",
+                  "meaning": "may (wish / may)"
+                },
+                {
+                  "word": "mich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                },
+                {
+                  "word": "bewahren",
+                  "lemma": "bewahren",
+                  "pos": "verb",
+                  "meaning": "to preserve / keep safe"
+                }
+              ]
             }
           ]
         },
@@ -11835,7 +13565,33 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c13_l1",
               "original": "Dein warten tödliche Gefahren! –",
-              "literal": "Deadly dangers are waiting for you!"
+              "literal": "Deadly dangers are waiting for you!",
+              "tokens": [
+                {
+                  "word": "Dein",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "Yours"
+                },
+                {
+                  "word": "warten",
+                  "lemma": "warten",
+                  "pos": "verb",
+                  "meaning": "await (archaic syntax: jemandes warten = to await someone)"
+                },
+                {
+                  "word": "tödliche",
+                  "lemma": "tödlich",
+                  "pos": "adjective",
+                  "meaning": "deadly / mortal"
+                },
+                {
+                  "word": "Gefahren",
+                  "lemma": "Gefahr",
+                  "pos": "noun",
+                  "meaning": "dangers"
+                }
+              ]
             }
           ]
         },
@@ -11847,7 +13603,39 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c14_l1",
               "original": "Die Götter mögen mich bewahren!",
-              "literal": "May the gods watch over me!"
+              "literal": "May the gods watch over me!",
+              "tokens": [
+                {
+                  "word": "Die",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                },
+                {
+                  "word": "Götter",
+                  "lemma": "Gott",
+                  "pos": "noun",
+                  "meaning": "Gods"
+                },
+                {
+                  "word": "mögen",
+                  "lemma": "mögen",
+                  "pos": "verb",
+                  "meaning": "may (wish / may)"
+                },
+                {
+                  "word": "mich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                },
+                {
+                  "word": "bewahren",
+                  "lemma": "bewahren",
+                  "pos": "verb",
+                  "meaning": "to preserve / keep safe"
+                }
+              ]
             }
           ]
         },
@@ -11859,7 +13647,39 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c15_l1",
               "original": "Die Götter mögen ihn bewahren!",
-              "literal": "May the gods watch over him!"
+              "literal": "May the gods watch over him!",
+              "tokens": [
+                {
+                  "word": "Die",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                },
+                {
+                  "word": "Götter",
+                  "lemma": "Gott",
+                  "pos": "noun",
+                  "meaning": "Gods"
+                },
+                {
+                  "word": "mögen",
+                  "lemma": "mögen",
+                  "pos": "verb",
+                  "meaning": "may (wish / may)"
+                },
+                {
+                  "word": "ihn",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "him (acc.)"
+                },
+                {
+                  "word": "bewahren",
+                  "lemma": "bewahren",
+                  "pos": "verb",
+                  "meaning": "to preserve / keep safe"
+                }
+              ]
             }
           ]
         },
@@ -11871,7 +13691,45 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c16_l1",
               "original": "Du wirst dem Tode nicht entgehen,",
-              "literal": "You won't escape death,"
+              "literal": "You won't escape death,",
+              "tokens": [
+                {
+                  "word": "Du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "wirst",
+                  "lemma": "werden",
+                  "pos": "verb",
+                  "meaning": "you will (with gehen: will go)"
+                },
+                {
+                  "word": "dem",
+                  "lemma": "der",
+                  "pos": "pronoun",
+                  "meaning": "to whom (dative relative)"
+                },
+                {
+                  "word": "Tode",
+                  "lemma": "Tod",
+                  "pos": "noun",
+                  "meaning": "death (dat.)"
+                },
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "particle",
+                  "meaning": "is that not so?"
+                },
+                {
+                  "word": "entgehen",
+                  "lemma": "entgehen",
+                  "pos": "verb",
+                  "meaning": "to escape"
+                }
+              ]
             },
             {
               "id": "a2_s10_c16_l2",
@@ -11896,7 +13754,39 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c17_l1",
               "original": "Der Götter Wille mag geschehen,",
-              "literal": "May the will of the gods be done;"
+              "literal": "May the will of the gods be done;",
+              "tokens": [
+                {
+                  "word": "Der",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Götter",
+                  "lemma": "Gott",
+                  "pos": "noun",
+                  "meaning": "Gods"
+                },
+                {
+                  "word": "Wille",
+                  "lemma": "Wille",
+                  "pos": "noun",
+                  "meaning": "will"
+                },
+                {
+                  "word": "mag",
+                  "lemma": "mögen",
+                  "pos": "verb",
+                  "meaning": "may / could (speculative modal)"
+                },
+                {
+                  "word": "geschehen",
+                  "lemma": "geschehen",
+                  "pos": "verb",
+                  "meaning": "happen / come to pass"
+                }
+              ]
             },
             {
               "id": "a2_s10_c17_l2",
@@ -11921,12 +13811,82 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c18_l1",
               "original": "Der Götter Wille mag geschehen,",
-              "literal": "May the will of the gods be done;"
+              "literal": "May the will of the gods be done;",
+              "tokens": [
+                {
+                  "word": "Der",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Götter",
+                  "lemma": "Gott",
+                  "pos": "noun",
+                  "meaning": "Gods"
+                },
+                {
+                  "word": "Wille",
+                  "lemma": "Wille",
+                  "pos": "noun",
+                  "meaning": "will"
+                },
+                {
+                  "word": "mag",
+                  "lemma": "mögen",
+                  "pos": "verb",
+                  "meaning": "may / could (speculative modal)"
+                },
+                {
+                  "word": "geschehen",
+                  "lemma": "geschehen",
+                  "pos": "verb",
+                  "meaning": "happen / come to pass"
+                }
+              ]
             },
             {
               "id": "a2_s10_c18_l2",
               "original": "ihr Wink soll ihm Gesetze sein.",
-              "literal": "their sign shall be his law."
+              "literal": "their sign shall be his law.",
+              "tokens": [
+                {
+                  "word": "ihr",
+                  "lemma": "sie",
+                  "pos": "pronoun",
+                  "meaning": "her"
+                },
+                {
+                  "word": "Wink",
+                  "lemma": "Wink",
+                  "pos": "noun",
+                  "meaning": "sign / nod / sovereign behest"
+                },
+                {
+                  "word": "soll",
+                  "lemma": "sollen",
+                  "pos": "verb",
+                  "meaning": "shall / am to"
+                },
+                {
+                  "word": "ihm",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "to him [Tamino]"
+                },
+                {
+                  "word": "Gesetze",
+                  "lemma": "Gesetz",
+                  "pos": "noun",
+                  "meaning": "Laws"
+                },
+                {
+                  "word": "sein",
+                  "lemma": "sein",
+                  "pos": "pronoun",
+                  "meaning": "his"
+                }
+              ]
             }
           ]
         },
@@ -12004,12 +13964,82 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c21_l1",
               "original": "Glaub mir, er fühlet gleiche Triebe,",
-              "literal": "Believe me, he feels the same passion;"
+              "literal": "Believe me, he feels the same passion;",
+              "tokens": [
+                {
+                  "word": "Glaub",
+                  "lemma": "glauben",
+                  "pos": "verb",
+                  "meaning": "believe! / I believe"
+                },
+                {
+                  "word": "mir",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                },
+                {
+                  "word": "er",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "he [Tamino]"
+                },
+                {
+                  "word": "fühlet",
+                  "lemma": "fühlen",
+                  "pos": "verb",
+                  "meaning": "feels / feel!"
+                },
+                {
+                  "word": "gleiche",
+                  "lemma": "gleich",
+                  "pos": "adjective",
+                  "meaning": "same / equal"
+                },
+                {
+                  "word": "Triebe",
+                  "lemma": "Trieb",
+                  "pos": "noun",
+                  "meaning": "urges / desires / passions"
+                }
+              ]
             },
             {
               "id": "a2_s10_c21_l2",
               "original": "wird ewig dein Getreuer sein.",
-              "literal": "he'll be faithful to you forever."
+              "literal": "he'll be faithful to you forever.",
+              "tokens": [
+                {
+                  "word": "wird",
+                  "lemma": "werden",
+                  "pos": "verb",
+                  "meaning": "will"
+                },
+                {
+                  "word": "ewig",
+                  "lemma": "ewig",
+                  "pos": "adverb",
+                  "meaning": "eternally / forever"
+                },
+                {
+                  "word": "dein",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "Yours"
+                },
+                {
+                  "word": "Getreuer",
+                  "lemma": "getreu",
+                  "pos": "noun",
+                  "meaning": "faithful lover / devotee (adjective used as a noun)"
+                },
+                {
+                  "word": "sein",
+                  "lemma": "sein",
+                  "pos": "pronoun",
+                  "meaning": "his"
+                }
+              ]
             },
             {
               "id": "a2_s10_c21_l3",
@@ -12067,7 +14097,51 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c23_l2",
               "original": "Die Stunde schlägt, nun müßt ihr scheiden,",
-              "literal": "The hour strikes; now you must part,"
+              "literal": "The hour strikes; now you must part,",
+              "tokens": [
+                {
+                  "word": "Die",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                },
+                {
+                  "word": "Stunde",
+                  "lemma": "Stunde",
+                  "pos": "noun",
+                  "meaning": "hour"
+                },
+                {
+                  "word": "schlägt",
+                  "lemma": "schlagen",
+                  "pos": "verb",
+                  "meaning": "beats"
+                },
+                {
+                  "word": "nun",
+                  "lemma": "nun",
+                  "pos": "adverb",
+                  "meaning": "now"
+                },
+                {
+                  "word": "müßt",
+                  "lemma": "müssen",
+                  "pos": "verb",
+                  "meaning": "you must (pl.)"
+                },
+                {
+                  "word": "ihr",
+                  "lemma": "sie",
+                  "pos": "pronoun",
+                  "meaning": "her"
+                },
+                {
+                  "word": "scheiden",
+                  "lemma": "scheiden",
+                  "pos": "verb",
+                  "meaning": "to part / separate"
+                }
+              ]
             },
             {
               "id": "a2_s10_c23_l3",
@@ -12085,7 +14159,33 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c23_l4",
               "original": "Nun muß er fort!",
-              "literal": "Now he must go!"
+              "literal": "Now he must go!",
+              "tokens": [
+                {
+                  "word": "Nun",
+                  "lemma": "nun",
+                  "pos": "adverb",
+                  "meaning": "now"
+                },
+                {
+                  "word": "muß",
+                  "lemma": "müssen",
+                  "pos": "verb",
+                  "meaning": "must"
+                },
+                {
+                  "word": "er",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "he [Tamino]"
+                },
+                {
+                  "word": "fort",
+                  "lemma": "fort",
+                  "pos": "particle",
+                  "meaning": "on / away (separable verb prefix)"
+                }
+              ]
             }
           ]
         },
@@ -12136,7 +14236,33 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c24_l4",
               "original": "Nun muß ich fort!",
-              "literal": "Now I have to go!"
+              "literal": "Now I have to go!",
+              "tokens": [
+                {
+                  "word": "Nun",
+                  "lemma": "nun",
+                  "pos": "adverb",
+                  "meaning": "now"
+                },
+                {
+                  "word": "muß",
+                  "lemma": "müssen",
+                  "pos": "verb",
+                  "meaning": "must"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "fort",
+                  "lemma": "fort",
+                  "pos": "particle",
+                  "meaning": "on / away (separable verb prefix)"
+                }
+              ]
             }
           ]
         },
@@ -12148,12 +14274,76 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c25_l1",
               "original": "Tamino muß nun wirklich fort!",
-              "literal": "Tamino truly has to go!"
+              "literal": "Tamino truly has to go!",
+              "tokens": [
+                {
+                  "word": "Tamino",
+                  "lemma": "Tamino",
+                  "pos": "noun",
+                  "meaning": "Tamino"
+                },
+                {
+                  "word": "muß",
+                  "lemma": "müssen",
+                  "pos": "verb",
+                  "meaning": "must"
+                },
+                {
+                  "word": "nun",
+                  "lemma": "nun",
+                  "pos": "adverb",
+                  "meaning": "now"
+                },
+                {
+                  "word": "wirklich",
+                  "lemma": "wirklich",
+                  "pos": "adverb",
+                  "meaning": "truly / really"
+                },
+                {
+                  "word": "fort",
+                  "lemma": "fort",
+                  "pos": "particle",
+                  "meaning": "on / away (separable verb prefix)"
+                }
+              ]
             },
             {
               "id": "a2_s10_c25_l2",
               "original": "Tamino! Tamino! so mußt du fort!",
-              "literal": "Tamino! Tamino! You really have to go!"
+              "literal": "Tamino! Tamino! You really have to go!",
+              "tokens": [
+                {
+                  "word": "Tamino",
+                  "lemma": "Tamino",
+                  "pos": "noun",
+                  "meaning": "Tamino"
+                },
+                {
+                  "word": "so",
+                  "lemma": "so",
+                  "pos": "adverb",
+                  "meaning": "then / so"
+                },
+                {
+                  "word": "mußt",
+                  "lemma": "müssen",
+                  "pos": "verb",
+                  "meaning": "must"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "fort",
+                  "lemma": "fort",
+                  "pos": "particle",
+                  "meaning": "on / away (separable verb prefix)"
+                }
+              ]
             }
           ]
         },
@@ -12165,7 +14355,27 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c26_l1",
               "original": "Pamina! lebe wohl!",
-              "literal": "Pamina! Goodbye!"
+              "literal": "Pamina! Goodbye!",
+              "tokens": [
+                {
+                  "word": "Pamina",
+                  "lemma": "Pamina",
+                  "pos": "noun",
+                  "meaning": "Pamina (proper name)"
+                },
+                {
+                  "word": "lebe",
+                  "lemma": "leben",
+                  "pos": "verb",
+                  "meaning": "live"
+                },
+                {
+                  "word": "wohl",
+                  "lemma": "wohl",
+                  "pos": "particle",
+                  "meaning": "perhaps / indeed (modal particle)"
+                }
+              ]
             }
           ]
         },
@@ -12177,7 +14387,27 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c27_l1",
               "original": "Tamino! lebe wohl!",
-              "literal": "Tamino! Goodbye!"
+              "literal": "Tamino! Goodbye!",
+              "tokens": [
+                {
+                  "word": "Tamino",
+                  "lemma": "Tamino",
+                  "pos": "noun",
+                  "meaning": "Tamino"
+                },
+                {
+                  "word": "lebe",
+                  "lemma": "leben",
+                  "pos": "verb",
+                  "meaning": "live"
+                },
+                {
+                  "word": "wohl",
+                  "lemma": "wohl",
+                  "pos": "particle",
+                  "meaning": "perhaps / indeed (modal particle)"
+                }
+              ]
             }
           ]
         },
@@ -12202,7 +14432,51 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c28_l2",
               "original": "Die Stunde schlägt! Wir seh'n uns wieder!",
-              "literal": "The hour strikes! We'll see each other again!"
+              "literal": "The hour strikes! We'll see each other again!",
+              "tokens": [
+                {
+                  "word": "Die",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                },
+                {
+                  "word": "Stunde",
+                  "lemma": "Stunde",
+                  "pos": "noun",
+                  "meaning": "hour"
+                },
+                {
+                  "word": "schlägt",
+                  "lemma": "schlagen",
+                  "pos": "verb",
+                  "meaning": "beats"
+                },
+                {
+                  "word": "Wir",
+                  "lemma": "wir",
+                  "pos": "pronoun",
+                  "meaning": "we"
+                },
+                {
+                  "word": "seh'n",
+                  "lemma": "sehen",
+                  "pos": "verb",
+                  "meaning": "see (verb-final with damit)"
+                },
+                {
+                  "word": "uns",
+                  "lemma": "uns",
+                  "pos": "pronoun",
+                  "meaning": "each other / ourselves"
+                },
+                {
+                  "word": "wieder",
+                  "lemma": "wieder",
+                  "pos": "adverb",
+                  "meaning": "again"
+                }
+              ]
             }
           ]
         },
@@ -12233,7 +14507,21 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s10_c29_l2",
               "original": "Lebe wohl!",
-              "literal": "Goodbye!"
+              "literal": "Goodbye!",
+              "tokens": [
+                {
+                  "word": "Lebe",
+                  "lemma": "leben",
+                  "pos": "verb",
+                  "meaning": "live"
+                },
+                {
+                  "word": "wohl",
+                  "lemma": "wohl",
+                  "pos": "particle",
+                  "meaning": "perhaps / indeed (modal particle)"
+                }
+              ]
             }
           ]
         }
@@ -13319,7 +15607,45 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c13_l7",
               "original": "des Lebens als Weiser mich freu'n,",
-              "literal": "enjoy life like a wise man,"
+              "literal": "enjoy life like a wise man,",
+              "tokens": [
+                {
+                  "word": "des",
+                  "lemma": "der",
+                  "pos": "verb",
+                  "meaning": "of-the (gen.)"
+                },
+                {
+                  "word": "Lebens",
+                  "lemma": "Leben",
+                  "pos": "noun",
+                  "meaning": "life"
+                },
+                {
+                  "word": "als",
+                  "lemma": "als",
+                  "pos": "conjunction",
+                  "meaning": "than"
+                },
+                {
+                  "word": "Weiser",
+                  "lemma": "Weise",
+                  "pos": "noun",
+                  "meaning": "wise man / sage"
+                },
+                {
+                  "word": "mich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                },
+                {
+                  "word": "freu'n",
+                  "lemma": "sich freuen",
+                  "pos": "verb",
+                  "meaning": "rejoice / delight in (with uns)"
+                }
+              ]
             },
             {
               "id": "a2_s11_c13_l8",
@@ -13337,7 +15663,27 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c13_l9",
               "original": "Ein Mädchen, usw.",
-              "literal": "A girlfriend, etc."
+              "literal": "A girlfriend, etc.",
+              "tokens": [
+                {
+                  "word": "Ein",
+                  "lemma": "einführen",
+                  "pos": "particle",
+                  "meaning": "in / into (separable prefix of einführen)"
+                },
+                {
+                  "word": "Mädchen",
+                  "lemma": "Mädchen",
+                  "pos": "noun",
+                  "meaning": "Girls"
+                },
+                {
+                  "word": "usw",
+                  "lemma": "usw.",
+                  "pos": "adverb",
+                  "meaning": "etc. / and so on"
+                }
+              ]
             },
             {
               "id": "a2_s11_c13_l10",
@@ -13375,7 +15721,51 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c13_l12",
               "original": "Helf' eine mir nur aus der Not,",
-              "literal": "Let one of them help me out of my trouble,"
+              "literal": "Let one of them help me out of my trouble,",
+              "tokens": [
+                {
+                  "word": "Helf",
+                  "lemma": "helfen",
+                  "pos": "verb",
+                  "meaning": "help!"
+                },
+                {
+                  "word": "eine",
+                  "lemma": "ein",
+                  "pos": "verb",
+                  "meaning": "a / an (fem.)"
+                },
+                {
+                  "word": "mir",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "just / ahead"
+                },
+                {
+                  "word": "aus",
+                  "lemma": "aus",
+                  "pos": "preposition",
+                  "meaning": "out of / from"
+                },
+                {
+                  "word": "der",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Not",
+                  "lemma": "Not",
+                  "pos": "noun",
+                  "meaning": "distress / plight / agony"
+                }
+              ]
             },
             {
               "id": "a2_s11_c13_l13",
@@ -13399,7 +15789,27 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c13_l14",
               "original": "Ein Mädchen, usw.",
-              "literal": "A girlfriend, etc."
+              "literal": "A girlfriend, etc.",
+              "tokens": [
+                {
+                  "word": "Ein",
+                  "lemma": "einführen",
+                  "pos": "particle",
+                  "meaning": "in / into (separable prefix of einführen)"
+                },
+                {
+                  "word": "Mädchen",
+                  "lemma": "Mädchen",
+                  "pos": "noun",
+                  "meaning": "Girls"
+                },
+                {
+                  "word": "usw",
+                  "lemma": "usw.",
+                  "pos": "adverb",
+                  "meaning": "etc. / and so on"
+                }
+              ]
             },
             {
               "id": "a2_s11_c13_l15",
@@ -13418,12 +15828,88 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s11_c13_l16",
               "original": "so muß mich die Flamme verzehren,",
-              "literal": "this flame will burn me up,"
+              "literal": "this flame will burn me up,",
+              "tokens": [
+                {
+                  "word": "so",
+                  "lemma": "so",
+                  "pos": "adverb",
+                  "meaning": "then / so"
+                },
+                {
+                  "word": "muß",
+                  "lemma": "müssen",
+                  "pos": "verb",
+                  "meaning": "must"
+                },
+                {
+                  "word": "mich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                },
+                {
+                  "word": "die",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                },
+                {
+                  "word": "Flamme",
+                  "lemma": "Flamme",
+                  "pos": "noun",
+                  "meaning": "flame"
+                },
+                {
+                  "word": "verzehren",
+                  "lemma": "verzehren",
+                  "pos": "verb",
+                  "meaning": "to consume / devour"
+                }
+              ]
             },
             {
               "id": "a2_s11_c13_l17",
               "original": "doch küßt mich ein weiblicher Mund –",
-              "literal": "yet if a woman's lips kiss me—"
+              "literal": "yet if a woman's lips kiss me—",
+              "tokens": [
+                {
+                  "word": "doch",
+                  "lemma": "doch",
+                  "pos": "particle",
+                  "meaning": "only / indeed (modal wish particle)"
+                },
+                {
+                  "word": "küßt",
+                  "lemma": "küssen",
+                  "pos": "verb",
+                  "meaning": "kisses / kiss!"
+                },
+                {
+                  "word": "mich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                },
+                {
+                  "word": "ein",
+                  "lemma": "einführen",
+                  "pos": "particle",
+                  "meaning": "in / into (separable prefix of einführen)"
+                },
+                {
+                  "word": "weiblicher",
+                  "lemma": "weiblich",
+                  "pos": "adjective",
+                  "meaning": "female / womanly"
+                },
+                {
+                  "word": "Mund",
+                  "lemma": "Mund",
+                  "pos": "noun",
+                  "meaning": "mouth"
+                }
+              ]
             },
             {
               "id": "a2_s11_c13_l18",
@@ -14827,7 +17313,33 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c3_l1",
               "original": "Wo ist sie denn?",
-              "literal": "Where is she?"
+              "literal": "Where is she?",
+              "tokens": [
+                {
+                  "word": "Wo",
+                  "lemma": "wo",
+                  "pos": "adverb",
+                  "meaning": "where"
+                },
+                {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "sie",
+                  "lemma": "sie",
+                  "pos": "pronoun",
+                  "meaning": "it [this region]"
+                },
+                {
+                  "word": "denn",
+                  "lemma": "denn",
+                  "pos": "conjunction",
+                  "meaning": "for / because (coordinating conjunction, no inversion)"
+                }
+              ]
             }
           ]
         },
@@ -15362,7 +17874,45 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c16_l1",
               "original": "Mädchen! willst du mit uns geh'n?",
-              "literal": "Girl! Will you come with us?"
+              "literal": "Girl! Will you come with us?",
+              "tokens": [
+                {
+                  "word": "Mädchen",
+                  "lemma": "Mädchen",
+                  "pos": "noun",
+                  "meaning": "Girls"
+                },
+                {
+                  "word": "willst",
+                  "lemma": "wollen",
+                  "pos": "verb",
+                  "meaning": "will / want"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "mit",
+                  "lemma": "mit",
+                  "pos": "preposition",
+                  "meaning": "with"
+                },
+                {
+                  "word": "uns",
+                  "lemma": "uns",
+                  "pos": "pronoun",
+                  "meaning": "each other / ourselves"
+                },
+                {
+                  "word": "geh'n",
+                  "lemma": "gehen",
+                  "pos": "verb",
+                  "meaning": "go / leave"
+                }
+              ]
             }
           ]
         },
@@ -15401,7 +17951,39 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c17_l3",
               "original": "Sieh, Pamina stirbt durch dich!",
-              "literal": "Look, Pamina dies because of you!"
+              "literal": "Look, Pamina dies because of you!",
+              "tokens": [
+                {
+                  "word": "Sieh",
+                  "lemma": "sehen",
+                  "pos": "verb",
+                  "meaning": "See"
+                },
+                {
+                  "word": "Pamina",
+                  "lemma": "Pamina",
+                  "pos": "noun",
+                  "meaning": "Pamina (proper name)"
+                },
+                {
+                  "word": "stirbt",
+                  "lemma": "sterben",
+                  "pos": "verb",
+                  "meaning": "dies"
+                },
+                {
+                  "word": "durch",
+                  "lemma": "durch",
+                  "pos": "preposition",
+                  "meaning": "by / through"
+                },
+                {
+                  "word": "dich",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                }
+              ]
             }
           ]
         },
@@ -15444,7 +18026,33 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c19_l1",
               "original": "Ha! Unglückliche, halt ein!",
-              "literal": "Stop! Unhappy girl, hold on!"
+              "literal": "Stop! Unhappy girl, hold on!",
+              "tokens": [
+                {
+                  "word": "Ha",
+                  "lemma": "ha",
+                  "pos": "interjection",
+                  "meaning": "ha / ah"
+                },
+                {
+                  "word": "Unglückliche",
+                  "lemma": "unglücklich",
+                  "pos": "adjective",
+                  "meaning": "unhappy / wretched"
+                },
+                {
+                  "word": "halt",
+                  "lemma": "halt",
+                  "pos": "particle",
+                  "meaning": "just / simply (modal particle)"
+                },
+                {
+                  "word": "ein",
+                  "lemma": "einführen",
+                  "pos": "particle",
+                  "meaning": "in / into (separable prefix of einführen)"
+                }
+              ]
             },
             {
               "id": "a2_s12_c19_l2",
@@ -15536,7 +18144,45 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c20_l4",
               "original": "Warum sprach er nicht mit mir? –",
-              "literal": "Why didn't he speak to me?"
+              "literal": "Why didn't he speak to me?",
+              "tokens": [
+                {
+                  "word": "Warum",
+                  "lemma": "warum",
+                  "pos": "adverb",
+                  "meaning": "why"
+                },
+                {
+                  "word": "sprach",
+                  "lemma": "sprechen",
+                  "pos": "verb",
+                  "meaning": "spoke"
+                },
+                {
+                  "word": "er",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "he [Tamino]"
+                },
+                {
+                  "word": "nicht",
+                  "lemma": "nicht",
+                  "pos": "particle",
+                  "meaning": "is that not so?"
+                },
+                {
+                  "word": "mit",
+                  "lemma": "mit",
+                  "pos": "preposition",
+                  "meaning": "with"
+                },
+                {
+                  "word": "mir",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                }
+              ]
             }
           ]
         },
@@ -15614,7 +18260,45 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c21_l6",
               "original": "Komm, wir wollen zu ihm geh'n.",
-              "literal": "Come, let's go to him."
+              "literal": "Come, let's go to him.",
+              "tokens": [
+                {
+                  "word": "Komm",
+                  "lemma": "kommen",
+                  "pos": "verb",
+                  "meaning": "Come on"
+                },
+                {
+                  "word": "wir",
+                  "lemma": "wir",
+                  "pos": "pronoun",
+                  "meaning": "we"
+                },
+                {
+                  "word": "wollen",
+                  "lemma": "wollen",
+                  "pos": "verb",
+                  "meaning": "want / wish (modal verb)"
+                },
+                {
+                  "word": "zu",
+                  "lemma": "zu",
+                  "pos": "adverb",
+                  "meaning": "too / to"
+                },
+                {
+                  "word": "ihm",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "to him [Tamino]"
+                },
+                {
+                  "word": "geh'n",
+                  "lemma": "gehen",
+                  "pos": "verb",
+                  "meaning": "go / leave"
+                }
+              ]
             }
           ]
         },
@@ -15659,7 +18343,33 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s12_c23_l2",
               "original": "kann Menschenohnmacht niemals trennen. –",
-              "literal": "can never be separated by human weakness."
+              "literal": "can never be separated by human weakness.",
+              "tokens": [
+                {
+                  "word": "kann",
+                  "lemma": "können",
+                  "pos": "verb",
+                  "meaning": "can"
+                },
+                {
+                  "word": "Menschenohnmacht",
+                  "lemma": "Menschenohnmacht",
+                  "pos": "noun",
+                  "meaning": "human helplessness"
+                },
+                {
+                  "word": "niemals",
+                  "lemma": "niemals",
+                  "pos": "adverb",
+                  "meaning": "never"
+                },
+                {
+                  "word": "trennen",
+                  "lemma": "trennen",
+                  "pos": "verb",
+                  "meaning": "to separate / part"
+                }
+              ]
             },
             {
               "id": "a2_s12_c23_l3",
@@ -15734,17 +18444,155 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c1_l2",
               "original": "wird rein durch Feuer, Wasser, Luft und Erden.",
-              "literal": "is purified by fire, water, air, and earth."
+              "literal": "is purified by fire, water, air, and earth.",
+              "tokens": [
+                {
+                  "word": "wird",
+                  "lemma": "werden",
+                  "pos": "verb",
+                  "meaning": "will"
+                },
+                {
+                  "word": "rein",
+                  "lemma": "rein",
+                  "pos": "adjective",
+                  "meaning": "pure / spotless"
+                },
+                {
+                  "word": "durch",
+                  "lemma": "durch",
+                  "pos": "preposition",
+                  "meaning": "by / through"
+                },
+                {
+                  "word": "Feuer",
+                  "lemma": "Feuer",
+                  "pos": "noun",
+                  "meaning": "fire / passion"
+                },
+                {
+                  "word": "Wasser",
+                  "lemma": "Wasser",
+                  "pos": "noun",
+                  "meaning": "water (the water trial of initiation)"
+                },
+                {
+                  "word": "Luft",
+                  "lemma": "Luft",
+                  "pos": "noun",
+                  "meaning": "air / breeze"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "Erden",
+                  "lemma": "Erde",
+                  "pos": "noun",
+                  "meaning": "Earths"
+                }
+              ]
             },
             {
               "id": "a2_s13_c1_l3",
               "original": "Wenn er des Todes Schrecken überwinden kann,",
-              "literal": "If he can overcome the terror of death,"
+              "literal": "If he can overcome the terror of death,",
+              "tokens": [
+                {
+                  "word": "Wenn",
+                  "lemma": "wenn",
+                  "pos": "conjunction",
+                  "meaning": "if"
+                },
+                {
+                  "word": "er",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "he [Tamino]"
+                },
+                {
+                  "word": "des",
+                  "lemma": "der",
+                  "pos": "verb",
+                  "meaning": "of-the (gen.)"
+                },
+                {
+                  "word": "Todes",
+                  "lemma": "Tod",
+                  "pos": "noun",
+                  "meaning": "death"
+                },
+                {
+                  "word": "Schrecken",
+                  "lemma": "schrecken",
+                  "pos": "verb",
+                  "meaning": "frighten / scare"
+                },
+                {
+                  "word": "überwinden",
+                  "lemma": "überwinden",
+                  "pos": "verb",
+                  "meaning": "to overcome"
+                },
+                {
+                  "word": "kann",
+                  "lemma": "können",
+                  "pos": "verb",
+                  "meaning": "can"
+                }
+              ]
             },
             {
               "id": "a2_s13_c1_l4",
               "original": "schwingt er sich aus der Erde himmelan!",
-              "literal": "he rises from the earth toward heaven!"
+              "literal": "he rises from the earth toward heaven!",
+              "tokens": [
+                {
+                  "word": "schwingt",
+                  "lemma": "schwingen",
+                  "pos": "verb",
+                  "meaning": "swings / raises"
+                },
+                {
+                  "word": "er",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "he [Tamino]"
+                },
+                {
+                  "word": "sich",
+                  "lemma": "sich",
+                  "pos": "pronoun",
+                  "meaning": "itself / himself / herself / themselves"
+                },
+                {
+                  "word": "aus",
+                  "lemma": "aus",
+                  "pos": "preposition",
+                  "meaning": "out of / from"
+                },
+                {
+                  "word": "der",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Erde",
+                  "lemma": "Erde",
+                  "pos": "noun",
+                  "meaning": "earth"
+                },
+                {
+                  "word": "himmelan",
+                  "lemma": "himmelan",
+                  "pos": "adverb",
+                  "meaning": "heavenward"
+                }
+              ]
             },
             {
               "id": "a2_s13_c1_l5",
@@ -15808,7 +18656,39 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c2_l2",
               "original": "den Weg der Tugend fortzuwandeln! –",
-              "literal": "and walking on along the path of virtue!"
+              "literal": "and walking on along the path of virtue!",
+              "tokens": [
+                {
+                  "word": "den",
+                  "lemma": "der",
+                  "pos": "pronoun",
+                  "meaning": "him / that one (accusative)"
+                },
+                {
+                  "word": "Weg",
+                  "lemma": "Weg",
+                  "pos": "noun",
+                  "meaning": "path / way"
+                },
+                {
+                  "word": "der",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Tugend",
+                  "lemma": "Tugend",
+                  "pos": "noun",
+                  "meaning": "virtue"
+                },
+                {
+                  "word": "fortzuwandeln",
+                  "lemma": "fortwandeln",
+                  "pos": "verb",
+                  "meaning": "to wander onward"
+                }
+              ]
             },
             {
               "id": "a2_s13_c2_l3",
@@ -15826,7 +18706,45 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c2_l4",
               "original": "ich wage froh den kühnen Lauf. –",
-              "literal": "I gladly dare the bold course."
+              "literal": "I gladly dare the bold course.",
+              "tokens": [
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "wage",
+                  "lemma": "wagen",
+                  "pos": "verb",
+                  "meaning": "dare! / I dare"
+                },
+                {
+                  "word": "froh",
+                  "lemma": "froh",
+                  "pos": "adjective",
+                  "meaning": "glad / joyful"
+                },
+                {
+                  "word": "den",
+                  "lemma": "der",
+                  "pos": "pronoun",
+                  "meaning": "him / that one (accusative)"
+                },
+                {
+                  "word": "kühnen",
+                  "lemma": "kühn",
+                  "pos": "adjective",
+                  "meaning": "bold / daring"
+                },
+                {
+                  "word": "Lauf",
+                  "lemma": "Lauf",
+                  "pos": "noun",
+                  "meaning": "course / speed / rush"
+                }
+              ]
             }
           ]
         },
@@ -15848,7 +18766,45 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c4_l1",
               "original": "Tamino halt! ich muß dich sehn!",
-              "literal": "Tamino, wait! I have to see you!"
+              "literal": "Tamino, wait! I have to see you!",
+              "tokens": [
+                {
+                  "word": "Tamino",
+                  "lemma": "Tamino",
+                  "pos": "noun",
+                  "meaning": "Tamino"
+                },
+                {
+                  "word": "halt",
+                  "lemma": "halt",
+                  "pos": "particle",
+                  "meaning": "just / simply (modal particle)"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "muß",
+                  "lemma": "müssen",
+                  "pos": "verb",
+                  "meaning": "must"
+                },
+                {
+                  "word": "dich",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "sehn",
+                  "lemma": "sehen",
+                  "pos": "verb",
+                  "meaning": "see"
+                }
+              ]
             }
           ]
         },
@@ -15881,7 +18837,39 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c6_l1",
               "original": "Ja ja, das ist Paminens Stimme! –",
-              "literal": "Yes, yes, that's Pamina's voice!"
+              "literal": "Yes, yes, that's Pamina's voice!",
+              "tokens": [
+                {
+                  "word": "Ja",
+                  "lemma": "ja",
+                  "pos": "particle",
+                  "meaning": "indeed / as you know"
+                },
+                {
+                  "word": "das",
+                  "lemma": "das",
+                  "pos": "pronoun",
+                  "meaning": "whom / which (relative pronoun referring to Weib)"
+                },
+                {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "Paminens",
+                  "lemma": "Pamina",
+                  "pos": "noun",
+                  "meaning": "Pamina's (genitive)"
+                },
+                {
+                  "word": "Stimme",
+                  "lemma": "Stimme",
+                  "pos": "noun",
+                  "meaning": "voice"
+                }
+              ]
             }
           ]
         },
@@ -15926,7 +18914,45 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c7_l3",
               "original": "wenn auch der Tod beschieden wär'.",
-              "literal": "even if death were in store."
+              "literal": "even if death were in store.",
+              "tokens": [
+                {
+                  "word": "wenn",
+                  "lemma": "wenn",
+                  "pos": "conjunction",
+                  "meaning": "if"
+                },
+                {
+                  "word": "auch",
+                  "lemma": "auch",
+                  "pos": "adverb",
+                  "meaning": "also / likewise"
+                },
+                {
+                  "word": "der",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Tod",
+                  "lemma": "Tod",
+                  "pos": "noun",
+                  "meaning": "death"
+                },
+                {
+                  "word": "beschieden",
+                  "lemma": "bescheiden",
+                  "pos": "verb",
+                  "meaning": "decided"
+                },
+                {
+                  "word": "wär",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "were (hypothetical / would)"
+                }
+              ]
             }
           ]
         },
@@ -15951,12 +18977,88 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c8_l2",
               "original": "Nun trennet euch kein Schicksal mehr,",
-              "literal": "Now no fate can separate you anymore,"
+              "literal": "Now no fate can separate you anymore,",
+              "tokens": [
+                {
+                  "word": "Nun",
+                  "lemma": "nun",
+                  "pos": "adverb",
+                  "meaning": "now"
+                },
+                {
+                  "word": "trennet",
+                  "lemma": "trennen",
+                  "pos": "verb",
+                  "meaning": "parts / separates"
+                },
+                {
+                  "word": "euch",
+                  "lemma": "ihr",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "kein",
+                  "lemma": "kein",
+                  "pos": "verb",
+                  "meaning": "no / none"
+                },
+                {
+                  "word": "Schicksal",
+                  "lemma": "Schicksal",
+                  "pos": "noun",
+                  "meaning": "Fate"
+                },
+                {
+                  "word": "mehr",
+                  "lemma": "mehr",
+                  "pos": "adverb",
+                  "meaning": "more"
+                }
+              ]
             },
             {
               "id": "a2_s13_c8_l3",
               "original": "wenn auch der Tod beschieden wär'.",
-              "literal": "even if death were in store."
+              "literal": "even if death were in store.",
+              "tokens": [
+                {
+                  "word": "wenn",
+                  "lemma": "wenn",
+                  "pos": "conjunction",
+                  "meaning": "if"
+                },
+                {
+                  "word": "auch",
+                  "lemma": "auch",
+                  "pos": "adverb",
+                  "meaning": "also / likewise"
+                },
+                {
+                  "word": "der",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Tod",
+                  "lemma": "Tod",
+                  "pos": "noun",
+                  "meaning": "death"
+                },
+                {
+                  "word": "beschieden",
+                  "lemma": "bescheiden",
+                  "pos": "verb",
+                  "meaning": "decided"
+                },
+                {
+                  "word": "wär",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "were (hypothetical / would)"
+                }
+              ]
             }
           ]
         },
@@ -15968,7 +19070,51 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c9_l1",
               "original": "Ist mir erlaubt mit ihr zu sprechen? –",
-              "literal": "Am I allowed to speak with her?"
+              "literal": "Am I allowed to speak with her?",
+              "tokens": [
+                {
+                  "word": "Ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "mir",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                },
+                {
+                  "word": "erlaubt",
+                  "lemma": "erlauben",
+                  "pos": "verb",
+                  "meaning": "allowed"
+                },
+                {
+                  "word": "mit",
+                  "lemma": "mit",
+                  "pos": "preposition",
+                  "meaning": "with"
+                },
+                {
+                  "word": "ihr",
+                  "lemma": "sie",
+                  "pos": "pronoun",
+                  "meaning": "her"
+                },
+                {
+                  "word": "zu",
+                  "lemma": "zu",
+                  "pos": "adverb",
+                  "meaning": "too / to"
+                },
+                {
+                  "word": "sprechen",
+                  "lemma": "sprechen",
+                  "pos": "verb",
+                  "meaning": "to speak / say"
+                }
+              ]
             }
           ]
         },
@@ -15980,7 +19126,51 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c10_l1",
               "original": "Es ist erlaubt mit ihr zu sprechen!",
-              "literal": "You are allowed to speak with her!"
+              "literal": "You are allowed to speak with her!",
+              "tokens": [
+                {
+                  "word": "Es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it [the daughter / predicate complement]"
+                },
+                {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "erlaubt",
+                  "lemma": "erlauben",
+                  "pos": "verb",
+                  "meaning": "allowed"
+                },
+                {
+                  "word": "mit",
+                  "lemma": "mit",
+                  "pos": "preposition",
+                  "meaning": "with"
+                },
+                {
+                  "word": "ihr",
+                  "lemma": "sie",
+                  "pos": "pronoun",
+                  "meaning": "her"
+                },
+                {
+                  "word": "zu",
+                  "lemma": "zu",
+                  "pos": "adverb",
+                  "meaning": "too / to"
+                },
+                {
+                  "word": "sprechen",
+                  "lemma": "sprechen",
+                  "pos": "verb",
+                  "meaning": "to speak / say"
+                }
+              ]
             }
           ]
         },
@@ -15992,12 +19182,82 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c11_l1",
               "original": "Welch Glück, wenn wir uns wiederseh'n,",
-              "literal": "What joy when we see each other again"
+              "literal": "What joy when we see each other again",
+              "tokens": [
+                {
+                  "word": "Welch",
+                  "lemma": "welch",
+                  "pos": "verb",
+                  "meaning": "what / which"
+                },
+                {
+                  "word": "Glück",
+                  "lemma": "Glück",
+                  "pos": "noun",
+                  "meaning": "fortune / happiness"
+                },
+                {
+                  "word": "wenn",
+                  "lemma": "wenn",
+                  "pos": "conjunction",
+                  "meaning": "if"
+                },
+                {
+                  "word": "wir",
+                  "lemma": "wir",
+                  "pos": "pronoun",
+                  "meaning": "we"
+                },
+                {
+                  "word": "uns",
+                  "lemma": "uns",
+                  "pos": "pronoun",
+                  "meaning": "each other / ourselves"
+                },
+                {
+                  "word": "wiederseh'n",
+                  "lemma": "Wiedersehen",
+                  "pos": "noun",
+                  "meaning": "reunion / seeing again"
+                }
+              ]
             },
             {
               "id": "a2_s13_c11_l2",
               "original": "froh Hand in Hand in Tempel geh'n.",
-              "literal": "and happily walk hand in hand into the temple!"
+              "literal": "and happily walk hand in hand into the temple!",
+              "tokens": [
+                {
+                  "word": "froh",
+                  "lemma": "froh",
+                  "pos": "adjective",
+                  "meaning": "glad / joyful"
+                },
+                {
+                  "word": "Hand",
+                  "lemma": "Hand",
+                  "pos": "noun",
+                  "meaning": "hand"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in / into"
+                },
+                {
+                  "word": "Tempel",
+                  "lemma": "Tempel",
+                  "pos": "noun",
+                  "meaning": "temple"
+                },
+                {
+                  "word": "geh'n",
+                  "lemma": "gehen",
+                  "pos": "verb",
+                  "meaning": "go / leave"
+                }
+              ]
             },
             {
               "id": "a2_s13_c11_l3",
@@ -16015,7 +19275,39 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c11_l4",
               "original": "ist würdig, und wird eingeweiht.",
-              "literal": "is worthy, and will be initiated."
+              "literal": "is worthy, and will be initiated.",
+              "tokens": [
+                {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "würdig",
+                  "lemma": "würdig",
+                  "pos": "adjective",
+                  "meaning": "worthy"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "wird",
+                  "lemma": "werden",
+                  "pos": "verb",
+                  "meaning": "will"
+                },
+                {
+                  "word": "eingeweiht",
+                  "lemma": "einweihen",
+                  "pos": "verb",
+                  "meaning": "initiated"
+                }
+              ]
             }
           ]
         },
@@ -16027,12 +19319,82 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c12_l1",
               "original": "Welch Glück, wenn wir euch wiederseh'n,",
-              "literal": "What joy when we see you together again"
+              "literal": "What joy when we see you together again",
+              "tokens": [
+                {
+                  "word": "Welch",
+                  "lemma": "welch",
+                  "pos": "verb",
+                  "meaning": "what / which"
+                },
+                {
+                  "word": "Glück",
+                  "lemma": "Glück",
+                  "pos": "noun",
+                  "meaning": "fortune / happiness"
+                },
+                {
+                  "word": "wenn",
+                  "lemma": "wenn",
+                  "pos": "conjunction",
+                  "meaning": "if"
+                },
+                {
+                  "word": "wir",
+                  "lemma": "wir",
+                  "pos": "pronoun",
+                  "meaning": "we"
+                },
+                {
+                  "word": "euch",
+                  "lemma": "ihr",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "wiederseh'n",
+                  "lemma": "Wiedersehen",
+                  "pos": "noun",
+                  "meaning": "reunion / seeing again"
+                }
+              ]
             },
             {
               "id": "a2_s13_c12_l2",
               "original": "froh Hand in Hand in Tempel geh'n.",
-              "literal": "and you happily walk hand in hand into the temple!"
+              "literal": "and you happily walk hand in hand into the temple!",
+              "tokens": [
+                {
+                  "word": "froh",
+                  "lemma": "froh",
+                  "pos": "adjective",
+                  "meaning": "glad / joyful"
+                },
+                {
+                  "word": "Hand",
+                  "lemma": "Hand",
+                  "pos": "noun",
+                  "meaning": "hand"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in / into"
+                },
+                {
+                  "word": "Tempel",
+                  "lemma": "Tempel",
+                  "pos": "noun",
+                  "meaning": "temple"
+                },
+                {
+                  "word": "geh'n",
+                  "lemma": "gehen",
+                  "pos": "verb",
+                  "meaning": "go / leave"
+                }
+              ]
             },
             {
               "id": "a2_s13_c12_l3",
@@ -16050,7 +19412,39 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c12_l4",
               "original": "ist würdig, und wird eingeweiht.",
-              "literal": "is worthy, and will be initiated."
+              "literal": "is worthy, and will be initiated.",
+              "tokens": [
+                {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "würdig",
+                  "lemma": "würdig",
+                  "pos": "adjective",
+                  "meaning": "worthy"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "wird",
+                  "lemma": "werden",
+                  "pos": "verb",
+                  "meaning": "will"
+                },
+                {
+                  "word": "eingeweiht",
+                  "lemma": "einweihen",
+                  "pos": "verb",
+                  "meaning": "initiated"
+                }
+              ]
             }
           ]
         },
@@ -16070,7 +19464,39 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c14_l1",
               "original": "Tamino mein! O welch ein Glück!",
-              "literal": "My Tamino! Oh, what joy!"
+              "literal": "My Tamino! Oh, what joy!",
+              "tokens": [
+                {
+                  "word": "Tamino",
+                  "lemma": "Tamino",
+                  "pos": "noun",
+                  "meaning": "Tamino"
+                },
+                {
+                  "word": "mein",
+                  "lemma": "mein",
+                  "pos": "pronoun",
+                  "meaning": "mine (predicative possessive)"
+                },
+                {
+                  "word": "welch",
+                  "lemma": "welch",
+                  "pos": "verb",
+                  "meaning": "what / which"
+                },
+                {
+                  "word": "ein",
+                  "lemma": "einführen",
+                  "pos": "particle",
+                  "meaning": "in / into (separable prefix of einführen)"
+                },
+                {
+                  "word": "Glück",
+                  "lemma": "Glück",
+                  "pos": "noun",
+                  "meaning": "fortune / happiness"
+                }
+              ]
             }
           ]
         },
@@ -16082,7 +19508,39 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c15_l1",
               "original": "Pamina mein! O welch ein Glück!",
-              "literal": "My Pamina! Oh, what joy!"
+              "literal": "My Pamina! Oh, what joy!",
+              "tokens": [
+                {
+                  "word": "Pamina",
+                  "lemma": "Pamina",
+                  "pos": "noun",
+                  "meaning": "Pamina (proper name)"
+                },
+                {
+                  "word": "mein",
+                  "lemma": "mein",
+                  "pos": "pronoun",
+                  "meaning": "mine (predicative possessive)"
+                },
+                {
+                  "word": "welch",
+                  "lemma": "welch",
+                  "pos": "verb",
+                  "meaning": "what / which"
+                },
+                {
+                  "word": "ein",
+                  "lemma": "einführen",
+                  "pos": "particle",
+                  "meaning": "in / into (separable prefix of einführen)"
+                },
+                {
+                  "word": "Glück",
+                  "lemma": "Glück",
+                  "pos": "noun",
+                  "meaning": "fortune / happiness"
+                }
+              ]
             },
             {
               "id": "a2_s13_c15_l2",
@@ -16134,7 +19592,33 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c16_l2",
               "original": "an deiner Seite sein. –",
-              "literal": "right by your side."
+              "literal": "right by your side.",
+              "tokens": [
+                {
+                  "word": "an",
+                  "lemma": "an",
+                  "pos": "preposition",
+                  "meaning": "at / on"
+                },
+                {
+                  "word": "deiner",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "yours"
+                },
+                {
+                  "word": "Seite",
+                  "lemma": "Seite",
+                  "pos": "noun",
+                  "meaning": "side"
+                },
+                {
+                  "word": "sein",
+                  "lemma": "sein",
+                  "pos": "pronoun",
+                  "meaning": "his"
+                }
+              ]
             },
             {
               "id": "a2_s13_c16_l3",
@@ -16152,7 +19636,33 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c16_l4",
               "original": "die Liebe leitet mich! –",
-              "literal": "love guides me!"
+              "literal": "love guides me!",
+              "tokens": [
+                {
+                  "word": "die",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                },
+                {
+                  "word": "Liebe",
+                  "lemma": "Liebe",
+                  "pos": "noun",
+                  "meaning": "love"
+                },
+                {
+                  "word": "leitet",
+                  "lemma": "leiten",
+                  "pos": "verb",
+                  "meaning": "guides / leads"
+                },
+                {
+                  "word": "mich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                }
+              ]
             }
           ]
         },
@@ -16257,22 +19767,168 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c17_l7",
               "original": "der tausendjähr'gen Eiche aus",
-              "literal": "of a thousand-year-old oak,"
+              "literal": "of a thousand-year-old oak,",
+              "tokens": [
+                {
+                  "word": "der",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "the"
+                },
+                {
+                  "word": "tausendjähr'gen",
+                  "lemma": "tausendjährig",
+                  "pos": "adjective",
+                  "meaning": "thousand-year-old"
+                },
+                {
+                  "word": "Eiche",
+                  "lemma": "Eiche",
+                  "pos": "noun",
+                  "meaning": "oak tree"
+                },
+                {
+                  "word": "aus",
+                  "lemma": "aus",
+                  "pos": "preposition",
+                  "meaning": "out of / from"
+                }
+              ]
             },
             {
               "id": "a2_s13_c17_l8",
               "original": "bei Blitz und Donner – Sturm und Braus. –",
-              "literal": "in lightning and thunder, storm and gale."
+              "literal": "in lightning and thunder, storm and gale.",
+              "tokens": [
+                {
+                  "word": "bei",
+                  "lemma": "bei",
+                  "pos": "preposition",
+                  "meaning": "at / near / with"
+                },
+                {
+                  "word": "Blitz",
+                  "lemma": "Blitz",
+                  "pos": "noun",
+                  "meaning": "lightning"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "Donner",
+                  "lemma": "Donner",
+                  "pos": "noun",
+                  "meaning": "thunder"
+                },
+                {
+                  "word": "Sturm",
+                  "lemma": "Sturm",
+                  "pos": "noun",
+                  "meaning": "storm"
+                },
+                {
+                  "word": "Braus",
+                  "lemma": "Braus",
+                  "pos": "noun",
+                  "meaning": "roar / tumult"
+                }
+              ]
             },
             {
               "id": "a2_s13_c17_l9",
               "original": "Nun komm und spiel die Flöte an!",
-              "literal": "Now come and play the flute!"
+              "literal": "Now come and play the flute!",
+              "tokens": [
+                {
+                  "word": "Nun",
+                  "lemma": "nun",
+                  "pos": "adverb",
+                  "meaning": "now"
+                },
+                {
+                  "word": "komm",
+                  "lemma": "kommen",
+                  "pos": "verb",
+                  "meaning": "Come on"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "spiel",
+                  "lemma": "anspielen",
+                  "pos": "verb",
+                  "meaning": "play (imperative, with an)"
+                },
+                {
+                  "word": "die",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                },
+                {
+                  "word": "Flöte",
+                  "lemma": "Flöte",
+                  "pos": "noun",
+                  "meaning": "flute"
+                },
+                {
+                  "word": "an",
+                  "lemma": "an",
+                  "pos": "preposition",
+                  "meaning": "at / on"
+                }
+              ]
             },
             {
               "id": "a2_s13_c17_l10",
               "original": "Sie leite uns auf grauser Bahn.",
-              "literal": "Let it guide us along this grim path."
+              "literal": "Let it guide us along this grim path.",
+              "tokens": [
+                {
+                  "word": "Sie",
+                  "lemma": "sie",
+                  "pos": "pronoun",
+                  "meaning": "it [this region]"
+                },
+                {
+                  "word": "leite",
+                  "lemma": "leiten",
+                  "pos": "verb",
+                  "meaning": "guide"
+                },
+                {
+                  "word": "uns",
+                  "lemma": "uns",
+                  "pos": "pronoun",
+                  "meaning": "each other / ourselves"
+                },
+                {
+                  "word": "auf",
+                  "lemma": "auf",
+                  "pos": "interjection",
+                  "meaning": "up! / arise!"
+                },
+                {
+                  "word": "grauser",
+                  "lemma": "graus",
+                  "pos": "adjective",
+                  "meaning": "grim / dreadful"
+                },
+                {
+                  "word": "Bahn",
+                  "lemma": "Bahn",
+                  "pos": "noun",
+                  "meaning": "train"
+                }
+              ]
             }
           ]
         },
@@ -16318,7 +19974,45 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c19_l1",
               "original": "Ihr wandelt durch des Tones Macht",
-              "literal": "Through the power of its sound you walk"
+              "literal": "Through the power of its sound you walk",
+              "tokens": [
+                {
+                  "word": "Ihr",
+                  "lemma": "sie",
+                  "pos": "pronoun",
+                  "meaning": "her"
+                },
+                {
+                  "word": "wandelt",
+                  "lemma": "wandeln",
+                  "pos": "verb",
+                  "meaning": "wanders / walks solemnly"
+                },
+                {
+                  "word": "durch",
+                  "lemma": "durch",
+                  "pos": "preposition",
+                  "meaning": "by / through"
+                },
+                {
+                  "word": "des",
+                  "lemma": "der",
+                  "pos": "verb",
+                  "meaning": "of-the (gen.)"
+                },
+                {
+                  "word": "Tones",
+                  "lemma": "Ton",
+                  "pos": "noun",
+                  "meaning": "of the tone / sound (gen.)"
+                },
+                {
+                  "word": "Macht",
+                  "lemma": "Macht",
+                  "pos": "noun",
+                  "meaning": "Power"
+                }
+              ]
             },
             {
               "id": "a2_s13_c19_l2",
@@ -16370,7 +20064,33 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c21_l2",
               "original": "bekämpften mutig die Gefahr,",
-              "literal": "bravely faced the danger;"
+              "literal": "bravely faced the danger;",
+              "tokens": [
+                {
+                  "word": "bekämpften",
+                  "lemma": "bekämpfen",
+                  "pos": "verb",
+                  "meaning": "fought / battled"
+                },
+                {
+                  "word": "mutig",
+                  "lemma": "mutig",
+                  "pos": "adverb",
+                  "meaning": "boldly / courageously"
+                },
+                {
+                  "word": "die",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                },
+                {
+                  "word": "Gefahr",
+                  "lemma": "Gefahr",
+                  "pos": "noun",
+                  "meaning": "danger"
+                }
+              ]
             },
             {
               "id": "a2_s13_c21_l3",
@@ -16388,7 +20108,51 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c21_l4",
               "original": "so wie er es im Feuer war.",
-              "literal": "just as it did in the fire."
+              "literal": "just as it did in the fire.",
+              "tokens": [
+                {
+                  "word": "so",
+                  "lemma": "so",
+                  "pos": "adverb",
+                  "meaning": "then / so"
+                },
+                {
+                  "word": "wie",
+                  "lemma": "wie",
+                  "pos": "adverb",
+                  "meaning": "how / what"
+                },
+                {
+                  "word": "er",
+                  "lemma": "er",
+                  "pos": "pronoun",
+                  "meaning": "he [Tamino]"
+                },
+                {
+                  "word": "es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it [the daughter / predicate complement]"
+                },
+                {
+                  "word": "im",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in-the"
+                },
+                {
+                  "word": "Feuer",
+                  "lemma": "Feuer",
+                  "pos": "noun",
+                  "meaning": "fire / passion"
+                },
+                {
+                  "word": "war",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "was"
+                }
+              ]
             }
           ]
         },
@@ -16408,7 +20172,39 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c23_l1",
               "original": "Ihr Götter, welch ein Augenblick!",
-              "literal": "Oh gods, what a moment!"
+              "literal": "Oh gods, what a moment!",
+              "tokens": [
+                {
+                  "word": "Ihr",
+                  "lemma": "sie",
+                  "pos": "pronoun",
+                  "meaning": "her"
+                },
+                {
+                  "word": "Götter",
+                  "lemma": "Gott",
+                  "pos": "noun",
+                  "meaning": "Gods"
+                },
+                {
+                  "word": "welch",
+                  "lemma": "welch",
+                  "pos": "verb",
+                  "meaning": "what / which"
+                },
+                {
+                  "word": "ein",
+                  "lemma": "einführen",
+                  "pos": "particle",
+                  "meaning": "in / into (separable prefix of einführen)"
+                },
+                {
+                  "word": "Augenblick",
+                  "lemma": "Augenblick",
+                  "pos": "noun",
+                  "meaning": "moment / instant"
+                }
+              ]
             },
             {
               "id": "a2_s13_c23_l2",
@@ -16435,12 +20231,70 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c24_l1",
               "original": "Triumph, Triumph, Triumph, du edles Paar,",
-              "literal": "Triumph, triumph, triumph, noble pair,"
+              "literal": "Triumph, triumph, triumph, noble pair,",
+              "tokens": [
+                {
+                  "word": "Triumph",
+                  "lemma": "Triumph",
+                  "pos": "noun",
+                  "meaning": "triumph"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "edles",
+                  "lemma": "edel",
+                  "pos": "adjective",
+                  "meaning": "noble"
+                },
+                {
+                  "word": "Paar",
+                  "lemma": "Paar",
+                  "pos": "noun",
+                  "meaning": "pair / couple"
+                }
+              ]
             },
             {
               "id": "a2_s13_c24_l2",
               "original": "besieget hast du die Gefahr!",
-              "literal": "you have conquered the danger!"
+              "literal": "you have conquered the danger!",
+              "tokens": [
+                {
+                  "word": "besieget",
+                  "lemma": "besiegen",
+                  "pos": "verb",
+                  "meaning": "defeated / conquered"
+                },
+                {
+                  "word": "hast",
+                  "lemma": "haben",
+                  "pos": "verb",
+                  "meaning": "have"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "die",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                },
+                {
+                  "word": "Gefahr",
+                  "lemma": "Gefahr",
+                  "pos": "noun",
+                  "meaning": "danger"
+                }
+              ]
             },
             {
               "id": "a2_s13_c24_l3",
@@ -16458,7 +20312,45 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s13_c24_l4",
               "original": "Kommt, kommt, tretet in den Tempel ein.",
-              "literal": "Come, come, step inside the temple."
+              "literal": "Come, come, step inside the temple.",
+              "tokens": [
+                {
+                  "word": "Kommt",
+                  "lemma": "kommen",
+                  "pos": "verb",
+                  "meaning": "Coming"
+                },
+                {
+                  "word": "tretet",
+                  "lemma": "treten",
+                  "pos": "verb",
+                  "meaning": "step! / enter!"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in / into"
+                },
+                {
+                  "word": "den",
+                  "lemma": "der",
+                  "pos": "pronoun",
+                  "meaning": "him / that one (accusative)"
+                },
+                {
+                  "word": "Tempel",
+                  "lemma": "Tempel",
+                  "pos": "noun",
+                  "meaning": "temple"
+                },
+                {
+                  "word": "ein",
+                  "lemma": "einführen",
+                  "pos": "particle",
+                  "meaning": "in / into (separable prefix of einführen)"
+                }
+              ]
             }
           ]
         },
@@ -16487,7 +20379,15 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c1_l1",
               "original": "Papagena! Papagena! Papagena!",
-              "literal": "Papagena! Papagena! Papagena!"
+              "literal": "Papagena! Papagena! Papagena!",
+              "tokens": [
+                {
+                  "word": "Papagena",
+                  "lemma": "Papagena",
+                  "pos": "noun",
+                  "meaning": "Papagena (proper name / anticipated mate)"
+                }
+              ]
             }
           ]
         },
@@ -16501,17 +20401,113 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c2_l1",
               "original": "Weibchen! Täubchen! meine Schöne! –",
-              "literal": "Little wife! Little dove! My beauty!"
+              "literal": "Little wife! Little dove! My beauty!",
+              "tokens": [
+                {
+                  "word": "Weibchen",
+                  "lemma": "Weibchen",
+                  "pos": "noun",
+                  "meaning": "little wife (diminutive)"
+                },
+                {
+                  "word": "Täubchen",
+                  "lemma": "Täubchen",
+                  "pos": "noun",
+                  "meaning": "little dove"
+                },
+                {
+                  "word": "meine",
+                  "lemma": "mein",
+                  "pos": "pronoun",
+                  "meaning": "my (possessive)"
+                },
+                {
+                  "word": "Schöne",
+                  "lemma": "schön",
+                  "pos": "adjective",
+                  "meaning": "fair / beautiful"
+                }
+              ]
             },
             {
               "id": "a2_s14_c2_l2",
               "original": "Vergebens! Ach! sie ist verloren!",
-              "literal": "No use! Oh, she's lost!"
+              "literal": "No use! Oh, she's lost!",
+              "tokens": [
+                {
+                  "word": "Vergebens",
+                  "lemma": "vergebens",
+                  "pos": "adverb",
+                  "meaning": "in vain / futilely"
+                },
+                {
+                  "word": "Ach",
+                  "lemma": "ach",
+                  "pos": "interjection",
+                  "meaning": "ah / alas"
+                },
+                {
+                  "word": "sie",
+                  "lemma": "sie",
+                  "pos": "pronoun",
+                  "meaning": "it [this region]"
+                },
+                {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "verloren",
+                  "lemma": "verlieren",
+                  "pos": "verb",
+                  "meaning": "lost"
+                }
+              ]
             },
             {
               "id": "a2_s14_c2_l3",
               "original": "ich bin zum Unglück schon geboren! –",
-              "literal": "I was just born for bad luck!"
+              "literal": "I was just born for bad luck!",
+              "tokens": [
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "bin",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "am"
+                },
+                {
+                  "word": "zum",
+                  "lemma": "zu + dem",
+                  "pos": "preposition",
+                  "meaning": "as / to (be)"
+                },
+                {
+                  "word": "Unglück",
+                  "lemma": "Unglück",
+                  "pos": "noun",
+                  "meaning": "misfortune / disaster"
+                },
+                {
+                  "word": "schon",
+                  "lemma": "schon",
+                  "pos": "adverb",
+                  "meaning": "already"
+                },
+                {
+                  "word": "geboren",
+                  "lemma": "gebären",
+                  "pos": "verb",
+                  "meaning": "born"
+                }
+              ]
             },
             {
               "id": "a2_s14_c2_l4",
@@ -16529,12 +20525,88 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c2_l5",
               "original": "und drum geschieht es mir schon recht! –",
-              "literal": "so I'm getting what I deserve!"
+              "literal": "so I'm getting what I deserve!",
+              "tokens": [
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "drum",
+                  "lemma": "darum",
+                  "pos": "adverb",
+                  "meaning": "therefore / for that reason"
+                },
+                {
+                  "word": "geschieht",
+                  "lemma": "geschehen",
+                  "pos": "verb",
+                  "meaning": "happens / occurs"
+                },
+                {
+                  "word": "es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it [the daughter / predicate complement]"
+                },
+                {
+                  "word": "mir",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                },
+                {
+                  "word": "schon",
+                  "lemma": "schon",
+                  "pos": "adverb",
+                  "meaning": "already"
+                },
+                {
+                  "word": "recht",
+                  "lemma": "recht",
+                  "pos": "verb",
+                  "meaning": "right / quite"
+                }
+              ]
             },
             {
               "id": "a2_s14_c2_l6",
               "original": "Seit ich gekostet diesen Wein –",
-              "literal": "Ever since I tasted that wine—"
+              "literal": "Ever since I tasted that wine—",
+              "tokens": [
+                {
+                  "word": "Seit",
+                  "lemma": "seit",
+                  "pos": "preposition",
+                  "meaning": "since"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "gekostet",
+                  "lemma": "kosten",
+                  "pos": "verb",
+                  "meaning": "tasted"
+                },
+                {
+                  "word": "diesen",
+                  "lemma": "dieser",
+                  "pos": "verb",
+                  "meaning": "this (acc. / plur. dat.)"
+                },
+                {
+                  "word": "Wein",
+                  "lemma": "Wein",
+                  "pos": "noun",
+                  "meaning": "wine"
+                }
+              ]
             },
             {
               "id": "a2_s14_c2_l7",
@@ -16578,22 +20650,114 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c2_l10",
               "original": "Papagena! Herzensweibchen!",
-              "literal": "Papagena! Dear little wife!"
+              "literal": "Papagena! Dear little wife!",
+              "tokens": [
+                {
+                  "word": "Papagena",
+                  "lemma": "Papagena",
+                  "pos": "noun",
+                  "meaning": "Papagena (proper name / anticipated mate)"
+                },
+                {
+                  "word": "Herzensweibchen",
+                  "lemma": "Herzensweibchen",
+                  "pos": "noun",
+                  "meaning": "sweet little wife of my heart"
+                }
+              ]
             },
             {
               "id": "a2_s14_c2_l11",
               "original": "Papagena liebes Täubchen!",
-              "literal": "Papagena, sweet little dove!"
+              "literal": "Papagena, sweet little dove!",
+              "tokens": [
+                {
+                  "word": "Papagena",
+                  "lemma": "Papagena",
+                  "pos": "noun",
+                  "meaning": "Papagena (proper name / anticipated mate)"
+                },
+                {
+                  "word": "liebes",
+                  "lemma": "lieb",
+                  "pos": "adjective",
+                  "meaning": "dear / sweet"
+                },
+                {
+                  "word": "Täubchen",
+                  "lemma": "Täubchen",
+                  "pos": "noun",
+                  "meaning": "little dove"
+                }
+              ]
             },
             {
               "id": "a2_s14_c2_l12",
               "original": "'S ist umsonst, es ist vergebens,",
-              "literal": "It's pointless, it's in vain,"
+              "literal": "It's pointless, it's in vain,",
+              "tokens": [
+                {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "umsonst",
+                  "lemma": "umsonst",
+                  "pos": "adverb",
+                  "meaning": "in vain / futilely"
+                },
+                {
+                  "word": "es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it [the daughter / predicate complement]"
+                },
+                {
+                  "word": "vergebens",
+                  "lemma": "vergebens",
+                  "pos": "adverb",
+                  "meaning": "in vain / futilely"
+                }
+              ]
             },
             {
               "id": "a2_s14_c2_l13",
               "original": "müde bin ich meines Lebens!",
-              "literal": "I'm tired of my life!"
+              "literal": "I'm tired of my life!",
+              "tokens": [
+                {
+                  "word": "müde",
+                  "lemma": "müde",
+                  "pos": "adjective",
+                  "meaning": "weary of / tired of"
+                },
+                {
+                  "word": "bin",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "am"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "meines",
+                  "lemma": "mein",
+                  "pos": "verb",
+                  "meaning": "of-my (gen.)"
+                },
+                {
+                  "word": "Lebens",
+                  "lemma": "Leben",
+                  "pos": "noun",
+                  "meaning": "life"
+                }
+              ]
             },
             {
               "id": "a2_s14_c2_l14",
@@ -16666,12 +20830,76 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c3_l3",
               "original": "weil das Leben mir mißfällt,",
-              "literal": "since I'm fed up with life—"
+              "literal": "since I'm fed up with life—",
+              "tokens": [
+                {
+                  "word": "weil",
+                  "lemma": "weil",
+                  "pos": "conjunction",
+                  "meaning": "because"
+                },
+                {
+                  "word": "das",
+                  "lemma": "das",
+                  "pos": "pronoun",
+                  "meaning": "whom / which (relative pronoun referring to Weib)"
+                },
+                {
+                  "word": "Leben",
+                  "lemma": "Leben",
+                  "pos": "noun",
+                  "meaning": "life"
+                },
+                {
+                  "word": "mir",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                },
+                {
+                  "word": "mißfällt",
+                  "lemma": "missfallen",
+                  "pos": "verb",
+                  "meaning": "displeases"
+                }
+              ]
             },
             {
               "id": "a2_s14_c3_l4",
               "original": "gute Nacht, du falsche Welt! –",
-              "literal": "good night, you false world!"
+              "literal": "good night, you false world!",
+              "tokens": [
+                {
+                  "word": "gute",
+                  "lemma": "gut",
+                  "pos": "adjective",
+                  "meaning": "good"
+                },
+                {
+                  "word": "Nacht",
+                  "lemma": "Nacht",
+                  "pos": "noun",
+                  "meaning": "night"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "falsche",
+                  "lemma": "falsch",
+                  "pos": "adjective",
+                  "meaning": "false / treacherous"
+                },
+                {
+                  "word": "Welt",
+                  "lemma": "Welt",
+                  "pos": "noun",
+                  "meaning": "world"
+                }
+              ]
             },
             {
               "id": "a2_s14_c3_l5",
@@ -16703,12 +20931,76 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c3_l7",
               "original": "so ist's aus, so sterbe ich.",
-              "literal": "that's it, I'm going to die."
+              "literal": "that's it, I'm going to die.",
+              "tokens": [
+                {
+                  "word": "so",
+                  "lemma": "so",
+                  "pos": "adverb",
+                  "meaning": "then / so"
+                },
+                {
+                  "word": "ist's",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "it is"
+                },
+                {
+                  "word": "aus",
+                  "lemma": "aus",
+                  "pos": "preposition",
+                  "meaning": "out of / from"
+                },
+                {
+                  "word": "sterbe",
+                  "lemma": "sterben",
+                  "pos": "verb",
+                  "meaning": "I die"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                }
+              ]
             },
             {
               "id": "a2_s14_c3_l8",
               "original": "Schöne Mädchen, denkt an mich! –",
-              "literal": "Pretty girls, think of me!"
+              "literal": "Pretty girls, think of me!",
+              "tokens": [
+                {
+                  "word": "Schöne",
+                  "lemma": "schön",
+                  "pos": "adjective",
+                  "meaning": "fair / beautiful"
+                },
+                {
+                  "word": "Mädchen",
+                  "lemma": "Mädchen",
+                  "pos": "noun",
+                  "meaning": "Girls"
+                },
+                {
+                  "word": "denkt",
+                  "lemma": "denken",
+                  "pos": "verb",
+                  "meaning": "thinks / think!"
+                },
+                {
+                  "word": "an",
+                  "lemma": "an",
+                  "pos": "preposition",
+                  "meaning": "at / on"
+                },
+                {
+                  "word": "mich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                }
+              ]
             },
             {
               "id": "a2_s14_c3_l9",
@@ -16817,17 +21109,113 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c3_l16",
               "original": "ende deinen Lebenslauf.",
-              "literal": "end your life's journey."
+              "literal": "end your life's journey.",
+              "tokens": [
+                {
+                  "word": "ende",
+                  "lemma": "Ende",
+                  "pos": "noun",
+                  "meaning": "end"
+                },
+                {
+                  "word": "deinen",
+                  "lemma": "dein",
+                  "pos": "verb",
+                  "meaning": "your (acc.)"
+                },
+                {
+                  "word": "Lebenslauf",
+                  "lemma": "Lebenslauf",
+                  "pos": "noun",
+                  "meaning": "course of life"
+                }
+              ]
             },
             {
               "id": "a2_s14_c3_l17",
               "original": "Nun! ich warte noch! es sei –",
-              "literal": "Well, I'll still wait—so be it—"
+              "literal": "Well, I'll still wait—so be it—",
+              "tokens": [
+                {
+                  "word": "Nun",
+                  "lemma": "nun",
+                  "pos": "adverb",
+                  "meaning": "now"
+                },
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "warte",
+                  "lemma": "warten",
+                  "pos": "verb",
+                  "meaning": "wait!"
+                },
+                {
+                  "word": "noch",
+                  "lemma": "noch",
+                  "pos": "adverb",
+                  "meaning": "still"
+                },
+                {
+                  "word": "es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it [the daughter / predicate complement]"
+                },
+                {
+                  "word": "sei",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "be"
+                }
+              ]
             },
             {
               "id": "a2_s14_c3_l18",
               "original": "bis man zählet: eins, zwei, drei!",
-              "literal": "until I count: one, two, three!"
+              "literal": "until I count: one, two, three!",
+              "tokens": [
+                {
+                  "word": "bis",
+                  "lemma": "bis",
+                  "pos": "preposition",
+                  "meaning": "until"
+                },
+                {
+                  "word": "man",
+                  "lemma": "man",
+                  "pos": "pronoun",
+                  "meaning": "one / someone (indefinite pronoun)"
+                },
+                {
+                  "word": "zählet",
+                  "lemma": "zählen",
+                  "pos": "verb",
+                  "meaning": "counts / count!"
+                },
+                {
+                  "word": "eins",
+                  "lemma": "eins",
+                  "pos": "pronoun",
+                  "meaning": "one"
+                },
+                {
+                  "word": "zwei",
+                  "lemma": "zwei",
+                  "pos": "verb",
+                  "meaning": "two"
+                },
+                {
+                  "word": "drei",
+                  "lemma": "drei",
+                  "pos": "adjective",
+                  "meaning": "three"
+                }
+              ]
             }
           ]
         },
@@ -16841,22 +21229,138 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c4_l1",
               "original": "eins! zwei! drei!",
-              "literal": "One! Two! Three!"
+              "literal": "One! Two! Three!",
+              "tokens": [
+                {
+                  "word": "eins",
+                  "lemma": "eins",
+                  "pos": "pronoun",
+                  "meaning": "one"
+                },
+                {
+                  "word": "zwei",
+                  "lemma": "zwei",
+                  "pos": "verb",
+                  "meaning": "two"
+                },
+                {
+                  "word": "drei",
+                  "lemma": "drei",
+                  "pos": "adjective",
+                  "meaning": "three"
+                }
+              ]
             },
             {
               "id": "a2_s14_c4_l2",
               "original": "Nun wohlan! es bleibt dabei!",
-              "literal": "Well then! That settles it!"
+              "literal": "Well then! That settles it!",
+              "tokens": [
+                {
+                  "word": "Nun",
+                  "lemma": "nun",
+                  "pos": "adverb",
+                  "meaning": "now"
+                },
+                {
+                  "word": "wohlan",
+                  "lemma": "wohlan",
+                  "pos": "interjection",
+                  "meaning": "come on / well then"
+                },
+                {
+                  "word": "es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it [the daughter / predicate complement]"
+                },
+                {
+                  "word": "bleibt",
+                  "lemma": "bleiben",
+                  "pos": "verb",
+                  "meaning": "stays / remains"
+                },
+                {
+                  "word": "dabei",
+                  "lemma": "dabei",
+                  "pos": "adverb",
+                  "meaning": "with it / thereby"
+                }
+              ]
             },
             {
               "id": "a2_s14_c4_l3",
               "original": "Weil mich nichts zurücke hält,",
-              "literal": "Since nothing's holding me back,"
+              "literal": "Since nothing's holding me back,",
+              "tokens": [
+                {
+                  "word": "Weil",
+                  "lemma": "weil",
+                  "pos": "conjunction",
+                  "meaning": "because"
+                },
+                {
+                  "word": "mich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                },
+                {
+                  "word": "nichts",
+                  "lemma": "nichts",
+                  "pos": "pronoun",
+                  "meaning": "nothing"
+                },
+                {
+                  "word": "zurücke",
+                  "lemma": "zurück",
+                  "pos": "interjection",
+                  "meaning": "back! / stand back!"
+                },
+                {
+                  "word": "hält",
+                  "lemma": "halten",
+                  "pos": "verb",
+                  "meaning": "holds"
+                }
+              ]
             },
             {
               "id": "a2_s14_c4_l4",
               "original": "gute Nacht, du falsche Welt!",
-              "literal": "good night, you false world!"
+              "literal": "good night, you false world!",
+              "tokens": [
+                {
+                  "word": "gute",
+                  "lemma": "gut",
+                  "pos": "adjective",
+                  "meaning": "good"
+                },
+                {
+                  "word": "Nacht",
+                  "lemma": "Nacht",
+                  "pos": "noun",
+                  "meaning": "night"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "falsche",
+                  "lemma": "falsch",
+                  "pos": "adjective",
+                  "meaning": "false / treacherous"
+                },
+                {
+                  "word": "Welt",
+                  "lemma": "Welt",
+                  "pos": "noun",
+                  "meaning": "world"
+                }
+              ]
             }
           ]
         },
@@ -16878,12 +21382,100 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c6_l1",
               "original": "Halt ein! o Papageno, und sei klug!",
-              "literal": "Stop! Oh Papageno, be smart!"
+              "literal": "Stop! Oh Papageno, be smart!",
+              "tokens": [
+                {
+                  "word": "Halt",
+                  "lemma": "halt",
+                  "pos": "particle",
+                  "meaning": "just / simply (modal particle)"
+                },
+                {
+                  "word": "ein",
+                  "lemma": "einführen",
+                  "pos": "particle",
+                  "meaning": "in / into (separable prefix of einführen)"
+                },
+                {
+                  "word": "Papageno",
+                  "lemma": "Papageno",
+                  "pos": "noun",
+                  "meaning": "Papageno (proper name)"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "sei",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "be"
+                },
+                {
+                  "word": "klug",
+                  "lemma": "klug",
+                  "pos": "adjective",
+                  "meaning": "wise / clever"
+                }
+              ]
             },
             {
               "id": "a2_s14_c6_l2",
               "original": "Man lebt nur einmal, dies sei dir genug!",
-              "literal": "You only live once—let that be enough for you!"
+              "literal": "You only live once—let that be enough for you!",
+              "tokens": [
+                {
+                  "word": "Man",
+                  "lemma": "man",
+                  "pos": "pronoun",
+                  "meaning": "one / someone (indefinite pronoun)"
+                },
+                {
+                  "word": "lebt",
+                  "lemma": "leben",
+                  "pos": "verb",
+                  "meaning": "lives"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "just / ahead"
+                },
+                {
+                  "word": "einmal",
+                  "lemma": "einmal",
+                  "pos": "adverb",
+                  "meaning": "once"
+                },
+                {
+                  "word": "dies",
+                  "lemma": "dies",
+                  "pos": "pronoun",
+                  "meaning": "this"
+                },
+                {
+                  "word": "sei",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "be"
+                },
+                {
+                  "word": "dir",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "genug",
+                  "lemma": "genug",
+                  "pos": "adverb",
+                  "meaning": "enough / sufficient"
+                }
+              ]
             }
           ]
         },
@@ -16896,18 +21488,144 @@ export const dieZauberfloeteAct2: Act = {
               "id": "a2_s14_c7_l1",
               "original": "Ihr habt gut reden, gut zu scherzen;",
               "literal": "It's easy for you to talk and joke;",
-              "grammarNote": "'Gut reden / scherzen haben' is the classic German idiom for 'That's easy for you to say / joke!' (literally: 'You have good talking / joking')."
+              "grammarNote": "'Gut reden / scherzen haben' is the classic German idiom for 'That's easy for you to say / joke!' (literally: 'You have good talking / joking').",
+              "tokens": [
+                {
+                  "word": "Ihr",
+                  "lemma": "sie",
+                  "pos": "pronoun",
+                  "meaning": "her"
+                },
+                {
+                  "word": "habt",
+                  "lemma": "haben",
+                  "pos": "verb",
+                  "meaning": "have (pl.)"
+                },
+                {
+                  "word": "gut",
+                  "lemma": "gut",
+                  "pos": "adjective",
+                  "meaning": "good"
+                },
+                {
+                  "word": "reden",
+                  "lemma": "Rede",
+                  "pos": "noun",
+                  "meaning": "discourses / speeches"
+                },
+                {
+                  "word": "zu",
+                  "lemma": "zu",
+                  "pos": "adverb",
+                  "meaning": "too / to"
+                },
+                {
+                  "word": "scherzen",
+                  "lemma": "scherzen",
+                  "pos": "verb",
+                  "meaning": "to jest / flirt"
+                }
+              ]
             },
             {
               "id": "a2_s14_c7_l2",
               "original": "doch brennt es euch, wie mich im Herzen,",
-              "literal": "but if it burned inside your hearts like mine,"
+              "literal": "but if it burned inside your hearts like mine,",
+              "tokens": [
+                {
+                  "word": "doch",
+                  "lemma": "doch",
+                  "pos": "particle",
+                  "meaning": "only / indeed (modal wish particle)"
+                },
+                {
+                  "word": "brennt",
+                  "lemma": "brennen",
+                  "pos": "verb",
+                  "meaning": "burns"
+                },
+                {
+                  "word": "es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it [the daughter / predicate complement]"
+                },
+                {
+                  "word": "euch",
+                  "lemma": "ihr",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "wie",
+                  "lemma": "wie",
+                  "pos": "adverb",
+                  "meaning": "how / what"
+                },
+                {
+                  "word": "mich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                },
+                {
+                  "word": "im",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in-the"
+                },
+                {
+                  "word": "Herzen",
+                  "lemma": "Herz",
+                  "pos": "noun",
+                  "meaning": "heart"
+                }
+              ]
             },
             {
               "id": "a2_s14_c7_l3",
               "original": "ihr würdet auch nach Mädchen geh'n.",
               "literal": "you'd be chasing after girls too.",
-              "grammarNote": "'nach Mädchen gehen' is an idiom meaning 'to chase after / court girls'."
+              "grammarNote": "'nach Mädchen gehen' is an idiom meaning 'to chase after / court girls'.",
+              "tokens": [
+                {
+                  "word": "ihr",
+                  "lemma": "sie",
+                  "pos": "pronoun",
+                  "meaning": "her"
+                },
+                {
+                  "word": "würdet",
+                  "lemma": "werden",
+                  "pos": "verb",
+                  "meaning": "you would (pl.)"
+                },
+                {
+                  "word": "auch",
+                  "lemma": "auch",
+                  "pos": "adverb",
+                  "meaning": "also / likewise"
+                },
+                {
+                  "word": "nach",
+                  "lemma": "nachkommen",
+                  "pos": "particle",
+                  "meaning": "after (separable verb prefix)"
+                },
+                {
+                  "word": "Mädchen",
+                  "lemma": "Mädchen",
+                  "pos": "noun",
+                  "meaning": "Girls"
+                },
+                {
+                  "word": "geh'n",
+                  "lemma": "gehen",
+                  "pos": "verb",
+                  "meaning": "go / leave"
+                }
+              ]
             }
           ]
         },
@@ -16932,7 +21650,51 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c8_l2",
               "original": "dies wird dein Weibchen zu dir bringen.",
-              "literal": "that will bring your little wife to you."
+              "literal": "that will bring your little wife to you.",
+              "tokens": [
+                {
+                  "word": "dies",
+                  "lemma": "dies",
+                  "pos": "pronoun",
+                  "meaning": "this"
+                },
+                {
+                  "word": "wird",
+                  "lemma": "werden",
+                  "pos": "verb",
+                  "meaning": "will"
+                },
+                {
+                  "word": "dein",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "Yours"
+                },
+                {
+                  "word": "Weibchen",
+                  "lemma": "Weibchen",
+                  "pos": "noun",
+                  "meaning": "little wife (diminutive)"
+                },
+                {
+                  "word": "zu",
+                  "lemma": "zu",
+                  "pos": "adverb",
+                  "meaning": "too / to"
+                },
+                {
+                  "word": "dir",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "bringen",
+                  "lemma": "bringen",
+                  "pos": "verb",
+                  "meaning": "to bring"
+                }
+              ]
             }
           ]
         },
@@ -16973,12 +21735,64 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c10_l1",
               "original": "Erklinge, Glockenspiel, erklinge,",
-              "literal": "Ring out, glockenspiel, ring out,"
+              "literal": "Ring out, glockenspiel, ring out,",
+              "tokens": [
+                {
+                  "word": "Erklinge",
+                  "lemma": "erklingen",
+                  "pos": "verb",
+                  "meaning": "resound! / ring out!"
+                },
+                {
+                  "word": "Glockenspiel",
+                  "lemma": "Glockenspiel",
+                  "pos": "noun",
+                  "meaning": "chimes"
+                }
+              ]
             },
             {
               "id": "a2_s14_c10_l2",
               "original": "ich muß mein liebes Mädchen seh'n!",
-              "literal": "I have to see my darling girl!"
+              "literal": "I have to see my darling girl!",
+              "tokens": [
+                {
+                  "word": "ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "muß",
+                  "lemma": "müssen",
+                  "pos": "verb",
+                  "meaning": "must"
+                },
+                {
+                  "word": "mein",
+                  "lemma": "mein",
+                  "pos": "pronoun",
+                  "meaning": "mine (predicative possessive)"
+                },
+                {
+                  "word": "liebes",
+                  "lemma": "lieb",
+                  "pos": "adjective",
+                  "meaning": "dear / sweet"
+                },
+                {
+                  "word": "Mädchen",
+                  "lemma": "Mädchen",
+                  "pos": "noun",
+                  "meaning": "Girls"
+                },
+                {
+                  "word": "seh'n",
+                  "lemma": "sehen",
+                  "pos": "verb",
+                  "meaning": "see (verb-final with damit)"
+                }
+              ]
             }
           ]
         },
@@ -16992,7 +21806,21 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c11_l1",
               "original": "Klinget, Glöckchen, klinget,",
-              "literal": "Ring out, little bells, ring out,"
+              "literal": "Ring out, little bells, ring out,",
+              "tokens": [
+                {
+                  "word": "Klinget",
+                  "lemma": "klingen",
+                  "pos": "verb",
+                  "meaning": "chimes / sounds (archaic -et)"
+                },
+                {
+                  "word": "Glöckchen",
+                  "lemma": "Glocke",
+                  "pos": "noun",
+                  "meaning": "little bells / chimes (diminutive)"
+                }
+              ]
             },
             {
               "id": "a2_s14_c11_l2",
@@ -17010,32 +21838,158 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c11_l3",
               "original": "Klinget, Glöckchen, klinget,",
-              "literal": "Ring out, little bells, ring out,"
+              "literal": "Ring out, little bells, ring out,",
+              "tokens": [
+                {
+                  "word": "Klinget",
+                  "lemma": "klingen",
+                  "pos": "verb",
+                  "meaning": "chimes / sounds (archaic -et)"
+                },
+                {
+                  "word": "Glöckchen",
+                  "lemma": "Glocke",
+                  "pos": "noun",
+                  "meaning": "little bells / chimes (diminutive)"
+                }
+              ]
             },
             {
               "id": "a2_s14_c11_l4",
               "original": "bringt mein Mädchen her!",
-              "literal": "bring my girl here!"
+              "literal": "bring my girl here!",
+              "tokens": [
+                {
+                  "word": "bringt",
+                  "lemma": "bringen",
+                  "pos": "verb",
+                  "meaning": "brings"
+                },
+                {
+                  "word": "mein",
+                  "lemma": "mein",
+                  "pos": "pronoun",
+                  "meaning": "mine (predicative possessive)"
+                },
+                {
+                  "word": "Mädchen",
+                  "lemma": "Mädchen",
+                  "pos": "noun",
+                  "meaning": "Girls"
+                },
+                {
+                  "word": "her",
+                  "lemma": "her",
+                  "pos": "adverb",
+                  "meaning": "hither"
+                }
+              ]
             },
             {
               "id": "a2_s14_c11_l5",
               "original": "Klinget, Glöckchen, klinget,",
-              "literal": "Ring out, little bells, ring out,"
+              "literal": "Ring out, little bells, ring out,",
+              "tokens": [
+                {
+                  "word": "Klinget",
+                  "lemma": "klingen",
+                  "pos": "verb",
+                  "meaning": "chimes / sounds (archaic -et)"
+                },
+                {
+                  "word": "Glöckchen",
+                  "lemma": "Glocke",
+                  "pos": "noun",
+                  "meaning": "little bells / chimes (diminutive)"
+                }
+              ]
             },
             {
               "id": "a2_s14_c11_l6",
               "original": "bringt mein Weibchen her!",
-              "literal": "bring my little wife here!"
+              "literal": "bring my little wife here!",
+              "tokens": [
+                {
+                  "word": "bringt",
+                  "lemma": "bringen",
+                  "pos": "verb",
+                  "meaning": "brings"
+                },
+                {
+                  "word": "mein",
+                  "lemma": "mein",
+                  "pos": "pronoun",
+                  "meaning": "mine (predicative possessive)"
+                },
+                {
+                  "word": "Weibchen",
+                  "lemma": "Weibchen",
+                  "pos": "noun",
+                  "meaning": "little wife (diminutive)"
+                },
+                {
+                  "word": "her",
+                  "lemma": "her",
+                  "pos": "adverb",
+                  "meaning": "hither"
+                }
+              ]
             },
             {
               "id": "a2_s14_c11_l7",
               "original": "bringt sie her!",
-              "literal": "Bring her here!"
+              "literal": "Bring her here!",
+              "tokens": [
+                {
+                  "word": "bringt",
+                  "lemma": "bringen",
+                  "pos": "verb",
+                  "meaning": "brings"
+                },
+                {
+                  "word": "sie",
+                  "lemma": "sie",
+                  "pos": "pronoun",
+                  "meaning": "it [this region]"
+                },
+                {
+                  "word": "her",
+                  "lemma": "her",
+                  "pos": "adverb",
+                  "meaning": "hither"
+                }
+              ]
             },
             {
               "id": "a2_s14_c11_l8",
               "original": "mein Mädchen her! mein Weibchen her!",
-              "literal": "Bring my girl here! Bring my little wife here!"
+              "literal": "Bring my girl here! Bring my little wife here!",
+              "tokens": [
+                {
+                  "word": "mein",
+                  "lemma": "mein",
+                  "pos": "pronoun",
+                  "meaning": "mine (predicative possessive)"
+                },
+                {
+                  "word": "Mädchen",
+                  "lemma": "Mädchen",
+                  "pos": "noun",
+                  "meaning": "Girls"
+                },
+                {
+                  "word": "her",
+                  "lemma": "her",
+                  "pos": "adverb",
+                  "meaning": "hither"
+                },
+                {
+                  "word": "Weibchen",
+                  "lemma": "Weibchen",
+                  "pos": "noun",
+                  "meaning": "little wife (diminutive)"
+                }
+              ]
             }
           ]
         },
@@ -17075,7 +22029,27 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c14_l1",
               "original": "Pa-pa-ge-na!",
-              "literal": "Pa-pa-ge-na!"
+              "literal": "Pa-pa-ge-na!",
+              "tokens": [
+                {
+                  "word": "Pa",
+                  "lemma": "Pa",
+                  "pos": "interjection",
+                  "meaning": "Pa- (stammering initial syllable)"
+                },
+                {
+                  "word": "ge",
+                  "lemma": "ge-",
+                  "pos": "particle",
+                  "meaning": "sung syllable (Pa-pa-ge-no)"
+                },
+                {
+                  "word": "na",
+                  "lemma": "na",
+                  "pos": "interjection",
+                  "meaning": "na (sung syllable)"
+                }
+              ]
             }
           ]
         },
@@ -17087,7 +22061,27 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c15_l1",
               "original": "Pa-pa-ge-no!",
-              "literal": "Pa-pa-ge-no!"
+              "literal": "Pa-pa-ge-no!",
+              "tokens": [
+                {
+                  "word": "Pa",
+                  "lemma": "Pa",
+                  "pos": "interjection",
+                  "meaning": "Pa- (stammering initial syllable)"
+                },
+                {
+                  "word": "ge",
+                  "lemma": "ge-",
+                  "pos": "particle",
+                  "meaning": "sung syllable (Pa-pa-ge-no)"
+                },
+                {
+                  "word": "no",
+                  "lemma": "no",
+                  "pos": "interjection",
+                  "meaning": "no (sung syllable)"
+                }
+              ]
             }
           ]
         },
@@ -17099,7 +22093,45 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c16_l1",
               "original": "Bist du mir nun ganz ergeben? –",
-              "literal": "Are you completely mine now?"
+              "literal": "Are you completely mine now?",
+              "tokens": [
+                {
+                  "word": "Bist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "are"
+                },
+                {
+                  "word": "du",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "mir",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "me"
+                },
+                {
+                  "word": "nun",
+                  "lemma": "nun",
+                  "pos": "adverb",
+                  "meaning": "now"
+                },
+                {
+                  "word": "ganz",
+                  "lemma": "ganz",
+                  "pos": "adverb",
+                  "meaning": "completely / entirely"
+                },
+                {
+                  "word": "ergeben",
+                  "lemma": "sich ergeben",
+                  "pos": "verb",
+                  "meaning": "we devote ourselves (with uns)"
+                }
+              ]
             }
           ]
         },
@@ -17132,7 +22164,45 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c18_l1",
               "original": "Nun so sei mein liebes Weibchen!",
-              "literal": "Then be my sweet little wife!"
+              "literal": "Then be my sweet little wife!",
+              "tokens": [
+                {
+                  "word": "Nun",
+                  "lemma": "nun",
+                  "pos": "adverb",
+                  "meaning": "now"
+                },
+                {
+                  "word": "so",
+                  "lemma": "so",
+                  "pos": "adverb",
+                  "meaning": "then / so"
+                },
+                {
+                  "word": "sei",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "be"
+                },
+                {
+                  "word": "mein",
+                  "lemma": "mein",
+                  "pos": "pronoun",
+                  "meaning": "mine (predicative possessive)"
+                },
+                {
+                  "word": "liebes",
+                  "lemma": "lieb",
+                  "pos": "adjective",
+                  "meaning": "dear / sweet"
+                },
+                {
+                  "word": "Weibchen",
+                  "lemma": "Weibchen",
+                  "pos": "noun",
+                  "meaning": "little wife (diminutive)"
+                }
+              ]
             }
           ]
         },
@@ -17144,7 +22214,39 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c19_l1",
               "original": "Nun so sei mein Herzenstäubchen!",
-              "literal": "Then be my heart's little dove!"
+              "literal": "Then be my heart's little dove!",
+              "tokens": [
+                {
+                  "word": "Nun",
+                  "lemma": "nun",
+                  "pos": "adverb",
+                  "meaning": "now"
+                },
+                {
+                  "word": "so",
+                  "lemma": "so",
+                  "pos": "adverb",
+                  "meaning": "then / so"
+                },
+                {
+                  "word": "sei",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "be"
+                },
+                {
+                  "word": "mein",
+                  "lemma": "mein",
+                  "pos": "pronoun",
+                  "meaning": "mine (predicative possessive)"
+                },
+                {
+                  "word": "Herzenstäubchen",
+                  "lemma": "Herzenstäubchen",
+                  "pos": "noun",
+                  "meaning": "little dove of my heart"
+                }
+              ]
             }
           ]
         },
@@ -17241,7 +22343,33 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c22_l1",
               "original": "Dann eine kleine Papagena!",
-              "literal": "Then a little Papagena!"
+              "literal": "Then a little Papagena!",
+              "tokens": [
+                {
+                  "word": "Dann",
+                  "lemma": "dann",
+                  "pos": "adverb",
+                  "meaning": "then / in that case"
+                },
+                {
+                  "word": "eine",
+                  "lemma": "ein",
+                  "pos": "verb",
+                  "meaning": "a / an (fem.)"
+                },
+                {
+                  "word": "kleine",
+                  "lemma": "klein",
+                  "pos": "adjective",
+                  "meaning": "little / small"
+                },
+                {
+                  "word": "Papagena",
+                  "lemma": "Papagena",
+                  "pos": "noun",
+                  "meaning": "Papagena (proper name / anticipated mate)"
+                }
+              ]
             }
           ]
         },
@@ -17253,7 +22381,33 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c23_l1",
               "original": "Dann wieder einen Papageno!",
-              "literal": "Then another Papageno!"
+              "literal": "Then another Papageno!",
+              "tokens": [
+                {
+                  "word": "Dann",
+                  "lemma": "dann",
+                  "pos": "adverb",
+                  "meaning": "then / in that case"
+                },
+                {
+                  "word": "wieder",
+                  "lemma": "wieder",
+                  "pos": "adverb",
+                  "meaning": "again"
+                },
+                {
+                  "word": "einen",
+                  "lemma": "man",
+                  "pos": "pronoun",
+                  "meaning": "one"
+                },
+                {
+                  "word": "Papageno",
+                  "lemma": "Papageno",
+                  "pos": "noun",
+                  "meaning": "Papageno (proper name)"
+                }
+              ]
             }
           ]
         },
@@ -17265,7 +22419,33 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c24_l1",
               "original": "Dann wieder eine Papagena!",
-              "literal": "Then another Papagena!"
+              "literal": "Then another Papagena!",
+              "tokens": [
+                {
+                  "word": "Dann",
+                  "lemma": "dann",
+                  "pos": "adverb",
+                  "meaning": "then / in that case"
+                },
+                {
+                  "word": "wieder",
+                  "lemma": "wieder",
+                  "pos": "adverb",
+                  "meaning": "again"
+                },
+                {
+                  "word": "eine",
+                  "lemma": "ein",
+                  "pos": "verb",
+                  "meaning": "a / an (fem.)"
+                },
+                {
+                  "word": "Papagena",
+                  "lemma": "Papagena",
+                  "pos": "noun",
+                  "meaning": "Papagena (proper name / anticipated mate)"
+                }
+              ]
             }
           ]
         },
@@ -17277,7 +22457,15 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c25_l1",
               "original": "Papageno!",
-              "literal": "Papageno!"
+              "literal": "Papageno!",
+              "tokens": [
+                {
+                  "word": "Papageno",
+                  "lemma": "Papageno",
+                  "pos": "noun",
+                  "meaning": "Papageno (proper name)"
+                }
+              ]
             }
           ]
         },
@@ -17289,7 +22477,15 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c26_l1",
               "original": "Papagena!",
-              "literal": "Papagena!"
+              "literal": "Papagena!",
+              "tokens": [
+                {
+                  "word": "Papagena",
+                  "lemma": "Papagena",
+                  "pos": "noun",
+                  "meaning": "Papagena (proper name / anticipated mate)"
+                }
+              ]
             }
           ]
         },
@@ -17328,7 +22524,39 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s14_c27_l3",
               "original": "der Eltern Segen werden sein!",
-              "literal": "become their parents' blessing!"
+              "literal": "become their parents' blessing!",
+              "tokens": [
+                {
+                  "word": "der",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Eltern",
+                  "lemma": "Eltern",
+                  "pos": "noun",
+                  "meaning": "parents"
+                },
+                {
+                  "word": "Segen",
+                  "lemma": "Segen",
+                  "pos": "noun",
+                  "meaning": "blessing"
+                },
+                {
+                  "word": "werden",
+                  "lemma": "werden",
+                  "pos": "verb",
+                  "meaning": "are (passive auxiliary)"
+                },
+                {
+                  "word": "sein",
+                  "lemma": "sein",
+                  "pos": "pronoun",
+                  "meaning": "his"
+                }
+              ]
             }
           ]
         },
@@ -17357,12 +22585,64 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s15_c1_l1",
               "original": "Nur stille! stille! stille!",
-              "literal": "Quiet now! Quiet! Quiet!"
+              "literal": "Quiet now! Quiet! Quiet!",
+              "tokens": [
+                {
+                  "word": "Nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "just / ahead"
+                },
+                {
+                  "word": "stille",
+                  "lemma": "still",
+                  "pos": "adverb",
+                  "meaning": "quietly / hush"
+                }
+              ]
             },
             {
               "id": "a2_s15_c1_l2",
               "original": "bald dringen wir im Tempel ein!",
-              "literal": "Soon we'll break into the temple!"
+              "literal": "Soon we'll break into the temple!",
+              "tokens": [
+                {
+                  "word": "bald",
+                  "lemma": "bald",
+                  "pos": "adverb",
+                  "meaning": "soon"
+                },
+                {
+                  "word": "dringen",
+                  "lemma": "dringen",
+                  "pos": "verb",
+                  "meaning": "penetrate / force one's way"
+                },
+                {
+                  "word": "wir",
+                  "lemma": "wir",
+                  "pos": "pronoun",
+                  "meaning": "we"
+                },
+                {
+                  "word": "im",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in-the"
+                },
+                {
+                  "word": "Tempel",
+                  "lemma": "Tempel",
+                  "pos": "noun",
+                  "meaning": "temple"
+                },
+                {
+                  "word": "ein",
+                  "lemma": "einführen",
+                  "pos": "particle",
+                  "meaning": "in / into (separable prefix of einführen)"
+                }
+              ]
             }
           ]
         },
@@ -17374,12 +22654,64 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s15_c2_l1",
               "original": "Nur stille! stille! stille!",
-              "literal": "Quiet now! Quiet! Quiet!"
+              "literal": "Quiet now! Quiet! Quiet!",
+              "tokens": [
+                {
+                  "word": "Nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "just / ahead"
+                },
+                {
+                  "word": "stille",
+                  "lemma": "still",
+                  "pos": "adverb",
+                  "meaning": "quietly / hush"
+                }
+              ]
             },
             {
               "id": "a2_s15_c2_l2",
               "original": "bald dringen wir in Tempel ein!",
-              "literal": "Soon we'll break into the temple!"
+              "literal": "Soon we'll break into the temple!",
+              "tokens": [
+                {
+                  "word": "bald",
+                  "lemma": "bald",
+                  "pos": "adverb",
+                  "meaning": "soon"
+                },
+                {
+                  "word": "dringen",
+                  "lemma": "dringen",
+                  "pos": "verb",
+                  "meaning": "penetrate / force one's way"
+                },
+                {
+                  "word": "wir",
+                  "lemma": "wir",
+                  "pos": "pronoun",
+                  "meaning": "we"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in / into"
+                },
+                {
+                  "word": "Tempel",
+                  "lemma": "Tempel",
+                  "pos": "noun",
+                  "meaning": "temple"
+                },
+                {
+                  "word": "ein",
+                  "lemma": "einführen",
+                  "pos": "particle",
+                  "meaning": "in / into (separable prefix of einführen)"
+                }
+              ]
             }
           ]
         },
@@ -17391,12 +22723,82 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s15_c3_l1",
               "original": "Doch Fürstin! halte Wort! erfülle!",
-              "literal": "But, Princess, keep your word! Fulfill it!"
+              "literal": "But, Princess, keep your word! Fulfill it!",
+              "tokens": [
+                {
+                  "word": "Doch",
+                  "lemma": "doch",
+                  "pos": "particle",
+                  "meaning": "only / indeed (modal wish particle)"
+                },
+                {
+                  "word": "Fürstin",
+                  "lemma": "Fürstin",
+                  "pos": "noun",
+                  "meaning": "princess / sovereign lady"
+                },
+                {
+                  "word": "halte",
+                  "lemma": "halten",
+                  "pos": "verb",
+                  "meaning": "hold"
+                },
+                {
+                  "word": "Wort",
+                  "lemma": "Wort",
+                  "pos": "noun",
+                  "meaning": "word"
+                },
+                {
+                  "word": "erfülle",
+                  "lemma": "erfüllen",
+                  "pos": "verb",
+                  "meaning": "fulfill"
+                }
+              ]
             },
             {
               "id": "a2_s15_c3_l2",
               "original": "Dein Kind muß meine Gattin sein! –",
-              "literal": "Your child must be my wife!"
+              "literal": "Your child must be my wife!",
+              "tokens": [
+                {
+                  "word": "Dein",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "Yours"
+                },
+                {
+                  "word": "Kind",
+                  "lemma": "Kind",
+                  "pos": "noun",
+                  "meaning": "child"
+                },
+                {
+                  "word": "muß",
+                  "lemma": "müssen",
+                  "pos": "verb",
+                  "meaning": "must"
+                },
+                {
+                  "word": "meine",
+                  "lemma": "mein",
+                  "pos": "pronoun",
+                  "meaning": "my (possessive)"
+                },
+                {
+                  "word": "Gattin",
+                  "lemma": "Gattin",
+                  "pos": "noun",
+                  "meaning": "wife / spouse"
+                },
+                {
+                  "word": "sein",
+                  "lemma": "sein",
+                  "pos": "pronoun",
+                  "meaning": "his"
+                }
+              ]
             }
           ]
         },
@@ -17408,12 +22810,94 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s15_c4_l1",
               "original": "Ich halte Wort! es ist mein Wille,",
-              "literal": "I'll keep my word! It is my will,"
+              "literal": "I'll keep my word! It is my will,",
+              "tokens": [
+                {
+                  "word": "Ich",
+                  "lemma": "ich",
+                  "pos": "pronoun",
+                  "meaning": "I"
+                },
+                {
+                  "word": "halte",
+                  "lemma": "halten",
+                  "pos": "verb",
+                  "meaning": "hold"
+                },
+                {
+                  "word": "Wort",
+                  "lemma": "Wort",
+                  "pos": "noun",
+                  "meaning": "word"
+                },
+                {
+                  "word": "es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it [the daughter / predicate complement]"
+                },
+                {
+                  "word": "ist",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "is"
+                },
+                {
+                  "word": "mein",
+                  "lemma": "mein",
+                  "pos": "pronoun",
+                  "meaning": "mine (predicative possessive)"
+                },
+                {
+                  "word": "Wille",
+                  "lemma": "Wille",
+                  "pos": "noun",
+                  "meaning": "will"
+                }
+              ]
             },
             {
               "id": "a2_s15_c4_l2",
               "original": "mein Kind soll deine Gattin sein!",
-              "literal": "my child shall be your wife!"
+              "literal": "my child shall be your wife!",
+              "tokens": [
+                {
+                  "word": "mein",
+                  "lemma": "mein",
+                  "pos": "pronoun",
+                  "meaning": "mine (predicative possessive)"
+                },
+                {
+                  "word": "Kind",
+                  "lemma": "Kind",
+                  "pos": "noun",
+                  "meaning": "child"
+                },
+                {
+                  "word": "soll",
+                  "lemma": "sollen",
+                  "pos": "verb",
+                  "meaning": "shall / am to"
+                },
+                {
+                  "word": "deine",
+                  "lemma": "dein",
+                  "pos": "verb",
+                  "meaning": "your"
+                },
+                {
+                  "word": "Gattin",
+                  "lemma": "Gattin",
+                  "pos": "noun",
+                  "meaning": "wife / spouse"
+                },
+                {
+                  "word": "sein",
+                  "lemma": "sein",
+                  "pos": "pronoun",
+                  "meaning": "his"
+                }
+              ]
             }
           ]
         },
@@ -17425,7 +22909,45 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s15_c5_l1",
               "original": "Ihr Kind soll deine Gattin sein!",
-              "literal": "Her child shall be your wife!"
+              "literal": "Her child shall be your wife!",
+              "tokens": [
+                {
+                  "word": "Ihr",
+                  "lemma": "sie",
+                  "pos": "pronoun",
+                  "meaning": "her"
+                },
+                {
+                  "word": "Kind",
+                  "lemma": "Kind",
+                  "pos": "noun",
+                  "meaning": "child"
+                },
+                {
+                  "word": "soll",
+                  "lemma": "sollen",
+                  "pos": "verb",
+                  "meaning": "shall / am to"
+                },
+                {
+                  "word": "deine",
+                  "lemma": "dein",
+                  "pos": "verb",
+                  "meaning": "your"
+                },
+                {
+                  "word": "Gattin",
+                  "lemma": "Gattin",
+                  "pos": "noun",
+                  "meaning": "wife / spouse"
+                },
+                {
+                  "word": "sein",
+                  "lemma": "sein",
+                  "pos": "pronoun",
+                  "meaning": "his"
+                }
+              ]
             }
           ]
         },
@@ -17458,7 +22980,33 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s15_c7_l2",
               "original": "wie Donnerton und Wasserfall. –",
-              "literal": "like thunderclaps and a waterfall."
+              "literal": "like thunderclaps and a waterfall.",
+              "tokens": [
+                {
+                  "word": "wie",
+                  "lemma": "wie",
+                  "pos": "adverb",
+                  "meaning": "how / what"
+                },
+                {
+                  "word": "Donnerton",
+                  "lemma": "Donnerton",
+                  "pos": "noun",
+                  "meaning": "clap of thunder"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "Wasserfall",
+                  "lemma": "Wasserfall",
+                  "pos": "noun",
+                  "meaning": "waterfall"
+                }
+              ]
             }
           ]
         },
@@ -17483,7 +23031,33 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s15_c8_l2",
               "original": "wie fernen Donners Widerhall! –",
-              "literal": "like the echo of distant thunder!"
+              "literal": "like the echo of distant thunder!",
+              "tokens": [
+                {
+                  "word": "wie",
+                  "lemma": "wie",
+                  "pos": "adverb",
+                  "meaning": "how / what"
+                },
+                {
+                  "word": "fernen",
+                  "lemma": "Ferne",
+                  "pos": "noun",
+                  "meaning": "distances / heights"
+                },
+                {
+                  "word": "Donners",
+                  "lemma": "Donner",
+                  "pos": "noun",
+                  "meaning": "of thunder (gen.)"
+                },
+                {
+                  "word": "Widerhall",
+                  "lemma": "Widerhall",
+                  "pos": "noun",
+                  "meaning": "echo / reverberation"
+                }
+              ]
             }
           ]
         },
@@ -17547,7 +23121,39 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s15_c10_l3",
               "original": "mit Feuersglut und mächt'gem Schwert!",
-              "literal": "with blazing fire and a mighty sword!"
+              "literal": "with blazing fire and a mighty sword!",
+              "tokens": [
+                {
+                  "word": "mit",
+                  "lemma": "mit",
+                  "pos": "preposition",
+                  "meaning": "with"
+                },
+                {
+                  "word": "Feuersglut",
+                  "lemma": "Feuersglut",
+                  "pos": "noun",
+                  "meaning": "blazing fire / fiery glow"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "mächt'gem",
+                  "lemma": "mächtig",
+                  "pos": "adjective",
+                  "meaning": "mighty (dat.)"
+                },
+                {
+                  "word": "Schwert",
+                  "lemma": "Schwert",
+                  "pos": "noun",
+                  "meaning": "sword"
+                }
+              ]
             }
           ]
         },
@@ -17574,7 +23180,39 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s15_c11_l2",
               "original": "sei uns'rer Rache Opfer gebracht!",
-              "literal": "may the sacrifice of our vengeance be offered!"
+              "literal": "may the sacrifice of our vengeance be offered!",
+              "tokens": [
+                {
+                  "word": "sei",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "be"
+                },
+                {
+                  "word": "uns'rer",
+                  "lemma": "unser",
+                  "pos": "pronoun",
+                  "meaning": "our (gen./dat.)"
+                },
+                {
+                  "word": "Rache",
+                  "lemma": "Rache",
+                  "pos": "noun",
+                  "meaning": "Revenge"
+                },
+                {
+                  "word": "Opfer",
+                  "lemma": "Opfer",
+                  "pos": "noun",
+                  "meaning": "sacrifice / offering"
+                },
+                {
+                  "word": "gebracht",
+                  "lemma": "bringen",
+                  "pos": "verb",
+                  "meaning": "deprived / robbed (um etwas bringen)"
+                }
+              ]
             }
           ]
         },
@@ -17614,7 +23252,45 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s15_c13_l2",
               "original": "wir alle gestürzet in ewige Nacht! –",
-              "literal": "we are all plunged into eternal night!"
+              "literal": "we are all plunged into eternal night!",
+              "tokens": [
+                {
+                  "word": "wir",
+                  "lemma": "wir",
+                  "pos": "pronoun",
+                  "meaning": "we"
+                },
+                {
+                  "word": "alle",
+                  "lemma": "all",
+                  "pos": "verb",
+                  "meaning": "all"
+                },
+                {
+                  "word": "gestürzet",
+                  "lemma": "stürzen",
+                  "pos": "verb",
+                  "meaning": "plunged / cast down"
+                },
+                {
+                  "word": "in",
+                  "lemma": "in",
+                  "pos": "preposition",
+                  "meaning": "in / into"
+                },
+                {
+                  "word": "ewige",
+                  "lemma": "ewig",
+                  "pos": "adjective",
+                  "meaning": "eternal"
+                },
+                {
+                  "word": "Nacht",
+                  "lemma": "Nacht",
+                  "pos": "noun",
+                  "meaning": "night"
+                }
+              ]
             }
           ]
         },
@@ -17626,22 +23302,102 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s15_c14_l1",
               "original": "Die Strahlen der Sonne",
-              "literal": "The rays of the sun"
+              "literal": "The rays of the sun",
+              "tokens": [
+                {
+                  "word": "Die",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                },
+                {
+                  "word": "Strahlen",
+                  "lemma": "Strahl",
+                  "pos": "noun",
+                  "meaning": "rays / beams"
+                },
+                {
+                  "word": "der",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Sonne",
+                  "lemma": "Sonne",
+                  "pos": "noun",
+                  "meaning": "sun"
+                }
+              ]
             },
             {
               "id": "a2_s15_c14_l2",
               "original": "vertreiben die Nacht,",
-              "literal": "drive away the night,"
+              "literal": "drive away the night,",
+              "tokens": [
+                {
+                  "word": "vertreiben",
+                  "lemma": "vertreiben",
+                  "pos": "verb",
+                  "meaning": "drive away / banish"
+                },
+                {
+                  "word": "die",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                },
+                {
+                  "word": "Nacht",
+                  "lemma": "Nacht",
+                  "pos": "noun",
+                  "meaning": "night"
+                }
+              ]
             },
             {
               "id": "a2_s15_c14_l3",
               "original": "zernichten der Heuchler",
-              "literal": "and shatter the hypocrites'"
+              "literal": "and shatter the hypocrites'",
+              "tokens": [
+                {
+                  "word": "zernichten",
+                  "lemma": "zernichten",
+                  "pos": "verb",
+                  "meaning": "shatter / annihilate (poetic)"
+                },
+                {
+                  "word": "der",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "the"
+                },
+                {
+                  "word": "Heuchler",
+                  "lemma": "Heuchler",
+                  "pos": "noun",
+                  "meaning": "hypocrite"
+                }
+              ]
             },
             {
               "id": "a2_s15_c14_l4",
               "original": "erschlichene Macht!",
-              "literal": "stolen power!"
+              "literal": "stolen power!",
+              "tokens": [
+                {
+                  "word": "erschlichene",
+                  "lemma": "erschleichen",
+                  "pos": "adjective",
+                  "meaning": "stolen / fraudulently gained"
+                },
+                {
+                  "word": "Macht",
+                  "lemma": "Macht",
+                  "pos": "noun",
+                  "meaning": "Power"
+                }
+              ]
             }
           ]
         },
@@ -17653,42 +23409,244 @@ export const dieZauberfloeteAct2: Act = {
             {
               "id": "a2_s15_c15_l1",
               "original": "Heil sei euch Geweihten!",
-              "literal": "Hail to you, initiates!"
+              "literal": "Hail to you, initiates!",
+              "tokens": [
+                {
+                  "word": "Heil",
+                  "lemma": "Heil",
+                  "pos": "noun",
+                  "meaning": "salvation / blessing / hail"
+                },
+                {
+                  "word": "sei",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "be"
+                },
+                {
+                  "word": "euch",
+                  "lemma": "ihr",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "Geweihten",
+                  "lemma": "Geweihte",
+                  "pos": "noun",
+                  "meaning": "initiates / consecrated ones"
+                }
+              ]
             },
             {
               "id": "a2_s15_c15_l2",
               "original": "Ihr dränget durch Nacht!",
-              "literal": "You broke through the night!"
+              "literal": "You broke through the night!",
+              "tokens": [
+                {
+                  "word": "Ihr",
+                  "lemma": "sie",
+                  "pos": "pronoun",
+                  "meaning": "her"
+                },
+                {
+                  "word": "dränget",
+                  "lemma": "dringen",
+                  "pos": "verb",
+                  "meaning": "pressed / broke through (archaic past)"
+                },
+                {
+                  "word": "durch",
+                  "lemma": "durch",
+                  "pos": "preposition",
+                  "meaning": "by / through"
+                },
+                {
+                  "word": "Nacht",
+                  "lemma": "Nacht",
+                  "pos": "noun",
+                  "meaning": "night"
+                }
+              ]
             },
             {
               "id": "a2_s15_c15_l3",
               "original": "Dank! sei dir Osiris!",
-              "literal": "Thanks be to you, Osiris!"
+              "literal": "Thanks be to you, Osiris!",
+              "tokens": [
+                {
+                  "word": "Dank",
+                  "lemma": "Dank",
+                  "pos": "noun",
+                  "meaning": "thanks / gratitude"
+                },
+                {
+                  "word": "sei",
+                  "lemma": "sein",
+                  "pos": "verb",
+                  "meaning": "be"
+                },
+                {
+                  "word": "dir",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "Osiris",
+                  "lemma": "Osiris",
+                  "pos": "noun",
+                  "meaning": "Osiris (Egyptian god)"
+                }
+              ]
             },
             {
               "id": "a2_s15_c15_l4",
               "original": "Dank! dir Isis gebracht!",
-              "literal": "Thanks be offered to you, Isis!"
+              "literal": "Thanks be offered to you, Isis!",
+              "tokens": [
+                {
+                  "word": "Dank",
+                  "lemma": "Dank",
+                  "pos": "noun",
+                  "meaning": "thanks / gratitude"
+                },
+                {
+                  "word": "dir",
+                  "lemma": "du",
+                  "pos": "pronoun",
+                  "meaning": "you"
+                },
+                {
+                  "word": "Isis",
+                  "lemma": "Isis",
+                  "pos": "noun",
+                  "meaning": "Isis (Egyptian goddess)"
+                },
+                {
+                  "word": "gebracht",
+                  "lemma": "bringen",
+                  "pos": "verb",
+                  "meaning": "deprived / robbed (um etwas bringen)"
+                }
+              ]
             },
             {
               "id": "a2_s15_c15_l5",
               "original": "Es siegte die Stärke",
-              "literal": "Strength has triumphed"
+              "literal": "Strength has triumphed",
+              "tokens": [
+                {
+                  "word": "Es",
+                  "lemma": "es",
+                  "pos": "pronoun",
+                  "meaning": "it [the daughter / predicate complement]"
+                },
+                {
+                  "word": "siegte",
+                  "lemma": "siegen",
+                  "pos": "verb",
+                  "meaning": "triumphed / won"
+                },
+                {
+                  "word": "die",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                },
+                {
+                  "word": "Stärke",
+                  "lemma": "stärken",
+                  "pos": "verb",
+                  "meaning": "strength"
+                }
+              ]
             },
             {
               "id": "a2_s15_c15_l6",
               "original": "und krönet zum Lohn",
-              "literal": "and crowns as its reward"
+              "literal": "and crowns as its reward",
+              "tokens": [
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "krönet",
+                  "lemma": "krönen",
+                  "pos": "verb",
+                  "meaning": "crowns"
+                },
+                {
+                  "word": "zum",
+                  "lemma": "zu + dem",
+                  "pos": "preposition",
+                  "meaning": "as / to (be)"
+                },
+                {
+                  "word": "Lohn",
+                  "lemma": "Lohn",
+                  "pos": "noun",
+                  "meaning": "wages"
+                }
+              ]
             },
             {
               "id": "a2_s15_c15_l7",
               "original": "die Schönheit und Weisheit",
-              "literal": "beauty and wisdom"
+              "literal": "beauty and wisdom",
+              "tokens": [
+                {
+                  "word": "die",
+                  "lemma": "die",
+                  "pos": "pronoun",
+                  "meaning": "that one / her [a wife] (demonstrative fronted)"
+                },
+                {
+                  "word": "Schönheit",
+                  "lemma": "Schönheit",
+                  "pos": "noun",
+                  "meaning": "beauty"
+                },
+                {
+                  "word": "und",
+                  "lemma": "und",
+                  "pos": "conjunction",
+                  "meaning": "and"
+                },
+                {
+                  "word": "Weisheit",
+                  "lemma": "Weisheit",
+                  "pos": "noun",
+                  "meaning": "wisdom"
+                }
+              ]
             },
             {
               "id": "a2_s15_c15_l8",
               "original": "mit ewiger Kron'!",
-              "literal": "with an eternal crown!"
+              "literal": "with an eternal crown!",
+              "tokens": [
+                {
+                  "word": "mit",
+                  "lemma": "mit",
+                  "pos": "preposition",
+                  "meaning": "with"
+                },
+                {
+                  "word": "ewiger",
+                  "lemma": "ewig",
+                  "pos": "adjective",
+                  "meaning": "eternal"
+                },
+                {
+                  "word": "Kron",
+                  "lemma": "Krone",
+                  "pos": "noun",
+                  "meaning": "crown"
+                }
+              ]
             }
           ]
         }

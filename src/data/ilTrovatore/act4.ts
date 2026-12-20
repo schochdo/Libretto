@@ -449,7 +449,7 @@ export const trovatoreAct4: Act = {
                   "word": "spiri",
                   "lemma": "spirare",
                   "pos": "verb",
-                  "meaning": "spiri"
+                  "meaning": "you breathe / blow"
                 }
               ]
             },
@@ -611,7 +611,7 @@ export const trovatoreAct4: Act = {
                   "word": "egra",
                   "lemma": "egro",
                   "pos": "adjective",
-                  "meaning": "egra"
+                  "meaning": "weary / afflicted"
                 },
                 {
                   "word": "mente",
@@ -899,10 +899,10 @@ export const trovatoreAct4: Act = {
                   "meaning": "has"
                 },
                 {
-                  "word": "ritomo",
-                  "lemma": "ritomo",
+                  "word": "ritorno",
+                  "lemma": "ritorno",
                   "pos": "noun",
-                  "meaning": "I return"
+                  "meaning": "return"
                 }
               ]
             },
@@ -1021,7 +1021,7 @@ export const trovatoreAct4: Act = {
                   "word": "preci",
                   "lemma": "prece",
                   "pos": "noun",
-                  "meaning": "preci"
+                  "meaning": "prayers"
                 },
                 {
                   "word": "solenni",
@@ -1046,7 +1046,7 @@ export const trovatoreAct4: Act = {
                   "word": "Empiron",
                   "lemma": "empire",
                   "pos": "verb",
-                  "meaning": "Empiron"
+                  "meaning": "they filled"
                 },
                 {
                   "word": "quest",
@@ -2552,10 +2552,10 @@ export const trovatoreAct4: Act = {
                   "meaning": "thief"
                 },
                 {
-                  "word": "ondarne",
-                  "lemma": "ondare",
-                  "pos": "verb",
-                  "meaning": "synonym of ondeggiare (ne: of it / of them)"
+                  "word": "indarno",
+                  "lemma": "indarno",
+                  "pos": "adverb",
+                  "meaning": "in vain (poetic)"
                 }
               ]
             },
@@ -2854,7 +2854,7 @@ export const trovatoreAct4: Act = {
                   "word": "Osar",
                   "lemma": "osare",
                   "pos": "verb",
-                  "meaning": "Osar"
+                  "meaning": "to dare"
                 },
                 {
                   "word": "potresti",
@@ -4354,10 +4354,10 @@ export const trovatoreAct4: Act = {
               "literal": "My heart gives you thanks!",
               "tokens": [
                 {
-                  "word": "Merce",
-                  "lemma": "merce",
+                  "word": "Merce'",
+                  "lemma": "mercé",
                   "pos": "noun",
-                  "meaning": "goods, wares, merchandise, products, commodities"
+                  "meaning": "thanks / gratitude"
                 },
                 {
                   "word": "ti",
@@ -7568,7 +7568,7 @@ export const trovatoreAct4: Act = {
                   "word": "Balen",
                   "lemma": "balena",
                   "pos": "noun",
-                  "meaning": "Balen"
+                  "meaning": "flash / gleam"
                 },
                 {
                   "word": "tremendo",

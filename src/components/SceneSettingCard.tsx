@@ -1,7 +1,7 @@
-import React, { useState } from 'react';
-import { Volume2, BookOpen, Layers, AlignLeft } from 'lucide-react';
+import React, { useState, useRef, useEffect } from 'react';
+import { Volume2, Square, BookOpen, Layers, AlignLeft } from 'lucide-react';
 import { SupportedLanguage, SettingSegment } from '../types/libretto';
-import { speakText } from '../utils/speech';
+import { speakText, stopSpeech } from '../utils/speech';
 
 interface SceneSettingCardProps {
   originalDescription?: string;
@@ -197,6 +197,16 @@ export const SceneSettingCard: React.FC<SceneSettingCardProps> = ({
   const [viewMode, setViewMode] = useState<'aligned' | 'paragraph'>('aligned');
   const [hoveredSegmentId, setHoveredSegmentId] = useState<string | null>(null);
   const [activeAudioId, setActiveAudioId] = useState<string | null>(null);
+  const activeAudioIdRef = useRef<string | null>(null);
+  activeAudioIdRef.current = activeAudioId;
+
+  useEffect(() => {
+    return () => {
+      if (activeAudioIdRef.current !== null) {
+        stopSpeech();
+      }
+    };
+  }, []);
 
   const sections = buildSections(originalDescription, description, settingSegments);
   const hasDescription = sections.length > 0;
@@ -205,11 +215,18 @@ export const SceneSettingCard: React.FC<SceneSettingCardProps> = ({
   if (!hasDescription && !hasActSetting) return null;
 
   const handleSpeak = (text: string, id: string) => {
-    setActiveAudioId(id);
-    speakText(text, language, 0.85);
-    setTimeout(() => {
+    if (activeAudioId === id) {
+      stopSpeech();
       setActiveAudioId(null);
-    }, 2500);
+      return;
+    }
+    setActiveAudioId(id);
+    const started = speakText(text, language, 0.85, undefined, undefined, undefined, () => {
+      setActiveAudioId(current => (current === id ? null : current));
+    });
+    if (!started) {
+      setActiveAudioId(null);
+    }
   };
 
   return (
@@ -231,13 +248,30 @@ export const SceneSettingCard: React.FC<SceneSettingCardProps> = ({
             </span>
             {actOriginalSetting && (
               <button
+                type="button"
                 onClick={() => handleSpeak(actOriginalSetting, 'act_setting')}
-                className="p-1 rounded-md opacity-75 hover:opacity-100 transition-opacity flex items-center gap-1 text-xs"
-                style={{ color: 'var(--accent)' }}
-                title="Pronounce Act Setting"
+                className={`px-2 py-1 rounded-md border transition-all flex items-center gap-1.5 text-xs cursor-pointer ${
+                  activeAudioId === 'act_setting' ? 'opacity-100 font-semibold' : 'opacity-75 hover:opacity-100 border-transparent'
+                }`}
+                style={{
+                  color: 'var(--accent)',
+                  borderColor: activeAudioId === 'act_setting' ? 'var(--accent)' : 'transparent',
+                  backgroundColor: activeAudioId === 'act_setting' ? 'var(--bg-active)' : 'transparent'
+                }}
+                title={activeAudioId === 'act_setting' ? 'Stop reading' : 'Listen to Act Setting'}
+                aria-label={activeAudioId === 'act_setting' ? 'Stop reading Act Setting' : 'Listen to Act Setting'}
               >
-                <Volume2 className="w-3.5 h-3.5" />
-                <span className="hidden sm:inline">Listen</span>
+                {activeAudioId === 'act_setting' ? (
+                  <>
+                    <Square className="w-3 h-3 fill-current" />
+                    <span>Stop</span>
+                  </>
+                ) : (
+                  <>
+                    <Volume2 className="w-3.5 h-3.5" />
+                    <span className="hidden sm:inline">Listen</span>
+                  </>
+                )}
               </button>
             )}
           </div>
@@ -399,14 +433,16 @@ export const SceneSettingCard: React.FC<SceneSettingCardProps> = ({
                             </div>
                             {seg.original && (
                               <button
+                                type="button"
                                 onClick={() => handleSpeak(seg.original, seg.id)}
-                                className={`p-1 rounded-md shrink-0 transition-opacity ${
+                                className={`p-1 rounded-md shrink-0 transition-opacity cursor-pointer ${
                                   isHovered || isPlaying ? 'opacity-100' : 'opacity-0 md:opacity-40'
                                 }`}
                                 style={{ color: 'var(--accent)' }}
-                                title="Listen to this sentence"
+                                title={isPlaying ? 'Stop reading' : 'Listen to this sentence'}
+                                aria-label={isPlaying ? 'Stop reading' : 'Listen to this sentence'}
                               >
-                                <Volume2 className="w-3.5 h-3.5" />
+                                {isPlaying ? <Square className="w-3 h-3 fill-current" /> : <Volume2 className="w-3.5 h-3.5" />}
                               </button>
                             )}
                           </div>

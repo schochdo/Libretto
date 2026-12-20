@@ -3268,7 +3268,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "cadea",
                   "lemma": "cadea",
                   "pos": "noun",
-                  "meaning": "cadea"
+                  "meaning": "I fell / was falling"
                 },
                 {
                   "word": "Perfidi",
@@ -3865,7 +3865,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "vile",
                   "lemma": "vile",
                   "pos": "verb",
-                  "meaning": "vile"
+                  "meaning": "cowardly / base"
                 },
                 {
                   "word": "oggetto",
@@ -6401,10 +6401,10 @@ export const nozzeDiFigaroAct3: Act = {
               "literal": "Halt, halt, my lord Count,",
               "tokens": [
                 {
-                  "word": "Alto,alto",
-                  "lemma": "Alto,alto",
-                  "pos": "noun",
-                  "meaning": "Tall, tall"
+                  "word": "Alto",
+                  "lemma": "alto",
+                  "pos": "interjection",
+                  "meaning": "halt! / stop!"
                 },
                 {
                   "word": "signor",
@@ -7726,7 +7726,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "quest",
                   "lemma": "quest",
                   "pos": "noun",
-                  "meaning": "quest"
+                  "meaning": "this"
                 },
                 {
                   "word": "anima",
@@ -8959,7 +8959,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "andrem",
                   "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "andrem"
+                  "meaning": "we will go"
                 },
                 {
                   "word": "poi",
@@ -12132,7 +12132,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "han",
                   "lemma": "han",
                   "pos": "noun",
-                  "meaning": "han"
+                  "meaning": "they have"
                 },
                 {
                   "word": "vi",
@@ -13007,7 +13007,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "han",
                   "lemma": "han",
                   "pos": "noun",
-                  "meaning": "han"
+                  "meaning": "they have"
                 },
                 {
                   "word": "vestito",

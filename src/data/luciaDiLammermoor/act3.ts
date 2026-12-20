@@ -570,7 +570,7 @@ export const luciaDiLammermoorAct3: Act = {
                   "word": "Trassi",
                   "lemma": "trarre",
                   "pos": "verb",
-                  "meaning": "Trassi"
+                  "meaning": "I passed / spent"
                 },
                 {
                   "word": "già",
@@ -1079,10 +1079,10 @@ export const luciaDiLammermoorAct3: Act = {
                   "meaning": "her"
                 },
                 {
-                  "word": "manco",
-                  "lemma": "manco",
-                  "pos": "adjective",
-                  "meaning": "missing"
+                  "word": "mancò",
+                  "lemma": "mancare",
+                  "pos": "verb",
+                  "meaning": "failed / was lacking"
                 }
               ]
             }
@@ -1783,10 +1783,10 @@ export const luciaDiLammermoorAct3: Act = {
                   "meaning": "the"
                 },
                 {
-                  "word": "tremedo",
-                  "lemma": "tremedo",
-                  "pos": "noun",
-                  "meaning": "tremble"
+                  "word": "tremendo",
+                  "lemma": "tremendo",
+                  "pos": "adjective",
+                  "meaning": "dreadful / terrible"
                 }
               ]
             },
@@ -2130,7 +2130,7 @@ export const luciaDiLammermoorAct3: Act = {
                   "word": "Ardon",
                   "lemma": "ardere",
                   "pos": "verb",
-                  "meaning": "Ardon"
+                  "meaning": "burn / are burning"
                 },
                 {
                   "word": "gl",
@@ -2337,10 +2337,10 @@ export const luciaDiLammermoorAct3: Act = {
               "literal": "Every sweetest pleasure",
               "tokens": [
                 {
-                  "word": "Ogol",
-                  "lemma": "Ogol",
+                  "word": "Ogni",
+                  "lemma": "ogni",
                   "pos": "noun",
-                  "meaning": "Ogol"
+                  "meaning": "every"
                 },
                 {
                   "word": "piacer",
@@ -2922,10 +2922,10 @@ export const luciaDiLammermoorAct3: Act = {
                   "meaning": "reason / right"
                 },
                 {
-                  "word": "smaritta",
-                  "lemma": "smaritta",
+                  "word": "smarrita",
+                  "lemma": "smarrire",
                   "pos": "noun",
-                  "meaning": "smaritta"
+                  "meaning": "lost / deranged"
                 }
               ]
             }
@@ -3324,10 +3324,10 @@ export const luciaDiLammermoorAct3: Act = {
               "literal": "Ah, do not flee..., forgive me...",
               "tokens": [
                 {
-                  "word": "Ab",
-                  "lemma": "Ab",
-                  "pos": "noun",
-                  "meaning": "Ab"
+                  "word": "Ah",
+                  "lemma": "ah",
+                  "pos": "interjection",
+                  "meaning": "ah!"
                 },
                 {
                   "word": "non",
@@ -3362,10 +3362,10 @@ export const luciaDiLammermoorAct3: Act = {
               "literal": "What a night of terror!",
               "tokens": [
                 {
-                  "word": "Quai",
-                  "lemma": "quai",
-                  "pos": "noun",
-                  "meaning": "quay, wharf / platform"
+                  "word": "Qual",
+                  "lemma": "quale",
+                  "pos": "adjective",
+                  "meaning": "what a"
                 },
                 {
                   "word": "notte",
@@ -3808,7 +3808,7 @@ export const luciaDiLammermoorAct3: Act = {
                   "word": "avi",
                   "lemma": "avo",
                   "pos": "noun",
-                  "meaning": "avi"
+                  "meaning": "ancestors"
                 },
                 {
                   "word": "miei",
@@ -4227,7 +4227,7 @@ export const luciaDiLammermoorAct3: Act = {
                   "word": "Mentr",
                   "lemma": "mentr",
                   "pos": "conjunction",
-                  "meaning": "Mentr"
+                  "meaning": "while"
                 },
                 {
                   "word": "io",
@@ -4384,10 +4384,10 @@ export const luciaDiLammermoorAct3: Act = {
               "literal": "Soon a neglected tomb",
               "tokens": [
                 {
-                  "word": "Frà",
-                  "lemma": "Frà",
-                  "pos": "noun",
-                  "meaning": "Brother"
+                  "word": "Fra",
+                  "lemma": "fra",
+                  "pos": "preposition",
+                  "meaning": "in / among"
                 },
                 {
                   "word": "poco",
@@ -4505,7 +4505,7 @@ export const luciaDiLammermoorAct3: Act = {
                   "word": "Fin",
                   "lemma": "fin",
                   "pos": "noun",
-                  "meaning": "fin"
+                  "meaning": "end / until"
                 },
                 {
                   "word": "degli",
