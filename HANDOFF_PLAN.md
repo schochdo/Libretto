@@ -123,7 +123,7 @@ Use the helper tool `scripts/opera_review_tool.py` (already in the repo):
 | [x] | 9 | `tosca` | 3 | 17 | 996 | 4,468 | 0 | 0 |
 | [x] | 10 | `aida` | 4 | 7 | 1,153 | 5,508 | 0 | 0 |
 | [x] | 11 | `laBoheme` | 4 | 18 | 1,393 | 5,310 | 0 | 0 |
-| [ ] | 12 | `rigoletto` | 3 | 13 | 991 | 4,568 | 1,080 | 643 |
+| [x] | 12 | `rigoletto` | 3 | 13 | 991 | 4,568 | 0 | 0 |
 | [ ] | 13 | `madamaButterfly` | 3 | 18 | 1,171 | 5,429 | 1,129 | 694 |
 | [ ] | 14 | `donPasquale` | 3 | 18 | 1,134 | 4,660 | 1,346 | 800 |
 | [ ] | 15 | `barbiereDiSiviglia` | 2 | 25 | 1,554 | 6,419 | 1,613 | 997 |
@@ -321,6 +321,39 @@ Update this section whenever a new systematic failure mode is discovered in Phas
     - `di` in `Io di...` / `Che m'ami di'...` → `"said"` / `"say (di')"` (*dire*)
     - `vo'` (`"I go"`) → `"I want (voglio)"` (except in `men vo` = `"I go"`)
     - OCR typo keys in source: `I'ardente`, `I'idea` (capital `I` for `l'`), `spettiam` (for `aspettiam`).
+  - **New traps found in `rigoletto`:**
+    - **Cross-opera contamination again:** `Conte` → `"Count (Count Almaviva)"` and `Contessa`/`contessa` → `"Countess (Countess Almaviva / Rosina)"` (from *Nozze di Figaro*) inside `rigoletto` (for Count/Countess Ceprano).
+    - `Parmi` (`"Parmesan"`) → `"it seems to me (mi pare)"`
+    - `Miratela` (`"a village in Venice, Veneto (tela: tela)"`) → `"look at her"`
+    - `lice` (`"high school"`) → `"is it allowed"` (*lice*)
+    - `Moria` (`"an elevated mortality, especially due to chemical or biological effects, or an epidemic"`) → `"she died"` (*moriva*)
+    - `Soglio` (`"throne, seat / a sovereign's jurisdiction and power"`) → `"I usually"` (*solere*)
+    - `Argo` (`"argon"`) → `"Argus"`
+    - `serbi` (`"Serbs"`) → `"keep"` (*serbarsi*)
+    - `Quai` (`"quay, wharf / platform"`) → `"what (quali)"`
+    - `stoglie` (`"crockery"`) → `"turns away"` (*stogliere*)
+    - `Torre` (`"tower / rook"`) → `"to abduct (togliere)"`
+    - `partito` (`"party per pale; divided into two equal parts vertically"`) → `"left"`
+    - `Riedo` (`"I laugh"`) → `"I return"` (*riedere*)
+    - `ridate` / `Ridate` (`"laugh"`) → `"give back"` (*ridare*, not *ridere*)
+    - `Schiuso` / `Schiudete` (`"Hatched"` / `"Hatch"`) → `"open"`
+    - `ire` (`"wrath / anger"`) in `ire al carcere` → `"to go"` (Latin/poetic *ire*)
+    - `consolator` / `consolar` (`"consular"`) → `"comforter"` / `"comfort"` / `"soothe"`
+    - `Scorrendo` (`"Scrolling"`) → `"walking"`
+    - `accorse` (`"he ran"`) → `"realized"` (*accorgersi*, not *accorrere*)
+    - `baie` (`"bays"`) → `"nonsense"`
+    - `costan` (`"constant"`) → `"cost"`
+    - `zerbino` (`"doormat / popinjay"`) → `"dandy"`
+    - `Schiavo` (`"enslaved / Slavonic"`) → `"slave"`
+    - `ten` (`"lieutenant"`) in `ten va!` → `"yourself (te ne)"`
+    - `piagò` (`"he cried"`) → `"wounded"` (*piagare*)
+    - `desso` (`"now"`) → `"him"`
+    - `giusta` (`"according to..."`) → `"righteous"`
+    - `prodotto` (`"extensive, protracted"`) → `"profit"`
+    - `Fitta` (`"Sting"`) → `"thick"`
+    - `avvene` (`"hail (vene: vene)"`) → `"there is (ve ne ha)"`
+    - `Alti` (`"High"`) → OCR typo for `Ahi!` (`"oh no!"`)
+    - `Apollo` (`"Apollo butterfly"`), `Gualtier` (`"a male given name..."`), `Maldè` (`"Damn"`), `figliuola` (`"female equivalent of figliuolo"`).
   - **Dialect lines** (e.g. Roman dialect in `tosca` Act 3 shepherd song: `rimanno`, `smoveno`, `foje`) and **stage directions** embedded inline as sung lines need the same token-gloss cleanup (plus Latin prayers in `tosca` Act 1/2).
 - **Poetic contractions & apocopes (keep brief parenthetical anchors for learners!):**
   - `pel` → `"for the / through the (per il)"` (often dumped as `"hair / skin"`)
