@@ -130,7 +130,7 @@ Use the helper tool `scripts/opera_review_tool.py` (already in the repo):
 | [x] | 16 | `cosiFanTutte` | 2 | 34 | 1,953 | 8,370 | 0 | 0 |
 | [x] | 17 | `donGiovanni` | 2 | 42 | 1,716 | 7,642 | 0 | 0 |
 | [x] | 18 | `nozzeDiFigaro` | 4 | 46 | 2,151 | 9,303 | 0 | 0 |
-| [ ] | 19 | `falstaff` | 3 | 6 | 1,846 | 5,305 | 2,918 | 1,621 |
+| [x] | 19 | `falstaff` | 3 | 6 | 1,846 | 5,305 | 0 | 0 |
 
 ### Phase 3 — French Repertoire
 | Done | Order | Opera | Acts | Scenes | Lines | Tokens | Baseline `SlashTok` | Baseline `SlashLines` |
@@ -467,6 +467,7 @@ Update this section whenever a new systematic failure mode is discovered in Phas
     - `Fissiamgli` `"Let's stare at him"` → `"let us set for him"`; `ficcan` `"nosy"` → `"stick (ficcano)"`; `impari` `"uneven, unequal / odd"` → `"let him learn"`.
     - `mio/tuo`, `lor/miei`, `ci/li`, `ho/ha`, `mia/sua`, `Lascialo/Lasciami`, `conoscermi/conoscerla/conoscervi` (slash-joined editorial variant tokens).
     - **Stripped redundant bios / Wiktionary stubs:** `Figaro`, `Susanna`, `Conte`, `Contessa`, `Bartolo`, `Marcellina`, `Basilio`, `Cherubino`, `Barbarina`, `Curzio`, `Antonio`, `Rosina`, `Don`, `Signor`, `Signore`, `Signora`, `cugina`, `cugino`, `figliuola`, `poverina`, `forestiera`, `consigliera`, `Smorfiosa`.
+  - **Note on `falstaff` (cleanest Italian source data):** Unlike the earlier Wiktionary-scraped Italian libretti, `falstaff` was originally generated with a context-aware pipeline—accurate POS tags, rich grammar notes, and no vulgar/homograph Wiktionary garbage. The pass consisted purely of disambiguating multi-sense slash glosses (`a / b / c`) to a single exact contextual meaning while preserving concise poetic/apocopic anchors (e.g. `(furore)`, `(per il)`, `(dobbiamo)`).
   - **Dialect lines** (e.g. Roman dialect in `tosca` Act 3 shepherd song: `rimanno`, `smoveno`, `foje`) and **stage directions** embedded inline as sung lines need the same token-gloss cleanup (plus Latin prayers in `tosca` Act 1/2).
 - **Poetic contractions & apocopes (keep brief parenthetical anchors for learners!):**
   - `pel` → `"for the / through the (per il)"` (often dumped as `"hair / skin"`)

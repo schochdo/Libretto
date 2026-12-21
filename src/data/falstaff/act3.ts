@@ -29,13 +29,13 @@ export const falstaffAct3: Act = {
                   "word": "Ehi",
                   "lemma": "ehi",
                   "pos": "interjection",
-                  "meaning": "hey / hey there"
+                  "meaning": "hey"
                 },
                 {
                   "word": "taverniere",
                   "lemma": "taverniere",
                   "pos": "noun",
-                  "meaning": "innkeeper / host"
+                  "meaning": "innkeeper"
                 }
               ],
               "grammarNote": "Falstaff sits soaked, freezing, and bruised on a bench outside the Garter Inn after being dumped into the Thames; he bellows for the innkeeper to bring relief."
@@ -63,13 +63,13 @@ export const falstaffAct3: Act = {
                   "word": "ladro",
                   "lemma": "ladro",
                   "pos": "adjective",
-                  "meaning": "thievish / crooked"
+                  "meaning": "thievish"
                 },
                 {
                   "word": "rubaldo",
                   "lemma": "rubaldo",
                   "pos": "adjective",
-                  "meaning": "roguish / villainous / scoundrelly"
+                  "meaning": "roguish"
                 }
               ],
               "grammarNote": "Falstaff vents his indignation against the entire deceitful universe using paired derogatory adjectives."
@@ -83,7 +83,7 @@ export const falstaffAct3: Act = {
                   "word": "Reo",
                   "lemma": "reo",
                   "pos": "adjective",
-                  "meaning": "wicked / guilty / evil"
+                  "meaning": "wicked"
                 },
                 {
                   "word": "Taverniere",
@@ -101,7 +101,7 @@ export const falstaffAct3: Act = {
                   "word": "vin caldo",
                   "lemma": "vino caldo",
                   "pos": "noun",
-                  "meaning": "hot wine / mulled wine"
+                  "meaning": "hot wine"
                 }
               ],
               "grammarNote": "Falstaff turns instantly from cosmic grievances to physical restorative comfort, demanding hot spiced wine to thaw his chilled body."
@@ -128,25 +128,25 @@ export const falstaffAct3: Act = {
                   "word": "dunque",
                   "lemma": "dunque",
                   "pos": "conjunction",
-                  "meaning": "then / therefore"
+                  "meaning": "then"
                 },
                 {
                   "word": "avrò vissuto",
                   "lemma": "vivere",
                   "pos": "verb",
-                  "meaning": "have I lived / shall I have lived (future perfect expressing incredulity)"
+                  "meaning": "have I lived"
                 },
                 {
                   "word": "audace",
                   "lemma": "audace",
                   "pos": "adjective",
-                  "meaning": "bold / daring"
+                  "meaning": "bold"
                 },
                 {
                   "word": "destro",
                   "lemma": "destro",
                   "pos": "adjective",
-                  "meaning": "deft / nimble / dexterous"
+                  "meaning": "deft"
                 }
               ],
               "grammarNote": "Falstaff uses the future perfect of incredulous indignation ('avrò vissuto... per essere...') looking back over his storied career as a valiant knight."
@@ -160,19 +160,19 @@ export const falstaffAct3: Act = {
                   "word": "cavaliere",
                   "lemma": "cavaliere",
                   "pos": "noun",
-                  "meaning": "knight / cavalier"
+                  "meaning": "knight"
                 },
                 {
                   "word": "portato",
                   "lemma": "portare",
                   "pos": "verb",
-                  "meaning": "carried / transported"
+                  "meaning": "carried"
                 },
                 {
                   "word": "canestro",
                   "lemma": "canestro",
                   "pos": "noun",
-                  "meaning": "basket / hamper"
+                  "meaning": "basket"
                 }
               ],
               "grammarNote": "Falstaff recalls with acute mortification being crammed into a filthy clothes hamper like common rubbish."
@@ -186,31 +186,31 @@ export const falstaffAct3: Act = {
                   "word": "gittato",
                   "lemma": "gittare",
                   "pos": "verb",
-                  "meaning": "thrown / pitched (archaic variant of gettato)"
+                  "meaning": "thrown (gettato)"
                 },
                 {
                   "word": "canale",
                   "lemma": "canale",
                   "pos": "noun",
-                  "meaning": "canal / ditch / watercourse"
+                  "meaning": "canal"
                 },
                 {
                   "word": "co'",
                   "lemma": "con",
                   "pos": "preposition",
-                  "meaning": "with (poetic truncation of coi / con i)"
+                  "meaning": "with (coi)"
                 },
                 {
                   "word": "pannilini",
                   "lemma": "pannilino",
                   "pos": "noun",
-                  "meaning": "dirty linens / soiled clothes"
+                  "meaning": "dirty linens"
                 },
                 {
                   "word": "biechi",
                   "lemma": "bieco",
                   "pos": "adjective",
-                  "meaning": "vile / sinister / foul"
+                  "meaning": "vile"
                 }
               ],
               "grammarNote": "Falstaff laments being dumped into the Thames alongside foul, sweat-stained domestic washing."
@@ -224,7 +224,7 @@ export const falstaffAct3: Act = {
                   "word": "si fa",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "one does / is done (impersonal reflexive si)"
+                  "meaning": "one does"
                 },
                 {
                   "word": "gatti",
@@ -236,7 +236,7 @@ export const falstaffAct3: Act = {
                   "word": "catellini",
                   "lemma": "catellino",
                   "pos": "noun",
-                  "meaning": "blind pups / newborn kittens (poetic diminutive)"
+                  "meaning": "blind kittens"
                 },
                 {
                   "word": "ciechi",
@@ -256,25 +256,25 @@ export const falstaffAct3: Act = {
                   "word": "Ché",
                   "lemma": "ché",
                   "pos": "conjunction",
-                  "meaning": "for / because (truncated perché)"
+                  "meaning": "for (perché)"
                 },
                 {
                   "word": "galleggiava",
                   "lemma": "galleggiare",
                   "pos": "verb",
-                  "meaning": "floated / was buoyant (imperfect indicative in counterfactual conditional)"
+                  "meaning": "had floated"
                 },
                 {
                   "word": "epa",
                   "lemma": "epa",
                   "pos": "noun",
-                  "meaning": "belly / paunch (poetic/Dantean term)"
+                  "meaning": "paunch"
                 },
                 {
                   "word": "tronfia",
                   "lemma": "tronfio",
                   "pos": "adjective",
-                  "meaning": "swollen / puffed up / proud"
+                  "meaning": "swollen"
                 }
               ],
               "grammarNote": "In a comic tribute to his obesity, Falstaff praises his enormous belly ('epa tronfia') for serving as a life jacket that kept him afloat."
@@ -288,7 +288,7 @@ export const falstaffAct3: Act = {
                   "word": "certo",
                   "lemma": "certo",
                   "pos": "adverb",
-                  "meaning": "certainly / surely"
+                  "meaning": "certainly"
                 },
                 {
                   "word": "affogavo",
@@ -300,7 +300,7 @@ export const falstaffAct3: Act = {
                   "word": "Brutta",
                   "lemma": "brutto",
                   "pos": "adjective",
-                  "meaning": "ugly / hideous / dreadful"
+                  "meaning": "ugly"
                 },
                 {
                   "word": "morte",
@@ -312,7 +312,7 @@ export const falstaffAct3: Act = {
                   "word": "gonfia",
                   "lemma": "gonfiare",
                   "pos": "verb",
-                  "meaning": "swells / bloats"
+                  "meaning": "swells"
                 }
               ],
               "grammarNote": "Falstaff abhors water; for a dedicated drinker of sack and wine, filling up with river water is the most grotesque death imaginable."
@@ -326,25 +326,25 @@ export const falstaffAct3: Act = {
                   "word": "reo",
                   "lemma": "reo",
                   "pos": "adjective",
-                  "meaning": "wicked / sinful / guilty"
+                  "meaning": "wicked"
                 },
                 {
                   "word": "Non c'è",
                   "lemma": "non esserci",
                   "pos": "idiom",
-                  "meaning": "there is no / there is not"
+                  "meaning": "there is no"
                 },
                 {
                   "word": "virtù",
                   "lemma": "virtù",
                   "pos": "noun",
-                  "meaning": "virtue / valor"
+                  "meaning": "virtue"
                 },
                 {
                   "word": "declina",
                   "lemma": "declinare",
                   "pos": "verb",
-                  "meaning": "declines / decays / falls"
+                  "meaning": "declines"
                 }
               ],
               "grammarNote": "Echoing Shakespeare's 'there is nothing but roguery to be found in villainous man', Falstaff bemoans the universal decay of honor."
@@ -370,13 +370,13 @@ export const falstaffAct3: Act = {
                   "word": "via",
                   "lemma": "via",
                   "pos": "noun",
-                  "meaning": "way / path"
+                  "meaning": "way"
                 },
                 {
                   "word": "cammina",
                   "lemma": "camminare",
                   "pos": "verb",
-                  "meaning": "walk! / march! (imperative)"
+                  "meaning": "walk"
                 }
               ],
               "grammarNote": "Falstaff addresses himself in the third person with tragicomic stoicism, urging his aching frame forward."
@@ -390,7 +390,7 @@ export const falstaffAct3: Act = {
                   "word": "finché",
                   "lemma": "finché",
                   "pos": "conjunction",
-                  "meaning": "until / as long as"
+                  "meaning": "until"
                 },
                 {
                   "word": "muoia",
@@ -402,19 +402,19 @@ export const falstaffAct3: Act = {
                   "word": "Allor",
                   "lemma": "allora",
                   "pos": "adverb",
-                  "meaning": "then / at that time (apocopic form of allora)"
+                  "meaning": "then (allora)"
                 },
                 {
                   "word": "scomparirà",
                   "lemma": "scomparire",
                   "pos": "verb",
-                  "meaning": "will disappear / shall vanish"
+                  "meaning": "will disappear"
                 },
                 {
                   "word": "vera",
                   "lemma": "vero",
                   "pos": "adjective",
-                  "meaning": "true / genuine"
+                  "meaning": "true"
                 }
               ],
               "grammarNote": "Subjunctive 'muoia' after temporal 'finché'; Falstaff sees his eventual death as the extinction of genuine manhood from the earth."
@@ -428,19 +428,19 @@ export const falstaffAct3: Act = {
                   "word": "virilità",
                   "lemma": "virilità",
                   "pos": "noun",
-                  "meaning": "manhood / virility / masculine strength"
+                  "meaning": "manhood"
                 },
                 {
                   "word": "giornataccia",
                   "lemma": "giornataccia",
                   "pos": "noun",
-                  "meaning": "wretched day / dreadful day (pejorative suffix -accia)"
+                  "meaning": "dreadful day"
                 },
                 {
                   "word": "nera",
                   "lemma": "nero",
                   "pos": "adjective",
-                  "meaning": "black / dark / disastrous"
+                  "meaning": "black"
                 }
               ],
               "grammarNote": "Falstaff employs the pejorative suffix '-accia' on 'giornata' to underscore the utter disaster of his dunking."
@@ -460,19 +460,19 @@ export const falstaffAct3: Act = {
                   "word": "ciel",
                   "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "heaven / sky (apocopic form)"
+                  "meaning": "heaven (cielo)"
                 },
                 {
                   "word": "Impinguo",
                   "lemma": "impinguare",
                   "pos": "verb",
-                  "meaning": "I grow fat / I become obese"
+                  "meaning": "I am growing fat"
                 },
                 {
                   "word": "troppo",
                   "lemma": "troppo",
                   "pos": "adverb",
-                  "meaning": "too much / overly"
+                  "meaning": "too"
                 },
                 {
                   "word": "grigi",
@@ -505,13 +505,13 @@ export const falstaffAct3: Act = {
                   "word": "Versiamo",
                   "lemma": "versare",
                   "pos": "verb",
-                  "meaning": "let us pour (first-person plural imperative/hortative)"
+                  "meaning": "let us pour"
                 },
                 {
                   "word": "un po'",
                   "lemma": "un po'",
                   "pos": "idiom",
-                  "meaning": "a little / a bit"
+                  "meaning": "a little (un poco)"
                 },
                 {
                   "word": "vino",
@@ -545,7 +545,7 @@ export const falstaffAct3: Act = {
                   "word": "Buono",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "good / delicious"
+                  "meaning": "good"
                 },
                 {
                   "word": "Ber",
@@ -557,7 +557,7 @@ export const falstaffAct3: Act = {
                   "word": "dolce",
                   "lemma": "dolce",
                   "pos": "adjective",
-                  "meaning": "sweet / soothing"
+                  "meaning": "sweet"
                 },
                 {
                   "word": "sbottonarsi",
@@ -569,7 +569,7 @@ export const falstaffAct3: Act = {
                   "word": "sole",
                   "lemma": "sole",
                   "pos": "noun",
-                  "meaning": "sun / sunshine"
+                  "meaning": "sun"
                 }
               ],
               "grammarNote": "Falstaff begins his sublime monologue celebrating the restorative, life-giving virtues of wine and warm sunshine."
@@ -583,25 +583,25 @@ export const falstaffAct3: Act = {
                   "word": "dolce",
                   "lemma": "dolce",
                   "pos": "adjective",
-                  "meaning": "sweet / delightful"
+                  "meaning": "sweet"
                 },
                 {
                   "word": "sperde",
                   "lemma": "sperdere",
                   "pos": "verb",
-                  "meaning": "scatters / disperses (poetic for disperde)"
+                  "meaning": "scatters (disperde)"
                 },
                 {
                   "word": "tetre",
                   "lemma": "tetro",
                   "pos": "adjective",
-                  "meaning": "gloomy / dark / dismal"
+                  "meaning": "gloomy"
                 },
                 {
                   "word": "fole",
                   "lemma": "fola",
                   "pos": "noun",
-                  "meaning": "idle tales / fantasies / fables"
+                  "meaning": "fables"
                 }
               ],
               "grammarNote": "Boito employs the literary word 'fole' (foolish or gloomy delusions) to show wine driving off melancholic spirits."
@@ -615,19 +615,19 @@ export const falstaffAct3: Act = {
                   "word": "sconforto",
                   "lemma": "sconforto",
                   "pos": "noun",
-                  "meaning": "despondency / grief / dejection"
+                  "meaning": "despondency"
                 },
                 {
                   "word": "accende",
                   "lemma": "accendere",
                   "pos": "verb",
-                  "meaning": "lights up / kindles / enlivens"
+                  "meaning": "lights up"
                 },
                 {
                   "word": "pensier",
                   "lemma": "pensiero",
                   "pos": "noun",
-                  "meaning": "thought / mind (apocopic form)"
+                  "meaning": "thought (pensiero)"
                 },
                 {
                   "word": "labbro",
@@ -647,31 +647,31 @@ export const falstaffAct3: Act = {
                   "word": "sale",
                   "lemma": "salire",
                   "pos": "verb",
-                  "meaning": "rises / ascends"
+                  "meaning": "rises"
                 },
                 {
                   "word": "cervel",
                   "lemma": "cervello",
                   "pos": "noun",
-                  "meaning": "brain / mind (apocopic form)"
+                  "meaning": "brain (cervello)"
                 },
                 {
                   "word": "quivi",
                   "lemma": "quivi",
                   "pos": "adverb",
-                  "meaning": "there / in that place (literary adverb)"
+                  "meaning": "there"
                 },
                 {
                   "word": "risveglia",
                   "lemma": "risvegliare",
                   "pos": "verb",
-                  "meaning": "reawakens / stirs up"
+                  "meaning": "awakens"
                 },
                 {
                   "word": "fabbro",
                   "lemma": "fabbro",
                   "pos": "noun",
-                  "meaning": "blacksmith / smith"
+                  "meaning": "blacksmith"
                 }
               ],
               "grammarNote": "Literary 'quivi' (there); wine is personified as a busy little blacksmith hammering out joyful tingling sensations in the brain."
@@ -685,31 +685,31 @@ export const falstaffAct3: Act = {
                   "word": "trilli",
                   "lemma": "trillo",
                   "pos": "noun",
-                  "meaning": "trills / vibrations / musical buzzes"
+                  "meaning": "trills"
                 },
                 {
                   "word": "negro",
                   "lemma": "negro",
                   "pos": "adjective",
-                  "meaning": "black / dark (poetic for nero)"
+                  "meaning": "black (nero)"
                 },
                 {
                   "word": "grillo",
                   "lemma": "grillo",
                   "pos": "noun",
-                  "meaning": "cricket / whim / caprice"
+                  "meaning": "cricket"
                 },
                 {
                   "word": "vibra",
                   "lemma": "vibrare",
                   "pos": "verb",
-                  "meaning": "vibrates / chirps"
+                  "meaning": "vibrates"
                 },
                 {
                   "word": "brillo",
                   "lemma": "brillo",
                   "pos": "adjective",
-                  "meaning": "tipsy / mellow"
+                  "meaning": "tipsy"
                 }
               ],
               "grammarNote": "Boito's virtuosic internal rhyme scheme ('trilli... grillo... brillo') mimics the pleasant buzzing hum of intoxication."
@@ -723,13 +723,13 @@ export const falstaffAct3: Act = {
                   "word": "Trilla",
                   "lemma": "trillare",
                   "pos": "verb",
-                  "meaning": "trills / quivers / buzzes"
+                  "meaning": "trills"
                 },
                 {
                   "word": "fibra",
                   "lemma": "fibra",
                   "pos": "noun",
-                  "meaning": "fiber / sinew"
+                  "meaning": "fiber"
                 },
                 {
                   "word": "cor",
@@ -741,13 +741,13 @@ export const falstaffAct3: Act = {
                   "word": "allegro",
                   "lemma": "allegro",
                   "pos": "adjective",
-                  "meaning": "merry / cheerful / joyful"
+                  "meaning": "merry"
                 },
                 {
                   "word": "etere",
                   "lemma": "etere",
                   "pos": "noun",
-                  "meaning": "ether / atmosphere / sky"
+                  "meaning": "ether"
                 }
               ],
               "grammarNote": "Verdi's orchestra introduces an iconic, shimmering trill that expands from a single instrument to the entire orchestra as Falstaff sings."
@@ -761,31 +761,31 @@ export const falstaffAct3: Act = {
                   "word": "guizza",
                   "lemma": "guizzare",
                   "pos": "verb",
-                  "meaning": "darts / flashes / quivers"
+                  "meaning": "darts"
                 },
                 {
                   "word": "giocondo",
                   "lemma": "giocondo",
                   "pos": "adjective",
-                  "meaning": "joyful / jocund / glad"
+                  "meaning": "joyful"
                 },
                 {
                   "word": "globo",
                   "lemma": "globo",
                   "pos": "noun",
-                  "meaning": "globe / earth / world"
+                  "meaning": "globe"
                 },
                 {
                   "word": "squilibra",
                   "lemma": "squilibrare",
                   "pos": "verb",
-                  "meaning": "unbalances / deranges"
+                  "meaning": "unbalances"
                 },
                 {
                   "word": "demenza",
                   "lemma": "demenza",
                   "pos": "noun",
-                  "meaning": "madness / frenzy / dementia"
+                  "meaning": "dementia"
                 }
               ],
               "grammarNote": "Falstaff imagines the entire planet thrown off balance in a cosmic carnival frenzy of wine-induced madness."
@@ -799,19 +799,19 @@ export const falstaffAct3: Act = {
                   "word": "trillante",
                   "lemma": "trillante",
                   "pos": "adjective",
-                  "meaning": "trilling / vibrant / buzzing"
+                  "meaning": "trilling"
                 },
                 {
                   "word": "trillo",
                   "lemma": "trillo",
                   "pos": "noun",
-                  "meaning": "trill / vibration"
+                  "meaning": "trill"
                 },
                 {
                   "word": "invade",
                   "lemma": "invadere",
                   "pos": "verb",
-                  "meaning": "invades / permeates / engulfs"
+                  "meaning": "invades"
                 },
                 {
                   "word": "mondo",
@@ -831,19 +831,19 @@ export const falstaffAct3: Act = {
                   "word": "mrs",
                   "lemma": "mrs.",
                   "pos": "noun",
-                  "meaning": "mistress / Mrs."
+                  "meaning": "Mrs."
                 },
                 {
                   "word": "Poi",
                   "lemma": "poi",
                   "pos": "adverb",
-                  "meaning": "then / afterwards"
+                  "meaning": "then"
                 },
                 {
                   "word": "fondo",
                   "lemma": "fondo",
                   "pos": "noun",
-                  "meaning": "background / rear of stage"
+                  "meaning": "background"
                 },
                 {
                   "word": "Alice",
@@ -863,13 +863,13 @@ export const falstaffAct3: Act = {
                   "word": "mr",
                   "lemma": "mr.",
                   "pos": "noun",
-                  "meaning": "Mr. / Mister"
+                  "meaning": "Mr."
                 },
                 {
                   "word": "Dr",
                   "lemma": "dottore",
                   "pos": "noun",
-                  "meaning": "Dr. / Doctor"
+                  "meaning": "Dr."
                 },
                 {
                   "word": "Fenton",
@@ -903,7 +903,7 @@ export const falstaffAct3: Act = {
                   "word": "Reverenza",
                   "lemma": "reverenza",
                   "pos": "noun",
-                  "meaning": "reverence / curtsy / bow"
+                  "meaning": "reverence"
                 }
               ],
               "grammarNote": "Mrs. Quickly curtsies deeply, repeating her famous formulaic greeting from Act 2 Scene 1, which immediately triggers Falstaff's fury."
@@ -917,7 +917,7 @@ export const falstaffAct3: Act = {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "fair / beautiful"
+                  "meaning": "fair"
                 },
                 {
                   "word": "Alice",
@@ -945,25 +945,25 @@ export const falstaffAct3: Act = {
                   "word": "Al diavolo",
                   "lemma": "al diavolo",
                   "pos": "idiom",
-                  "meaning": "to the devil / go to the devil"
+                  "meaning": "to the devil"
                 },
                 {
                   "word": "te",
                   "lemma": "tu",
                   "pos": "pronoun",
-                  "meaning": "you (accusative/disjunctive)"
+                  "meaning": "you"
                 },
                 {
                   "word": "con",
                   "lemma": "con",
                   "pos": "preposition",
-                  "meaning": "with / and"
+                  "meaning": "and"
                 },
                 {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "fair / beautiful (used with bitter irony)"
+                  "meaning": "fair"
                 }
               ],
               "grammarNote": "Falstaff explodes in wrath, mocking the phrase 'Alice bella' and cursing both women."
@@ -977,25 +977,25 @@ export const falstaffAct3: Act = {
                   "word": "Ne",
                   "lemma": "ne",
                   "pos": "pronoun",
-                  "meaning": "of it / thereof (partitive clitic)"
+                  "meaning": "of it"
                 },
                 {
                   "word": "ho piene",
                   "lemma": "avere pieno",
                   "pos": "idiom",
-                  "meaning": "I have had full of / I am sick and tired of"
+                  "meaning": "I have had full"
                 },
                 {
                   "word": "bisacce",
                   "lemma": "bisaccia",
                   "pos": "noun",
-                  "meaning": "saddlebags / knapsacks"
+                  "meaning": "saddlebags"
                 },
                 {
                   "word": "budella",
                   "lemma": "budello",
                   "pos": "noun",
-                  "meaning": "guts / intestines (irregular feminine plural)"
+                  "meaning": "guts"
                 }
               ],
               "grammarNote": "Partitive clitic 'ne' in the colorful colloquial idiom 'averne piene le bisacce / budella' (to be fed up to the gills); note irregular feminine plural 'budella'."
@@ -1021,7 +1021,7 @@ export const falstaffAct3: Act = {
                   "word": "errato",
                   "lemma": "errare",
                   "pos": "adjective",
-                  "meaning": "mistaken / in error"
+                  "meaning": "mistaken"
                 }
               ],
               "grammarNote": "Polite plural 'Voi'; Quickly attempts to soothe Falstaff's outrage by feigning total innocence."
@@ -1041,25 +1041,25 @@ export const falstaffAct3: Act = {
                   "word": "canchero",
                   "lemma": "canchero",
                   "pos": "noun",
-                  "meaning": "pox / curse / canker (oath)"
+                  "meaning": "pox"
                 },
                 {
                   "word": "Sento",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "I feel / I sense"
+                  "meaning": "I feel"
                 },
                 {
                   "word": "ancor",
                   "lemma": "ancora",
                   "pos": "adverb",
-                  "meaning": "still / yet (apocopic form)"
+                  "meaning": "still (ancora)"
                 },
                 {
                   "word": "cornate",
                   "lemma": "cornata",
                   "pos": "noun",
-                  "meaning": "blows from horns / buttings"
+                  "meaning": "horn-blows"
                 }
               ],
               "grammarNote": "'Un canchero!' is a vulgar Italian expletive; Falstaff refers to the violent, jealous rampage of Ford."
@@ -1073,7 +1073,7 @@ export const falstaffAct3: Act = {
                   "word": "irco",
                   "lemma": "irco",
                   "pos": "noun",
-                  "meaning": "billy-goat / he-goat (classical term for becco, symbol of cuckoldry)"
+                  "meaning": "billy-goat"
                 },
                 {
                   "word": "geloso",
@@ -1091,7 +1091,7 @@ export const falstaffAct3: Act = {
                   "word": "arrembate",
                   "lemma": "arrembato",
                   "pos": "adjective",
-                  "meaning": "battered / strained / bruised"
+                  "meaning": "battered"
                 }
               ],
               "grammarNote": "Falstaff insults Ford as an 'irco geloso' (horned goat/cuckold) and complains of bruised bones ('ossa arrembate', with feminine collective plural 'ossa')."
@@ -1105,19 +1105,19 @@ export const falstaffAct3: Act = {
                   "word": "rimasto",
                   "lemma": "rimanere",
                   "pos": "verb",
-                  "meaning": "remained / stayed (past participle)"
+                  "meaning": "remained"
                 },
                 {
                   "word": "curvo",
                   "lemma": "curvo",
                   "pos": "adjective",
-                  "meaning": "bent double / bowed"
+                  "meaning": "bent double"
                 },
                 {
                   "word": "buona",
                   "lemma": "buono",
                   "pos": "adjective",
-                  "meaning": "fine / high-quality"
+                  "meaning": "fine"
                 },
                 {
                   "word": "lama",
@@ -1149,13 +1149,13 @@ export const falstaffAct3: Act = {
                   "word": "panierin",
                   "lemma": "panierino",
                   "pos": "noun",
-                  "meaning": "small basket / hamper (diminutive shortened form)"
+                  "meaning": "small basket (panierino)"
                 },
                 {
                   "word": "dama",
                   "lemma": "dama",
                   "pos": "noun",
-                  "meaning": "lady / gentlewoman"
+                  "meaning": "lady"
                 }
               ],
               "grammarNote": "Falstaff contrasts heroic martial imagery (swords of Bilbao) with the humiliating reality of a lady's laundry basket ('panierin di dama')."
@@ -1169,13 +1169,13 @@ export const falstaffAct3: Act = {
                   "word": "tufo",
                   "lemma": "tufo",
                   "pos": "noun",
-                  "meaning": "stagnant foul stench / stifling vapor"
+                  "meaning": "stench"
                 },
                 {
                   "word": "caldo",
                   "lemma": "caldo",
                   "pos": "noun",
-                  "meaning": "heat / swelter"
+                  "meaning": "heat"
                 },
                 {
                   "word": "uom",
@@ -1187,7 +1187,7 @@ export const falstaffAct3: Act = {
                   "word": "tempra",
                   "lemma": "tempra",
                   "pos": "noun",
-                  "meaning": "temper / constitution / mettle"
+                  "meaning": "temper"
                 }
               ],
               "grammarNote": "'Tufo' denotes the suffocating stench of soiled linen; Falstaff sets up a pun on 'tempra' (sword temper / bodily constitution)."
@@ -1201,19 +1201,19 @@ export const falstaffAct3: Act = {
                   "word": "stillicidio",
                   "lemma": "stillicidio",
                   "pos": "noun",
-                  "meaning": "dripping / continual sweating"
+                  "meaning": "dripping"
                 },
                 {
                   "word": "continuo",
                   "lemma": "continuo",
                   "pos": "adjective",
-                  "meaning": "continuous / incessant"
+                  "meaning": "continuous"
                 },
                 {
                   "word": "distempra",
                   "lemma": "distemprarsi",
                   "pos": "verb",
-                  "meaning": "dissolves / loses temper / melts (reflexive)"
+                  "meaning": "dissolves"
                 }
               ],
               "grammarNote": "Verbal play between metal 'tempra' and sweating 'si distempra' (losing temper / melting away), describing his profuse perspiration in the hamper."
@@ -1227,25 +1227,25 @@ export const falstaffAct3: Act = {
                   "word": "Poi",
                   "lemma": "poi",
                   "pos": "adverb",
-                  "meaning": "then / afterwards"
+                  "meaning": "then"
                 },
                 {
                   "word": "cotto",
                   "lemma": "cuocere",
                   "pos": "adjective",
-                  "meaning": "cooked / baked"
+                  "meaning": "cooked"
                 },
                 {
                   "word": "rovente",
                   "lemma": "rovente",
                   "pos": "adjective",
-                  "meaning": "red-hot / burning"
+                  "meaning": "red-hot"
                 },
                 {
                   "word": "incandescente",
                   "lemma": "incandescente",
                   "pos": "adjective",
-                  "meaning": "incandescent / glowing hot"
+                  "meaning": "incandescent"
                 }
               ],
               "grammarNote": "Falstaff stacks metallurgical adjectives in a dramatic crescendo describing his unbearable overheating."
@@ -1271,7 +1271,7 @@ export const falstaffAct3: Act = {
                   "word": "Canaglie",
                   "lemma": "canaglia",
                   "pos": "noun",
-                  "meaning": "scoundrels / rascals / villains"
+                  "meaning": "scoundrels"
                 }
               ],
               "grammarNote": "Like a piece of hot glowing steel quenched in water, Falstaff was dumped into the icy Thames; he curses his tormentors with furious vehemence."
@@ -1297,7 +1297,7 @@ export const falstaffAct3: Act = {
                   "word": "innocente",
                   "lemma": "innocente",
                   "pos": "adjective",
-                  "meaning": "innocent / guiltless"
+                  "meaning": "innocent"
                 }
               ],
               "grammarNote": "Quickly protests Alice's complete blamelessness in the laundry basket incident."
@@ -1311,13 +1311,13 @@ export const falstaffAct3: Act = {
                   "word": "Prendete",
                   "lemma": "prendere",
                   "pos": "verb",
-                  "meaning": "you take / you make (second-person plural)"
+                  "meaning": "you make (prendere abbaglio)"
                 },
                 {
                   "word": "abbaglio",
                   "lemma": "abbaglio",
                   "pos": "noun",
-                  "meaning": "mistake / blunder / optical illusion"
+                  "meaning": "mistake"
                 }
               ],
               "grammarNote": "Idiomatic expression 'prendere un abbaglio' (to make a blunder / to be under an illusion); Quickly tells Falstaff he has misjudged Alice."
@@ -1339,13 +1339,13 @@ export const falstaffAct3: Act = {
                   "word": "Vattene",
                   "lemma": "andarsene",
                   "pos": "verb",
-                  "meaning": "go away! / be gone! (pronominal imperative va' + ti + ne with syntactic doubling)"
+                  "meaning": "be gone"
                 },
                 {
                   "word": "ne",
                   "lemma": "ne",
                   "pos": "particle",
-                  "meaning": "away / thence (pronominal clitic particle)"
+                  "meaning": "away"
                 }
               ],
               "grammarNote": "Pronominal imperative of 'andarsene' ('va' + ti + ne' -> 'vattene'); Falstaff tries to dismiss Quickly."
@@ -1367,7 +1367,7 @@ export const falstaffAct3: Act = {
                   "word": "colpa",
                   "lemma": "colpa",
                   "pos": "noun",
-                  "meaning": "blame / fault"
+                  "meaning": "blame"
                 },
                 {
                   "word": "quei",
@@ -1379,7 +1379,7 @@ export const falstaffAct3: Act = {
                   "word": "fanti",
                   "lemma": "fante",
                   "pos": "noun",
-                  "meaning": "servants / knaves / footmen"
+                  "meaning": "servants"
                 }
               ],
               "grammarNote": "Quickly cunningly blames the servants for throwing the basket into the river prematurely."
@@ -1393,25 +1393,25 @@ export const falstaffAct3: Act = {
                   "word": "malaugurati",
                   "lemma": "malaugurato",
                   "pos": "adjective",
-                  "meaning": "ill-starred / accursed / ill-omened"
+                  "meaning": "ill-starred"
                 },
                 {
                   "word": "piange",
                   "lemma": "piangere",
                   "pos": "verb",
-                  "meaning": "weeps / cries"
+                  "meaning": "weeps"
                 },
                 {
                   "word": "urla",
                   "lemma": "urlare",
                   "pos": "verb",
-                  "meaning": "screams / shrieks"
+                  "meaning": "screams"
                 },
                 {
                   "word": "invoca",
                   "lemma": "invocare",
                   "pos": "verb",
-                  "meaning": "invokes / calls upon"
+                  "meaning": "invokes"
                 },
                 {
                   "word": "santi",
@@ -1431,7 +1431,7 @@ export const falstaffAct3: Act = {
                   "word": "Povera",
                   "lemma": "povero",
                   "pos": "adjective",
-                  "meaning": "poor / pitiful"
+                  "meaning": "poor"
                 },
                 {
                   "word": "donna",
@@ -1526,7 +1526,7 @@ export const falstaffAct3: Act = {
                   "word": "ci ricasca",
                   "lemma": "ricascare",
                   "pos": "verb",
-                  "meaning": "he falls for it again / relapses (clitic ci + ricascare)"
+                  "meaning": "falls for it again"
                 }
               ],
               "grammarNote": "Colloquial 'ricascarci' (to fall for something again); Nannetta predicts Falstaff will take the bait despite his previous soaking."
@@ -1552,7 +1552,7 @@ export const falstaffAct3: Act = {
                   "word": "corregge",
                   "lemma": "correggersi",
                   "pos": "verb",
-                  "meaning": "corrects himself / amends (reflexive)"
+                  "meaning": "corrects himself"
                 }
               ],
               "grammarNote": "Alice delivers a cynical maxim on human nature: foolish men never learn from their humiliation."
@@ -1594,7 +1594,7 @@ export const falstaffAct3: Act = {
                   "word": "Rilegge",
                   "lemma": "rileggere",
                   "pos": "verb",
-                  "meaning": "he reads again / rereads"
+                  "meaning": "he reads again"
                 }
               ],
               "grammarNote": "Dr. Caius notes that Falstaff is savoring every word of the forged love letter."
@@ -1614,19 +1614,19 @@ export const falstaffAct3: Act = {
                   "word": "Rilegge",
                   "lemma": "rileggere",
                   "pos": "verb",
-                  "meaning": "he rereads / reads again"
+                  "meaning": "he reads again"
                 },
                 {
                   "word": "esca",
                   "lemma": "esca",
                   "pos": "noun",
-                  "meaning": "bait / lure"
+                  "meaning": "bait"
                 },
                 {
                   "word": "inghiotte",
                   "lemma": "inghiottire",
                   "pos": "verb",
-                  "meaning": "swallows / gulps down"
+                  "meaning": "swallows"
                 }
               ],
               "grammarNote": "Ford uses angling imagery ('inghiotte l'esca'): the gullible knight has swallowed their trap completely."
@@ -1680,19 +1680,19 @@ export const falstaffAct3: Act = {
                   "word": "travestito",
                   "lemma": "travestire",
                   "pos": "adjective",
-                  "meaning": "disguised / costumed"
+                  "meaning": "disguised"
                 },
                 {
                   "word": "cacciatore",
                   "lemma": "cacciatore",
                   "pos": "noun",
-                  "meaning": "hunter / huntsman"
+                  "meaning": "hunter"
                 },
                 {
                   "word": "nero",
                   "lemma": "nero",
                   "pos": "adjective",
-                  "meaning": "black / dark"
+                  "meaning": "black"
                 }
               ],
               "grammarNote": "Alice instructs Falstaff to disguise himself as Herne the Hunter (the 'cacciatore nero'), setting up the masquerade prank."
@@ -1706,7 +1706,7 @@ export const falstaffAct3: Act = {
                   "word": "quercia",
                   "lemma": "quercia",
                   "pos": "noun",
-                  "meaning": "oak / oak tree"
+                  "meaning": "oak"
                 },
                 {
                   "word": "Herne",
@@ -1744,7 +1744,7 @@ export const falstaffAct3: Act = {
                   "word": "mistero",
                   "lemma": "mistero",
                   "pos": "noun",
-                  "meaning": "mystery / secrecy"
+                  "meaning": "mystery"
                 }
               ],
               "grammarNote": "Quickly justifies the strange masquerade with a romantic adage ('Amor ama il mistero'), appealing to Falstaff's courtly fantasies."
@@ -1764,13 +1764,13 @@ export const falstaffAct3: Act = {
                   "word": "si val",
                   "lemma": "valersi",
                   "pos": "verb",
-                  "meaning": "avails herself / makes use (pronominal valersi, apocopic vale)"
+                  "meaning": "avails herself (si vale)"
                 },
                 {
                   "word": "leggenda",
                   "lemma": "leggenda",
                   "pos": "noun",
-                  "meaning": "legend / folk tale"
+                  "meaning": "legend"
                 }
               ],
               "grammarNote": "Quickly claims that Alice chose the haunted tree because fear of the ghost keeps curious villagers away at midnight."
@@ -1784,7 +1784,7 @@ export const falstaffAct3: Act = {
                   "word": "popolar",
                   "lemma": "popolare",
                   "pos": "adjective",
-                  "meaning": "popular / folk (apocopic form)"
+                  "meaning": "popular (popolare)"
                 },
                 {
                   "word": "quercia",
@@ -1796,13 +1796,13 @@ export const falstaffAct3: Act = {
                   "word": "luogo",
                   "lemma": "luogo",
                   "pos": "noun",
-                  "meaning": "place / spot"
+                  "meaning": "place"
                 },
                 {
                   "word": "tregenda",
                   "lemma": "tregenda",
                   "pos": "noun",
-                  "meaning": "witches' sabbath / nocturnal revel / spooky haunt"
+                  "meaning": "witches' sabbath"
                 }
               ],
               "grammarNote": "'Tregenda' is an expressive word for a demonic midnight gathering; Quickly builds supernatural dread to make the ruse plausible."
@@ -1816,7 +1816,7 @@ export const falstaffAct3: Act = {
                   "word": "cacciatore nero",
                   "lemma": "cacciatore nero",
                   "pos": "noun",
-                  "meaning": "Black Hunter / Herne the Hunter"
+                  "meaning": "Black Hunter"
                 },
                 {
                   "word": "s'è impeso",
@@ -1828,7 +1828,7 @@ export const falstaffAct3: Act = {
                   "word": "ramo",
                   "lemma": "ramo",
                   "pos": "noun",
-                  "meaning": "branch / bough"
+                  "meaning": "branch"
                 }
               ],
               "grammarNote": "Quickly recounts the English folk legend of Herne the Hunter hanging himself from an oak in Windsor Forest."
@@ -1842,13 +1842,13 @@ export const falstaffAct3: Act = {
                   "word": "V'ha",
                   "lemma": "avere",
                   "pos": "verb",
-                  "meaning": "there is / there are (literary existential construction vi + ha)"
+                  "meaning": "there are (vi ha)"
                 },
                 {
                   "word": "crede",
                   "lemma": "credere",
                   "pos": "verb",
-                  "meaning": "believes / thinks"
+                  "meaning": "believes"
                 },
                 {
                   "word": "vederlo",
@@ -1860,7 +1860,7 @@ export const falstaffAct3: Act = {
                   "word": "ricomparir",
                   "lemma": "ricomparire",
                   "pos": "verb",
-                  "meaning": "to reappear / haunt again (apocopic infinitive)"
+                  "meaning": "to reappear (ricomparire)"
                 }
               ],
               "grammarNote": "Literary 'V'ha chi' (equivalent to 'c'è chi'); Quickly trails off mysteriously, creating an eerie atmosphere."
@@ -1882,7 +1882,7 @@ export const falstaffAct3: Act = {
                   "word": "Entriamo",
                   "lemma": "entrare",
                   "pos": "verb",
-                  "meaning": "let us enter / let us go in (first-person plural imperative)"
+                  "meaning": "let us go inside"
                 }
               ],
               "grammarNote": "Hooked by the tale and eager to discuss the assignation in private, Falstaff invites Quickly into the inn."
@@ -1896,13 +1896,13 @@ export const falstaffAct3: Act = {
                   "word": "Là",
                   "lemma": "là",
                   "pos": "adverb",
-                  "meaning": "there / inside there"
+                  "meaning": "there"
                 },
                 {
                   "word": "si discorre",
                   "lemma": "discorrere",
                   "pos": "verb",
-                  "meaning": "one discusses / one speaks (impersonal reflexive si)"
+                  "meaning": "one speaks"
                 },
                 {
                   "word": "meglio",
@@ -1914,13 +1914,13 @@ export const falstaffAct3: Act = {
                   "word": "Narrami",
                   "lemma": "narrare",
                   "pos": "verb",
-                  "meaning": "tell me! / narrate to me! (imperative with clitic mi)"
+                  "meaning": "tell me"
                 },
                 {
                   "word": "frasca",
                   "lemma": "frasca",
                   "pos": "noun",
-                  "meaning": "idle tale / silly gossip / frivolous story"
+                  "meaning": "idle tale"
                 }
               ],
               "grammarNote": "'Frasca' literally means a leafy bough, but idiomatically signifies a frivolous story or gossip; Falstaff wants to hear all the details."
@@ -1948,7 +1948,7 @@ export const falstaffAct3: Act = {
                   "word": "rintocco",
                   "lemma": "rintocco",
                   "pos": "noun",
-                  "meaning": "chime / stroke of a bell / tolling"
+                  "meaning": "chime"
                 },
                 {
                   "word": "mezzanotte",
@@ -1968,7 +1968,7 @@ export const falstaffAct3: Act = {
                   "word": "Poi",
                   "lemma": "poi",
                   "pos": "adverb",
-                  "meaning": "then / afterwards"
+                  "meaning": "then"
                 },
                 {
                   "word": "mr",
@@ -2002,7 +2002,7 @@ export const falstaffAct3: Act = {
                   "word": "Ci casca",
                   "lemma": "cascarci",
                   "pos": "verb",
-                  "meaning": "he falls into it / he takes the bait (idiomatic verb with clitic ci)"
+                  "meaning": "he falls for it"
                 }
               ],
               "grammarNote": "Ford gleefully observes that Falstaff has walked straight into their woodland trap."
@@ -2030,7 +2030,7 @@ export const falstaffAct3: Act = {
                   "word": "rintocco",
                   "lemma": "rintocco",
                   "pos": "noun",
-                  "meaning": "chime / tolling of a bell"
+                  "meaning": "chime"
                 },
                 {
                   "word": "mezzanotte",
@@ -2050,25 +2050,25 @@ export const falstaffAct3: Act = {
                   "word": "cupo",
                   "lemma": "cupo",
                   "pos": "adverb",
-                  "meaning": "gloomily / somberly / hollowly (adjective used adverbially)"
+                  "meaning": "gloomily"
                 },
                 {
                   "word": "si sparge",
                   "lemma": "spargersi",
                   "pos": "verb",
-                  "meaning": "spreads / echoes / diffuses (reflexive)"
+                  "meaning": "spreads"
                 },
                 {
                   "word": "silente",
                   "lemma": "silente",
                   "pos": "adjective",
-                  "meaning": "silent / hushed (poetic)"
+                  "meaning": "silent"
                 },
                 {
                   "word": "orror",
                   "lemma": "orrore",
                   "pos": "noun",
-                  "meaning": "horror / dread / gloom (poetic shortening)"
+                  "meaning": "horror (orrore)"
                 }
               ],
               "grammarNote": "Boito evokes the hollow resonance of the church bell through the terrifying midnight silence."
@@ -2082,25 +2082,25 @@ export const falstaffAct3: Act = {
                   "word": "sorgon",
                   "lemma": "sorgere",
                   "pos": "verb",
-                  "meaning": "they rise / spring forth (apocopic third-person plural)"
+                  "meaning": "they rise (sorgono)"
                 },
                 {
                   "word": "spirti",
                   "lemma": "spirto",
                   "pos": "noun",
-                  "meaning": "spirits / ghosts (poetic contraction for spiriti)"
+                  "meaning": "spirits (spiriti)"
                 },
                 {
                   "word": "vagabondi",
                   "lemma": "vagabondo",
                   "pos": "adjective",
-                  "meaning": "wandering / roaming"
+                  "meaning": "wandering"
                 },
                 {
                   "word": "a frotte",
                   "lemma": "a frotte",
                   "pos": "idiom",
-                  "meaning": "in crowds / in swarms / in throngs"
+                  "meaning": "in throngs"
                 }
               ],
               "grammarNote": "Poetic contraction 'spirti' and idiom 'a frotte'; restless specters swarm out into Windsor Forest."
@@ -2126,13 +2126,13 @@ export const falstaffAct3: Act = {
                   "word": "nero",
                   "lemma": "nero",
                   "pos": "adjective",
-                  "meaning": "black / sinister"
+                  "meaning": "black"
                 },
                 {
                   "word": "cacciator",
                   "lemma": "cacciatore",
                   "pos": "noun",
-                  "meaning": "hunter / huntsman (apocopic form)"
+                  "meaning": "hunter (cacciatore)"
                 }
               ],
               "grammarNote": "Inversion of subject and verb ('e vien... il nero cacciator') highlighting the dramatic arrival of the spectral huntsman."
@@ -2152,13 +2152,13 @@ export const falstaffAct3: Act = {
                   "word": "cammina",
                   "lemma": "camminare",
                   "pos": "verb",
-                  "meaning": "walks / steps"
+                  "meaning": "walks"
                 },
                 {
                   "word": "lento",
                   "lemma": "lento",
                   "pos": "adverb",
-                  "meaning": "slowly / slow (adjective used adverbially with threefold repetition)"
+                  "meaning": "slow"
                 }
               ],
               "grammarNote": "The threefold repetition of 'lento' mimics the heavy, dragging footsteps of a ghost rising from the grave."
@@ -2172,19 +2172,19 @@ export const falstaffAct3: Act = {
                   "word": "gran",
                   "lemma": "grande",
                   "pos": "adjective",
-                  "meaning": "great / vast (apocopic form)"
+                  "meaning": "great (grande)"
                 },
                 {
                   "word": "letargo",
                   "lemma": "letargo",
                   "pos": "noun",
-                  "meaning": "lethargy / deep trance / stupor"
+                  "meaning": "lethargy"
                 },
                 {
                   "word": "sepoltura",
                   "lemma": "sepoltura",
                   "pos": "noun",
-                  "meaning": "burial / tomb / grave"
+                  "meaning": "grave"
                 }
               ],
               "grammarNote": "Alice evokes the heavy, supernatural slumber of death from which the hunter is temporarily released."
@@ -2198,13 +2198,13 @@ export const falstaffAct3: Act = {
                   "word": "S'avanza",
                   "lemma": "avanzarsi",
                   "pos": "verb",
-                  "meaning": "he advances / moves forward (reflexive)"
+                  "meaning": "he advances"
                 },
                 {
                   "word": "livido",
                   "lemma": "livido",
                   "pos": "adjective",
-                  "meaning": "livid / corpse-pale / leaden"
+                  "meaning": "livid"
                 }
               ],
               "grammarNote": "'Livido' paints the pale, bluish skin of the revenant; Alice deliberately terrifies Nannetta and Meg."
@@ -2236,7 +2236,7 @@ export const falstaffAct3: Act = {
                   "word": "spavento",
                   "lemma": "spavento",
                   "pos": "noun",
-                  "meaning": "fright / scare / terror"
+                  "meaning": "fright"
                 }
               ],
               "grammarNote": "Nannetta shivers in mock terror at her mother's eerie storytelling."
@@ -2262,19 +2262,19 @@ export const falstaffAct3: Act = {
                   "word": "sento",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "I feel / I sense"
+                  "meaning": "I feel"
                 },
                 {
                   "word": "brivido",
                   "lemma": "brivido",
                   "pos": "noun",
-                  "meaning": "shiver / chill / shudder"
+                  "meaning": "shiver"
                 },
                 {
                   "word": "paura",
                   "lemma": "paura",
                   "pos": "noun",
-                  "meaning": "fear / dread"
+                  "meaning": "fear"
                 }
               ],
               "grammarNote": "Meg plays along with mock shuddering, fueling the gothic theatricality of the scene."
@@ -2296,13 +2296,13 @@ export const falstaffAct3: Act = {
                   "word": "Fandonie",
                   "lemma": "fandonia",
                   "pos": "noun",
-                  "meaning": "fables / tall tales / fairy stories / nonsense"
+                  "meaning": "fables"
                 },
                 {
                   "word": "bamboli",
                   "lemma": "bambolo",
                   "pos": "noun",
-                  "meaning": "children / babies / toddlers"
+                  "meaning": "children"
                 }
               ],
               "grammarNote": "Alice shifts tone abruptly, laughing off the ghost legend as mere nursemaid nonsense ('fandonie')."
@@ -2316,7 +2316,7 @@ export const falstaffAct3: Act = {
                   "word": "raccontan",
                   "lemma": "raccontare",
                   "pos": "verb",
-                  "meaning": "they tell / narrate (apocopic third-person plural)"
+                  "meaning": "they tell (raccontano)"
                 },
                 {
                   "word": "nonne",
@@ -2342,7 +2342,7 @@ export const falstaffAct3: Act = {
                   "word": "preamboli",
                   "lemma": "preambolo",
                   "pos": "noun",
-                  "meaning": "preambles / introductions / winding buildups"
+                  "meaning": "preambles"
                 }
               ],
               "grammarNote": "Describing the slow, theatrical storytelling technique grandmothers use to heighten suspense."
@@ -2382,7 +2382,7 @@ export const falstaffAct3: Act = {
                   "word": "Vendetta",
                   "lemma": "vendetta",
                   "pos": "noun",
-                  "meaning": "vengeance / revenge"
+                  "meaning": "vengeance"
                 },
                 {
                   "word": "donne",
@@ -2402,13 +2402,13 @@ export const falstaffAct3: Act = {
                   "word": "deve",
                   "lemma": "dovere",
                   "pos": "verb",
-                  "meaning": "must / ought to"
+                  "meaning": "must"
                 },
                 {
                   "word": "fallir",
                   "lemma": "fallire",
                   "pos": "verb",
-                  "meaning": "fail / miss (apocopic infinitive)"
+                  "meaning": "fail (fallire)"
                 }
               ],
               "grammarNote": "Modal verb 'deve' with apocopic infinitive 'fallir'; their comedic retribution is guaranteed to succeed."
@@ -2430,13 +2430,13 @@ export const falstaffAct3: Act = {
                   "word": "passo",
                   "lemma": "passo",
                   "pos": "noun",
-                  "meaning": "step / stride / tread"
+                  "meaning": "step"
                 },
                 {
                   "word": "converge",
                   "lemma": "convergere",
                   "pos": "verb",
-                  "meaning": "converges / heads toward"
+                  "meaning": "converges"
                 }
               ],
               "grammarNote": "Alice resumes her dramatic ballad, tracing the phantom hunter as he marches toward his oak tree."
@@ -2450,31 +2450,31 @@ export const falstaffAct3: Act = {
                   "word": "tronco",
                   "lemma": "tronco",
                   "pos": "noun",
-                  "meaning": "trunk / tree trunk"
+                  "meaning": "trunk"
                 },
                 {
                   "word": "ove",
                   "lemma": "ove",
                   "pos": "adverb",
-                  "meaning": "where (literary/archaic for dove)"
+                  "meaning": "where (dove)"
                 },
                 {
                   "word": "esalò",
                   "lemma": "esalare",
                   "pos": "verb",
-                  "meaning": "he exhaled / breathed out (passato remoto)"
+                  "meaning": "he breathed out"
                 },
                 {
                   "word": "anima",
                   "lemma": "anima",
                   "pos": "noun",
-                  "meaning": "soul / spirit"
+                  "meaning": "soul"
                 },
                 {
                   "word": "prava",
                   "lemma": "pravo",
                   "pos": "adjective",
-                  "meaning": "wicked / depraved / evil (literary)"
+                  "meaning": "wicked"
                 }
               ],
               "grammarNote": "Literary 'ove' and 'esalò l'anima prava' (breathed out his depraved soul); Dantean elevated language for Herne's suicide."
@@ -2488,7 +2488,7 @@ export const falstaffAct3: Act = {
                   "word": "Sbucan",
                   "lemma": "sbucare",
                   "pos": "verb",
-                  "meaning": "they pop out / emerge suddenly (apocopic)"
+                  "meaning": "they pop out (sbucano)"
                 },
                 {
                   "word": "fate",
@@ -2500,13 +2500,13 @@ export const falstaffAct3: Act = {
                   "word": "fronte",
                   "lemma": "fronte",
                   "pos": "noun",
-                  "meaning": "forehead / brow"
+                  "meaning": "forehead"
                 },
                 {
                   "word": "erge",
                   "lemma": "ergere",
                   "pos": "verb",
-                  "meaning": "he raises / erects / rears up"
+                  "meaning": "he raises"
                 }
               ],
               "grammarNote": "Alice introduces the supernatural fairies and the massive stag antlers worn by the hunter."
@@ -2520,7 +2520,7 @@ export const falstaffAct3: Act = {
                   "word": "corna",
                   "lemma": "corno",
                   "pos": "noun",
-                  "meaning": "horns / antlers (irregular feminine plural)"
+                  "meaning": "horns"
                 },
                 {
                   "word": "lunghe",
@@ -2546,7 +2546,7 @@ export const falstaffAct3: Act = {
                   "word": "Brava",
                   "lemma": "bravo",
                   "pos": "interjection",
-                  "meaning": "bravo! / well done! / splendid! (feminine singular)"
+                  "meaning": "splendid"
                 }
               ],
               "grammarNote": "Ford applauds Alice's narrative talent, though he feels the stinging barb of her horn jokes."
@@ -2578,7 +2578,7 @@ export const falstaffAct3: Act = {
                   "word": "gioia",
                   "lemma": "gioia",
                   "pos": "noun",
-                  "meaning": "joy / delight"
+                  "meaning": "joy"
                 }
               ],
               "grammarNote": "Ford relishes the irony: after dreading cuckold's horns himself, he will now see Falstaff crowned with humiliating stag antlers."
@@ -2600,19 +2600,19 @@ export const falstaffAct3: Act = {
                   "word": "Bada",
                   "lemma": "badare",
                   "pos": "verb",
-                  "meaning": "mind! / pay attention! (imperative)"
+                  "meaning": "mind you"
                 },
                 {
                   "word": "pur",
                   "lemma": "pure",
                   "pos": "adverb",
-                  "meaning": "also / too (apocopic form of pure)"
+                  "meaning": "also (pure)"
                 },
                 {
                   "word": "meriti",
                   "lemma": "meritarsi",
                   "pos": "verb",
-                  "meaning": "you deserve / you have earned (reflexive)"
+                  "meaning": "you deserve"
                 }
               ],
               "grammarNote": "Alice reminds Ford that his insane jealousy and violent home invasion deserve punishment as well."
@@ -2626,13 +2626,13 @@ export const falstaffAct3: Act = {
                   "word": "qualche",
                   "lemma": "qualche",
                   "pos": "adjective",
-                  "meaning": "some / a certain"
+                  "meaning": "some"
                 },
                 {
                   "word": "castigatoia",
                   "lemma": "castigatoia",
                   "pos": "noun",
-                  "meaning": "punishment / chastisement / lesson (archaic/humorous)"
+                  "meaning": "punishment"
                 }
               ],
               "grammarNote": "The rare and playful term 'castigatoia' denotes a comedic reprimand or lesson."
@@ -2658,13 +2658,13 @@ export const falstaffAct3: Act = {
                   "word": "Riconosco",
                   "lemma": "riconoscere",
                   "pos": "verb",
-                  "meaning": "I recognize / I acknowledge"
+                  "meaning": "I recognize"
                 },
                 {
                   "word": "demeriti",
                   "lemma": "demerito",
                   "pos": "noun",
-                  "meaning": "demerits / faults / shortcomings"
+                  "meaning": "demerits"
                 }
               ],
               "grammarNote": "Ford humbles himself completely before Alice, begging forgiveness for his unwarranted suspicion."
@@ -2684,7 +2684,7 @@ export const falstaffAct3: Act = {
                   "word": "guai",
                   "lemma": "guaio",
                   "pos": "interjection",
-                  "meaning": "woe! / beware!"
+                  "meaning": "woe"
                 },
                 {
                   "word": "se",
@@ -2696,13 +2696,13 @@ export const falstaffAct3: Act = {
                   "word": "ancor",
                   "lemma": "ancora",
                   "pos": "adverb",
-                  "meaning": "still / again (apocopic form)"
+                  "meaning": "still (ancora)"
                 },
                 {
                   "word": "coglie",
                   "lemma": "cogliere",
                   "pos": "verb",
-                  "meaning": "catches / seizes / strikes"
+                  "meaning": "catches"
                 }
               ],
               "grammarNote": "Formulaic warning 'Ma guai se...' (woe to you if...); Alice sets a strict condition for domestic peace."
@@ -2716,13 +2716,13 @@ export const falstaffAct3: Act = {
                   "word": "mania",
                   "lemma": "mania",
                   "pos": "noun",
-                  "meaning": "mania / obsession / craze"
+                  "meaning": "mania"
                 },
                 {
                   "word": "feroce",
                   "lemma": "feroce",
                   "pos": "adjective",
-                  "meaning": "ferocious / savage / wild"
+                  "meaning": "ferocious"
                 }
               ],
               "grammarNote": "Alice terms Ford's obsessive jealousy a 'mania feroce' that nearly ruined their household."
@@ -2736,25 +2736,25 @@ export const falstaffAct3: Act = {
                   "word": "cercar",
                   "lemma": "cercare",
                   "pos": "verb",
-                  "meaning": "to search / look for (apocopic infinitive)"
+                  "meaning": "to search (cercare)"
                 },
                 {
                   "word": "dentro",
                   "lemma": "dentro",
                   "pos": "preposition",
-                  "meaning": "inside / within"
+                  "meaning": "inside"
                 },
                 {
                   "word": "guscio",
                   "lemma": "guscio",
                   "pos": "noun",
-                  "meaning": "shell / nutshell"
+                  "meaning": "shell"
                 },
                 {
                   "word": "noce",
                   "lemma": "noce",
                   "pos": "noun",
-                  "meaning": "walnut / nut"
+                  "meaning": "walnut"
                 }
               ],
               "grammarNote": "Proverbial Italian hyperbole 'cercare nel guscio d'una noce' (looking in a nutshell), mocking Ford's frantic searching of tiny boxes and corners for a hidden lover."
@@ -2794,25 +2794,25 @@ export const falstaffAct3: Act = {
                   "word": "stringe",
                   "lemma": "stringere",
                   "pos": "verb",
-                  "meaning": "presses / is short / tightens"
+                  "meaning": "presses"
                 },
                 {
                   "word": "vuol",
                   "lemma": "volere",
                   "pos": "verb",
-                  "meaning": "requires / wants (apocopic form of vuole)"
+                  "meaning": "requires (vuole)"
                 },
                 {
                   "word": "fantasia",
                   "lemma": "fantasia",
                   "pos": "noun",
-                  "meaning": "imagination / fantasy"
+                  "meaning": "imagination"
                 },
                 {
                   "word": "lesta",
                   "lemma": "lesto",
                   "pos": "adjective",
-                  "meaning": "quick / nimble / agile"
+                  "meaning": "quick"
                 }
               ],
               "grammarNote": "Idiomatic 'il tempo stringe' (time is running short); Alice urges everyone to quickly finalize their woodland masquerade."
@@ -2832,7 +2832,7 @@ export const falstaffAct3: Act = {
                   "word": "Affrettiam",
                   "lemma": "affrettare",
                   "pos": "verb",
-                  "meaning": "let us hasten / hurry (apocopic first-person plural imperative)"
+                  "meaning": "let us make haste (affrettiamo)"
                 }
               ],
               "grammarNote": "Hortative imperative with poetic shortening ('affrettiam' for 'affrettiamo'); Meg seconds the call for speed."
@@ -2852,13 +2852,13 @@ export const falstaffAct3: Act = {
                   "word": "Concertiam",
                   "lemma": "concertare",
                   "pos": "verb",
-                  "meaning": "let us arrange / plan / orchestrate (apocopic imperative)"
+                  "meaning": "let us organize (concertiamo)"
                 },
                 {
                   "word": "mascherata",
                   "lemma": "mascherata",
                   "pos": "noun",
-                  "meaning": "masquerade / masked revel"
+                  "meaning": "masquerade"
                 }
               ],
               "grammarNote": "'Concertare' signifies organizing or choreographing a performance; Fenton joins the preparations enthusiastically."
@@ -2964,7 +2964,7 @@ export const falstaffAct3: Act = {
                   "word": "veste",
                   "lemma": "veste",
                   "pos": "noun",
-                  "meaning": "garment / robe / gown"
+                  "meaning": "garment"
                 }
               ],
               "grammarNote": "Alice describes Nannetta's costume as Fairy Queen: pure white robes, details Dr. Caius will overhear."
@@ -2978,13 +2978,13 @@ export const falstaffAct3: Act = {
                   "word": "chiusa",
                   "lemma": "chiudere",
                   "pos": "adjective",
-                  "meaning": "enclosed / wrapped / draped"
+                  "meaning": "enclosed"
                 },
                 {
                   "word": "candido",
                   "lemma": "candido",
                   "pos": "adjective",
-                  "meaning": "pure white / snowy / candid"
+                  "meaning": "snowy white"
                 },
                 {
                   "word": "vel",
@@ -2996,7 +2996,7 @@ export const falstaffAct3: Act = {
                   "word": "cinta",
                   "lemma": "cingere",
                   "pos": "adjective",
-                  "meaning": "girdled / crowned / bound"
+                  "meaning": "girdled"
                 },
                 {
                   "word": "rose",
@@ -3034,7 +3034,7 @@ export const falstaffAct3: Act = {
                   "word": "armoniose",
                   "lemma": "armonioso",
                   "pos": "adjective",
-                  "meaning": "harmonious / melodious"
+                  "meaning": "harmonious"
                 }
               ],
               "grammarNote": "Nannetta eagerly promises to perform her ethereal fairy song ('Sul fil d'un soffio etesio') in the park."
@@ -3068,7 +3068,7 @@ export const falstaffAct3: Act = {
                   "word": "silvana",
                   "lemma": "silvano",
                   "pos": "adjective",
-                  "meaning": "woodland / sylvan"
+                  "meaning": "woodland"
                 }
               ],
               "grammarNote": "Alice assigns Meg Page the part of the green sylvan nymph."
@@ -3082,7 +3082,7 @@ export const falstaffAct3: Act = {
                   "word": "comare",
                   "lemma": "comare",
                   "pos": "noun",
-                  "meaning": "gossip / crony / godmother"
+                  "meaning": "gossip"
                 },
                 {
                   "word": "Quickly",
@@ -3094,7 +3094,7 @@ export const falstaffAct3: Act = {
                   "word": "befana",
                   "lemma": "befana",
                   "pos": "noun",
-                  "meaning": "witch / hag / Befana (folklore figure)"
+                  "meaning": "old witch"
                 }
               ],
               "grammarNote": "Alice humorously assigns Mrs. Quickly the role of an old witch ('befana'), playing on her comical demeanor."
@@ -3108,25 +3108,25 @@ export const falstaffAct3: Act = {
                   "word": "Scende",
                   "lemma": "scendere",
                   "pos": "verb",
-                  "meaning": "descends / falls"
+                  "meaning": "falls"
                 },
                 {
                   "word": "sera",
                   "lemma": "sera",
                   "pos": "noun",
-                  "meaning": "evening / nightfall"
+                  "meaning": "evening"
                 },
                 {
                   "word": "scena",
                   "lemma": "scena",
                   "pos": "noun",
-                  "meaning": "scene / stage"
+                  "meaning": "scene"
                 },
                 {
                   "word": "si oscura",
                   "lemma": "oscurarsi",
                   "pos": "verb",
-                  "meaning": "grows dark / darkens (reflexive)"
+                  "meaning": "grows dark"
                 }
               ],
               "grammarNote": "Alice notes nightfall descending on Windsor, signaling that their deadline has arrived."
@@ -3146,13 +3146,13 @@ export const falstaffAct3: Act = {
                   "word": "A meraviglia",
                   "lemma": "a meraviglia",
                   "pos": "idiom",
-                  "meaning": "wonderfully / marvelously / to perfection"
+                  "meaning": "wonderfully"
                 },
                 {
                   "word": "meraviglia",
                   "lemma": "meraviglia",
                   "pos": "noun",
-                  "meaning": "marvel / wonder"
+                  "meaning": "marvel"
                 }
               ],
               "grammarNote": "Idiomatic exclamation 'A meraviglia!' expressing enthusiastic delight with the masquerade plan."
@@ -3190,7 +3190,7 @@ export const falstaffAct3: Act = {
                   "word": "putti",
                   "lemma": "putto",
                   "pos": "noun",
-                  "meaning": "boys / lads / cherubs"
+                  "meaning": "boys"
                 }
               ],
               "grammarNote": "'Putti' refers to the neighborhood boys recruited to masquerade as the mischievous woodland spirits."
@@ -3204,13 +3204,13 @@ export const falstaffAct3: Act = {
                   "word": "fingeran",
                   "lemma": "fingere",
                   "pos": "verb",
-                  "meaning": "they will feign / pretend to be (apocopic future of fingere)"
+                  "meaning": "will pretend to be (fingeranno)"
                 },
                 {
                   "word": "folletti",
                   "lemma": "folletto",
                   "pos": "noun",
-                  "meaning": "goblins / elves / imps"
+                  "meaning": "goblins"
                 }
               ],
               "grammarNote": "Apocopic future 'fingeran'; Alice outlines the roles the children will enact to harass Falstaff."
@@ -3224,7 +3224,7 @@ export const falstaffAct3: Act = {
                   "word": "spiritelli",
                   "lemma": "spiritello",
                   "pos": "noun",
-                  "meaning": "sprites / little spirits (diminutive of spirito)"
+                  "meaning": "sprites"
                 }
               ],
               "grammarNote": "Diminutive 'spiritelli' evoking delicate, darting spirits of the forest."
@@ -3238,7 +3238,7 @@ export const falstaffAct3: Act = {
                   "word": "diavoletti",
                   "lemma": "diavoletto",
                   "pos": "noun",
-                  "meaning": "little devils / imps (diminutive of diavolo)"
+                  "meaning": "little devils"
                 }
               ],
               "grammarNote": "Playful diminutive 'diavoletti' continuing Alice's rhyming inventory of mythical tormentors."
@@ -3266,7 +3266,7 @@ export const falstaffAct3: Act = {
                   "word": "farfarelli",
                   "lemma": "farfarello",
                   "pos": "noun",
-                  "meaning": "mischievous imps / little demons (Dantean demon name)"
+                  "meaning": "mischievous imps"
                 }
               ],
               "grammarNote": "'Farfarello' is a famous imp from Dante's Malebolge in Inferno, used here playfully for masked imps."
@@ -3280,13 +3280,13 @@ export const falstaffAct3: Act = {
                   "word": "camuffato",
                   "lemma": "camuffare",
                   "pos": "adjective",
-                  "meaning": "disguised / camouflaged"
+                  "meaning": "disguised"
                 },
                 {
                   "word": "manto",
                   "lemma": "manto",
                   "pos": "noun",
-                  "meaning": "mantle / cloak"
+                  "meaning": "cloak"
                 },
                 {
                   "word": "corni",
@@ -3306,7 +3306,7 @@ export const falstaffAct3: Act = {
                   "word": "ci scaglieremo",
                   "lemma": "scagliarsi",
                   "pos": "verb",
-                  "meaning": "we shall fling ourselves / pounce (first-person plural future reflexive)"
+                  "meaning": "we shall fling ourselves"
                 },
                 {
                   "word": "tutti",
@@ -3332,7 +3332,7 @@ export const falstaffAct3: Act = {
                   "word": "tempesteremo",
                   "lemma": "tempestare",
                   "pos": "verb",
-                  "meaning": "we shall barrage / pelt / storm upon (future)"
+                  "meaning": "we shall barrage"
                 }
               ],
               "grammarNote": "'Tempestare' portrays a ceaseless hailstorm of pinches, pokes, and jeers aimed at the fat knight."
@@ -3372,7 +3372,7 @@ export const falstaffAct3: Act = {
                   "word": "perversità",
                   "lemma": "perversità",
                   "pos": "noun",
-                  "meaning": "perversity / wicked lust / rogue behavior"
+                  "meaning": "perversity"
                 }
               ],
               "grammarNote": "Alice names Falstaff's comical offense: his brazen attempt to seduce respectable married matrons."
@@ -3386,7 +3386,7 @@ export const falstaffAct3: Act = {
                   "word": "Poi",
                   "lemma": "poi",
                   "pos": "adverb",
-                  "meaning": "then / afterwards"
+                  "meaning": "then"
                 },
                 {
                   "word": "ci smaschereremo",
@@ -3406,19 +3406,19 @@ export const falstaffAct3: Act = {
                   "word": "pria",
                   "lemma": "prima",
                   "pos": "adverb",
-                  "meaning": "before / earlier (poetic/archaic for prima)"
+                  "meaning": "before (prima)"
                 },
                 {
                   "word": "ciel",
                   "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "sky / heaven (apocopic form)"
+                  "meaning": "sky (cielo)"
                 },
                 {
                   "word": "raggiorni",
                   "lemma": "raggiornare",
                   "pos": "verb",
-                  "meaning": "dawns again / becomes day again (impersonal subjunctive)"
+                  "meaning": "dawns again"
                 }
               ],
               "grammarNote": "Poetic 'pria che' followed by present subjunctive 'raggiorni' (impersonal verb for daybreak)."
@@ -3432,13 +3432,13 @@ export const falstaffAct3: Act = {
                   "word": "giuliva",
                   "lemma": "giulivo",
                   "pos": "adjective",
-                  "meaning": "merry / joyful / jubilant"
+                  "meaning": "merry"
                 },
                 {
                   "word": "brigata",
                   "lemma": "brigata",
                   "pos": "noun",
-                  "meaning": "band / company / merry troop"
+                  "meaning": "band"
                 }
               ],
               "grammarNote": "'Giuliva brigata' echoes Boccaccio's Decameron, framing the townspeople as a cheerful community of tricksters."
@@ -3452,7 +3452,7 @@ export const falstaffAct3: Act = {
                   "word": "se ne ritornerà",
                   "lemma": "ritornarsene",
                   "pos": "verb",
-                  "meaning": "shall return / go back home (pronominal verb ritornarsene with clitics si + ne)"
+                  "meaning": "shall go back home"
                 }
               ],
               "grammarNote": "Pronominal reflexive 'ritornarsene' emphasizing a cheerful, satisfying journey back home before dawn."
@@ -3472,7 +3472,7 @@ export const falstaffAct3: Act = {
                   "word": "Vien",
                   "lemma": "venire",
                   "pos": "verb",
-                  "meaning": "comes / approaches (apocopic form of viene)"
+                  "meaning": "comes (viene)"
                 },
                 {
                   "word": "sera",
@@ -3504,7 +3504,7 @@ export const falstaffAct3: Act = {
                   "word": "appuntamento",
                   "lemma": "appuntamento",
                   "pos": "noun",
-                  "meaning": "rendezvous / appointment / meeting"
+                  "meaning": "rendezvous"
                 }
               ],
               "grammarNote": "Alice gives the final rendezvous reminder before the conspirators disband."
@@ -3530,7 +3530,7 @@ export const falstaffAct3: Act = {
                   "word": "quercia",
                   "lemma": "quercia",
                   "pos": "noun",
-                  "meaning": "oak / oak tree"
+                  "meaning": "oak"
                 },
                 {
                   "word": "Herne",
@@ -3556,13 +3556,13 @@ export const falstaffAct3: Act = {
                   "word": "È inteso",
                   "lemma": "essere inteso",
                   "pos": "idiom",
-                  "meaning": "it is agreed / understood"
+                  "meaning": "it is agreed"
                 },
                 {
                   "word": "inteso",
                   "lemma": "intendere",
                   "pos": "adjective",
-                  "meaning": "understood / agreed upon"
+                  "meaning": "agreed upon"
                 }
               ],
               "grammarNote": "Fenton acknowledges the rendezvous instructions."
@@ -3582,13 +3582,13 @@ export const falstaffAct3: Act = {
                   "word": "A meraviglia",
                   "lemma": "a meraviglia",
                   "pos": "idiom",
-                  "meaning": "wonderfully / marvelously / to perfection"
+                  "meaning": "wonderfully"
                 },
                 {
                   "word": "meraviglia",
                   "lemma": "meraviglia",
                   "pos": "noun",
-                  "meaning": "marvel / wonder"
+                  "meaning": "marvel"
                 }
               ],
               "grammarNote": "Idiomatic exclamation 'A meraviglia!' expressing enthusiastic delight with the masquerade plan."
@@ -3608,13 +3608,13 @@ export const falstaffAct3: Act = {
                   "word": "allegro",
                   "lemma": "allegro",
                   "pos": "adjective",
-                  "meaning": "merry / cheerful"
+                  "meaning": "merry"
                 },
                 {
                   "word": "spavento",
                   "lemma": "spavento",
                   "pos": "noun",
-                  "meaning": "fright / scare / spook"
+                  "meaning": "fright"
                 }
               ],
               "grammarNote": "Playful oxymoron ('allegro spavento') summarizing the festive carnival fright awaiting Falstaff."
@@ -3636,7 +3636,7 @@ export const falstaffAct3: Act = {
                   "word": "Addio",
                   "lemma": "addio",
                   "pos": "interjection",
-                  "meaning": "farewell / goodbye"
+                  "meaning": "farewell"
                 }
               ],
               "grammarNote": "The lovers and Alice exchange quick farewells as the meeting breaks up."
@@ -3658,7 +3658,7 @@ export const falstaffAct3: Act = {
                   "word": "Addio",
                   "lemma": "addio",
                   "pos": "interjection",
-                  "meaning": "farewell / goodbye"
+                  "meaning": "farewell"
                 }
               ],
               "grammarNote": "The lovers and Alice exchange quick farewells as the meeting breaks up."
@@ -3687,7 +3687,7 @@ export const falstaffAct3: Act = {
                   "word": "Provvedi",
                   "lemma": "provvedere",
                   "pos": "verb",
-                  "meaning": "provide! / procure! (imperative)"
+                  "meaning": "provide"
                 },
                 {
                   "word": "lanterne",
@@ -3742,7 +3742,7 @@ export const falstaffAct3: Act = {
                   "word": "Non dubitar",
                   "lemma": "dubitare",
                   "pos": "verb",
-                  "meaning": "do not doubt / fear not (negative imperative with apocopic infinitive)"
+                  "meaning": "do not doubt (dubitare)"
                 },
                 {
                   "word": "sposerai",
@@ -3768,7 +3768,7 @@ export const falstaffAct3: Act = {
                   "word": "Rammenti",
                   "lemma": "rammentare",
                   "pos": "verb",
-                  "meaning": "do you remember / recall"
+                  "meaning": "do you remember"
                 },
                 {
                   "word": "bene",
@@ -3780,7 +3780,7 @@ export const falstaffAct3: Act = {
                   "word": "travestimento",
                   "lemma": "travestimento",
                   "pos": "noun",
-                  "meaning": "disguise / costume"
+                  "meaning": "disguise"
                 }
               ],
               "grammarNote": "Ford checks that Caius knows Nannetta's costume details to abduct the correct fairy."
@@ -3800,7 +3800,7 @@ export const falstaffAct3: Act = {
                   "word": "Cinta",
                   "lemma": "cingere",
                   "pos": "adjective",
-                  "meaning": "girdled / crowned"
+                  "meaning": "girdled"
                 },
                 {
                   "word": "rose",
@@ -3824,7 +3824,7 @@ export const falstaffAct3: Act = {
                   "word": "vesta",
                   "lemma": "vesta",
                   "pos": "noun",
-                  "meaning": "gown / dress / robe (variant of veste)"
+                  "meaning": "gown (veste)"
                 }
               ],
               "grammarNote": "Caius recites Nannetta's costume details, unaware that Mrs. Quickly is eavesdropping nearby."
@@ -3880,7 +3880,7 @@ export const falstaffAct3: Act = {
                   "word": "certo",
                   "lemma": "certo",
                   "pos": "adverb",
-                  "meaning": "certainly / of course"
+                  "meaning": "certainly"
                 }
               ],
               "grammarNote": "Meg calls back reassuring Alice."
@@ -3894,7 +3894,7 @@ export const falstaffAct3: Act = {
                   "word": "Né",
                   "lemma": "né",
                   "pos": "conjunction",
-                  "meaning": "nor / neither"
+                  "meaning": "nor"
                 },
                 {
                   "word": "tu",
@@ -3906,7 +3906,7 @@ export const falstaffAct3: Act = {
                   "word": "raganelle",
                   "lemma": "raganella",
                   "pos": "noun",
-                  "meaning": "ratchets / noisemakers (literally tree frogs)"
+                  "meaning": "ratchets"
                 }
               ],
               "grammarNote": "'Raganelle' are wooden ratchets (cog rattles) traditionally used during Holy Week; the conspirators will use them to create terrifying woodland noises."
@@ -3940,7 +3940,7 @@ export const falstaffAct3: Act = {
                   "word": "disposi",
                   "lemma": "disporre",
                   "pos": "verb",
-                  "meaning": "I arranged / set up (passato remoto)"
+                  "meaning": "I arranged"
                 }
               ],
               "grammarNote": "Passato remoto 'disposi'; Ford boasts of laying a foolproof counter-trap to wed his daughter to Caius."
@@ -3954,19 +3954,19 @@ export const falstaffAct3: Act = {
                   "word": "rete",
                   "lemma": "rete",
                   "pos": "noun",
-                  "meaning": "net / snare / trap"
+                  "meaning": "net"
                 },
                 {
                   "word": "Sul finir",
                   "lemma": "finire",
                   "pos": "idiom",
-                  "meaning": "towards the end / near the close (substantivized apocopic infinitive)"
+                  "meaning": "near the end (finire)"
                 },
                 {
                   "word": "festa",
                   "lemma": "festa",
                   "pos": "noun",
-                  "meaning": "festival / masquerade / revelry"
+                  "meaning": "festival"
                 }
               ],
               "grammarNote": "Hunting snare metaphor ('rete mia'); Ford explains the timing for the surprise wedding."
@@ -3992,7 +3992,7 @@ export const falstaffAct3: Act = {
                   "word": "ricoperto",
                   "lemma": "ricoprire",
                   "pos": "adjective",
-                  "meaning": "covered / masked / concealed"
+                  "meaning": "covered"
                 }
               ],
               "grammarNote": "Ford instructs Dr. Caius to bring his masked bride forward at the conclusion of the masque."
@@ -4018,13 +4018,13 @@ export const falstaffAct3: Act = {
                   "word": "mantel",
                   "lemma": "mantello",
                   "pos": "noun",
-                  "meaning": "cloak / mantle (apocopic form)"
+                  "meaning": "cloak (mantello)"
                 },
                 {
                   "word": "fantesco",
                   "lemma": "fantesco",
                   "pos": "adjective",
-                  "meaning": "servant-like / of a servant / menial"
+                  "meaning": "of a servant"
                 }
               ],
               "grammarNote": "Dr. Caius is instructed to wear a servant's cowl ('mantel fantesco') while Nannetta wears her white fairy veil."
@@ -4044,7 +4044,7 @@ export const falstaffAct3: Act = {
                   "word": "sposi",
                   "lemma": "sposo",
                   "pos": "noun",
-                  "meaning": "spouses / newlyweds / bride and groom"
+                  "meaning": "spouses"
                 }
               ],
               "grammarNote": "Ford promises to bestow a formal paternal blessing over the masked couple, legally and spiritually sealing their marriage."
@@ -4066,7 +4066,7 @@ export const falstaffAct3: Act = {
                   "word": "Siam d'accordo",
                   "lemma": "essere d'accordo",
                   "pos": "idiom",
-                  "meaning": "we are agreed / we are in accord"
+                  "meaning": "we are agreed"
                 },
                 {
                   "word": "Siam",
@@ -4078,7 +4078,7 @@ export const falstaffAct3: Act = {
                   "word": "accordo",
                   "lemma": "accordo",
                   "pos": "noun",
-                  "meaning": "agreement / accord"
+                  "meaning": "agreement"
                 }
               ],
               "grammarNote": "Dr. Caius eagerly seals the illicit pact and exits."
@@ -4113,7 +4113,7 @@ export const falstaffAct3: Act = {
                   "word": "Ohè",
                   "lemma": "ohè",
                   "pos": "interjection",
-                  "meaning": "hey! / hallo!"
+                  "meaning": "hey"
                 }
               ],
               "grammarNote": "Mrs. Quickly, having overheard Ford's plot to marry Nannetta to Dr. Caius, bursts out calling urgently for Nannetta."
@@ -4133,7 +4133,7 @@ export const falstaffAct3: Act = {
                   "word": "Ohè",
                   "lemma": "ohè",
                   "pos": "interjection",
-                  "meaning": "hey! / hallo!"
+                  "meaning": "hey"
                 }
               ],
               "grammarNote": "Quickly calls into the wings with breathless urgency."
@@ -4155,7 +4155,7 @@ export const falstaffAct3: Act = {
                   "word": "Che c'è",
                   "lemma": "che c'è",
                   "pos": "idiom",
-                  "meaning": "what is it? / what is the matter?"
+                  "meaning": "what is it"
                 },
                 {
                   "word": "c'è",
@@ -4183,7 +4183,7 @@ export const falstaffAct3: Act = {
                   "word": "Prepara",
                   "lemma": "preparare",
                   "pos": "verb",
-                  "meaning": "prepare! / get ready! (imperative)"
+                  "meaning": "prepare"
                 },
                 {
                   "word": "canzone",
@@ -4221,7 +4221,7 @@ export const falstaffAct3: Act = {
                   "word": "preparata",
                   "lemma": "preparare",
                   "pos": "adjective",
-                  "meaning": "prepared / ready"
+                  "meaning": "prepared"
                 }
               ],
               "grammarNote": "Nannetta assures Quickly that her song is ready."
@@ -4249,7 +4249,7 @@ export const falstaffAct3: Act = {
                   "word": "non tardar",
                   "lemma": "tardare",
                   "pos": "verb",
-                  "meaning": "do not delay! / do not tarry! (negative imperative with apocopic infinitive)"
+                  "meaning": "do not delay (tardare)"
                 }
               ],
               "grammarNote": "Negative imperative 'non tardar' (non + apocopic infinitive); Alice urges Quickly not to lose a moment in organizing the counter-plot."
@@ -4271,13 +4271,13 @@ export const falstaffAct3: Act = {
                   "word": "Chi",
                   "lemma": "chi",
                   "pos": "pronoun",
-                  "meaning": "whoever / he who (relative pronoun)"
+                  "meaning": "whoever"
                 },
                 {
                   "word": "prima",
                   "lemma": "prima",
                   "pos": "adverb",
-                  "meaning": "first / earlier"
+                  "meaning": "first"
                 },
                 {
                   "word": "arriva",
@@ -4325,13 +4325,13 @@ export const falstaffAct3: Act = {
                   "word": "canto",
                   "lemma": "canto",
                   "pos": "noun",
-                  "meaning": "song / singing"
+                  "meaning": "song"
                 },
                 {
                   "word": "estasiato",
                   "lemma": "estasiato",
                   "pos": "adjective",
-                  "meaning": "ecstatic / enraptured"
+                  "meaning": "ecstatic"
                 },
                 {
                   "word": "vola",
@@ -4351,7 +4351,7 @@ export const falstaffAct3: Act = {
                   "word": "pe'",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "through / across (poetic contraction of per i)"
+                  "meaning": "through (per i)"
                 },
                 {
                   "word": "silenzi",
@@ -4363,7 +4363,7 @@ export const falstaffAct3: Act = {
                   "word": "notturni",
                   "lemma": "notturno",
                   "pos": "adjective",
-                  "meaning": "nocturnal / night"
+                  "meaning": "night"
                 },
                 {
                   "word": "va",
@@ -4375,7 +4375,7 @@ export const falstaffAct3: Act = {
                   "word": "lontano",
                   "lemma": "lontano",
                   "pos": "adverb",
-                  "meaning": "far / far away"
+                  "meaning": "far"
                 }
               ],
               "grammarNote": "The archaic contraction 'pe'' (per i) introduces the nocturnal forest setting as Fenton's voice travels through the atmospheric silence."
@@ -4389,13 +4389,13 @@ export const falstaffAct3: Act = {
                   "word": "alfin",
                   "lemma": "al fine",
                   "pos": "adverb",
-                  "meaning": "at last / finally (shortened form of alfine)"
+                  "meaning": "at last (alfine)"
                 },
                 {
                   "word": "ritrova",
                   "lemma": "ritrovare",
                   "pos": "verb",
-                  "meaning": "finds again / discovers (3rd sing. pres.)"
+                  "meaning": "finds"
                 },
                 {
                   "word": "labbro",
@@ -4421,13 +4421,13 @@ export const falstaffAct3: Act = {
                   "word": "risponde",
                   "lemma": "rispondere",
                   "pos": "verb",
-                  "meaning": "responds / answers (3rd sing. pres.)"
+                  "meaning": "responds"
                 },
                 {
                   "word": "gli",
                   "lemma": "gli",
                   "pos": "pronoun",
-                  "meaning": "to it / to him (indirect object pronoun)"
+                  "meaning": "to it"
                 },
                 {
                   "word": "co'",
@@ -4439,7 +4439,7 @@ export const falstaffAct3: Act = {
                   "word": "parola",
                   "lemma": "parola",
                   "pos": "noun",
-                  "meaning": "word / speech"
+                  "meaning": "word"
                 }
               ],
               "grammarNote": "The vocal echo completes the sonnet's first quatrain (vola / lontano / umano / parola), creating an interactive vocal dialogue between separated lovers."
@@ -4453,25 +4453,25 @@ export const falstaffAct3: Act = {
                   "word": "Allor",
                   "lemma": "allora",
                   "pos": "adverb",
-                  "meaning": "then / at that time (shortened form of allora)"
+                  "meaning": "then (allora)"
                 },
                 {
                   "word": "nota",
                   "lemma": "nota",
                   "pos": "noun",
-                  "meaning": "note / musical tone"
+                  "meaning": "note"
                 },
                 {
                   "word": "più",
                   "lemma": "più",
                   "pos": "adverb",
-                  "meaning": "more / longer"
+                  "meaning": "no longer (non più)"
                 },
                 {
                   "word": "sola",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone / solitary (fem. sing.)"
+                  "meaning": "alone"
                 }
               ],
               "grammarNote": "Beginning the second quatrain, Fenton describes the metaphysical transformation when a solitary melody harmonizes with a responsive partner."
@@ -4485,25 +4485,25 @@ export const falstaffAct3: Act = {
                   "word": "vibra",
                   "lemma": "vibrare",
                   "pos": "verb",
-                  "meaning": "vibrates / resonates (3rd sing. pres.)"
+                  "meaning": "vibrates"
                 },
                 {
                   "word": "gioia",
                   "lemma": "gioia",
                   "pos": "noun",
-                  "meaning": "joy / delight"
+                  "meaning": "joy"
                 },
                 {
                   "word": "accordo",
                   "lemma": "accordo",
                   "pos": "noun",
-                  "meaning": "chord / harmony / agreement"
+                  "meaning": "chord"
                 },
                 {
                   "word": "arcano",
                   "lemma": "arcano",
                   "pos": "adjective",
-                  "meaning": "mysterious / secret / arcane"
+                  "meaning": "mysterious"
                 }
               ],
               "grammarNote": "Boito's lyric blends musical terminology ('accordo') with mystical imagery ('arcano'), depicting spiritual resonance between lovers."
@@ -4517,19 +4517,19 @@ export const falstaffAct3: Act = {
                   "word": "innamorando",
                   "lemma": "innamorare",
                   "pos": "verb",
-                  "meaning": "enamoring / making fall in love (gerund)"
+                  "meaning": "making fall in love"
                 },
                 {
                   "word": "aer",
                   "lemma": "aere",
                   "pos": "noun",
-                  "meaning": "air / atmosphere (poetic shortening)"
+                  "meaning": "air (aere)"
                 },
                 {
                   "word": "antelucano",
                   "lemma": "antelucano",
                   "pos": "adjective",
-                  "meaning": "pre-dawn / before dawn (Latinate)"
+                  "meaning": "pre-dawn"
                 }
               ],
               "grammarNote": "The gerund 'innamorando' governs the rare Latinate adjective 'antelucano' (ante lucem, before daybreak), highlighting Boito's sophisticated Scapigliatura vocabulary."
@@ -4549,13 +4549,13 @@ export const falstaffAct3: Act = {
                   "word": "fonte",
                   "lemma": "fonte",
                   "pos": "noun",
-                  "meaning": "source / spring / fountain"
+                  "meaning": "source"
                 },
                 {
                   "word": "rivola",
                   "lemma": "rivolare",
                   "pos": "verb",
-                  "meaning": "flies back / returns flying (3rd sing. pres.)"
+                  "meaning": "flies back"
                 }
               ],
               "grammarNote": "Closing the octet with the rhyme 'rivola' (echoing 'vola' and 'sola'), the melody returns enriched by the beloved's voice like water returning to its source."
@@ -4569,13 +4569,13 @@ export const falstaffAct3: Act = {
                   "word": "Quivi",
                   "lemma": "quivi",
                   "pos": "adverb",
-                  "meaning": "there / in that place (literary)"
+                  "meaning": "there"
                 },
                 {
                   "word": "ripiglia",
                   "lemma": "ripigliare",
                   "pos": "verb",
-                  "meaning": "resumes / takes up again (3rd sing. pres.)"
+                  "meaning": "resumes"
                 },
                 {
                   "word": "suon",
@@ -4587,7 +4587,7 @@ export const falstaffAct3: Act = {
                   "word": "cura",
                   "lemma": "cura",
                   "pos": "noun",
-                  "meaning": "care / longing / concern (Latinate cura)"
+                  "meaning": "longing"
                 }
               ],
               "grammarNote": "The volta (turn) of the sonnet begins the sestet with 'Quivi ripiglia suon'; 'cura' carries classical Latin connotations of anxious love-longing."
@@ -4601,7 +4601,7 @@ export const falstaffAct3: Act = {
                   "word": "tende",
                   "lemma": "tendere",
                   "pos": "verb",
-                  "meaning": "aims / tends / strives (3rd sing. pres.)"
+                  "meaning": "aims"
                 },
                 {
                   "word": "sempre",
@@ -4613,13 +4613,13 @@ export const falstaffAct3: Act = {
                   "word": "unir",
                   "lemma": "unire",
                   "pos": "verb",
-                  "meaning": "to unite / join (shortened form of unire)"
+                  "meaning": "to unite (unire)"
                 },
                 {
                   "word": "disuna",
                   "lemma": "disunare",
                   "pos": "verb",
-                  "meaning": "separates / disunites (3rd sing. pres.)"
+                  "meaning": "separates"
                 }
               ],
               "grammarNote": "Clever wordplay contrasting 'unir' and 'disuna' (to unite vs. to disunite), expressing how love-song continually strives to reconcile divided lovers."
@@ -4633,7 +4633,7 @@ export const falstaffAct3: Act = {
                   "word": "Così",
                   "lemma": "così",
                   "pos": "adverb",
-                  "meaning": "thus / so"
+                  "meaning": "thus"
                 },
                 {
                   "word": "baciai",
@@ -4645,13 +4645,13 @@ export const falstaffAct3: Act = {
                   "word": "disiata",
                   "lemma": "disiato",
                   "pos": "adjective",
-                  "meaning": "desired / longed-for (archaic/poetic)"
+                  "meaning": "desired"
                 },
                 {
                   "word": "bocca",
                   "lemma": "bocca",
                   "pos": "noun",
-                  "meaning": "mouth / lips"
+                  "meaning": "mouth"
                 }
               ],
               "grammarNote": "Passionate culmination of Fenton's sonnet: the abstract wandering song crystallizes into the physical remembrance of kissing Nannetta's mouth."
@@ -4689,7 +4689,7 @@ export const falstaffAct3: Act = {
                   "word": "ventura",
                   "lemma": "ventura",
                   "pos": "noun",
-                  "meaning": "fortune / luck / fresh charm"
+                  "meaning": "good fortune"
                 }
               ],
               "grammarNote": "Fenton quotes the first half of Boccaccio's famous aphorism from Decameron (II, 7): 'Bocca baciata non perde ventura...'"
@@ -4711,19 +4711,19 @@ export const falstaffAct3: Act = {
                   "word": "Anzi",
                   "lemma": "anzi",
                   "pos": "conjunction",
-                  "meaning": "on the contrary / rather"
+                  "meaning": "rather"
                 },
                 {
                   "word": "rinnova",
                   "lemma": "rinnovare",
                   "pos": "verb",
-                  "meaning": "renews / refreshes (3rd sing. pres.)"
+                  "meaning": "renews itself"
                 },
                 {
                   "word": "come",
                   "lemma": "come",
                   "pos": "conjunction",
-                  "meaning": "as / like"
+                  "meaning": "as"
                 },
                 {
                   "word": "fa",
@@ -4804,7 +4804,7 @@ export const falstaffAct3: Act = {
                   "word": "Nossignore",
                   "lemma": "nossignore",
                   "pos": "interjection",
-                  "meaning": "no sir / by no means"
+                  "meaning": "no sir"
                 },
                 {
                   "word": "Tu",
@@ -4816,7 +4816,7 @@ export const falstaffAct3: Act = {
                   "word": "indossa",
                   "lemma": "indossare",
                   "pos": "verb",
-                  "meaning": "put on / don (imperative 2nd sing.)"
+                  "meaning": "put on"
                 },
                 {
                   "word": "questa",
@@ -4828,7 +4828,7 @@ export const falstaffAct3: Act = {
                   "word": "cappa",
                   "lemma": "cappa",
                   "pos": "noun",
-                  "meaning": "cloak / monk's cowl"
+                  "meaning": "cloak"
                 }
               ],
               "grammarNote": "Alice abruptly bursts in on Fenton and Nannetta's romantic reverie with a pragmatic command, thrusting a disguise into Fenton's hands."
@@ -4856,19 +4856,19 @@ export const falstaffAct3: Act = {
                   "word": "vuol",
                   "lemma": "volere",
                   "pos": "verb",
-                  "meaning": "wants / means (shortened form of vuole)"
+                  "meaning": "means (vuol dire)"
                 },
                 {
                   "word": "dir",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "to say / mean (shortened form of dire)"
+                  "meaning": "to mean (dire)"
                 },
                 {
                   "word": "ciò",
                   "lemma": "ciò",
                   "pos": "pronoun",
-                  "meaning": "this / that (demonstrative)"
+                  "meaning": "this"
                 }
               ],
               "grammarNote": "Fenton is startled and bewildered by Alice's sudden stage-managing, asking for an explanation of the monk's habit."
@@ -4896,7 +4896,7 @@ export const falstaffAct3: Act = {
                   "word": "fare",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "to do / to be done / handle"
+                  "meaning": "to be handled"
                 }
               ],
               "grammarNote": "Nannetta tells Fenton to submit quietly to the women's styling ('lasciati fare' is an idiomatic formula meaning 'let us take care of it / don't resist')."
@@ -4918,7 +4918,7 @@ export const falstaffAct3: Act = {
                   "word": "Allaccia",
                   "lemma": "allacciare",
                   "pos": "verb",
-                  "meaning": "fasten / tie / lace up (imperative 2nd sing.)"
+                  "meaning": "fasten"
                 }
               ],
               "grammarNote": "A clipped, brisk imperative from Alice instructing Nannetta or Fenton to tie the cords of the monastic cowl."
@@ -4940,13 +4940,13 @@ export const falstaffAct3: Act = {
                   "word": "fraticel",
                   "lemma": "fraticello",
                   "pos": "noun",
-                  "meaning": "little friar / young monk (diminutive shortened form)"
+                  "meaning": "little friar (fraticello)"
                 },
                 {
                   "word": "sgusciato",
                   "lemma": "sgusciare",
                   "pos": "verb",
-                  "meaning": "slipped out / hatched / escaped (past participle)"
+                  "meaning": "slipped out"
                 },
                 {
                   "word": "dalla",
@@ -4958,7 +4958,7 @@ export const falstaffAct3: Act = {
                   "word": "trappa",
                   "lemma": "trappa",
                   "pos": "noun",
-                  "meaning": "Trappist monastery / La Trappe"
+                  "meaning": "Trappist monastery"
                 }
               ],
               "grammarNote": "Nannetta playfully teases Fenton in his monk costume: 'sgusciato dalla trappa' evokes an escapee from the notoriously silent, austere Trappist order."
@@ -4980,7 +4980,7 @@ export const falstaffAct3: Act = {
                   "word": "tradimento",
                   "lemma": "tradimento",
                   "pos": "noun",
-                  "meaning": "betrayal / treachery"
+                  "meaning": "betrayal"
                 },
                 {
                   "word": "Ford",
@@ -4992,7 +4992,7 @@ export const falstaffAct3: Act = {
                   "word": "ne",
                   "lemma": "ne",
                   "pos": "pronoun",
-                  "meaning": "us / to us (archaic/literary clitic pronoun equivalent to ci)"
+                  "meaning": "us"
                 },
                 {
                   "word": "minaccia",
@@ -5012,19 +5012,19 @@ export const falstaffAct3: Act = {
                   "word": "tornar",
                   "lemma": "tornare",
                   "pos": "verb",
-                  "meaning": "to turn / redound (shortened form of tornare)"
+                  "meaning": "to turn (tornare)"
                 },
                 {
                   "word": "deve",
                   "lemma": "dovere",
                   "pos": "verb",
-                  "meaning": "must / ought to (3rd sing. pres.)"
+                  "meaning": "must"
                 },
                 {
                   "word": "scorno",
                   "lemma": "scorno",
                   "pos": "noun",
-                  "meaning": "shame / scorn / humiliation"
+                  "meaning": "shame"
                 },
                 {
                   "word": "nostro",
@@ -5036,7 +5036,7 @@ export const falstaffAct3: Act = {
                   "word": "aiuto",
                   "lemma": "aiuto",
                   "pos": "noun",
-                  "meaning": "aid / help"
+                  "meaning": "aid"
                 }
               ],
               "grammarNote": "Alice outlines her comic counter-plot: Ford's patriarchal scheme will rebound upon him in public mockery ('scorno'), clearing the path for Fenton and Nannetta."
@@ -5082,13 +5082,13 @@ export const falstaffAct3: Act = {
                   "word": "presto",
                   "lemma": "presto",
                   "pos": "adverb",
-                  "meaning": "quickly / promptly"
+                  "meaning": "quickly"
                 },
                 {
                   "word": "muto",
                   "lemma": "muto",
                   "pos": "adjective",
-                  "meaning": "silent / mute"
+                  "meaning": "silently"
                 }
               ],
               "grammarNote": "Alice brooks no delays; she orders unquestioning obedience and silence to maintain operational secrecy in the park."
@@ -5102,25 +5102,25 @@ export const falstaffAct3: Act = {
                   "word": "occasïone",
                   "lemma": "occasione",
                   "pos": "noun",
-                  "meaning": "opportunity / occasion (with diaeresis)"
+                  "meaning": "opportunity"
                 },
                 {
                   "word": "come",
                   "lemma": "come",
                   "pos": "conjunction",
-                  "meaning": "as soon as / when"
+                  "meaning": "as soon as"
                 },
                 {
                   "word": "viene",
                   "lemma": "venire",
                   "pos": "verb",
-                  "meaning": "comes / arrives (3rd sing. pres.)"
+                  "meaning": "arrives"
                 },
                 {
                   "word": "scappa",
                   "lemma": "scappare",
                   "pos": "verb",
-                  "meaning": "runs away / escapes (3rd sing. pres.)"
+                  "meaning": "flees"
                 }
               ],
               "grammarNote": "Proverbial wisdom personifying Opportunity (Occasio) as a fleeting moment that must be seized instantly before it vanishes."
@@ -5142,7 +5142,7 @@ export const falstaffAct3: Act = {
                   "word": "Chi",
                   "lemma": "chi",
                   "pos": "pronoun",
-                  "meaning": "whom / who (interrogative pronoun)"
+                  "meaning": "whom"
                 },
                 {
                   "word": "vestirai",
@@ -5154,13 +5154,13 @@ export const falstaffAct3: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "as / in the guise of"
+                  "meaning": "as"
                 },
                 {
                   "word": "finta",
                   "lemma": "finto",
                   "pos": "adjective",
-                  "meaning": "fake / sham / false"
+                  "meaning": "sham"
                 },
                 {
                   "word": "sposa",
@@ -5186,13 +5186,13 @@ export const falstaffAct3: Act = {
                   "word": "Un",
                   "lemma": "uno",
                   "pos": "adjective",
-                  "meaning": "a / an (indefinite article)"
+                  "meaning": "a"
                 },
                 {
                   "word": "gaio",
                   "lemma": "gaio",
                   "pos": "adjective",
-                  "meaning": "cheerful / merry / gay"
+                  "meaning": "cheerful"
                 }
               ],
               "grammarNote": "Quickly begins describing the surrogate bride with an enjambment, emphasizing the lively irony of the replacement."
@@ -5206,25 +5206,25 @@ export const falstaffAct3: Act = {
                   "word": "ladron",
                   "lemma": "ladrone",
                   "pos": "noun",
-                  "meaning": "thief / rogue (shortened form of ladrone)"
+                  "meaning": "rogue (ladrone)"
                 },
                 {
                   "word": "nasuto",
                   "lemma": "nasuto",
                   "pos": "adjective",
-                  "meaning": "big-nosed / long-nosed"
+                  "meaning": "big-nosed"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
                   "pos": "pronoun",
-                  "meaning": "who / that (relative pronoun)"
+                  "meaning": "who"
                 },
                 {
                   "word": "aborre",
                   "lemma": "aborrire",
                   "pos": "verb",
-                  "meaning": "abhors / detests (3rd sing. pres.)"
+                  "meaning": "abhors"
                 },
                 {
                   "word": "Cajo",
@@ -5258,7 +5258,7 @@ export const falstaffAct3: Act = {
                   "word": "folletti",
                   "lemma": "folletto",
                   "pos": "noun",
-                  "meaning": "goblins / elves / imps"
+                  "meaning": "goblins"
                 },
                 {
                   "word": "lungo",
@@ -5270,7 +5270,7 @@ export const falstaffAct3: Act = {
                   "word": "fosso",
                   "lemma": "fosso",
                   "pos": "noun",
-                  "meaning": "ditch / trench"
+                  "meaning": "ditch"
                 }
               ],
               "grammarNote": "Meg arrives confirming tactical readiness: the children disguised as spirits and imps ('folletti') are stationed along the ditch in ambush."
@@ -5290,7 +5290,7 @@ export const falstaffAct3: Act = {
                   "word": "pronte",
                   "lemma": "pronto",
                   "pos": "adjective",
-                  "meaning": "ready / prepared (fem. plur.)"
+                  "meaning": "ready"
                 }
               ],
               "grammarNote": "Meg reports that all conspirators are primed and in position for Falstaff's midnight rendezvous."
@@ -5312,19 +5312,19 @@ export const falstaffAct3: Act = {
                   "word": "Zitto",
                   "lemma": "zitto",
                   "pos": "interjection",
-                  "meaning": "quiet / hush"
+                  "meaning": "quiet"
                 },
                 {
                   "word": "Viene",
                   "lemma": "venire",
                   "pos": "verb",
-                  "meaning": "comes / is coming (3rd sing. pres.)"
+                  "meaning": "is coming"
                 },
                 {
                   "word": "pezzo grosso",
                   "lemma": "pezzo grosso",
                   "pos": "idiom",
-                  "meaning": "big shot / VIP (with pun on Falstaff's bulk)"
+                  "meaning": "big shot"
                 }
               ],
               "grammarNote": "Alice alerts everyone to Falstaff's arrival using the idiom 'pezzo grosso' (bigwig / big shot), a delicious double entendre mocking Falstaff's immense physical girth."
@@ -5338,7 +5338,7 @@ export const falstaffAct3: Act = {
                   "word": "Via",
                   "lemma": "via",
                   "pos": "interjection",
-                  "meaning": "away / off with you / scatter"
+                  "meaning": "away"
                 }
               ],
               "grammarNote": "Alice gives the signal to scatter and take cover before Falstaff reaches Herne's Oak."
@@ -5360,13 +5360,13 @@ export const falstaffAct3: Act = {
                   "word": "corna",
                   "lemma": "corno",
                   "pos": "noun",
-                  "meaning": "horns / antlers (fem. plur. of corno)"
+                  "meaning": "horns"
                 },
                 {
                   "word": "cervo",
                   "lemma": "cervo",
                   "pos": "noun",
-                  "meaning": "stag / deer"
+                  "meaning": "stag"
                 },
                 {
                   "word": "testa",
@@ -5378,13 +5378,13 @@ export const falstaffAct3: Act = {
                   "word": "avviluppato",
                   "lemma": "avviluppare",
                   "pos": "verb",
-                  "meaning": "wrapped / swathed (past participle)"
+                  "meaning": "wrapped"
                 },
                 {
                   "word": "ampio",
                   "lemma": "ampio",
                   "pos": "adjective",
-                  "meaning": "wide / ample"
+                  "meaning": "wide"
                 }
               ],
               "grammarNote": "Stage direction detailing Falstaff's grotesque mythical costume as Herne the Hunter, wearing massive antlers and wrapped in a heavy mantle."
@@ -5398,31 +5398,31 @@ export const falstaffAct3: Act = {
                   "word": "mantello",
                   "lemma": "mantello",
                   "pos": "noun",
-                  "meaning": "cloak / mantle"
+                  "meaning": "cloak"
                 },
                 {
                   "word": "Poi",
                   "lemma": "poi",
                   "pos": "adverb",
-                  "meaning": "then / afterwards"
+                  "meaning": "then"
                 },
                 {
                   "word": "Mentre",
                   "lemma": "mentre",
                   "pos": "conjunction",
-                  "meaning": "while / as"
+                  "meaning": "as"
                 },
                 {
                   "word": "scena",
                   "lemma": "scena",
                   "pos": "noun",
-                  "meaning": "scene / stage"
+                  "meaning": "stage"
                 },
                 {
                   "word": "suona",
                   "lemma": "suonare",
                   "pos": "verb",
-                  "meaning": "sounds / strikes (3rd sing. pres.)"
+                  "meaning": "strikes"
                 }
               ],
               "grammarNote": "Stage direction tracking the sequence of characters entering the moonlit clearing as the distant Windsor chimes strike midnight."
@@ -5474,7 +5474,7 @@ export const falstaffAct3: Act = {
                   "word": "botte",
                   "lemma": "botta",
                   "pos": "noun",
-                  "meaning": "strokes / blows / bell chimes (fem. plur.)"
+                  "meaning": "strokes"
                 }
               ],
               "grammarNote": "Falstaff counts the eerie bell tolls echoing through Windsor Forest with comic nervous suspense."
@@ -5526,13 +5526,13 @@ export const falstaffAct3: Act = {
                   "word": "quercia",
                   "lemma": "quercia",
                   "pos": "noun",
-                  "meaning": "oak / Herne's Oak"
+                  "meaning": "oak"
                 },
                 {
                   "word": "Numi",
                   "lemma": "nume",
                   "pos": "noun",
-                  "meaning": "gods / deities (vocative plural)"
+                  "meaning": "gods"
                 },
                 {
                   "word": "proteggetemi",
@@ -5544,7 +5544,7 @@ export const falstaffAct3: Act = {
                   "word": "Giove",
                   "lemma": "Giove",
                   "pos": "noun",
-                  "meaning": "Jove / Jupiter"
+                  "meaning": "Jove"
                 }
               ],
               "grammarNote": "Arriving beneath Herne's Oak, Falstaff invokes the pagan gods in a direct homage to Shakespeare's Merry Wives of Windsor (Act V, scene 5)."
@@ -5582,7 +5582,7 @@ export const falstaffAct3: Act = {
                   "word": "bove",
                   "lemma": "bove",
                   "pos": "noun",
-                  "meaning": "ox / bull (literary form of bue)"
+                  "meaning": "ox (bue)"
                 }
               ],
               "grammarNote": "Falstaff rationalizes his ridiculous animal disguise by citing Jupiter's mythical metamorphosis into a bull to seduce Europa."
@@ -5596,7 +5596,7 @@ export const falstaffAct3: Act = {
                   "word": "portasti",
                   "lemma": "portare",
                   "pos": "verb",
-                  "meaning": "you wore / bore (2nd sing. passato remoto)"
+                  "meaning": "you wore"
                 },
                 {
                   "word": "corna",
@@ -5608,7 +5608,7 @@ export const falstaffAct3: Act = {
                   "word": "numi",
                   "lemma": "nume",
                   "pos": "noun",
-                  "meaning": "gods / divinities"
+                  "meaning": "gods"
                 },
                 {
                   "word": "insegnan",
@@ -5620,7 +5620,7 @@ export const falstaffAct3: Act = {
                   "word": "modestia",
                   "lemma": "modestia",
                   "pos": "noun",
-                  "meaning": "modesty / humility"
+                  "meaning": "modesty"
                 }
               ],
               "grammarNote": "Hilarious comic theology: if Jupiter himself wore cuckold's horns for lust, mortal men should modestly embrace humiliation in the service of passion."
@@ -5640,7 +5640,7 @@ export const falstaffAct3: Act = {
                   "word": "metamorfosa",
                   "lemma": "metamorfosare",
                   "pos": "verb",
-                  "meaning": "metamorphoses / transforms (3rd sing. pres.)"
+                  "meaning": "metamorphoses"
                 },
                 {
                   "word": "uom",
@@ -5652,7 +5652,7 @@ export const falstaffAct3: Act = {
                   "word": "bestia",
                   "lemma": "bestia",
                   "pos": "noun",
-                  "meaning": "beast / animal"
+                  "meaning": "beast"
                 }
               ],
               "grammarNote": "Translation of Shakespeare's line: 'O powerful love! that, in some respects, makes a beast a man; in some other, a man a beast.'"
@@ -5680,13 +5680,13 @@ export const falstaffAct3: Act = {
                   "word": "soave",
                   "lemma": "soave",
                   "pos": "adjective",
-                  "meaning": "sweet / gentle / soft"
+                  "meaning": "gentle"
                 },
                 {
                   "word": "passo",
                   "lemma": "passo",
                   "pos": "noun",
-                  "meaning": "step / footstep"
+                  "meaning": "step"
                 }
               ],
               "grammarNote": "Falstaff detects rustling footsteps approaching in the dark wood and anticipates his amorous rendezvous."
@@ -5765,7 +5765,7 @@ export const falstaffAct3: Act = {
                   "word": "infiamma",
                   "lemma": "infiammare",
                   "pos": "verb",
-                  "meaning": "inflames / sets ablaze (3rd sing. pres.)"
+                  "meaning": "sets me on fire"
                 }
               ],
               "grammarNote": "Falstaff's ardent summons expressing his swelling, comical passion ('l'amor m'infiamma')."
@@ -5825,7 +5825,7 @@ export const falstaffAct3: Act = {
                   "word": "dama",
                   "lemma": "dama",
                   "pos": "noun",
-                  "meaning": "lady / noblewoman"
+                  "meaning": "lady"
                 }
               ],
               "grammarNote": "First half of Boito's ingenious bilingual wordplay on Shakespeare's doe / lady: 'Sei la mia dama' / 'Sei la mia damma'."
@@ -5879,7 +5879,7 @@ export const falstaffAct3: Act = {
                   "word": "damma",
                   "lemma": "damma",
                   "pos": "noun",
-                  "meaning": "doe / fallow deer (archaic literary form of daino)"
+                  "meaning": "doe (daino)"
                 }
               ],
               "grammarNote": "Boito's pun: 'dama' (lady) pairs with 'damma' (female deer / doe), echoing Shakespeare's 'My doe with the black scut!' (Merry Wives V.5)."
@@ -5899,7 +5899,7 @@ export const falstaffAct3: Act = {
                   "word": "sfavillante",
                   "lemma": "sfavillante",
                   "pos": "adjective",
-                  "meaning": "sparkling / glittering / blazing"
+                  "meaning": "sparkling"
                 },
                 {
                   "word": "amor",
@@ -5939,13 +5939,13 @@ export const falstaffAct3: Act = {
                   "word": "fremo",
                   "lemma": "fremere",
                   "pos": "verb",
-                  "meaning": "I quiver / tremble / rage (1st sing. pres.)"
+                  "meaning": "I shudder"
                 },
                 {
                   "word": "fervo",
                   "lemma": "fervere",
                   "pos": "verb",
-                  "meaning": "I boil / glow / burn with zeal (1st sing. pres.)"
+                  "meaning": "I boil"
                 }
               ],
               "grammarNote": "Falstaff uses twin alliterative Latinate verbs ('fremo e fervo') to express his boiling carnal agitation."
@@ -6005,7 +6005,7 @@ export const falstaffAct3: Act = {
                   "word": "servo",
                   "lemma": "servo",
                   "pos": "noun",
-                  "meaning": "servant / slave"
+                  "meaning": "servant"
                 }
               ],
               "grammarNote": "Courtly devotion rhyming with 'fervo' and leading up to the beast pun 'cervo'."
@@ -6019,13 +6019,13 @@ export const falstaffAct3: Act = {
                   "word": "cervo",
                   "lemma": "cervo",
                   "pos": "noun",
-                  "meaning": "stag / hart"
+                  "meaning": "stag"
                 },
                 {
                   "word": "imbizzarrito",
                   "lemma": "imbizzarrire",
                   "pos": "adjective",
-                  "meaning": "frenzied / enraged / run wild (past participle as adj.)"
+                  "meaning": "run wild"
                 },
                 {
                   "word": "or",
@@ -6057,7 +6057,7 @@ export const falstaffAct3: Act = {
                   "word": "rafani",
                   "lemma": "rafano",
                   "pos": "noun",
-                  "meaning": "horseradishes / radishes"
+                  "meaning": "radishes"
                 },
                 {
                   "word": "finocchi",
@@ -6083,7 +6083,7 @@ export const falstaffAct3: Act = {
                   "word": "pastura",
                   "lemma": "pastura",
                   "pos": "noun",
-                  "meaning": "pasture / grazing / food for beasts"
+                  "meaning": "pasture"
                 }
               ],
               "grammarNote": "Subjunctive 'sian' continues Falstaff's animalistic fantasy of grazing upon wild forest herbs as an antlered buck."
@@ -6097,7 +6097,7 @@ export const falstaffAct3: Act = {
                   "word": "trabocchi",
                   "lemma": "traboccare",
                   "pos": "verb",
-                  "meaning": "let overflow / spill over (3rd sing. pres. subjunctive)"
+                  "meaning": "let overflow"
                 }
               ],
               "grammarNote": "Falstaff reaches an ecstatic climax of lustful appetite, demanding boundless romantic indulgence."
@@ -6117,7 +6117,7 @@ export const falstaffAct3: Act = {
                   "word": "soli",
                   "lemma": "solo",
                   "pos": "adjective",
-                  "meaning": "alone / by ourselves (masc. plur.)"
+                  "meaning": "alone"
                 }
               ],
               "grammarNote": "Falstaff anticipates an uninterrupted amorous encounter in the nocturnal forest."
@@ -6143,13 +6143,13 @@ export const falstaffAct3: Act = {
                   "word": "selva",
                   "lemma": "selva",
                   "pos": "noun",
-                  "meaning": "wood / forest"
+                  "meaning": "forest"
                 },
                 {
                   "word": "densa",
                   "lemma": "denso",
                   "pos": "adjective",
-                  "meaning": "dense / thick"
+                  "meaning": "dense"
                 }
               ],
               "grammarNote": "Alice shatters Falstaff's illusion of solitude by mentioning the ominous, dark density of the forest."
@@ -6195,13 +6195,13 @@ export const falstaffAct3: Act = {
                   "word": "doppia",
                   "lemma": "doppio",
                   "pos": "adjective",
-                  "meaning": "double / twofold (fem. sing.)"
+                  "meaning": "doubled"
                 },
                 {
                   "word": "avventura",
                   "lemma": "avventura",
                   "pos": "noun",
-                  "meaning": "adventure / romance / affair"
+                  "meaning": "adventure"
                 }
               ],
               "grammarNote": "Falstaff's immediate comic greed: far from being alarmed by Meg's arrival, he is thrilled at the prospect of possessing both women at once."
@@ -6221,19 +6221,19 @@ export const falstaffAct3: Act = {
                   "word": "anche",
                   "lemma": "anche",
                   "pos": "adverb",
-                  "meaning": "also / too"
+                  "meaning": "too"
                 },
                 {
                   "word": "lei",
                   "lemma": "lei",
                   "pos": "pronoun",
-                  "meaning": "she / her (subject pronoun)"
+                  "meaning": "she"
                 },
                 {
                   "word": "Squartatemi",
                   "lemma": "squartare",
                   "pos": "verb",
-                  "meaning": "quarter me / tear me in four (imperative + attached mi)"
+                  "meaning": "quarter me"
                 }
               ],
               "grammarNote": "Falstaff employs hunting vocabulary ('squartare' = to quarter slaughtered game), offering himself up like venison to be divided between the two women."
@@ -6247,19 +6247,19 @@ export const falstaffAct3: Act = {
                   "word": "come",
                   "lemma": "come",
                   "pos": "conjunction",
-                  "meaning": "like / as"
+                  "meaning": "like"
                 },
                 {
                   "word": "camoscio",
                   "lemma": "camoscio",
                   "pos": "noun",
-                  "meaning": "chamois / wild game"
+                  "meaning": "chamois"
                 },
                 {
                   "word": "mensa",
                   "lemma": "mensa",
                   "pos": "noun",
-                  "meaning": "table / banquet / feast"
+                  "meaning": "feast"
                 }
               ],
               "grammarNote": "Falstaff compares his flesh to a savory alpine game animal ('camoscio') served up at a lavish banquet."
@@ -6273,13 +6273,13 @@ export const falstaffAct3: Act = {
                   "word": "Sbranatemi",
                   "lemma": "sbranare",
                   "pos": "verb",
-                  "meaning": "tear me to pieces / devour me (imperative + attached mi)"
+                  "meaning": "tear me to pieces"
                 },
                 {
                   "word": "Cupido",
                   "lemma": "Cupido",
                   "pos": "noun",
-                  "meaning": "Cupid / god of love"
+                  "meaning": "Cupid"
                 }
               ],
               "grammarNote": "Falstaff demands to be devoured alive in the name of Cupid, the god of erotic love."
@@ -6293,7 +6293,7 @@ export const falstaffAct3: Act = {
                   "word": "alfin",
                   "lemma": "al fine",
                   "pos": "adverb",
-                  "meaning": "at last / finally (shortened form of alfine)"
+                  "meaning": "at last (alfine)"
                 },
                 {
                   "word": "mi",
@@ -6305,7 +6305,7 @@ export const falstaffAct3: Act = {
                   "word": "ricompensa",
                   "lemma": "ricompensare",
                   "pos": "verb",
-                  "meaning": "rewards / compensates (3rd sing. pres.)"
+                  "meaning": "rewards"
                 }
               ],
               "grammarNote": "Falstaff delusionally celebrates what he believes is his supreme erotic triumph after all his tribulations."
@@ -6375,7 +6375,7 @@ export const falstaffAct3: Act = {
                   "word": "grido",
                   "lemma": "grido",
                   "pos": "noun",
-                  "meaning": "shout / scream / cry"
+                  "meaning": "scream"
                 }
               ],
               "grammarNote": "Alice feigns shock at Meg's scream, pretending that danger is lurking in the dark."
@@ -6389,7 +6389,7 @@ export const falstaffAct3: Act = {
                   "word": "Ahimè",
                   "lemma": "ahimè",
                   "pos": "interjection",
-                  "meaning": "alas / woe is me"
+                  "meaning": "alas"
                 }
               ],
               "grammarNote": "Traditional dramatic exclamation of grief or fright uttered by Alice to disorient Falstaff."
@@ -6411,13 +6411,13 @@ export const falstaffAct3: Act = {
                   "word": "Vien",
                   "lemma": "venire",
                   "pos": "verb",
-                  "meaning": "comes / is coming (shortened form of viene)"
+                  "meaning": "is coming (viene)"
                 },
                 {
                   "word": "tregenda",
                   "lemma": "tregenda",
                   "pos": "noun",
-                  "meaning": "witches' sabbath / nocturnal demonic revel"
+                  "meaning": "witches' sabbath"
                 }
               ],
               "grammarNote": "Meg announces 'la tregenda'—an archaic term for a terrifying nocturnal meeting of witches, phantoms, and devils."
@@ -6452,7 +6452,7 @@ export const falstaffAct3: Act = {
                   "word": "Fuggiamo",
                   "lemma": "fuggire",
                   "pos": "verb",
-                  "meaning": "let us flee (1st plur. pres. imperative/subjunctive)"
+                  "meaning": "let us flee"
                 }
               ],
               "grammarNote": "Alice urges immediate flight, abandoning Falstaff in panic."
@@ -6496,7 +6496,7 @@ export const falstaffAct3: Act = {
                   "word": "cielo",
                   "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "heaven / sky"
+                  "meaning": "heaven"
                 },
                 {
                   "word": "perdoni",
@@ -6508,7 +6508,7 @@ export const falstaffAct3: Act = {
                   "word": "peccato",
                   "lemma": "peccato",
                   "pos": "noun",
-                  "meaning": "sin / transgression"
+                  "meaning": "sin"
                 }
               ],
               "grammarNote": "Alice theatrically repents her 'sin' of adultery as she sprints away into the dark."
@@ -6588,13 +6588,13 @@ export const falstaffAct3: Act = {
                   "word": "Silfi",
                   "lemma": "silfo",
                   "pos": "noun",
-                  "meaning": "sylphs / air spirits"
+                  "meaning": "sylphs"
                 },
                 {
                   "word": "Doridi",
                   "lemma": "Doride",
                   "pos": "noun",
-                  "meaning": "Dorids / sea nymphs (daughters of Doris)"
+                  "meaning": "Dorids"
                 },
                 {
                   "word": "Sirene",
@@ -6614,19 +6614,19 @@ export const falstaffAct3: Act = {
                   "word": "astro",
                   "lemma": "astro",
                   "pos": "noun",
-                  "meaning": "star / heavenly body"
+                  "meaning": "star"
                 },
                 {
                   "word": "incantesimi",
                   "lemma": "incantesimo",
                   "pos": "noun",
-                  "meaning": "enchantments / spells"
+                  "meaning": "enchantments"
                 },
                 {
                   "word": "cielo",
                   "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "sky / heaven"
+                  "meaning": "sky"
                 },
                 {
                   "word": "sorto",
@@ -6654,19 +6654,19 @@ export const falstaffAct3: Act = {
                   "word": "Sorgete",
                   "lemma": "sorgere",
                   "pos": "verb",
-                  "meaning": "rise / arise (imperative 2nd plur.)"
+                  "meaning": "rise"
                 },
                 {
                   "word": "Ombre",
                   "lemma": "ombra",
                   "pos": "noun",
-                  "meaning": "shadows / spirits / shades (vocative)"
+                  "meaning": "shadows"
                 },
                 {
                   "word": "serene",
                   "lemma": "sereno",
                   "pos": "adjective",
-                  "meaning": "serene / peaceful / clear"
+                  "meaning": "serene"
                 }
               ],
               "grammarNote": "Nannetta commands the benevolent spirits ('ombre serene') of Windsor Forest to emerge from the glades."
@@ -6700,13 +6700,13 @@ export const falstaffAct3: Act = {
                   "word": "Chi",
                   "lemma": "chi",
                   "pos": "pronoun",
-                  "meaning": "whoever / he who"
+                  "meaning": "whoever"
                 },
                 {
                   "word": "guarda",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "looks at / watches (3rd sing. pres.)"
+                  "meaning": "looks at"
                 },
                 {
                   "word": "morto",
@@ -6726,7 +6726,7 @@ export const falstaffAct3: Act = {
                   "word": "vestita",
                   "lemma": "vestire",
                   "pos": "adjective",
-                  "meaning": "dressed / attired (past participle as adj.)"
+                  "meaning": "dressed"
                 },
                 {
                   "word": "regina",
@@ -6770,7 +6770,7 @@ export const falstaffAct3: Act = {
                   "word": "befana",
                   "lemma": "befana",
                   "pos": "noun",
-                  "meaning": "witch / hag / crone"
+                  "meaning": "witch"
                 },
                 {
                   "word": "mascherata",
@@ -6790,7 +6790,7 @@ export const falstaffAct3: Act = {
                   "word": "cappa",
                   "lemma": "cappa",
                   "pos": "noun",
-                  "meaning": "cloak / cowl"
+                  "meaning": "cloak"
                 },
                 {
                   "word": "rossa",
@@ -6808,13 +6808,13 @@ export const falstaffAct3: Act = {
                   "word": "cappuccio",
                   "lemma": "cappuccio",
                   "pos": "noun",
-                  "meaning": "hood / cowl"
+                  "meaning": "hood"
                 },
                 {
                   "word": "calato",
                   "lemma": "calare",
                   "pos": "adjective",
-                  "meaning": "lowered / pulled down (past participle as adj.)"
+                  "meaning": "lowered"
                 }
               ],
               "grammarNote": "Stage direction describing Bardolfo disguised in red robes with his cowl drawn down to conceal his distinctive face and fiery nose."
@@ -6872,13 +6872,13 @@ export const falstaffAct3: Act = {
                   "word": "né",
                   "lemma": "né",
                   "pos": "conjunction",
-                  "meaning": "neither / nor"
+                  "meaning": "or"
                 },
                 {
                   "word": "Ragazzette",
                   "lemma": "ragazzetta",
                   "pos": "noun",
-                  "meaning": "young girls / little girls (diminutive)"
+                  "meaning": "young girls"
                 },
                 {
                   "word": "vestite",
@@ -6910,19 +6910,19 @@ export const falstaffAct3: Act = {
                   "word": "azzurre",
                   "lemma": "azzurro",
                   "pos": "adjective",
-                  "meaning": "blue / azure (fem. plur.)"
+                  "meaning": "blue"
                 },
                 {
                   "word": "Spiritelli",
                   "lemma": "spiritello",
                   "pos": "noun",
-                  "meaning": "little spirits / sprites (diminutive)"
+                  "meaning": "little spirits"
                 },
                 {
                   "word": "Diavoli",
                   "lemma": "diavolo",
                   "pos": "noun",
-                  "meaning": "devils / demons"
+                  "meaning": "devils"
                 }
               ],
               "grammarNote": "Stage direction listing the complete supernatural chorus: white and blue fairies, woodland nymphs, impish sprites, and mischievous devils."
@@ -6936,13 +6936,13 @@ export const falstaffAct3: Act = {
                   "word": "sempre",
                   "lemma": "sempre",
                   "pos": "adverb",
-                  "meaning": "still / always"
+                  "meaning": "still"
                 },
                 {
                   "word": "terra",
                   "lemma": "terra",
                   "pos": "noun",
-                  "meaning": "ground / earth"
+                  "meaning": "ground"
                 },
                 {
                   "word": "faccia",
@@ -6954,13 +6954,13 @@ export const falstaffAct3: Act = {
                   "word": "rivolta",
                   "lemma": "rivolgere",
                   "pos": "adjective",
-                  "meaning": "turned / facing (past participle as adj.)"
+                  "meaning": "turned"
                 },
                 {
                   "word": "immobile",
                   "lemma": "immobile",
                   "pos": "adjective",
-                  "meaning": "motionless / still"
+                  "meaning": "motionless"
                 }
               ],
               "grammarNote": "Stage direction emphasizing Falstaff's terror-stricken posture, pressed flat against the earth in fearful superstitious paralysis."
@@ -6974,25 +6974,25 @@ export const falstaffAct3: Act = {
                   "word": "piccole",
                   "lemma": "piccolo",
                   "pos": "adjective",
-                  "meaning": "small / little (fem. plur.)"
+                  "meaning": "small"
                 },
                 {
                   "word": "dispongono",
                   "lemma": "disporre",
                   "pos": "verb",
-                  "meaning": "arrange / place (3rd plur. pres.)"
+                  "meaning": "arrange"
                 },
                 {
                   "word": "cerchio",
                   "lemma": "cerchio",
                   "pos": "noun",
-                  "meaning": "circle / ring"
+                  "meaning": "circle"
                 },
                 {
                   "word": "intorno",
                   "lemma": "intorno",
                   "pos": "preposition",
-                  "meaning": "around / round about"
+                  "meaning": "around"
                 },
                 {
                   "word": "regina",
@@ -7012,13 +7012,13 @@ export const falstaffAct3: Act = {
                   "word": "grandi",
                   "lemma": "grande",
                   "pos": "adjective",
-                  "meaning": "large / older (plur.)"
+                  "meaning": "larger"
                 },
                 {
                   "word": "formano",
                   "lemma": "formare",
                   "pos": "verb",
-                  "meaning": "form / constitute (3rd plur. pres.)"
+                  "meaning": "form"
                 },
                 {
                   "word": "secondo",
@@ -7044,13 +7044,13 @@ export const falstaffAct3: Act = {
                   "word": "crocchio",
                   "lemma": "crocchio",
                   "pos": "noun",
-                  "meaning": "knot / cluster / gathering of people"
+                  "meaning": "cluster"
                 },
                 {
                   "word": "destra",
                   "lemma": "destra",
                   "pos": "noun",
-                  "meaning": "right / right-hand side"
+                  "meaning": "right"
                 },
                 {
                   "word": "Donne",
@@ -7062,7 +7062,7 @@ export const falstaffAct3: Act = {
                   "word": "sinistra",
                   "lemma": "sinistra",
                   "pos": "noun",
-                  "meaning": "left / left-hand side"
+                  "meaning": "left"
                 }
               ],
               "grammarNote": "Stage direction concluding the mise-en-scène layout: men grouped stage right, women stage left, encircling the prostrate Falstaff."
@@ -7084,7 +7084,7 @@ export const falstaffAct3: Act = {
                   "word": "Inoltriam",
                   "lemma": "inoltrare",
                   "pos": "verb",
-                  "meaning": "let us advance / move forward (poetic 1st plur. subjunctive/imperative)"
+                  "meaning": "let us advance (inoltriamo)"
                 }
               ],
               "grammarNote": "Alice whispers an order to advance quietly toward Falstaff's hiding spot beneath the oak."
@@ -7140,7 +7140,7 @@ export const falstaffAct3: Act = {
                   "word": "Steso",
                   "lemma": "stendere",
                   "pos": "adjective",
-                  "meaning": "stretched out / lying flat (past participle as adj.)"
+                  "meaning": "stretched out"
                 },
                 {
                   "word": "al",
@@ -7152,7 +7152,7 @@ export const falstaffAct3: Act = {
                   "word": "suol",
                   "lemma": "suolo",
                   "pos": "noun",
-                  "meaning": "ground / soil (poetic shortened form of suolo)"
+                  "meaning": "ground (suolo)"
                 }
               ],
               "grammarNote": "Alice remarks with quiet mockery on Falstaff's undignified posture, prostrated flat on the earth."
@@ -7178,7 +7178,7 @@ export const falstaffAct3: Act = {
                   "word": "confonde",
                   "lemma": "confondere",
                   "pos": "verb",
-                  "meaning": "confounds / overwhelms (3rd sing. pres.)"
+                  "meaning": "confounds"
                 }
               ],
               "grammarNote": "Nannetta observes the complete psychological disorientation gripping the terrified knight."
@@ -7192,7 +7192,7 @@ export const falstaffAct3: Act = {
                   "word": "terror",
                   "lemma": "terrore",
                   "pos": "noun",
-                  "meaning": "terror / dread (poetic shortened form of terrore)"
+                  "meaning": "terror (terrore)"
                 }
               ],
               "grammarNote": "Continuation of Nannetta's observation ('Lo confonde il terror'), highlighting Falstaff's genuine superstitious dread."
@@ -7218,7 +7218,7 @@ export const falstaffAct3: Act = {
                   "word": "nasconde",
                   "lemma": "nascondere",
                   "pos": "verb",
-                  "meaning": "hides / conceals himself (3rd sing. pres.)"
+                  "meaning": "is hiding"
                 }
               ],
               "grammarNote": "The fairies whisper in amused excitement at seeing the gigantic knight attempting in vain to hide."
@@ -7346,7 +7346,7 @@ export const falstaffAct3: Act = {
                   "word": "Tocca",
                   "lemma": "toccare",
                   "pos": "verb",
-                  "meaning": "it falls / it is the turn of (3rd sing. pres. impersonal)"
+                  "meaning": "it is the turn of"
                 },
                 {
                   "word": "a",
@@ -7388,19 +7388,19 @@ export const falstaffAct3: Act = {
                   "word": "fil",
                   "lemma": "filo",
                   "pos": "noun",
-                  "meaning": "thread / edge / filament (poetic shortening)"
+                  "meaning": "thread (filo)"
                 },
                 {
                   "word": "soffio",
                   "lemma": "soffio",
                   "pos": "noun",
-                  "meaning": "breath / breeze / puff of wind"
+                  "meaning": "breeze"
                 },
                 {
                   "word": "etesio",
                   "lemma": "etesio",
                   "pos": "adjective",
-                  "meaning": "Etesian / gentle summer breeze (classical Greek etēsios)"
+                  "meaning": "Etesian"
                 }
               ],
               "grammarNote": "Nannetta begins her ethereal song ('Sul fil d'un soffio etesio'), invoking the gentle classical 'etesio' wind (the cool periodic Mediterranean summer breeze) in delicate settenario verse."
@@ -7414,19 +7414,19 @@ export const falstaffAct3: Act = {
                   "word": "scorrete",
                   "lemma": "scorrere",
                   "pos": "verb",
-                  "meaning": "glide / flow / skim (imperative 2nd plur.)"
+                  "meaning": "glide"
                 },
                 {
                   "word": "agili",
                   "lemma": "agile",
                   "pos": "adjective",
-                  "meaning": "agile / nimble / light"
+                  "meaning": "agile"
                 },
                 {
                   "word": "larve",
                   "lemma": "larva",
                   "pos": "noun",
-                  "meaning": "ghosts / spirits / phantoms (classical Latin larvae)"
+                  "meaning": "spirits"
                 }
               ],
               "grammarNote": "Boito uses 'larve' in its classical Latin sense (larvae = nocturnal spirits or phantoms), commanding them to glide weightlessly."
@@ -7440,19 +7440,19 @@ export const falstaffAct3: Act = {
                   "word": "rami",
                   "lemma": "ramo",
                   "pos": "noun",
-                  "meaning": "branches / boughs"
+                  "meaning": "branches"
                 },
                 {
                   "word": "baglior",
                   "lemma": "bagliore",
                   "pos": "noun",
-                  "meaning": "glow / gleam / flash (shortened form of bagliore)"
+                  "meaning": "glow (bagliore)"
                 },
                 {
                   "word": "cesio",
                   "lemma": "cesio",
                   "pos": "adjective",
-                  "meaning": "cesious / pale bluish-gray / silvery (Latin caesius)"
+                  "meaning": "pale bluish"
                 }
               ],
               "grammarNote": "'Cesio' is a refined literary adjective derived from Latin caesius (silvery blue-gray), describing the delicate tint of moonlight filtering through leaves."
@@ -7466,13 +7466,13 @@ export const falstaffAct3: Act = {
                   "word": "alba",
                   "lemma": "alba",
                   "pos": "noun",
-                  "meaning": "dawn / daybreak"
+                  "meaning": "dawn"
                 },
                 {
                   "word": "lunare",
                   "lemma": "lunare",
                   "pos": "adjective",
-                  "meaning": "lunar / of the moon"
+                  "meaning": "lunar"
                 },
                 {
                   "word": "apparve",
@@ -7498,13 +7498,13 @@ export const falstaffAct3: Act = {
                   "word": "passo",
                   "lemma": "passo",
                   "pos": "noun",
-                  "meaning": "step / pace"
+                  "meaning": "step"
                 },
                 {
                   "word": "blando",
                   "lemma": "blando",
                   "pos": "adjective",
-                  "meaning": "gentle / soft / mild"
+                  "meaning": "gentle"
                 }
               ],
               "grammarNote": "Nannetta invites the spirits into motion, pairing 'passo blando' (gentle step) with soft musical cadence."
@@ -7518,13 +7518,13 @@ export const falstaffAct3: Act = {
                   "word": "misuri",
                   "lemma": "misurare",
                   "pos": "verb",
-                  "meaning": "let measure / keep time with (3rd sing. pres. subjunctive)"
+                  "meaning": "let measure"
                 },
                 {
                   "word": "blando",
                   "lemma": "blando",
                   "pos": "adjective",
-                  "meaning": "gentle / soft / mellow"
+                  "meaning": "gentle"
                 },
                 {
                   "word": "suon",
@@ -7544,13 +7544,13 @@ export const falstaffAct3: Act = {
                   "word": "magiche",
                   "lemma": "magico",
                   "pos": "adjective",
-                  "meaning": "magical / enchanted (fem. plur.)"
+                  "meaning": "magical"
                 },
                 {
                   "word": "accoppiando",
                   "lemma": "accoppiare",
                   "pos": "verb",
-                  "meaning": "coupling / joining / matching (gerund)"
+                  "meaning": "coupling"
                 }
               ],
               "grammarNote": "Gerund 'accoppiando' introduces the harmonious union of dance and choral song."
@@ -7564,7 +7564,7 @@ export const falstaffAct3: Act = {
                   "word": "carole",
                   "lemma": "carola",
                   "pos": "noun",
-                  "meaning": "carols / ring-dances / round dances (medieval dance form)"
+                  "meaning": "round-dances"
                 },
                 {
                   "word": "canzon",
@@ -7590,7 +7590,7 @@ export const falstaffAct3: Act = {
                   "word": "selva",
                   "lemma": "selva",
                   "pos": "noun",
-                  "meaning": "forest / wood"
+                  "meaning": "forest"
                 },
                 {
                   "word": "dorme",
@@ -7602,7 +7602,7 @@ export const falstaffAct3: Act = {
                   "word": "sperde",
                   "lemma": "sperdere",
                   "pos": "verb",
-                  "meaning": "disperses / diffuses (3rd sing. pres.)"
+                  "meaning": "disperses"
                 }
               ],
               "grammarNote": "The fairy chorus enters softly with evocative nature poetry: the forest rests while diffusing fragrance and shadows into the midnight air."
@@ -7616,19 +7616,19 @@ export const falstaffAct3: Act = {
                   "word": "incenso",
                   "lemma": "incenso",
                   "pos": "noun",
-                  "meaning": "incense / aromatic fragrance"
+                  "meaning": "incense"
                 },
                 {
                   "word": "ombra",
                   "lemma": "ombra",
                   "pos": "noun",
-                  "meaning": "shadow / darkness"
+                  "meaning": "shadow"
                 },
                 {
                   "word": "par",
                   "lemma": "parere",
                   "pos": "verb",
-                  "meaning": "seems / appears (poetic shortened form of pare)"
+                  "meaning": "seems (pare)"
                 }
               ],
               "grammarNote": "'Incenso' evokes the aromatic pine and nocturnal blossoms of Windsor Forest creating a sacred, mystical atmosphere."
@@ -7654,7 +7654,7 @@ export const falstaffAct3: Act = {
                   "word": "denso",
                   "lemma": "denso",
                   "pos": "adjective",
-                  "meaning": "dense / thick"
+                  "meaning": "dense"
                 },
                 {
                   "word": "verde",
@@ -7674,13 +7674,13 @@ export const falstaffAct3: Act = {
                   "word": "asilo",
                   "lemma": "asilo",
                   "pos": "noun",
-                  "meaning": "sanctuary / refuge / haven"
+                  "meaning": "sanctuary"
                 },
                 {
                   "word": "fondo",
                   "lemma": "fondo",
                   "pos": "noun",
-                  "meaning": "bottom / depth"
+                  "meaning": "bottom"
                 },
                 {
                   "word": "mar",
@@ -7706,13 +7706,13 @@ export const falstaffAct3: Act = {
                   "word": "Erriam",
                   "lemma": "errare",
                   "pos": "verb",
-                  "meaning": "let us wander / roam (poetic 1st plur. pres. indicative/subjunctive)"
+                  "meaning": "let us wander (erriamo)"
                 },
                 {
                   "word": "sotto",
                   "lemma": "sotto",
                   "pos": "preposition",
-                  "meaning": "beneath / under"
+                  "meaning": "beneath"
                 },
                 {
                   "word": "luna",
@@ -7732,7 +7732,7 @@ export const falstaffAct3: Act = {
                   "word": "scegliendo",
                   "lemma": "scegliere",
                   "pos": "verb",
-                  "meaning": "choosing / picking (gerund)"
+                  "meaning": "choosing"
                 },
                 {
                   "word": "fior",
@@ -7770,7 +7770,7 @@ export const falstaffAct3: Act = {
                   "word": "corolla",
                   "lemma": "corolla",
                   "pos": "noun",
-                  "meaning": "corolla / petals of a flower"
+                  "meaning": "corolla"
                 },
                 {
                   "word": "core",
@@ -7790,19 +7790,19 @@ export const falstaffAct3: Act = {
                   "word": "porta",
                   "lemma": "portare",
                   "pos": "verb",
-                  "meaning": "carries / bears (3rd sing. pres.)"
+                  "meaning": "carries"
                 },
                 {
                   "word": "sua",
                   "lemma": "suo",
                   "pos": "adjective",
-                  "meaning": "its / her"
+                  "meaning": "its"
                 },
                 {
                   "word": "fortuna",
                   "lemma": "fortuna",
                   "pos": "noun",
-                  "meaning": "fortune / luck / destiny"
+                  "meaning": "good fortune"
                 }
               ],
               "grammarNote": "Conclusion of Part A: each flower picked by the fairies holds a unique magical blessing or destiny for the mortals."
@@ -7848,7 +7848,7 @@ export const falstaffAct3: Act = {
                   "word": "dei",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "some / of the (partitive preposition di + i)"
+                  "meaning": "some (partitive)"
                 },
                 {
                   "word": "nomi",
@@ -7860,7 +7860,7 @@ export const falstaffAct3: Act = {
                   "word": "arcani",
                   "lemma": "arcano",
                   "pos": "adjective",
-                  "meaning": "arcane / mysterious / secret"
+                  "meaning": "secret"
                 }
               ],
               "grammarNote": "Hortatory 1st person plural subjunctive ('scriviam') with poetic shortened form of 'scriviamo'. Nannetta bids the disguised children to trace enchanted magical symbols in flowers."
@@ -7880,7 +7880,7 @@ export const falstaffAct3: Act = {
                   "word": "fatate",
                   "lemma": "fatato",
                   "pos": "adjective",
-                  "meaning": "fairy / enchanted / magical"
+                  "meaning": "fairy"
                 },
                 {
                   "word": "mani",
@@ -7900,7 +7900,7 @@ export const falstaffAct3: Act = {
                   "word": "germoglino",
                   "lemma": "germogliare",
                   "pos": "verb",
-                  "meaning": "let sprout / may sprout (3rd plur. present subjunctive)"
+                  "meaning": "let sprout"
                 },
                 {
                   "word": "parole",
@@ -7926,7 +7926,7 @@ export const falstaffAct3: Act = {
                   "word": "alluminate",
                   "lemma": "alluminare",
                   "pos": "adjective",
-                  "meaning": "illuminated / miniature-painted (archaic past participle)"
+                  "meaning": "illuminated"
                 }
               ],
               "grammarNote": "Archaic past participle 'alluminate' (from medieval Italian alluminare, meaning to decorate manuscripts with miniature illuminations and gold leaf), evoking glowing magical script."
@@ -7966,13 +7966,13 @@ export const falstaffAct3: Act = {
                   "word": "carmi",
                   "lemma": "carme",
                   "pos": "noun",
-                  "meaning": "incantations / poetic songs (classical carmina)"
+                  "meaning": "chants"
                 },
                 {
                   "word": "malie",
                   "lemma": "malia",
                   "pos": "noun",
-                  "meaning": "spells / enchantments / sorceries"
+                  "meaning": "spells"
                 },
                 {
                   "word": "fate",
@@ -7998,7 +7998,7 @@ export const falstaffAct3: Act = {
                   "word": "cifre",
                   "lemma": "cifra",
                   "pos": "noun",
-                  "meaning": "cyphers / secret characters / numerals"
+                  "meaning": "cyphers"
                 },
                 {
                   "word": "fior",
@@ -8028,7 +8028,7 @@ export const falstaffAct3: Act = {
                   "word": "Moviamo",
                   "lemma": "muovere",
                   "pos": "verb",
-                  "meaning": "let us move (1st plur. hortatory subjunctive / imperative)"
+                  "meaning": "let us move"
                 },
                 {
                   "word": "ad una ad una",
@@ -8048,19 +8048,19 @@ export const falstaffAct3: Act = {
                   "word": "sotto",
                   "lemma": "sotto",
                   "pos": "preposition",
-                  "meaning": "under / beneath"
+                  "meaning": "beneath"
                 },
                 {
                   "word": "lunare",
                   "lemma": "lunare",
                   "pos": "adjective",
-                  "meaning": "lunar / of the moon"
+                  "meaning": "lunar"
                 },
                 {
                   "word": "albor",
                   "lemma": "albore",
                   "pos": "noun",
-                  "meaning": "glow / whiteness / pale radiance (shortened form of albore)"
+                  "meaning": "glow (albore)"
                 }
               ],
               "grammarNote": "Atmospheric prepositional phrase setting the nocturnal scene. 'Albor' is an shortened form of 'albore' (pale dawn light or soft moonlight)."
@@ -8086,7 +8086,7 @@ export const falstaffAct3: Act = {
                   "word": "bruna",
                   "lemma": "bruno",
                   "pos": "adjective",
-                  "meaning": "dark / dusky / brown"
+                  "meaning": "dark"
                 }
               ],
               "grammarNote": "Directional prepositional phrase leading the procession to Herne's Oak ('la quercia bruna'), where Falstaff lies cowering in terror."
@@ -8106,7 +8106,7 @@ export const falstaffAct3: Act = {
                   "word": "nero",
                   "lemma": "nero",
                   "pos": "adjective",
-                  "meaning": "black / sinister"
+                  "meaning": "black"
                 },
                 {
                   "word": "cacciator",
@@ -8141,7 +8141,7 @@ export const falstaffAct3: Act = {
                   "word": "Alto là",
                   "lemma": "alto là",
                   "pos": "interjection",
-                  "meaning": "halt! / stop right there!"
+                  "meaning": "halt there"
                 }
               ],
               "grammarNote": "Traditional military sentry command ('alto là!'). Bardolfo feigns military vigilance as he pretends to stumble upon the prostrate knight in the dark."
@@ -8183,7 +8183,7 @@ export const falstaffAct3: Act = {
                   "word": "Pietà",
                   "lemma": "pietà",
                   "pos": "noun",
-                  "meaning": "mercy / pity / compassion"
+                  "meaning": "mercy"
                 }
               ],
               "grammarNote": "Sir John's single-word plea for mercy, paralyzed face-down on the grass because superstition dictates that whoever gazes upon fairies dies."
@@ -8259,13 +8259,13 @@ export const falstaffAct3: Act = {
                   "word": "Cornuto",
                   "lemma": "cornuto",
                   "pos": "adjective",
-                  "meaning": "horned / cuckolded"
+                  "meaning": "horned"
                 },
                 {
                   "word": "come",
                   "lemma": "come",
                   "pos": "preposition",
-                  "meaning": "like / as"
+                  "meaning": "like"
                 },
                 {
                   "word": "bue",
@@ -8291,19 +8291,19 @@ export const falstaffAct3: Act = {
                   "word": "Rotondo",
                   "lemma": "rotondo",
                   "pos": "adjective",
-                  "meaning": "round / spherical"
+                  "meaning": "round"
                 },
                 {
                   "word": "come",
                   "lemma": "come",
                   "pos": "preposition",
-                  "meaning": "like / as"
+                  "meaning": "like"
                 },
                 {
                   "word": "pomo",
                   "lemma": "pomo",
                   "pos": "noun",
-                  "meaning": "apple / round fruit"
+                  "meaning": "apple"
                 }
               ],
               "grammarNote": "Pistola adds his comic comparison, contrasting Sir John's spherical shape with the literary noun 'pomo' (apple/fruit)."
@@ -8323,19 +8323,19 @@ export const falstaffAct3: Act = {
                   "word": "Grosso",
                   "lemma": "grosso",
                   "pos": "adjective",
-                  "meaning": "big / bulky / massive"
+                  "meaning": "big"
                 },
                 {
                   "word": "come",
                   "lemma": "come",
                   "pos": "preposition",
-                  "meaning": "like / as"
+                  "meaning": "as"
                 },
                 {
                   "word": "nave",
                   "lemma": "nave",
                   "pos": "noun",
-                  "meaning": "ship / vessel"
+                  "meaning": "ship"
                 }
               ],
               "grammarNote": "Bardolfo completes the triad of similes with a naval metaphor, comparing Falstaff's colossal bulk to a galleon."
@@ -8357,13 +8357,13 @@ export const falstaffAct3: Act = {
                   "word": "Alzati",
                   "lemma": "alzarsi",
                   "pos": "verb",
-                  "meaning": "get up / stand up (imperative alza + reflexive clitic ti)"
+                  "meaning": "get up"
                 },
                 {
                   "word": "olà",
                   "lemma": "olà",
                   "pos": "interjection",
-                  "meaning": "hey / hallo"
+                  "meaning": "hey"
                 }
               ],
               "grammarNote": "Reflexive imperative 'Alzati' with attached 'ti', accompanied by the stern commanding interjection 'olà'."
@@ -8391,7 +8391,7 @@ export const falstaffAct3: Act = {
                   "word": "grue",
                   "lemma": "grue",
                   "pos": "noun",
-                  "meaning": "crane / derrick (archaic variant of gru)"
+                  "meaning": "crane (gru)"
                 }
               ],
               "grammarNote": "Imperative withattached pronoun 'Portatemi'. Falstaff delivers a classic comic quip, admitting that only a mechanical hoisting crane ('grue') could lift his ponderous mass."
@@ -8411,7 +8411,7 @@ export const falstaffAct3: Act = {
                   "word": "posso",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "I can / I am able (1st sing. present)"
+                  "meaning": "I can"
                 }
               ],
               "grammarNote": "Concise modal verb expressing absolute physical and emotional defeat, pinned to the earth by weight and fear."
@@ -8431,13 +8431,13 @@ export const falstaffAct3: Act = {
                   "word": "troppo",
                   "lemma": "troppo",
                   "pos": "adverb",
-                  "meaning": "too / excessively"
+                  "meaning": "too"
                 },
                 {
                   "word": "grave",
                   "lemma": "grave",
                   "pos": "adjective",
-                  "meaning": "heavy / weighty / grave"
+                  "meaning": "heavy"
                 }
               ],
               "grammarNote": "Ford's observation carries double meaning: physically ponderous ('grave') and morally serious in his transgressions."
@@ -8457,7 +8457,7 @@ export const falstaffAct3: Act = {
                   "word": "corrotto",
                   "lemma": "corrotto",
                   "pos": "adjective",
-                  "meaning": "corrupt / tainted / depraved"
+                  "meaning": "corrupt"
                 }
               ],
               "grammarNote": "Quickly initiates the mock-religious catechism, pronouncing Falstaff spiritually defiled."
@@ -8477,7 +8477,7 @@ export const falstaffAct3: Act = {
                   "word": "corrotto",
                   "lemma": "corrotto",
                   "pos": "adjective",
-                  "meaning": "corrupt / tainted / depraved"
+                  "meaning": "corrupt"
                 }
               ],
               "grammarNote": "Quickly initiates the mock-religious catechism, pronouncing Falstaff spiritually defiled."
@@ -8497,7 +8497,7 @@ export const falstaffAct3: Act = {
                   "word": "impuro",
                   "lemma": "impuro",
                   "pos": "adjective",
-                  "meaning": "impure / unclean"
+                  "meaning": "impure"
                 }
               ],
               "grammarNote": "The women chime in antiphonal chorus, declaring that the sacred fairy ground has been desecrated by an impure mortal."
@@ -8517,7 +8517,7 @@ export const falstaffAct3: Act = {
                   "word": "impuro",
                   "lemma": "impuro",
                   "pos": "adjective",
-                  "meaning": "impure / unclean"
+                  "meaning": "impure"
                 }
               ],
               "grammarNote": "The women chime in antiphonal chorus, declaring that the sacred fairy ground has been desecrated by an impure mortal."
@@ -8539,13 +8539,13 @@ export const falstaffAct3: Act = {
                   "word": "Si faccia",
                   "lemma": "farsi",
                   "pos": "verb",
-                  "meaning": "let be made / let be performed (impersonal si + 3rd sing. present subjunctive of fare)"
+                  "meaning": "let be performed"
                 },
                 {
                   "word": "scongiuro",
                   "lemma": "scongiuro",
                   "pos": "noun",
-                  "meaning": "exorcism / conjuration / ritual spell"
+                  "meaning": "exorcism"
                 }
               ],
               "grammarNote": "Passive/impersonal 'si' with subjunctive 'faccia' ('si faccia', let there be made). Bardolfo announces the ritual cleansing and exorcism of the intruder."
@@ -8574,7 +8574,7 @@ export const falstaffAct3: Act = {
                   "word": "Evita",
                   "lemma": "evitare",
                   "pos": "verb",
-                  "meaning": "avoid / shun (2nd sing. imperative)"
+                  "meaning": "avoid"
                 },
                 {
                   "word": "tuo",
@@ -8586,7 +8586,7 @@ export const falstaffAct3: Act = {
                   "word": "periglio",
                   "lemma": "periglio",
                   "pos": "noun",
-                  "meaning": "danger / peril (poetic doublet of pericolo)"
+                  "meaning": "danger (pericolo)"
                 }
               ],
               "grammarNote": "Alice whispers an aside to Nannetta, warning her that Ford's secret scheme to marry her to Caius is underway. 'Periglio' is the elevated poetic form of 'pericolo'."
@@ -8618,7 +8618,7 @@ export const falstaffAct3: Act = {
                   "word": "cerca",
                   "lemma": "cercare",
                   "pos": "verb",
-                  "meaning": "seeks / searches for (3rd sing. present)"
+                  "meaning": "is looking for"
                 }
               ],
               "grammarNote": "Preverbal accusative pronoun 'ti' governed by 'cerca'. Alice alerts Nannetta to slip away before Dr. Caius can locate his promised bride in the dark."
@@ -8638,7 +8638,7 @@ export const falstaffAct3: Act = {
                   "word": "Troviamo",
                   "lemma": "trovare",
                   "pos": "verb",
-                  "meaning": "let us find (1st plur. hortatory subjunctive / imperative)"
+                  "meaning": "let us find"
                 }
               ],
               "grammarNote": "Hortatory 1st person plural opening Nannetta and Fenton's coordinated evasion into the woods, completed in the following line."
@@ -8652,7 +8652,7 @@ export const falstaffAct3: Act = {
                   "word": "nascondiglio",
                   "lemma": "nascondiglio",
                   "pos": "noun",
-                  "meaning": "hiding place / retreat / concealment"
+                  "meaning": "hiding place"
                 }
               ],
               "grammarNote": "Direct object of 'Troviamo', completing the rhyming couplet with 'periglio' (periglio / nascondiglio)."
@@ -8679,7 +8679,7 @@ export const falstaffAct3: Act = {
                   "word": "Poi",
                   "lemma": "poi",
                   "pos": "adverb",
-                  "meaning": "then / afterwards"
+                  "meaning": "then"
                 },
                 {
                   "word": "tornerete",
@@ -8691,13 +8691,13 @@ export const falstaffAct3: Act = {
                   "word": "lesti",
                   "lemma": "lesto",
                   "pos": "adjective",
-                  "meaning": "quick / prompt / nimble (masculine plural)"
+                  "meaning": "quickly"
                 },
                 {
                   "word": "richiamo",
                   "lemma": "richiamo",
                   "pos": "noun",
-                  "meaning": "call / summons"
+                  "meaning": "call"
                 }
               ],
               "grammarNote": "Future tense 'tornerete' modified by the predicative adjective 'lesti' functioning adverbially. Mrs. Quickly will summon the lovers back for the surprise double wedding."
@@ -8719,13 +8719,13 @@ export const falstaffAct3: Act = {
                   "word": "Spiritelli",
                   "lemma": "spiritello",
                   "pos": "noun",
-                  "meaning": "little spirits / sprites (diminutive of spirito)"
+                  "meaning": "little spirits"
                 },
                 {
                   "word": "Folletti",
                   "lemma": "folletto",
                   "pos": "noun",
-                  "meaning": "goblins / elves / imps"
+                  "meaning": "goblins"
                 }
               ],
               "grammarNote": "Vocative plural diminutives rallied by Bardolfo to begin the mock-demonic punishment of Sir John."
@@ -8739,7 +8739,7 @@ export const falstaffAct3: Act = {
                   "word": "Farfarelli",
                   "lemma": "farfarello",
                   "pos": "noun",
-                  "meaning": "demons / imps (referencing Dante's Malebranche)"
+                  "meaning": "fiends"
                 },
                 {
                   "word": "Vampiri",
@@ -8751,7 +8751,7 @@ export const falstaffAct3: Act = {
                   "word": "Agili",
                   "lemma": "agile",
                   "pos": "adjective",
-                  "meaning": "nimble / agile"
+                  "meaning": "nimble"
                 },
                 {
                   "word": "insetti",
@@ -8771,19 +8771,19 @@ export const falstaffAct3: Act = {
                   "word": "palude",
                   "lemma": "palude",
                   "pos": "noun",
-                  "meaning": "swamp / marsh (masculine in archaic poetic usage)"
+                  "meaning": "swamp"
                 },
                 {
                   "word": "infernale",
                   "lemma": "infernale",
                   "pos": "adjective",
-                  "meaning": "infernal / hellish"
+                  "meaning": "infernal"
                 },
                 {
                   "word": "Punzecchiatelo",
                   "lemma": "punzecchiare",
                   "pos": "verb",
-                  "meaning": "prick him / prod him (imperative 2nd plur. punzecchiate + clitic lo)"
+                  "meaning": "prick him"
                 }
               ],
               "grammarNote": "Frequentative verb 'punzecchiare' in the imperative plural with direct object clitic 'lo' ('Punzecchiatelo!'). 'Palude' is treated as masculine ('del palude') in poetic elevated style."
@@ -8797,7 +8797,7 @@ export const falstaffAct3: Act = {
                   "word": "Orticheggiatelo",
                   "lemma": "orticheggiare",
                   "pos": "verb",
-                  "meaning": "sting him with nettles / whip him with nettles (imperative 2nd plur. orticheggiate + clitic lo)"
+                  "meaning": "sting him with nettles"
                 }
               ],
               "grammarNote": "Inventive rare denominal verb 'orticheggiare' (from ortica, stinging nettle), commanding the spirits to scour Falstaff with nettles."
@@ -8811,7 +8811,7 @@ export const falstaffAct3: Act = {
                   "word": "Martirizzatelo",
                   "lemma": "martirizzare",
                   "pos": "verb",
-                  "meaning": "martyr him / torture him (imperative 2nd plur. martirizzate + clitic lo)"
+                  "meaning": "torment him"
                 }
               ],
               "grammarNote": "Imperative plural with attached direct object attached 'lo', completing the trio of dactylic commands ('Punzecchiatelo / Orticheggiatelo / Martirizzatelo')."
@@ -8831,13 +8831,13 @@ export const falstaffAct3: Act = {
                   "word": "grifi",
                   "lemma": "grifo",
                   "pos": "noun",
-                  "meaning": "snouts / muzzles / grotesque faces"
+                  "meaning": "snouts"
                 },
                 {
                   "word": "aguzzi",
                   "lemma": "aguzzo",
                   "pos": "adjective",
-                  "meaning": "sharp / pointed"
+                  "meaning": "sharp"
                 }
               ],
               "grammarNote": "Prepositional phrase describing the grotesque masks worn by the children. 'Grifo' evokes the bestial snout of a boar or demonic imp."
@@ -8851,31 +8851,31 @@ export const falstaffAct3: Act = {
                   "word": "Accorrono",
                   "lemma": "accorrere",
                   "pos": "verb",
-                  "meaning": "run up / rush up (3rd plur. present)"
+                  "meaning": "run up"
                 },
                 {
                   "word": "velocissimi",
                   "lemma": "veloce",
                   "pos": "adjective",
-                  "meaning": "very swift / extremely fast (superlative)"
+                  "meaning": "very swiftly"
                 },
                 {
                   "word": "ragazzi",
                   "lemma": "ragazzo",
                   "pos": "noun",
-                  "meaning": "boys / lads"
+                  "meaning": "boys"
                 },
                 {
                   "word": "vestiti",
                   "lemma": "vestire",
                   "pos": "verb",
-                  "meaning": "dressed / disguised (past participle as adjective)"
+                  "meaning": "dressed"
                 },
                 {
                   "word": "folletti",
                   "lemma": "folletto",
                   "pos": "noun",
-                  "meaning": "goblins / elves"
+                  "meaning": "goblins"
                 }
               ],
               "grammarNote": "Stage direction describing the sudden onstage invasion of Windsor's masked children. The absolute superlative 'velocissimi' underscores their frantic, darting agility."
@@ -8889,7 +8889,7 @@ export const falstaffAct3: Act = {
                   "word": "si scagliano",
                   "lemma": "scagliarsi",
                   "pos": "verb",
-                  "meaning": "hurl themselves / pounce (3rd plur. present reflexive)"
+                  "meaning": "hurl themselves"
                 },
                 {
                   "word": "su",
@@ -8929,7 +8929,7 @@ export const falstaffAct3: Act = {
                   "word": "Ahimè",
                   "lemma": "ahimè",
                   "pos": "interjection",
-                  "meaning": "alas! / woe is me!"
+                  "meaning": "ugh"
                 },
                 {
                   "word": "tu",
@@ -8941,7 +8941,7 @@ export const falstaffAct3: Act = {
                   "word": "puzzi",
                   "lemma": "puzzare",
                   "pos": "verb",
-                  "meaning": "you stink / reek (2nd sing. present)"
+                  "meaning": "you stink"
                 }
               ],
               "grammarNote": "Falstaff's groan turns into comic sudden recognition: in the midst of 'demonic' torment, he gets a blast of Bardolfo's notoriously foul breath."
@@ -8955,13 +8955,13 @@ export const falstaffAct3: Act = {
                   "word": "come",
                   "lemma": "come",
                   "pos": "preposition",
-                  "meaning": "like / as"
+                  "meaning": "like"
                 },
                 {
                   "word": "puzzola",
                   "lemma": "puzzola",
                   "pos": "noun",
-                  "meaning": "polecat / skunk / ferret"
+                  "meaning": "skunk"
                 }
               ],
               "grammarNote": "Simile playing etymologically on 'puzzi / puzzola'. Falstaff instinctively identifies the 'demon' towering over him as his drunken henchman."
@@ -8985,7 +8985,7 @@ export const falstaffAct3: Act = {
                   "word": "Ruzzola",
                   "lemma": "ruzzolare",
                   "pos": "verb",
-                  "meaning": "roll / tumble / roll down (2nd sing. imperative or 3rd sing. present)"
+                  "meaning": "roll"
                 }
               ],
               "grammarNote": "Fourfold rhythmic repetition of 'ruzzolare' (to roll, tumble head over heels), mirroring the physical rolling of Falstaff's massive body back and forth."
@@ -9005,7 +9005,7 @@ export const falstaffAct3: Act = {
                   "word": "Pizzica",
                   "lemma": "pizzicare",
                   "pos": "verb",
-                  "meaning": "pinch / nip / sting (2nd sing. imperative)"
+                  "meaning": "pinch"
                 }
               ],
               "grammarNote": "Opening refrain of Boito's sparkling Pizzica Chorus, adapting the fairy torment from Shakespeare's Merry Wives of Windsor into lightning-fast Italian octosyllables."
@@ -9019,13 +9019,13 @@ export const falstaffAct3: Act = {
                   "word": "pizzica",
                   "lemma": "pizzicare",
                   "pos": "verb",
-                  "meaning": "pinch / nip (2nd sing. imperative)"
+                  "meaning": "pinch"
                 },
                 {
                   "word": "stuzzica",
                   "lemma": "stuzzicare",
                   "pos": "verb",
-                  "meaning": "prod / tease / provoke (2nd sing. imperative)"
+                  "meaning": "prod"
                 }
               ],
               "grammarNote": "Rhyming paired imperatives ('pizzica, stuzzica') setting up a playful, relentless staccato rhythm."
@@ -9039,7 +9039,7 @@ export const falstaffAct3: Act = {
                   "word": "spizzica",
                   "lemma": "spizzicare",
                   "pos": "verb",
-                  "meaning": "nibble / pinch off bit by bit (2nd sing. imperative)"
+                  "meaning": "nibble"
                 }
               ],
               "grammarNote": "Iterative frequentative verb 'spizzicare' (derived from pizzicare), conveying miniature bites and pinpoint pinches."
@@ -9053,13 +9053,13 @@ export const falstaffAct3: Act = {
                   "word": "pungi",
                   "lemma": "pungere",
                   "pos": "verb",
-                  "meaning": "prick / sting (2nd sing. imperative of pungere)"
+                  "meaning": "prick"
                 },
                 {
                   "word": "spilluzzica",
                   "lemma": "spilluzzicare",
                   "pos": "verb",
-                  "meaning": "pluck away / nibble in tiny morsels (2nd sing. imperative)"
+                  "meaning": "pick away"
                 }
               ],
               "grammarNote": "Compound rhythm with irregular imperative 'pungi' paired with 'spilluzzica' (frequentative of spilluzzicare), evoking relentless insect stings."
@@ -9073,7 +9073,7 @@ export const falstaffAct3: Act = {
                   "word": "finch'",
                   "lemma": "finché",
                   "pos": "conjunction",
-                  "meaning": "until / as long as (elided conjunction)"
+                  "meaning": "until (finché)"
                 },
                 {
                   "word": "egli",
@@ -9085,7 +9085,7 @@ export const falstaffAct3: Act = {
                   "word": "abbai",
                   "lemma": "abbaiare",
                   "pos": "verb",
-                  "meaning": "barks / howls (3rd sing. present subjunctive)"
+                  "meaning": "barks"
                 }
               ],
               "grammarNote": "Conjunctive temporal clause with subjunctive 'abbai'. The tormentors vow to pinch Falstaff until he howls like a beaten hound."
@@ -9105,7 +9105,7 @@ export const falstaffAct3: Act = {
                   "word": "Ahi",
                   "lemma": "ahi",
                   "pos": "interjection",
-                  "meaning": "ouch! / alas! (exclamation of pain)"
+                  "meaning": "ouch"
                 }
               ],
               "grammarNote": "Falstaff's four-beat comic yelps, puncturing the fairy chorus with genuine physical anguish."
@@ -9131,7 +9131,7 @@ export const falstaffAct3: Act = {
                   "word": "crepitacoli",
                   "lemma": "crepitacolo",
                   "pos": "noun",
-                  "meaning": "rattles / clappers / noisemakers"
+                  "meaning": "rattles"
                 }
               ],
               "grammarNote": "Hortatory 1st person plural 'Scrolliam' with classical noun 'crepitacoli' (Latin crepitaculum), referring to antique wooden rattles and clappers."
@@ -9145,7 +9145,7 @@ export const falstaffAct3: Act = {
                   "word": "scarandole",
                   "lemma": "scarandola",
                   "pos": "noun",
-                  "meaning": "wooden ratchets / noisemakers (folk percussion)"
+                  "meaning": "wooden ratchets"
                 },
                 {
                   "word": "nacchere",
@@ -9165,13 +9165,13 @@ export const falstaffAct3: Act = {
                   "word": "schizzi",
                   "lemma": "schizzo",
                   "pos": "noun",
-                  "meaning": "splashes / squirts"
+                  "meaning": "splashes"
                 },
                 {
                   "word": "zacchere",
                   "lemma": "zacchera",
                   "pos": "noun",
-                  "meaning": "mud-splatters / mud spots / dirt"
+                  "meaning": "mud-splatters"
                 }
               ],
               "grammarNote": "Prepositional phrase of instrument. 'Zacchera' is an evocative Tuscan term for flecks of wet mud or mire kicked up from the road."
@@ -9191,13 +9191,13 @@ export const falstaffAct3: Act = {
                   "word": "otre",
                   "lemma": "otre",
                   "pos": "noun",
-                  "meaning": "wineskin / leather flask (metaphor for a bloated drunkard)"
+                  "meaning": "wineskin"
                 },
                 {
                   "word": "si macoli",
                   "lemma": "macolarsi",
                   "pos": "verb",
-                  "meaning": "let be stained / bruised / dirtied (3rd sing. present subjunctive)"
+                  "meaning": "let be stained"
                 }
               ],
               "grammarNote": "Passive/reflexive subjunctive 'si macoli' (from macolare/maculare, to stain or bruise). Falstaff's belly is derisively termed an 'otre' (wineskin)."
@@ -9211,13 +9211,13 @@ export const falstaffAct3: Act = {
                   "word": "Meniam",
                   "lemma": "menare",
                   "pos": "verb",
-                  "meaning": "let us lead / conduct / strike (1st plur. hortatory subjunctive)"
+                  "meaning": "let us conduct (meniamo)"
                 },
                 {
                   "word": "scorribandole",
                   "lemma": "scorribandola",
                   "pos": "noun",
-                  "meaning": "frolicking raids / playful skirmishes (diminutive of scorribanda)"
+                  "meaning": "romping skirmishes"
                 }
               ],
               "grammarNote": "Verb 'menare' governing the playful diminutive 'scorribandole' (from scorribanda, a fast cavalry raid or incursion), applied to children running circles."
@@ -9231,13 +9231,13 @@ export const falstaffAct3: Act = {
                   "word": "danziamo",
                   "lemma": "danzare",
                   "pos": "verb",
-                  "meaning": "let us dance (1st plur. hortatory subjunctive / imperative)"
+                  "meaning": "let us dance"
                 },
                 {
                   "word": "tresca",
                   "lemma": "tresca",
                   "pos": "noun",
-                  "meaning": "wild rustic dance / tumult / brawl"
+                  "meaning": "wild dance"
                 }
               ],
               "grammarNote": "'Tresca' denotes a medieval frenzied peasant round-dance, characterized by energetic leaping and foot-stamping."
@@ -9251,7 +9251,7 @@ export const falstaffAct3: Act = {
                   "word": "treschiam",
                   "lemma": "trescare",
                   "pos": "verb",
-                  "meaning": "let us dance wildly / romp (1st plur. hortatory subjunctive, shortened form of treschiamo)"
+                  "meaning": "let us dance wildly (treschiamo)"
                 },
                 {
                   "word": "farandole",
@@ -9271,19 +9271,19 @@ export const falstaffAct3: Act = {
                   "word": "sull'",
                   "lemma": "su",
                   "pos": "preposition",
-                  "meaning": "on the / upon the (articulated preposition su + la)"
+                  "meaning": "upon the (su la)"
                 },
                 {
                   "word": "ampia",
                   "lemma": "ampio",
                   "pos": "adjective",
-                  "meaning": "vast / ample / wide"
+                  "meaning": "vast"
                 },
                 {
                   "word": "ventresca",
                   "lemma": "ventresca",
                   "pos": "noun",
-                  "meaning": "pork belly / paunch / flabby belly"
+                  "meaning": "paunch"
                 }
               ],
               "grammarNote": "Prepositional phrase setting the dance floor directly atop Falstaff's stomach. 'Ventresca' (cured pork belly) is a brutally comic butchers' term."
@@ -9303,7 +9303,7 @@ export const falstaffAct3: Act = {
                   "word": "assilli",
                   "lemma": "assillo",
                   "pos": "noun",
-                  "meaning": "gadflies / horseflies / stinging pests"
+                  "meaning": "gadflies"
                 }
               ],
               "grammarNote": "Vocative invocation of pestilential insects. 'Assillo' is the bloodthirsty botfly or gadfly, used in Italian for relentless torment."
@@ -9329,7 +9329,7 @@ export const falstaffAct3: Act = {
                   "word": "lizza",
                   "lemma": "lizza",
                   "pos": "noun",
-                  "meaning": "jousting lists / arena / tilting field"
+                  "meaning": "jousting lists"
                 }
               ],
               "grammarNote": "Chivalric tournament terminology: 'scendere alla lizza' means entering the jousting arena, mockingly elevating the pinch-mob to knightly combat."
@@ -9349,13 +9349,13 @@ export const falstaffAct3: Act = {
                   "word": "dardi",
                   "lemma": "dardo",
                   "pos": "noun",
-                  "meaning": "darts / stings / arrows"
+                  "meaning": "darts"
                 },
                 {
                   "word": "spilli",
                   "lemma": "spillo",
                   "pos": "noun",
-                  "meaning": "pins / needles"
+                  "meaning": "pins"
                 }
               ],
               "grammarNote": "Prepositional phrase identifying the weapons: miniature stingers ('dardi') and needles ('spilli')."
@@ -9369,25 +9369,25 @@ export const falstaffAct3: Act = {
                   "word": "Ch'",
                   "lemma": "che",
                   "pos": "conjunction",
-                  "meaning": "that / may (subjunctive wish conjunction che)"
+                  "meaning": "may (che)"
                 },
                 {
                   "word": "ei",
                   "lemma": "egli",
                   "pos": "pronoun",
-                  "meaning": "he (poetic/archaic 3rd sing. pronoun)"
+                  "meaning": "he (egli)"
                 },
                 {
                   "word": "crepi",
                   "lemma": "crepare",
                   "pos": "verb",
-                  "meaning": "burst / die (3rd sing. present subjunctive)"
+                  "meaning": "burst"
                 },
                 {
                   "word": "stizza",
                   "lemma": "stizza",
                   "pos": "noun",
-                  "meaning": "rage / spite / exasperation"
+                  "meaning": "rage"
                 }
               ],
               "grammarNote": "Subjunctive clause expressing a wish ('Ch'ei crepi', may he burst/croak). 'Crepare di stizza' is a visceral colloquial idiom for choking in helpless fury."
@@ -9407,7 +9407,7 @@ export const falstaffAct3: Act = {
                   "word": "Pizzica",
                   "lemma": "pizzicare",
                   "pos": "verb",
-                  "meaning": "pinch / nip / sting (2nd sing. imperative)"
+                  "meaning": "pinch"
                 }
               ],
               "grammarNote": "Opening refrain of Boito's sparkling Pizzica Chorus, adapting the fairy torment from Shakespeare's Merry Wives of Windsor into lightning-fast Italian octosyllables."
@@ -9421,13 +9421,13 @@ export const falstaffAct3: Act = {
                   "word": "pizzica",
                   "lemma": "pizzicare",
                   "pos": "verb",
-                  "meaning": "pinch / nip (2nd sing. imperative)"
+                  "meaning": "pinch"
                 },
                 {
                   "word": "stuzzica",
                   "lemma": "stuzzicare",
                   "pos": "verb",
-                  "meaning": "prod / tease / provoke (2nd sing. imperative)"
+                  "meaning": "prod"
                 }
               ],
               "grammarNote": "Rhyming paired imperatives ('pizzica, stuzzica') setting up a playful, relentless staccato rhythm."
@@ -9441,7 +9441,7 @@ export const falstaffAct3: Act = {
                   "word": "spizzica",
                   "lemma": "spizzicare",
                   "pos": "verb",
-                  "meaning": "nibble / pinch off bit by bit (2nd sing. imperative)"
+                  "meaning": "nibble"
                 }
               ],
               "grammarNote": "Iterative frequentative verb 'spizzicare' (derived from pizzicare), conveying miniature bites and pinpoint pinches."
@@ -9455,13 +9455,13 @@ export const falstaffAct3: Act = {
                   "word": "pungi",
                   "lemma": "pungere",
                   "pos": "verb",
-                  "meaning": "prick / sting (2nd sing. imperative)"
+                  "meaning": "sting"
                 },
                 {
                   "word": "spilluzzica",
                   "lemma": "spilluzzicare",
                   "pos": "verb",
-                  "meaning": "pluck away / nibble in tiny morsels (2nd sing. imperative)"
+                  "meaning": "pick away"
                 }
               ],
               "grammarNote": "Rhythmic return of the female refrain, sung in hushed staccato over the swirling orchestral figures."
@@ -9475,7 +9475,7 @@ export const falstaffAct3: Act = {
                   "word": "finch'",
                   "lemma": "finché",
                   "pos": "conjunction",
-                  "meaning": "until / as long as (elided conjunction)"
+                  "meaning": "until (finché)"
                 },
                 {
                   "word": "egli",
@@ -9487,7 +9487,7 @@ export const falstaffAct3: Act = {
                   "word": "abbai",
                   "lemma": "abbaiare",
                   "pos": "verb",
-                  "meaning": "barks / howls (3rd sing. present subjunctive)"
+                  "meaning": "barks"
                 }
               ],
               "grammarNote": "Conjunctive temporal clause with subjunctive 'abbai'. The tormentors vow to pinch Falstaff until he howls like a beaten hound."
@@ -9507,7 +9507,7 @@ export const falstaffAct3: Act = {
                   "word": "Ahi",
                   "lemma": "ahi",
                   "pos": "interjection",
-                  "meaning": "ouch! / alas! (exclamation of pain)"
+                  "meaning": "ouch"
                 }
               ],
               "grammarNote": "Falstaff's four-beat comic yelps, puncturing the fairy chorus with genuine physical anguish."
@@ -9527,13 +9527,13 @@ export const falstaffAct3: Act = {
                   "word": "Cozzalo",
                   "lemma": "cozzare",
                   "pos": "verb",
-                  "meaning": "butt him / ram him (imperative cozza + clitic lo)"
+                  "meaning": "butt him"
                 },
                 {
                   "word": "aizzalo",
                   "lemma": "aizzare",
                   "pos": "verb",
-                  "meaning": "egg him on / incite him / provoke him (imperative aizza + clitic lo)"
+                  "meaning": "egg him on"
                 }
               ],
               "grammarNote": "Dactylic sdrucciolo imperatives with attached direct object attached 'lo'. 'Cozzare' refers to head-butting like a ram or horned buck."
@@ -9559,7 +9559,7 @@ export const falstaffAct3: Act = {
                   "word": "cocuzzolo",
                   "lemma": "cocuzzolo",
                   "pos": "noun",
-                  "meaning": "summit / top / crown of the head"
+                  "meaning": "crown of the head"
                 }
               ],
               "grammarNote": "Tuscan idiom denoting top to bottom ('dai piedi alla testa'). 'Cocuzzolo' humorously refers to the very peak of his antlered head."
@@ -9573,13 +9573,13 @@ export const falstaffAct3: Act = {
                   "word": "Strozzalo",
                   "lemma": "strozzare",
                   "pos": "verb",
-                  "meaning": "choke him / throttle him (imperative strozza + clitic lo)"
+                  "meaning": "choke him"
                 },
                 {
                   "word": "strizzalo",
                   "lemma": "strizzare",
                   "pos": "verb",
-                  "meaning": "squeeze him / wring him out (imperative strizza + clitic lo)"
+                  "meaning": "squeeze him"
                 }
               ],
               "grammarNote": "Vigorous alliterative rhyming imperatives with attached 'lo', mimicking the choking and wringing of laundry."
@@ -9593,19 +9593,19 @@ export const falstaffAct3: Act = {
                   "word": "Gli",
                   "lemma": "gli",
                   "pos": "pronoun",
-                  "meaning": "in him / to him (dative pronoun)"
+                  "meaning": "in him"
                 },
                 {
                   "word": "svampi",
                   "lemma": "svampare",
                   "pos": "verb",
-                  "meaning": "vanish in smoke / evaporate / burn out (3rd sing. present subjunctive)"
+                  "meaning": "vanish in smoke"
                 },
                 {
                   "word": "uzzolo",
                   "lemma": "uzzolo",
                   "pos": "noun",
-                  "meaning": "caprice / itch / lecherous whim"
+                  "meaning": "whim"
                 }
               ],
               "grammarNote": "Subjunctive expression with dative clitic 'gli'. 'Uzzolo' is a colorful vernacular term for an amorous whim or persistent itch, which must be smoked out."
@@ -9619,19 +9619,19 @@ export const falstaffAct3: Act = {
                   "word": "Pizzica",
                   "lemma": "pizzicare",
                   "pos": "verb",
-                  "meaning": "pinch / nip (2nd sing. imperative)"
+                  "meaning": "pinch"
                 },
                 {
                   "word": "unghia",
                   "lemma": "unghia",
                   "pos": "noun",
-                  "meaning": "fingernail / claw"
+                  "meaning": "fingernail"
                 },
                 {
                   "word": "rintuzzola",
                   "lemma": "rintuzzolare",
                   "pos": "verb",
-                  "meaning": "blunt / turn back / wear down (2nd sing. imperative)"
+                  "meaning": "blunt"
                 }
               ],
               "grammarNote": "Imperative 'rintuzzola' (frequentative of rintuzzare, to blunt or turn the edge). The tormentors are urged to pinch so violently that their nails turn back on his tough hide."
@@ -9645,7 +9645,7 @@ export const falstaffAct3: Act = {
                   "word": "Ruzzola",
                   "lemma": "ruzzolare",
                   "pos": "verb",
-                  "meaning": "roll / tumble / roll down (2nd sing. imperative or 3rd sing. present)"
+                  "meaning": "roll"
                 }
               ],
               "grammarNote": "Fourfold rhythmic repetition of 'ruzzolare' (to roll, tumble head over heels), mirroring the physical rolling of Falstaff's massive body back and forth."
@@ -9665,7 +9665,7 @@ export const falstaffAct3: Act = {
                   "word": "Cialtron",
                   "lemma": "cialtrone",
                   "pos": "noun",
-                  "meaning": "scoundrel / rascal / shameless buffoon (shortened form of cialtrone)"
+                  "meaning": "scoundrel (cialtrone)"
                 }
               ],
               "grammarNote": "Truncated insult ('Cialtron' for 'cialtrone'). Boito begins a dazzling chain of masculine augmentative nouns in -on hurled like hammer blows."
@@ -9687,7 +9687,7 @@ export const falstaffAct3: Act = {
                   "word": "Poltron",
                   "lemma": "poltrone",
                   "pos": "noun",
-                  "meaning": "coward / sluggard / lazy knave (shortened form of poltrone)"
+                  "meaning": "coward (poltrone)"
                 }
               ],
               "grammarNote": "Insult branding Falstaff cowardly and indolent ('Poltron' for 'poltrone'), rhyming with 'Cialtron'."
@@ -9701,7 +9701,7 @@ export const falstaffAct3: Act = {
                   "word": "Ghiotton",
                   "lemma": "ghiottone",
                   "pos": "noun",
-                  "meaning": "glutton / gourmand (shortened form of ghiottone)"
+                  "meaning": "glutton (ghiottone)"
                 }
               ],
               "grammarNote": "Insult targeting Sir John's bottomless gluttony ('Ghiotton' for 'ghiottone')."
@@ -9721,7 +9721,7 @@ export const falstaffAct3: Act = {
                   "word": "Pancion",
                   "lemma": "pancione",
                   "pos": "noun",
-                  "meaning": "big belly / potbelly (augmentative of pancia, shortened form of pancione)"
+                  "meaning": "big belly (pancione)"
                 }
               ],
               "grammarNote": "Augmentative of 'pancia' ('Pancion' for 'pancione'), directly assailing his gigantic belly."
@@ -9735,7 +9735,7 @@ export const falstaffAct3: Act = {
                   "word": "Beon",
                   "lemma": "beone",
                   "pos": "noun",
-                  "meaning": "drunkard / heavy drinker (shortened form of beone)"
+                  "meaning": "drunkard (beone)"
                 }
               ],
               "grammarNote": "Agent noun from 'bere' ('Beon' for 'beone'), mocking his notorious appetite for wine and sack."
@@ -9749,7 +9749,7 @@ export const falstaffAct3: Act = {
                   "word": "Briccon",
                   "lemma": "briccone",
                   "pos": "noun",
-                  "meaning": "rogue / knave / scamp (shortened form of briccone)"
+                  "meaning": "rogue (briccone)"
                 }
               ],
               "grammarNote": "Classic Italian insult ('Briccon' for 'briccone'), completing the explosive succession of -on rhymes."
@@ -9763,7 +9763,7 @@ export const falstaffAct3: Act = {
                   "word": "In ginocchion",
                   "lemma": "in ginocchione",
                   "pos": "idiom",
-                  "meaning": "on bended knees / kneeling (shortened form of in ginocchioni)"
+                  "meaning": "on your knees (in ginocchioni)"
                 }
               ],
               "grammarNote": "Adverbial posture idiom ('in ginocchion'), ordering the humiliated knight to prostrate himself like a penitent."
@@ -9790,13 +9790,13 @@ export const falstaffAct3: Act = {
                   "word": "Pancia",
                   "lemma": "pancia",
                   "pos": "noun",
-                  "meaning": "belly / paunch"
+                  "meaning": "paunch"
                 },
                 {
                   "word": "ritronfia",
                   "lemma": "ritronfio",
                   "pos": "adjective",
-                  "meaning": "puffed up / bloated / arrogant"
+                  "meaning": "swollen"
                 },
                 {
                   "word": "pancia ritronfia",
@@ -9828,7 +9828,7 @@ export const falstaffAct3: Act = {
                   "word": "rigonfia",
                   "lemma": "rigonfio",
                   "pos": "adjective",
-                  "meaning": "swollen / puffed out / distended"
+                  "meaning": "puffed out"
                 }
               ],
               "grammarNote": "Alice's matching rhyming retort ('ritronfia / rigonfia'), mocking Falstaff's bloated, pendulous cheeks."
@@ -9848,7 +9848,7 @@ export const falstaffAct3: Act = {
                   "word": "Sconquassaletti",
                   "lemma": "sconquassaletti",
                   "pos": "noun",
-                  "meaning": "bed-smasher / furniture-wrecker (compound of sconquassare + letti)"
+                  "meaning": "bed-smasher"
                 }
               ],
               "grammarNote": "Inventive Italian compound noun (imperative verb stem 'sconquassa' + plural noun 'letti'), mocking the destructive impact of his weight in bed."
@@ -9868,7 +9868,7 @@ export const falstaffAct3: Act = {
                   "word": "Spaccafarsetti",
                   "lemma": "spaccafarsetti",
                   "pos": "noun",
-                  "meaning": "doublet-burster / coat-splitter (compound of spaccare + farsetti)"
+                  "meaning": "doublet-burster"
                 }
               ],
               "grammarNote": "Mrs. Quickly's compound noun ('spaccare' + 'farsetti'), deriding the corpulence that splits doublets at the seams."
@@ -9888,7 +9888,7 @@ export const falstaffAct3: Act = {
                   "word": "Vuotabarili",
                   "lemma": "vuotabarili",
                   "pos": "noun",
-                  "meaning": "barrel-emptier / cask-drainer (compound of vuotare + barili)"
+                  "meaning": "barrel-emptier"
                 }
               ],
               "grammarNote": "Pistola's compound noun ('vuotare' + 'barili'), scorning Falstaff's bottomless capacity to drain wine barrels."
@@ -9908,7 +9908,7 @@ export const falstaffAct3: Act = {
                   "word": "Sfiancagiumenti",
                   "lemma": "sfiancagiumenti",
                   "pos": "noun",
-                  "meaning": "mare-breaker / horse-collapser (compound of sfiancare + giumenti)"
+                  "meaning": "mare-breaker"
                 }
               ],
               "grammarNote": "Dr. Caius contributes a compound noun ('sfiancare', to exhaust/break the flanks + 'giumenti', packhorses/mares), evoking the poor horses crushed beneath Sir John."
@@ -9928,7 +9928,7 @@ export const falstaffAct3: Act = {
                   "word": "Triplice",
                   "lemma": "triplice",
                   "pos": "adjective",
-                  "meaning": "triple / threefold"
+                  "meaning": "triple"
                 },
                 {
                   "word": "mento",
@@ -9954,7 +9954,7 @@ export const falstaffAct3: Act = {
                   "word": "Di'",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "say / tell (2nd sing. imperative, shortened form of dici)"
+                  "meaning": "say (dici)"
                 },
                 {
                   "word": "che",
@@ -9993,7 +9993,7 @@ export const falstaffAct3: Act = {
                   "word": "Ahi",
                   "lemma": "ahi",
                   "pos": "interjection",
-                  "meaning": "ouch! / alas!"
+                  "meaning": "ouch"
                 },
                 {
                   "word": "mi pento",
@@ -10025,7 +10025,7 @@ export const falstaffAct3: Act = {
                   "word": "frodolento",
                   "lemma": "frodolento",
                   "pos": "adjective",
-                  "meaning": "fraudulent / deceitful (archaic variant of fraudolento)"
+                  "meaning": "fraudulent"
                 }
               ],
               "grammarNote": "Moral denunciation using the archaic Tuscan form 'frodolento' to fit the strict rhyme scheme in -ento."
@@ -10045,7 +10045,7 @@ export const falstaffAct3: Act = {
                   "word": "Ahi",
                   "lemma": "ahi",
                   "pos": "interjection",
-                  "meaning": "ouch! / alas!"
+                  "meaning": "ouch"
                 },
                 {
                   "word": "mi pento",
@@ -10077,7 +10077,7 @@ export const falstaffAct3: Act = {
                   "word": "turbolento",
                   "lemma": "turbolento",
                   "pos": "adjective",
-                  "meaning": "turbulent / riotous / unruly"
+                  "meaning": "turbulent"
                 }
               ],
               "grammarNote": "Parallel noun phrase castigating Falstaff as a riotous disturber of public and domestic tranquility."
@@ -10097,7 +10097,7 @@ export const falstaffAct3: Act = {
                   "word": "Ahi",
                   "lemma": "ahi",
                   "pos": "interjection",
-                  "meaning": "ouch! / alas!"
+                  "meaning": "ouch"
                 },
                 {
                   "word": "mi pento",
@@ -10123,7 +10123,7 @@ export const falstaffAct3: Act = {
                   "word": "Capron",
                   "lemma": "caprone",
                   "pos": "noun",
-                  "meaning": "he-goat / billy-goat / lustful old goat (shortened form of caprone)"
+                  "meaning": "old goat (caprone)"
                 }
               ],
               "grammarNote": "Insult mocking both his antlered costume and his lascivious lechery ('Capron' for 'caprone', the quintessential symbol of lust)."
@@ -10137,7 +10137,7 @@ export const falstaffAct3: Act = {
                   "word": "Scroccon",
                   "lemma": "scroccone",
                   "pos": "noun",
-                  "meaning": "freeloader / moocher / sponger (shortened form of scroccone)"
+                  "meaning": "sponger (scroccone)"
                 }
               ],
               "grammarNote": "Noun derived from 'scroccare' ('Scroccon' for 'scroccone'), stigmatizing his habit of living at others' expense."
@@ -10151,7 +10151,7 @@ export const falstaffAct3: Act = {
                   "word": "Spaccon",
                   "lemma": "spaccone",
                   "pos": "noun",
-                  "meaning": "braggart / blusterer / swaggerer (shortened form of spaccone)"
+                  "meaning": "braggart (spaccone)"
                 }
               ],
               "grammarNote": "Insult derived from 'spaccare' ('Spaccon' for 'spaccone'), targeting his bluster and tall tales."
@@ -10171,7 +10171,7 @@ export const falstaffAct3: Act = {
                   "word": "Perdon",
                   "lemma": "perdono",
                   "pos": "noun",
-                  "meaning": "pardon / forgiveness (poetic shortened form of perdono)"
+                  "meaning": "pardon (perdono)"
                 }
               ],
               "grammarNote": "Falstaff's breathless one-word cry for mercy, cleverly rhyming with the barrage of -on insults ('Perdon' for 'perdono')."
@@ -10193,7 +10193,7 @@ export const falstaffAct3: Act = {
                   "word": "Riforma",
                   "lemma": "riformare",
                   "pos": "verb",
-                  "meaning": "reform / mend (2nd sing. imperative)"
+                  "meaning": "reform"
                 },
                 {
                   "word": "tua",
@@ -10231,13 +10231,13 @@ export const falstaffAct3: Act = {
                   "word": "puti",
                   "lemma": "putire",
                   "pos": "verb",
-                  "meaning": "you stink / reek (2nd sing. present of literary putire)"
+                  "meaning": "you stink"
                 },
                 {
                   "word": "acquavita",
                   "lemma": "acquavite",
                   "pos": "noun",
-                  "meaning": "brandy / spirits / eau-de-vie (variant of acquavite)"
+                  "meaning": "brandy"
                 }
               ],
               "grammarNote": "Falstaff unmasks Bardolfo by his breath alone. The verb 'putire' (to stink) governs the preposition 'di' ('d'acquavita'), rhyming hilariously with 'vita'."
@@ -10269,7 +10269,7 @@ export const falstaffAct3: Act = {
                   "word": "casto",
                   "lemma": "casto",
                   "pos": "adjective",
-                  "meaning": "chaste / pure"
+                  "meaning": "chaste"
                 }
               ],
               "grammarNote": "Mock-Latin ecclesiastical prayer: Latin vocative 'Domine' combined with Italian causative imperative 'fallo' (fa + lo, with raddoppiamento sintattico)."
@@ -10301,7 +10301,7 @@ export const falstaffAct3: Act = {
                   "word": "addomine",
                   "lemma": "addome",
                   "pos": "noun",
-                  "meaning": "abdomen / belly (comic mock-Latinate form rhyming with Domine)"
+                  "meaning": "abdomen (addome)"
                 }
               ],
               "grammarNote": "Boito's celebrated comedic invention: creating a pseudo-Latinized noun 'addomine' (from addome, abdomen/belly) to rhyme with liturgical 'Domine'."
@@ -10333,7 +10333,7 @@ export const falstaffAct3: Act = {
                   "word": "guasto",
                   "lemma": "guasto",
                   "pos": "adjective",
-                  "meaning": "ruined / spoiled / broken"
+                  "meaning": "ruined"
                 }
               ],
               "grammarNote": "Continuation of the mock litany with causative 'fallo guasto' (make him ruined/wretched), rhyming with 'casto'."
@@ -10365,7 +10365,7 @@ export const falstaffAct3: Act = {
                   "word": "addomine",
                   "lemma": "addome",
                   "pos": "noun",
-                  "meaning": "abdomen / belly (comic mock-Latinate form rhyming with Domine)"
+                  "meaning": "abdomen (addome)"
                 }
               ],
               "grammarNote": "Boito's celebrated comedic invention: creating a pseudo-Latinized noun 'addomine' (from addome, abdomen/belly) to rhyme with liturgical 'Domine'."
@@ -10429,7 +10429,7 @@ export const falstaffAct3: Act = {
                   "word": "addomine",
                   "lemma": "addome",
                   "pos": "noun",
-                  "meaning": "abdomen / belly (comic mock-Latinate form rhyming with Domine)"
+                  "meaning": "abdomen (addome)"
                 }
               ],
               "grammarNote": "Boito's celebrated comedic invention: creating a pseudo-Latinized noun 'addomine' (from addome, abdomen/belly) to rhyme with liturgical 'Domine'."
@@ -10455,7 +10455,7 @@ export const falstaffAct3: Act = {
                   "word": "pentito",
                   "lemma": "pentito",
                   "pos": "adjective",
-                  "meaning": "repentant / contrite"
+                  "meaning": "repentant"
                 },
                 {
                   "word": "domine",
@@ -10493,7 +10493,7 @@ export const falstaffAct3: Act = {
                   "word": "addomine",
                   "lemma": "addome",
                   "pos": "noun",
-                  "meaning": "abdomen / belly (comic mock-Latinate form rhyming with Domine)"
+                  "meaning": "abdomen (addome)"
                 }
               ],
               "grammarNote": "Boito's celebrated comedic invention: creating a pseudo-Latinized noun 'addomine' (from addome, abdomen/belly) to rhyme with liturgical 'Domine'."
@@ -10513,19 +10513,19 @@ export const falstaffAct3: Act = {
                   "word": "Globo",
                   "lemma": "globo",
                   "pos": "noun",
-                  "meaning": "globe / sphere"
+                  "meaning": "globe"
                 },
                 {
                   "word": "impurità",
                   "lemma": "impurità",
                   "pos": "noun",
-                  "meaning": "impurity / sinfulness"
+                  "meaning": "impurity"
                 },
                 {
                   "word": "rispondi",
                   "lemma": "rispondere",
                   "pos": "verb",
-                  "meaning": "answer / reply (2nd sing. imperative)"
+                  "meaning": "answer"
                 }
               ],
               "grammarNote": "Formal inquisitorial catechism: addressing Falstaff's spherical shape as a concentrated 'Globo d'impurità', demanding an admission of guilt."
@@ -10545,7 +10545,7 @@ export const falstaffAct3: Act = {
                   "word": "Ben mi sta",
                   "lemma": "stare bene",
                   "pos": "idiom",
-                  "meaning": "it serves me right / I deserve it (idiomatic expression of resignation)"
+                  "meaning": "it serves me right"
                 }
               ],
               "grammarNote": "Colloquial Italian idiom of resignation ('Ben mi sta!'). Falstaff humbly admits his deserved punishment."
@@ -10571,13 +10571,13 @@ export const falstaffAct3: Act = {
                   "word": "obesità",
                   "lemma": "obesità",
                   "pos": "noun",
-                  "meaning": "obesity / fatness"
+                  "meaning": "obesity"
                 },
                 {
                   "word": "rispondi",
                   "lemma": "rispondere",
                   "pos": "verb",
-                  "meaning": "answer / reply (2nd sing. imperative)"
+                  "meaning": "answer"
                 }
               ],
               "grammarNote": "Second catechism challenge: 'Monte d'obesità' translates Shakespeare's 'this mountain of mummy' into Boito's grand mock-heroic verse."
@@ -10597,7 +10597,7 @@ export const falstaffAct3: Act = {
                   "word": "Ben mi sta",
                   "lemma": "stare bene",
                   "pos": "idiom",
-                  "meaning": "it serves me right / I deserve it (idiomatic expression of resignation)"
+                  "meaning": "it serves me right"
                 }
               ],
               "grammarNote": "Colloquial Italian idiom of resignation ('Ben mi sta!'). Falstaff humbly admits his deserved punishment."
@@ -10617,19 +10617,19 @@ export const falstaffAct3: Act = {
                   "word": "Otre",
                   "lemma": "otre",
                   "pos": "noun",
-                  "meaning": "wineskin / leather wine container"
+                  "meaning": "wineskin"
                 },
                 {
                   "word": "malvasia",
                   "lemma": "malvasia",
                   "pos": "noun",
-                  "meaning": "Malmsey / sweet Mediterranean wine"
+                  "meaning": "Malmsey wine"
                 },
                 {
                   "word": "rispondi",
                   "lemma": "rispondere",
                   "pos": "verb",
-                  "meaning": "answer / reply (2nd sing. imperative)"
+                  "meaning": "answer"
                 }
               ],
               "grammarNote": "Third catechism question: 'Otre di malvasia' evokes Prince Hal's insults of Falstaff as a vessel of wine and sweet Malmsey."
@@ -10649,7 +10649,7 @@ export const falstaffAct3: Act = {
                   "word": "Così sia",
                   "lemma": "così sia",
                   "pos": "idiom",
-                  "meaning": "so be it / amen (liturgical closing formula)"
+                  "meaning": "so be it"
                 }
               ],
               "grammarNote": "Liturgical closing formula 'Così sia' (the standard vernacular rendering of Latin 'Amen'), rhyming with 'malvasia' and concluding the mock-exorcism."
@@ -10681,7 +10681,7 @@ export const falstaffAct3: Act = {
                   "word": "panciuti",
                   "lemma": "panciuto",
                   "pos": "adjective",
-                  "meaning": "pot-bellied / paunchy (substantive plural)"
+                  "meaning": "pot-bellied"
                 }
               ],
               "grammarNote": "Bardolfo taunts the pinned-down Falstaff, mocking his immense girth as king of the pot-bellied."
@@ -10719,7 +10719,7 @@ export const falstaffAct3: Act = {
                   "word": "puti",
                   "lemma": "putire",
                   "pos": "verb",
-                  "meaning": "stink / reek (2nd sing. present)"
+                  "meaning": "you stink"
                 }
               ],
               "grammarNote": "Falstaff recoils from the tormentor leaning over him, complaining of a foul smell. 'Va'' is the truncated imperative of 'andare'; 'puti' is the second-person singular present of 'putire' (to stink)."
@@ -10751,7 +10751,7 @@ export const falstaffAct3: Act = {
                   "word": "cornuti",
                   "lemma": "cornuto",
                   "pos": "noun",
-                  "meaning": "cuckolds / horned ones"
+                  "meaning": "cuckolds"
                 }
               ],
               "grammarNote": "Bardolfo continues taunting Falstaff with the traditional insult of the horned cuckold, echoing the stag disguise Falstaff was forced to wear."
@@ -10789,7 +10789,7 @@ export const falstaffAct3: Act = {
                   "word": "puti",
                   "lemma": "putire",
                   "pos": "verb",
-                  "meaning": "stink / reek (2nd sing. present)"
+                  "meaning": "you stink"
                 }
               ],
               "grammarNote": "Falstaff recoils from the tormentor leaning over him, complaining of a foul smell. 'Va'' is the truncated imperative of 'andare'; 'puti' is the second-person singular present of 'putire' (to stink)."
@@ -10816,7 +10816,7 @@ export const falstaffAct3: Act = {
                   "word": "Furfanteria",
                   "lemma": "furfanteria",
                   "pos": "noun",
-                  "meaning": "roguery / knavery / scoundrelism"
+                  "meaning": "roguery"
                 }
               ],
               "grammarNote": "The chorus shouts epithets denouncing Falstaff's knavery and deceitful tricks."
@@ -10836,7 +10836,7 @@ export const falstaffAct3: Act = {
                   "word": "Ahi",
                   "lemma": "ahi",
                   "pos": "interjection",
-                  "meaning": "ah / alas / ouch"
+                  "meaning": "ah"
                 },
                 {
                   "word": "Così",
@@ -10848,7 +10848,7 @@ export const falstaffAct3: Act = {
                   "word": "sia",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "let it be / may it be (3rd sing. present subjunctive)"
+                  "meaning": "be it"
                 }
               ],
               "grammarNote": "Falstaff groans in pain and resignation ('Così sia' - Amen / So be it) as the spirits torment him."
@@ -10868,7 +10868,7 @@ export const falstaffAct3: Act = {
                   "word": "Gagliofferia",
                   "lemma": "gagliofferia",
                   "pos": "noun",
-                  "meaning": "scoundrelism / vulgar knavery / loutish behavior"
+                  "meaning": "scoundrelism"
                 }
               ],
               "grammarNote": "The chorus continues its rhythmic insults, accusing Falstaff of clumsy and insolent villainy ('gagliofferia', from 'gaglioffo')."
@@ -10888,7 +10888,7 @@ export const falstaffAct3: Act = {
                   "word": "Ahi",
                   "lemma": "ahi",
                   "pos": "interjection",
-                  "meaning": "ah / alas / ouch"
+                  "meaning": "ah"
                 },
                 {
                   "word": "Così",
@@ -10900,7 +10900,7 @@ export const falstaffAct3: Act = {
                   "word": "sia",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "let it be / may it be (3rd sing. present subjunctive)"
+                  "meaning": "be it"
                 }
               ],
               "grammarNote": "Falstaff groans in pain and resignation ('Così sia' - Amen / So be it) as the spirits torment him."
@@ -10944,7 +10944,7 @@ export const falstaffAct3: Act = {
                   "word": "porti via",
                   "lemma": "portare via",
                   "pos": "verb",
-                  "meaning": "carry away / take away (3rd sing. present subjunctive)"
+                  "meaning": "carry away"
                 }
               ],
               "grammarNote": "Bardolfo leans in close over Falstaff to deliver this curse, using the subjunctive wish 'porti via'. His close proximity allows Falstaff to smell his breath and see his unmistakable nose."
@@ -11000,13 +11000,13 @@ export const falstaffAct3: Act = {
                   "word": "Nitro",
                   "lemma": "nitro",
                   "pos": "noun",
-                  "meaning": "niter / saltpeter"
+                  "meaning": "niter"
                 },
                 {
                   "word": "Catrame",
                   "lemma": "catrame",
                   "pos": "noun",
-                  "meaning": "tar / pitch"
+                  "meaning": "tar"
                 },
                 {
                   "word": "e",
@@ -11018,7 +11018,7 @@ export const falstaffAct3: Act = {
                   "word": "solfo",
                   "lemma": "solfo",
                   "pos": "noun",
-                  "meaning": "sulfur / brimstone"
+                  "meaning": "sulfur"
                 }
               ],
               "grammarNote": "Falstaff immediately detects the chemical, brimstone-like stench of Bardolfo's alcoholic breath, listing the volatile ingredients of gunpowder and brimstone."
@@ -11066,7 +11066,7 @@ export const falstaffAct3: Act = {
                   "word": "vermiglio",
                   "lemma": "vermiglio",
                   "pos": "adjective",
-                  "meaning": "vermilion / ruby red / fiery"
+                  "meaning": "vermilion"
                 }
               ],
               "grammarNote": "Falstaff begins his torrent of Shakespearean invective directed at Bardolfo's legendary red nose, celebrated throughout Henry IV."
@@ -11080,7 +11080,7 @@ export const falstaffAct3: Act = {
                   "word": "Nasobargiglio",
                   "lemma": "nasobargiglio",
                   "pos": "noun",
-                  "meaning": "wattle-nose / turkey-cock nose"
+                  "meaning": "wattle-nose"
                 }
               ],
               "grammarNote": "A vivid Boito compound neologism combining 'naso' (nose) and 'bargiglio' (the fleshy caruncle or wattle of a rooster or turkey), mocking the bumpy, bulbous shape of Bardolfo's nose."
@@ -11094,13 +11094,13 @@ export const falstaffAct3: Act = {
                   "word": "Puntuta",
                   "lemma": "puntuto",
                   "pos": "adjective",
-                  "meaning": "pointed / sharp"
+                  "meaning": "pointed"
                 },
                 {
                   "word": "lesina",
                   "lemma": "lesina",
                   "pos": "noun",
-                  "meaning": "awl / shoemaker's punch"
+                  "meaning": "awl"
                 }
               ],
               "grammarNote": "Metaphor comparing Bardolfo's sharp, piercing nose to a cobbler's awl ('lesina'), which is also proverbial in Italian for stinginess or narrowness."
@@ -11114,7 +11114,7 @@ export const falstaffAct3: Act = {
                   "word": "Vampa",
                   "lemma": "vampa",
                   "pos": "noun",
-                  "meaning": "blaze / flare / burst of flame"
+                  "meaning": "blaze"
                 },
                 {
                   "word": "di",
@@ -11126,7 +11126,7 @@ export const falstaffAct3: Act = {
                   "word": "resina",
                   "lemma": "resina",
                   "pos": "noun",
-                  "meaning": "resin / pitch"
+                  "meaning": "resin"
                 }
               ],
               "grammarNote": "Falstaff compares the fiery glow of Bardolfo's alcohol-inflamed complexion to resin bursting into flames."
@@ -11158,7 +11158,7 @@ export const falstaffAct3: Act = {
                   "word": "Stecca",
                   "lemma": "stecca",
                   "pos": "noun",
-                  "meaning": "stay / slat / bone (corset stay or ruler)"
+                  "meaning": "stay (corset stay)"
                 }
               ],
               "grammarNote": "A barrage of bizarre metaphors: the mythical fire-dwelling salamander, the Latin 'ignis fatuus' (will-o'-the-wisp / marsh-fire, straight from Shakespeare's 1 Henry IV), an old rusty halberd, and a corset stay/measuring slat ('stecca')."
@@ -11178,13 +11178,13 @@ export const falstaffAct3: Act = {
                   "word": "Schidion",
                   "lemma": "schidione",
                   "pos": "noun",
-                  "meaning": "roasting spit / skewer (shortened form of schidione)"
+                  "meaning": "spit (schidione)"
                 },
                 {
                   "word": "d'inferno",
                   "lemma": "inferno",
                   "pos": "noun",
-                  "meaning": "of hell / infernal"
+                  "meaning": "of hell"
                 },
                 {
                   "word": "Aringa",
@@ -11196,7 +11196,7 @@ export const falstaffAct3: Act = {
                   "word": "secca",
                   "lemma": "secco",
                   "pos": "adjective",
-                  "meaning": "dry / dried / desiccated"
+                  "meaning": "dried"
                 }
               ],
               "grammarNote": "Falstaff completes the insult 'stecca di sartore' (a tailor's bone/flat rule) and adds 'schidion d'inferno' (a spit of hell) and 'aringa secca' (dried/pickled herring), echoing Shakespeare's insults for thin, dried-up knaves."
@@ -11210,7 +11210,7 @@ export const falstaffAct3: Act = {
                   "word": "Vampiro",
                   "lemma": "vampiro",
                   "pos": "noun",
-                  "meaning": "vampire / bloodsucker"
+                  "meaning": "vampire"
                 },
                 {
                   "word": "Basilisco",
@@ -11230,13 +11230,13 @@ export const falstaffAct3: Act = {
                   "word": "Manigoldo",
                   "lemma": "manigoldo",
                   "pos": "noun",
-                  "meaning": "rogue / scoundrel / executioner"
+                  "meaning": "rogue"
                 },
                 {
                   "word": "Ladrone",
                   "lemma": "ladrone",
                   "pos": "noun",
-                  "meaning": "thief / robber / highwayman"
+                  "meaning": "thief"
                 }
               ],
               "grammarNote": "Direct insults reminding Bardolfo of his true profession as a common thief and ruffian."
@@ -11250,7 +11250,7 @@ export const falstaffAct3: Act = {
                   "word": "Ho detto",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "I have spoken / I rest my case (passato prossimo 1st sing.)"
+                  "meaning": "I have spoken"
                 },
                 {
                   "word": "E",
@@ -11288,19 +11288,19 @@ export const falstaffAct3: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "on me / for me (dative clitic)"
+                  "meaning": "on me"
                 },
                 {
                   "word": "si spacchi",
                   "lemma": "spaccarsi",
                   "pos": "verb",
-                  "meaning": "burst / split open (3rd sing. present subjunctive)"
+                  "meaning": "split open"
                 },
                 {
                   "word": "cinturone",
                   "lemma": "cinturone",
                   "pos": "noun",
-                  "meaning": "large belt / sword belt (augmentative of cintura)"
+                  "meaning": "belt"
                 }
               ],
               "grammarNote": "Falstaff swears an oath suited to his vast girth: 'may my belt burst!' ('che mi si spacchi il cinturone', with reflexive/mediopassive subjunctive 'si spacchi' and ethical dative 'mi')."
@@ -11320,7 +11320,7 @@ export const falstaffAct3: Act = {
                   "word": "Bravo",
                   "lemma": "bravo",
                   "pos": "interjection",
-                  "meaning": "bravo / well done"
+                  "meaning": "bravo"
                 }
               ],
               "grammarNote": "The crowd and conspirators applaud Falstaff's brilliant recognition of Bardolfo despite the disguise."
@@ -11340,13 +11340,13 @@ export const falstaffAct3: Act = {
                   "word": "Un poco",
                   "lemma": "un poco",
                   "pos": "adverb",
-                  "meaning": "a little / a bit"
+                  "meaning": "a little"
                 },
                 {
                   "word": "pausa",
                   "lemma": "pausa",
                   "pos": "noun",
-                  "meaning": "pause / rest"
+                  "meaning": "pause"
                 },
                 {
                   "word": "Sono",
@@ -11358,7 +11358,7 @@ export const falstaffAct3: Act = {
                   "word": "stanco",
                   "lemma": "stanco",
                   "pos": "adjective",
-                  "meaning": "tired / exhausted"
+                  "meaning": "tired"
                 }
               ],
               "grammarNote": "Falstaff collapses, catching his breath after the mock exorcism and beating, pleading for a moment of respite."
@@ -11433,7 +11433,7 @@ export const falstaffAct3: Act = {
                   "word": "mentre",
                   "lemma": "mentre",
                   "pos": "conjunction",
-                  "meaning": "while / as"
+                  "meaning": "while"
                 },
                 {
                   "word": "vi",
@@ -11445,13 +11445,13 @@ export const falstaffAct3: Act = {
                   "word": "passa",
                   "lemma": "passare",
                   "pos": "verb",
-                  "meaning": "passes / subsides (3rd sing. present)"
+                  "meaning": "passes off"
                 },
                 {
                   "word": "scalmana",
                   "lemma": "scalmana",
                   "pos": "noun",
-                  "meaning": "overheating / agitation / hot sweat"
+                  "meaning": "overheating"
                 }
               ],
               "grammarNote": "Ford steps forward to gloat over the exhausted knight. 'Scalmana' refers to feverish heat or agitation caused by violent exertion."
@@ -11471,13 +11471,13 @@ export const falstaffAct3: Act = {
                   "word": "dite",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "tell / say (2nd pers. plur./formal imperative)"
+                  "meaning": "say"
                 },
                 {
                   "word": "cornuto",
                   "lemma": "cornuto",
                   "pos": "noun",
-                  "meaning": "cuckold / horned one"
+                  "meaning": "cuckold"
                 },
                 {
                   "word": "chi",
@@ -11537,13 +11537,13 @@ export const falstaffAct3: Act = {
                   "word": "Vi siete fatto",
                   "lemma": "farsi",
                   "pos": "verb",
-                  "meaning": "have you become / made yourself (passato prossimo 2nd pers. formal/plur.)"
+                  "meaning": "have you become"
                 },
                 {
                   "word": "muto",
                   "lemma": "muto",
                   "pos": "adjective",
-                  "meaning": "mute / speechless / dumb"
+                  "meaning": "mute"
                 }
               ],
               "grammarNote": "Alice teases Falstaff about his sudden loss of his usual eloquent bluster. 'Farsi' + adjective expresses becoming or turning into."
@@ -11571,13 +11571,13 @@ export const falstaffAct3: Act = {
                   "word": "signor",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Mister / Master (shortened form of signore)"
+                  "meaning": "Mr. (signore)"
                 },
                 {
                   "word": "Fontana",
                   "lemma": "Fontana",
                   "pos": "noun",
-                  "meaning": "Fontana (Brook / Ford's alias)"
+                  "meaning": "Fontana (Ford's alias)"
                 }
               ],
               "grammarNote": "Falstaff still believes Ford is 'Signor Fontana', the wealthy patron who paid him to seduce Mrs. Ford."
@@ -11599,7 +11599,7 @@ export const falstaffAct3: Act = {
                   "word": "Sbagliate",
                   "lemma": "sbagliare",
                   "pos": "verb",
-                  "meaning": "you are mistaken / you err (2nd pers. formal/plur. present)"
+                  "meaning": "you are mistaken"
                 },
                 {
                   "word": "nel",
@@ -11611,7 +11611,7 @@ export const falstaffAct3: Act = {
                   "word": "saluto",
                   "lemma": "saluto",
                   "pos": "noun",
-                  "meaning": "greeting / salutation"
+                  "meaning": "greeting"
                 }
               ],
               "grammarNote": "Alice corrects Falstaff, preparing the grand revelation of her husband's true identity."
@@ -11665,7 +11665,7 @@ export const falstaffAct3: Act = {
                   "word": "Cavaliero",
                   "lemma": "cavaliere",
                   "pos": "noun",
-                  "meaning": "knight / cavalier (archaic/poetic form of cavaliere)"
+                  "meaning": "knight (cavaliere)"
                 }
               ],
               "grammarNote": "Mrs. Quickly addresses Falstaff with mock-solemn courtesy before unleashing a barrage of insults."
@@ -11703,7 +11703,7 @@ export const falstaffAct3: Act = {
                   "word": "grulle",
                   "lemma": "grullo",
                   "pos": "adjective",
-                  "meaning": "foolish / silly / gullible (Tuscan)"
+                  "meaning": "silly"
                 }
               ],
               "grammarNote": "Quickly uses the Tuscan adjective 'grullo' (foolish, gullible), questioning Falstaff's absurd conceit."
@@ -11723,7 +11723,7 @@ export const falstaffAct3: Act = {
                   "word": "citrulle",
                   "lemma": "citrullo",
                   "pos": "adjective",
-                  "meaning": "blockheaded / doltish / simple-minded"
+                  "meaning": "blockheaded"
                 }
               ],
               "grammarNote": "Continuation of Quickly's speech: 'citrullo' is a classic Italian term of comical disparagement for a simpleton or blockhead."
@@ -11737,7 +11737,7 @@ export const falstaffAct3: Act = {
                   "word": "darsi",
                   "lemma": "darsi",
                   "pos": "verb",
-                  "meaning": "to give oneself / surrender oneself (reflexive infinitive)"
+                  "meaning": "to give themselves"
                 },
                 {
                   "word": "anima",
@@ -11755,7 +11755,7 @@ export const falstaffAct3: Act = {
                   "word": "all'avversiero",
                   "lemma": "avversiero",
                   "pos": "noun",
-                  "meaning": "to the adversary / devil (archaic Italian for the Devil)"
+                  "meaning": "to the devil"
                 }
               ],
               "grammarNote": "Consecutive clause ('da' + infinitive). 'L'avversiero' is an archaic Italian literary designation for Satan/the Devil ('the adversary')."
@@ -11781,13 +11781,13 @@ export const falstaffAct3: Act = {
                   "word": "sudicio",
                   "lemma": "sudicio",
                   "pos": "adjective",
-                  "meaning": "dirty / filthy / foul"
+                  "meaning": "filthy"
                 },
                 {
                   "word": "obeso",
                   "lemma": "obeso",
                   "pos": "adjective",
-                  "meaning": "obese / fat"
+                  "meaning": "obese"
                 }
               ],
               "grammarNote": "Quickly ruthlessly enumerates Falstaff's physical flaws with three devastating adjectives."
@@ -11851,7 +11851,7 @@ export const falstaffAct3: Act = {
                   "word": "peso",
                   "lemma": "peso",
                   "pos": "noun",
-                  "meaning": "weight / bulk"
+                  "meaning": "weight"
                 }
               ],
               "grammarNote": "The women unite in a final punchline about Falstaff's staggering weight."
@@ -11877,7 +11877,7 @@ export const falstaffAct3: Act = {
                   "word": "chiaro",
                   "lemma": "chiaro",
                   "pos": "adverb",
-                  "meaning": "clearly / plainly"
+                  "meaning": "plainly"
                 }
               ],
               "grammarNote": "Ford relishes the women's bluntness, noting that their rejection of Falstaff could not be clearer."
@@ -11897,13 +11897,13 @@ export const falstaffAct3: Act = {
                   "word": "Incomincio",
                   "lemma": "incominciare",
                   "pos": "verb",
-                  "meaning": "I begin / start (1st sing. present)"
+                  "meaning": "I begin"
                 },
                 {
                   "word": "accorgermi",
                   "lemma": "accorgersi",
                   "pos": "verb",
-                  "meaning": "to realize / notice (reflexive infinitive with 1st sing. clitic mi)"
+                  "meaning": "to realize"
                 }
               ],
               "grammarNote": "Falstaff begins to admit his humiliation: 'accorgersi' (to notice/realize) takes 'di' + infinitive."
@@ -11917,7 +11917,7 @@ export const falstaffAct3: Act = {
                   "word": "esser",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "to be / to have (infinitive shortened form)"
+                  "meaning": "to have (essere)"
                 },
                 {
                   "word": "stato",
@@ -11929,7 +11929,7 @@ export const falstaffAct3: Act = {
                   "word": "somaro",
                   "lemma": "somaro",
                   "pos": "noun",
-                  "meaning": "donkey / ass"
+                  "meaning": "donkey"
                 }
               ],
               "grammarNote": "Falstaff confesses his foolishness, comparing himself to a donkey ('somaro')."
@@ -11955,7 +11955,7 @@ export const falstaffAct3: Act = {
                   "word": "cervo",
                   "lemma": "cervo",
                   "pos": "noun",
-                  "meaning": "stag / deer"
+                  "meaning": "stag"
                 }
               ],
               "grammarNote": "Alice quips that besides an ass, he was also a stag ('cervo'), referring to the antlers of Herne the Hunter he wore."
@@ -11975,7 +11975,7 @@ export const falstaffAct3: Act = {
                   "word": "Un",
                   "lemma": "uno",
                   "pos": "adjective",
-                  "meaning": "an / a"
+                  "meaning": "an"
                 },
                 {
                   "word": "bue",
@@ -12003,7 +12003,7 @@ export const falstaffAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "interjection",
-                  "meaning": "ha / ah (laughter)"
+                  "meaning": "ha"
                 }
               ],
               "grammarNote": "Laughter erupts from the entire company at Falstaff's expense."
@@ -12023,13 +12023,13 @@ export const falstaffAct3: Act = {
                   "word": "mostro",
                   "lemma": "mostro",
                   "pos": "noun",
-                  "meaning": "monster / freak"
+                  "meaning": "monster"
                 },
                 {
                   "word": "raro",
                   "lemma": "raro",
                   "pos": "adjective",
-                  "meaning": "rare / unusual"
+                  "meaning": "rare"
                 }
               ],
               "grammarNote": "Ford caps the animal insults, mocking Falstaff as a freak of nature ('mostro raro'), worthy of being exhibited at a fair."
@@ -12051,19 +12051,19 @@ export const falstaffAct3: Act = {
                   "word": "sorta",
                   "lemma": "sorta",
                   "pos": "noun",
-                  "meaning": "sort / kind"
+                  "meaning": "sort"
                 },
                 {
                   "word": "gente",
                   "lemma": "gente",
                   "pos": "noun",
-                  "meaning": "people / folk"
+                  "meaning": "folk"
                 },
                 {
                   "word": "dozzinale",
                   "lemma": "dozzinale",
                   "pos": "adjective",
-                  "meaning": "common / second-rate / mediocre / cheap"
+                  "meaning": "common"
                 }
               ],
               "grammarNote": "Falstaff rallies his dignity, countering the crowd's mockery by labeling them 'gente dozzinale' (cheap, dime-a-dozen mediocre people)."
@@ -12077,13 +12077,13 @@ export const falstaffAct3: Act = {
                   "word": "beffa",
                   "lemma": "beffare",
                   "pos": "verb",
-                  "meaning": "mocks / jeers at (3rd sing. present)"
+                  "meaning": "mocks"
                 },
                 {
                   "word": "se ne gloria",
                   "lemma": "gloriarsi",
                   "pos": "verb",
-                  "meaning": "boasts of it / prides itself on it (reflexive verb with partitive/pronominal ne)"
+                  "meaning": "boasts of it"
                 }
               ],
               "grammarNote": "Falstaff observes that mediocre minds find glory only in mocking their betters. Note the pronominal construction 'se ne gloria' (glories in it)."
@@ -12097,7 +12097,7 @@ export const falstaffAct3: Act = {
                   "word": "pur",
                   "lemma": "pure",
                   "pos": "conjunction",
-                  "meaning": "yet / nevertheless (shortened form of pure)"
+                  "meaning": "yet (pure)"
                 },
                 {
                   "word": "senza",
@@ -12115,7 +12115,7 @@ export const falstaffAct3: Act = {
                   "word": "boria",
                   "lemma": "boria",
                   "pos": "noun",
-                  "meaning": "arrogance / conceit / vanity"
+                  "meaning": "arrogance"
                 }
               ],
               "grammarNote": "Falstaff begins his Shakespearean vindication: 'costoro' (truncated to 'costor') carries a disdainful nuance for those displaying unearned arrogance ('boria')."
@@ -12135,13 +12135,13 @@ export const falstaffAct3: Act = {
                   "word": "briciol",
                   "lemma": "briciolo",
                   "pos": "noun",
-                  "meaning": "crumb / pinch / scrap (shortened form of briciolo)"
+                  "meaning": "pinch (briciolo)"
                 },
                 {
                   "word": "sale",
                   "lemma": "sale",
                   "pos": "noun",
-                  "meaning": "salt / wit / wisdom"
+                  "meaning": "salt (wit)"
                 }
               ],
               "grammarNote": "'Sale' (salt) is proverbial in Italian and Latin ('sales') for wit and intelligence ('sale in zucca'). Without Falstaff, these simple townsfolk would have no wit at all."
@@ -12179,7 +12179,7 @@ export const falstaffAct3: Act = {
                   "word": "scaltri",
                   "lemma": "scaltro",
                   "pos": "adjective",
-                  "meaning": "shrewd / clever / sharp"
+                  "meaning": "shrewd"
                 }
               ],
               "grammarNote": "Boito's magnificent Italian translation of Shakespeare's famous line ('I am not only witty in myself, but the cause that wit is in other men'). Falstaff asserts intellectual superiority over his persecutors."
@@ -12193,7 +12193,7 @@ export const falstaffAct3: Act = {
                   "word": "arguzia",
                   "lemma": "arguzia",
                   "pos": "noun",
-                  "meaning": "wit / sharp humor / cleverness"
+                  "meaning": "wit"
                 },
                 {
                   "word": "mia",
@@ -12237,13 +12237,13 @@ export const falstaffAct3: Act = {
                   "word": "Ma",
                   "lemma": "ma",
                   "pos": "conjunction",
-                  "meaning": "well / but"
+                  "meaning": "well"
                 },
                 {
                   "word": "bravo",
                   "lemma": "bravo",
                   "pos": "interjection",
-                  "meaning": "bravo / well done"
+                  "meaning": "bravo"
                 }
               ],
               "grammarNote": "The crowd and conspirators are forced to admire Falstaff's irrepressible wit and audacity."
@@ -12263,7 +12263,7 @@ export const falstaffAct3: Act = {
                   "word": "Per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "by / for"
+                  "meaning": "by"
                 },
                 {
                   "word": "dèi",
@@ -12283,7 +12283,7 @@ export const falstaffAct3: Act = {
                   "word": "ridessi",
                   "lemma": "ridere",
                   "pos": "verb",
-                  "meaning": "I laughed / were laughing (1st sing. imperfect subjunctive)"
+                  "meaning": "I were laughing"
                 },
                 {
                   "word": "ti",
@@ -12295,7 +12295,7 @@ export const falstaffAct3: Act = {
                   "word": "sconquasserei",
                   "lemma": "sconquassare",
                   "pos": "verb",
-                  "meaning": "I would smash / shatter / batter (1st sing. conditional)"
+                  "meaning": "I would smash"
                 }
               ],
               "grammarNote": "Hypothetical period of unreality: imperfect subjunctive ('ridessi') + present conditional ('sconquasserei'). Ford admits that Falstaff's humor disarms his wrath."
@@ -12315,7 +12315,7 @@ export const falstaffAct3: Act = {
                   "word": "basta",
                   "lemma": "bastare",
                   "pos": "verb",
-                  "meaning": "it is enough / that will do (3rd sing. present)"
+                  "meaning": "it is enough"
                 },
                 {
                   "word": "vo'",
@@ -12353,13 +12353,13 @@ export const falstaffAct3: Act = {
                   "word": "mascherata",
                   "lemma": "mascherata",
                   "pos": "noun",
-                  "meaning": "masquerade / masked revel"
+                  "meaning": "masquerade"
                 },
                 {
                   "word": "bella",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / lovely / fine"
+                  "meaning": "lovely"
                 }
               ],
               "grammarNote": "Ford announces the culmination of the night's revels: the wedding ceremony he believes will marry Dr. Caius to Nannetta."
@@ -12379,7 +12379,7 @@ export const falstaffAct3: Act = {
                   "word": "sponsali",
                   "lemma": "sponsali",
                   "pos": "noun",
-                  "meaning": "nuptials / espousals / wedding"
+                  "meaning": "nuptials"
                 },
                 {
                   "word": "della",
@@ -12444,13 +12444,13 @@ export const falstaffAct3: Act = {
                   "word": "s'avanza",
                   "lemma": "avanzarsi",
                   "pos": "verb",
-                  "meaning": "advances / steps forward (3rd sing. present reflexive)"
+                  "meaning": "advances"
                 },
                 {
                   "word": "coppia",
                   "lemma": "coppia",
                   "pos": "noun",
-                  "meaning": "couple / pair"
+                  "meaning": "pair"
                 },
                 {
                   "word": "degli",
@@ -12462,7 +12462,7 @@ export const falstaffAct3: Act = {
                   "word": "sposi",
                   "lemma": "sposo",
                   "pos": "noun",
-                  "meaning": "spouses / bridal pair / newlyweds"
+                  "meaning": "bridal pair"
                 }
               ],
               "grammarNote": "Ford points out the approaching masked pair (unaware that Quickly has substituted Bardolfo under the fairy veil)."
@@ -12476,7 +12476,7 @@ export const falstaffAct3: Act = {
                   "word": "Attenti",
                   "lemma": "attento",
                   "pos": "adjective",
-                  "meaning": "attentive / careful (used as plural imperative interjection)"
+                  "meaning": "attention"
                 }
               ],
               "grammarNote": "Ford commands silence and vigilance from the assembled throng."
@@ -12496,7 +12496,7 @@ export const falstaffAct3: Act = {
                   "word": "Attenti",
                   "lemma": "attento",
                   "pos": "adjective",
-                  "meaning": "attentive / careful (used as plural imperative interjection)"
+                  "meaning": "attention"
                 }
               ],
               "grammarNote": "Ford commands silence and vigilance from the assembled throng."
@@ -12534,7 +12534,7 @@ export const falstaffAct3: Act = {
                   "word": "vesta",
                   "lemma": "vesta",
                   "pos": "noun",
-                  "meaning": "garment / dress / robe (poetic form of veste)"
+                  "meaning": "garment (veste)"
                 }
               ],
               "grammarNote": "Ford recognizes the pre-arranged white dress of the Fairy Queen, unaware that Bardolfo is disguised within it."
@@ -12554,7 +12554,7 @@ export const falstaffAct3: Act = {
                   "word": "serto",
                   "lemma": "serto",
                   "pos": "noun",
-                  "meaning": "wreath / garland (poetic)"
+                  "meaning": "garland"
                 },
                 {
                   "word": "rose",
@@ -12580,7 +12580,7 @@ export const falstaffAct3: Act = {
                   "word": "fidanzato",
                   "lemma": "fidanzato",
                   "pos": "noun",
-                  "meaning": "betrothed / fiancé"
+                  "meaning": "betrothed"
                 },
                 {
                   "word": "ch'",
@@ -12598,7 +12598,7 @@ export const falstaffAct3: Act = {
                   "word": "disposi",
                   "lemma": "disporre",
                   "pos": "verb",
-                  "meaning": "I arranged / assigned (passato remoto 1st sing.)"
+                  "meaning": "I arranged"
                 }
               ],
               "grammarNote": "Ford gloats over his paternal authority in arranging Dr. Caius as Nannetta's groom ('ch'io le disposi')."
@@ -12618,7 +12618,7 @@ export const falstaffAct3: Act = {
                   "word": "o",
                   "lemma": "o",
                   "pos": "interjection",
-                  "meaning": "o / oh (vocative particle)"
+                  "meaning": "o"
                 },
                 {
                   "word": "ninfe",
@@ -12659,7 +12659,7 @@ export const falstaffAct3: Act = {
                   "word": "coppia",
                   "lemma": "coppia",
                   "pos": "noun",
-                  "meaning": "couple / pair"
+                  "meaning": "couple"
                 }
               ],
               "grammarNote": "Alice steps forward with the second disguised couple (Fenton and Nannetta), setting up the counter-trap for Ford."
@@ -12679,7 +12679,7 @@ export const falstaffAct3: Act = {
                   "word": "desïosi",
                   "lemma": "desioso",
                   "pos": "adjective",
-                  "meaning": "longing / eager / desirous (with poetic dieresis desïosi)"
+                  "meaning": "eager"
                 }
               ],
               "grammarNote": "Alice describes Fenton and Nannetta poetically with the archaic/lyric form 'desïosi' (four syllables, marked by dieresis)."
@@ -12693,7 +12693,7 @@ export const falstaffAct3: Act = {
                   "word": "chiede",
                   "lemma": "chiedere",
                   "pos": "verb",
-                  "meaning": "asks / requests (3rd sing. present)"
+                  "meaning": "asks"
                 },
                 {
                   "word": "ammessa",
@@ -12705,7 +12705,7 @@ export const falstaffAct3: Act = {
                   "word": "augurosi",
                   "lemma": "auguroso",
                   "pos": "adjective",
-                  "meaning": "auspicious / propitious / blessed"
+                  "meaning": "auspicious"
                 }
               ],
               "grammarNote": "Alice uses formal, ceremonial diction ('augurosi connubi') to coax Ford into blessing both marriages simultaneously."
@@ -12719,7 +12719,7 @@ export const falstaffAct3: Act = {
                   "word": "connubi",
                   "lemma": "connubio",
                   "pos": "noun",
-                  "meaning": "nuptials / marriages / wedlock"
+                  "meaning": "nuptials"
                 }
               ],
               "grammarNote": "'Connubio' (plural 'connubi') is elevated Latinate poetic diction for marriage."
@@ -12739,7 +12739,7 @@ export const falstaffAct3: Act = {
                   "word": "E sia",
                   "lemma": "essere",
                   "pos": "idiom",
-                  "meaning": "so be it / let it be (subjunctive idiom)"
+                  "meaning": "so be it"
                 },
                 {
                   "word": "Farem",
@@ -12751,7 +12751,7 @@ export const falstaffAct3: Act = {
                   "word": "festa",
                   "lemma": "festa",
                   "pos": "noun",
-                  "meaning": "celebration / feast"
+                  "meaning": "feast"
                 },
                 {
                   "word": "doppia",
@@ -12771,13 +12771,13 @@ export const falstaffAct3: Act = {
                   "word": "Avvicinate",
                   "lemma": "avvicinare",
                   "pos": "verb",
-                  "meaning": "bring closer / near (2nd pers. plur. imperative)"
+                  "meaning": "bring near"
                 },
                 {
                   "word": "lumi",
                   "lemma": "lume",
                   "pos": "noun",
-                  "meaning": "lights / lanterns / candles"
+                  "meaning": "lanterns"
                 }
               ],
               "grammarNote": "Ford orders the torches and lanterns brought close to illuminate the climax of the ceremony."
@@ -12804,7 +12804,7 @@ export const falstaffAct3: Act = {
                   "word": "ciel",
                   "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "heaven / sky (shortened form of cielo)"
+                  "meaning": "heaven (cielo)"
                 },
                 {
                   "word": "v'",
@@ -12816,7 +12816,7 @@ export const falstaffAct3: Act = {
                   "word": "accoppia",
                   "lemma": "accoppiare",
                   "pos": "verb",
-                  "meaning": "couples / unites / pairs (3rd sing. present)"
+                  "meaning": "unites"
                 }
               ],
               "grammarNote": "Ford pronounces the binding paternal blessing: 'Heaven unites you', legally sealing both marriages."
@@ -12861,7 +12861,7 @@ export const falstaffAct3: Act = {
                   "word": "Apoteosi",
                   "lemma": "apoteosi",
                   "pos": "noun",
-                  "meaning": "apotheosis / grand culmination / triumph"
+                  "meaning": "apotheosis"
                 }
               ],
               "grammarNote": "Ford theatrically calls for the grand revelation ('Apoteosi!'), expecting Caius and Nannetta to emerge."
@@ -12890,7 +12890,7 @@ export const falstaffAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "interjection",
-                  "meaning": "ha / ah (burst of collective laughter)"
+                  "meaning": "ha"
                 }
               ],
               "grammarNote": "Wild, uncontrollable laughter sweeps through the assembly as the unmasked couples are revealed."
@@ -12912,7 +12912,7 @@ export const falstaffAct3: Act = {
                   "word": "Spavento",
                   "lemma": "spavento",
                   "pos": "noun",
-                  "meaning": "fright / terror / horror"
+                  "meaning": "horror"
                 }
               ],
               "grammarNote": "Dr. Caius recoils in horror upon seeing that his 'bride' beneath the veil is the drunken, red-nosed Bardolfo."
@@ -12932,7 +12932,7 @@ export const falstaffAct3: Act = {
                   "word": "Tradimento",
                   "lemma": "tradimento",
                   "pos": "noun",
-                  "meaning": "betrayal / treachery / treason"
+                  "meaning": "treason"
                 }
               ],
               "grammarNote": "Ford gasps in dismay as he realizes he has been completely outwitted and duped into marrying his daughter to Fenton."
@@ -12954,7 +12954,7 @@ export const falstaffAct3: Act = {
                   "word": "Apoteosi",
                   "lemma": "apoteosi",
                   "pos": "noun",
-                  "meaning": "apotheosis / glorious triumph"
+                  "meaning": "apotheosis"
                 }
               ],
               "grammarNote": "The crowd mockingly throws Ford's own triumphant word ('Apoteosi!') back at him."
@@ -13036,7 +13036,7 @@ export const falstaffAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "interjection",
-                  "meaning": "ha / ah (laughter)"
+                  "meaning": "ha"
                 }
               ],
               "grammarNote": "Laughter erupts from the entire company at Falstaff's expense."
@@ -13056,7 +13056,7 @@ export const falstaffAct3: Act = {
                   "word": "Spavento",
                   "lemma": "spavento",
                   "pos": "noun",
-                  "meaning": "fright / terror / horror"
+                  "meaning": "horror"
                 }
               ],
               "grammarNote": "Dr. Caius recoils in horror upon seeing that his 'bride' beneath the veil is the drunken, red-nosed Bardolfo."
@@ -13076,7 +13076,7 @@ export const falstaffAct3: Act = {
                   "word": "Vittoria",
                   "lemma": "vittoria",
                   "pos": "noun",
-                  "meaning": "victory / triumph"
+                  "meaning": "victory"
                 }
               ],
               "grammarNote": "Alice and the women celebrate their complete victory over both Ford's rigid patriarchal scheme and Dr. Caius's unwanted suit."
@@ -13098,7 +13098,7 @@ export const falstaffAct3: Act = {
                   "word": "Evviva",
                   "lemma": "evviva",
                   "pos": "interjection",
-                  "meaning": "hurrah / long live / cheers"
+                  "meaning": "hurrah"
                 }
               ],
               "grammarNote": "The entire company cheers the young lovers' triumph and the hilarious poetic justice."
@@ -13126,7 +13126,7 @@ export const falstaffAct3: Act = {
                   "word": "Meraviglia",
                   "lemma": "meraviglia",
                   "pos": "noun",
-                  "meaning": "wonder / marvel / astonishment"
+                  "meaning": "wonder"
                 }
               ],
               "grammarNote": "Ford stands dumbfounded, marveling at the audacity and perfection of Alice's scheme."
@@ -13166,13 +13166,13 @@ export const falstaffAct3: Act = {
                   "word": "reti",
                   "lemma": "rete",
                   "pos": "noun",
-                  "meaning": "nets / snares"
+                  "meaning": "nets"
                 },
                 {
                   "word": "ordite",
                   "lemma": "ordire",
                   "pos": "verb",
-                  "meaning": "woven / plotted / devised (past participle fem. plur.)"
+                  "meaning": "woven"
                 }
               ],
               "grammarNote": "Alice delivers a moral axiom: people who plot deceptions often become trapped in snares of their own making."
@@ -13192,7 +13192,7 @@ export const falstaffAct3: Act = {
                   "word": "malizie",
                   "lemma": "malizia",
                   "pos": "noun",
-                  "meaning": "malice / cunning tricks / sly schemes"
+                  "meaning": "malice"
                 },
                 {
                   "word": "sue",
@@ -13232,13 +13232,13 @@ export const falstaffAct3: Act = {
                   "word": "messer",
                   "lemma": "messere",
                   "pos": "noun",
-                  "meaning": "Master / Sir (archaic title of respect)"
+                  "meaning": "Master (messere)"
                 },
                 {
                   "word": "dite",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "tell / say (imperative)"
+                  "meaning": "tell"
                 }
               ],
               "grammarNote": "Falstaff seizes his moment of sweetest revenge, mimicking Ford's exact gloating tone from earlier in the scene."
@@ -13252,7 +13252,7 @@ export const falstaffAct3: Act = {
                   "word": "scornato",
                   "lemma": "scornato",
                   "pos": "adjective",
-                  "meaning": "hoodwinked / mocked / deflated / disgraced (used as substantive noun)"
+                  "meaning": "hoodwinked"
                 },
                 {
                   "word": "chi",
@@ -13370,7 +13370,7 @@ export const falstaffAct3: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (2nd pers. plural / formal tonic pronoun)"
+                  "meaning": "you"
                 }
               ],
               "grammarNote": "Bardolfo chimes in cheekily from under his bridal veil, addressing Ford and Caius."
@@ -13392,7 +13392,7 @@ export const falstaffAct3: Act = {
                   "word": "Lor",
                   "lemma": "loro",
                   "pos": "pronoun",
-                  "meaning": "them / they (shortened form of loro)"
+                  "meaning": "them (loro)"
                 }
               ],
               "grammarNote": "Fenton gloats at the pair of disappointed intriguers, using the truncated tonic pronoun 'lor'."
@@ -13414,7 +13414,7 @@ export const falstaffAct3: Act = {
                   "word": "Noi",
                   "lemma": "noi",
                   "pos": "pronoun",
-                  "meaning": "we / us (1st pers. plural tonic pronoun)"
+                  "meaning": "us"
                 }
               ],
               "grammarNote": "Caius finally concedes that both he and Ford have been thoroughly hoodwinked together."
@@ -13434,7 +13434,7 @@ export const falstaffAct3: Act = {
                   "word": "Tutti e due",
                   "lemma": "tutti e due",
                   "pos": "idiom",
-                  "meaning": "both / both of them"
+                  "meaning": "both of them"
                 }
               ],
               "grammarNote": "Falstaff gloats triumphantly: not just one, but both Ford and Caius are the dupes."
@@ -13490,19 +13490,19 @@ export const falstaffAct3: Act = {
                   "word": "mira",
                   "lemma": "mirare",
                   "pos": "verb",
-                  "meaning": "behold / gaze upon (2nd sing. imperative)"
+                  "meaning": "look at"
                 },
                 {
                   "word": "ansie",
                   "lemma": "ansia",
                   "pos": "noun",
-                  "meaning": "anxieties / eager yearnings"
+                  "meaning": "anxieties"
                 },
                 {
                   "word": "leggiadre",
                   "lemma": "leggiadro",
                   "pos": "adjective",
-                  "meaning": "graceful / charming / lovely"
+                  "meaning": "graceful"
                 }
               ],
               "grammarNote": "Alice appeals to Ford's paternal heart, directing his gaze toward his trembling daughter and her true love Fenton."
@@ -13524,7 +13524,7 @@ export const falstaffAct3: Act = {
                   "word": "Perdonateci",
                   "lemma": "perdonare",
                   "pos": "verb",
-                  "meaning": "forgive us (2nd pers. plur./formal imperative + clitic ci)"
+                  "meaning": "forgive us"
                 },
                 {
                   "word": "padre",
@@ -13550,13 +13550,13 @@ export const falstaffAct3: Act = {
                   "word": "schivare",
                   "lemma": "schivare",
                   "pos": "verb",
-                  "meaning": "to avoid / shun / dodge (infinitive)"
+                  "meaning": "to avoid"
                 },
                 {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / is able (3rd sing. present)"
+                  "meaning": "can"
                 },
                 {
                   "word": "propria",
@@ -13568,7 +13568,7 @@ export const falstaffAct3: Act = {
                   "word": "noia",
                   "lemma": "noia",
                   "pos": "noun",
-                  "meaning": "annoyance / vexation / misfortune / trouble"
+                  "meaning": "misfortune"
                 }
               ],
               "grammarNote": "Ford accepts defeat with philosophical grace: 'noia' here retains its archaic and literary sense of harm, grief, or vexation."
@@ -13588,13 +13588,13 @@ export const falstaffAct3: Act = {
                   "word": "accetti",
                   "lemma": "accettare",
                   "pos": "verb",
-                  "meaning": "let him accept / may he accept (3rd sing. present subjunctive)"
+                  "meaning": "let him accept"
                 },
                 {
                   "word": "di buon grado",
                   "lemma": "di buon grado",
                   "pos": "idiom",
-                  "meaning": "willingly / with good grace / gladly"
+                  "meaning": "with good grace"
                 }
               ],
               "grammarNote": "Jussive/concessive subjunctive ('l'accetti') governing the idiomatic prepositional phrase 'di buon grado' (readily, graciously)."
@@ -13608,13 +13608,13 @@ export const falstaffAct3: Act = {
                   "word": "Facciamo",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "let us make (1st pers. plur. imperative/subjunctive)"
+                  "meaning": "let us make"
                 },
                 {
                   "word": "parentado",
                   "lemma": "parentado",
                   "pos": "noun",
-                  "meaning": "kinship / family alliance / in-law relationship"
+                  "meaning": "family alliance"
                 }
               ],
               "grammarNote": "Ford blesses the union: 'fare il parentado' is a classic Italian expression for sealing a kinship tie through marriage."
@@ -13628,7 +13628,7 @@ export const falstaffAct3: Act = {
                   "word": "ciel",
                   "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "heaven / sky (shortened poetic form)"
+                  "meaning": "heaven (cielo)"
                 },
                 {
                   "word": "vi",
@@ -13640,13 +13640,13 @@ export const falstaffAct3: Act = {
                   "word": "dia",
                   "lemma": "dare",
                   "pos": "verb",
-                  "meaning": "give / grant (3rd sing. present subjunctive)"
+                  "meaning": "give"
                 },
                 {
                   "word": "gioia",
                   "lemma": "gioia",
                   "pos": "noun",
-                  "meaning": "joy / happiness"
+                  "meaning": "joy"
                 }
               ],
               "grammarNote": "Subjunctive blessing ('che il ciel vi dia gioia' - may heaven grant you joy), conferring Ford's heartfelt paternal blessing upon Fenton and Nannetta."
@@ -13668,7 +13668,7 @@ export const falstaffAct3: Act = {
                   "word": "Evviva",
                   "lemma": "evviva",
                   "pos": "interjection",
-                  "meaning": "hurrah / long live / cheers"
+                  "meaning": "hurrah"
                 }
               ],
               "grammarNote": "General jubilation from all present as the conflict resolves in reconciliation."
@@ -13688,19 +13688,19 @@ export const falstaffAct3: Act = {
                   "word": "coro",
                   "lemma": "coro",
                   "pos": "noun",
-                  "meaning": "chorus / ensemble"
+                  "meaning": "chorus"
                 },
                 {
                   "word": "terminiam",
                   "lemma": "terminare",
                   "pos": "verb",
-                  "meaning": "let us end / finish (1st pers. plur. imperative, shortened form of terminiamo)"
+                  "meaning": "let us end (terminiamo)"
                 },
                 {
                   "word": "scena",
                   "lemma": "scena",
                   "pos": "noun",
-                  "meaning": "scene / stage"
+                  "meaning": "scene"
                 }
               ],
               "grammarNote": "Falstaff breaks the fourth wall with theatrical metadrama, proposing to conclude the opera with a grand ensemble choral fugue."
@@ -13720,7 +13720,7 @@ export const falstaffAct3: Act = {
                   "word": "poi",
                   "lemma": "poi",
                   "pos": "adverb",
-                  "meaning": "then / afterwards"
+                  "meaning": "then"
                 },
                 {
                   "word": "tutti",
@@ -13738,7 +13738,7 @@ export const falstaffAct3: Act = {
                   "word": "cena",
                   "lemma": "cena",
                   "pos": "noun",
-                  "meaning": "dinner / supper"
+                  "meaning": "dinner"
                 }
               ],
               "grammarNote": "Ford graciously invites Falstaff and the entire town to feast together at his house, ending all rivalry in conviviality."
@@ -13759,7 +13759,7 @@ export const falstaffAct3: Act = {
                   "word": "Tutto",
                   "lemma": "tutto",
                   "pos": "pronoun",
-                  "meaning": "everything / all"
+                  "meaning": "everything"
                 },
                 {
                   "word": "nel",
@@ -13783,7 +13783,7 @@ export const falstaffAct3: Act = {
                   "word": "burla",
                   "lemma": "burla",
                   "pos": "noun",
-                  "meaning": "joke / jest / prank / mockery"
+                  "meaning": "joke"
                 }
               ],
               "grammarNote": "The opening subject of Verdi's supreme comic masterpiece fugue: Boito's summation of human comedy, declaring that all worldly vanities are but a jest."
@@ -13809,7 +13809,7 @@ export const falstaffAct3: Act = {
                   "word": "burlone",
                   "lemma": "burlone",
                   "pos": "noun",
-                  "meaning": "jester / prankster / buffoon / joker"
+                  "meaning": "jester"
                 }
               ],
               "grammarNote": "Continuation of the fugue subject: human nature is inherently foolish and jesting ('burlone')."
@@ -13823,25 +13823,25 @@ export const falstaffAct3: Act = {
                   "word": "fede",
                   "lemma": "fede",
                   "pos": "noun",
-                  "meaning": "faith / trust"
+                  "meaning": "faith"
                 },
                 {
                   "word": "cor",
                   "lemma": "core",
                   "pos": "noun",
-                  "meaning": "heart (poetic shortened form of core/cuore)"
+                  "meaning": "heart (cuore)"
                 },
                 {
                   "word": "gli",
                   "lemma": "egli",
                   "pos": "pronoun",
-                  "meaning": "in him / his (dative of reference/possession)"
+                  "meaning": "in his"
                 },
                 {
                   "word": "ciurla",
                   "lemma": "ciurlare",
                   "pos": "verb",
-                  "meaning": "wobbles / wavers / reels (3rd sing. present)"
+                  "meaning": "wavers"
                 }
               ],
               "grammarNote": "'Ciurlare nel manico' is a Tuscan idiom meaning to waver or prove unsteady; here 'gli ciurla' describes how conviction and certainty totter within man's heart."
@@ -13855,19 +13855,19 @@ export const falstaffAct3: Act = {
                   "word": "gli",
                   "lemma": "egli",
                   "pos": "pronoun",
-                  "meaning": "in him / his (dative of reference)"
+                  "meaning": "his"
                 },
                 {
                   "word": "ciurla",
                   "lemma": "ciurlare",
                   "pos": "verb",
-                  "meaning": "wavers / staggers / spins (3rd sing. present)"
+                  "meaning": "wavers"
                 },
                 {
                   "word": "ragione",
                   "lemma": "ragione",
                   "pos": "noun",
-                  "meaning": "reason / intellect"
+                  "meaning": "reason"
                 }
               ],
               "grammarNote": "Parallel inversion with line 105: human reason reels and stumbles, helpless in the face of life's chaotic absurdities."
@@ -13887,13 +13887,13 @@ export const falstaffAct3: Act = {
                   "word": "gabbati",
                   "lemma": "gabbare",
                   "pos": "verb",
-                  "meaning": "hoodwinked / mocked / duped (past participle plural)"
+                  "meaning": "hoodwinked"
                 },
                 {
                   "word": "Irride",
                   "lemma": "irridere",
                   "pos": "verb",
-                  "meaning": "mocks / laughs at / derides (3rd sing. present)"
+                  "meaning": "laughs at"
                 }
               ],
               "grammarNote": "'Tutti gabbati!' (Everyone is fooled/hoodwinked!) is the universal verdict of the opera. Enjambment carries the verb 'irride' over to the next line."
@@ -13907,7 +13907,7 @@ export const falstaffAct3: Act = {
                   "word": "l'un l'altro",
                   "lemma": "l'un l'altro",
                   "pos": "pronoun",
-                  "meaning": "one another / each other (reciprocal pronoun)"
+                  "meaning": "one another"
                 },
                 {
                   "word": "ogni",
@@ -13919,7 +13919,7 @@ export const falstaffAct3: Act = {
                   "word": "mortal",
                   "lemma": "mortale",
                   "pos": "noun",
-                  "meaning": "mortal / human being (shortened form of mortale)"
+                  "meaning": "mortal (mortale)"
                 }
               ],
               "grammarNote": "Synthesizes the universal condition of mankind: every mortal mocks his neighbor, unaware that he too is equally foolish."
@@ -13945,7 +13945,7 @@ export const falstaffAct3: Act = {
                   "word": "chi",
                   "lemma": "chi",
                   "pos": "pronoun",
-                  "meaning": "he who / whoever (relative/indefinite pronoun)"
+                  "meaning": "he who"
                 }
               ],
               "grammarNote": "Italian proverb: 'Ride bene chi ride l'ultimo' (He who laughs last laughs best), adapted by Boito into poetic octosyllable."
@@ -13959,7 +13959,7 @@ export const falstaffAct3: Act = {
                   "word": "risata",
                   "lemma": "risata",
                   "pos": "noun",
-                  "meaning": "laugh / burst of laughter"
+                  "meaning": "laugh"
                 },
                 {
                   "word": "final",
