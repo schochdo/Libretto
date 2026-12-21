@@ -38,7 +38,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Dorabella",
                   "lemma": "Dorabella",
                   "pos": "noun",
-                  "meaning": "Dorabella (sister of Fiordiligi)"
+                  "meaning": "Dorabella"
                 }
               ]
             },
@@ -50,8 +50,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Capace",
                   "lemma": "capace",
-                  "pos": "noun",
-                  "meaning": "capable / able"
+                  "pos": "adjective",
+                  "meaning": "capable"
                 },
                 {
                   "word": "non",
@@ -76,13 +76,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Fedel",
                   "lemma": "fedele",
                   "pos": "adjective",
-                  "meaning": "loyal, faithful, true, devoted / accurate, exact"
+                  "meaning": "faithful"
                 },
                 {
                   "word": "quanto",
                   "lemma": "quanto",
-                  "pos": "verb",
-                  "meaning": "how much"
+                  "pos": "adverb",
+                  "meaning": "as"
                 },
                 {
                   "word": "bella",
@@ -107,7 +107,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cielo",
                   "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "heaven / sky"
+                  "meaning": "heaven"
                 },
                 {
                   "word": "la",
@@ -118,8 +118,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "fé",
                   "lemma": "fé",
-                  "pos": "noun",
-                  "meaning": "faith / made"
+                  "pos": "verb",
+                  "meaning": "made (fece)"
                 }
               ]
             }
@@ -151,7 +151,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Fiordiligi",
                   "lemma": "Fiordiligi",
                   "pos": "noun",
-                  "meaning": "Fiordiligi (lady of Ferrara)"
+                  "meaning": "Fiordiligi"
                 }
               ]
             },
@@ -164,7 +164,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Tradirmi",
                   "lemma": "tradirmi",
                   "pos": "verb",
-                  "meaning": "Betray me"
+                  "meaning": "betray me"
                 },
                 {
                   "word": "non",
@@ -188,8 +188,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Uguale",
                   "lemma": "uguale",
-                  "pos": "noun",
-                  "meaning": "equal / alike"
+                  "pos": "adjective",
+                  "meaning": "equal"
                 },
                 {
                   "word": "in",
@@ -220,7 +220,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Costanza",
                   "lemma": "costanza",
                   "pos": "noun",
-                  "meaning": "constancy / steadfastness"
+                  "meaning": "constancy"
                 },
                 {
                   "word": "e",
@@ -287,14 +287,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Ex",
                   "lemma": "ex",
-                  "pos": "noun",
-                  "meaning": "Ellipsis of ex-fidanzato, ex-fidanzata, ex-marito, ex-moglie, ex-coniuge: anybody the subject has been formerly married or betrothed to."
+                  "pos": "preposition",
+                  "meaning": "from (Latin: ex cathedra)"
                 },
                 {
                   "word": "cathedra",
                   "lemma": "cathedra",
                   "pos": "noun",
-                  "meaning": "chair of authority (Latin: ex cathedra)"
+                  "meaning": "chair of authority (Latin)"
                 },
                 {
                   "word": "parlo",
@@ -325,7 +325,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "litigi",
                   "lemma": "litigio",
                   "pos": "noun",
-                  "meaning": "quarrels"
+                  "meaning": "disputes"
                 }
               ]
             },
@@ -338,7 +338,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Finiscano",
                   "lemma": "finire",
                   "pos": "verb",
-                  "meaning": "Let them finish"
+                  "meaning": "let them end"
                 },
                 {
                   "word": "qua",
@@ -412,7 +412,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ponno",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / are able"
+                  "meaning": "can (possono)"
                 }
               ]
             },
@@ -424,8 +424,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Provar",
                   "lemma": "provar",
-                  "pos": "noun",
-                  "meaning": "Try it"
+                  "pos": "verb",
+                  "meaning": "to prove"
                 },
                 {
                   "word": "ce'l",
@@ -480,8 +480,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Tai",
                   "lemma": "tai",
-                  "pos": "noun",
-                  "meaning": "initialism of tempo atomico internazionale"
+                  "pos": "adjective",
+                  "meaning": "such (tali)"
                 },
                 {
                   "word": "prove",
@@ -557,7 +557,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "spada",
@@ -612,8 +612,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vivo",
                   "lemma": "vivere",
-                  "pos": "verb",
-                  "meaning": "I live"
+                  "pos": "noun",
+                  "meaning": "the quick"
                 },
                 {
                   "word": "mi",
@@ -644,19 +644,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "lascia",
                   "lemma": "lasciare",
                   "pos": "verb",
-                  "meaning": "leaves / lets"
+                  "meaning": "lets"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / from"
+                  "meaning": "from"
                 },
                 {
                   "word": "bocca",
                   "lemma": "bocca",
                   "pos": "noun",
-                  "meaning": "mouth / lips"
+                  "meaning": "mouth"
                 }
               ]
             },
@@ -669,7 +669,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sortire",
                   "lemma": "sortire",
                   "pos": "verb",
-                  "meaning": "to be drawn by lot, to be produced by drawing lots"
+                  "meaning": "come out (escape)"
                 },
                 {
                   "word": "un",
@@ -681,7 +681,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "accento",
                   "lemma": "accento",
                   "pos": "noun",
-                  "meaning": "stress / accent"
+                  "meaning": "word"
                 }
               ]
             },
@@ -700,7 +700,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "torto",
                   "lemma": "torto",
                   "pos": "noun",
-                  "meaning": "wrong / twisted"
+                  "meaning": "wrong"
                 },
                 {
                   "word": "le",
@@ -736,14 +736,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "pazzo",
                   "lemma": "pazzo",
-                  "pos": "noun",
-                  "meaning": "madman / crazy"
+                  "pos": "adjective",
+                  "meaning": "mad"
                 },
                 {
                   "word": "desire",
                   "lemma": "desire",
                   "pos": "noun",
-                  "meaning": "desire / longing"
+                  "meaning": "desire"
                 }
               ]
             },
@@ -755,20 +755,20 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Cercar",
                   "lemma": "cercar",
-                  "pos": "noun",
-                  "meaning": "to seek / search"
+                  "pos": "verb",
+                  "meaning": "to try"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "scoprire",
                   "lemma": "scoprire",
                   "pos": "verb",
-                  "meaning": "to uncover / to discover, find out"
+                  "meaning": "to discover"
                 }
               ]
             },
@@ -787,13 +787,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "mal",
                   "lemma": "mal",
                   "pos": "noun",
-                  "meaning": "badly / ill"
+                  "meaning": "evil"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "pronoun",
+                  "meaning": "which"
                 },
                 {
                   "word": "trovato",
@@ -811,8 +811,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Meschini",
                   "lemma": "meschino",
-                  "pos": "noun",
-                  "meaning": "Petty"
+                  "pos": "adjective",
+                  "meaning": "wretched"
                 },
                 {
                   "word": "ci",
@@ -851,7 +851,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "spada",
@@ -875,8 +875,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Qual",
                   "lemma": "qual",
-                  "pos": "noun",
-                  "meaning": "what / which"
+                  "pos": "pronoun",
+                  "meaning": "whichever"
                 },
                 {
                   "word": "di",
@@ -1004,7 +1004,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "mensa",
                   "lemma": "mensa",
                   "pos": "noun",
-                  "meaning": "table / board"
+                  "meaning": "dining table"
                 }
               ]
             }
@@ -1048,8 +1048,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "subito",
                   "lemma": "subito",
-                  "pos": "noun",
-                  "meaning": "immediately / at once"
+                  "pos": "adverb",
+                  "meaning": "at once"
                 }
               ]
             },
@@ -1061,8 +1061,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Perché",
                   "lemma": "perché",
-                  "pos": "noun",
-                  "meaning": "why / because"
+                  "pos": "conjunction",
+                  "meaning": "why"
                 },
                 {
                   "word": "d",
@@ -1074,7 +1074,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "infedeltà",
                   "lemma": "infedeltà",
                   "pos": "noun",
-                  "meaning": "unfaithfulness, faithlessness / unfaithfulness, inaccuracy"
+                  "meaning": "infidelity"
                 },
                 {
                   "word": "le",
@@ -1148,7 +1148,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "me"
                 },
                 {
                   "word": "piaci",
@@ -1179,13 +1179,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "scherzar",
                   "lemma": "scherzare",
                   "pos": "verb",
-                  "meaning": "to joke, to kid, to jest, to be funny / to frolic, to gambol"
+                  "meaning": "to joke"
                 },
                 {
                   "word": "o",
@@ -1209,7 +1209,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cielo",
                   "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "heaven / sky"
+                  "meaning": "heaven"
                 }
               ]
             }
@@ -1252,7 +1252,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "terra",
                   "lemma": "terra",
                   "pos": "noun",
-                  "meaning": "earth / ground"
+                  "meaning": "earth"
                 }
               ]
             },
@@ -1270,8 +1270,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "scherzo",
                   "lemma": "scherzo",
-                  "pos": "noun",
-                  "meaning": "joke, jest, trick, hoax, frolic / joke, trifle, cinch"
+                  "pos": "verb",
+                  "meaning": "I am joking"
                 },
                 {
                   "word": "amici",
@@ -1296,7 +1296,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Solo",
                   "lemma": "solo",
                   "pos": "adverb",
-                  "meaning": "only / alone"
+                  "meaning": "only"
                 },
                 {
                   "word": "saper",
@@ -1326,8 +1326,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "razza",
                   "lemma": "razza",
-                  "pos": "verb",
-                  "meaning": "race"
+                  "pos": "noun",
+                  "meaning": "sort"
                 },
                 {
                   "word": "di",
@@ -1486,8 +1486,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Alfin",
                   "lemma": "alfin",
-                  "pos": "noun",
-                  "meaning": "at last / finally"
+                  "pos": "adverb",
+                  "meaning": "in short"
                 },
                 {
                   "word": "se",
@@ -1629,7 +1629,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "trovar",
@@ -1641,7 +1641,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "fedeltà",
                   "lemma": "fedeltà",
                   "pos": "noun",
-                  "meaning": "loyalty, faithfulness, fidelity, trustworthiness, allegiance"
+                  "meaning": "fidelity"
                 }
               ]
             },
@@ -1660,7 +1660,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "me"
                 },
                 {
                   "word": "piaci",
@@ -1671,8 +1671,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "mai",
                   "lemma": "mai",
-                  "pos": "noun",
-                  "meaning": "never / ever"
+                  "pos": "adverb",
+                  "meaning": "ever"
                 },
                 {
                   "word": "semplicità",
@@ -1721,7 +1721,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "femmine",
                   "lemma": "femmine",
                   "pos": "noun",
-                  "meaning": "women / females"
+                  "meaning": "women"
                 }
               ]
             },
@@ -1770,8 +1770,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "pronoun",
-                  "meaning": "you / to-you / there"
+                  "pos": "adverb",
+                  "meaning": "there"
                 },
                 {
                   "word": "sia",
@@ -1819,8 +1819,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "nessun",
                   "lemma": "nessun",
-                  "pos": "noun",
-                  "meaning": "no / none / nobody"
+                  "pos": "pronoun",
+                  "meaning": "no one"
                 },
                 {
                   "word": "lo",
@@ -1871,7 +1871,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Dorabella",
                   "lemma": "Dorabella",
                   "pos": "noun",
-                  "meaning": "Dorabella (sister of Fiordiligi)"
+                  "meaning": "Dorabella"
                 }
               ]
             }
@@ -1910,7 +1910,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Fiordiligi",
                   "lemma": "Fiordiligi",
                   "pos": "noun",
-                  "meaning": "Fiordiligi (lady of Ferrara)"
+                  "meaning": "Fiordiligi"
                 }
               ]
             }
@@ -1995,8 +1995,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "pronoun",
-                  "meaning": "you / to-you / there"
+                  "pos": "adverb",
+                  "meaning": "there"
                 },
                 {
                   "word": "sarà",
@@ -2039,7 +2039,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "femmine",
                   "lemma": "femmine",
                   "pos": "noun",
-                  "meaning": "women / females"
+                  "meaning": "women"
                 }
               ]
             },
@@ -2088,8 +2088,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vi",
                   "lemma": "vi",
-                  "pos": "pronoun",
-                  "meaning": "you / to-you / there"
+                  "pos": "adverb",
+                  "meaning": "there"
                 },
                 {
                   "word": "sia",
@@ -2137,8 +2137,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "nessun",
                   "lemma": "nessun",
-                  "pos": "noun",
-                  "meaning": "no / none / nobody"
+                  "pos": "pronoun",
+                  "meaning": "no one"
                 },
                 {
                   "word": "lo",
@@ -2175,12 +2175,12 @@ export const cosiFanTutteAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "poeti",
                   "lemma": "poeti",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "poets"
                 }
               ]
@@ -2206,13 +2206,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "vecchi",
                   "lemma": "vecchi",
                   "pos": "noun",
-                  "meaning": "old men / old"
+                  "meaning": "old men"
                 }
               ]
             }
@@ -2231,7 +2231,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Orbene",
                   "lemma": "orbene",
                   "pos": "conjunction",
-                  "meaning": "well / so"
+                  "meaning": "well then"
                 },
                 {
                   "word": "udite",
@@ -2268,13 +2268,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "into"
                 },
                 {
                   "word": "collera",
                   "lemma": "collera",
                   "pos": "noun",
-                  "meaning": "anger / wrath"
+                  "meaning": "anger"
                 }
               ]
             },
@@ -2293,7 +2293,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "prova",
                   "lemma": "prova",
                   "pos": "noun",
-                  "meaning": "proof / trial / tests"
+                  "meaning": "proof"
                 },
                 {
                   "word": "avete",
@@ -2310,20 +2310,20 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "ognor",
                   "lemma": "ognora",
                   "pos": "adverb",
-                  "meaning": "always / ever"
+                  "meaning": "always"
                 },
                 {
                   "word": "costanti",
                   "lemma": "costante",
                   "pos": "adjective",
-                  "meaning": "constants"
+                  "meaning": "constant"
                 }
               ]
             },
@@ -2342,7 +2342,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sien",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "are / may be (subjunctive)"
+                  "meaning": "are (subjunctive)"
                 },
                 {
                   "word": "le",
@@ -2385,19 +2385,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "fe'",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "gave / made"
+                  "meaning": "gave (fece)"
                 },
                 {
                   "word": "sicurtà",
                   "lemma": "sicurtà",
                   "pos": "noun",
-                  "meaning": "security, safety / insurance"
+                  "meaning": "certainty"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "invariabili",
@@ -2427,14 +2427,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "lor",
                   "lemma": "lor",
-                  "pos": "noun",
-                  "meaning": "their / them"
+                  "pos": "adjective",
+                  "meaning": "their"
                 },
                 {
                   "word": "cori",
                   "lemma": "coro",
                   "pos": "noun",
-                  "meaning": "choirs"
+                  "meaning": "hearts"
                 }
               ]
             }
@@ -2478,13 +2478,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Nobil",
                   "lemma": "nobile",
                   "pos": "adjective",
-                  "meaning": "aristocratic, noble, titled / noble, lofty"
+                  "meaning": "noble"
                 },
                 {
                   "word": "educazion",
                   "lemma": "educazione",
                   "pos": "noun",
-                  "meaning": "manners, etiquette, politeness / upbringing"
+                  "meaning": "upbringing"
                 }
               ]
             }
@@ -2509,7 +2509,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sublime",
                   "lemma": "sublime",
                   "pos": "adjective",
-                  "meaning": "lofty / sublime"
+                  "meaning": "sublime"
                 }
               ]
             }
@@ -2559,7 +2559,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Disinteresse",
                   "lemma": "disinteresse",
                   "pos": "noun",
-                  "meaning": "disinterest, indifference / disinterestedness, unselfishness"
+                  "meaning": "selflessness"
                 }
               ]
             }
@@ -2578,13 +2578,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Immutabil",
                   "lemma": "immutabile",
                   "pos": "adjective",
-                  "meaning": "unchangeable, changeless, unchanging, immutable / hardwired"
+                  "meaning": "unchanging"
                 },
                 {
                   "word": "carattere",
                   "lemma": "carattere",
                   "pos": "noun",
-                  "meaning": "character, letter / type, typeface, font, print"
+                  "meaning": "character"
                 }
               ]
             }
@@ -2622,7 +2622,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Proteste",
                   "lemma": "protesta",
                   "pos": "noun",
-                  "meaning": "Protests"
+                  "meaning": "vows"
                 }
               ]
             }
@@ -2666,7 +2666,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sospir",
                   "lemma": "sospir",
                   "pos": "noun",
-                  "meaning": "he sighed"
+                  "meaning": "sighs"
                 },
                 {
                   "word": "carezze",
@@ -2691,7 +2691,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Lasciatemi",
                   "lemma": "lasciatemi",
                   "pos": "verb",
-                  "meaning": "Leave me"
+                  "meaning": "let me"
                 },
                 {
                   "word": "un",
@@ -2727,8 +2727,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Cospetto",
                   "lemma": "cospetto",
-                  "pos": "noun",
-                  "meaning": "presence"
+                  "pos": "interjection",
+                  "meaning": "good grief"
                 }
               ]
             },
@@ -2740,14 +2740,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Finite",
                   "lemma": "finito",
-                  "pos": "adjective",
-                  "meaning": "Finish"
+                  "pos": "verb",
+                  "meaning": "stop"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "deriderci",
@@ -2771,14 +2771,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Pian",
                   "lemma": "pian",
-                  "pos": "noun",
-                  "meaning": "Plan"
+                  "pos": "adverb",
+                  "meaning": "easy"
                 },
                 {
                   "word": "piano",
                   "lemma": "piano",
-                  "pos": "noun",
-                  "meaning": "gently / softly / plane"
+                  "pos": "adverb",
+                  "meaning": "easy"
                 }
               ]
             },
@@ -2834,7 +2834,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "vi",
                   "lemma": "vi",
                   "pos": "pronoun",
-                  "meaning": "you / to-you / there"
+                  "meaning": "you"
                 },
                 {
                   "word": "fo",
@@ -2895,13 +2895,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself"
                 },
                 {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 },
                 {
                   "word": "dar",
@@ -2951,7 +2951,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Giochiam",
                   "lemma": "giocare",
                   "pos": "verb",
-                  "meaning": "Let's play"
+                  "meaning": "let us bet"
                 }
               ]
             }
@@ -2970,7 +2970,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Giochiamo",
                   "lemma": "giocare",
                   "pos": "verb",
-                  "meaning": "Let's play"
+                  "meaning": "let us bet"
                 }
               ]
             }
@@ -2989,13 +2989,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Cento",
                   "lemma": "cento",
                   "pos": "adjective",
-                  "meaning": "hundred, one hundred"
+                  "meaning": "a hundred"
                 },
                 {
                   "word": "zecchini",
                   "lemma": "zecchino",
                   "pos": "noun",
-                  "meaning": "sequins"
+                  "meaning": "zecchini (gold coins)"
                 }
               ]
             }
@@ -3070,7 +3070,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Parolissima",
                   "lemma": "Parolissima",
                   "pos": "noun",
-                  "meaning": "Very good word"
+                  "meaning": "absolute word"
                 }
               ]
             }
@@ -3101,7 +3101,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cenno",
                   "lemma": "cenno",
                   "pos": "noun",
-                  "meaning": "nod / sign / gesture"
+                  "meaning": "hint"
                 },
                 {
                   "word": "un",
@@ -3113,7 +3113,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "motto",
                   "lemma": "motto",
                   "pos": "noun",
-                  "meaning": "witty remark / motto, maxim"
+                  "meaning": "word"
                 },
                 {
                   "word": "un",
@@ -3125,7 +3125,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "gesto",
                   "lemma": "gesto",
                   "pos": "noun",
-                  "meaning": "gesture, an act / gesture, a sign, a movement"
+                  "meaning": "gesture"
                 }
               ]
             },
@@ -3237,12 +3237,12 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "as"
                 },
                 {
                   "word": "soldati",
                   "lemma": "soldare",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "soldiers"
                 },
                 {
@@ -3274,12 +3274,12 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "as"
                 },
                 {
                   "word": "soldati",
                   "lemma": "soldare",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "soldiers"
                 },
                 {
@@ -3366,7 +3366,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "far",
@@ -3409,8 +3409,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Tuttissimo",
                   "lemma": "Tuttissimo",
-                  "pos": "noun",
-                  "meaning": "Very much"
+                  "pos": "pronoun",
+                  "meaning": "absolutely everything"
                 }
               ]
             }
@@ -3447,8 +3447,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Bravissimo",
                   "lemma": "bravo",
-                  "pos": "adjective",
-                  "meaning": "superlative degree of bravo; very good"
+                  "pos": "interjection",
+                  "meaning": "bravo"
                 }
               ]
             },
@@ -3461,13 +3461,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Signor",
                   "lemma": "signor",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "Signor"
                 },
                 {
                   "word": "Don",
                   "lemma": "don",
                   "pos": "noun",
-                  "meaning": "Father / A title of respect to a man : sir"
+                  "meaning": "Don"
                 },
                 {
                   "word": "Alfonsetto",
@@ -3497,8 +3497,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "spese",
                   "lemma": "spese",
-                  "pos": "verb",
-                  "meaning": "expenses"
+                  "pos": "noun",
+                  "meaning": "expense"
                 },
                 {
                   "word": "vostre",
@@ -3516,7 +3516,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ci",
                   "lemma": "ci",
                   "pos": "pronoun",
-                  "meaning": "us / to-us / there"
+                  "meaning": "ourselves"
                 },
                 {
                   "word": "divertiremo",
@@ -3547,19 +3547,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "de'",
                   "lemma": "di + i",
                   "pos": "preposition",
-                  "meaning": "of the / with the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "cento",
                   "lemma": "cento",
                   "pos": "adjective",
-                  "meaning": "hundred, one hundred"
+                  "meaning": "a hundred"
                 },
                 {
                   "word": "zecchini",
                   "lemma": "zecchino",
                   "pos": "noun",
-                  "meaning": "sequins"
+                  "meaning": "zecchini (gold coins)"
                 },
                 {
                   "word": "che",
@@ -3616,8 +3616,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Far",
                   "lemma": "far",
-                  "pos": "noun",
-                  "meaning": "to do / make"
+                  "pos": "verb",
+                  "meaning": "to give"
                 },
                 {
                   "word": "io",
@@ -3647,7 +3647,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Dea",
                   "lemma": "dea",
                   "pos": "noun",
-                  "meaning": "goddess / female star"
+                  "meaning": "goddess"
                 }
               ]
             }
@@ -3720,8 +3720,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "far",
                   "lemma": "far",
-                  "pos": "noun",
-                  "meaning": "to do / make"
+                  "pos": "verb",
+                  "meaning": "to hold"
                 }
               ]
             }
@@ -3745,14 +3745,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "anch'io",
                   "lemma": "anch'io",
-                  "pos": "noun",
-                  "meaning": "I too / even I"
+                  "pos": "pronoun",
+                  "meaning": "I too"
                 },
                 {
                   "word": "de'",
                   "lemma": "di + i",
                   "pos": "preposition",
-                  "meaning": "of the / among the"
+                  "meaning": "among the"
                 },
                 {
                   "word": "convitati",
@@ -3911,13 +3911,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "guarda",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "look! / he looks"
+                  "meaning": "look"
                 },
                 {
                   "word": "sorella",
                   "lemma": "sorella",
                   "pos": "noun",
-                  "meaning": "sister / sister"
+                  "meaning": "sister"
                 }
               ]
             },
@@ -3936,7 +3936,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "bocca",
                   "lemma": "bocca",
                   "pos": "noun",
-                  "meaning": "mouth / lips"
+                  "meaning": "mouth"
                 },
                 {
                   "word": "più",
@@ -3967,7 +3967,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "petto",
                   "lemma": "petto",
                   "pos": "noun",
-                  "meaning": "breast / chest"
+                  "meaning": "chest"
                 },
                 {
                   "word": "più",
@@ -3992,19 +3992,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself"
                 },
                 {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 },
                 {
                   "word": "ritrovar",
                   "lemma": "ritrovare",
                   "pos": "verb",
-                  "meaning": "to find again, to find / to recover, regain"
+                  "meaning": "to be found"
                 }
               ]
             }
@@ -4036,13 +4036,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "poco",
                   "lemma": "poco",
-                  "pos": "noun",
-                  "meaning": "little / few"
+                  "pos": "adverb",
+                  "meaning": "closely"
                 }
               ]
             },
@@ -4110,7 +4110,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "dardi",
                   "lemma": "dardi",
                   "pos": "noun",
-                  "meaning": "darts / arrows"
+                  "meaning": "darts"
                 }
               ]
             },
@@ -4135,7 +4135,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "scoccar",
                   "lemma": "scoccare",
                   "pos": "verb",
-                  "meaning": "to shoot / to strike"
+                  "meaning": "to shoot"
                 }
               ]
             }
@@ -4154,7 +4154,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one"
                 },
                 {
                   "word": "vede",
@@ -4171,8 +4171,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "sembiante",
                   "lemma": "sembiante",
-                  "pos": "adjective",
-                  "meaning": "similar, alike"
+                  "pos": "noun",
+                  "meaning": "countenance"
                 }
               ]
             },
@@ -4216,7 +4216,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one"
                 },
                 {
                   "word": "vede",
@@ -4264,8 +4264,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "minaccia",
                   "lemma": "minaccia",
-                  "pos": "noun",
-                  "meaning": "threat / threatens"
+                  "pos": "verb",
+                  "meaning": "threatens"
                 }
               ]
             }
@@ -4382,8 +4382,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "cangia",
                   "lemma": "cangia",
-                  "pos": "noun",
-                  "meaning": "a kind of sailing boat of up to two masts used for housing and for pleasure-trips"
+                  "pos": "verb",
+                  "meaning": "changes"
                 },
                 {
                   "word": "desio",
@@ -4452,13 +4452,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "par",
                   "lemma": "par",
-                  "pos": "preposition",
-                  "meaning": "seems / appears / equal"
+                  "pos": "verb",
+                  "meaning": "seems (pare)"
                 },
                 {
                   "word": "che",
@@ -4518,8 +4518,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "certo",
                   "lemma": "certo",
-                  "pos": "noun",
-                  "meaning": "certain / sure"
+                  "pos": "adjective",
+                  "meaning": "certain"
                 },
                 {
                   "word": "foco",
@@ -4543,20 +4543,20 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "certo",
                   "lemma": "certo",
-                  "pos": "noun",
-                  "meaning": "certain / sure"
+                  "pos": "adjective",
+                  "meaning": "certain"
                 },
                 {
                   "word": "pizzicor",
                   "lemma": "pizzicor",
                   "pos": "noun",
-                  "meaning": "pinch"
+                  "meaning": "tingling"
                 },
                 {
                   "word": "entro",
                   "lemma": "entro",
-                  "pos": "noun",
-                  "meaning": "within / inside"
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "le",
@@ -4587,7 +4587,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Guglielmo",
                   "lemma": "Guglielmo",
                   "pos": "noun",
-                  "meaning": "Guglielmo (officer)"
+                  "meaning": "Guglielmo"
                 },
                 {
                   "word": "viene",
@@ -4624,13 +4624,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "burla",
                   "lemma": "burla",
                   "pos": "noun",
-                  "meaning": "jest / mockery"
+                  "meaning": "trick"
                 },
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "particle",
-                  "meaning": "to-him / the"
+                  "pos": "pronoun",
+                  "meaning": "on him"
                 },
                 {
                   "word": "vo",
@@ -4641,8 +4641,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "far",
                   "lemma": "far",
-                  "pos": "noun",
-                  "meaning": "to do / make"
+                  "pos": "verb",
+                  "meaning": "to play"
                 }
               ]
             }
@@ -4661,7 +4661,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "dirti",
@@ -4678,8 +4678,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vero",
                   "lemma": "vero",
-                  "pos": "verb",
-                  "meaning": "true"
+                  "pos": "noun",
+                  "meaning": "truth"
                 }
               ]
             },
@@ -4698,13 +4698,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cosa",
                   "lemma": "cosa",
                   "pos": "noun",
-                  "meaning": "thing / what"
+                  "meaning": "thing"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "nuovo",
@@ -4722,8 +4722,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Anch'io",
                   "lemma": "anch'io",
-                  "pos": "noun",
-                  "meaning": "I too / even I"
+                  "pos": "pronoun",
+                  "meaning": "I too"
                 },
                 {
                   "word": "nell",
@@ -4735,13 +4735,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "alma",
                   "lemma": "anima",
                   "pos": "noun",
-                  "meaning": "soul / spirit (poetic for anima)"
+                  "meaning": "soul (anima)"
                 },
                 {
                   "word": "provo",
                   "lemma": "provare",
                   "pos": "verb",
-                  "meaning": "I try"
+                  "meaning": "I feel"
                 },
                 {
                   "word": "io",
@@ -4796,7 +4796,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "imenei",
                   "lemma": "imeneo",
                   "pos": "noun",
-                  "meaning": "hymenae"
+                  "meaning": "wedding"
                 }
               ]
             }
@@ -4821,7 +4821,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "your"
                 },
                 {
                   "word": "mano",
@@ -4845,7 +4845,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "astrologarti",
                   "lemma": "astrologare",
                   "pos": "verb",
-                  "meaning": "to astrologize, to divine using astrology"
+                  "meaning": "to read your palm"
                 }
               ]
             },
@@ -4870,7 +4870,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "bell'Emme",
                   "lemma": "bell'emme",
                   "pos": "noun",
-                  "meaning": "beautiful Emme"
+                  "meaning": "fine M"
                 },
                 {
                   "word": "E",
@@ -4907,19 +4907,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Pi",
                   "lemma": "pi",
                   "pos": "noun",
-                  "meaning": "The name of the Latin script letter P/p.; pee"
+                  "meaning": "P (letter)"
                 },
                 {
                   "word": "Va",
                   "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "goes / go!"
+                  "meaning": "goes"
                 },
                 {
                   "word": "bene",
                   "lemma": "bene",
-                  "pos": "noun",
-                  "meaning": "well / good"
+                  "pos": "adverb",
+                  "meaning": "well"
                 },
                 {
                   "word": "matrimonio",
@@ -4930,8 +4930,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "soon"
                 }
               ]
             }
@@ -4950,19 +4950,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Affé",
                   "lemma": "affé",
                   "pos": "interjection",
-                  "meaning": "forsooth!, in truth!"
+                  "meaning": "by my faith"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "ci",
                   "lemma": "ci",
-                  "pos": "pronoun",
-                  "meaning": "us / to-us / there"
+                  "pos": "adverb",
+                  "meaning": "in it"
                 },
                 {
                   "word": "avrei",
@@ -4973,8 +4973,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "gusto",
                   "lemma": "gusto",
-                  "pos": "verb",
-                  "meaning": "taste"
+                  "pos": "noun",
+                  "meaning": "delight"
                 }
               ]
             }
@@ -5010,8 +5010,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ci",
                   "lemma": "ci",
-                  "pos": "pronoun",
-                  "meaning": "us / to-us / there"
+                  "pos": "adverb",
+                  "meaning": "about it"
                 },
                 {
                   "word": "avrei",
@@ -5023,7 +5023,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "rabbia",
                   "lemma": "rabbia",
                   "pos": "noun",
-                  "meaning": "anger, chafe / rabies"
+                  "meaning": "anger"
                 }
               ]
             }
@@ -5047,8 +5047,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "pronoun",
+                  "meaning": "what"
                 },
                 {
                   "word": "diavol",
@@ -5071,8 +5071,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "pronoun",
+                  "meaning": "what"
                 },
                 {
                   "word": "i",
@@ -5090,7 +5090,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sposi",
                   "lemma": "sposi",
                   "pos": "noun",
-                  "meaning": "spouses / newlyweds"
+                  "meaning": "betrothed"
                 }
               ]
             },
@@ -5109,7 +5109,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "in"
                 },
                 {
                   "word": "venir",
@@ -5138,8 +5138,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "sei",
                   "lemma": "essere",
-                  "pos": "verb",
-                  "meaning": "you are"
+                  "pos": "noun",
+                  "meaning": "six o'clock"
                 }
               ]
             }
@@ -5191,8 +5191,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "son",
                   "lemma": "son",
-                  "pos": "noun",
-                  "meaning": "am / are"
+                  "pos": "verb",
+                  "meaning": "are"
                 },
                 {
                   "word": "essi",
@@ -5210,13 +5210,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Don",
                   "lemma": "don",
                   "pos": "noun",
-                  "meaning": "Father / A title of respect to a man : sir"
+                  "meaning": "Don"
                 },
                 {
                   "word": "Alfonso",
                   "lemma": "Don Alfonso",
                   "pos": "noun",
-                  "meaning": "Don Alfonso (philosopher)"
+                  "meaning": "Alfonso"
                 }
               ]
             },
@@ -5240,8 +5240,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "lor",
                   "lemma": "lor",
-                  "pos": "noun",
-                  "meaning": "their / them"
+                  "pos": "adjective",
+                  "meaning": "their"
                 }
               ]
             }
@@ -5260,14 +5260,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Ben",
                   "lemma": "ben",
-                  "pos": "noun",
-                  "meaning": "well / good"
+                  "pos": "adverb",
+                  "meaning": "well"
                 },
                 {
                   "word": "venga",
                   "lemma": "venga",
-                  "pos": "noun",
-                  "meaning": "may come / let him come"
+                  "pos": "verb",
+                  "meaning": "may he come"
                 }
               ]
             },
@@ -5286,19 +5286,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "signor",
                   "lemma": "signor",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "Signor"
                 },
                 {
                   "word": "Don",
                   "lemma": "don",
                   "pos": "noun",
-                  "meaning": "Father / A title of respect to a man : sir"
+                  "meaning": "Don"
                 },
                 {
                   "word": "Alfonso",
                   "lemma": "Don Alfonso",
                   "pos": "noun",
-                  "meaning": "Don Alfonso (philosopher)"
+                  "meaning": "Alfonso"
                 }
               ]
             }
@@ -5317,7 +5317,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Riverisco",
                   "lemma": "riverire",
                   "pos": "verb",
-                  "meaning": "I revere"
+                  "meaning": "my respects"
                 }
               ]
             }
@@ -5341,8 +5341,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Perché",
                   "lemma": "perché",
-                  "pos": "noun",
-                  "meaning": "why / because"
+                  "pos": "adverb",
+                  "meaning": "why"
                 },
                 {
                   "word": "qui",
@@ -5353,8 +5353,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "solo",
                   "lemma": "solo",
-                  "pos": "adverb",
-                  "meaning": "only / alone"
+                  "pos": "adjective",
+                  "meaning": "alone"
                 },
                 {
                   "word": "Voi",
@@ -5459,7 +5459,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "idol",
                   "lemma": "idolo",
                   "pos": "noun",
-                  "meaning": "beloved / idol"
+                  "meaning": "idol"
                 },
                 {
                   "word": "mio",
@@ -5483,8 +5483,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Barbaro",
                   "lemma": "barbaro",
-                  "pos": "noun",
-                  "meaning": "barbarian / cruel"
+                  "pos": "adjective",
+                  "meaning": "cruel"
                 },
                 {
                   "word": "fato",
@@ -5589,7 +5589,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "my"
                 },
                 {
                   "word": "voce",
@@ -5601,7 +5601,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "uscir",
                   "lemma": "uscire",
                   "pos": "verb",
-                  "meaning": "to go out / exit"
+                  "meaning": "to come out"
                 },
                 {
                   "word": "non",
@@ -5613,7 +5613,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 }
               ]
             },
@@ -5632,19 +5632,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "resta",
                   "lemma": "resta",
-                  "pos": "noun",
-                  "meaning": "remains / stays"
+                  "pos": "verb",
+                  "meaning": "stays"
                 },
                 {
                   "word": "mezza",
                   "lemma": "mezza",
-                  "pos": "noun",
-                  "meaning": "half-hour / half past , especially 12:30"
+                  "pos": "adverb",
+                  "meaning": "halfway"
                 },
                 {
                   "word": "qua",
@@ -5680,8 +5680,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "farò",
                   "lemma": "farò",
-                  "pos": "noun",
-                  "meaning": "I will do / make"
+                  "pos": "verb",
+                  "meaning": "shall I do"
                 }
               ]
             },
@@ -5705,14 +5705,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "gran",
                   "lemma": "gran",
-                  "pos": "noun",
-                  "meaning": "great / big"
+                  "pos": "adjective",
+                  "meaning": "great"
                 },
                 {
                   "word": "fatalità",
                   "lemma": "fatalità",
                   "pos": "noun",
-                  "meaning": "fate / fatality"
+                  "meaning": "calamity"
                 }
               ]
             },
@@ -5731,13 +5731,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "peggio",
                   "lemma": "peggio",
                   "pos": "adjective",
-                  "meaning": "worse / worst"
+                  "meaning": "worse"
                 },
                 {
                   "word": "non",
@@ -5749,13 +5749,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself"
                 },
                 {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 }
               ]
             },
@@ -5774,7 +5774,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "for"
                 },
                 {
                   "word": "voi",
@@ -5786,13 +5786,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "for"
                 },
                 {
                   "word": "lor",
                   "lemma": "lor",
-                  "pos": "noun",
-                  "meaning": "their / them"
+                  "pos": "pronoun",
+                  "meaning": "them"
                 },
                 {
                   "word": "pietà",
@@ -5835,13 +5835,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "signor",
                   "lemma": "signor",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "Signor"
                 },
                 {
                   "word": "Alfonso",
                   "lemma": "Don Alfonso",
                   "pos": "noun",
-                  "meaning": "Don Alfonso (philosopher)"
+                  "meaning": "Alfonso"
                 }
               ]
             },
@@ -5866,7 +5866,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "fate",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "you do / make"
+                  "meaning": "make"
                 },
                 {
                   "word": "morir",
@@ -5890,8 +5890,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Convien",
                   "lemma": "convien",
-                  "pos": "noun",
-                  "meaning": "it is fitting / must"
+                  "pos": "verb",
+                  "meaning": "you must"
                 },
                 {
                   "word": "armarvi",
@@ -5922,13 +5922,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "with"
                 },
                 {
                   "word": "costanza",
                   "lemma": "costanza",
                   "pos": "noun",
-                  "meaning": "constancy / steadfastness"
+                  "meaning": "constancy"
                 }
               ]
             }
@@ -5953,7 +5953,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Dei",
                   "lemma": "dei",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "gods"
                 },
                 {
                   "word": "Qual",
@@ -5965,7 +5965,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "male",
                   "lemma": "male",
                   "pos": "noun",
-                  "meaning": "badly / evil"
+                  "meaning": "evil"
                 }
               ]
             },
@@ -5989,8 +5989,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "mai",
                   "lemma": "mai",
-                  "pos": "noun",
-                  "meaning": "never / ever"
+                  "pos": "adverb",
+                  "meaning": "ever"
                 },
                 {
                   "word": "qual",
@@ -6002,13 +6002,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "caso",
                   "lemma": "caso",
                   "pos": "noun",
-                  "meaning": "case / chance"
+                  "meaning": "chance"
                 },
                 {
                   "word": "rio",
                   "lemma": "rio",
-                  "pos": "noun",
-                  "meaning": "brook; stream; streamlet / a stretch of urban canal"
+                  "pos": "adjective",
+                  "meaning": "wicked"
                 }
               ]
             },
@@ -6051,7 +6051,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "bene",
                   "lemma": "bene",
                   "pos": "noun",
-                  "meaning": "well / good"
+                  "meaning": "beloved"
                 }
               ]
             }
@@ -6130,8 +6130,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "poco",
                   "lemma": "poco",
-                  "pos": "noun",
-                  "meaning": "little / few"
+                  "pos": "adverb",
+                  "meaning": "little"
                 },
                 {
                   "word": "men",
@@ -6142,8 +6142,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "of"
                 },
                 {
                   "word": "morti",
@@ -6255,8 +6255,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "dunque",
                   "lemma": "dunque",
-                  "pos": "noun",
-                  "meaning": "therefore / then"
+                  "pos": "adverb",
+                  "meaning": "then"
                 }
               ]
             }
@@ -6300,13 +6300,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ordin",
                   "lemma": "ordine",
                   "pos": "noun",
-                  "meaning": "order / order"
+                  "meaning": "order"
                 },
                 {
                   "word": "regio",
                   "lemma": "regio",
                   "pos": "adjective",
-                  "meaning": "royal / grand, excellent"
+                  "meaning": "royal"
                 },
                 {
                   "word": "li",
@@ -6337,7 +6337,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ohimè",
                   "lemma": "ohimè",
                   "pos": "interjection",
-                  "meaning": "oh dear! / oops!"
+                  "meaning": "oh no"
                 },
                 {
                   "word": "che",
@@ -6349,7 +6349,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sento",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "I feel / hear"
+                  "meaning": "I hear"
                 }
               ]
             }
@@ -6398,8 +6398,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "fatto",
                   "lemma": "fare",
-                  "pos": "verb",
-                  "meaning": "done / made"
+                  "pos": "noun",
+                  "meaning": "spot (sul fatto: immediately)"
                 }
               ]
             }
@@ -6442,7 +6442,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "modo",
                   "lemma": "modo",
                   "pos": "noun",
-                  "meaning": "way / manner"
+                  "meaning": "way"
                 },
                 {
                   "word": "d",
@@ -6503,8 +6503,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Né",
                   "lemma": "né",
-                  "pos": "noun",
-                  "meaning": "nor / neither"
+                  "pos": "conjunction",
+                  "meaning": "not even"
                 },
                 {
                   "word": "un",
@@ -6515,14 +6515,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "solo",
                   "lemma": "solo",
-                  "pos": "adverb",
-                  "meaning": "only / alone"
+                  "pos": "adjective",
+                  "meaning": "single"
                 },
                 {
                   "word": "addio",
                   "lemma": "addio",
-                  "pos": "interjection",
-                  "meaning": "farewell / goodbye"
+                  "pos": "noun",
+                  "meaning": "farewell"
                 }
               ]
             }
@@ -6572,7 +6572,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "vedervi",
@@ -6712,13 +6712,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Sento",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "I feel / hear"
+                  "meaning": "I feel"
                 },
                 {
                   "word": "oddio",
                   "lemma": "oddio",
                   "pos": "interjection",
-                  "meaning": "oh God; oh my God; God! / good grief"
+                  "meaning": "oh God"
                 },
                 {
                   "word": "che",
@@ -6767,7 +6767,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "girle",
                   "lemma": "gire",
                   "pos": "verb",
-                  "meaning": "to go (le: them / to her)"
+                  "meaning": "to step before her"
                 },
                 {
                   "word": "avante",
@@ -6830,13 +6830,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 },
                 {
                   "word": "detto",
                   "lemma": "dire",
-                  "pos": "verb",
-                  "meaning": "said"
+                  "pos": "noun",
+                  "meaning": "word"
                 },
                 {
                   "word": "pronunziar",
@@ -6891,8 +6891,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Sua",
                   "lemma": "sua",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "his"
                 },
                 {
                   "word": "virtù",
@@ -6916,7 +6916,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "palesa",
                   "lemma": "palesare",
                   "pos": "verb",
-                  "meaning": "obvious"
+                  "meaning": "reveals"
                 }
               ]
             }
@@ -6964,8 +6964,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "intesa",
                   "lemma": "intesa",
-                  "pos": "noun",
-                  "meaning": "understanding / agreed"
+                  "pos": "verb",
+                  "meaning": "heard"
                 }
               ]
             },
@@ -6989,8 +6989,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "resta",
                   "lemma": "resta",
-                  "pos": "noun",
-                  "meaning": "remains / stays"
+                  "pos": "verb",
+                  "meaning": "remains"
                 },
                 {
                   "word": "a",
@@ -7001,8 +7001,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "fare",
                   "lemma": "fare",
-                  "pos": "noun",
-                  "meaning": "to do / make"
+                  "pos": "verb",
+                  "meaning": "to do"
                 },
                 {
                   "word": "il",
@@ -7027,7 +7027,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Fate",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "you do / make"
+                  "meaning": "take"
                 },
                 {
                   "word": "core",
@@ -7039,7 +7039,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "into"
                 },
                 {
                   "word": "entrambe",
@@ -7057,7 +7057,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "seno",
                   "lemma": "seno",
                   "pos": "noun",
-                  "meaning": "breast / bosom, heart, breast"
+                  "meaning": "breasts"
                 }
               ]
             },
@@ -7070,7 +7070,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Immergeteci",
                   "lemma": "immergere",
                   "pos": "verb",
-                  "meaning": "Dive into it"
+                  "meaning": "plunge into us"
                 },
                 {
                   "word": "l",
@@ -7101,7 +7101,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Idol",
                   "lemma": "idolo",
                   "pos": "noun",
-                  "meaning": "beloved / idol"
+                  "meaning": "idol"
                 },
                 {
                   "word": "mio",
@@ -7113,13 +7113,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "sorte",
                   "lemma": "sorte",
                   "pos": "noun",
-                  "meaning": "fate / lot"
+                  "meaning": "fate"
                 },
                 {
                   "word": "incolpa",
@@ -7150,7 +7150,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "deggio",
                   "lemma": "deggio",
                   "pos": "verb",
-                  "meaning": "I deggio"
+                  "meaning": "I must (devo)"
                 },
                 {
                   "word": "abbandonar",
@@ -7276,14 +7276,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "pria",
                   "lemma": "pria",
-                  "pos": "noun",
-                  "meaning": "before / first"
+                  "pos": "adverb",
+                  "meaning": "first"
                 },
                 {
                   "word": "cavarmi",
                   "lemma": "cavarmi",
                   "pos": "verb",
-                  "meaning": "get me out"
+                  "meaning": "to tear out"
                 },
                 {
                   "word": "il",
@@ -7313,20 +7313,20 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Pria",
                   "lemma": "pria",
-                  "pos": "noun",
-                  "meaning": "before / first"
+                  "pos": "adverb",
+                  "meaning": "first"
                 },
                 {
                   "word": "ti",
                   "lemma": "ti",
                   "pos": "pronoun",
-                  "meaning": "you / to-you"
+                  "meaning": "to you"
                 },
                 {
                   "word": "vo",
                   "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "I go"
+                  "meaning": "I want (voglio)"
                 },
                 {
                   "word": "morire",
@@ -7402,7 +7402,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "avvedi",
                   "lemma": "avvedersi",
                   "pos": "verb",
-                  "meaning": "come on"
+                  "meaning": "you see"
                 }
               ]
             }
@@ -7422,8 +7422,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Saldo",
                   "lemma": "saldo",
-                  "pos": "noun",
-                  "meaning": "firm / steadfast"
+                  "pos": "adjective",
+                  "meaning": "steady"
                 },
                 {
                   "word": "amico",
@@ -7435,13 +7435,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "finem",
                   "lemma": "finem",
                   "pos": "noun",
-                  "meaning": "fine"
+                  "meaning": "the end (Latin)"
                 },
                 {
                   "word": "lauda",
                   "lemma": "lauda",
-                  "pos": "noun",
-                  "meaning": "praise / a medieval poetic work with religious themes"
+                  "pos": "verb",
+                  "meaning": "praise (Latin)"
                 }
               ]
             }
@@ -7468,7 +7468,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "destin",
                   "lemma": "destin",
                   "pos": "noun",
-                  "meaning": "destiny / fate"
+                  "meaning": "destiny"
                 },
                 {
                   "word": "così",
@@ -7511,7 +7511,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "mortali",
                   "lemma": "mortale",
                   "pos": "noun",
-                  "meaning": "deadly"
+                  "meaning": "mortals"
                 }
               ]
             },
@@ -7579,13 +7579,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "vita",
@@ -7628,7 +7628,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "idol",
                   "lemma": "idolo",
                   "pos": "noun",
-                  "meaning": "beloved / idol"
+                  "meaning": "idol"
                 },
                 {
                   "word": "mio",
@@ -7684,7 +7684,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sposa",
                   "lemma": "sposa",
                   "pos": "noun",
-                  "meaning": "bride / wife"
+                  "meaning": "bride"
                 }
               ]
             }
@@ -7703,25 +7703,25 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Lasciate",
                   "lemma": "lasciare",
                   "pos": "verb",
-                  "meaning": "leave! / let!"
+                  "meaning": "let"
                 },
                 {
                   "word": "lor",
                   "lemma": "lor",
-                  "pos": "noun",
-                  "meaning": "their / them"
+                  "pos": "pronoun",
+                  "meaning": "them"
                 },
                 {
                   "word": "tal",
                   "lemma": "tal",
-                  "pos": "noun",
-                  "meaning": "such a one / someone"
+                  "pos": "adjective",
+                  "meaning": "this"
                 },
                 {
                   "word": "sfogo",
                   "lemma": "sfogo",
                   "pos": "noun",
-                  "meaning": "outlet / vent"
+                  "meaning": "outburst"
                 }
               ]
             },
@@ -7745,8 +7745,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "giusta",
                   "lemma": "giusta",
-                  "pos": "preposition",
-                  "meaning": "according to, in accordance with / close to, nearby"
+                  "pos": "adjective",
+                  "meaning": "just"
                 }
               ]
             },
@@ -7765,7 +7765,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cagion",
                   "lemma": "cagion",
                   "pos": "noun",
-                  "meaning": "cause / reason"
+                  "meaning": "cause"
                 },
                 {
                   "word": "di",
@@ -7783,7 +7783,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "pianto",
                   "lemma": "pianto",
                   "pos": "noun",
-                  "meaning": "weeping / tears"
+                  "meaning": "tears"
                 }
               ]
             }
@@ -7839,8 +7839,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "veggio",
                   "lemma": "veggio",
-                  "pos": "noun",
-                  "meaning": "hot water bottle"
+                  "pos": "verb",
+                  "meaning": "I see (vedo)"
                 }
               ]
             }
@@ -7913,8 +7913,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ferro",
                   "lemma": "ferro",
-                  "pos": "verb",
-                  "meaning": "iron"
+                  "pos": "noun",
+                  "meaning": "sword"
                 },
                 {
                   "word": "ei",
@@ -7931,8 +7931,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "dia",
                   "lemma": "dia",
-                  "pos": "noun",
-                  "meaning": "gives / may give"
+                  "pos": "verb",
+                  "meaning": "let it give"
                 },
                 {
                   "word": "morte",
@@ -7962,14 +7962,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "barbara",
                   "lemma": "barbara",
-                  "pos": "noun",
-                  "meaning": "a female given name, equivalent to English Barbara"
+                  "pos": "adjective",
+                  "meaning": "cruel"
                 },
                 {
                   "word": "sorte",
                   "lemma": "sorte",
                   "pos": "noun",
-                  "meaning": "fate / lot"
+                  "meaning": "fate"
                 }
               ]
             },
@@ -7994,7 +7994,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "seno",
                   "lemma": "seno",
                   "pos": "noun",
-                  "meaning": "breast / bosom, heart, breast"
+                  "meaning": "breast"
                 },
                 {
                   "word": "a",
@@ -8043,7 +8043,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "duol",
                   "lemma": "duolo",
                   "pos": "noun",
-                  "meaning": "sorrow / grief / pain"
+                  "meaning": "grief"
                 },
                 {
                   "word": "d",
@@ -8103,8 +8103,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "farmi",
                   "lemma": "farmi",
-                  "pos": "noun",
-                  "meaning": "to make me / do to me"
+                  "pos": "verb",
+                  "meaning": "to make to me"
                 },
                 {
                   "word": "anima",
@@ -8166,7 +8166,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Dei",
                   "lemma": "dei",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "gods"
                 }
               ]
             },
@@ -8258,7 +8258,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "legge",
                   "lemma": "legge",
                   "pos": "noun",
-                  "meaning": "law / reads"
+                  "meaning": "law"
                 }
               ]
             },
@@ -8320,8 +8320,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Né",
                   "lemma": "né",
-                  "pos": "noun",
-                  "meaning": "nor / neither"
+                  "pos": "conjunction",
+                  "meaning": "nor"
                 },
                 {
                   "word": "i",
@@ -8358,7 +8358,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "barbare",
                   "lemma": "barbaro",
                   "pos": "adjective",
-                  "meaning": "barbaric"
+                  "meaning": "cruel"
                 },
                 {
                   "word": "stelle",
@@ -8402,13 +8402,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ciglio",
                   "lemma": "ciglio",
                   "pos": "noun",
-                  "meaning": "eyelash / eyebrow"
+                  "meaning": "gaze"
                 },
                 {
                   "word": "sereno",
                   "lemma": "sereno",
                   "pos": "adjective",
-                  "meaning": "serene, calm / clear, serene, calm, cloudless, fair"
+                  "meaning": "serene"
                 }
               ]
             },
@@ -8427,7 +8427,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "bene",
                   "lemma": "bene",
                   "pos": "noun",
-                  "meaning": "well / good"
+                  "meaning": "beloved"
                 },
                 {
                   "word": "a",
@@ -8476,7 +8476,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "seno",
                   "lemma": "seno",
                   "pos": "noun",
-                  "meaning": "breast / bosom, heart, breast"
+                  "meaning": "breast"
                 }
               ]
             },
@@ -8537,8 +8537,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "graziosa",
                   "lemma": "graziosa",
-                  "pos": "noun",
-                  "meaning": "pretty / gracious"
+                  "pos": "adjective",
+                  "meaning": "charming"
                 },
                 {
                   "word": "e",
@@ -8549,8 +8549,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "tutti",
                   "lemma": "tutti",
-                  "pos": "noun",
-                  "meaning": "all / everyone"
+                  "pos": "pronoun",
+                  "meaning": "both"
                 },
                 {
                   "word": "due",
@@ -8568,8 +8568,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Fan",
                   "lemma": "fan",
-                  "pos": "noun",
-                  "meaning": "Fans"
+                  "pos": "verb",
+                  "meaning": "play (fanno)"
                 },
                 {
                   "word": "ben",
@@ -8593,7 +8593,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "parte",
                   "lemma": "parte",
                   "pos": "noun",
-                  "meaning": "part / departs"
+                  "meaning": "part"
                 }
               ]
             }
@@ -8620,7 +8620,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cielo",
                   "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "heaven / sky"
+                  "meaning": "heaven"
                 },
                 {
                   "word": "Questo",
@@ -8657,7 +8657,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "funesto",
                   "lemma": "funesto",
                   "pos": "adjective",
-                  "meaning": "fatal / disastrous"
+                  "meaning": "fatal"
                 }
               ]
             },
@@ -8682,7 +8682,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "divider",
                   "lemma": "dividere",
                   "pos": "verb",
-                  "meaning": "to separate / divide"
+                  "meaning": "to separate"
                 },
                 {
                   "word": "mi",
@@ -8711,8 +8711,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "tesoro",
                   "lemma": "tesoro",
-                  "pos": "verb",
-                  "meaning": "darling"
+                  "pos": "noun",
+                  "meaning": "treasure"
                 }
               ]
             }
@@ -8730,8 +8730,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "adverb",
+                  "meaning": "here is"
                 },
                 {
                   "word": "amici",
@@ -8749,7 +8749,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "barca",
                   "lemma": "barca",
                   "pos": "noun",
-                  "meaning": "boat / skiff"
+                  "meaning": "boat"
                 }
               ]
             }
@@ -8773,8 +8773,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "manco",
                   "lemma": "manco",
-                  "pos": "adjective",
-                  "meaning": "missing"
+                  "pos": "verb",
+                  "meaning": "I am fainting"
                 }
               ]
             }
@@ -8798,8 +8798,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "moro",
                   "lemma": "moro",
-                  "pos": "noun",
-                  "meaning": "mulberry tree"
+                  "pos": "verb",
+                  "meaning": "I am dying (muoio)"
                 }
               ]
             }
@@ -8839,7 +8839,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "militar",
                   "lemma": "militare",
                   "pos": "adjective",
-                  "meaning": "military / army"
+                  "meaning": "military"
                 }
               ]
             },
@@ -8858,25 +8858,25 @@ export const cosiFanTutteAct1: Act = {
                   "word": "dì",
                   "lemma": "dì",
                   "pos": "noun",
-                  "meaning": "day / say!"
+                  "meaning": "day"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one"
                 },
                 {
                   "word": "cangia",
                   "lemma": "cangia",
-                  "pos": "noun",
-                  "meaning": "a kind of sailing boat of up to two masts used for housing and for pleasure-trips"
+                  "pos": "verb",
+                  "meaning": "changes"
                 },
                 {
                   "word": "loco",
                   "lemma": "loco",
-                  "pos": "verb",
-                  "meaning": "site"
+                  "pos": "noun",
+                  "meaning": "place"
                 }
               ]
             },
@@ -8894,20 +8894,20 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "molto",
                   "lemma": "molto",
-                  "pos": "noun",
-                  "meaning": "much / very"
+                  "pos": "adverb",
+                  "meaning": "much"
                 },
                 {
                   "word": "doman",
                   "lemma": "domare",
-                  "pos": "verb",
+                  "pos": "adverb",
                   "meaning": "tomorrow"
                 },
                 {
                   "word": "poco",
                   "lemma": "poco",
-                  "pos": "noun",
-                  "meaning": "little / few"
+                  "pos": "adverb",
+                  "meaning": "little"
                 }
               ]
             },
@@ -8926,13 +8926,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "on"
                 },
                 {
                   "word": "terra",
                   "lemma": "terra",
                   "pos": "noun",
-                  "meaning": "earth / ground"
+                  "meaning": "land"
                 },
                 {
                   "word": "ed",
@@ -8975,7 +8975,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "fragor",
                   "lemma": "fragore",
                   "pos": "noun",
-                  "meaning": "roar / rumble"
+                  "meaning": "din"
                 },
                 {
                   "word": "di",
@@ -8999,7 +8999,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "pifferi",
                   "lemma": "pifferi",
                   "pos": "noun",
-                  "meaning": "fifes / pipers"
+                  "meaning": "fifes"
                 }
               ]
             },
@@ -9030,7 +9030,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "schioppi",
                   "lemma": "schioppo",
                   "pos": "noun",
-                  "meaning": "shotguns"
+                  "meaning": "muskets"
                 },
                 {
                   "word": "e",
@@ -9055,13 +9055,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Forza",
                   "lemma": "forza",
                   "pos": "noun",
-                  "meaning": "force / strength"
+                  "meaning": "strength"
                 },
                 {
                   "word": "accresce",
                   "lemma": "accresce",
-                  "pos": "noun",
-                  "meaning": "increases / enlarges"
+                  "pos": "verb",
+                  "meaning": "increases"
                 },
                 {
                   "word": "al",
@@ -9103,14 +9103,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Vaga",
                   "lemma": "vaga",
-                  "pos": "verb",
-                  "meaning": "Vague"
+                  "pos": "adjective",
+                  "meaning": "desirous"
                 },
                 {
                   "word": "sol",
                   "lemma": "sol",
-                  "pos": "noun",
-                  "meaning": "only / sun"
+                  "pos": "adverb",
+                  "meaning": "only"
                 },
                 {
                   "word": "di",
@@ -9147,7 +9147,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "militar",
                   "lemma": "militare",
                   "pos": "adjective",
-                  "meaning": "military / army"
+                  "meaning": "military"
                 }
               ]
             }
@@ -9208,8 +9208,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "conviene",
                   "lemma": "conviene",
-                  "pos": "noun",
-                  "meaning": "it is fitting / suits / must"
+                  "pos": "verb",
+                  "meaning": "you must"
                 }
               ]
             },
@@ -9233,14 +9233,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "destino",
                   "lemma": "destino",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "destiny"
                 },
                 {
                   "word": "anzi",
                   "lemma": "anzi",
-                  "pos": "noun",
-                  "meaning": "rather / on the contrary"
+                  "pos": "adverb",
+                  "meaning": "or rather"
                 },
                 {
                   "word": "il",
@@ -9252,7 +9252,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "dover",
                   "lemma": "dovere",
                   "pos": "noun",
-                  "meaning": "must / to have to"
+                  "meaning": "duty"
                 },
                 {
                   "word": "v",
@@ -9339,7 +9339,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ben",
                   "lemma": "ben",
                   "pos": "noun",
-                  "meaning": "well / good"
+                  "meaning": "beloved"
                 }
               ]
             }
@@ -9400,8 +9400,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "sol",
                   "lemma": "sol",
-                  "pos": "noun",
-                  "meaning": "only / sun"
+                  "pos": "adjective",
+                  "meaning": "single"
                 },
                 {
                   "word": "momento",
@@ -9462,8 +9462,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "partita",
                   "lemma": "partita",
-                  "pos": "noun",
-                  "meaning": "match, game / lot, parcel, batch, stock"
+                  "pos": "verb",
+                  "meaning": "departed"
                 },
                 {
                   "word": "la",
@@ -9475,7 +9475,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "barca",
                   "lemma": "barca",
                   "pos": "noun",
-                  "meaning": "boat / skiff"
+                  "meaning": "boat"
                 }
               ]
             },
@@ -9493,8 +9493,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "convien",
                   "lemma": "convien",
-                  "pos": "noun",
-                  "meaning": "it is fitting / must"
+                  "pos": "verb",
+                  "meaning": "you must"
                 },
                 {
                   "word": "coi",
@@ -9549,7 +9549,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "lieve",
                   "lemma": "lieve",
                   "pos": "adjective",
-                  "meaning": "light / delicate"
+                  "meaning": "lighter"
                 }
               ]
             },
@@ -9599,7 +9599,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "idol",
                   "lemma": "idolo",
                   "pos": "noun",
-                  "meaning": "beloved / idol"
+                  "meaning": "idol"
                 },
                 {
                   "word": "mio",
@@ -9636,7 +9636,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "affanno",
                   "lemma": "affanno",
                   "pos": "noun",
-                  "meaning": "breathlessness / anguish"
+                  "meaning": "grief"
                 }
               ]
             }
@@ -9655,7 +9655,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "scrivermi",
@@ -9730,8 +9730,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ancora",
                   "lemma": "ancora",
-                  "pos": "noun",
-                  "meaning": "still / again / yet"
+                  "pos": "adverb",
+                  "meaning": "even"
                 }
               ]
             },
@@ -9761,8 +9761,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "puoi",
                   "lemma": "puoi",
-                  "pos": "noun",
-                  "meaning": "canst"
+                  "pos": "verb",
+                  "meaning": "you can"
                 }
               ]
             }
@@ -9838,7 +9838,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "bene",
                   "lemma": "bene",
                   "pos": "noun",
-                  "meaning": "well / good"
+                  "meaning": "beloved"
                 }
               ]
             }
@@ -9863,7 +9863,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "crepo",
                   "lemma": "crepare",
                   "pos": "verb",
-                  "meaning": "I die"
+                  "meaning": "I'll burst"
                 },
                 {
                   "word": "se",
@@ -9908,7 +9908,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "costante",
                   "lemma": "costante",
                   "pos": "adjective",
-                  "meaning": "constant, persistent, consistent / uniform, even"
+                  "meaning": "constant"
                 },
                 {
                   "word": "a",
@@ -9925,8 +9925,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "sol",
                   "lemma": "sol",
-                  "pos": "noun",
-                  "meaning": "only / sun"
+                  "pos": "adverb",
+                  "meaning": "alone"
                 }
               ]
             }
@@ -9970,7 +9970,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Addio",
                   "lemma": "addio",
                   "pos": "interjection",
-                  "meaning": "farewell / goodbye"
+                  "meaning": "farewell"
                 }
               ]
             }
@@ -9989,7 +9989,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Addio",
                   "lemma": "addio",
                   "pos": "interjection",
-                  "meaning": "farewell / goodbye"
+                  "meaning": "farewell"
                 }
               ]
             }
@@ -10008,7 +10008,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Addio",
                   "lemma": "addio",
                   "pos": "interjection",
-                  "meaning": "farewell / goodbye"
+                  "meaning": "farewell"
                 }
               ]
             }
@@ -10039,7 +10039,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "militar",
                   "lemma": "militare",
                   "pos": "adjective",
-                  "meaning": "military / army"
+                  "meaning": "military"
                 }
               ]
             }
@@ -10096,14 +10096,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Son",
                   "lemma": "son",
-                  "pos": "noun",
-                  "meaning": "am / are"
+                  "pos": "verb",
+                  "meaning": "have"
                 },
                 {
                   "word": "partiti",
                   "lemma": "partito",
-                  "pos": "adjective",
-                  "meaning": "parties"
+                  "pos": "verb",
+                  "meaning": "departed"
                 }
               ]
             }
@@ -10166,7 +10166,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Fate",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "you do / make"
+                  "meaning": "take"
                 },
                 {
                   "word": "core",
@@ -10215,8 +10215,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "lontano",
                   "lemma": "lontano",
-                  "pos": "noun",
-                  "meaning": "far / distant"
+                  "pos": "adverb",
+                  "meaning": "afar"
                 }
               ]
             },
@@ -10234,14 +10234,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "fan",
                   "lemma": "fan",
-                  "pos": "noun",
-                  "meaning": "fans"
+                  "pos": "verb",
+                  "meaning": "are making (fanno)"
                 },
                 {
                   "word": "cenno",
                   "lemma": "cenno",
                   "pos": "noun",
-                  "meaning": "nod / sign / gesture"
+                  "meaning": "wave"
                 },
                 {
                   "word": "con",
@@ -10271,7 +10271,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sposi",
                   "lemma": "sposi",
                   "pos": "noun",
-                  "meaning": "spouses / newlyweds"
+                  "meaning": "betrothed"
                 }
               ]
             }
@@ -10364,7 +10364,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Dei",
                   "lemma": "dei",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "gods"
                 },
                 {
                   "word": "Come",
@@ -10375,8 +10375,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "veloce",
                   "lemma": "veloce",
-                  "pos": "adjective",
-                  "meaning": "fast, quick, speedy, rapid / cursory"
+                  "pos": "adverb",
+                  "meaning": "swiftly"
                 }
               ]
             },
@@ -10394,14 +10394,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ne",
                   "lemma": "ne",
-                  "pos": "noun",
-                  "meaning": "of-it / of-them"
+                  "pos": "pronoun",
+                  "meaning": "away"
                 },
                 {
                   "word": "va",
                   "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "goes / go!"
+                  "meaning": "sails"
                 },
                 {
                   "word": "quella",
@@ -10413,7 +10413,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "barca",
                   "lemma": "barca",
                   "pos": "noun",
-                  "meaning": "boat / skiff"
+                  "meaning": "boat"
                 },
                 {
                   "word": "Già",
@@ -10450,7 +10450,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself"
                 },
                 {
                   "word": "vede",
@@ -10468,13 +10468,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Deh",
                   "lemma": "deh",
                   "pos": "interjection",
-                  "meaning": "pray! / ah! / alas!"
+                  "meaning": "ah"
                 },
                 {
                   "word": "faccia",
                   "lemma": "faccia",
-                  "pos": "noun",
-                  "meaning": "face"
+                  "pos": "verb",
+                  "meaning": "may it grant"
                 },
                 {
                   "word": "il",
@@ -10486,7 +10486,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cielo",
                   "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "heaven / sky"
+                  "meaning": "heaven"
                 }
               ]
             },
@@ -10511,13 +10511,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "prospero",
                   "lemma": "prospero",
                   "pos": "adjective",
-                  "meaning": "flourishing, thriving / prosperous, affluent"
+                  "meaning": "prosperous"
                 },
                 {
                   "word": "corso",
                   "lemma": "corso",
                   "pos": "noun",
-                  "meaning": "run"
+                  "meaning": "voyage"
                 }
               ]
             }
@@ -10535,8 +10535,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Faccia",
                   "lemma": "faccia",
-                  "pos": "noun",
-                  "meaning": "face"
+                  "pos": "verb",
+                  "meaning": "may it grant"
                 },
                 {
                   "word": "che",
@@ -10585,7 +10585,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "auspici",
                   "lemma": "auspice",
                   "pos": "noun",
-                  "meaning": "wishes"
+                  "meaning": "omens"
                 }
               ]
             }
@@ -10628,7 +10628,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "gli",
                   "lemma": "gli",
                   "pos": "particle",
-                  "meaning": "to-him / the"
+                  "meaning": "the"
                 },
                 {
                   "word": "amanti",
@@ -10652,7 +10652,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "gli",
                   "lemma": "gli",
                   "pos": "particle",
-                  "meaning": "to-him / the"
+                  "meaning": "the"
                 },
                 {
                   "word": "amici",
@@ -10679,7 +10679,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Soave",
                   "lemma": "soave",
                   "pos": "adjective",
-                  "meaning": "gentle / sweet / lovely"
+                  "meaning": "gentle"
                 },
                 {
                   "word": "sia",
@@ -10696,7 +10696,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vento",
                   "lemma": "vento",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "wind"
                 }
               ],
@@ -10711,7 +10711,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Tranquilla",
                   "lemma": "tranquillo",
                   "pos": "adjective",
-                  "meaning": "quiet / calm / peaceful"
+                  "meaning": "calm"
                 },
                 {
                   "word": "sia",
@@ -10767,7 +10767,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Benigno",
                   "lemma": "benigno",
                   "pos": "adjective",
-                  "meaning": "benign / kindly"
+                  "meaning": "kindly"
                 },
                 {
                   "word": "risponda",
@@ -10791,8 +10791,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "nostri/vostri",
                   "lemma": "nostri/vostri",
-                  "pos": "noun",
-                  "meaning": "ours/yours"
+                  "pos": "adjective",
+                  "meaning": "our and your"
                 },
                 {
                   "word": "desir",
@@ -10837,8 +10837,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "cattivo",
                   "lemma": "cattivo",
-                  "pos": "noun",
-                  "meaning": "bad / wicked"
+                  "pos": "adjective",
+                  "meaning": "bad"
                 },
                 {
                   "word": "comico",
@@ -10850,13 +10850,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "va",
                   "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "goes / go!"
+                  "meaning": "goes"
                 },
                 {
                   "word": "bene",
                   "lemma": "bene",
-                  "pos": "noun",
-                  "meaning": "well / good"
+                  "pos": "adverb",
+                  "meaning": "well"
                 }
               ]
             },
@@ -10880,8 +10880,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "loco",
                   "lemma": "loco",
-                  "pos": "verb",
-                  "meaning": "site"
+                  "pos": "noun",
+                  "meaning": "place"
                 },
                 {
                   "word": "i",
@@ -10899,7 +10899,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "campioni",
                   "lemma": "campione",
                   "pos": "noun",
-                  "meaning": "samples"
+                  "meaning": "champions"
                 }
               ]
             },
@@ -10936,7 +10936,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Marte",
                   "lemma": "marte",
                   "pos": "noun",
-                  "meaning": "Mars / Mars"
+                  "meaning": "Mars"
                 }
               ]
             },
@@ -10979,7 +10979,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "indugio",
                   "lemma": "indugio",
                   "pos": "noun",
-                  "meaning": "delay / hesitation"
+                  "meaning": "delay"
                 }
               ]
             },
@@ -10997,8 +10997,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "conviene",
                   "lemma": "conviene",
-                  "pos": "noun",
-                  "meaning": "it is fitting / suits / must"
+                  "pos": "verb",
+                  "meaning": "I must"
                 },
                 {
                   "word": "Quante",
@@ -11085,7 +11085,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "facilmente",
                   "lemma": "facilmente",
                   "pos": "adverb",
-                  "meaning": "easily / probably"
+                  "meaning": "easily"
                 }
               ]
             },
@@ -11103,8 +11103,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "razza",
                   "lemma": "razza",
-                  "pos": "verb",
-                  "meaning": "race"
+                  "pos": "noun",
+                  "meaning": "sort"
                 },
                 {
                   "word": "di",
@@ -11116,7 +11116,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "gente",
                   "lemma": "gente",
                   "pos": "noun",
-                  "meaning": "people / folk"
+                  "meaning": "people"
                 },
                 {
                   "word": "è",
@@ -11139,8 +11139,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "presta",
                   "lemma": "prestare",
-                  "pos": "verb",
-                  "meaning": "lend"
+                  "pos": "adjective",
+                  "meaning": "quickest"
                 }
               ]
             },
@@ -11171,7 +11171,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "umore",
                   "lemma": "umore",
                   "pos": "noun",
-                  "meaning": "temper, temperament / mood, humour/humor"
+                  "meaning": "mood"
                 },
                 {
                   "word": "Oh",
@@ -11196,7 +11196,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "on"
                 },
                 {
                   "word": "femmina",
@@ -11208,7 +11208,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "giocar",
                   "lemma": "giocar",
                   "pos": "verb",
-                  "meaning": "play"
+                  "meaning": "to wager"
                 },
                 {
                   "word": "cento",
@@ -11220,7 +11220,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "zecchini",
                   "lemma": "zecchino",
                   "pos": "noun",
-                  "meaning": "sequins"
+                  "meaning": "zecchini (gold coins)"
                 }
               ]
             },
@@ -11238,7 +11238,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "mare",
                   "lemma": "mare",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "sea"
                 },
                 {
@@ -11263,13 +11263,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "arena",
                   "lemma": "arena",
                   "pos": "noun",
-                  "meaning": "sand / beach or lido"
+                  "meaning": "sand"
                 },
                 {
                   "word": "semina",
                   "lemma": "semina",
-                  "pos": "noun",
-                  "meaning": "sows / scatters"
+                  "pos": "verb",
+                  "meaning": "sows"
                 }
               ]
             },
@@ -11293,13 +11293,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vago",
                   "lemma": "vago",
-                  "pos": "noun",
-                  "meaning": "lovely / vague / wandering"
+                  "pos": "adjective",
+                  "meaning": "wandering"
                 },
                 {
                   "word": "vento",
                   "lemma": "vento",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "wind"
                 },
                 {
@@ -11324,7 +11324,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "accogliere",
                   "lemma": "accogliere",
                   "pos": "verb",
-                  "meaning": "to welcome, receive / to accommodate"
+                  "meaning": "to catch"
                 }
               ]
             },
@@ -11343,13 +11343,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "fonda",
                   "lemma": "fondare",
                   "pos": "verb",
-                  "meaning": "bases / founds / relies"
+                  "meaning": "founds"
                 },
                 {
                   "word": "sue",
                   "lemma": "sue",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "his"
                 },
                 {
                   "word": "speranze",
@@ -11361,7 +11361,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "on"
                 },
                 {
                   "word": "cor",
@@ -11373,7 +11373,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "femmina",
@@ -11418,8 +11418,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "maledetta",
                   "lemma": "maledetta",
-                  "pos": "verb",
-                  "meaning": "damn"
+                  "pos": "adjective",
+                  "meaning": "cursed"
                 }
               ]
             },
@@ -11443,8 +11443,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "far",
                   "lemma": "far",
-                  "pos": "noun",
-                  "meaning": "to do / make"
+                  "pos": "verb",
+                  "meaning": "to be"
                 },
                 {
                   "word": "la",
@@ -11456,7 +11456,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cameriera",
                   "lemma": "cameriera",
                   "pos": "noun",
-                  "meaning": "waitress / maid, housemaid"
+                  "meaning": "maid"
                 }
               ]
             },
@@ -11500,19 +11500,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one"
                 },
                 {
                   "word": "fa",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "does / makes"
+                  "meaning": "slaves"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one"
                 },
                 {
                   "word": "suda",
@@ -11524,7 +11524,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one"
                 },
                 {
                   "word": "lavora",
@@ -11541,8 +11541,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "poi",
                   "lemma": "poi",
-                  "pos": "noun",
-                  "meaning": "then / later"
+                  "pos": "adverb",
+                  "meaning": "then"
                 }
               ]
             },
@@ -11573,7 +11573,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one"
                 },
                 {
                   "word": "fa",
@@ -11621,8 +11621,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "mezza",
                   "lemma": "mezza",
-                  "pos": "noun",
-                  "meaning": "half-hour / half past , especially 12:30"
+                  "pos": "adjective",
+                  "meaning": "half"
                 },
                 {
                   "word": "ora",
@@ -11633,14 +11633,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "sbatto",
                   "lemma": "sbattere",
                   "pos": "verb",
-                  "meaning": "I bang"
+                  "meaning": "I am whipping"
                 }
               ]
             },
@@ -11659,7 +11659,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cioccolatte",
                   "lemma": "cioccolatte",
                   "pos": "noun",
-                  "meaning": "chocolates"
+                  "meaning": "chocolate"
                 },
                 {
                   "word": "è",
@@ -11671,7 +11671,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "fatto",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "done / made"
+                  "meaning": "made"
                 },
                 {
                   "word": "ed",
@@ -11713,14 +11713,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ad",
                   "lemma": "ad",
-                  "pos": "noun",
-                  "meaning": "to / at"
+                  "pos": "preposition",
+                  "meaning": "to"
                 },
                 {
                   "word": "odorarlo",
                   "lemma": "odorare",
                   "pos": "verb",
-                  "meaning": "to smell , to perceive with the sense of smell"
+                  "meaning": "smelling it"
                 },
                 {
                   "word": "a",
@@ -11731,14 +11731,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "secca",
                   "lemma": "secca",
-                  "pos": "noun",
-                  "meaning": "dries / annoys"
+                  "pos": "adjective",
+                  "meaning": "dry"
                 },
                 {
                   "word": "bocca",
                   "lemma": "bocca",
                   "pos": "noun",
-                  "meaning": "mouth / lips"
+                  "meaning": "mouth"
                 }
               ]
             },
@@ -11811,14 +11811,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "garbate",
                   "lemma": "garbare",
-                  "pos": "verb",
+                  "pos": "adjective",
                   "meaning": "polite"
                 },
                 {
                   "word": "signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "ladies"
                 }
               ]
             },
@@ -11848,8 +11848,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "dèssi",
                   "lemma": "dèssi",
-                  "pos": "noun",
-                  "meaning": "I said"
+                  "pos": "verb",
+                  "meaning": "is given (si dà)"
                 },
                 {
                   "word": "l",
@@ -11861,7 +11861,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "essenza",
                   "lemma": "essenza",
                   "pos": "noun",
-                  "meaning": "essence, gist / essential oil"
+                  "meaning": "essence"
                 },
                 {
                   "word": "e",
@@ -11890,7 +11890,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "odore",
                   "lemma": "odore",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "smell"
                 }
               ]
@@ -11904,19 +11904,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "by"
                 },
                 {
                   "word": "Bacco",
                   "lemma": "bacco",
                   "pos": "noun",
-                  "meaning": "wine / drunkenness"
+                  "meaning": "Bacchus"
                 },
                 {
                   "word": "vo",
                   "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "I go"
+                  "meaning": "I want (voglio)"
                 },
                 {
                   "word": "assaggiarlo",
@@ -11927,8 +11927,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "cospettaccio",
                   "lemma": "cospettaccio",
-                  "pos": "noun",
-                  "meaning": "bad luck"
+                  "pos": "interjection",
+                  "meaning": "good heavens"
                 }
               ]
             },
@@ -11972,7 +11972,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "gente",
                   "lemma": "gente",
                   "pos": "noun",
-                  "meaning": "people / folk"
+                  "meaning": "someone"
                 }
               ]
             },
@@ -11996,8 +11996,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "son",
                   "lemma": "son",
-                  "pos": "noun",
-                  "meaning": "am / are"
+                  "pos": "verb",
+                  "meaning": "it is"
                 },
                 {
                   "word": "le",
@@ -12009,7 +12009,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "padrone",
                   "lemma": "padrone",
                   "pos": "noun",
-                  "meaning": "master"
+                  "meaning": "mistresses"
                 }
               ]
             }
@@ -12044,8 +12044,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "adverb",
+                  "meaning": "here is"
                 },
                 {
                   "word": "la",
@@ -12063,7 +12063,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "colazione",
                   "lemma": "colazione",
                   "pos": "noun",
-                  "meaning": "breakfast / lunch"
+                  "meaning": "breakfast"
                 }
               ]
             },
@@ -12076,7 +12076,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Diamine",
                   "lemma": "diamine",
                   "pos": "interjection",
-                  "meaning": "an expression of wonder, impatience or irritation"
+                  "meaning": "what the devil"
                 },
                 {
                   "word": "cosa",
@@ -12088,7 +12088,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "fate",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "you do / make"
+                  "meaning": "are you doing"
                 }
               ]
             }
@@ -12218,7 +12218,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "some"
                 },
                 {
                   "word": "veleno",
@@ -12249,7 +12249,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Padrone",
                   "lemma": "padrone",
                   "pos": "noun",
-                  "meaning": "master"
+                  "meaning": "mistresses"
                 },
                 {
                   "word": "dico",
@@ -12297,14 +12297,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "tristo",
                   "lemma": "tristo",
-                  "pos": "verb",
-                  "meaning": "sad"
+                  "pos": "adjective",
+                  "meaning": "grim"
                 },
                 {
                   "word": "effetto",
                   "lemma": "effetto",
                   "pos": "noun",
-                  "meaning": "effect / appearance, show"
+                  "meaning": "effect"
                 }
               ]
             },
@@ -12334,8 +12334,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "affetto",
                   "lemma": "affetto",
-                  "pos": "adjective",
-                  "meaning": "affected"
+                  "pos": "noun",
+                  "meaning": "passion"
                 }
               ]
             },
@@ -12347,8 +12347,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Chiudi",
                   "lemma": "chiudi",
-                  "pos": "noun",
-                  "meaning": "closest"
+                  "pos": "verb",
+                  "meaning": "close"
                 },
                 {
                   "word": "quelle",
@@ -12403,13 +12403,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "aria",
                   "lemma": "aria",
                   "pos": "noun",
-                  "meaning": "air / tune"
+                  "meaning": "air"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "pronoun",
+                  "meaning": "that"
                 },
                 {
                   "word": "spiro",
@@ -12432,8 +12432,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "stessa",
                   "lemma": "stessa",
-                  "pos": "noun",
-                  "meaning": "same / self"
+                  "pos": "pronoun",
+                  "meaning": "myself"
                 }
               ]
             },
@@ -12470,7 +12470,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "duol",
                   "lemma": "duolo",
                   "pos": "noun",
-                  "meaning": "sorrow / grief / pain"
+                  "meaning": "grief"
                 },
                 {
                   "word": "chi",
@@ -12501,13 +12501,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Deh",
                   "lemma": "deh",
                   "pos": "interjection",
-                  "meaning": "pray! / ah! / alas!"
+                  "meaning": "ah"
                 },
                 {
                   "word": "fuggi",
                   "lemma": "fuggi",
-                  "pos": "noun",
-                  "meaning": "fleest"
+                  "pos": "verb",
+                  "meaning": "flee"
                 },
                 {
                   "word": "per",
@@ -12550,7 +12550,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Smanie",
                   "lemma": "smania",
                   "pos": "noun",
-                  "meaning": "Cravings"
+                  "meaning": "torments"
                 },
                 {
                   "word": "implacabili",
@@ -12593,8 +12593,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Entro",
                   "lemma": "entro",
-                  "pos": "noun",
-                  "meaning": "within / inside"
+                  "pos": "preposition",
+                  "meaning": "within"
                 },
                 {
                   "word": "quest",
@@ -12649,8 +12649,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "until"
                 },
                 {
                   "word": "l",
@@ -12699,14 +12699,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Esempio",
                   "lemma": "esempio",
-                  "pos": "verb",
-                  "meaning": "Example"
+                  "pos": "noun",
+                  "meaning": "example"
                 },
                 {
                   "word": "misero",
                   "lemma": "misero",
-                  "pos": "noun",
-                  "meaning": "wretched / miserable"
+                  "pos": "adjective",
+                  "meaning": "wretched"
                 }
               ]
             },
@@ -12731,7 +12731,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "funesto",
                   "lemma": "funesto",
                   "pos": "adjective",
-                  "meaning": "fatal / disastrous"
+                  "meaning": "fatal"
                 }
               ]
             },
@@ -12774,14 +12774,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "viva",
                   "lemma": "viva",
-                  "pos": "interjection",
-                  "meaning": "long live! / hurrah!"
+                  "pos": "adjective",
+                  "meaning": "alive"
                 },
                 {
                   "word": "resto",
                   "lemma": "resto",
-                  "pos": "noun",
-                  "meaning": "rest / remainder"
+                  "pos": "verb",
+                  "meaning": "I remain"
                 }
               ]
             },
@@ -12806,7 +12806,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "orribile",
                   "lemma": "orribile",
                   "pos": "adjective",
-                  "meaning": "horrible, loathsome / awful, dreadful"
+                  "meaning": "horrible"
                 }
               ]
             },
@@ -12831,7 +12831,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sospir",
                   "lemma": "sospir",
                   "pos": "noun",
-                  "meaning": "he sighed"
+                  "meaning": "sighs"
                 }
               ]
             }
@@ -12850,13 +12850,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Signora",
                   "lemma": "signora",
                   "pos": "noun",
-                  "meaning": "Lady / Mrs."
+                  "meaning": "Signora"
                 },
                 {
                   "word": "Dorabella",
                   "lemma": "Dorabella",
                   "pos": "noun",
-                  "meaning": "Dorabella (sister of Fiordiligi)"
+                  "meaning": "Dorabella"
                 }
               ]
             },
@@ -12869,13 +12869,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Signora",
                   "lemma": "signora",
                   "pos": "noun",
-                  "meaning": "Lady / Mrs."
+                  "meaning": "Signora"
                 },
                 {
                   "word": "Fiordiligi",
                   "lemma": "Fiordiligi",
                   "pos": "noun",
-                  "meaning": "Fiordiligi (lady of Ferrara)"
+                  "meaning": "Fiordiligi"
                 }
               ]
             },
@@ -12937,7 +12937,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "disgrazia",
                   "lemma": "disgrazia",
                   "pos": "noun",
-                  "meaning": "misfortune, bad luck / accident, disaster"
+                  "meaning": "misfortune"
                 }
               ]
             }
@@ -12962,13 +12962,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "for"
                 },
                 {
                   "word": "buon'ora",
                   "lemma": "buon'ora",
                   "pos": "noun",
-                  "meaning": "good time"
+                  "meaning": "heaven's sake (idiom)"
                 }
               ]
             }
@@ -12993,13 +12993,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Napoli",
                   "lemma": "napoli",
                   "pos": "noun",
-                  "meaning": "Naples / Naples"
+                  "meaning": "Naples"
                 },
                 {
                   "word": "partiti",
                   "lemma": "partito",
-                  "pos": "adjective",
-                  "meaning": "parties"
+                  "pos": "verb",
+                  "meaning": "departed"
                 }
               ]
             },
@@ -13011,14 +13011,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Sono",
                   "lemma": "sono",
-                  "pos": "noun",
-                  "meaning": "am / are"
+                  "pos": "verb",
+                  "meaning": "have"
                 },
                 {
                   "word": "gli",
                   "lemma": "gli",
                   "pos": "particle",
-                  "meaning": "to-him / the"
+                  "meaning": "the"
                 },
                 {
                   "word": "amanti",
@@ -13156,8 +13156,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "son",
                   "lemma": "son",
-                  "pos": "noun",
-                  "meaning": "am / are"
+                  "pos": "verb",
+                  "meaning": "have"
                 },
                 {
                   "word": "iti",
@@ -13196,7 +13196,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "battaglia",
@@ -13270,7 +13270,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "carchi",
                   "lemma": "carco",
                   "pos": "adjective",
-                  "meaning": "loads"
+                  "meaning": "laden (carichi)"
                 },
                 {
                   "word": "d",
@@ -13282,7 +13282,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "alloro",
                   "lemma": "alloro",
                   "pos": "noun",
-                  "meaning": "laurel / bay ; bay leaf"
+                  "meaning": "laurel"
                 }
               ]
             }
@@ -13307,19 +13307,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ponno",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "they can / could"
+                  "meaning": "could (possono)"
                 },
                 {
                   "word": "anche",
                   "lemma": "anche",
-                  "pos": "noun",
-                  "meaning": "also / even"
+                  "pos": "adverb",
+                  "meaning": "also"
                 },
                 {
                   "word": "perir",
                   "lemma": "perire",
                   "pos": "verb",
-                  "meaning": "to die, perish / to waste away, perish"
+                  "meaning": "to perish"
                 }
               ]
             }
@@ -13343,8 +13343,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "poi",
                   "lemma": "poi",
-                  "pos": "noun",
-                  "meaning": "then / later"
+                  "pos": "adverb",
+                  "meaning": "in that case"
                 }
               ]
             },
@@ -13525,7 +13525,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Guglielmo",
                   "lemma": "Guglielmo",
                   "pos": "noun",
-                  "meaning": "Guglielmo (officer)"
+                  "meaning": "Guglielmo"
                 }
               ]
             },
@@ -13538,19 +13538,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "pare",
                   "lemma": "pare",
-                  "pos": "noun",
-                  "meaning": "seems / appears"
+                  "pos": "verb",
+                  "meaning": "seems"
                 },
                 {
                   "word": "ch",
                   "lemma": "ch",
-                  "pos": "noun",
-                  "meaning": "that / which"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "io",
@@ -13587,7 +13587,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ferrando",
                   "lemma": "Ferrando",
                   "pos": "noun",
-                  "meaning": "Ferrando (officer)"
+                  "meaning": "Ferrando"
                 },
                 {
                   "word": "perdendo",
@@ -13611,26 +13611,26 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "par",
                   "lemma": "par",
-                  "pos": "preposition",
-                  "meaning": "seems / appears / equal"
+                  "pos": "verb",
+                  "meaning": "seems (pare)"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "viva",
                   "lemma": "viva",
-                  "pos": "interjection",
-                  "meaning": "long live! / hurrah!"
+                  "pos": "adjective",
+                  "meaning": "alive"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "seppellirmi",
@@ -13660,8 +13660,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Brave",
                   "lemma": "bravo",
-                  "pos": "adjective",
-                  "meaning": "brave / fine / worthy (fem. pl.)"
+                  "pos": "interjection",
+                  "meaning": "bravo (fem. pl.)"
                 },
                 {
                   "word": "vi",
@@ -13672,8 +13672,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "par",
                   "lemma": "par",
-                  "pos": "preposition",
-                  "meaning": "seems / appears / equal"
+                  "pos": "verb",
+                  "meaning": "seems (pare)"
                 },
                 {
                   "word": "ma",
@@ -13702,8 +13702,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ancora",
                   "lemma": "ancora",
-                  "pos": "noun",
-                  "meaning": "still / again / yet"
+                  "pos": "adverb",
+                  "meaning": "yet"
                 }
               ]
             },
@@ -13806,8 +13806,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ve",
                   "lemma": "ve",
-                  "pos": "noun",
-                  "meaning": "you / there / of it"
+                  "pos": "adverb",
+                  "meaning": "there"
                 },
                 {
                   "word": "n",
@@ -13849,8 +13849,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "danno",
                   "lemma": "danno",
-                  "pos": "verb",
-                  "meaning": "damage"
+                  "pos": "noun",
+                  "meaning": "loss"
                 }
               ]
             }
@@ -13874,14 +13874,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "credi",
                   "lemma": "credi",
-                  "pos": "noun",
-                  "meaning": "believest"
+                  "pos": "verb",
+                  "meaning": "you believe"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "potria",
@@ -13930,7 +13930,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "as"
                 },
                 {
                   "word": "amante",
@@ -13955,7 +13955,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Guglielmo",
                   "lemma": "Guglielmo",
                   "pos": "noun",
-                  "meaning": "Guglielmo (officer)"
+                  "meaning": "Guglielmo"
                 },
                 {
                   "word": "un",
@@ -13967,7 +13967,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ferrando",
                   "lemma": "Ferrando",
                   "pos": "noun",
-                  "meaning": "Ferrando (officer)"
+                  "meaning": "Ferrando"
                 }
               ]
             }
@@ -14003,8 +14003,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ancora",
                   "lemma": "ancora",
-                  "pos": "noun",
-                  "meaning": "still / again / yet"
+                  "pos": "adverb",
+                  "meaning": "also"
                 }
               ]
             },
@@ -14053,8 +14053,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "particle",
-                  "meaning": "a / an"
+                  "pos": "adjective",
+                  "meaning": "one"
                 },
                 {
                   "word": "uom",
@@ -14084,8 +14084,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "particle",
-                  "meaning": "a / an"
+                  "pos": "pronoun",
+                  "meaning": "another"
                 },
                 {
                   "word": "altro",
@@ -14108,14 +14108,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "uno",
                   "lemma": "uno",
-                  "pos": "particle",
-                  "meaning": "a / an"
+                  "pos": "pronoun",
+                  "meaning": "one"
                 },
                 {
                   "word": "val",
                   "lemma": "val",
-                  "pos": "noun",
-                  "meaning": "is worth / valley"
+                  "pos": "verb",
+                  "meaning": "is worth"
                 },
                 {
                   "word": "l",
@@ -14139,20 +14139,20 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Perché",
                   "lemma": "perché",
-                  "pos": "noun",
-                  "meaning": "why / because"
+                  "pos": "conjunction",
+                  "meaning": "because"
                 },
                 {
                   "word": "nessun",
                   "lemma": "nessun",
-                  "pos": "noun",
-                  "meaning": "no / none / nobody"
+                  "pos": "pronoun",
+                  "meaning": "none"
                 },
                 {
                   "word": "val",
                   "lemma": "val",
-                  "pos": "noun",
-                  "meaning": "is worth / valley"
+                  "pos": "verb",
+                  "meaning": "is worth"
                 },
                 {
                   "word": "nulla",
@@ -14194,8 +14194,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ciò",
                   "lemma": "ciò",
-                  "pos": "noun",
-                  "meaning": "that which / what"
+                  "pos": "pronoun",
+                  "meaning": "this"
                 },
                 {
                   "word": "sono",
@@ -14212,8 +14212,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vivi",
                   "lemma": "vivere",
-                  "pos": "verb",
-                  "meaning": "you live"
+                  "pos": "adjective",
+                  "meaning": "alive"
                 }
               ]
             },
@@ -14231,8 +14231,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vivi",
                   "lemma": "vivere",
-                  "pos": "verb",
-                  "meaning": "you live"
+                  "pos": "adjective",
+                  "meaning": "alive"
                 },
                 {
                   "word": "torneran",
@@ -14274,14 +14274,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "piuttosto",
                   "lemma": "piuttosto",
-                  "pos": "noun",
-                  "meaning": "rather / instead"
+                  "pos": "adverb",
+                  "meaning": "rather"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "than"
                 },
                 {
                   "word": "in",
@@ -14343,7 +14343,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "about"
                 },
                 {
                   "word": "divertirvi",
@@ -14388,8 +14388,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Sicuro",
                   "lemma": "sicuro",
-                  "pos": "noun",
-                  "meaning": "sure / safe"
+                  "pos": "interjection",
+                  "meaning": "of course"
                 },
                 {
                   "word": "E",
@@ -14406,8 +14406,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ch",
                   "lemma": "ch",
-                  "pos": "noun",
-                  "meaning": "that / which"
+                  "pos": "pronoun",
+                  "meaning": "that"
                 },
                 {
                   "word": "è",
@@ -14449,14 +14449,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "come",
                   "lemma": "come",
-                  "pos": "noun",
-                  "meaning": "as / how / like"
+                  "pos": "conjunction",
+                  "meaning": "as"
                 },
                 {
                   "word": "assassine",
                   "lemma": "assassine",
                   "pos": "noun",
-                  "meaning": "murderous / assassins"
+                  "meaning": "rogues"
                 },
                 {
                   "word": "e",
@@ -14467,8 +14467,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "come",
                   "lemma": "come",
-                  "pos": "noun",
-                  "meaning": "as / how / like"
+                  "pos": "conjunction",
+                  "meaning": "as"
                 }
               ]
             },
@@ -14542,7 +14542,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "offender",
                   "lemma": "offendere",
                   "pos": "verb",
-                  "meaning": "to offend / to hurt, injure, harm"
+                  "meaning": "to offend"
                 },
                 {
                   "word": "così",
@@ -14560,7 +14560,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "alme",
                   "lemma": "anima",
                   "pos": "noun",
-                  "meaning": "souls / spirits (pl.)"
+                  "meaning": "souls (anime)"
                 },
                 {
                   "word": "belle",
@@ -14585,7 +14585,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "fedeltà",
                   "lemma": "fedeltà",
                   "pos": "noun",
-                  "meaning": "loyalty, faithfulness, fidelity, trustworthiness, allegiance"
+                  "meaning": "fidelity"
                 },
                 {
                   "word": "d",
@@ -14597,7 +14597,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "intatto",
                   "lemma": "intatto",
                   "pos": "adjective",
-                  "meaning": "intact, unbroken, whole"
+                  "meaning": "pure"
                 },
                 {
                   "word": "amore",
@@ -14627,20 +14627,20 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Via",
                   "lemma": "via",
-                  "pos": "noun",
-                  "meaning": "away / path"
+                  "pos": "interjection",
+                  "meaning": "come"
                 },
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
-                  "meaning": "away / path"
+                  "pos": "interjection",
+                  "meaning": "come"
                 },
                 {
                   "word": "Passaro",
                   "lemma": "Passaro",
-                  "pos": "noun",
-                  "meaning": "I'll pass"
+                  "pos": "verb",
+                  "meaning": "have passed (passarono)"
                 },
                 {
                   "word": "i",
@@ -14665,13 +14665,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "for"
                 },
                 {
                   "word": "spacciar",
                   "lemma": "spacciare",
                   "pos": "verb",
-                  "meaning": "to traffic in / to peddle, push"
+                  "meaning": "to peddle"
                 },
                 {
                   "word": "queste",
@@ -14745,13 +14745,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Sperare",
                   "lemma": "sperare",
                   "pos": "verb",
-                  "meaning": "to hope / to hope"
+                  "meaning": "to hope"
                 },
                 {
                   "word": "fedeltà",
                   "lemma": "fedeltà",
                   "pos": "noun",
-                  "meaning": "loyalty, faithfulness, fidelity, trustworthiness, allegiance"
+                  "meaning": "fidelity"
                 }
               ]
             },
@@ -14770,19 +14770,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "vi",
                   "lemma": "vi",
                   "pos": "pronoun",
-                  "meaning": "you / to-you / there"
+                  "meaning": "yourselves"
                 },
                 {
                   "word": "fate",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "you do / make"
+                  "meaning": "let"
                 },
                 {
                   "word": "sentir",
                   "lemma": "sentire",
-                  "pos": "noun",
-                  "meaning": "to feel / hear"
+                  "pos": "verb",
+                  "meaning": "be heard"
                 },
                 {
                   "word": "per",
@@ -14813,13 +14813,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "pasta",
                   "lemma": "pasta",
                   "pos": "noun",
-                  "meaning": "paste / pasta, noodles"
+                  "meaning": "dough"
                 },
                 {
                   "word": "simile",
                   "lemma": "simile",
-                  "pos": "noun",
-                  "meaning": "similar / like"
+                  "pos": "adjective",
+                  "meaning": "similar"
                 }
               ]
             },
@@ -14869,7 +14869,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "mobili",
                   "lemma": "mobile",
                   "pos": "adjective",
-                  "meaning": "furniture"
+                  "meaning": "shifting"
                 }
               ]
             },
@@ -14950,8 +14950,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Mentite",
                   "lemma": "mentire",
-                  "pos": "verb",
-                  "meaning": "You lie"
+                  "pos": "adjective",
+                  "meaning": "feigned"
                 },
                 {
                   "word": "lagrime",
@@ -14988,8 +14988,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Voci",
                   "lemma": "voci",
-                  "pos": "verb",
-                  "meaning": "Voices"
+                  "pos": "noun",
+                  "meaning": "voices"
                 },
                 {
                   "word": "ingannevoli",
@@ -15008,7 +15008,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Vezzi",
                   "lemma": "vezzo",
                   "pos": "noun",
-                  "meaning": "charms / caresses"
+                  "meaning": "charms"
                 },
                 {
                   "word": "bugiardi",
@@ -15038,8 +15038,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "primarie",
                   "lemma": "primarie",
-                  "pos": "noun",
-                  "meaning": "ellipsis of elezioni primarie"
+                  "pos": "adjective",
+                  "meaning": "primary"
                 }
               ]
             },
@@ -15051,8 +15051,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Lor",
                   "lemma": "lor",
-                  "pos": "noun",
-                  "meaning": "their / them"
+                  "pos": "adjective",
+                  "meaning": "their"
                 },
                 {
                   "word": "qualità",
@@ -15101,8 +15101,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "but"
                 },
                 {
                   "word": "il",
@@ -15113,14 +15113,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "lor",
                   "lemma": "lor",
-                  "pos": "noun",
-                  "meaning": "their / them"
+                  "pos": "adjective",
+                  "meaning": "their"
                 },
                 {
                   "word": "diletto",
                   "lemma": "diletto",
                   "pos": "noun",
-                  "meaning": "delight / beloved"
+                  "meaning": "pleasure"
                 }
               ]
             },
@@ -15132,8 +15132,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Poi",
                   "lemma": "poi",
-                  "pos": "noun",
-                  "meaning": "then / later"
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "ci",
@@ -15163,8 +15163,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "affetto",
                   "lemma": "affetto",
-                  "pos": "adjective",
-                  "meaning": "affected"
+                  "pos": "noun",
+                  "meaning": "affection"
                 }
               ]
             },
@@ -15176,14 +15176,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Né",
                   "lemma": "né",
-                  "pos": "noun",
-                  "meaning": "nor / neither"
+                  "pos": "conjunction",
+                  "meaning": "nor"
                 },
                 {
                   "word": "val",
                   "lemma": "val",
-                  "pos": "noun",
-                  "meaning": "is worth / valley"
+                  "pos": "verb",
+                  "meaning": "is it any use"
                 },
                 {
                   "word": "da",
@@ -15227,7 +15227,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Paghiam",
                   "lemma": "pagare",
                   "pos": "verb",
-                  "meaning": "I pay"
+                  "meaning": "let us pay"
                 },
                 {
                   "word": "o",
@@ -15239,7 +15239,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "femmine",
                   "lemma": "femmine",
                   "pos": "noun",
-                  "meaning": "women / females"
+                  "meaning": "women"
                 }
               ]
             },
@@ -15264,7 +15264,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "moneta",
                   "lemma": "moneta",
                   "pos": "noun",
-                  "meaning": "coin / currency"
+                  "meaning": "coin"
                 }
               ]
             },
@@ -15295,8 +15295,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Razza",
                   "lemma": "razza",
-                  "pos": "verb",
-                  "meaning": "Race"
+                  "pos": "noun",
+                  "meaning": "race"
                 },
                 {
                   "word": "indiscreta",
@@ -15326,8 +15326,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "comodo",
                   "lemma": "comodo",
-                  "pos": "adjective",
-                  "meaning": "convenient, handy / easy, cushy"
+                  "pos": "noun",
+                  "meaning": "convenience"
                 }
               ]
             },
@@ -15346,7 +15346,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "vanità",
                   "lemma": "vanità",
                   "pos": "noun",
-                  "meaning": "vanity, conceit / vainness, uselessness"
+                  "meaning": "vanity"
                 }
               ]
             },
@@ -15359,61 +15359,61 @@ export const cosiFanTutteAct1: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "la (musical syllable)"
                 },
                 {
                   "word": "ra",
                   "lemma": "ra",
-                  "pos": "noun",
-                  "meaning": "Ra"
+                  "pos": "particle",
+                  "meaning": "ra (musical syllable)"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "la (musical syllable)"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "la (musical syllable)"
                 },
                 {
                   "word": "ra",
                   "lemma": "ra",
-                  "pos": "noun",
-                  "meaning": "Ra"
+                  "pos": "particle",
+                  "meaning": "ra (musical syllable)"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "la (musical syllable)"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "la (musical syllable)"
                 },
                 {
                   "word": "ra",
                   "lemma": "ra",
-                  "pos": "noun",
-                  "meaning": "Ra"
+                  "pos": "particle",
+                  "meaning": "ra (musical syllable)"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "la (musical syllable)"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "la (musical syllable)"
                 }
               ]
             }
@@ -15461,7 +15461,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "aspetto",
                   "lemma": "aspetto",
                   "pos": "noun",
-                  "meaning": "aspect / appearance"
+                  "meaning": "air"
                 },
                 {
                   "word": "di",
@@ -15473,7 +15473,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "tristezza",
                   "lemma": "tristezza",
                   "pos": "noun",
-                  "meaning": "sadness, unhappiness / sorrow, affliction"
+                  "meaning": "sadness"
                 }
               ]
             },
@@ -15534,8 +15534,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "tutto",
                   "lemma": "tutto",
-                  "pos": "noun",
-                  "meaning": "all / whole"
+                  "pos": "adjective",
+                  "meaning": "all"
                 },
                 {
                   "word": "il",
@@ -15547,7 +15547,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "torto",
                   "lemma": "torto",
                   "pos": "noun",
-                  "meaning": "wrong / twisted"
+                  "meaning": "wrong"
                 }
               ]
             },
@@ -15559,8 +15559,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Bisogna",
                   "lemma": "bisogna",
-                  "pos": "noun",
-                  "meaning": "it is necessary / need"
+                  "pos": "verb",
+                  "meaning": "one must"
                 },
                 {
                   "word": "consolarle",
@@ -15571,14 +15571,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "infin",
                   "lemma": "infin",
-                  "pos": "noun",
-                  "meaning": "finally / at last"
+                  "pos": "adverb",
+                  "meaning": "while"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "vanno",
@@ -15615,7 +15615,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sposi",
                   "lemma": "sposi",
                   "pos": "noun",
-                  "meaning": "spouses / newlyweds"
+                  "meaning": "bridegrooms"
                 }
               ]
             },
@@ -15652,7 +15652,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "mascherarsi",
                   "lemma": "mascherare",
                   "pos": "verb",
-                  "meaning": "reflexive of mascherare / to disguise oneself"
+                  "meaning": "to disguise themselves"
                 }
               ]
             },
@@ -15665,7 +15665,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Pensiam",
                   "lemma": "pensare",
                   "pos": "verb",
-                  "meaning": "I think"
+                  "meaning": "let us think"
                 },
                 {
                   "word": "cosa",
@@ -15677,13 +15677,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 },
                 {
                   "word": "farsi",
                   "lemma": "farsi",
-                  "pos": "noun",
-                  "meaning": "to become / make oneself"
+                  "pos": "verb",
+                  "meaning": "be done"
                 }
               ]
             },
@@ -15720,7 +15720,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Despina",
                   "lemma": "Despina",
                   "pos": "noun",
-                  "meaning": "Despina (maidservant)"
+                  "meaning": "Despina"
                 },
                 {
                   "word": "quella",
@@ -15782,7 +15782,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "macchine",
                   "lemma": "macchina",
                   "pos": "noun",
-                  "meaning": "machines"
+                  "meaning": "schemes"
                 },
                 {
                   "word": "Vedremo",
@@ -15812,14 +15812,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "farà",
                   "lemma": "farà",
-                  "pos": "noun",
-                  "meaning": "will do / make"
+                  "pos": "verb",
+                  "meaning": "is"
                 },
                 {
                   "word": "bisogno",
                   "lemma": "bisogno",
                   "pos": "noun",
-                  "meaning": "need / excrement, faeces"
+                  "meaning": "need"
                 }
               ]
             },
@@ -15844,7 +15844,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "in"
                 },
                 {
                   "word": "tempo",
@@ -15862,7 +15862,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "zecchinetto",
                   "lemma": "zecchinetto",
                   "pos": "noun",
-                  "meaning": "zecchinet"
+                  "meaning": "little zecchino"
                 }
               ]
             },
@@ -15887,7 +15887,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cameriera",
                   "lemma": "cameriera",
                   "pos": "noun",
-                  "meaning": "waitress / maid, housemaid"
+                  "meaning": "maid"
                 },
                 {
                   "word": "è",
@@ -15904,14 +15904,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "gran",
                   "lemma": "gran",
-                  "pos": "noun",
-                  "meaning": "great / big"
+                  "pos": "adjective",
+                  "meaning": "great"
                 },
                 {
                   "word": "scongiuro",
                   "lemma": "scongiuro",
                   "pos": "noun",
-                  "meaning": "I conjure / entreat"
+                  "meaning": "charm"
                 }
               ]
             },
@@ -15930,7 +15930,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "esser",
@@ -15941,14 +15941,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "sicuro",
                   "lemma": "sicuro",
-                  "pos": "noun",
-                  "meaning": "sure / safe"
+                  "pos": "adjective",
+                  "meaning": "sure"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one"
                 },
                 {
                   "word": "potria",
@@ -15967,7 +15967,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Metterla",
                   "lemma": "metterla",
                   "pos": "verb",
-                  "meaning": "Put it on"
+                  "meaning": "to let her"
                 },
                 {
                   "word": "in",
@@ -15979,19 +15979,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "parte",
                   "lemma": "parte",
                   "pos": "noun",
-                  "meaning": "part / departs"
+                  "meaning": "part"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "of"
                 },
                 {
                   "word": "parte",
                   "lemma": "parte",
                   "pos": "noun",
-                  "meaning": "part / departs"
+                  "meaning": "part"
                 },
                 {
                   "word": "del",
@@ -16034,7 +16034,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "progetto",
                   "lemma": "progetto",
                   "pos": "noun",
-                  "meaning": "project / scheme"
+                  "meaning": "plan"
                 }
               ]
             },
@@ -16052,14 +16052,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "sua",
                   "lemma": "sua",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "her"
                 },
                 {
                   "word": "camera",
                   "lemma": "camera",
                   "pos": "noun",
-                  "meaning": "room / chamber"
+                  "meaning": "room"
                 },
                 {
                   "word": "è",
@@ -16084,7 +16084,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Despinetta",
                   "lemma": "Despinetta",
                   "pos": "noun",
-                  "meaning": "Despinetta (diminutive of Despina)"
+                  "meaning": "Despinetta (diminutive)"
                 }
               ]
             }
@@ -16148,8 +16148,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Ih",
                   "lemma": "Ih",
-                  "pos": "noun",
-                  "meaning": "Hee"
+                  "pos": "interjection",
+                  "meaning": "eek"
                 }
               ]
             }
@@ -16170,7 +16170,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Despina",
                   "lemma": "Despina",
                   "pos": "noun",
-                  "meaning": "Despina (maidservant)"
+                  "meaning": "Despina"
                 },
                 {
                   "word": "mia",
@@ -16201,7 +16201,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Bisogno",
                   "lemma": "bisogno",
                   "pos": "noun",
-                  "meaning": "need / excrement, faeces"
+                  "meaning": "need"
                 },
                 {
                   "word": "avrei",
@@ -16275,13 +16275,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "vo",
                   "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "I go"
+                  "meaning": "I want (voglio)"
                 },
                 {
                   "word": "fare",
                   "lemma": "fare",
-                  "pos": "noun",
-                  "meaning": "to do / make"
+                  "pos": "verb",
+                  "meaning": "to do"
                 },
                 {
                   "word": "del",
@@ -16312,7 +16312,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "for"
                 },
                 {
                   "word": "una",
@@ -16323,8 +16323,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "fanciulla",
                   "lemma": "fanciulla",
-                  "pos": "verb",
-                  "meaning": "girl"
+                  "pos": "noun",
+                  "meaning": "young girl"
                 }
               ]
             },
@@ -16343,7 +16343,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "vecchio",
                   "lemma": "vecchio",
                   "pos": "noun",
-                  "meaning": "old man / old"
+                  "meaning": "old man"
                 },
                 {
                   "word": "come",
@@ -16367,7 +16367,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 },
                 {
                   "word": "far",
@@ -16403,8 +16403,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "piano",
                   "lemma": "piano",
-                  "pos": "noun",
-                  "meaning": "gently / softly / plane"
+                  "pos": "adverb",
+                  "meaning": "softly"
                 },
                 {
                   "word": "ed",
@@ -16522,8 +16522,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vorebbe",
                   "lemma": "vorebbe",
-                  "pos": "noun",
-                  "meaning": "would like"
+                  "pos": "verb",
+                  "meaning": "would you want (vorrebbe)"
                 }
               ]
             },
@@ -16566,7 +16566,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "giulebbe",
                   "lemma": "giulebbe",
                   "pos": "noun",
-                  "meaning": "julep / syrup"
+                  "meaning": "sweet cordial"
                 }
               ]
             }
@@ -16596,8 +16596,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "avrai",
                   "lemma": "avrai",
-                  "pos": "noun",
-                  "meaning": "wilt have"
+                  "pos": "verb",
+                  "meaning": "you shall have"
                 }
               ]
             },
@@ -16615,20 +16615,20 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ci",
                   "lemma": "ci",
-                  "pos": "pronoun",
-                  "meaning": "us / to-us / there"
+                  "pos": "adverb",
+                  "meaning": "it"
                 },
                 {
                   "word": "vuol",
                   "lemma": "vuol",
-                  "pos": "noun",
-                  "meaning": "wants"
+                  "pos": "verb",
+                  "meaning": "takes"
                 },
                 {
                   "word": "fedeltà",
                   "lemma": "fedeltà",
                   "pos": "noun",
-                  "meaning": "loyalty, faithfulness, fidelity, trustworthiness, allegiance"
+                  "meaning": "loyalty"
                 }
               ]
             }
@@ -16695,8 +16695,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Prendi",
                   "lemma": "prendi",
-                  "pos": "noun",
-                  "meaning": "takest"
+                  "pos": "verb",
+                  "meaning": "take"
                 },
                 {
                   "word": "ed",
@@ -16708,7 +16708,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ascolta",
                   "lemma": "ascoltare",
                   "pos": "verb",
-                  "meaning": "listen! / hears"
+                  "meaning": "listen"
                 }
               ]
             },
@@ -16745,7 +16745,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "padrone",
                   "lemma": "padrone",
                   "pos": "noun",
-                  "meaning": "master"
+                  "meaning": "mistresses"
                 }
               ]
             },
@@ -16770,7 +16770,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "gli",
                   "lemma": "gli",
                   "pos": "particle",
-                  "meaning": "to-him / the"
+                  "meaning": "the"
                 },
                 {
                   "word": "amanti",
@@ -16794,8 +16794,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Lo",
                   "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "so",
@@ -16831,14 +16831,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "lor",
                   "lemma": "lor",
-                  "pos": "noun",
-                  "meaning": "their / them"
+                  "pos": "adjective",
+                  "meaning": "their"
                 },
                 {
                   "word": "pianti",
                   "lemma": "pianto",
                   "pos": "noun",
-                  "meaning": "cry"
+                  "meaning": "tears"
                 }
               ]
             },
@@ -16862,8 +16862,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "deliri",
                   "lemma": "delirare",
-                  "pos": "verb",
-                  "meaning": "delusions"
+                  "pos": "noun",
+                  "meaning": "ravings"
                 },
                 {
                   "word": "loro",
@@ -16962,7 +16962,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "consolarle",
@@ -16979,8 +16979,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "poco",
                   "lemma": "poco",
-                  "pos": "noun",
-                  "meaning": "little / few"
+                  "pos": "adverb",
+                  "meaning": "little"
                 }
               ]
             },
@@ -16999,7 +16999,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "trar",
                   "lemma": "trarre",
                   "pos": "verb",
-                  "meaning": "to draw out / drive out"
+                  "meaning": "to drive out"
                 },
                 {
                   "word": "come",
@@ -17017,19 +17017,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "chiodo",
                   "lemma": "chiodo",
                   "pos": "noun",
-                  "meaning": "nail / rivet"
+                  "meaning": "nail"
                 },
                 {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "with"
                 },
                 {
                   "word": "chiodo",
                   "lemma": "chiodo",
                   "pos": "noun",
-                  "meaning": "nail / rivet"
+                  "meaning": "nail"
                 }
               ]
             },
@@ -17048,7 +17048,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ritrovassi",
                   "lemma": "ritrovare",
                   "pos": "verb",
-                  "meaning": "I would find it again"
+                  "meaning": "you found"
                 },
                 {
                   "word": "il",
@@ -17060,7 +17060,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "modo",
                   "lemma": "modo",
                   "pos": "noun",
-                  "meaning": "way / manner"
+                  "meaning": "way"
                 }
               ]
             },
@@ -17073,7 +17073,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "metter",
@@ -17090,14 +17090,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "lor",
                   "lemma": "lor",
-                  "pos": "noun",
-                  "meaning": "their / them"
+                  "pos": "adjective",
+                  "meaning": "their"
                 },
                 {
                   "word": "grazia",
                   "lemma": "grazia",
                   "pos": "noun",
-                  "meaning": "favor / grace"
+                  "meaning": "good graces"
                 }
               ]
             },
@@ -17115,8 +17115,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "soggetti",
                   "lemma": "soggetto",
-                  "pos": "adjective",
-                  "meaning": "subjects"
+                  "pos": "noun",
+                  "meaning": "gentlemen"
                 },
                 {
                   "word": "di",
@@ -17128,7 +17128,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "garbo",
                   "lemma": "garbo",
                   "pos": "noun",
-                  "meaning": "grace / polite manner"
+                  "meaning": "charm"
                 }
               ]
             },
@@ -17170,8 +17170,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "capisci",
                   "lemma": "capisci",
-                  "pos": "noun",
-                  "meaning": "understandest"
+                  "pos": "verb",
+                  "meaning": "you understand"
                 }
               ]
             },
@@ -17232,7 +17232,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "scudi",
                   "lemma": "scudo",
                   "pos": "noun",
-                  "meaning": "crowns / gold coins"
+                  "meaning": "scudi (coins)"
                 }
               ]
             },
@@ -17256,8 +17256,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "fai",
                   "lemma": "fai",
-                  "pos": "noun",
-                  "meaning": "doest / makest"
+                  "pos": "verb",
+                  "meaning": "you make"
                 },
                 {
                   "word": "riuscir",
@@ -17313,7 +17313,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "proposizione",
                   "lemma": "proposizione",
                   "pos": "noun",
-                  "meaning": "sentence / proposition"
+                  "meaning": "proposition"
                 }
               ]
             },
@@ -17344,13 +17344,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "buffone",
                   "lemma": "buffone",
                   "pos": "noun",
-                  "meaning": "buffoon / jester"
+                  "meaning": "silly women"
                 },
                 {
                   "word": "basta",
                   "lemma": "basta",
-                  "pos": "noun",
-                  "meaning": "enough / it suffices"
+                  "pos": "interjection",
+                  "meaning": "enough"
                 },
                 {
                   "word": "udite",
@@ -17398,8 +17398,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "sopra",
                   "lemma": "sopra",
-                  "pos": "noun",
-                  "meaning": "above / upon"
+                  "pos": "preposition",
+                  "meaning": "above"
                 },
                 {
                   "word": "tutto",
@@ -17517,7 +17517,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 },
                 {
                   "word": "alle",
@@ -17559,8 +17559,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vuoi",
                   "lemma": "vuoi",
-                  "pos": "noun",
-                  "meaning": "wantest"
+                  "pos": "verb",
+                  "meaning": "do you want"
                 },
                 {
                   "word": "veder",
@@ -17646,8 +17646,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "far",
                   "lemma": "far",
-                  "pos": "noun",
-                  "meaning": "to do / make"
+                  "pos": "verb",
+                  "meaning": "to bring"
                 },
                 {
                   "word": "entrar",
@@ -17678,7 +17678,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "sì",
@@ -17726,7 +17726,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Despinetta",
                   "lemma": "Despinetta",
                   "pos": "noun",
-                  "meaning": "Despinetta (diminutive of Despina)"
+                  "meaning": "Despinetta (diminutive)"
                 }
               ]
             },
@@ -17781,14 +17781,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "only"
                 },
                 {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "on"
                 },
                 {
                   "word": "lei",
@@ -17806,8 +17806,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Consolar",
                   "lemma": "consolare",
-                  "pos": "adjective",
-                  "meaning": "consular"
+                  "pos": "verb",
+                  "meaning": "to console"
                 },
                 {
                   "word": "il",
@@ -17845,7 +17845,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "by"
                 },
                 {
                   "word": "la",
@@ -17868,8 +17868,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "lieto",
                   "lemma": "lieto",
-                  "pos": "noun",
-                  "meaning": "glad / joyful"
+                  "pos": "adjective",
+                  "meaning": "glad"
                 },
                 {
                   "word": "io",
@@ -17894,7 +17894,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "by"
                 },
                 {
                   "word": "quei",
@@ -17906,7 +17906,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "rai",
                   "lemma": "rai",
                   "pos": "noun",
-                  "meaning": "rays / beams"
+                  "meaning": "eyes (rays)"
                 },
                 {
                   "word": "di",
@@ -17918,7 +17918,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "grazia",
                   "lemma": "grazia",
                   "pos": "noun",
-                  "meaning": "favor / grace"
+                  "meaning": "grace"
                 },
                 {
                   "word": "pieni",
@@ -17937,19 +17937,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Fa",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "makes"
+                  "meaning": "make"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "volga",
                   "lemma": "volga",
-                  "pos": "noun",
-                  "meaning": "vulgar"
+                  "pos": "verb",
+                  "meaning": "she turn"
                 },
                 {
                   "word": "a",
@@ -18010,7 +18010,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "tesor",
                   "lemma": "tesoro",
                   "pos": "noun",
-                  "meaning": "valuable things, treasure / term of endearment, treasure"
+                  "meaning": "treasure"
                 }
               ]
             }
@@ -18047,7 +18047,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "vestiti",
                   "lemma": "vestiti",
                   "pos": "noun",
-                  "meaning": "clothes / dressed"
+                  "meaning": "clothes"
                 }
               ]
             },
@@ -18120,8 +18120,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Valacchi",
                   "lemma": "valacco",
-                  "pos": "adjective",
-                  "meaning": "Vlachs"
+                  "pos": "noun",
+                  "meaning": "Wallachians"
                 }
               ]
             },
@@ -18157,8 +18157,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "costor",
                   "lemma": "costor",
-                  "pos": "noun",
-                  "meaning": "these people"
+                  "pos": "pronoun",
+                  "meaning": "these fellows"
                 }
               ]
             }
@@ -18178,8 +18178,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "pronoun",
+                  "meaning": "what"
                 },
                 {
                   "word": "ti",
@@ -18190,8 +18190,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "par",
                   "lemma": "par",
-                  "pos": "preposition",
-                  "meaning": "seems / appears / equal"
+                  "pos": "verb",
+                  "meaning": "seems (pare)"
                 },
                 {
                   "word": "di",
@@ -18209,7 +18209,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "aspetto",
                   "lemma": "aspetto",
                   "pos": "noun",
-                  "meaning": "aspect / appearance"
+                  "meaning": "appearance"
                 }
               ]
             }
@@ -18230,7 +18230,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "parlarvi",
@@ -18241,14 +18241,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "schietto",
                   "lemma": "schietto",
-                  "pos": "adjective",
-                  "meaning": "pure, undiluted, clear / frank, straightforward"
+                  "pos": "adverb",
+                  "meaning": "frankly"
                 },
                 {
                   "word": "schietto",
                   "lemma": "schietto",
-                  "pos": "adjective",
-                  "meaning": "pure, undiluted, clear / frank, straightforward"
+                  "pos": "adverb",
+                  "meaning": "frankly"
                 }
               ]
             },
@@ -18273,7 +18273,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "muso",
                   "lemma": "muso",
                   "pos": "noun",
-                  "meaning": "snout / muzzle"
+                  "meaning": "mug (face)"
                 },
                 {
                   "word": "fuor",
@@ -18290,8 +18290,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "uso",
                   "lemma": "uso",
-                  "pos": "adjective",
-                  "meaning": "used, accustomed"
+                  "pos": "noun",
+                  "meaning": "ordinary (fuor dell'uso)"
                 }
               ]
             },
@@ -18355,7 +18355,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cosa",
                   "lemma": "cosa",
                   "pos": "noun",
-                  "meaning": "thing / what"
+                  "meaning": "matter"
                 },
                 {
                   "word": "è",
@@ -18403,8 +18403,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "li/ci",
                   "lemma": "li/ci",
-                  "pos": "noun",
-                  "meaning": "them/us"
+                  "pos": "pronoun",
+                  "meaning": "them and us"
                 },
                 {
                   "word": "ravvisa",
@@ -18446,14 +18446,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "nessun",
                   "lemma": "nessun",
-                  "pos": "noun",
-                  "meaning": "no / none / nobody"
+                  "pos": "adjective",
+                  "meaning": "any"
                 },
                 {
                   "word": "timor",
                   "lemma": "timor",
                   "pos": "noun",
-                  "meaning": "fear / dread"
+                  "meaning": "fear"
                 }
               ]
             }
@@ -18534,8 +18534,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Valacchi",
                   "lemma": "valacco",
-                  "pos": "adjective",
-                  "meaning": "Vlachs"
+                  "pos": "noun",
+                  "meaning": "Wallachians"
                 }
               ]
             },
@@ -18571,8 +18571,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "costor",
                   "lemma": "costor",
-                  "pos": "noun",
-                  "meaning": "these people"
+                  "pos": "pronoun",
+                  "meaning": "these fellows"
                 }
               ]
             }
@@ -18599,19 +18599,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Despina",
                   "lemma": "Despina",
                   "pos": "noun",
-                  "meaning": "Despina (maidservant)"
+                  "meaning": "Despina"
                 },
                 {
                   "word": "Olà",
                   "lemma": "olà",
                   "pos": "interjection",
-                  "meaning": "hallo! / hey!"
+                  "meaning": "hello"
                 },
                 {
                   "word": "Despina",
                   "lemma": "Despina",
                   "pos": "noun",
-                  "meaning": "Despina (maidservant)"
+                  "meaning": "Despina"
                 }
               ]
             }
@@ -18638,7 +18638,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "padrone",
                   "lemma": "padrone",
                   "pos": "noun",
-                  "meaning": "master"
+                  "meaning": "mistresses"
                 }
               ]
             }
@@ -18656,8 +18656,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "adverb",
+                  "meaning": "here is"
                 },
                 {
                   "word": "l",
@@ -18668,8 +18668,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "istante",
                   "lemma": "istante",
-                  "pos": "verb",
-                  "meaning": "instant"
+                  "pos": "noun",
+                  "meaning": "moment"
                 }
               ]
             },
@@ -18682,7 +18682,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Fa",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "does / makes"
+                  "meaning": "act"
                 },
                 {
                   "word": "con",
@@ -18694,7 +18694,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "arte",
                   "lemma": "arte",
                   "pos": "noun",
-                  "meaning": "art / skill"
+                  "meaning": "skill"
                 },
                 {
                   "word": "io",
@@ -18718,7 +18718,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ascondo",
                   "lemma": "ascondere",
                   "pos": "verb",
-                  "meaning": "I listen"
+                  "meaning": "I hide (nascondo)"
                 }
               ]
             }
@@ -18739,7 +18739,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ragazzaccia",
                   "lemma": "Ragazzaccia",
                   "pos": "noun",
-                  "meaning": "Bad girl"
+                  "meaning": "insolent girl"
                 },
                 {
                   "word": "tracotante",
@@ -18763,8 +18763,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "fai",
                   "lemma": "fai",
-                  "pos": "noun",
-                  "meaning": "doest / makest"
+                  "pos": "verb",
+                  "meaning": "are you doing"
                 },
                 {
                   "word": "lì",
@@ -18788,7 +18788,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "gente",
                   "lemma": "gente",
                   "pos": "noun",
-                  "meaning": "people / folk"
+                  "meaning": "people"
                 }
               ]
             },
@@ -18801,13 +18801,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Falli",
                   "lemma": "falli",
                   "pos": "verb",
-                  "meaning": "Do it"
+                  "meaning": "make them"
                 },
                 {
                   "word": "uscire",
                   "lemma": "uscire",
                   "pos": "verb",
-                  "meaning": "to go out / exit"
+                  "meaning": "leave"
                 },
                 {
                   "word": "immantinente",
@@ -18855,8 +18855,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "lor",
                   "lemma": "lor",
-                  "pos": "noun",
-                  "meaning": "their / them"
+                  "pos": "pronoun",
+                  "meaning": "them"
                 }
               ]
             }
@@ -18889,7 +18889,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "perdonate",
                   "lemma": "perdonare",
                   "pos": "verb",
-                  "meaning": "forgive me"
+                  "meaning": "forgive us"
                 }
               ]
             },
@@ -18907,8 +18907,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "bel",
                   "lemma": "bel",
-                  "pos": "noun",
-                  "meaning": "beautiful / fair"
+                  "pos": "adjective",
+                  "meaning": "lovely"
                 },
                 {
                   "word": "piè",
@@ -18920,13 +18920,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "languir",
                   "lemma": "languire",
                   "pos": "verb",
-                  "meaning": "to languish / to pine"
+                  "meaning": "languishing"
                 },
                 {
                   "word": "mirate",
                   "lemma": "mirato",
-                  "pos": "adjective",
-                  "meaning": "targeted"
+                  "pos": "verb",
+                  "meaning": "look at"
                 }
               ]
             },
@@ -18944,8 +18944,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "meschin",
                   "lemma": "meschino",
-                  "pos": "adjective",
-                  "meaning": "petty"
+                  "pos": "noun",
+                  "meaning": "wretches"
                 },
                 {
                   "word": "di",
@@ -18963,7 +18963,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "merto",
                   "lemma": "merto",
                   "pos": "noun",
-                  "meaning": "I'm sorry"
+                  "meaning": "worth (merito)"
                 }
               ]
             },
@@ -18975,14 +18975,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Spasimanti",
                   "lemma": "spasimante",
-                  "pos": "noun",
-                  "meaning": "Suitors"
+                  "pos": "adjective",
+                  "meaning": "agonizing"
                 },
                 {
                   "word": "adorator",
                   "lemma": "adoratore",
                   "pos": "noun",
-                  "meaning": "worshiper / worshipper"
+                  "meaning": "adorers"
                 }
               ]
             }
@@ -19009,7 +19009,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Numi",
                   "lemma": "numi",
                   "pos": "noun",
-                  "meaning": "deities / gods"
+                  "meaning": "gods"
                 },
                 {
                   "word": "Cosa",
@@ -19021,7 +19021,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sento",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "I feel / hear"
+                  "meaning": "I hear"
                 }
               ]
             },
@@ -19046,7 +19046,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "tradimento",
                   "lemma": "tradimento",
                   "pos": "noun",
-                  "meaning": "treachery / betrayal"
+                  "meaning": "betrayal"
                 }
               ]
             },
@@ -19083,13 +19083,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "indegno",
                   "lemma": "indegno",
                   "pos": "adjective",
-                  "meaning": "unworthy, undeserving / disgusting, despicable"
+                  "meaning": "unworthy"
                 },
                 {
                   "word": "autor",
                   "lemma": "autore",
                   "pos": "noun",
-                  "meaning": "author / creator"
+                  "meaning": "author"
                 }
               ]
             }
@@ -19108,7 +19108,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Deh",
                   "lemma": "deh",
                   "pos": "interjection",
-                  "meaning": "pray! / ah! / alas!"
+                  "meaning": "ah"
                 },
                 {
                   "word": "calmate",
@@ -19126,7 +19126,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sdegno",
                   "lemma": "sdegno",
                   "pos": "noun",
-                  "meaning": "indignation, resentment / enmity, animosity"
+                  "meaning": "anger"
                 }
               ]
             }
@@ -19150,8 +19150,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "più",
@@ -19193,7 +19193,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "piena",
                   "lemma": "piena",
-                  "pos": "verb",
+                  "pos": "adjective",
                   "meaning": "full"
                 },
                 {
@@ -19212,7 +19212,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "alma",
                   "lemma": "anima",
                   "pos": "noun",
-                  "meaning": "soul / spirit (poetic for anima)"
+                  "meaning": "soul (anima)"
                 },
                 {
                   "word": "in",
@@ -19224,7 +19224,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "petto",
                   "lemma": "petto",
                   "pos": "noun",
-                  "meaning": "breast / chest"
+                  "meaning": "breast"
                 }
               ]
             },
@@ -19242,8 +19242,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "dispetto",
                   "lemma": "dispetto",
-                  "pos": "adjective",
-                  "meaning": "scornful"
+                  "pos": "noun",
+                  "meaning": "spite"
                 },
                 {
                   "word": "e",
@@ -19261,7 +19261,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "furor",
                   "lemma": "furor",
                   "pos": "noun",
-                  "meaning": "fury / rage"
+                  "meaning": "fury"
                 }
               ]
             }
@@ -19298,13 +19298,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "poco",
                   "lemma": "poco",
                   "pos": "noun",
-                  "meaning": "little / few"
+                  "meaning": "little"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "sospetto",
@@ -19329,7 +19329,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "rabbia",
                   "lemma": "rabbia",
                   "pos": "noun",
-                  "meaning": "anger, chafe / rabies"
+                  "meaning": "rage"
                 },
                 {
                   "word": "e",
@@ -19347,7 +19347,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "furor",
                   "lemma": "furor",
                   "pos": "noun",
-                  "meaning": "fury / rage"
+                  "meaning": "fury"
                 }
               ]
             }
@@ -19374,7 +19374,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "diletto",
                   "lemma": "diletto",
                   "pos": "noun",
-                  "meaning": "delight / beloved"
+                  "meaning": "delight"
                 },
                 {
                   "word": "è",
@@ -19398,7 +19398,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "petto",
                   "lemma": "petto",
                   "pos": "noun",
-                  "meaning": "breast / chest"
+                  "meaning": "breast"
                 }
               ]
             },
@@ -19417,7 +19417,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "rabbia",
                   "lemma": "rabbia",
                   "pos": "noun",
-                  "meaning": "anger, chafe / rabies"
+                  "meaning": "rage"
                 },
                 {
                   "word": "e",
@@ -19435,7 +19435,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "furor",
                   "lemma": "furor",
                   "pos": "noun",
-                  "meaning": "fury / rage"
+                  "meaning": "fury"
                 }
               ]
             }
@@ -19462,7 +19462,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "perdon",
                   "lemma": "perdon",
                   "pos": "noun",
-                  "meaning": "pardon / forgiveness"
+                  "meaning": "pardon"
                 },
                 {
                   "word": "mio",
@@ -19473,14 +19473,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "bel",
                   "lemma": "bel",
-                  "pos": "noun",
-                  "meaning": "beautiful / fair"
+                  "pos": "adjective",
+                  "meaning": "sweet"
                 },
                 {
                   "word": "diletto",
                   "lemma": "diletto",
                   "pos": "noun",
-                  "meaning": "delight / beloved"
+                  "meaning": "delight"
                 }
               ]
             },
@@ -19537,8 +19537,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "sussurro",
                   "lemma": "sussurro",
-                  "pos": "verb",
-                  "meaning": "I whisper"
+                  "pos": "noun",
+                  "meaning": "whispering"
                 },
                 {
                   "word": "che",
@@ -19550,7 +19550,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "strepito",
                   "lemma": "strepito",
                   "pos": "noun",
-                  "meaning": "clamour, din; yelling and shouting"
+                  "meaning": "uproar"
                 }
               ]
             },
@@ -19569,7 +19569,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "scompiglio",
                   "lemma": "scompiglio",
                   "pos": "noun",
-                  "meaning": "confusion / turmoil"
+                  "meaning": "commotion"
                 },
                 {
                   "word": "è",
@@ -19580,8 +19580,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "mai",
                   "lemma": "mai",
-                  "pos": "noun",
-                  "meaning": "never / ever"
+                  "pos": "adverb",
+                  "meaning": "ever"
                 },
                 {
                   "word": "questo",
@@ -19629,7 +19629,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ragazze",
                   "lemma": "ragazze",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "girls"
                 }
               ]
@@ -19649,7 +19649,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sollevar",
                   "lemma": "sollevare",
                   "pos": "verb",
-                  "meaning": "to raise, lift, put up, rear, stir up, bring up, stand up"
+                  "meaning": "to rouse"
                 },
                 {
                   "word": "il",
@@ -19679,8 +19679,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Ch",
                   "lemma": "ch",
-                  "pos": "noun",
-                  "meaning": "that / which"
+                  "pos": "pronoun",
+                  "meaning": "what"
                 },
                 {
                   "word": "è",
@@ -19724,8 +19724,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Mirate",
                   "lemma": "mirato",
-                  "pos": "adjective",
-                  "meaning": "Look"
+                  "pos": "verb",
+                  "meaning": "look"
                 }
               ]
             },
@@ -19783,7 +19783,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "male",
                   "lemma": "male",
                   "pos": "noun",
-                  "meaning": "badly / evil"
+                  "meaning": "harm"
                 },
                 {
                   "word": "c",
@@ -19822,13 +19822,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "male",
                   "lemma": "male",
                   "pos": "noun",
-                  "meaning": "badly / evil"
+                  "meaning": "harm"
                 },
                 {
                   "word": "In",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "on"
                 },
                 {
                   "word": "questo",
@@ -19865,13 +19865,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "caso",
                   "lemma": "caso",
                   "pos": "noun",
-                  "meaning": "case / chance"
+                  "meaning": "event"
                 },
                 {
                   "word": "funesto",
                   "lemma": "funesto",
                   "pos": "adjective",
-                  "meaning": "fatal / disastrous"
+                  "meaning": "fatal"
                 }
               ]
             }
@@ -19983,8 +19983,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "perché",
                   "lemma": "perché",
-                  "pos": "noun",
-                  "meaning": "why / because"
+                  "pos": "adverb",
+                  "meaning": "why"
                 },
                 {
                   "word": "quando",
@@ -20008,7 +20008,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "modo",
                   "lemma": "modo",
                   "pos": "noun",
-                  "meaning": "way / manner"
+                  "meaning": "way"
                 }
               ]
             },
@@ -20021,7 +20021,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Numi",
                   "lemma": "numi",
                   "pos": "noun",
-                  "meaning": "deities / gods"
+                  "meaning": "gods"
                 },
                 {
                   "word": "Quanto",
@@ -20032,8 +20032,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ne",
                   "lemma": "ne",
-                  "pos": "noun",
-                  "meaning": "of-it / of-them"
+                  "pos": "pronoun",
+                  "meaning": "in it"
                 },
                 {
                   "word": "godo",
@@ -20052,7 +20052,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Secondatemi",
                   "lemma": "secondare",
                   "pos": "verb",
-                  "meaning": "Second me"
+                  "meaning": "back me up"
                 }
               ]
             }
@@ -20079,13 +20079,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Don",
                   "lemma": "don",
                   "pos": "noun",
-                  "meaning": "Father / A title of respect to a man : sir"
+                  "meaning": "Don"
                 },
                 {
                   "word": "Alfonso",
                   "lemma": "Don Alfonso",
                   "pos": "noun",
-                  "meaning": "Don Alfonso (philosopher)"
+                  "meaning": "Alfonso"
                 }
               ]
             }
@@ -20148,8 +20148,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "improvvisata",
                   "lemma": "improvvisato",
-                  "pos": "adjective",
-                  "meaning": "improvised"
+                  "pos": "noun",
+                  "meaning": "surprise"
                 }
               ]
             }
@@ -20335,8 +20335,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ancor",
                   "lemma": "ancor",
-                  "pos": "noun",
-                  "meaning": "still / again"
+                  "pos": "adverb",
+                  "meaning": "too"
                 },
                 {
                   "word": "saranno",
@@ -20390,8 +20390,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "fanno",
                   "lemma": "fanno",
-                  "pos": "noun",
-                  "meaning": "do / make"
+                  "pos": "verb",
+                  "meaning": "are they doing"
                 }
               ]
             }
@@ -20441,7 +20441,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "rei",
                   "lemma": "rei",
                   "pos": "noun",
-                  "meaning": "guilty ones / wicked ones"
+                  "meaning": "culprits"
                 },
                 {
                   "word": "due",
@@ -20458,8 +20458,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "adverb",
+                  "meaning": "look"
                 },
                 {
                   "word": "madame",
@@ -20497,7 +20497,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Numi",
                   "lemma": "numi",
                   "pos": "noun",
-                  "meaning": "deities / gods"
+                  "meaning": "gods"
                 },
                 {
                   "word": "che",
@@ -20509,7 +20509,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sento",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "I feel / hear"
+                  "meaning": "I hear"
                 }
               ]
             }
@@ -20540,7 +20540,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Nume",
                   "lemma": "nume",
                   "pos": "noun",
-                  "meaning": "a god, particularly that of Greco-Roman mythology"
+                  "meaning": "god"
                 }
               ]
             },
@@ -20552,8 +20552,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Sì",
                   "lemma": "sì",
-                  "pos": "noun",
-                  "meaning": "yes"
+                  "pos": "adverb",
+                  "meaning": "so"
                 },
                 {
                   "word": "possente",
@@ -20610,13 +20610,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Vista",
                   "lemma": "vista",
                   "pos": "verb",
-                  "meaning": "Sight"
+                  "meaning": "having seen"
                 },
                 {
                   "word": "appena",
                   "lemma": "appena",
-                  "pos": "noun",
-                  "meaning": "as soon as / hardly"
+                  "pos": "adverb",
+                  "meaning": "scarcely"
                 },
                 {
                   "word": "la",
@@ -20652,14 +20652,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "fulgidissime",
                   "lemma": "fulgidissime",
-                  "pos": "noun",
-                  "meaning": "very bright"
+                  "pos": "adjective",
+                  "meaning": "most radiant"
                 },
                 {
                   "word": "pupille",
                   "lemma": "pupille",
                   "pos": "noun",
-                  "meaning": "pupils / eyes"
+                  "meaning": "eyes"
                 }
               ]
             }
@@ -20689,8 +20689,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vive",
                   "lemma": "vivere",
-                  "pos": "verb",
-                  "meaning": "lives"
+                  "pos": "adjective",
+                  "meaning": "living"
                 },
                 {
                   "word": "faville",
@@ -20758,13 +20758,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "voliamo",
                   "lemma": "volare",
                   "pos": "verb",
-                  "meaning": "let's fly"
+                  "meaning": "we fly"
                 },
                 {
                   "word": "davanti",
                   "lemma": "davanti",
-                  "pos": "noun",
-                  "meaning": "before / in front"
+                  "pos": "preposition",
+                  "meaning": "before"
                 }
               ]
             }
@@ -20794,7 +20794,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "lati",
                   "lemma": "lato",
-                  "pos": "adjective",
+                  "pos": "noun",
                   "meaning": "sides"
                 },
                 {
@@ -20832,7 +20832,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "implorar",
@@ -20844,7 +20844,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "pietade",
                   "lemma": "pietà",
                   "pos": "noun",
-                  "meaning": "pity / mercy / compassion"
+                  "meaning": "pity"
                 },
                 {
                   "word": "in",
@@ -20856,12 +20856,12 @@ export const cosiFanTutteAct1: Act = {
                   "word": "flebil",
                   "lemma": "flebile",
                   "pos": "adjective",
-                  "meaning": "tearful, sorrowful, lachrymose"
+                  "meaning": "mournful"
                 },
                 {
                   "word": "metro",
                   "lemma": "metro",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "meter"
                 }
               ]
@@ -20893,7 +20893,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ardir",
                   "lemma": "ardire",
                   "pos": "noun",
-                  "meaning": "daring / boldness"
+                  "meaning": "boldness"
                 }
               ]
             }
@@ -20912,7 +20912,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Sorella",
                   "lemma": "sorella",
                   "pos": "noun",
-                  "meaning": "sister / sister"
+                  "meaning": "sister"
                 },
                 {
                   "word": "che",
@@ -20923,8 +20923,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "facciamo",
                   "lemma": "facciamo",
-                  "pos": "noun",
-                  "meaning": "make"
+                  "pos": "verb",
+                  "meaning": "shall we do"
                 }
               ]
             }
@@ -20942,14 +20942,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Temerari",
                   "lemma": "temerario",
-                  "pos": "adjective",
-                  "meaning": "Daredevils"
+                  "pos": "noun",
+                  "meaning": "rash men"
                 },
                 {
                   "word": "sortite",
                   "lemma": "sortire",
                   "pos": "verb",
-                  "meaning": "sorties"
+                  "meaning": "get out"
                 }
               ]
             },
@@ -20979,8 +20979,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "loco",
                   "lemma": "loco",
-                  "pos": "verb",
-                  "meaning": "site"
+                  "pos": "noun",
+                  "meaning": "place"
                 },
                 {
                   "word": "e",
@@ -21023,7 +21023,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "infausto",
                   "lemma": "infausto",
                   "pos": "adjective",
-                  "meaning": "unhappy / inauspicious"
+                  "meaning": "baleful"
                 },
                 {
                   "word": "degli",
@@ -21040,8 +21040,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "detti",
                   "lemma": "detto",
-                  "pos": "verb",
-                  "meaning": "sayings"
+                  "pos": "noun",
+                  "meaning": "words"
                 }
               ]
             },
@@ -21089,7 +21089,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "affetti",
                   "lemma": "affetto",
-                  "pos": "adjective",
+                  "pos": "noun",
                   "meaning": "affections"
                 }
               ]
@@ -21127,7 +21127,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "gli",
                   "lemma": "gli",
                   "pos": "particle",
-                  "meaning": "to-him / the"
+                  "meaning": "the"
                 },
                 {
                   "word": "altri",
@@ -21145,7 +21145,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one"
                 },
                 {
                   "word": "cerca",
@@ -21182,7 +21182,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "l'intatta",
                   "lemma": "la + intatto",
                   "pos": "adjective",
-                  "meaning": "the intact / untarnished"
+                  "meaning": "the intact"
                 },
                 {
                   "word": "fede",
@@ -21207,7 +21207,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "by"
                 },
                 {
                   "word": "noi",
@@ -21225,7 +21225,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself"
                 },
                 {
                   "word": "diede",
@@ -21274,7 +21274,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "serbar",
                   "lemma": "serbare",
                   "pos": "verb",
-                  "meaning": "to keep or maintain / to preserve or reserve"
+                  "meaning": "to keep"
                 },
                 {
                   "word": "infino",
@@ -21305,13 +21305,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "in"
                 },
                 {
                   "word": "dispetto",
                   "lemma": "dispetto",
-                  "pos": "adjective",
-                  "meaning": "scornful"
+                  "pos": "noun",
+                  "meaning": "spite"
                 },
                 {
                   "word": "del",
@@ -21341,7 +21341,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sorte",
                   "lemma": "sorte",
                   "pos": "noun",
-                  "meaning": "fate / lot"
+                  "meaning": "fate"
                 }
               ]
             }
@@ -21368,19 +21368,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "scoglio",
                   "lemma": "scoglio",
                   "pos": "noun",
-                  "meaning": "cliff, rock ; a reef / difficulty, stumbling block"
+                  "meaning": "rock"
                 },
                 {
                   "word": "immoto",
                   "lemma": "immoto",
                   "pos": "adjective",
-                  "meaning": "motionless, immobile / still"
+                  "meaning": "unmoved"
                 },
                 {
                   "word": "resta",
                   "lemma": "resta",
-                  "pos": "noun",
-                  "meaning": "remains / stays"
+                  "pos": "verb",
+                  "meaning": "stands"
                 }
               ],
               "grammarNote": "Fiordiligi's virtuoso aria declaring her fidelity stands as firm and unshakeable as a sea cliff amidst stormy waves."
@@ -21406,7 +21406,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "venti",
                   "lemma": "venti",
                   "pos": "noun",
-                  "meaning": "twenty"
+                  "meaning": "winds"
                 },
                 {
                   "word": "e",
@@ -21424,7 +21424,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "tempesta",
                   "lemma": "tempesta",
                   "pos": "noun",
-                  "meaning": "storm / tempest"
+                  "meaning": "tempest"
                 }
               ]
             },
@@ -21443,7 +21443,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ognor",
                   "lemma": "ognora",
                   "pos": "adverb",
-                  "meaning": "always / ever"
+                  "meaning": "always"
                 },
                 {
                   "word": "quest",
@@ -21455,7 +21455,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "alma",
                   "lemma": "anima",
                   "pos": "noun",
-                  "meaning": "soul / spirit (poetic for anima)"
+                  "meaning": "soul (anima)"
                 },
                 {
                   "word": "è",
@@ -21466,8 +21466,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "forte",
                   "lemma": "forte",
-                  "pos": "noun",
-                  "meaning": "strong / loud"
+                  "pos": "adjective",
+                  "meaning": "strong"
                 }
               ]
             },
@@ -21541,7 +21541,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "face",
                   "lemma": "face",
                   "pos": "noun",
-                  "meaning": "torch / light"
+                  "meaning": "torch"
                 }
               ]
             },
@@ -21609,7 +21609,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "morte",
@@ -21639,8 +21639,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "cangi",
@@ -21651,8 +21651,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "affetto",
                   "lemma": "affetto",
-                  "pos": "adjective",
-                  "meaning": "affected"
+                  "pos": "noun",
+                  "meaning": "affection"
                 },
                 {
                   "word": "il",
@@ -21707,7 +21707,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "esempio",
                   "lemma": "esempio",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "example"
                 },
                 {
@@ -21720,7 +21720,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "costanza",
                   "lemma": "costanza",
                   "pos": "noun",
-                  "meaning": "constancy / steadfastness"
+                  "meaning": "constancy"
                 }
               ]
             },
@@ -21744,13 +21744,13 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "barbara",
                   "lemma": "barbara",
-                  "pos": "noun",
-                  "meaning": "a female given name, equivalent to English Barbara"
+                  "pos": "adjective",
+                  "meaning": "barbarous"
                 },
                 {
                   "word": "speranza",
                   "lemma": "speranza",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "hope"
                 }
               ]
@@ -21781,7 +21781,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "audaci",
                   "lemma": "audaci",
-                  "pos": "verb",
+                  "pos": "adjective",
                   "meaning": "bold"
                 },
                 {
@@ -21820,8 +21820,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "partite",
                   "lemma": "partito",
-                  "pos": "adjective",
-                  "meaning": "matches"
+                  "pos": "verb",
+                  "meaning": "leave"
                 }
               ]
             }
@@ -21848,7 +21848,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "barbare",
                   "lemma": "barbaro",
                   "pos": "adjective",
-                  "meaning": "barbaric"
+                  "meaning": "cruel"
                 },
                 {
                   "word": "restate",
@@ -21878,8 +21878,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "pare",
                   "lemma": "pare",
-                  "pos": "noun",
-                  "meaning": "seems / appears"
+                  "pos": "verb",
+                  "meaning": "seems"
                 }
               ]
             }
@@ -21924,7 +21924,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ragazze",
                   "lemma": "ragazze",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "girls"
                 }
               ]
@@ -21950,7 +21950,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "fate",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "you do / make"
+                  "meaning": "make"
                 },
                 {
                   "word": "più",
@@ -21961,8 +21961,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "far",
                   "lemma": "far",
-                  "pos": "noun",
-                  "meaning": "to do / make"
+                  "pos": "verb",
+                  "meaning": "to cut"
                 },
                 {
                   "word": "trista",
@@ -21974,7 +21974,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "figura",
                   "lemma": "figura",
                   "pos": "noun",
-                  "meaning": "figure / illustration"
+                  "meaning": "figure"
                 }
               ]
             }
@@ -22051,8 +22051,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "pare",
                   "lemma": "pare",
-                  "pos": "noun",
-                  "meaning": "seems / appears"
+                  "pos": "verb",
+                  "meaning": "seems"
                 }
               ]
             },
@@ -22077,7 +22077,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "pochin",
                   "lemma": "pochino",
                   "pos": "noun",
-                  "meaning": "a small amount; a bit; a pinch"
+                  "meaning": "little bit"
                 },
                 {
                   "word": "di",
@@ -22101,8 +22101,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Alfin",
                   "lemma": "alfin",
-                  "pos": "noun",
-                  "meaning": "at last / finally"
+                  "pos": "adverb",
+                  "meaning": "after all"
                 },
                 {
                   "word": "son",
@@ -22163,8 +22163,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Come",
                   "lemma": "come",
-                  "pos": "noun",
-                  "meaning": "as / how / like"
+                  "pos": "interjection",
+                  "meaning": "what"
                 },
                 {
                   "word": "E",
@@ -22176,7 +22176,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "udire",
                   "lemma": "udire",
                   "pos": "verb",
-                  "meaning": "to hear / to attend, listen , pay attention"
+                  "meaning": "to listen to"
                 },
                 {
                   "word": "dovrei",
@@ -22213,7 +22213,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "pene",
                   "lemma": "pene",
                   "pos": "noun",
-                  "meaning": "penis"
+                  "meaning": "sufferings"
                 }
               ]
             },
@@ -22232,7 +22232,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sentirne",
                   "lemma": "sentirne",
                   "pos": "verb",
-                  "meaning": "hear about it"
+                  "meaning": "feel for them"
                 },
                 {
                   "word": "pietà",
@@ -22257,7 +22257,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "celeste",
                   "lemma": "celeste",
                   "pos": "adjective",
-                  "meaning": "celestial / heavenly"
+                  "meaning": "celestial"
                 },
                 {
                   "word": "beltà",
@@ -22300,7 +22300,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "piaga",
                   "lemma": "piaga",
                   "pos": "noun",
-                  "meaning": "sore, scab / reason for inconsolable pain; wound"
+                  "meaning": "wound"
                 },
                 {
                   "word": "aprì",
@@ -22330,26 +22330,26 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Cui",
                   "lemma": "cui",
-                  "pos": "noun",
-                  "meaning": "whom / whose"
+                  "pos": "pronoun",
+                  "meaning": "which"
                 },
                 {
                   "word": "rimediar",
                   "lemma": "rimediare",
                   "pos": "verb",
-                  "meaning": "to remedy, to fix / to scrape together"
+                  "meaning": "to heal"
                 },
                 {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 },
                 {
                   "word": "solo",
                   "lemma": "solo",
                   "pos": "adverb",
-                  "meaning": "only / alone"
+                  "meaning": "only"
                 }
               ]
             },
@@ -22368,7 +22368,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "balsamo",
                   "lemma": "balsamo",
                   "pos": "noun",
-                  "meaning": "hair conditioner / balm, balsam, salve"
+                  "meaning": "balm"
                 },
                 {
                   "word": "d",
@@ -22392,19 +22392,19 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "particle",
-                  "meaning": "a / an"
+                  "pos": "adjective",
+                  "meaning": "one"
                 },
                 {
                   "word": "solo",
                   "lemma": "solo",
-                  "pos": "adverb",
-                  "meaning": "only / alone"
+                  "pos": "adjective",
+                  "meaning": "single"
                 },
                 {
                   "word": "istante",
                   "lemma": "istante",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "instant"
                 },
                 {
@@ -22453,8 +22453,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "sue",
                   "lemma": "sue",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "its"
                 },
                 {
                   "word": "dolci",
@@ -22466,7 +22466,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "facelle",
                   "lemma": "facella",
                   "pos": "noun",
-                  "meaning": "make them"
+                  "meaning": "little torches"
                 },
                 {
                   "word": "o",
@@ -22489,8 +22489,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "davanti",
                   "lemma": "davanti",
-                  "pos": "noun",
-                  "meaning": "before / in front"
+                  "pos": "preposition",
+                  "meaning": "before"
                 }
               ]
             },
@@ -22503,7 +22503,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Spirar",
                   "lemma": "spirare",
                   "pos": "verb",
-                  "meaning": "to blow, to breeze / to emanate, to exhale"
+                  "meaning": "to expire"
                 },
                 {
                   "word": "vedrete",
@@ -22622,7 +22622,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Vibrate",
                   "lemma": "vibrare",
                   "pos": "verb",
-                  "meaning": "cast / dart (imperative plural)"
+                  "meaning": "cast"
                 },
                 {
                   "word": "un",
@@ -22659,7 +22659,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "rendeteci",
                   "lemma": "rendere",
                   "pos": "verb",
-                  "meaning": "give us back"
+                  "meaning": "make us"
                 }
               ]
             },
@@ -22722,13 +22722,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Faremo",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "We'll do it"
+                  "meaning": "we will make"
                 },
                 {
                   "word": "anche",
                   "lemma": "anche",
-                  "pos": "noun",
-                  "meaning": "also / even"
+                  "pos": "adverb",
+                  "meaning": "too"
                 },
                 {
                   "word": "voi",
@@ -22814,8 +22814,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "fatti",
                   "lemma": "fatti",
-                  "pos": "noun",
-                  "meaning": "facts"
+                  "pos": "adjective",
+                  "meaning": "built"
                 }
               ]
             },
@@ -22865,7 +22865,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "merto",
                   "lemma": "merto",
                   "pos": "noun",
-                  "meaning": "I'm sorry"
+                  "meaning": "merit (merito)"
                 },
                 {
                   "word": "sia",
@@ -22877,7 +22877,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "caso",
                   "lemma": "caso",
                   "pos": "noun",
-                  "meaning": "case / chance"
+                  "meaning": "chance"
                 }
               ]
             },
@@ -22895,8 +22895,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "bel",
                   "lemma": "bel",
-                  "pos": "noun",
-                  "meaning": "beautiful / fair"
+                  "pos": "adjective",
+                  "meaning": "fine"
                 },
                 {
                   "word": "piede",
@@ -22920,8 +22920,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "bel",
                   "lemma": "bel",
-                  "pos": "noun",
-                  "meaning": "beautiful / fair"
+                  "pos": "adjective",
+                  "meaning": "fine"
                 },
                 {
                   "word": "naso",
@@ -22945,8 +22945,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "bel",
                   "lemma": "bel",
-                  "pos": "noun",
-                  "meaning": "beautiful / fair"
+                  "pos": "adjective",
+                  "meaning": "fine"
                 },
                 {
                   "word": "piede",
@@ -22982,8 +22982,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "bel",
                   "lemma": "bel",
-                  "pos": "noun",
-                  "meaning": "beautiful / fair"
+                  "pos": "adjective",
+                  "meaning": "fine"
                 },
                 {
                   "word": "naso",
@@ -23051,7 +23051,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself"
                 },
                 {
                   "word": "possono",
@@ -23168,8 +23168,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Certo",
                   "lemma": "certo",
-                  "pos": "noun",
-                  "meaning": "certain / sure"
+                  "pos": "adverb",
+                  "meaning": "of course"
                 },
                 {
                   "word": "ridiamo",
@@ -23230,8 +23230,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "sappiamo",
@@ -23261,8 +23261,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "piano",
                   "lemma": "piano",
-                  "pos": "noun",
-                  "meaning": "gently / softly / plane"
+                  "pos": "adverb",
+                  "meaning": "quietly"
                 }
               ]
             }
@@ -23356,7 +23356,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself"
                 },
                 {
                   "word": "guasterebbe",
@@ -23387,7 +23387,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "affar",
                   "lemma": "affare",
                   "pos": "noun",
-                  "meaning": "affair / business"
+                  "meaning": "affair"
                 }
               ]
             }
@@ -23411,8 +23411,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "dal",
@@ -23443,13 +23443,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "alma",
                   "lemma": "anima",
                   "pos": "noun",
-                  "meaning": "soul / spirit (poetic for anima)"
+                  "meaning": "soul (anima)"
                 },
                 {
                   "word": "dividere",
                   "lemma": "dividere",
                   "pos": "verb",
-                  "meaning": "to divide, to split / to divide"
+                  "meaning": "to split"
                 }
               ]
             },
@@ -23467,8 +23467,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "le",
@@ -23480,7 +23480,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "viscere",
                   "lemma": "viscere",
                   "pos": "noun",
-                  "meaning": "entrails / bowels / heart"
+                  "meaning": "insides"
                 }
               ]
             },
@@ -23493,7 +23493,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Sento",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "I feel / hear"
+                  "meaning": "I feel"
                 },
                 {
                   "word": "scoppiar",
@@ -23532,7 +23532,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "ridere",
@@ -23556,8 +23556,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "lor",
                   "lemma": "lor",
-                  "pos": "noun",
-                  "meaning": "their / them"
+                  "pos": "adjective",
+                  "meaning": "their"
                 },
                 {
                   "word": "ridere",
@@ -23612,8 +23612,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Dee",
                   "lemma": "dea",
-                  "pos": "noun",
-                  "meaning": "Goddesses"
+                  "pos": "verb",
+                  "meaning": "must (deve)"
                 },
                 {
                   "word": "terminar",
@@ -23640,13 +23640,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one"
                 },
                 {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "may"
                 },
                 {
                   "word": "sapere",
@@ -23663,8 +23663,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "poco",
                   "lemma": "poco",
-                  "pos": "noun",
-                  "meaning": "little / few"
+                  "pos": "adverb",
+                  "meaning": "a little"
                 }
               ]
             },
@@ -23683,13 +23683,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cagion",
                   "lemma": "cagion",
                   "pos": "noun",
-                  "meaning": "cause / reason"
+                  "meaning": "reason"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "for"
                 },
                 {
                   "word": "quel",
@@ -23725,8 +23725,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "cospettaccio",
                   "lemma": "cospettaccio",
-                  "pos": "noun",
-                  "meaning": "bad luck"
+                  "pos": "interjection",
+                  "meaning": "good grief"
                 }
               ]
             },
@@ -23750,8 +23750,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "pare",
                   "lemma": "pare",
-                  "pos": "noun",
-                  "meaning": "seems / appears"
+                  "pos": "verb",
+                  "meaning": "seems"
                 },
                 {
                   "word": "che",
@@ -23768,14 +23768,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "giusta",
                   "lemma": "giusta",
-                  "pos": "preposition",
-                  "meaning": "according to, in accordance with / close to, nearby"
+                  "pos": "adjective",
+                  "meaning": "just"
                 },
                 {
                   "word": "ragione",
                   "lemma": "ragione",
                   "pos": "noun",
-                  "meaning": "reason / right"
+                  "meaning": "cause"
                 }
               ]
             },
@@ -23856,13 +23856,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "off"
                 },
                 {
                   "word": "monte",
                   "lemma": "monte",
                   "pos": "noun",
-                  "meaning": "mountain / mount"
+                  "meaning": "off (a monte: cancelled)"
                 },
                 {
                   "word": "è",
@@ -23880,7 +23880,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "scommessa",
                   "lemma": "scommessa",
                   "pos": "noun",
-                  "meaning": "bet, wager, gamble / betting"
+                  "meaning": "bet"
                 }
               ]
             }
@@ -23907,7 +23907,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "metà",
@@ -23940,7 +23940,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "solo",
                   "lemma": "solo",
                   "pos": "adverb",
-                  "meaning": "only / alone"
+                  "meaning": "only"
                 }
               ]
             },
@@ -23959,7 +23959,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "zecchini",
                   "lemma": "zecchino",
                   "pos": "noun",
-                  "meaning": "sequins"
+                  "meaning": "zecchini (gold coins)"
                 }
               ]
             }
@@ -24011,7 +24011,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "vi",
                   "lemma": "vi",
                   "pos": "pronoun",
-                  "meaning": "you / to-you / there"
+                  "meaning": "to you"
                 },
                 {
                   "word": "voglio",
@@ -24029,8 +24029,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Porre",
                   "lemma": "porre",
-                  "pos": "noun",
-                  "meaning": "to put / place"
+                  "pos": "verb",
+                  "meaning": "to put"
                 },
                 {
                   "word": "il",
@@ -24054,7 +24054,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "bocca",
                   "lemma": "bocca",
                   "pos": "noun",
-                  "meaning": "mouth / lips"
+                  "meaning": "mouth"
                 }
               ]
             }
@@ -24084,8 +24084,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ancora",
                   "lemma": "ancora",
-                  "pos": "noun",
-                  "meaning": "still / again / yet"
+                  "pos": "adverb",
+                  "meaning": "still"
                 }
               ]
             },
@@ -24104,13 +24104,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "fiatar",
                   "lemma": "fiatare",
                   "pos": "verb",
-                  "meaning": "to breathe / to utter a word"
+                  "meaning": "to breathe a word"
                 }
               ]
             }
@@ -24128,8 +24128,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Avanti",
                   "lemma": "avanti",
-                  "pos": "noun",
-                  "meaning": "forward / before"
+                  "pos": "preposition",
+                  "meaning": "before"
                 },
                 {
                   "word": "sera",
@@ -24148,7 +24148,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Ci",
                   "lemma": "ci",
                   "pos": "pronoun",
-                  "meaning": "us / to-us / there"
+                  "meaning": "to each other"
                 },
                 {
                   "word": "parlerem",
@@ -24198,7 +24198,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Intanto",
                   "lemma": "intanto",
                   "pos": "adverb",
-                  "meaning": "meanwhile / in the meantime"
+                  "meaning": "meanwhile"
                 }
               ]
             },
@@ -24242,12 +24242,12 @@ export const cosiFanTutteAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "doman",
                   "lemma": "domare",
-                  "pos": "verb",
+                  "pos": "adverb",
                   "meaning": "tomorrow"
                 },
                 {
@@ -24278,7 +24278,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "soldati",
                   "lemma": "soldare",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "soldiers"
                 },
                 {
@@ -24297,13 +24297,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "disciplina",
                   "lemma": "disciplina",
                   "pos": "noun",
-                  "meaning": "discipline / order"
+                  "meaning": "discipline"
                 }
               ]
             }
@@ -24322,7 +24322,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Orbene",
                   "lemma": "orbene",
                   "pos": "conjunction",
-                  "meaning": "well / so"
+                  "meaning": "well then"
                 },
                 {
                   "word": "andate",
@@ -24340,7 +24340,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "poco",
                   "lemma": "poco",
                   "pos": "noun",
-                  "meaning": "little / few"
+                  "meaning": "a bit"
                 }
               ]
             },
@@ -24352,8 +24352,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Ad",
                   "lemma": "ad",
-                  "pos": "noun",
-                  "meaning": "to / at"
+                  "pos": "preposition",
+                  "meaning": "to"
                 },
                 {
                   "word": "attendermi",
@@ -24364,7 +24364,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "entrambi",
                   "lemma": "entrambi",
-                  "pos": "verb",
+                  "pos": "pronoun",
                   "meaning": "both"
                 },
                 {
@@ -24377,7 +24377,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "giardinetto",
                   "lemma": "giardinetto",
                   "pos": "noun",
-                  "meaning": "small garden / park"
+                  "meaning": "little garden"
                 }
               ]
             },
@@ -24396,7 +24396,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "vi",
                   "lemma": "vi",
                   "pos": "pronoun",
-                  "meaning": "you / to-you / there"
+                  "meaning": "to you"
                 },
                 {
                   "word": "manderò",
@@ -24408,7 +24408,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "gli",
                   "lemma": "gli",
                   "pos": "particle",
-                  "meaning": "to-him / the"
+                  "meaning": "the"
                 },
                 {
                   "word": "ordini",
@@ -24457,7 +24457,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "we"
                 },
                 {
                   "word": "mangia",
@@ -24487,8 +24487,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "serve",
                   "lemma": "serve",
-                  "pos": "noun",
-                  "meaning": "serves / maids"
+                  "pos": "verb",
+                  "meaning": "does it matter"
                 }
               ]
             },
@@ -24501,7 +24501,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "at"
                 },
                 {
                   "word": "battaglia",
@@ -24532,7 +24532,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "cena",
@@ -24618,8 +24618,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "tesoro",
                   "lemma": "tesoro",
-                  "pos": "verb",
-                  "meaning": "darling"
+                  "pos": "noun",
+                  "meaning": "treasure"
                 }
               ]
             },
@@ -24638,13 +24638,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "dolce",
                   "lemma": "dolce",
                   "pos": "adjective",
-                  "meaning": "sweet / tender"
+                  "meaning": "sweet"
                 },
                 {
                   "word": "ristoro",
                   "lemma": "ristoro",
                   "pos": "noun",
-                  "meaning": "comfort, relief / refreshment"
+                  "meaning": "refreshment"
                 }
               ]
             },
@@ -24755,14 +24755,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "esca",
                   "lemma": "esca",
-                  "pos": "verb",
-                  "meaning": "go out"
+                  "pos": "noun",
+                  "meaning": "nourishment"
                 },
                 {
                   "word": "migliore",
                   "lemma": "migliore",
                   "pos": "adjective",
-                  "meaning": "better / the best"
+                  "meaning": "better"
                 }
               ]
             },
@@ -24775,7 +24775,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Bisogno",
                   "lemma": "bisogno",
                   "pos": "noun",
-                  "meaning": "need / excrement, faeces"
+                  "meaning": "need"
                 },
                 {
                   "word": "non",
@@ -24822,20 +24822,20 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "faria",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "would make / would be"
+                  "meaning": "would be"
                 },
                 {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "ridere",
@@ -24884,7 +24884,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "costanti",
                   "lemma": "costante",
                   "pos": "adjective",
-                  "meaning": "constants"
+                  "meaning": "constant"
                 },
                 {
                   "word": "in",
@@ -24926,8 +24926,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ve",
                   "lemma": "ve",
-                  "pos": "noun",
-                  "meaning": "you / there / of it"
+                  "pos": "adverb",
+                  "meaning": "there"
                 },
                 {
                   "word": "ne",
@@ -24987,7 +24987,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "fanciulla",
                   "lemma": "fanciulla",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "girl"
                 },
                 {
@@ -25011,8 +25011,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "poco",
                   "lemma": "poco",
-                  "pos": "noun",
-                  "meaning": "little / few"
+                  "pos": "adverb",
+                  "meaning": "a little"
                 }
               ]
             },
@@ -25048,8 +25048,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "fan",
                   "lemma": "fan",
-                  "pos": "noun",
-                  "meaning": "fans"
+                  "pos": "verb",
+                  "meaning": "are doing (fanno)"
                 },
                 {
                   "word": "le",
@@ -25067,7 +25067,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "padrone",
                   "lemma": "padrone",
                   "pos": "noun",
-                  "meaning": "master"
+                  "meaning": "mistresses"
                 }
               ]
             }
@@ -25100,7 +25100,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "buffone",
                   "lemma": "buffone",
                   "pos": "noun",
-                  "meaning": "buffoon / jester"
+                  "meaning": "fools"
                 }
               ]
             },
@@ -25125,7 +25125,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "giardinetto",
                   "lemma": "giardinetto",
                   "pos": "noun",
-                  "meaning": "small garden / park"
+                  "meaning": "little garden"
                 }
               ]
             },
@@ -25156,7 +25156,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "aria",
                   "lemma": "aria",
                   "pos": "noun",
-                  "meaning": "air / tune"
+                  "meaning": "air"
                 },
                 {
                   "word": "e",
@@ -25205,7 +25205,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "gli",
                   "lemma": "gli",
                   "pos": "particle",
-                  "meaning": "to-him / the"
+                  "meaning": "the"
                 },
                 {
                   "word": "amanti",
@@ -25241,8 +25241,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "credi",
                   "lemma": "credi",
-                  "pos": "noun",
-                  "meaning": "believest"
+                  "pos": "verb",
+                  "meaning": "do you think"
                 }
               ]
             },
@@ -25254,8 +25254,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "l",
@@ -25267,7 +25267,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "affar",
                   "lemma": "affare",
                   "pos": "noun",
-                  "meaning": "affair / business"
+                  "meaning": "affair"
                 },
                 {
                   "word": "finirà",
@@ -25286,13 +25286,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Vogliam",
                   "lemma": "vogliam",
                   "pos": "verb",
-                  "meaning": "I want"
+                  "meaning": "shall we"
                 },
                 {
                   "word": "sperare",
                   "lemma": "sperare",
                   "pos": "verb",
-                  "meaning": "to hope / to hope"
+                  "meaning": "to hope"
                 }
               ]
             },
@@ -25341,8 +25341,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "farei",
@@ -25404,13 +25404,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Disperarsi",
                   "lemma": "disperare",
                   "pos": "verb",
-                  "meaning": "reflexive of disperare / to despair; to be disconsolate"
+                  "meaning": "to despair"
                 },
                 {
                   "word": "strozzarsi",
                   "lemma": "strozzare",
                   "pos": "verb",
-                  "meaning": "reflexive of strozzare / to die by choking"
+                  "meaning": "to choke oneself"
                 }
               ]
             },
@@ -25422,14 +25422,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Perché",
                   "lemma": "perché",
-                  "pos": "noun",
-                  "meaning": "why / because"
+                  "pos": "conjunction",
+                  "meaning": "because"
                 },
                 {
                   "word": "parte",
                   "lemma": "parte",
-                  "pos": "noun",
-                  "meaning": "part / departs"
+                  "pos": "verb",
+                  "meaning": "leaves"
                 },
                 {
                   "word": "un",
@@ -25508,8 +25508,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "uno",
                   "lemma": "uno",
-                  "pos": "particle",
-                  "meaning": "a / an"
+                  "pos": "pronoun",
+                  "meaning": "one"
                 },
                 {
                   "word": "va",
@@ -25539,8 +25539,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Brava",
                   "lemma": "brava",
-                  "pos": "noun",
-                  "meaning": "clever / brave / good"
+                  "pos": "interjection",
+                  "meaning": "bravo (fem.)"
                 },
                 {
                   "word": "questa",
@@ -25570,14 +25570,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Bisogna",
                   "lemma": "bisogna",
-                  "pos": "noun",
-                  "meaning": "it is necessary / need"
+                  "pos": "verb",
+                  "meaning": "one must"
                 },
                 {
                   "word": "impuntigliarla",
                   "lemma": "impuntigliarla",
-                  "pos": "noun",
-                  "meaning": "scrutinize it"
+                  "pos": "verb",
+                  "meaning": "egg her on"
                 }
               ]
             }
@@ -25604,7 +25604,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "legge",
                   "lemma": "legge",
                   "pos": "noun",
-                  "meaning": "law / reads"
+                  "meaning": "law"
                 },
                 {
                   "word": "di",
@@ -25616,7 +25616,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "natura",
                   "lemma": "natura",
                   "pos": "noun",
-                  "meaning": "nature / essence, character"
+                  "meaning": "nature"
                 }
               ]
             },
@@ -25677,14 +25677,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "comodo",
                   "lemma": "comodo",
-                  "pos": "adjective",
-                  "meaning": "convenient, handy / easy, cushy"
+                  "pos": "noun",
+                  "meaning": "convenience"
                 },
                 {
                   "word": "gusto",
                   "lemma": "gusto",
-                  "pos": "verb",
-                  "meaning": "taste"
+                  "pos": "noun",
+                  "meaning": "delight"
                 }
               ]
             },
@@ -25703,7 +25703,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "divertimento",
                   "lemma": "divertimento",
                   "pos": "noun",
-                  "meaning": "fun, amusement, entertainment, distraction / divertimento"
+                  "meaning": "amusement"
                 }
               ]
             },
@@ -25716,13 +25716,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Passatempo",
                   "lemma": "passatempo",
                   "pos": "noun",
-                  "meaning": "pastime, hobby / toy, plaything"
+                  "meaning": "pastime"
                 },
                 {
                   "word": "allegria",
                   "lemma": "allegria",
                   "pos": "noun",
-                  "meaning": "merriment / gaiety"
+                  "meaning": "cheerfulness"
                 },
                 {
                   "word": "non",
@@ -25764,8 +25764,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "incomodo",
                   "lemma": "incomodo",
-                  "pos": "noun",
-                  "meaning": "trouble, inconvenience / a fee"
+                  "pos": "adjective",
+                  "meaning": "inconvenient"
                 },
                 {
                   "word": "diventa",
@@ -25789,7 +25789,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "invece",
                   "lemma": "invece",
-                  "pos": "verb",
+                  "pos": "adverb",
                   "meaning": "instead"
                 },
                 {
@@ -25807,8 +25807,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "nuoce",
                   "lemma": "nuoce",
-                  "pos": "noun",
-                  "meaning": "harms / hurts"
+                  "pos": "verb",
+                  "meaning": "harms"
                 },
                 {
                   "word": "e",
@@ -25819,8 +25819,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "tormenta",
                   "lemma": "tormenta",
-                  "pos": "noun",
-                  "meaning": "snowstorm / blizzard"
+                  "pos": "verb",
+                  "meaning": "torments"
                 }
               ]
             }
@@ -25845,7 +25845,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "intanto",
                   "lemma": "intanto",
                   "pos": "adverb",
-                  "meaning": "meanwhile / in the meantime"
+                  "meaning": "meanwhile"
                 },
                 {
                   "word": "quelle",
@@ -25901,13 +25901,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "in"
                 },
                 {
                   "word": "modo",
                   "lemma": "modo",
                   "pos": "noun",
-                  "meaning": "way / manner"
+                  "meaning": "way"
                 },
                 {
                   "word": "nostro",
@@ -25980,8 +25980,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "color",
                   "lemma": "color",
-                  "pos": "noun",
-                  "meaning": "those / they"
+                  "pos": "pronoun",
+                  "meaning": "those fellows"
                 }
               ]
             }
@@ -26024,8 +26024,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Dunque",
                   "lemma": "dunque",
-                  "pos": "noun",
-                  "meaning": "therefore / then"
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "riameranno",
@@ -26044,19 +26044,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Diglielo",
                   "lemma": "diglielo",
                   "pos": "verb",
-                  "meaning": "Tell him"
+                  "meaning": "tell her"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one"
                 },
                 {
                   "word": "suol",
                   "lemma": "suol",
-                  "pos": "noun",
-                  "meaning": "soil / ground / is wont"
+                  "pos": "verb",
+                  "meaning": "is accustomed (suole)"
                 },
                 {
                   "word": "dire",
@@ -26081,13 +26081,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "lascia",
                   "lemma": "lasciare",
                   "pos": "verb",
-                  "meaning": "leaves / lets"
+                  "meaning": "leave"
                 },
                 {
                   "word": "fare",
                   "lemma": "fare",
-                  "pos": "noun",
-                  "meaning": "to do / make"
+                  "pos": "verb",
+                  "meaning": "to do"
                 },
                 {
                   "word": "al",
@@ -26136,20 +26136,20 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Far",
                   "lemma": "far",
-                  "pos": "noun",
-                  "meaning": "to do / make"
+                  "pos": "verb",
+                  "meaning": "to make"
                 },
                 {
                   "word": "vuoi",
                   "lemma": "vuoi",
-                  "pos": "noun",
-                  "meaning": "wantest"
+                  "pos": "verb",
+                  "meaning": "do you mean"
                 },
                 {
                   "word": "perché",
                   "lemma": "perché",
-                  "pos": "noun",
-                  "meaning": "why / because"
+                  "pos": "conjunction",
+                  "meaning": "so that"
                 },
                 {
                   "word": "ritornino",
@@ -26179,14 +26179,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "partiti",
                   "lemma": "partito",
-                  "pos": "adjective",
-                  "meaning": "parties"
+                  "pos": "verb",
+                  "meaning": "departed"
                 },
                 {
                   "word": "sono",
                   "lemma": "sono",
-                  "pos": "noun",
-                  "meaning": "am / are"
+                  "pos": "verb",
+                  "meaning": "have"
                 },
                 {
                   "word": "e",
@@ -26297,7 +26297,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "lasciate",
                   "lemma": "lasciare",
                   "pos": "verb",
-                  "meaning": "leave! / let!"
+                  "meaning": "leave"
                 }
               ]
             },
@@ -26316,13 +26316,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "briglia",
                   "lemma": "briglia",
                   "pos": "noun",
-                  "meaning": "rein / bridle"
+                  "meaning": "reins"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "condur",
@@ -26346,7 +26346,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "macchina",
                   "lemma": "macchina",
                   "pos": "noun",
-                  "meaning": "machine / car, motorcar"
+                  "meaning": "scheme"
                 }
               ]
             },
@@ -26365,25 +26365,25 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Despina",
                   "lemma": "Despina",
                   "pos": "noun",
-                  "meaning": "Despina (maidservant)"
+                  "meaning": "Despina"
                 },
                 {
                   "word": "macchina",
                   "lemma": "macchina",
-                  "pos": "noun",
-                  "meaning": "machine / car, motorcar"
+                  "pos": "verb",
+                  "meaning": "schemes"
                 },
                 {
                   "word": "una",
                   "lemma": "una",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "cosa",
                   "lemma": "cosa",
                   "pos": "noun",
-                  "meaning": "thing / what"
+                  "meaning": "something"
                 }
               ]
             },
@@ -26402,7 +26402,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 },
                 {
                   "word": "mancar",
@@ -26420,7 +26420,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "effetto",
                   "lemma": "effetto",
                   "pos": "noun",
-                  "meaning": "effect / appearance, show"
+                  "meaning": "effect"
                 },
                 {
                   "word": "ho",
@@ -26438,7 +26438,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "menati",
                   "lemma": "menato",
                   "pos": "verb",
-                  "meaning": "beaten"
+                  "meaning": "led"
                 }
               ]
             },
@@ -26456,8 +26456,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "pel",
                   "lemma": "pel",
-                  "pos": "noun",
-                  "meaning": "hair / skin"
+                  "pos": "preposition",
+                  "meaning": "by the (per il)"
                 },
                 {
                   "word": "naso",
@@ -26494,7 +26494,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "femmine",
                   "lemma": "femmine",
                   "pos": "noun",
-                  "meaning": "women / females"
+                  "meaning": "women"
                 }
               ]
             },
@@ -26512,7 +26512,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ricchi",
                   "lemma": "ricchi",
-                  "pos": "verb",
+                  "pos": "adjective",
                   "meaning": "rich"
                 },
                 {
@@ -26531,7 +26531,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "monsù",
                   "lemma": "monsù",
                   "pos": "noun",
-                  "meaning": "A title given to foreign  artists or high-ranking men during the 17th and 18th century."
+                  "meaning": "Monsieur"
                 },
                 {
                   "word": "mustacchi",
@@ -26612,7 +26612,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "strada",
                   "lemma": "strada",
                   "pos": "noun",
-                  "meaning": "road / street"
+                  "meaning": "street"
                 }
               ]
             },
@@ -26673,8 +26673,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "fatto",
                   "lemma": "fare",
-                  "pos": "verb",
-                  "meaning": "done / made"
+                  "pos": "noun",
+                  "meaning": "spot (sul fatto: immediately)"
                 }
               ]
             },
@@ -26705,7 +26705,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "porta",
                   "lemma": "porta",
                   "pos": "noun",
-                  "meaning": "door / gate"
+                  "meaning": "door"
                 }
               ]
             },
@@ -26741,8 +26741,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "aspetto",
                   "lemma": "aspetto",
-                  "pos": "noun",
-                  "meaning": "aspect / appearance"
+                  "pos": "verb",
+                  "meaning": "I wait for"
                 }
               ]
             },
@@ -26761,7 +26761,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "camera",
                   "lemma": "camera",
                   "pos": "noun",
-                  "meaning": "room / chamber"
+                  "meaning": "room"
                 },
                 {
                   "word": "mia",
@@ -26792,7 +26792,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "facciate",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "facades"
+                  "meaning": "you do"
                 }
               ]
             },
@@ -26834,14 +26834,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "pria",
                   "lemma": "pria",
-                  "pos": "noun",
-                  "meaning": "before / first"
+                  "pos": "adverb",
+                  "meaning": "before"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "domani",
@@ -26877,8 +26877,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "canteran",
                   "lemma": "canterano",
-                  "pos": "noun",
-                  "meaning": "chest of drawers, commode / bureau"
+                  "pos": "verb",
+                  "meaning": "will sing (canteranno)"
                 },
                 {
                   "word": "vittoria",
@@ -27018,7 +27018,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself"
                 },
                 {
                   "word": "cangiò",
@@ -27030,13 +27030,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "sorte",
                   "lemma": "sorte",
                   "pos": "noun",
-                  "meaning": "fate / lot"
+                  "meaning": "fate"
                 },
                 {
                   "word": "mia",
@@ -27091,7 +27091,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "tormento",
                   "lemma": "tormento",
                   "pos": "noun",
-                  "meaning": "torment / agony"
+                  "meaning": "torment"
                 }
               ]
             },
@@ -27110,7 +27110,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "vita",
@@ -27146,8 +27146,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Finché",
                   "lemma": "finché",
-                  "pos": "noun",
-                  "meaning": "as long as / until"
+                  "pos": "conjunction",
+                  "meaning": "as long as"
                 },
                 {
                   "word": "meco",
@@ -27171,7 +27171,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "bene",
                   "lemma": "bene",
                   "pos": "noun",
-                  "meaning": "well / good"
+                  "meaning": "beloved"
                 }
               ]
             },
@@ -27184,13 +27184,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "lasciar",
                   "lemma": "lasciare",
-                  "pos": "noun",
-                  "meaning": "to leave / let"
+                  "pos": "verb",
+                  "meaning": "left (lasciarono)"
                 },
                 {
                   "word": "le",
@@ -27226,8 +27226,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "sapea",
                   "lemma": "sapea",
-                  "pos": "noun",
-                  "meaning": "he knew"
+                  "pos": "verb",
+                  "meaning": "I knew (sapevo)"
                 },
                 {
                   "word": "cos'eran",
@@ -27239,7 +27239,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "pene",
                   "lemma": "pene",
                   "pos": "noun",
-                  "meaning": "penis"
+                  "meaning": "sorrows"
                 }
               ]
             },
@@ -27257,14 +27257,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "sapea",
                   "lemma": "sapea",
-                  "pos": "noun",
-                  "meaning": "he knew"
+                  "pos": "verb",
+                  "meaning": "I knew (sapevo)"
                 },
                 {
                   "word": "languir",
                   "lemma": "languire",
                   "pos": "verb",
-                  "meaning": "to languish / to pine"
+                  "meaning": "to languish"
                 },
                 {
                   "word": "cos'è",
@@ -27326,7 +27326,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself"
                 },
                 {
                   "word": "cangiò",
@@ -27338,13 +27338,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "sorte",
                   "lemma": "sorte",
                   "pos": "noun",
-                  "meaning": "fate / lot"
+                  "meaning": "fate"
                 },
                 {
                   "word": "mia",
@@ -27399,7 +27399,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "tormento",
                   "lemma": "tormento",
                   "pos": "noun",
-                  "meaning": "torment / agony"
+                  "meaning": "torment"
                 }
               ]
             },
@@ -27418,7 +27418,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "vita",
@@ -27471,13 +27471,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one"
                 },
                 {
                   "word": "mora",
                   "lemma": "mora",
-                  "pos": "noun",
-                  "meaning": "mulberry ; fruit of a plant of the genus Morus"
+                  "pos": "verb",
+                  "meaning": "let us die (muoia)"
                 },
                 {
                   "word": "sì",
@@ -27489,13 +27489,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one"
                 },
                 {
                   "word": "mora",
                   "lemma": "mora",
-                  "pos": "noun",
-                  "meaning": "mulberry ; fruit of a plant of the genus Morus"
+                  "pos": "verb",
+                  "meaning": "let us die (muoia)"
                 }
               ]
             },
@@ -27507,8 +27507,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Onde",
                   "lemma": "onde",
-                  "pos": "noun",
-                  "meaning": "waves"
+                  "pos": "conjunction",
+                  "meaning": "in order to"
                 },
                 {
                   "word": "appagar",
@@ -27564,14 +27564,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "speranza",
                   "lemma": "speranza",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "hope"
                 },
                 {
                   "word": "ancora",
                   "lemma": "ancora",
-                  "pos": "noun",
-                  "meaning": "still / again / yet"
+                  "pos": "adverb",
+                  "meaning": "still"
                 }
               ]
             },
@@ -27590,7 +27590,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "fate",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "you do / make"
+                  "meaning": "do"
                 },
                 {
                   "word": "o",
@@ -27602,7 +27602,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Dei",
                   "lemma": "dei",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "gods"
                 },
                 {
                   "word": "non",
@@ -27614,7 +27614,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "fate",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "you do / make"
+                  "meaning": "do"
                 }
               ]
             }
@@ -27646,8 +27646,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "grida",
                   "lemma": "grida",
-                  "pos": "verb",
-                  "meaning": "he shouts"
+                  "pos": "noun",
+                  "meaning": "cries"
                 },
                 {
                   "word": "orribili",
@@ -27745,7 +27745,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / from"
+                  "meaning": "from"
                 },
                 {
                   "word": "tanta",
@@ -27839,7 +27839,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "bello",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / handsome"
+                  "meaning": "proper"
                 }
               ]
             },
@@ -27857,8 +27857,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ad",
                   "lemma": "ad",
-                  "pos": "noun",
-                  "meaning": "to / at"
+                  "pos": "preposition",
+                  "meaning": "from"
                 },
                 {
                   "word": "essi",
@@ -27895,7 +27895,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "vita",
@@ -27938,7 +27938,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "spettacolo",
                   "lemma": "spettacolo",
                   "pos": "noun",
-                  "meaning": "show, performance, play, review / sight, view, spectacle"
+                  "meaning": "spectacle"
                 }
               ]
             },
@@ -27951,7 +27951,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Gelare",
                   "lemma": "gelare",
                   "pos": "verb",
-                  "meaning": "to freeze, to chill, to frost / to freeze"
+                  "meaning": "to freeze"
                 },
                 {
                   "word": "il",
@@ -27969,7 +27969,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "my"
                 },
                 {
                   "word": "fa",
@@ -28030,8 +28030,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "affetto",
                   "lemma": "affetto",
-                  "pos": "adjective",
-                  "meaning": "affected"
+                  "pos": "noun",
+                  "meaning": "passion"
                 }
               ]
             },
@@ -28043,8 +28043,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Mirate",
                   "lemma": "mirato",
-                  "pos": "adjective",
-                  "meaning": "Look"
+                  "pos": "verb",
+                  "meaning": "look at"
                 },
                 {
                   "word": "il",
@@ -28055,14 +28055,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "triste",
                   "lemma": "triste",
-                  "pos": "verb",
+                  "pos": "adjective",
                   "meaning": "sad"
                 },
                 {
                   "word": "effetto",
                   "lemma": "effetto",
                   "pos": "noun",
-                  "meaning": "effect / appearance, show"
+                  "meaning": "effect"
                 }
               ]
             },
@@ -28124,7 +28124,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "spettacolo",
                   "lemma": "spettacolo",
                   "pos": "noun",
-                  "meaning": "show, performance, play, review / sight, view, spectacle"
+                  "meaning": "spectacle"
                 }
               ]
             },
@@ -28137,7 +28137,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Gelare",
                   "lemma": "gelare",
                   "pos": "verb",
-                  "meaning": "to freeze, to chill, to frost / to freeze"
+                  "meaning": "to freeze"
                 },
                 {
                   "word": "il",
@@ -28155,7 +28155,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "my"
                 },
                 {
                   "word": "fa",
@@ -28210,7 +28210,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "raggio",
                   "lemma": "raggio",
                   "pos": "noun",
-                  "meaning": "ray / beam of light"
+                  "meaning": "ray"
                 }
               ]
             },
@@ -28223,7 +28223,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Fosco",
                   "lemma": "fosco",
                   "pos": "adjective",
-                  "meaning": "dark, murky, dusky / dull, overcast"
+                  "meaning": "dark"
                 },
                 {
                   "word": "per",
@@ -28302,14 +28302,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Par",
                   "lemma": "par",
-                  "pos": "preposition",
-                  "meaning": "seems / appears / equal"
+                  "pos": "verb",
+                  "meaning": "seems (pare)"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "mancar",
@@ -28339,20 +28339,20 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Né",
                   "lemma": "né",
-                  "pos": "noun",
-                  "meaning": "nor / neither"
+                  "pos": "conjunction",
+                  "meaning": "nor"
                 },
                 {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "lingua",
@@ -28394,8 +28394,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "articolar",
                   "lemma": "articolare",
-                  "pos": "adjective",
-                  "meaning": "joint; articular"
+                  "pos": "verb",
+                  "meaning": "to articulate"
                 }
               ]
             }
@@ -28433,8 +28433,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vicini",
                   "lemma": "vicino",
-                  "pos": "noun",
-                  "meaning": "neighbors"
+                  "pos": "adjective",
+                  "meaning": "near"
                 }
               ]
             },
@@ -28459,7 +28459,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "meschinelli",
                   "lemma": "meschinelli",
                   "pos": "noun",
-                  "meaning": "petty"
+                  "meaning": "poor wretches"
                 }
               ]
             },
@@ -28472,7 +28472,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Pietade",
                   "lemma": "pietà",
                   "pos": "noun",
-                  "meaning": "pity / mercy / compassion"
+                  "meaning": "pity"
                 },
                 {
                   "word": "almeno",
@@ -28484,7 +28484,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "quelli",
@@ -28502,14 +28502,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Cercate",
                   "lemma": "cercate",
-                  "pos": "noun",
-                  "meaning": "seek"
+                  "pos": "verb",
+                  "meaning": "try"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "mostrar",
@@ -28534,7 +28534,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Gente",
                   "lemma": "gente",
                   "pos": "noun",
-                  "meaning": "people / folk"
+                  "meaning": "people"
                 },
                 {
                   "word": "accorrete",
@@ -28546,7 +28546,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "gente",
                   "lemma": "gente",
                   "pos": "noun",
-                  "meaning": "people / folk"
+                  "meaning": "people"
                 }
               ]
             },
@@ -28558,14 +28558,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Nessuno",
                   "lemma": "nessuno",
-                  "pos": "noun",
-                  "meaning": "nobody / no one"
+                  "pos": "pronoun",
+                  "meaning": "no one"
                 },
                 {
                   "word": "oddio",
                   "lemma": "oddio",
                   "pos": "interjection",
-                  "meaning": "oh God; oh my God; God! / good grief"
+                  "meaning": "oh God"
                 },
                 {
                   "word": "ci",
@@ -28577,7 +28577,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sente",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "feels / hears"
+                  "meaning": "hears"
                 }
               ]
             },
@@ -28590,7 +28590,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Despina",
                   "lemma": "Despina",
                   "pos": "noun",
-                  "meaning": "Despina (maidservant)"
+                  "meaning": "Despina"
                 }
               ]
             }
@@ -28642,7 +28642,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Despina",
                   "lemma": "Despina",
                   "pos": "noun",
-                  "meaning": "Despina (maidservant)"
+                  "meaning": "Despina"
                 }
               ]
             }
@@ -28735,7 +28735,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "spirar",
                   "lemma": "spirare",
                   "pos": "verb",
-                  "meaning": "to blow, to breeze / to emanate, to exhale"
+                  "meaning": "to expire"
                 }
               ]
             }
@@ -28761,8 +28761,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "purtroppo",
@@ -28779,7 +28779,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vero",
                   "lemma": "vero",
-                  "pos": "verb",
+                  "pos": "adjective",
                   "meaning": "true"
                 }
               ]
@@ -28817,8 +28817,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "sono",
                   "lemma": "sono",
-                  "pos": "noun",
-                  "meaning": "am / are"
+                  "pos": "verb",
+                  "meaning": "have"
                 },
                 {
                   "word": "avvelenati",
@@ -28849,7 +28849,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "singolar",
                   "lemma": "singolar",
                   "pos": "adjective",
-                  "meaning": "apocopic form of singolare"
+                  "meaning": "singular"
                 }
               ]
             }
@@ -28911,7 +28911,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "vergogna",
                   "lemma": "vergogna",
                   "pos": "noun",
-                  "meaning": "shame, disgrace, discredit, scandal / embarrassment, shyness"
+                  "meaning": "shame"
                 }
               ]
             },
@@ -28929,8 +28929,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "bisogna",
                   "lemma": "bisogna",
-                  "pos": "noun",
-                  "meaning": "it is necessary / need"
+                  "pos": "verb",
+                  "meaning": "we must"
                 }
               ]
             }
@@ -29010,7 +29010,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "segno",
                   "lemma": "segno",
                   "pos": "noun",
-                  "meaning": "sign / trace"
+                  "meaning": "sign"
                 }
               ]
             },
@@ -29048,7 +29048,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Fate",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "you do / make"
+                  "meaning": "give"
                 },
                 {
                   "word": "un",
@@ -29065,14 +29065,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "lor",
                   "lemma": "lor",
-                  "pos": "noun",
-                  "meaning": "their / them"
+                  "pos": "pronoun",
+                  "meaning": "them"
                 },
                 {
                   "word": "sostegno",
                   "lemma": "sostegno",
                   "pos": "noun",
-                  "meaning": "support / supporter"
+                  "meaning": "support"
                 }
               ]
             },
@@ -29122,19 +29122,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "medico",
                   "lemma": "medico",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "doctor"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "an"
                 },
                 {
                   "word": "antidoto",
@@ -29165,7 +29165,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ricercar",
                   "lemma": "ricercare",
                   "pos": "verb",
-                  "meaning": "to seek / to pursue"
+                  "meaning": "to seek"
                 }
               ]
             }
@@ -29186,7 +29186,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Dei",
                   "lemma": "dei",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "gods"
                 },
                 {
                   "word": "che",
@@ -29198,7 +29198,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cimento",
                   "lemma": "cimento",
                   "pos": "noun",
-                  "meaning": "mixture or concoction used by goldsmiths to purify or assay precious metals"
+                  "meaning": "ordeal"
                 },
                 {
                   "word": "è",
@@ -29235,7 +29235,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "funesto",
                   "lemma": "funesto",
                   "pos": "adjective",
-                  "meaning": "fatal / disastrous"
+                  "meaning": "fatal"
                 }
               ]
             },
@@ -29254,7 +29254,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself"
                 },
                 {
                   "word": "potea",
@@ -29316,7 +29316,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself"
                 },
                 {
                   "word": "potea",
@@ -29400,8 +29400,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "facciamo",
                   "lemma": "facciamo",
-                  "pos": "noun",
-                  "meaning": "make"
+                  "pos": "verb",
+                  "meaning": "shall we do"
                 }
               ]
             }
@@ -29488,7 +29488,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "potriali",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "potrials"
+                  "meaning": "could abandon them"
                 },
                 {
                   "word": "abbandonar",
@@ -29563,14 +29563,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "poco",
                   "lemma": "poco",
-                  "pos": "noun",
-                  "meaning": "little / few"
+                  "pos": "adverb",
+                  "meaning": "a little"
                 },
                 {
                   "word": "avanti",
                   "lemma": "avanti",
-                  "pos": "noun",
-                  "meaning": "forward / before"
+                  "pos": "adverb",
+                  "meaning": "closer"
                 }
               ]
             }
@@ -29603,7 +29603,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "his"
                 },
                 {
                   "word": "testa",
@@ -29645,8 +29645,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ancora",
                   "lemma": "ancora",
-                  "pos": "noun",
-                  "meaning": "still / again / yet"
+                  "pos": "adverb",
+                  "meaning": "too"
                 },
                 {
                   "word": "questa",
@@ -29683,7 +29683,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "polso",
                   "lemma": "polso",
                   "pos": "noun",
-                  "meaning": "wrist / cuff"
+                  "meaning": "pulse"
                 }
               ]
             }
@@ -29714,13 +29714,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "gliel",
                   "lemma": "gliel",
                   "pos": "pronoun",
-                  "meaning": "give it to him"
+                  "meaning": "his (glielo)"
                 },
                 {
                   "word": "sento",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "I feel / hear"
+                  "meaning": "I feel"
                 }
               ]
             }
@@ -29793,8 +29793,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ancor",
                   "lemma": "ancor",
-                  "pos": "noun",
-                  "meaning": "still / again"
+                  "pos": "adverb",
+                  "meaning": "longer"
                 },
                 {
                   "word": "l",
@@ -29805,8 +29805,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "aita",
                   "lemma": "aitare",
-                  "pos": "verb",
-                  "meaning": "help"
+                  "pos": "noun",
+                  "meaning": "help (aiuto)"
                 }
               ]
             },
@@ -29892,7 +29892,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "trattabili",
                   "lemma": "trattabile",
                   "pos": "adjective",
-                  "meaning": "negotiable"
+                  "meaning": "tractable"
                 }
               ]
             },
@@ -29904,8 +29904,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Sono",
                   "lemma": "sono",
-                  "pos": "noun",
-                  "meaning": "am / are"
+                  "pos": "verb",
+                  "meaning": "have"
                 },
                 {
                   "word": "entrambe",
@@ -29929,14 +29929,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Sta",
                   "lemma": "sta",
-                  "pos": "noun",
-                  "meaning": "stands / stays"
+                  "pos": "verb",
+                  "meaning": "watch (sta' a veder)"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "veder",
@@ -29953,14 +29953,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "lor",
                   "lemma": "lor",
-                  "pos": "noun",
-                  "meaning": "their / them"
+                  "pos": "adjective",
+                  "meaning": "their"
                 },
                 {
                   "word": "pietade",
                   "lemma": "pietà",
                   "pos": "noun",
-                  "meaning": "pity / mercy / compassion"
+                  "meaning": "pity"
                 }
               ]
             },
@@ -30024,13 +30024,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "lor",
                   "lemma": "lor",
-                  "pos": "noun",
-                  "meaning": "their / them"
+                  "pos": "adjective",
+                  "meaning": "their"
                 },
                 {
                   "word": "morte",
@@ -30089,7 +30089,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Eccovi",
                   "lemma": "eccovi",
                   "pos": "adverb",
-                  "meaning": "compound of ecco with vi"
+                  "meaning": "here is for you"
                 },
                 {
                   "word": "il",
@@ -30100,7 +30100,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "medico",
                   "lemma": "medico",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "doctor"
                 }
               ]
@@ -30114,7 +30114,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "ladies"
                 },
                 {
                   "word": "belle",
@@ -30139,7 +30139,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Despina",
                   "lemma": "Despina",
                   "pos": "noun",
-                  "meaning": "Despina (maidservant)"
+                  "meaning": "Despina"
                 },
                 {
                   "word": "in",
@@ -30196,14 +30196,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Salvete",
                   "lemma": "Salvete",
-                  "pos": "noun",
-                  "meaning": "Hello"
+                  "pos": "interjection",
+                  "meaning": "hail (Latin)"
                 },
                 {
                   "word": "amabiles",
                   "lemma": "amabiles",
-                  "pos": "noun",
-                  "meaning": "amiables"
+                  "pos": "adjective",
+                  "meaning": "amiable (Latin)"
                 }
               ]
             },
@@ -30215,14 +30215,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Buonae",
                   "lemma": "Buonae",
-                  "pos": "noun",
-                  "meaning": "Good"
+                  "pos": "adjective",
+                  "meaning": "good (mock Latin)"
                 },
                 {
                   "word": "puellae",
                   "lemma": "puella",
                   "pos": "noun",
-                  "meaning": "maidens / girls (Latin)"
+                  "meaning": "maidens (Latin)"
                 }
               ]
             }
@@ -30315,8 +30315,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Dunque",
                   "lemma": "dunque",
-                  "pos": "noun",
-                  "meaning": "therefore / then"
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "parliamo",
@@ -30390,7 +30390,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "turco",
                   "lemma": "turco",
                   "pos": "noun",
-                  "meaning": "Turk / Turkish"
+                  "meaning": "Turkish"
                 },
                 {
                   "word": "e",
@@ -30421,7 +30421,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Lo",
                   "lemma": "lo",
                   "pos": "particle",
-                  "meaning": "the / him / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "svevo",
@@ -30444,8 +30444,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "tartaro",
                   "lemma": "tartaro",
-                  "pos": "adjective",
-                  "meaning": "Tartar / tartare"
+                  "pos": "noun",
+                  "meaning": "Tartar"
                 }
               ]
             },
@@ -30463,8 +30463,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ancor",
                   "lemma": "ancor",
-                  "pos": "noun",
-                  "meaning": "still / again"
+                  "pos": "adverb",
+                  "meaning": "also"
                 },
                 {
                   "word": "parlar",
@@ -30514,7 +30514,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sé",
                   "lemma": "sé",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself"
+                  "meaning": "yourself"
                 },
                 {
                   "word": "conservi",
@@ -30594,8 +30594,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "tossico",
                   "lemma": "tossico",
-                  "pos": "verb",
-                  "meaning": "toxic"
+                  "pos": "noun",
+                  "meaning": "poison"
                 }
               ]
             },
@@ -30614,19 +30614,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself"
                 },
                 {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 },
                 {
                   "word": "far",
                   "lemma": "far",
-                  "pos": "noun",
-                  "meaning": "to do / make"
+                  "pos": "verb",
+                  "meaning": "be done"
                 }
               ]
             }
@@ -30670,19 +30670,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself"
                 },
                 {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 },
                 {
                   "word": "far",
                   "lemma": "far",
-                  "pos": "noun",
-                  "meaning": "to do / make"
+                  "pos": "verb",
+                  "meaning": "be done"
                 }
               ]
             }
@@ -30707,7 +30707,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "bisognami",
                   "lemma": "bisogna",
                   "pos": "verb",
-                  "meaning": "thing, matter, affair"
+                  "meaning": "I need"
                 }
               ]
             },
@@ -30719,8 +30719,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Pria",
                   "lemma": "pria",
-                  "pos": "noun",
-                  "meaning": "before / first"
+                  "pos": "adverb",
+                  "meaning": "first"
                 },
                 {
                   "word": "la",
@@ -30732,7 +30732,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cagione",
                   "lemma": "cagione",
                   "pos": "noun",
-                  "meaning": "cause, reason / guilt"
+                  "meaning": "cause"
                 }
               ]
             },
@@ -30751,7 +30751,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "quinci",
                   "lemma": "quinci",
                   "pos": "adverb",
-                  "meaning": "hence, from here / henceforth"
+                  "meaning": "hence"
                 },
                 {
                   "word": "l",
@@ -30782,7 +30782,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "pozione",
                   "lemma": "pozione",
                   "pos": "noun",
-                  "meaning": "potion / drink, beverage"
+                  "meaning": "potion"
                 }
               ]
             },
@@ -30863,13 +30863,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "at"
                 },
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "particle",
-                  "meaning": "a / an"
+                  "pos": "adjective",
+                  "meaning": "once"
                 },
                 {
                   "word": "volta",
@@ -31014,7 +31014,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "causa",
                   "lemma": "causa",
                   "pos": "noun",
-                  "meaning": "cause / lawsuit"
+                  "meaning": "cause"
                 },
                 {
                   "word": "è",
@@ -31050,14 +31050,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "particle",
-                  "meaning": "a / an"
+                  "pos": "adjective",
+                  "meaning": "one"
                 },
                 {
                   "word": "sorso",
                   "lemma": "sorso",
-                  "pos": "verb",
-                  "meaning": "sip"
+                  "pos": "noun",
+                  "meaning": "gulp"
                 }
               ]
             },
@@ -31087,8 +31087,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "giù",
                   "lemma": "giù",
-                  "pos": "noun",
-                  "meaning": "down / below"
+                  "pos": "adverb",
+                  "meaning": "down"
                 }
               ]
             }
@@ -31113,13 +31113,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "vi",
                   "lemma": "vi",
                   "pos": "pronoun",
-                  "meaning": "you / to-you / there"
+                  "meaning": "yourselves"
                 },
                 {
                   "word": "affannate",
                   "lemma": "affannare",
                   "pos": "verb",
-                  "meaning": "breathless"
+                  "meaning": "fret"
                 }
               ]
             },
@@ -31138,7 +31138,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "vi",
                   "lemma": "vi",
                   "pos": "pronoun",
-                  "meaning": "you / to-you / there"
+                  "meaning": "yourselves"
                 },
                 {
                   "word": "turbate",
@@ -31156,8 +31156,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "adverb",
+                  "meaning": "here is"
                 },
                 {
                   "word": "una",
@@ -31169,7 +31169,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "prova",
                   "lemma": "prova",
                   "pos": "noun",
-                  "meaning": "proof / trial / tests"
+                  "meaning": "proof"
                 }
               ]
             },
@@ -31236,8 +31236,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ferro",
                   "lemma": "ferro",
-                  "pos": "verb",
-                  "meaning": "iron"
+                  "pos": "noun",
+                  "meaning": "piece of iron"
                 }
               ]
             },
@@ -31250,7 +31250,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "his"
                 },
                 {
                   "word": "man",
@@ -31318,7 +31318,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "calamita",
                   "lemma": "calamita",
                   "pos": "noun",
-                  "meaning": "magnet; fridge magnet / lodestone, magnetite"
+                  "meaning": "magnet"
                 }
               ]
             },
@@ -31399,20 +31399,20 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "pronoun",
+                  "meaning": "that"
                 },
                 {
                   "word": "poi",
                   "lemma": "poi",
-                  "pos": "noun",
-                  "meaning": "then / later"
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "sì",
                   "lemma": "sì",
-                  "pos": "noun",
-                  "meaning": "yes"
+                  "pos": "adverb",
+                  "meaning": "so"
                 },
                 {
                   "word": "celebre",
@@ -31442,7 +31442,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Francia",
                   "lemma": "francia",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "France"
                 },
                 {
@@ -31476,7 +31476,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "themselves"
                 },
                 {
                   "word": "muovono",
@@ -31514,13 +31514,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "In",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "against"
                 },
                 {
                   "word": "terra",
                   "lemma": "terra",
                   "pos": "noun",
-                  "meaning": "earth / ground"
+                  "meaning": "ground"
                 },
                 {
                   "word": "il",
@@ -31532,7 +31532,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "cranio",
                   "lemma": "cranio",
                   "pos": "noun",
-                  "meaning": "skull / cranium"
+                  "meaning": "skulls"
                 }
               ]
             },
@@ -31544,8 +31544,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "soon"
                 },
                 {
                   "word": "percuotono",
@@ -31575,20 +31575,20 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "lor",
                   "lemma": "lor",
-                  "pos": "noun",
-                  "meaning": "their / them"
+                  "pos": "adjective",
+                  "meaning": "their"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "their"
                 },
                 {
                   "word": "fronte",
                   "lemma": "fronte",
                   "pos": "noun",
-                  "meaning": "forehead / brow"
+                  "meaning": "foreheads"
                 }
               ]
             },
@@ -31601,13 +31601,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Tenete",
                   "lemma": "tenete",
                   "pos": "verb",
-                  "meaning": "Here"
+                  "meaning": "hold"
                 },
                 {
                   "word": "su",
                   "lemma": "su",
-                  "pos": "preposition",
-                  "meaning": "on / upon"
+                  "pos": "adverb",
+                  "meaning": "up"
                 }
               ]
             }
@@ -31631,8 +31631,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "pronte",
                   "lemma": "pronte",
-                  "pos": "noun",
-                  "meaning": "ready / prompt (fem. pl.)"
+                  "pos": "adjective",
+                  "meaning": "ready"
                 }
               ]
             }
@@ -31653,13 +31653,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Tenete",
                   "lemma": "tenete",
                   "pos": "verb",
-                  "meaning": "Here"
+                  "meaning": "hold"
                 },
                 {
                   "word": "forte",
                   "lemma": "forte",
-                  "pos": "noun",
-                  "meaning": "strong / loud"
+                  "pos": "adverb",
+                  "meaning": "tight"
                 }
               ]
             },
@@ -31745,8 +31745,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "loco",
                   "lemma": "loco",
-                  "pos": "verb",
-                  "meaning": "site"
+                  "pos": "noun",
+                  "meaning": "place"
                 },
                 {
                   "word": "è",
@@ -31782,14 +31782,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "colui",
                   "lemma": "colui",
-                  "pos": "noun",
-                  "meaning": "he / that man"
+                  "pos": "pronoun",
+                  "meaning": "that man"
                 },
                 {
                   "word": "Color",
                   "lemma": "color",
-                  "pos": "noun",
-                  "meaning": "those / they"
+                  "pos": "pronoun",
+                  "meaning": "those"
                 },
                 {
                   "word": "chi",
@@ -31820,19 +31820,19 @@ export const cosiFanTutteAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "Giove",
                   "lemma": "giove",
                   "pos": "noun",
-                  "meaning": "Jove / Jupiter"
+                  "meaning": "Jove"
                 },
                 {
                   "word": "innanzi",
                   "lemma": "innanzi",
-                  "pos": "noun",
-                  "meaning": "before / forward"
+                  "pos": "preposition",
+                  "meaning": "before"
                 },
                 {
                   "word": "al",
@@ -31869,7 +31869,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Palla",
                   "lemma": "palla",
                   "pos": "noun",
-                  "meaning": "ball / ball"
+                  "meaning": "Pallas (Athena)"
                 },
                 {
                   "word": "o",
@@ -31918,7 +31918,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "alma",
                   "lemma": "anima",
                   "pos": "noun",
-                  "meaning": "soul / spirit (poetic for anima)"
+                  "meaning": "soul (anima)"
                 },
                 {
                   "word": "mia",
@@ -31930,7 +31930,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Dea",
                   "lemma": "dea",
                   "pos": "noun",
-                  "meaning": "goddess / female star"
+                  "meaning": "goddess"
                 }
               ]
             },
@@ -31949,7 +31949,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "ravviso",
                   "lemma": "ravviso",
                   "pos": "verb",
-                  "meaning": "notice"
+                  "meaning": "I recognize"
                 },
                 {
                   "word": "al",
@@ -31961,13 +31961,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "dolce",
                   "lemma": "dolce",
                   "pos": "adjective",
-                  "meaning": "sweet / tender"
+                  "meaning": "sweet"
                 },
                 {
                   "word": "viso",
                   "lemma": "viso",
                   "pos": "noun",
-                  "meaning": "face / countenance"
+                  "meaning": "face"
                 }
               ]
             },
@@ -32065,7 +32065,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "tesor",
                   "lemma": "tesoro",
                   "pos": "noun",
-                  "meaning": "valuable things, treasure / term of endearment, treasure"
+                  "meaning": "treasure"
                 }
               ]
             }
@@ -32109,8 +32109,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "tosco",
                   "lemma": "tosco",
-                  "pos": "adjective",
-                  "meaning": "Tuscan"
+                  "pos": "noun",
+                  "meaning": "poison (tossico)"
                 }
               ]
             },
@@ -32134,14 +32134,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "alcun",
                   "lemma": "alcun",
-                  "pos": "noun",
-                  "meaning": "any / some"
+                  "pos": "adjective",
+                  "meaning": "any"
                 },
                 {
                   "word": "timor",
                   "lemma": "timor",
                   "pos": "noun",
-                  "meaning": "fear / dread"
+                  "meaning": "fear"
                 }
               ]
             }
@@ -32196,14 +32196,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Fanno",
                   "lemma": "fanno",
-                  "pos": "noun",
-                  "meaning": "do / make"
+                  "pos": "verb",
+                  "meaning": "do"
                 },
                 {
                   "word": "torto",
                   "lemma": "torto",
                   "pos": "noun",
-                  "meaning": "wrong / twisted"
+                  "meaning": "wrong"
                 },
                 {
                   "word": "al",
@@ -32251,8 +32251,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ch",
                   "lemma": "ch",
-                  "pos": "noun",
-                  "meaning": "that / which"
+                  "pos": "pronoun",
+                  "meaning": "that"
                 },
                 {
                   "word": "ho",
@@ -32264,7 +32264,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / from"
+                  "meaning": "to"
                 },
                 {
                   "word": "ridere",
@@ -32295,13 +32295,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "my"
                 },
                 {
                   "word": "scoppia",
                   "lemma": "scoppia",
-                  "pos": "noun",
-                  "meaning": "bursts / explodes"
+                  "pos": "verb",
+                  "meaning": "will burst"
                 },
                 {
                   "word": "or",
@@ -32371,7 +32371,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "resister",
                   "lemma": "resistere",
                   "pos": "verb",
-                  "meaning": "to resist / to withstand"
+                  "meaning": "to resist"
                 },
                 {
                   "word": "non",
@@ -32425,8 +32425,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "luci",
                   "lemma": "lucere",
-                  "pos": "verb",
-                  "meaning": "lights"
+                  "pos": "noun",
+                  "meaning": "eyes"
                 },
                 {
                   "word": "liete",
@@ -32464,8 +32464,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "vedrete",
@@ -32484,7 +32484,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "by"
                 },
                 {
                   "word": "virtù",
@@ -32527,7 +32527,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "parossismo",
                   "lemma": "parossismo",
                   "pos": "noun",
-                  "meaning": "paroxysm / height"
+                  "meaning": "paroxysm"
                 }
               ]
             },
@@ -32606,8 +32606,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "tesoro",
                   "lemma": "tesoro",
-                  "pos": "verb",
-                  "meaning": "darling"
+                  "pos": "noun",
+                  "meaning": "treasure"
                 }
               ]
             },
@@ -32619,14 +32619,14 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "particle",
-                  "meaning": "a / an"
+                  "pos": "adjective",
+                  "meaning": "one"
                 },
                 {
                   "word": "sol",
                   "lemma": "sol",
-                  "pos": "noun",
-                  "meaning": "only / sun"
+                  "pos": "adjective",
+                  "meaning": "single"
                 },
                 {
                   "word": "bacio",
@@ -32650,13 +32650,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "myself"
                 },
                 {
                   "word": "moro",
                   "lemma": "moro",
-                  "pos": "noun",
-                  "meaning": "mulberry tree"
+                  "pos": "verb",
+                  "meaning": "I die (muoio)"
                 }
               ]
             }
@@ -32708,7 +32708,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Secondate",
                   "lemma": "secondare",
                   "pos": "verb",
-                  "meaning": "Seconded"
+                  "meaning": "humor them"
                 }
               ]
             },
@@ -32721,13 +32721,13 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "out of"
                 },
                 {
                   "word": "effetto",
                   "lemma": "effetto",
                   "pos": "noun",
-                  "meaning": "effect / appearance, show"
+                  "meaning": "effect"
                 },
                 {
                   "word": "di",
@@ -32763,8 +32763,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "troppo",
@@ -32776,7 +32776,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself"
                 },
                 {
                   "word": "richiede",
@@ -32795,7 +32795,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "una",
@@ -32806,8 +32806,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "fida",
                   "lemma": "fida",
-                  "pos": "noun",
-                  "meaning": "a tax on cultivated land / synonym of affida"
+                  "pos": "adjective",
+                  "meaning": "faithful"
                 },
                 {
                   "word": "onesta",
@@ -32967,8 +32967,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "inver",
                   "lemma": "inver",
-                  "pos": "noun",
-                  "meaning": "towards / in truth"
+                  "pos": "adverb",
+                  "meaning": "indeed"
                 },
                 {
                   "word": "vi",
@@ -33023,7 +33023,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "furor",
                   "lemma": "furor",
                   "pos": "noun",
-                  "meaning": "fury / rage"
+                  "meaning": "fury"
                 }
               ]
             }
@@ -33059,8 +33059,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "giocondo",
                   "lemma": "giocondo",
-                  "pos": "noun",
-                  "meaning": "jocund / cheerful"
+                  "pos": "adjective",
+                  "meaning": "merry"
                 }
               ]
             },
@@ -33079,7 +33079,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself"
                 },
                 {
                   "word": "vide",
@@ -33152,7 +33152,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "ridere",
@@ -33182,7 +33182,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ira",
                   "lemma": "ira",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "anger"
                 },
                 {
@@ -33201,7 +33201,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "furor",
                   "lemma": "furor",
                   "pos": "noun",
-                  "meaning": "fury / rage"
+                  "meaning": "fury"
                 }
               ]
             },
@@ -33263,7 +33263,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Cangerassi",
                   "lemma": "cangiare",
                   "pos": "verb",
-                  "meaning": "will turn / change itself"
+                  "meaning": "will turn"
                 },
                 {
                   "word": "in",
@@ -33325,8 +33325,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "giocondo",
                   "lemma": "giocondo",
-                  "pos": "noun",
-                  "meaning": "jocund / cheerful"
+                  "pos": "adjective",
+                  "meaning": "merry"
                 }
               ]
             },
@@ -33345,7 +33345,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself"
                 },
                 {
                   "word": "vide",
@@ -33411,8 +33411,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "finta",
                   "lemma": "finta",
-                  "pos": "noun",
-                  "meaning": "feigned / simulated"
+                  "pos": "adjective",
+                  "meaning": "feigned"
                 },
                 {
                   "word": "o",
@@ -33423,8 +33423,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "vera",
                   "lemma": "vera",
-                  "pos": "noun",
-                  "meaning": "true / real (fem.)"
+                  "pos": "adjective",
+                  "meaning": "true"
                 }
               ]
             },
@@ -33448,7 +33448,7 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "ira",
                   "lemma": "ira",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "anger"
                 },
                 {
@@ -33467,7 +33467,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "furor",
                   "lemma": "furor",
                   "pos": "noun",
-                  "meaning": "fury / rage"
+                  "meaning": "fury"
                 }
               ]
             },
@@ -33479,8 +33479,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "Né",
                   "lemma": "né",
-                  "pos": "noun",
-                  "meaning": "nor / neither"
+                  "pos": "conjunction",
+                  "meaning": "nor"
                 },
                 {
                   "word": "vorrei",
@@ -33491,8 +33491,8 @@ export const cosiFanTutteAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "tanto",
@@ -33517,7 +33517,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Terminasse",
                   "lemma": "terminare",
                   "pos": "verb",
-                  "meaning": "Finished"
+                  "meaning": "ended"
                 },
                 {
                   "word": "in",

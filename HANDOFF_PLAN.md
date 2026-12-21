@@ -127,7 +127,7 @@ Use the helper tool `scripts/opera_review_tool.py` (already in the repo):
 | [x] | 13 | `madamaButterfly` | 3 | 18 | 1,171 | 5,429 | 0 | 0 |
 | [x] | 14 | `donPasquale` | 3 | 18 | 1,134 | 4,660 | 0 | 0 |
 | [x] | 15 | `barbiereDiSiviglia` | 2 | 25 | 1,554 | 6,419 | 0 | 0 |
-| [ ] | 16 | `cosiFanTutte` | 2 | 34 | 1,953 | 8,370 | 1,825 | 1,194 |
+| [x] | 16 | `cosiFanTutte` | 2 | 34 | 1,953 | 8,370 | 0 | 0 |
 | [ ] | 17 | `donGiovanni` | 2 | 42 | 1,716 | 7,642 | 1,928 | 1,132 |
 | [ ] | 18 | `nozzeDiFigaro` | 4 | 46 | 2,151 | 9,303 | 2,220 | 1,381 |
 | [ ] | 19 | `falstaff` | 3 | 6 | 1,846 | 5,305 | 2,918 | 1,621 |
@@ -415,6 +415,22 @@ Update this section whenever a new systematic failure mode is discovered in Phas
     - `ottenne` `"eight-year-old"` → `"won (obtained)"`; `moro` `"mulberry tree"` → `"I am dying (muoio)"`; `lancette` `"hands"` → `"lancets"`; `scolar` `"to drain"` → `"pupil"`; `balla` `"large bundle / falsehood"` → `"dances"`; `Zi` (`Zi... Zitti...`) `"Uncles"` → `"shh (zitti)"`; `stranutiglia` `"weirdo"` → `"sneezing powder"`; `genialotta` `"brilliant genius"` → `"good-natured"`; `zerbinotti` `"doormats"` → `"dandies"`; `giura` `"guild"` → `"swears"`; `acquetare` `"water down"` → `"quiet (calm)"`; `restami` `"awn, ear (mi: me)"` → `"remains to me"`; `corridor` `"running / racing"` → `"corridor (hallway)"`; `gelosia` `"jealousy"` → `"shuttered balcony"`; `cera` `"wax"` → `"look (complexion)"`; `die` (`die'`) `"day"` → `"gave (diede)"`; `sanità` `"army medical corps"` → `"health"`; `fiasco` `"wine flask"` → `"failure (fiasco)"`; `innesto` `"clutch"` → `"union (graft)"`; `palle` `"balls"` → `"bullets"`; `smorzo` `"dull"` → `"I put out (extinguish)"`; `prospetto` `"summary table / prospectus"` → `"back (background)"`; `quai` `"quay, wharf / platform"` → `"what (quali)"`; `scala` `"scale"` → `"ladder"`; `salva` `"volley, salvo"` → `"save yourself"` / `"save"`.
     - **Source typos fixed in glosses:** `pero` (`"pear tree"` → `"however (però)"`), `Inuti` (`Inutil`), `Lindo` (`Lindoro`), `Ê` (`è`), `si` (`"yes (sì)"`, tagged `particle`).
     - **Stripped redundant bios / Wiktionary stubs:** `Figaro`, `Rosina`, `Conte`, `Almaviva`, `Don`, `Bartolo`, `Basilio`, `Alonso`, `Fiorello`, `Marcellina`, `Ambrogio`, `Notaro`, `Caffariello`, `Andronica`, `Bombé`, `Bernardone`, `nunzia`, `Poverina`.
+  - **New traps found in `cosiFanTutte` (formatted `bad` → `fixed`):**
+    - **Cross-opera contamination (5th opera):** `Madama` `"madam / lady (Madama Butterfly)"` → `"madam"`.
+    - `pene` `"penis"` → `"sufferings"` / `"sorrows"`; `bisogno` `"need / excrement, faeces"` → `"need"`.
+    - `Ex` (`Ex cathedra`) `"Ellipsis of ex-fidanzato, ex-fidanzata..."` → `"from (Latin: ex cathedra)"`.
+    - `Tai` `"initialism of tempo atomico internazionale"` → `"such (tali)"`.
+    - `Pi` `"The name of the Latin script letter P/p.; pee"` → `"P (letter)"`.
+    - `cangia` `"a kind of sailing boat..."` → `"changes"`; `canteran` `"chest of drawers, commode / bureau"` → `"will sing (canteranno)"`.
+    - `veggio` `"hot water bottle"` → `"I see (vedo)"`; `moro`/`mora` `"mulberry tree"`/`"mulberry"` → `"I am dying (muoio)"`/`"let us die (muoia)"`.
+    - `fida` `"a tax on cultivated land"` → `"faithful"`; `tosco` `"Tuscan"` → `"poison (tossico)"`; `Palla` `"ball / ball"` → `"Pallas (Athena)"`.
+    - `Odimi` `"Hate me"` → `"listen to me (udirmi)"`; `Dovea` `"Where"` → `"ought I (dovevo)"` / `"was owed (doveva)"`.
+    - `tormi` `"tower / rook"` → `"to rob me (togliermi)"`; `cinquina` `"an open-handed slap"` → `"five-number jackpot"`.
+    - `folle` `"bellows"` → `"foolish"`; `deste` `"wake up"` → `"you gave"`; `veglio` `"old"` → `"I am awake"`; `suole` `"soles"` → `"usually (is wont to)"`; `saggi` `"essays"` → `"wiser"`.
+    - `partito` `"party per pale; divided into two equal parts vertically"` → `"course"`; `filosofia` `"small pica: 11-point type"` → `"philosophy"`; `brunetto` `"a male given name"` → `"dark-haired one"`; `Mo` `"a surname"` → `"now (ora)"`; `Clara` `"a female given name"` → `"clear (chiara)"`.
+    - `Furo` `"thief"` → `"were (furono)"`; `Dèe`/`Dee` `"Goddesses"` → `"must (deve)"`; `Pel` `"hair / skin"` → `"for the / through the (per il)"`; `venti` `"twenty"` → `"winds"`; `merto` `"I'm sorry"` → `"worth"` / `"merit"`; `san` `"Saint / holy"` → `"know (sanno)"`; `faci` `"do it"` → `"torches"`; `gite` `"trips"` → `"go"`; `Voli` `"Flights"` → `"let him fly"`; `Tornaro` `"I'll be back"` → `"they have returned (tornarono)"`; `Manco` `"Missing"` → `"no matter (manco mal)"`.
+    - `nostri/vostri` → `"our and your"`, `li/ci` → `"them and us"`, `mia/sua` → `"my and her"` (slash-joined dual-perspective libretto tokens).
+    - **Stripped redundant bios / Wiktionary stubs:** `Dorabella`, `Fiordiligi`, `Guglielmo`, `Ferrando`, `Alfonso`, `Despina`, `Despinetta`, `Don`, `Signor`, `Signora`, `Sempronio`, `Tizio`, `Penelope`, `Artemisia`, `Beccavivi`.
   - **Dialect lines** (e.g. Roman dialect in `tosca` Act 3 shepherd song: `rimanno`, `smoveno`, `foje`) and **stage directions** embedded inline as sung lines need the same token-gloss cleanup (plus Latin prayers in `tosca` Act 1/2).
 - **Poetic contractions & apocopes (keep brief parenthetical anchors for learners!):**
   - `pel` → `"for the / through the (per il)"` (often dumped as `"hair / skin"`)
