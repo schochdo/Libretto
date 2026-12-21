@@ -124,7 +124,7 @@ Use the helper tool `scripts/opera_review_tool.py` (already in the repo):
 | [x] | 10 | `aida` | 4 | 7 | 1,153 | 5,508 | 0 | 0 |
 | [x] | 11 | `laBoheme` | 4 | 18 | 1,393 | 5,310 | 0 | 0 |
 | [x] | 12 | `rigoletto` | 3 | 13 | 991 | 4,568 | 0 | 0 |
-| [ ] | 13 | `madamaButterfly` | 3 | 18 | 1,171 | 5,429 | 1,129 | 694 |
+| [x] | 13 | `madamaButterfly` | 3 | 18 | 1,171 | 5,429 | 0 | 0 |
 | [ ] | 14 | `donPasquale` | 3 | 18 | 1,134 | 4,660 | 1,346 | 800 |
 | [ ] | 15 | `barbiereDiSiviglia` | 2 | 25 | 1,554 | 6,419 | 1,613 | 997 |
 | [ ] | 16 | `cosiFanTutte` | 2 | 34 | 1,953 | 8,370 | 1,825 | 1,194 |
@@ -354,6 +354,24 @@ Update this section whenever a new systematic failure mode is discovered in Phas
     - `avvene` (`"hail (vene: vene)"`) → `"there is (ve ne ha)"`
     - `Alti` (`"High"`) → OCR typo for `Ahi!` (`"oh no!"`)
     - `Apollo` (`"Apollo butterfly"`), `Gualtier` (`"a male given name..."`), `Maldè` (`"Damn"`), `figliuola` (`"female equivalent of figliuolo"`).
+  - **New traps found in `madamaButterfly`:**
+    - **Cross-opera contamination (4th opera):** `norma` (`"Norma (high priestess of the Druids)"`) inside `madamaButterfly` Act 1 → `"just as (a norma che)"`.
+    - `celia` (`"a female given name from Latin"`) → `"tease (jest)"`
+    - `scordare` (`"to put out of tune"`) → `"forget"`
+    - `cespo` (`"ellipsis of cespo di lattuga; head of lettuce"`) → `"bush"`
+    - `shosi` (`"sho (si: oneself / him / her)"`) → `"shoji"` (split Japanese loanword!)
+    - `vôte` (`"vote"`) → `"hollow (empty)"`
+    - `rimorda` (`"remember"`) → `"stings with remorse"`
+    - `tristamente` (`"wickedly, evilly"`) → `"sadly"`
+    - `crolla` (`"collapses"`) → `"shakes"` (in `crolla il capo`)
+    - `strette` (`"narrow"`) → `"having shaken"` (in `strette le mani`)
+    - `Chiudi` (`"closest"`) → `"close"`
+    - `collo` (`"neck"`) → `"with her (con lo)"` (in `collo sguardo`)
+    - `ten` (`"lieutenant"`) → `"to you of it (te ne)"` (in `che ten resti una traccia`)
+    - `or` in `astri d'or` (`"now"`) → `"gold (poetic 'oro')"`
+    - `Si` (`"oneself..."`) in `un Si, un No` → `"yes (sì)"` (tagged `particle` to satisfy closed-class validator)
+    - `grazietta` (`"thank you"`), `lacca` (`"hole, pit"`), `rovescia` (`"garment..."`), `diggià` (`"say it"`), `chermisì` (`"chermiyes"`), `scede` (`"goes down"`), `infitta` (`"thick"`), `tema` (`"theme"`), `marina` (`"coast"`), `arnese` (`"armour/armor"`), `cittadina` (`"small town / female equivalent..."`), `seccato` (`"dried"`), `Preferite` (`"Favorites"`), `studiato` (`"affected"`), `uò` (typo for `può`, `"wow"`), `diedi` (`"I said"`), `riveda` (`"review"`), `riguardare` (`"to concern..."`), `mo`+`to` split (`moto`).
+    - Strip redundant character bios (`Butterfly`, `Pinkerton`, `Suzuki`, `Goro`, `Sharpless`, `Bonzo`, `Yamadori`, `Madama`) and `americana` (`"female equivalent of americano"`).
   - **Dialect lines** (e.g. Roman dialect in `tosca` Act 3 shepherd song: `rimanno`, `smoveno`, `foje`) and **stage directions** embedded inline as sung lines need the same token-gloss cleanup (plus Latin prayers in `tosca` Act 1/2).
 - **Poetic contractions & apocopes (keep brief parenthetical anchors for learners!):**
   - `pel` → `"for the / through the (per il)"` (often dumped as `"hair / skin"`)

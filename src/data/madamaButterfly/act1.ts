@@ -27,8 +27,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Vanno",
                   "lemma": "vanno",
-                  "pos": "noun",
-                  "meaning": "go"
+                  "pos": "verb",
+                  "meaning": "come"
                 },
                 {
                   "word": "e",
@@ -39,8 +39,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "vengono",
                   "lemma": "vengono",
-                  "pos": "noun",
-                  "meaning": "come"
+                  "pos": "verb",
+                  "meaning": "go"
                 },
                 {
                   "word": "a",
@@ -52,7 +52,7 @@ export const butterflyAct1: Act = {
                   "word": "prova",
                   "lemma": "prova",
                   "pos": "noun",
-                  "meaning": "proof / trial / tests"
+                  "meaning": "will (a prova)"
                 },
                 {
                   "word": "a",
@@ -64,13 +64,13 @@ export const butterflyAct1: Act = {
                   "word": "norma",
                   "lemma": "Norma",
                   "pos": "noun",
-                  "meaning": "Norma (high priestess of the Druids)"
+                  "meaning": "just as (a norma che)"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "as"
                 },
                 {
                   "word": "vi",
@@ -82,7 +82,7 @@ export const butterflyAct1: Act = {
                   "word": "giova",
                   "lemma": "giova",
                   "pos": "verb",
-                  "meaning": "good"
+                  "meaning": "suits"
                 }
               ]
             },
@@ -100,8 +100,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "stesso",
                   "lemma": "stesso",
-                  "pos": "noun",
-                  "meaning": "same / self"
+                  "pos": "adjective",
+                  "meaning": "same"
                 },
                 {
                   "word": "locale",
@@ -120,7 +120,7 @@ export const butterflyAct1: Act = {
                   "word": "alternar",
                   "lemma": "alternare",
                   "pos": "verb",
-                  "meaning": "to alternate / to rotate"
+                  "meaning": "alternate"
                 },
                 {
                   "word": "nuovi",
@@ -131,8 +131,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "aspetti",
                   "lemma": "aspetti",
-                  "pos": "verb",
-                  "meaning": "wait"
+                  "pos": "noun",
+                  "meaning": "arrangements"
                 },
                 {
                   "word": "ai",
@@ -177,7 +177,7 @@ export const butterflyAct1: Act = {
                   "word": "nuzial",
                   "lemma": "nuziale",
                   "pos": "adjective",
-                  "meaning": "wedding; bridal / nuptial"
+                  "meaning": "bridal"
                 },
                 {
                   "word": "dov'è",
@@ -221,8 +221,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "secondo",
                   "lemma": "secondo",
-                  "pos": "noun",
-                  "meaning": "second / according to"
+                  "pos": "adverb",
+                  "meaning": "depending"
                 }
               ]
             }
@@ -247,19 +247,19 @@ export const butterflyAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "with"
                 },
                 {
                   "word": "doppio",
                   "lemma": "doppio",
                   "pos": "adjective",
-                  "meaning": "two; double, dual / two-faced, double-dealing"
+                  "meaning": "double"
                 },
                 {
                   "word": "fondo",
                   "lemma": "fondo",
                   "pos": "noun",
-                  "meaning": "bottom / deep"
+                  "meaning": "use (doppio fondo)"
                 },
                 {
                   "word": "La",
@@ -291,8 +291,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "interjection",
+                  "meaning": "here it is"
                 }
               ]
             }
@@ -339,20 +339,20 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "particle",
-                  "meaning": "a / an"
+                  "pos": "adjective",
+                  "meaning": "one"
                 },
                 {
                   "word": "fianco",
                   "lemma": "fianco",
                   "pos": "noun",
-                  "meaning": "flank / side"
+                  "meaning": "wall"
                 },
                 {
                   "word": "scorre",
                   "lemma": "scorrere",
                   "pos": "verb",
-                  "meaning": "it flows"
+                  "meaning": "slides"
                 }
               ]
             }
@@ -372,14 +372,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Capisco",
                   "lemma": "capisco",
-                  "pos": "noun",
-                  "meaning": "understand"
+                  "pos": "verb",
+                  "meaning": "I see"
                 },
                 {
                   "word": "Capisco",
                   "lemma": "capisco",
-                  "pos": "noun",
-                  "meaning": "understand"
+                  "pos": "verb",
+                  "meaning": "I see"
                 }
               ]
             },
@@ -392,7 +392,7 @@ export const butterflyAct1: Act = {
                   "word": "Un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "an"
                 },
                 {
                   "word": "altro",
@@ -442,19 +442,19 @@ export const butterflyAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "dimora",
                   "lemma": "dimora",
                   "pos": "noun",
-                  "meaning": "dwelling / delay"
+                  "meaning": "house"
                 },
                 {
                   "word": "frivola",
                   "lemma": "frivola",
-                  "pos": "verb",
-                  "meaning": "frivolous"
+                  "pos": "adjective",
+                  "meaning": "flimsy"
                 }
               ]
             }
@@ -493,7 +493,7 @@ export const butterflyAct1: Act = {
                   "word": "torre",
                   "lemma": "torre",
                   "pos": "noun",
-                  "meaning": "tower / rook"
+                  "meaning": "tower"
                 }
               ]
             },
@@ -512,13 +512,13 @@ export const butterflyAct1: Act = {
                   "word": "terra",
                   "lemma": "terra",
                   "pos": "noun",
-                  "meaning": "earth / ground"
+                  "meaning": "ground"
                 },
                 {
                   "word": "fino",
                   "lemma": "fino",
                   "pos": "preposition",
-                  "meaning": "till, until, as far as"
+                  "meaning": "up to"
                 },
                 {
                   "word": "al",
@@ -569,13 +569,13 @@ export const butterflyAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "with"
                 },
                 {
                   "word": "soffietto",
                   "lemma": "soffietto",
                   "pos": "noun",
-                  "meaning": "bellows"
+                  "meaning": "accordion (a soffietto)"
                 }
               ]
             }
@@ -614,7 +614,7 @@ export const butterflyAct1: Act = {
                   "word": "cameriera",
                   "lemma": "cameriera",
                   "pos": "noun",
-                  "meaning": "waitress / maid, housemaid"
+                  "meaning": "maid"
                 }
               ]
             },
@@ -645,7 +645,7 @@ export const butterflyAct1: Act = {
                   "word": "sposa",
                   "lemma": "sposa",
                   "pos": "noun",
-                  "meaning": "bride / wife"
+                  "meaning": "bride"
                 }
               ]
             },
@@ -670,7 +670,7 @@ export const butterflyAct1: Act = {
                   "word": "serva",
                   "lemma": "serva",
                   "pos": "noun",
-                  "meaning": "slave / servant, maid"
+                  "meaning": "servant"
                 },
                 {
                   "word": "amorosa",
@@ -707,7 +707,7 @@ export const butterflyAct1: Act = {
                   "word": "servitor",
                   "lemma": "servitore",
                   "pos": "noun",
-                  "meaning": "servant / server"
+                  "meaning": "manservant"
                 }
               ]
             },
@@ -719,7 +719,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Son",
                   "lemma": "son",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "are"
                 },
                 {
@@ -737,8 +737,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "grande",
                   "lemma": "grande",
-                  "pos": "noun",
-                  "meaning": "great / big"
+                  "pos": "adjective",
+                  "meaning": "great"
                 },
                 {
                   "word": "onore",
@@ -803,7 +803,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "leggiera",
                   "lemma": "leggiera",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "light"
                 }
               ]
@@ -817,7 +817,7 @@ export const butterflyAct1: Act = {
                   "word": "Raggio",
                   "lemma": "raggio",
                   "pos": "noun",
-                  "meaning": "ray / beam of light"
+                  "meaning": "ray"
                 },
                 {
                   "word": "di",
@@ -829,13 +829,13 @@ export const butterflyAct1: Act = {
                   "word": "sol",
                   "lemma": "sol",
                   "pos": "noun",
-                  "meaning": "only / sun"
+                  "meaning": "sun"
                 },
                 {
                   "word": "nascente",
                   "lemma": "nascere",
-                  "pos": "verb",
-                  "meaning": "nascent"
+                  "pos": "adjective",
+                  "meaning": "rising"
                 }
               ]
             },
@@ -848,7 +848,7 @@ export const butterflyAct1: Act = {
                   "word": "Esala",
                   "lemma": "esalare",
                   "pos": "verb",
-                  "meaning": "Exhale"
+                  "meaning": "sweet (exhales)"
                 },
                 {
                   "word": "aromi",
@@ -874,7 +874,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Sorride",
                   "lemma": "sorride",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "smiles"
                 },
                 {
@@ -918,7 +918,7 @@ export const butterflyAct1: Act = {
                   "word": "frutto",
                   "lemma": "frutto",
                   "pos": "noun",
-                  "meaning": "fruit / fruit"
+                  "meaning": "fruit"
                 },
                 {
                   "word": "e",
@@ -942,7 +942,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Disse",
                   "lemma": "disse",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "said"
                 },
                 {
@@ -954,8 +954,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "savio",
                   "lemma": "savio",
-                  "pos": "adjective",
-                  "meaning": "wise / sensible"
+                  "pos": "noun",
+                  "meaning": "sage"
                 },
                 {
                   "word": "Ocunama",
@@ -986,13 +986,13 @@ export const butterflyAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "trama",
                   "lemma": "trama",
-                  "pos": "verb",
-                  "meaning": "plot"
+                  "pos": "noun",
+                  "meaning": "web"
                 }
               ]
             },
@@ -1005,7 +1005,7 @@ export const butterflyAct1: Act = {
                   "word": "smaglia",
                   "lemma": "smagliare",
                   "pos": "verb",
-                  "meaning": "stretches"
+                  "meaning": "unravels"
                 },
                 {
                   "word": "il",
@@ -1029,8 +1029,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Schiude",
                   "lemma": "schiude",
-                  "pos": "noun",
-                  "meaning": "opens / unlocks"
+                  "pos": "verb",
+                  "meaning": "opens"
                 },
                 {
                   "word": "alla",
@@ -1042,7 +1042,7 @@ export const butterflyAct1: Act = {
                   "word": "perla",
                   "lemma": "perla",
                   "pos": "noun",
-                  "meaning": "pearl / pill"
+                  "meaning": "pearl"
                 },
                 {
                   "word": "il",
@@ -1054,7 +1054,7 @@ export const butterflyAct1: Act = {
                   "word": "guscio",
                   "lemma": "guscio",
                   "pos": "noun",
-                  "meaning": "shell / husk"
+                  "meaning": "shell"
                 }
               ]
             },
@@ -1091,7 +1091,7 @@ export const butterflyAct1: Act = {
                   "word": "uscio",
                   "lemma": "uscio",
                   "pos": "noun",
-                  "meaning": "door / doorway"
+                  "meaning": "door"
                 }
               ]
             },
@@ -1122,8 +1122,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Profumo",
                   "lemma": "profumo",
-                  "pos": "verb",
-                  "meaning": "Perfume"
+                  "pos": "noun",
+                  "meaning": "perfume"
                 },
                 {
                   "word": "degli",
@@ -1135,7 +1135,7 @@ export const butterflyAct1: Act = {
                   "word": "Dei",
                   "lemma": "dei",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "gods"
                 }
               ]
             },
@@ -1172,7 +1172,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Disse",
                   "lemma": "disse",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "said"
                 },
                 {
@@ -1184,8 +1184,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "savio",
                   "lemma": "savio",
-                  "pos": "adjective",
-                  "meaning": "wise / sensible"
+                  "pos": "noun",
+                  "meaning": "sage"
                 },
                 {
                   "word": "Ocunama",
@@ -1216,13 +1216,13 @@ export const butterflyAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "trama",
                   "lemma": "trama",
-                  "pos": "verb",
-                  "meaning": "plot"
+                  "pos": "noun",
+                  "meaning": "web"
                 }
               ]
             },
@@ -1235,7 +1235,7 @@ export const butterflyAct1: Act = {
                   "word": "smaglia",
                   "lemma": "smagliare",
                   "pos": "verb",
-                  "meaning": "stretches"
+                  "meaning": "unravels"
                 },
                 {
                   "word": "il",
@@ -1274,7 +1274,7 @@ export const butterflyAct1: Act = {
                   "word": "chiacchiere",
                   "lemma": "chiacchiere",
                   "pos": "noun",
-                  "meaning": "chatter / gossip"
+                  "meaning": "chatter"
                 },
                 {
                   "word": "costei",
@@ -1291,8 +1291,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "par",
                   "lemma": "par",
-                  "pos": "preposition",
-                  "meaning": "seems / appears / equal"
+                  "pos": "verb",
+                  "meaning": "seems"
                 },
                 {
                   "word": "cosmopolita",
@@ -1316,8 +1316,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "guardi",
                   "lemma": "guardi",
-                  "pos": "noun",
-                  "meaning": "lookest"
+                  "pos": "verb",
+                  "meaning": "are you looking at"
                 }
               ]
             }
@@ -1366,7 +1366,7 @@ export const butterflyAct1: Act = {
                   "word": "sposa",
                   "lemma": "sposa",
                   "pos": "noun",
-                  "meaning": "bride / wife"
+                  "meaning": "bride"
                 }
               ]
             }
@@ -1396,8 +1396,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "pronto",
                   "lemma": "pronto",
-                  "pos": "noun",
-                  "meaning": "ready / prompt"
+                  "pos": "adjective",
+                  "meaning": "ready"
                 }
               ]
             }
@@ -1442,14 +1442,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Gran",
                   "lemma": "gran",
-                  "pos": "noun",
-                  "meaning": "great / big"
+                  "pos": "adjective",
+                  "meaning": "great"
                 },
                 {
                   "word": "perla",
                   "lemma": "perla",
                   "pos": "noun",
-                  "meaning": "pearl / pill"
+                  "meaning": "pearl"
                 },
                 {
                   "word": "di",
@@ -1461,7 +1461,7 @@ export const butterflyAct1: Act = {
                   "word": "sensale",
                   "lemma": "sensale",
                   "pos": "noun",
-                  "meaning": "commercial agent / matchmaker"
+                  "meaning": "matchmaker"
                 }
               ]
             }
@@ -1504,8 +1504,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Ufficiale",
                   "lemma": "ufficiale",
-                  "pos": "adjective",
-                  "meaning": "official"
+                  "pos": "noun",
+                  "meaning": "officer"
                 },
                 {
                   "word": "del",
@@ -1517,7 +1517,7 @@ export const butterflyAct1: Act = {
                   "word": "registro",
                   "lemma": "registro",
                   "pos": "noun",
-                  "meaning": "register, book, log, registry, ledger"
+                  "meaning": "registry"
                 },
                 {
                   "word": "i",
@@ -1565,8 +1565,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "fidanzata",
                   "lemma": "fidanzato",
-                  "pos": "verb",
-                  "meaning": "girlfriend"
+                  "pos": "noun",
+                  "meaning": "bride-to-be"
                 }
               ]
             },
@@ -1585,13 +1585,13 @@ export const butterflyAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself"
                 },
                 {
                   "word": "firma",
                   "lemma": "firma",
-                  "pos": "noun",
-                  "meaning": "signature / signature"
+                  "pos": "verb",
+                  "meaning": "is signed"
                 },
                 {
                   "word": "l",
@@ -1603,7 +1603,7 @@ export const butterflyAct1: Act = {
                   "word": "atto",
                   "lemma": "atto",
                   "pos": "noun",
-                  "meaning": "act / deed"
+                  "meaning": "contract"
                 },
                 {
                   "word": "e",
@@ -1633,7 +1633,7 @@ export const butterflyAct1: Act = {
                   "word": "fatto",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "done / made"
+                  "meaning": "done"
                 }
               ]
             }
@@ -1703,7 +1703,7 @@ export const butterflyAct1: Act = {
                   "word": "suocera",
                   "lemma": "suocero",
                   "pos": "noun",
-                  "meaning": "female equivalent of suocero: mother-in-law / nagging woman"
+                  "meaning": "mother-in-law"
                 },
                 {
                   "word": "la",
@@ -1715,7 +1715,7 @@ export const butterflyAct1: Act = {
                   "word": "nonna",
                   "lemma": "nonna",
                   "pos": "noun",
-                  "meaning": "grandmother, granny"
+                  "meaning": "grandmother"
                 },
                 {
                   "word": "lo",
@@ -1726,14 +1726,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "zio",
                   "lemma": "zio",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "uncle"
                 },
                 {
                   "word": "Bonzo",
                   "lemma": "Bonzo",
                   "pos": "noun",
-                  "meaning": "the Bonze (Cio-Cio-San's uncle)"
+                  "meaning": "Bonze"
                 }
               ]
             },
@@ -1770,13 +1770,13 @@ export const butterflyAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "with"
                 },
                 {
                   "word": "sua",
                   "lemma": "sua",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "his"
                 },
                 {
                   "word": "presenza",
@@ -1832,7 +1832,7 @@ export const butterflyAct1: Act = {
                   "word": "Mettiam",
                   "lemma": "mettere",
                   "pos": "verb",
-                  "meaning": "Let's say"
+                  "meaning": "counting"
                 },
                 {
                   "word": "gli",
@@ -1874,8 +1874,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "particle",
-                  "meaning": "a / an"
+                  "pos": "adverb",
+                  "meaning": "about"
                 },
                 {
                   "word": "due",
@@ -1912,7 +1912,7 @@ export const butterflyAct1: Act = {
                   "word": "discendenza",
                   "lemma": "discendenza",
                   "pos": "noun",
-                  "meaning": "descent, lineage / descendant"
+                  "meaning": "descendants"
                 }
               ]
             },
@@ -1930,8 +1930,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "assai",
                   "lemma": "assai",
-                  "pos": "noun",
-                  "meaning": "very / much / enough"
+                  "pos": "adverb",
+                  "meaning": "plenty"
                 }
               ]
             },
@@ -1950,7 +1950,7 @@ export const butterflyAct1: Act = {
                   "word": "Grazia",
                   "lemma": "grazia",
                   "pos": "noun",
-                  "meaning": "favor / grace"
+                  "meaning": "Grace"
                 },
                 {
                   "word": "e",
@@ -1974,7 +1974,7 @@ export const butterflyAct1: Act = {
                   "word": "Butterfly",
                   "lemma": "Butterfly",
                   "pos": "noun",
-                  "meaning": "Madama Butterfly (Cio-Cio-San)"
+                  "meaning": "Butterfly"
                 }
               ]
             }
@@ -1994,14 +1994,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Gran",
                   "lemma": "gran",
-                  "pos": "noun",
-                  "meaning": "great / big"
+                  "pos": "adjective",
+                  "meaning": "great"
                 },
                 {
                   "word": "perla",
                   "lemma": "perla",
                   "pos": "noun",
-                  "meaning": "pearl / pill"
+                  "meaning": "pearl"
                 },
                 {
                   "word": "di",
@@ -2013,7 +2013,7 @@ export const butterflyAct1: Act = {
                   "word": "sensale",
                   "lemma": "sensale",
                   "pos": "noun",
-                  "meaning": "commercial agent / matchmaker"
+                  "meaning": "matchmaker"
                 }
               ]
             }
@@ -2039,8 +2039,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "suda",
                   "lemma": "suda",
-                  "pos": "noun",
-                  "meaning": "sweats"
+                  "pos": "verb",
+                  "meaning": "is sweating"
                 },
                 {
                   "word": "e",
@@ -2057,13 +2057,13 @@ export const butterflyAct1: Act = {
                 {
                   "word": "sbuffa",
                   "lemma": "sbuffa",
-                  "pos": "noun",
-                  "meaning": "puffs / snorts"
+                  "pos": "verb",
+                  "meaning": "puffs"
                 },
                 {
                   "word": "inciampica",
                   "lemma": "inciampica",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "stumbles"
                 }
               ]
@@ -2096,8 +2096,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "sale",
                   "lemma": "sale",
-                  "pos": "noun",
-                  "meaning": "salt / rises"
+                  "pos": "verb",
+                  "meaning": "is coming up"
                 }
               ]
             }
@@ -2154,8 +2154,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "sfiaccato",
                   "lemma": "sfiaccato",
-                  "pos": "noun",
-                  "meaning": "exhausted"
+                  "pos": "verb",
+                  "meaning": "worn out"
                 }
               ]
             }
@@ -2175,14 +2175,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Bene",
                   "lemma": "bene",
-                  "pos": "noun",
-                  "meaning": "well / good"
+                  "pos": "adverb",
+                  "meaning": "well"
                 },
                 {
                   "word": "arrivato",
                   "lemma": "arrivato",
-                  "pos": "adjective",
-                  "meaning": "successful"
+                  "pos": "verb",
+                  "meaning": "arrived"
                 }
               ]
             }
@@ -2202,14 +2202,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Bene",
                   "lemma": "bene",
-                  "pos": "noun",
-                  "meaning": "well / good"
+                  "pos": "adverb",
+                  "meaning": "well"
                 },
                 {
                   "word": "arrivato",
                   "lemma": "arrivato",
-                  "pos": "adjective",
-                  "meaning": "successful"
+                  "pos": "verb",
+                  "meaning": "arrived"
                 }
               ]
             }
@@ -2227,8 +2227,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Ouff",
                   "lemma": "ouff",
-                  "pos": "noun",
-                  "meaning": "phew! / ugh!"
+                  "pos": "interjection",
+                  "meaning": "phew!"
                 }
               ]
             }
@@ -2248,14 +2248,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quickly"
                 },
                 {
                   "word": "Goro",
                   "lemma": "Goro",
                   "pos": "noun",
-                  "meaning": "Goro (nakodo / marriage broker)"
+                  "meaning": "Goro"
                 },
                 {
                   "word": "qualche",
@@ -2267,7 +2267,7 @@ export const butterflyAct1: Act = {
                   "word": "ristoro",
                   "lemma": "ristoro",
                   "pos": "noun",
-                  "meaning": "comfort, relief / refreshment"
+                  "meaning": "refreshment"
                 }
               ]
             }
@@ -2287,8 +2287,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Alto",
                   "lemma": "alto",
-                  "pos": "noun",
-                  "meaning": "tall / high"
+                  "pos": "adjective",
+                  "meaning": "high"
                 }
               ]
             }
@@ -2315,7 +2315,7 @@ export const butterflyAct1: Act = {
                   "word": "bello",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / handsome"
+                  "meaning": "beautiful"
                 }
               ]
             }
@@ -2347,7 +2347,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "mare",
                   "lemma": "mare",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "sea"
                 },
                 {
@@ -2360,7 +2360,7 @@ export const butterflyAct1: Act = {
                   "word": "porto",
                   "lemma": "porto",
                   "pos": "noun",
-                  "meaning": "carry"
+                  "meaning": "harbor"
                 }
               ]
             }
@@ -2417,7 +2417,7 @@ export const butterflyAct1: Act = {
                   "word": "bacchetta",
                   "lemma": "bacchetta",
                   "pos": "noun",
-                  "meaning": "rod, stick / drumstick"
+                  "meaning": "wand"
                 }
               ]
             }
@@ -2509,20 +2509,20 @@ export const butterflyAct1: Act = {
                 {
                   "word": "mese",
                   "lemma": "mese",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "month"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "rescindere",
                   "lemma": "rescindere",
                   "pos": "verb",
-                  "meaning": "to cut, to tear apart / to rescind, to annul"
+                  "meaning": "cancel"
                 },
                 {
                   "word": "i",
@@ -2565,7 +2565,7 @@ export const butterflyAct1: Act = {
                   "word": "paese",
                   "lemma": "paese",
                   "pos": "noun",
-                  "meaning": "town / country"
+                  "meaning": "country"
                 },
                 {
                   "word": "elastici",
@@ -2582,8 +2582,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "par",
                   "lemma": "par",
-                  "pos": "preposition",
-                  "meaning": "seems / appears / equal"
+                  "pos": "adjective",
+                  "meaning": "equal (del par)"
                 },
                 {
                   "word": "case",
@@ -2600,7 +2600,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "contratti",
                   "lemma": "contratto",
-                  "pos": "adjective",
+                  "pos": "noun",
                   "meaning": "contracts"
                 }
               ]
@@ -2637,8 +2637,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "esperto",
                   "lemma": "esperto",
-                  "pos": "verb",
-                  "meaning": "expert"
+                  "pos": "adjective",
+                  "meaning": "savvy"
                 },
                 {
                   "word": "ne",
@@ -2670,8 +2670,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Certo",
                   "lemma": "certo",
-                  "pos": "noun",
-                  "meaning": "certain / sure"
+                  "pos": "adverb",
+                  "meaning": "of course"
                 }
               ]
             }
@@ -2710,14 +2710,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "facile",
                   "lemma": "facile",
-                  "pos": "verb",
-                  "meaning": "easy"
+                  "pos": "adjective",
+                  "meaning": "easygoing"
                 },
                 {
                   "word": "vangelo",
                   "lemma": "vangelo",
                   "pos": "noun",
-                  "meaning": "gospel / gospel truth"
+                  "meaning": "gospel"
                 }
               ]
             }
@@ -2792,14 +2792,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "facile",
                   "lemma": "facile",
-                  "pos": "verb",
-                  "meaning": "easy"
+                  "pos": "adjective",
+                  "meaning": "easygoing"
                 },
                 {
                   "word": "vangelo",
                   "lemma": "vangelo",
                   "pos": "noun",
-                  "meaning": "gospel / gospel truth"
+                  "meaning": "gospel"
                 },
                 {
                   "word": "che",
@@ -2828,8 +2828,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "vaga",
                   "lemma": "vaga",
-                  "pos": "verb",
-                  "meaning": "vague"
+                  "pos": "adjective",
+                  "meaning": "carefree"
                 }
               ]
             },
@@ -2847,8 +2847,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "pronoun",
+                  "meaning": "that"
                 },
                 {
                   "word": "intristisce",
@@ -2884,14 +2884,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Vinto",
                   "lemma": "vinto",
-                  "pos": "noun",
-                  "meaning": "vanquished / defeated"
+                  "pos": "adjective",
+                  "meaning": "defeated"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "himself"
                 },
                 {
                   "word": "tuffa",
@@ -2903,19 +2903,19 @@ export const butterflyAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "sorte",
                   "lemma": "sorte",
                   "pos": "noun",
-                  "meaning": "fate / lot"
+                  "meaning": "luck"
                 },
                 {
                   "word": "racciuffa",
                   "lemma": "racciuffa",
-                  "pos": "noun",
-                  "meaning": "picks up"
+                  "pos": "verb",
+                  "meaning": "grabs again"
                 }
               ]
             },
@@ -2940,19 +2940,19 @@ export const butterflyAct1: Act = {
                   "word": "talento",
                   "lemma": "talento",
                   "pos": "noun",
-                  "meaning": "wish, will, desire, longing / inclination, tendency"
+                  "meaning": "whim"
                 },
                 {
                   "word": "fa",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "does / makes"
+                  "meaning": "follows"
                 },
                 {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "ogni",
@@ -2983,13 +2983,13 @@ export const butterflyAct1: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "myself"
                 },
                 {
                   "word": "sposo",
                   "lemma": "sposo",
-                  "pos": "noun",
-                  "meaning": "groom / husband"
+                  "pos": "verb",
+                  "meaning": "I am marrying"
                 },
                 {
                   "word": "all",
@@ -3007,7 +3007,7 @@ export const butterflyAct1: Act = {
                   "word": "giapponese",
                   "lemma": "giapponese",
                   "pos": "adjective",
-                  "meaning": "Japanese / stubborn"
+                  "meaning": "Japanese"
                 }
               ]
             },
@@ -3044,8 +3044,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Salvo",
                   "lemma": "salvo",
-                  "pos": "noun",
-                  "meaning": "safe / except"
+                  "pos": "preposition",
+                  "meaning": "except"
                 },
                 {
                   "word": "a",
@@ -3057,7 +3057,7 @@ export const butterflyAct1: Act = {
                   "word": "prosciogliermi",
                   "lemma": "prosciogliere",
                   "pos": "verb",
-                  "meaning": "to acquit, absolve / to release (mi: me)"
+                  "meaning": "free myself"
                 },
                 {
                   "word": "ogni",
@@ -3068,7 +3068,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "mese",
                   "lemma": "mese",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "month"
                 }
               ]
@@ -3099,14 +3099,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "facile",
                   "lemma": "facile",
-                  "pos": "verb",
-                  "meaning": "easy"
+                  "pos": "adjective",
+                  "meaning": "easygoing"
                 },
                 {
                   "word": "vangelo",
                   "lemma": "vangelo",
                   "pos": "noun",
-                  "meaning": "gospel / gospel truth"
+                  "meaning": "gospel"
                 }
               ]
             }
@@ -3207,7 +3207,7 @@ export const butterflyAct1: Act = {
                   "word": "sposa",
                   "lemma": "sposa",
                   "pos": "noun",
-                  "meaning": "bride / wife"
+                  "meaning": "bride"
                 }
               ]
             }
@@ -3234,7 +3234,7 @@ export const butterflyAct1: Act = {
                   "word": "ghirlanda",
                   "lemma": "ghirlanda",
                   "pos": "noun",
-                  "meaning": "garland / wreath"
+                  "meaning": "garland"
                 },
                 {
                   "word": "di",
@@ -3276,14 +3276,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "dai",
                   "lemma": "dai",
-                  "pos": "noun",
-                  "meaning": "givest"
+                  "pos": "preposition",
+                  "meaning": "with"
                 },
                 {
                   "word": "raggi",
                   "lemma": "raggio",
                   "pos": "noun",
-                  "meaning": "rays / beams of light"
+                  "meaning": "rays"
                 },
                 {
                   "word": "d",
@@ -3325,8 +3325,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "sol",
                   "lemma": "sol",
-                  "pos": "noun",
-                  "meaning": "only / sun"
+                  "pos": "adverb",
+                  "meaning": "only"
                 },
                 {
                   "word": "cento",
@@ -3363,7 +3363,7 @@ export const butterflyAct1: Act = {
                   "word": "Grazia",
                   "lemma": "grazia",
                   "pos": "noun",
-                  "meaning": "favor / grace"
+                  "meaning": "Grace"
                 },
                 {
                   "word": "mi",
@@ -3374,8 +3374,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "comanda",
                   "lemma": "comanda",
-                  "pos": "noun",
-                  "meaning": "order"
+                  "pos": "verb",
+                  "meaning": "commands"
                 }
               ]
             },
@@ -3412,7 +3412,7 @@ export const butterflyAct1: Act = {
                   "word": "assortimento",
                   "lemma": "assortimento",
                   "pos": "noun",
-                  "meaning": "assortment, range, array, selection, choice, mixed bag"
+                  "meaning": "assortment"
                 }
               ]
             }
@@ -3436,14 +3436,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "viva",
                   "lemma": "viva",
-                  "pos": "interjection",
-                  "meaning": "long live! / hurrah!"
+                  "pos": "adjective",
+                  "meaning": "lively"
                 },
                 {
                   "word": "impazienza",
                   "lemma": "impazienza",
                   "pos": "noun",
-                  "meaning": "impatience, eagerness, anxiety"
+                  "meaning": "impatience"
                 },
                 {
                   "word": "allontanandosi",
@@ -3474,7 +3474,7 @@ export const butterflyAct1: Act = {
                   "word": "Goro",
                   "lemma": "Goro",
                   "pos": "noun",
-                  "meaning": "Goro (nakodo / marriage broker)"
+                  "meaning": "Goro"
                 }
               ]
             },
@@ -3487,25 +3487,25 @@ export const butterflyAct1: Act = {
                   "word": "Goro",
                   "lemma": "Goro",
                   "pos": "noun",
-                  "meaning": "Goro (nakodo / marriage broker)"
+                  "meaning": "Goro"
                 },
                 {
                   "word": "corre",
                   "lemma": "corre",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "runs"
                 },
                 {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "to"
                 },
                 {
                   "word": "fondo",
                   "lemma": "fondo",
                   "pos": "noun",
-                  "meaning": "bottom / deep"
+                  "meaning": "back"
                 },
                 {
                   "word": "e",
@@ -3535,7 +3535,7 @@ export const butterflyAct1: Act = {
                   "word": "colle",
                   "lemma": "colle",
                   "pos": "noun",
-                  "meaning": "with-the"
+                  "meaning": "hill"
                 }
               ]
             }
@@ -3553,14 +3553,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Quale",
                   "lemma": "quale",
-                  "pos": "noun",
-                  "meaning": "which / what"
+                  "pos": "adjective",
+                  "meaning": "what a"
                 },
                 {
                   "word": "smania",
                   "lemma": "smaniare",
-                  "pos": "verb",
-                  "meaning": "frets / is agitated / craves"
+                  "pos": "noun",
+                  "meaning": "frenzy"
                 },
                 {
                   "word": "vi",
@@ -3571,8 +3571,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "prende",
                   "lemma": "prende",
-                  "pos": "noun",
-                  "meaning": "takes"
+                  "pos": "verb",
+                  "meaning": "seizes"
                 }
               ]
             },
@@ -3591,13 +3591,13 @@ export const butterflyAct1: Act = {
                   "word": "addirittura",
                   "lemma": "addirittura",
                   "pos": "adverb",
-                  "meaning": "even / directly"
+                  "meaning": "actually"
                 },
                 {
                   "word": "cotto",
                   "lemma": "cotto",
-                  "pos": "noun",
-                  "meaning": "cooked / infatuated"
+                  "pos": "adjective",
+                  "meaning": "smitten"
                 }
               ]
             }
@@ -3659,19 +3659,19 @@ export const butterflyAct1: Act = {
                   "word": "grado",
                   "lemma": "grado",
                   "pos": "noun",
-                  "meaning": "pleasure / rank / degree"
+                  "meaning": "degree"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "cottura",
                   "lemma": "cottura",
                   "pos": "noun",
-                  "meaning": "cooking, baking, burning, firing"
+                  "meaning": "cooking"
                 }
               ]
             },
@@ -3696,7 +3696,7 @@ export const butterflyAct1: Act = {
                   "word": "grillo",
                   "lemma": "grillo",
                   "pos": "noun",
-                  "meaning": "cricket / whim"
+                  "meaning": "whim"
                 },
                 {
                   "word": "dir",
@@ -3726,8 +3726,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Certo",
                   "lemma": "certo",
-                  "pos": "noun",
-                  "meaning": "certain / sure"
+                  "pos": "adverb",
+                  "meaning": "certainly"
                 },
                 {
                   "word": "costei",
@@ -3776,12 +3776,12 @@ export const butterflyAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "invescato",
                   "lemma": "invescare",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "ensnared"
                 }
               ]
@@ -3795,25 +3795,25 @@ export const butterflyAct1: Act = {
                   "word": "Lieve",
                   "lemma": "lieve",
                   "pos": "adjective",
-                  "meaning": "light / delicate"
+                  "meaning": "delicate"
                 },
                 {
                   "word": "qual",
                   "lemma": "qual",
-                  "pos": "noun",
-                  "meaning": "what / which"
+                  "pos": "conjunction",
+                  "meaning": "as"
                 },
                 {
                   "word": "tenue",
                   "lemma": "tenue",
                   "pos": "adjective",
-                  "meaning": "soft / feeble"
+                  "meaning": "thin"
                 },
                 {
                   "word": "vetro",
                   "lemma": "vetro",
                   "pos": "noun",
-                  "meaning": "glass / object made of glass"
+                  "meaning": "glass"
                 },
                 {
                   "word": "soffiato",
@@ -3838,7 +3838,7 @@ export const butterflyAct1: Act = {
                   "word": "statura",
                   "lemma": "statura",
                   "pos": "noun",
-                  "meaning": "height, size, stature"
+                  "meaning": "stature"
                 },
                 {
                   "word": "al",
@@ -3850,7 +3850,7 @@ export const butterflyAct1: Act = {
                   "word": "portamento",
                   "lemma": "portamento",
                   "pos": "noun",
-                  "meaning": "bearing, carriage, deportment"
+                  "meaning": "bearing"
                 }
               ]
             },
@@ -3869,13 +3869,13 @@ export const butterflyAct1: Act = {
                   "word": "figura",
                   "lemma": "figura",
                   "pos": "noun",
-                  "meaning": "figure / illustration"
+                  "meaning": "figure"
                 },
                 {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "from"
                 },
                 {
                   "word": "paravento",
@@ -3912,25 +3912,25 @@ export const butterflyAct1: Act = {
                   "word": "lucido",
                   "lemma": "lucido",
                   "pos": "adjective",
-                  "meaning": "bright, shiny, glossy / lucid"
+                  "meaning": "glossy"
                 },
                 {
                   "word": "fondo",
                   "lemma": "fondo",
                   "pos": "noun",
-                  "meaning": "bottom / deep"
+                  "meaning": "background"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / from"
+                  "meaning": "of"
                 },
                 {
                   "word": "lacca",
                   "lemma": "lacca",
                   "pos": "noun",
-                  "meaning": "hole, pit"
+                  "meaning": "lacquer"
                 }
               ]
             },
@@ -3954,20 +3954,20 @@ export const butterflyAct1: Act = {
                 {
                   "word": "subito",
                   "lemma": "subito",
-                  "pos": "noun",
-                  "meaning": "immediately / at once"
+                  "pos": "adjective",
+                  "meaning": "sudden"
                 },
                 {
                   "word": "mo",
                   "lemma": "mo",
                   "pos": "noun",
-                  "meaning": "a surname"
+                  "meaning": "mo(tion) (moto)"
                 },
                 {
                   "word": "to",
                   "lemma": "to",
-                  "pos": "interjection",
-                  "meaning": "look! / well well! / take that!"
+                  "pos": "noun",
+                  "meaning": "(mo)tion (moto)"
                 },
                 {
                   "word": "si",
@@ -3991,8 +3991,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "qual",
                   "lemma": "qual",
-                  "pos": "noun",
-                  "meaning": "what / which"
+                  "pos": "conjunction",
+                  "meaning": "like"
                 },
                 {
                   "word": "farfalletta",
@@ -4015,8 +4015,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "posa",
                   "lemma": "posa",
-                  "pos": "noun",
-                  "meaning": "rests / poses"
+                  "pos": "verb",
+                  "meaning": "alights"
                 }
               ]
             },
@@ -4034,14 +4034,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "tal",
                   "lemma": "tal",
-                  "pos": "noun",
-                  "meaning": "such a one / someone"
+                  "pos": "adjective",
+                  "meaning": "such"
                 },
                 {
                   "word": "grazietta",
                   "lemma": "grazietta",
                   "pos": "noun",
-                  "meaning": "thank you"
+                  "meaning": "grace"
                 },
                 {
                   "word": "silenziosa",
@@ -4066,7 +4066,7 @@ export const butterflyAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "rincorrerla",
@@ -4078,7 +4078,7 @@ export const butterflyAct1: Act = {
                   "word": "furor",
                   "lemma": "furor",
                   "pos": "noun",
-                  "meaning": "fury / rage"
+                  "meaning": "passion"
                 },
                 {
                   "word": "m",
@@ -4108,8 +4108,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "pure",
                   "lemma": "pure",
-                  "pos": "noun",
-                  "meaning": "also / yet / pure"
+                  "pos": "adverb",
+                  "meaning": "even"
                 },
                 {
                   "word": "in",
@@ -4121,7 +4121,7 @@ export const butterflyAct1: Act = {
                   "word": "frangerne",
                   "lemma": "frangere",
                   "pos": "verb",
-                  "meaning": "to break / to press or crush (ne: of it / of them)"
+                  "meaning": "crush"
                 },
                 {
                   "word": "dovessi",
@@ -4183,14 +4183,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Consolato",
                   "lemma": "consolare",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "Consulate"
                 },
                 {
                   "word": "sen",
                   "lemma": "sen",
-                  "pos": "noun",
-                  "meaning": "breast / bosom (or se ne)"
+                  "pos": "pronoun",
+                  "meaning": "along (se ne)"
                 },
                 {
                   "word": "venne",
@@ -4208,7 +4208,7 @@ export const butterflyAct1: Act = {
                   "word": "visitar",
                   "lemma": "visitare",
                   "pos": "verb",
-                  "meaning": "to visit / to examine"
+                  "meaning": "visit"
                 }
               ]
             },
@@ -4281,8 +4281,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "sua",
                   "lemma": "sua",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "her"
                 },
                 {
                   "word": "voce",
@@ -4318,7 +4318,7 @@ export const butterflyAct1: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "my"
                 },
                 {
                   "word": "colpì",
@@ -4336,8 +4336,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Certo",
                   "lemma": "certo",
-                  "pos": "noun",
-                  "meaning": "certain / sure"
+                  "pos": "adverb",
+                  "meaning": "surely"
                 },
                 {
                   "word": "quando",
@@ -4354,8 +4354,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "sincer",
                   "lemma": "sincer",
-                  "pos": "noun",
-                  "meaning": "sincerely"
+                  "pos": "adjective",
+                  "meaning": "sincere"
                 },
                 {
                   "word": "l",
@@ -4372,14 +4372,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "parla",
                   "lemma": "parla",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "speaks"
                 },
                 {
                   "word": "così",
                   "lemma": "così",
-                  "pos": "noun",
-                  "meaning": "so / thus"
+                  "pos": "adverb",
+                  "meaning": "like that"
                 }
               ]
             },
@@ -4397,14 +4397,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "gran",
                   "lemma": "gran",
-                  "pos": "noun",
-                  "meaning": "great / big"
+                  "pos": "adjective",
+                  "meaning": "great"
                 },
                 {
                   "word": "peccato",
                   "lemma": "peccato",
                   "pos": "noun",
-                  "meaning": "sin / pity"
+                  "meaning": "sin"
                 },
                 {
                   "word": "le",
@@ -4421,7 +4421,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "ali",
                   "lemma": "ali",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "wings"
                 },
                 {
@@ -4447,7 +4447,7 @@ export const butterflyAct1: Act = {
                   "word": "desolar",
                   "lemma": "desolare",
                   "pos": "verb",
-                  "meaning": "to distress or dishearten / to desolate or devastate"
+                  "meaning": "break"
                 },
                 {
                   "word": "forse",
@@ -4465,7 +4465,7 @@ export const butterflyAct1: Act = {
                   "word": "credulo",
                   "lemma": "credulo",
                   "pos": "adjective",
-                  "meaning": "credulous, gullible, naive"
+                  "meaning": "trusting"
                 },
                 {
                   "word": "cuor",
@@ -4502,7 +4502,7 @@ export const butterflyAct1: Act = {
                   "word": "garbato",
                   "lemma": "garbato",
                   "pos": "adjective",
-                  "meaning": "courteous, polite / kind"
+                  "meaning": "polite"
                 },
                 {
                   "word": "quetatevi",
@@ -4514,7 +4514,7 @@ export const butterflyAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one"
                 },
                 {
                   "word": "sa",
@@ -4557,13 +4557,13 @@ export const butterflyAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "flebile",
                   "lemma": "flebile",
                   "pos": "adjective",
-                  "meaning": "tearful, sorrowful, lachrymose"
+                  "meaning": "melancholy"
                 },
                 {
                   "word": "umor",
@@ -4599,14 +4599,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "gran",
                   "lemma": "gran",
-                  "pos": "noun",
-                  "meaning": "great / big"
+                  "pos": "adjective",
+                  "meaning": "great"
                 },
                 {
                   "word": "male",
                   "lemma": "male",
                   "pos": "noun",
-                  "meaning": "badly / evil"
+                  "meaning": "harm"
                 },
                 {
                   "word": "s",
@@ -4624,7 +4624,7 @@ export const butterflyAct1: Act = {
                   "word": "vo",
                   "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "I go"
+                  "meaning": "I want (voglio)"
                 },
                 {
                   "word": "quell",
@@ -4649,7 +4649,7 @@ export const butterflyAct1: Act = {
                   "word": "drizzare",
                   "lemma": "drizzare",
                   "pos": "verb",
-                  "meaning": "to straighten / to erect"
+                  "meaning": "guide"
                 },
                 {
                   "word": "ai",
@@ -4703,14 +4703,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "gran",
                   "lemma": "gran",
-                  "pos": "noun",
-                  "meaning": "great / big"
+                  "pos": "adjective",
+                  "meaning": "great"
                 },
                 {
                   "word": "peccato",
                   "lemma": "peccato",
                   "pos": "noun",
-                  "meaning": "sin / pity"
+                  "meaning": "sin"
                 }
               ]
             },
@@ -4728,14 +4728,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "divina",
                   "lemma": "divina",
-                  "pos": "verb",
+                  "pos": "adjective",
                   "meaning": "divine"
                 },
                 {
                   "word": "mite",
                   "lemma": "mite",
-                  "pos": "verb",
-                  "meaning": "mild"
+                  "pos": "adjective",
+                  "meaning": "gentle"
                 },
                 {
                   "word": "vocina",
@@ -4784,7 +4784,7 @@ export const butterflyAct1: Act = {
                   "word": "dolor",
                   "lemma": "dolore",
                   "pos": "noun",
-                  "meaning": "ache, pain / sorrow, grief"
+                  "meaning": "sorrow"
                 }
               ]
             }
@@ -4826,7 +4826,7 @@ export const butterflyAct1: Act = {
                   "word": "Un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "an"
                 },
                 {
                   "word": "altro",
@@ -4838,7 +4838,7 @@ export const butterflyAct1: Act = {
                   "word": "bicchiere",
                   "lemma": "bicchiere",
                   "pos": "noun",
-                  "meaning": "glass / goblet"
+                  "meaning": "glass"
                 }
               ]
             }
@@ -4877,7 +4877,7 @@ export const butterflyAct1: Act = {
                   "word": "famiglia",
                   "lemma": "famiglia",
                   "pos": "noun",
-                  "meaning": "family / household"
+                  "meaning": "family"
                 },
                 {
                   "word": "lontana",
@@ -4922,19 +4922,19 @@ export const butterflyAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "on"
                 },
                 {
                   "word": "cui",
                   "lemma": "cui",
-                  "pos": "noun",
-                  "meaning": "whom / whose"
+                  "pos": "pronoun",
+                  "meaning": "which"
                 },
                 {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "myself"
                 },
                 {
                   "word": "sposerò",
@@ -4971,7 +4971,7 @@ export const butterflyAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "una",
@@ -4982,20 +4982,20 @@ export const butterflyAct1: Act = {
                 {
                   "word": "vera",
                   "lemma": "vera",
-                  "pos": "noun",
-                  "meaning": "true / real (fem.)"
+                  "pos": "adjective",
+                  "meaning": "real"
                 },
                 {
                   "word": "sposa",
                   "lemma": "sposa",
                   "pos": "noun",
-                  "meaning": "bride / wife"
+                  "meaning": "bride"
                 },
                 {
                   "word": "americana",
                   "lemma": "americano",
-                  "pos": "noun",
-                  "meaning": "female equivalent of americano; female American"
+                  "pos": "adjective",
+                  "meaning": "American"
                 }
               ]
             }
@@ -5015,14 +5015,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "interjection",
+                  "meaning": "there!"
                 },
                 {
                   "word": "Son",
                   "lemma": "son",
-                  "pos": "noun",
-                  "meaning": "am / are"
+                  "pos": "verb",
+                  "meaning": "have"
                 },
                 {
                   "word": "giunte",
@@ -5039,8 +5039,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "sommo",
                   "lemma": "sommo",
-                  "pos": "adjective",
-                  "meaning": "highest / greatest"
+                  "pos": "noun",
+                  "meaning": "top"
                 },
                 {
                   "word": "del",
@@ -5052,7 +5052,7 @@ export const butterflyAct1: Act = {
                   "word": "pendio",
                   "lemma": "pendio",
                   "pos": "noun",
-                  "meaning": "slope, slant / pitched roof"
+                  "meaning": "slope"
                 }
               ]
             },
@@ -5083,24 +5083,24 @@ export const butterflyAct1: Act = {
                   "word": "sciame",
                   "lemma": "sciame",
                   "pos": "noun",
-                  "meaning": "swarm / crowd"
+                  "meaning": "swarm"
                 },
                 {
                   "word": "qual",
                   "lemma": "qual",
-                  "pos": "noun",
-                  "meaning": "what / which"
+                  "pos": "conjunction",
+                  "meaning": "like"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "vento",
                   "lemma": "vento",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "wind"
                 },
                 {
@@ -5235,7 +5235,7 @@ export const butterflyAct1: Act = {
                   "word": "cielo",
                   "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "heaven / sky"
+                  "meaning": "sky"
                 },
                 {
                   "word": "Quanto",
@@ -5266,7 +5266,7 @@ export const butterflyAct1: Act = {
                   "word": "cielo",
                   "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "heaven / sky"
+                  "meaning": "sky"
                 },
                 {
                   "word": "Quanto",
@@ -5298,20 +5298,20 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Ancora",
                   "lemma": "ancora",
-                  "pos": "noun",
-                  "meaning": "still / again / yet"
+                  "pos": "adverb",
+                  "meaning": "more"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "particle",
-                  "meaning": "a / an"
+                  "pos": "adjective",
+                  "meaning": "one"
                 },
                 {
                   "word": "passo",
                   "lemma": "passo",
                   "pos": "noun",
-                  "meaning": "step / pace"
+                  "meaning": "step"
                 },
                 {
                   "word": "or",
@@ -5397,8 +5397,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "interjection",
+                  "meaning": "here is"
                 },
                 {
                   "word": "la",
@@ -5410,7 +5410,7 @@ export const butterflyAct1: Act = {
                   "word": "vetta",
                   "lemma": "vetta",
                   "pos": "noun",
-                  "meaning": "top, summit, crown / peak, high point"
+                  "meaning": "summit"
                 }
               ]
             },
@@ -5423,13 +5423,13 @@ export const butterflyAct1: Act = {
                   "word": "Guarda",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "look! / he looks"
+                  "meaning": "look"
                 },
                 {
                   "word": "guarda",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "look! / he looks"
+                  "meaning": "look"
                 },
                 {
                   "word": "quanti",
@@ -5441,7 +5441,7 @@ export const butterflyAct1: Act = {
                   "word": "fior",
                   "lemma": "fior",
                   "pos": "noun",
-                  "meaning": "flower / bloom"
+                  "meaning": "flowers"
                 }
               ]
             }
@@ -5475,7 +5475,7 @@ export const butterflyAct1: Act = {
                   "word": "cielo",
                   "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "heaven / sky"
+                  "meaning": "sky"
                 },
                 {
                   "word": "Quanto",
@@ -5511,14 +5511,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "allegro",
                   "lemma": "allegro",
-                  "pos": "noun",
-                  "meaning": "cheerful / merry"
+                  "pos": "adjective",
+                  "meaning": "joyful"
                 },
                 {
                   "word": "cinguettar",
                   "lemma": "cinguettar",
                   "pos": "noun",
-                  "meaning": "to chirp / twitter"
+                  "meaning": "chirping"
                 },
                 {
                   "word": "di",
@@ -5566,7 +5566,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "fanciulla",
                   "lemma": "fanciulla",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "girl"
                 },
                 {
@@ -5578,7 +5578,7 @@ export const butterflyAct1: Act = {
                 {
                   "word": "lieta",
                   "lemma": "lieta",
-                  "pos": "verb",
+                  "pos": "adjective",
                   "meaning": "happy"
                 },
                 {
@@ -5596,8 +5596,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "anzi",
                   "lemma": "anzi",
-                  "pos": "noun",
-                  "meaning": "rather / on the contrary"
+                  "pos": "adverb",
+                  "meaning": "indeed"
                 },
                 {
                   "word": "del",
@@ -5633,8 +5633,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "son",
                   "lemma": "son",
-                  "pos": "noun",
-                  "meaning": "am / are"
+                  "pos": "verb",
+                  "meaning": "am"
                 },
                 {
                   "word": "venuta",
@@ -5652,7 +5652,7 @@ export const butterflyAct1: Act = {
                   "word": "richiamo",
                   "lemma": "richiamo",
                   "pos": "noun",
-                  "meaning": "call / recall"
+                  "meaning": "call"
                 },
                 {
                   "word": "d",
@@ -5738,7 +5738,7 @@ export const butterflyAct1: Act = {
                   "word": "bene",
                   "lemma": "bene",
                   "pos": "noun",
-                  "meaning": "well / good"
+                  "meaning": "blessing"
                 },
                 {
                   "word": "di",
@@ -5749,8 +5749,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "chi",
                   "lemma": "chi",
-                  "pos": "noun",
-                  "meaning": "who / whoever"
+                  "pos": "pronoun",
+                  "meaning": "who"
                 },
                 {
                   "word": "vive",
@@ -5773,8 +5773,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "chi",
                   "lemma": "chi",
-                  "pos": "noun",
-                  "meaning": "who / whoever"
+                  "pos": "pronoun",
+                  "meaning": "who"
                 },
                 {
                   "word": "muor",
@@ -5804,8 +5804,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "son",
                   "lemma": "son",
-                  "pos": "noun",
-                  "meaning": "am / are"
+                  "pos": "verb",
+                  "meaning": "am"
                 },
                 {
                   "word": "venuta",
@@ -5823,7 +5823,7 @@ export const butterflyAct1: Act = {
                   "word": "richiamo",
                   "lemma": "richiamo",
                   "pos": "noun",
-                  "meaning": "call / recall"
+                  "meaning": "call"
                 },
                 {
                   "word": "d",
@@ -5854,7 +5854,7 @@ export const butterflyAct1: Act = {
                   "word": "richiamo",
                   "lemma": "richiamo",
                   "pos": "noun",
-                  "meaning": "call / recall"
+                  "meaning": "call"
                 },
                 {
                   "word": "d",
@@ -5878,8 +5878,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "son",
                   "lemma": "son",
-                  "pos": "noun",
-                  "meaning": "am / are"
+                  "pos": "verb",
+                  "meaning": "am"
                 },
                 {
                   "word": "venuta",
@@ -5897,7 +5897,7 @@ export const butterflyAct1: Act = {
                   "word": "richiamo",
                   "lemma": "richiamo",
                   "pos": "noun",
-                  "meaning": "call / recall"
+                  "meaning": "call"
                 },
                 {
                   "word": "d",
@@ -5948,7 +5948,7 @@ export const butterflyAct1: Act = {
                   "word": "fior",
                   "lemma": "fior",
                   "pos": "noun",
-                  "meaning": "flower / bloom"
+                  "meaning": "flowers"
                 },
                 {
                   "word": "Quanto",
@@ -5979,7 +5979,7 @@ export const butterflyAct1: Act = {
                   "word": "cielo",
                   "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "heaven / sky"
+                  "meaning": "sky"
                 },
                 {
                   "word": "Quanti",
@@ -5991,7 +5991,7 @@ export const butterflyAct1: Act = {
                   "word": "fior",
                   "lemma": "fior",
                   "pos": "noun",
-                  "meaning": "flower / bloom"
+                  "meaning": "flowers"
                 }
               ]
             },
@@ -6046,7 +6046,7 @@ export const butterflyAct1: Act = {
                   "word": "dolce",
                   "lemma": "dolce",
                   "pos": "adjective",
-                  "meaning": "sweet / tender"
+                  "meaning": "sweet"
                 },
                 {
                   "word": "amica",
@@ -6070,20 +6070,20 @@ export const butterflyAct1: Act = {
                 {
                   "word": "pria",
                   "lemma": "pria",
-                  "pos": "noun",
-                  "meaning": "before / first"
+                  "pos": "adverb",
+                  "meaning": "before"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "varcar",
                   "lemma": "varcare",
                   "pos": "verb",
-                  "meaning": "to cross, pass / to exceed, overstep"
+                  "meaning": "crossing"
                 },
                 {
                   "word": "la",
@@ -6137,8 +6137,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "mira",
                   "lemma": "mira",
-                  "pos": "noun",
-                  "meaning": "aim / goal / behold"
+                  "pos": "verb",
+                  "meaning": "gaze at"
                 },
                 {
                   "word": "le",
@@ -6186,8 +6186,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "mira",
                   "lemma": "mira",
-                  "pos": "noun",
-                  "meaning": "aim / goal / behold"
+                  "pos": "verb",
+                  "meaning": "look at"
                 },
                 {
                   "word": "quanto",
@@ -6199,7 +6199,7 @@ export const butterflyAct1: Act = {
                   "word": "cielo",
                   "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "heaven / sky"
+                  "meaning": "sky"
                 },
                 {
                   "word": "quanti",
@@ -6278,7 +6278,7 @@ export const butterflyAct1: Act = {
                   "word": "dolce",
                   "lemma": "dolce",
                   "pos": "adjective",
-                  "meaning": "sweet / tender"
+                  "meaning": "sweet"
                 },
                 {
                   "word": "amica",
@@ -6302,20 +6302,20 @@ export const butterflyAct1: Act = {
                 {
                   "word": "pria",
                   "lemma": "pria",
-                  "pos": "noun",
-                  "meaning": "before / first"
+                  "pos": "adverb",
+                  "meaning": "before"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "varcar",
                   "lemma": "varcare",
                   "pos": "verb",
-                  "meaning": "to cross, pass / to exceed, overstep"
+                  "meaning": "crossing"
                 },
                 {
                   "word": "la",
@@ -6352,7 +6352,7 @@ export const butterflyAct1: Act = {
                   "word": "guarda",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "look! / he looks"
+                  "meaning": "look at"
                 },
                 {
                   "word": "le",
@@ -6434,13 +6434,13 @@ export const butterflyAct1: Act = {
                   "word": "Pinkerton",
                   "lemma": "Pinkerton",
                   "pos": "noun",
-                  "meaning": "B. F. Pinkerton (Lieutenant in the US Navy)"
+                  "meaning": "Pinkerton"
                 },
                 {
                   "word": "Giù",
                   "lemma": "giù",
-                  "pos": "noun",
-                  "meaning": "down / below"
+                  "pos": "adverb",
+                  "meaning": "down"
                 }
               ]
             }
@@ -6460,8 +6460,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Giù",
                   "lemma": "giù",
-                  "pos": "noun",
-                  "meaning": "down / below"
+                  "pos": "adverb",
+                  "meaning": "down"
                 }
               ]
             }
@@ -6491,7 +6491,7 @@ export const butterflyAct1: Act = {
                   "word": "Riverenza",
                   "lemma": "riverenza",
                   "pos": "noun",
-                  "meaning": "reverence, respect / bow"
+                  "meaning": "bow"
                 }
               ]
             }
@@ -6529,8 +6529,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "dura",
                   "lemma": "dura",
-                  "pos": "noun",
-                  "meaning": "hard / harsh / lasts"
+                  "pos": "adjective",
+                  "meaning": "hard"
                 },
                 {
                   "word": "la",
@@ -6542,7 +6542,7 @@ export const butterflyAct1: Act = {
                   "word": "scalata",
                   "lemma": "scalata",
                   "pos": "noun",
-                  "meaning": "scaling, climbing / climb"
+                  "meaning": "climb"
                 }
               ]
             }
@@ -6561,7 +6561,7 @@ export const butterflyAct1: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "for"
                 },
                 {
                   "word": "una",
@@ -6573,13 +6573,13 @@ export const butterflyAct1: Act = {
                   "word": "sposa",
                   "lemma": "sposa",
                   "pos": "noun",
-                  "meaning": "bride / wife"
+                  "meaning": "bride"
                 },
                 {
                   "word": "costumata",
                   "lemma": "costumato",
-                  "pos": "verb",
-                  "meaning": "costumed"
+                  "pos": "adjective",
+                  "meaning": "well-mannered"
                 },
                 {
                   "word": "più",
@@ -6609,7 +6609,7 @@ export const butterflyAct1: Act = {
                   "word": "impazienza",
                   "lemma": "impazienza",
                   "pos": "noun",
-                  "meaning": "impatience, eagerness, anxiety"
+                  "meaning": "impatience"
                 }
               ]
             }
@@ -6629,8 +6629,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Molto",
                   "lemma": "molto",
-                  "pos": "noun",
-                  "meaning": "much / very"
+                  "pos": "adverb",
+                  "meaning": "very"
                 },
                 {
                   "word": "raro",
@@ -6642,7 +6642,7 @@ export const butterflyAct1: Act = {
                   "word": "complimento",
                   "lemma": "complimento",
                   "pos": "noun",
-                  "meaning": "congratulations / compliment"
+                  "meaning": "compliment"
                 }
               ]
             }
@@ -6674,20 +6674,20 @@ export const butterflyAct1: Act = {
                 {
                   "word": "balli",
                   "lemma": "ballare",
-                  "pos": "verb",
-                  "meaning": "dance"
+                  "pos": "adjective",
+                  "meaning": "finer (belli)"
                 },
                 {
                   "word": "ancor",
                   "lemma": "ancor",
-                  "pos": "noun",
-                  "meaning": "still / again"
+                  "pos": "adverb",
+                  "meaning": "even"
                 },
                 {
                   "word": "ne",
                   "lemma": "ne",
-                  "pos": "noun",
-                  "meaning": "of-it / of-them"
+                  "pos": "pronoun",
+                  "meaning": "of them"
                 },
                 {
                   "word": "so",
@@ -6791,8 +6791,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Grazie",
                   "lemma": "grazie",
-                  "pos": "noun",
-                  "meaning": "thanks / thank you"
+                  "pos": "interjection",
+                  "meaning": "thank you"
                 },
                 {
                   "word": "no",
@@ -6823,13 +6823,13 @@ export const butterflyAct1: Act = {
                   "word": "Butterfly",
                   "lemma": "Butterfly",
                   "pos": "noun",
-                  "meaning": "Madama Butterfly (Cio-Cio-San)"
+                  "meaning": "Butterfly"
                 },
                 {
                   "word": "Bel",
                   "lemma": "bel",
-                  "pos": "noun",
-                  "meaning": "beautiful / fair"
+                  "pos": "adjective",
+                  "meaning": "lovely"
                 },
                 {
                   "word": "nome",
@@ -6846,20 +6846,20 @@ export const butterflyAct1: Act = {
                 {
                   "word": "sta",
                   "lemma": "sta",
-                  "pos": "noun",
-                  "meaning": "stands / stays"
+                  "pos": "verb",
+                  "meaning": "suits"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "meraviglia",
                   "lemma": "meraviglia",
                   "pos": "noun",
-                  "meaning": "wonder / marvel"
+                  "meaning": "wonder (a meraviglia)"
                 }
               ]
             },
@@ -6878,7 +6878,7 @@ export const butterflyAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / from"
+                  "meaning": "from"
                 },
                 {
                   "word": "Nagasaki",
@@ -6917,24 +6917,24 @@ export const butterflyAct1: Act = {
                   "word": "Di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / from"
+                  "meaning": "from"
                 },
                 {
                   "word": "famiglia",
                   "lemma": "famiglia",
                   "pos": "noun",
-                  "meaning": "family / household"
+                  "meaning": "family"
                 },
                 {
                   "word": "assai",
                   "lemma": "assai",
-                  "pos": "noun",
-                  "meaning": "very / much / enough"
+                  "pos": "adverb",
+                  "meaning": "very"
                 },
                 {
                   "word": "prospera",
                   "lemma": "prosperare",
-                  "pos": "verb",
+                  "pos": "adjective",
                   "meaning": "prosperous"
                 },
                 {
@@ -7001,8 +7001,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Nessuno",
                   "lemma": "nessuno",
-                  "pos": "noun",
-                  "meaning": "nobody / no one"
+                  "pos": "pronoun",
+                  "meaning": "no one"
                 },
                 {
                   "word": "confessa",
@@ -7062,8 +7062,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "vagabondo",
                   "lemma": "vagabondo",
-                  "pos": "adjective",
-                  "meaning": "wandering / idle"
+                  "pos": "noun",
+                  "meaning": "vagabond"
                 },
                 {
                   "word": "che",
@@ -7111,14 +7111,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "gran",
                   "lemma": "gran",
-                  "pos": "noun",
-                  "meaning": "great / big"
+                  "pos": "adjective",
+                  "meaning": "noble"
                 },
                 {
                   "word": "prosapia",
                   "lemma": "prosapia",
                   "pos": "noun",
-                  "meaning": "lineage, ancestry"
+                  "meaning": "lineage"
                 }
               ]
             },
@@ -7143,13 +7143,13 @@ export const butterflyAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "ricchezza",
                   "lemma": "ricchezza",
                   "pos": "noun",
-                  "meaning": "richness, wealth"
+                  "meaning": "wealth"
                 }
               ]
             },
@@ -7174,13 +7174,13 @@ export const butterflyAct1: Act = {
                   "word": "turbine",
                   "lemma": "turbine",
                   "pos": "noun",
-                  "meaning": "whirlwind / gust"
+                  "meaning": "whirlwind"
                 },
                 {
                   "word": "rovescia",
                   "lemma": "rovescia",
-                  "pos": "noun",
-                  "meaning": "the part of a garment that is folded towards the outside"
+                  "pos": "verb",
+                  "meaning": "topples"
                 },
                 {
                   "word": "le",
@@ -7229,19 +7229,19 @@ export const butterflyAct1: Act = {
                   "word": "fatto",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "done / made"
+                  "meaning": "became (fare la ghescia)"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "ghescia",
                   "lemma": "ghescia",
                   "pos": "noun",
-                  "meaning": "ghesha"
+                  "meaning": "geisha"
                 }
               ]
             },
@@ -7254,7 +7254,7 @@ export const butterflyAct1: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "sostentarci",
@@ -7338,13 +7338,13 @@ export const butterflyAct1: Act = {
                   "word": "nè",
                   "lemma": "nè",
                   "pos": "conjunction",
-                  "meaning": "misspelling of né"
+                  "meaning": "nor (né)"
                 },
                 {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "myself"
                 },
                 {
                   "word": "adonto",
@@ -7368,8 +7368,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Perché",
                   "lemma": "perché",
-                  "pos": "noun",
-                  "meaning": "why / because"
+                  "pos": "adverb",
+                  "meaning": "why"
                 }
               ]
             },
@@ -7427,19 +7427,19 @@ export const butterflyAct1: Act = {
                   "word": "fare",
                   "lemma": "fare",
                   "pos": "noun",
-                  "meaning": "to do / make"
+                  "meaning": "manner"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "bambola",
                   "lemma": "bambola",
                   "pos": "noun",
-                  "meaning": "doll, dolly / doll"
+                  "meaning": "doll"
                 },
                 {
                   "word": "quando",
@@ -7490,7 +7490,7 @@ export const butterflyAct1: Act = {
                   "word": "ci",
                   "lemma": "ci",
                   "pos": "pronoun",
-                  "meaning": "us / to-us / there"
+                  "meaning": "there"
                 },
                 {
                   "word": "avete",
@@ -7527,7 +7527,7 @@ export const butterflyAct1: Act = {
                   "word": "signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "sir"
                 },
                 {
                   "word": "Ho",
@@ -7539,7 +7539,7 @@ export const butterflyAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "mamma",
@@ -7615,7 +7615,7 @@ export const butterflyAct1: Act = {
                   "word": "torto",
                   "lemma": "torto",
                   "pos": "noun",
-                  "meaning": "wrong / twisted"
+                  "meaning": "disrespect"
                 },
                 {
                   "word": "povera",
@@ -7626,14 +7626,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "molto",
                   "lemma": "molto",
-                  "pos": "noun",
-                  "meaning": "much / very"
+                  "pos": "adverb",
+                  "meaning": "very"
                 },
                 {
                   "word": "anch'essa",
                   "lemma": "anch'essa",
-                  "pos": "noun",
-                  "meaning": "she too / also it"
+                  "pos": "pronoun",
+                  "meaning": "she too"
                 }
               ]
             }
@@ -7816,14 +7816,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "vecchia",
                   "lemma": "vecchia",
-                  "pos": "noun",
-                  "meaning": "old woman / old"
+                  "pos": "adjective",
+                  "meaning": "old"
                 },
                 {
                   "word": "diggià",
                   "lemma": "diggià",
-                  "pos": "noun",
-                  "meaning": "say it"
+                  "pos": "adverb",
+                  "meaning": "already (di già)"
                 }
               ]
             }
@@ -7910,7 +7910,7 @@ export const butterflyAct1: Act = {
                   "word": "giuochi",
                   "lemma": "giuochi",
                   "pos": "noun",
-                  "meaning": "games / tricks"
+                  "meaning": "games"
                 }
               ]
             }
@@ -7941,7 +7941,7 @@ export const butterflyAct1: Act = {
                   "word": "confetti",
                   "lemma": "confetto",
                   "pos": "noun",
-                  "meaning": "candied almonds / sweets"
+                  "meaning": "sweets"
                 }
               ]
             }
@@ -7974,7 +7974,7 @@ export const butterflyAct1: Act = {
                   "word": "Commissario",
                   "lemma": "commissario",
                   "pos": "noun",
-                  "meaning": "commissioner / superintendent"
+                  "meaning": "Commissioner"
                 },
                 {
                   "word": "l",
@@ -7985,8 +7985,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Ufficiale",
                   "lemma": "ufficiale",
-                  "pos": "adjective",
-                  "meaning": "official"
+                  "pos": "noun",
+                  "meaning": "officer"
                 },
                 {
                   "word": "del",
@@ -7998,7 +7998,7 @@ export const butterflyAct1: Act = {
                   "word": "registro",
                   "lemma": "registro",
                   "pos": "noun",
-                  "meaning": "register, book, log, registry, ledger"
+                  "meaning": "registry"
                 },
                 {
                   "word": "i",
@@ -8009,8 +8009,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "congiunti",
                   "lemma": "congiunto",
-                  "pos": "adjective",
-                  "meaning": "joint"
+                  "pos": "noun",
+                  "meaning": "relatives"
                 }
               ]
             }
@@ -8031,13 +8031,13 @@ export const butterflyAct1: Act = {
                   "word": "Fate",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "you do / make"
+                  "meaning": "hurry"
                 },
                 {
                   "word": "presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quickly"
                 }
               ]
             }
@@ -8062,19 +8062,19 @@ export const butterflyAct1: Act = {
                   "word": "burletta",
                   "lemma": "burletta",
                   "pos": "noun",
-                  "meaning": "farce / little jest"
+                  "meaning": "farce"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "sfilata",
                   "lemma": "sfilata",
                   "pos": "noun",
-                  "meaning": "parade / march"
+                  "meaning": "parade"
                 }
               ]
             },
@@ -8092,14 +8092,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "nuova",
                   "lemma": "nuova",
-                  "pos": "noun",
-                  "meaning": "news"
+                  "pos": "adjective",
+                  "meaning": "new"
                 },
                 {
                   "word": "parentela",
                   "lemma": "parentela",
                   "pos": "noun",
-                  "meaning": "relationship / kin, relations; relatives"
+                  "meaning": "in-laws"
                 }
               ]
             },
@@ -8118,25 +8118,25 @@ export const butterflyAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "on"
                 },
                 {
                   "word": "prestito",
                   "lemma": "prestito",
                   "pos": "noun",
-                  "meaning": "loan / loanword"
+                  "meaning": "loan"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "by"
                 },
                 {
                   "word": "mesata",
                   "lemma": "mesata",
                   "pos": "noun",
-                  "meaning": "a month's pay / approximately a month"
+                  "meaning": "month"
                 }
               ]
             }
@@ -8170,7 +8170,7 @@ export const butterflyAct1: Act = {
                   "word": "BUTTERFLY",
                   "lemma": "Butterfly",
                   "pos": "noun",
-                  "meaning": "Madama Butterfly (Cio-Cio-San)"
+                  "meaning": "Butterfly"
                 },
                 {
                   "word": "e",
@@ -8200,8 +8200,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Eccolo",
                   "lemma": "eccolo",
-                  "pos": "noun",
-                  "meaning": "here he is / behold him"
+                  "pos": "interjection",
+                  "meaning": "there he is"
                 },
                 {
                   "word": "là",
@@ -8226,7 +8226,7 @@ export const butterflyAct1: Act = {
                   "word": "Bello",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / handsome"
+                  "meaning": "handsome"
                 },
                 {
                   "word": "non",
@@ -8259,7 +8259,7 @@ export const butterflyAct1: Act = {
                   "word": "Bello",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / handsome"
+                  "meaning": "handsome"
                 },
                 {
                   "word": "è",
@@ -8276,8 +8276,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "non",
@@ -8289,13 +8289,13 @@ export const butterflyAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one"
                 },
                 {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 },
                 {
                   "word": "sognar",
@@ -8337,8 +8337,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "pare",
                   "lemma": "pare",
-                  "pos": "noun",
-                  "meaning": "seems / appears"
+                  "pos": "verb",
+                  "meaning": "looks like"
                 },
                 {
                   "word": "un",
@@ -8374,8 +8374,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "pare",
                   "lemma": "pare",
-                  "pos": "noun",
-                  "meaning": "seems / appears"
+                  "pos": "verb",
+                  "meaning": "looks like"
                 },
                 {
                   "word": "un",
@@ -8444,7 +8444,7 @@ export const butterflyAct1: Act = {
                   "word": "Bello",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / handsome"
+                  "meaning": "handsome"
                 },
                 {
                   "word": "non",
@@ -8476,8 +8476,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Certo",
                   "lemma": "certo",
-                  "pos": "noun",
-                  "meaning": "certain / sure"
+                  "pos": "adverb",
+                  "meaning": "surely"
                 },
                 {
                   "word": "dietro",
@@ -8489,7 +8489,7 @@ export const butterflyAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "quella",
@@ -8501,7 +8501,7 @@ export const butterflyAct1: Act = {
                   "word": "vela",
                   "lemma": "vela",
                   "pos": "noun",
-                  "meaning": "sail / sailing"
+                  "meaning": "sail"
                 },
                 {
                   "word": "di",
@@ -8519,7 +8519,7 @@ export const butterflyAct1: Act = {
                   "word": "pavonazzo",
                   "lemma": "pavonazzo",
                   "pos": "adjective",
-                  "meaning": "dark violet / purple"
+                  "meaning": "peacock-blue"
                 }
               ]
             },
@@ -8544,13 +8544,13 @@ export const butterflyAct1: Act = {
                   "word": "suocera",
                   "lemma": "suocero",
                   "pos": "noun",
-                  "meaning": "female equivalent of suocero: mother-in-law / nagging woman"
+                  "meaning": "mother-in-law"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "herself"
                 },
                 {
                   "word": "cela",
@@ -8577,7 +8577,7 @@ export const butterflyAct1: Act = {
                   "word": "Goro",
                   "lemma": "Goro",
                   "pos": "noun",
-                  "meaning": "Goro (nakodo / marriage broker)"
+                  "meaning": "Goro"
                 },
                 {
                   "word": "l",
@@ -8594,8 +8594,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "pur",
                   "lemma": "pur",
-                  "pos": "noun",
-                  "meaning": "even / yet / alas"
+                  "pos": "adverb",
+                  "meaning": "even"
                 },
                 {
                   "word": "anco",
@@ -8633,8 +8633,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Si",
                   "lemma": "si",
-                  "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "pos": "adverb",
+                  "meaning": "yes (sì)"
                 },
                 {
                   "word": "giusto",
@@ -8683,7 +8683,7 @@ export const butterflyAct1: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "strapazzo",
@@ -8731,8 +8731,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "pazzo",
                   "lemma": "pazzo",
-                  "pos": "noun",
-                  "meaning": "madman / crazy"
+                  "pos": "adjective",
+                  "meaning": "crazy"
                 }
               ]
             }
@@ -8752,14 +8752,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "interjection",
+                  "meaning": "look"
                 },
                 {
                   "word": "perché",
                   "lemma": "perché",
-                  "pos": "noun",
-                  "meaning": "why / because"
+                  "pos": "conjunction",
+                  "meaning": "because"
                 },
                 {
                   "word": "prescelta",
@@ -8789,8 +8789,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "far",
                   "lemma": "far",
-                  "pos": "noun",
-                  "meaning": "to do / make"
+                  "pos": "verb",
+                  "meaning": "act"
                 },
                 {
                   "word": "con",
@@ -8808,7 +8808,7 @@ export const butterflyAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "soprappiù",
@@ -8832,8 +8832,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "sua",
                   "lemma": "sua",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "her"
                 },
                 {
                   "word": "beltà",
@@ -8876,7 +8876,7 @@ export const butterflyAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "sì",
@@ -8900,8 +8900,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "sua",
                   "lemma": "sua",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "her"
                 },
                 {
                   "word": "beltà",
@@ -9022,7 +9022,7 @@ export const butterflyAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "Guardiamo",
@@ -9058,8 +9058,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Ne",
                   "lemma": "ne",
-                  "pos": "noun",
-                  "meaning": "of-it / of-them"
+                  "pos": "pronoun",
+                  "meaning": "of it"
                 },
                 {
                   "word": "vidi",
@@ -9077,7 +9077,7 @@ export const butterflyAct1: Act = {
                   "word": "color",
                   "lemma": "color",
                   "pos": "noun",
-                  "meaning": "those / they"
+                  "meaning": "color"
                 },
                 {
                   "word": "di",
@@ -9102,7 +9102,7 @@ export const butterflyAct1: Act = {
                   "word": "color",
                   "lemma": "color",
                   "pos": "noun",
-                  "meaning": "those / they"
+                  "meaning": "color"
                 },
                 {
                   "word": "di",
@@ -9126,7 +9126,7 @@ export const butterflyAct1: Act = {
                   "word": "chermisì",
                   "lemma": "chermisì",
                   "pos": "noun",
-                  "meaning": "chermiyes"
+                  "meaning": "crimson"
                 }
               ]
             },
@@ -9181,8 +9181,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "sua",
                   "lemma": "sua",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "her"
                 },
                 {
                   "word": "beltà",
@@ -9280,8 +9280,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "pare",
                   "lemma": "pare",
-                  "pos": "noun",
-                  "meaning": "seems / appears"
+                  "pos": "verb",
+                  "meaning": "looks like"
                 },
                 {
                   "word": "un",
@@ -9336,7 +9336,7 @@ export const butterflyAct1: Act = {
                   "word": "bello",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / handsome"
+                  "meaning": "handsome"
                 },
                 {
                   "word": "è",
@@ -9353,8 +9353,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "non",
@@ -9366,13 +9366,13 @@ export const butterflyAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one"
                 },
                 {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 },
                 {
                   "word": "sognar",
@@ -9396,13 +9396,13 @@ export const butterflyAct1: Act = {
                   "word": "Mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "pare",
                   "lemma": "pare",
-                  "pos": "noun",
-                  "meaning": "seems / appears"
+                  "pos": "verb",
+                  "meaning": "looks like"
                 },
                 {
                   "word": "un",
@@ -9427,7 +9427,7 @@ export const butterflyAct1: Act = {
                   "word": "bello",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / handsome"
+                  "meaning": "handsome"
                 },
                 {
                   "word": "è",
@@ -9444,8 +9444,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "non",
@@ -9457,13 +9457,13 @@ export const butterflyAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one"
                 },
                 {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 },
                 {
                   "word": "sognar",
@@ -9511,8 +9511,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "pare",
                   "lemma": "pare",
-                  "pos": "noun",
-                  "meaning": "seems / appears"
+                  "pos": "verb",
+                  "meaning": "looks like"
                 },
                 {
                   "word": "un",
@@ -9553,8 +9553,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "pare",
                   "lemma": "pare",
-                  "pos": "noun",
-                  "meaning": "seems / appears"
+                  "pos": "verb",
+                  "meaning": "looks like"
                 },
                 {
                   "word": "un",
@@ -9585,7 +9585,7 @@ export const butterflyAct1: Act = {
                   "word": "Goro",
                   "lemma": "Goro",
                   "pos": "noun",
-                  "meaning": "Goro (nakodo / marriage broker)"
+                  "meaning": "Goro"
                 },
                 {
                   "word": "l",
@@ -9602,8 +9602,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "pur",
                   "lemma": "pur",
-                  "pos": "noun",
-                  "meaning": "even / yet / alas"
+                  "pos": "adverb",
+                  "meaning": "even"
                 },
                 {
                   "word": "anco",
@@ -9664,7 +9664,7 @@ export const butterflyAct1: Act = {
                   "word": "bello",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / handsome"
+                  "meaning": "handsome"
                 },
                 {
                   "word": "non",
@@ -9694,7 +9694,7 @@ export const butterflyAct1: Act = {
                   "word": "Goro",
                   "lemma": "Goro",
                   "pos": "noun",
-                  "meaning": "Goro (nakodo / marriage broker)"
+                  "meaning": "Goro"
                 },
                 {
                   "word": "l",
@@ -9711,8 +9711,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "pur",
                   "lemma": "pur",
-                  "pos": "noun",
-                  "meaning": "even / yet / alas"
+                  "pos": "adverb",
+                  "meaning": "even"
                 },
                 {
                   "word": "anco",
@@ -9785,7 +9785,7 @@ export const butterflyAct1: Act = {
                   "word": "bello",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / handsome"
+                  "meaning": "handsome"
                 },
                 {
                   "word": "non",
@@ -9834,7 +9834,7 @@ export const butterflyAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "sì",
@@ -9867,7 +9867,7 @@ export const butterflyAct1: Act = {
                   "word": "Bello",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / handsome"
+                  "meaning": "handsome"
                 },
                 {
                   "word": "non",
@@ -9897,7 +9897,7 @@ export const butterflyAct1: Act = {
                   "word": "bello",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / handsome"
+                  "meaning": "handsome"
                 },
                 {
                   "word": "non",
@@ -9922,7 +9922,7 @@ export const butterflyAct1: Act = {
                   "word": "bello",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / handsome"
+                  "meaning": "handsome"
                 },
                 {
                   "word": "non",
@@ -9952,7 +9952,7 @@ export const butterflyAct1: Act = {
                   "word": "Goro",
                   "lemma": "Goro",
                   "pos": "noun",
-                  "meaning": "Goro (nakodo / marriage broker)"
+                  "meaning": "Goro"
                 },
                 {
                   "word": "l",
@@ -9969,8 +9969,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "pur",
                   "lemma": "pur",
-                  "pos": "noun",
-                  "meaning": "even / yet / alas"
+                  "pos": "adverb",
+                  "meaning": "even"
                 },
                 {
                   "word": "anco",
@@ -10043,7 +10043,7 @@ export const butterflyAct1: Act = {
                   "word": "bello",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / handsome"
+                  "meaning": "handsome"
                 },
                 {
                   "word": "non",
@@ -10092,13 +10092,13 @@ export const butterflyAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "pos": "adverb",
+                  "meaning": "so (sì)"
                 },
                 {
                   "word": "Divorzierà",
@@ -10123,7 +10123,7 @@ export const butterflyAct1: Act = {
                   "word": "Bello",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / handsome"
+                  "meaning": "handsome"
                 },
                 {
                   "word": "è",
@@ -10140,8 +10140,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "non",
@@ -10153,13 +10153,13 @@ export const butterflyAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one"
                 },
                 {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 },
                 {
                   "word": "sognar",
@@ -10195,8 +10195,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "pare",
                   "lemma": "pare",
-                  "pos": "noun",
-                  "meaning": "seems / appears"
+                  "pos": "verb",
+                  "meaning": "looks like"
                 },
                 {
                   "word": "un",
@@ -10255,8 +10255,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "bel",
                   "lemma": "bel",
-                  "pos": "noun",
-                  "meaning": "beautiful / fair"
+                  "pos": "adjective",
+                  "meaning": "handsome"
                 }
               ]
             },
@@ -10274,8 +10274,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "pare",
                   "lemma": "pare",
-                  "pos": "noun",
-                  "meaning": "seems / appears"
+                  "pos": "verb",
+                  "meaning": "looks like"
                 },
                 {
                   "word": "un",
@@ -10310,8 +10310,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "par",
                   "lemma": "par",
-                  "pos": "preposition",
-                  "meaning": "seems / appears / equal"
+                  "pos": "verb",
+                  "meaning": "looks like"
                 },
                 {
                   "word": "un",
@@ -10360,13 +10360,13 @@ export const butterflyAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "pos": "adverb",
+                  "meaning": "so (sì)"
                 },
                 {
                   "word": "Divorzierà",
@@ -10397,13 +10397,13 @@ export const butterflyAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "pos": "adverb",
+                  "meaning": "so (sì)"
                 },
                 {
                   "word": "Divorzierà",
@@ -10428,7 +10428,7 @@ export const butterflyAct1: Act = {
                   "word": "Bello",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / handsome"
+                  "meaning": "handsome"
                 },
                 {
                   "word": "non",
@@ -10458,7 +10458,7 @@ export const butterflyAct1: Act = {
                   "word": "bello",
                   "lemma": "bello",
                   "pos": "adjective",
-                  "meaning": "beautiful / handsome"
+                  "meaning": "handsome"
                 },
                 {
                   "word": "non",
@@ -10483,7 +10483,7 @@ export const butterflyAct1: Act = {
                   "word": "Goro",
                   "lemma": "Goro",
                   "pos": "noun",
-                  "meaning": "Goro (nakodo / marriage broker)"
+                  "meaning": "Goro"
                 },
                 {
                   "word": "l",
@@ -10500,8 +10500,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "pur",
                   "lemma": "pur",
-                  "pos": "noun",
-                  "meaning": "even / yet / alas"
+                  "pos": "adverb",
+                  "meaning": "even"
                 },
                 {
                   "word": "anco",
@@ -10597,8 +10597,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "sua",
                   "lemma": "sua",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "her"
                 },
                 {
                   "word": "beltà",
@@ -10653,13 +10653,13 @@ export const butterflyAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "pos": "adverb",
+                  "meaning": "so (sì)"
                 },
                 {
                   "word": "Divorzierà",
@@ -10750,8 +10750,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Ne",
                   "lemma": "ne",
-                  "pos": "noun",
-                  "meaning": "of-it / of-them"
+                  "pos": "pronoun",
+                  "meaning": "of it"
                 },
                 {
                   "word": "vidi",
@@ -10769,7 +10769,7 @@ export const butterflyAct1: Act = {
                   "word": "color",
                   "lemma": "color",
                   "pos": "noun",
-                  "meaning": "those / they"
+                  "meaning": "color"
                 },
                 {
                   "word": "di",
@@ -10799,7 +10799,7 @@ export const butterflyAct1: Act = {
                   "word": "color",
                   "lemma": "color",
                   "pos": "noun",
-                  "meaning": "those / they"
+                  "meaning": "color"
                 },
                 {
                   "word": "di",
@@ -10854,7 +10854,7 @@ export const butterflyAct1: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "po",
@@ -10976,7 +10976,7 @@ export const butterflyAct1: Act = {
                   "word": "CUGINA",
                   "lemma": "cugino",
                   "pos": "noun",
-                  "meaning": "female equivalent of cugino , female cousin"
+                  "meaning": "COUSIN"
                 },
                 {
                   "word": "e",
@@ -11036,8 +11036,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "pur",
                   "lemma": "pur",
-                  "pos": "noun",
-                  "meaning": "even / yet / alas"
+                  "pos": "adverb",
+                  "meaning": "even"
                 },
                 {
                   "word": "anco",
@@ -11122,8 +11122,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "bel",
                   "lemma": "bel",
-                  "pos": "noun",
-                  "meaning": "beautiful / fair"
+                  "pos": "adjective",
+                  "meaning": "handsome"
                 },
                 {
                   "word": "mi",
@@ -11134,8 +11134,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "pare",
                   "lemma": "pare",
-                  "pos": "noun",
-                  "meaning": "seems / appears"
+                  "pos": "verb",
+                  "meaning": "looks like"
                 },
                 {
                   "word": "un",
@@ -11239,7 +11239,7 @@ export const butterflyAct1: Act = {
                   "word": "Pinkerton",
                   "lemma": "Pinkerton",
                   "pos": "noun",
-                  "meaning": "B. F. Pinkerton (Lieutenant in the US Navy)"
+                  "meaning": "Pinkerton"
                 }
               ]
             },
@@ -11252,7 +11252,7 @@ export const butterflyAct1: Act = {
                   "word": "CUGINA",
                   "lemma": "cugino",
                   "pos": "noun",
-                  "meaning": "female equivalent of cugino , female cousin"
+                  "meaning": "COUSIN"
                 },
                 {
                   "word": "e",
@@ -11398,8 +11398,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "bel",
                   "lemma": "bel",
-                  "pos": "noun",
-                  "meaning": "beautiful / fair"
+                  "pos": "adjective",
+                  "meaning": "handsome"
                 },
                 {
                   "word": "mi",
@@ -11410,8 +11410,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "pare",
                   "lemma": "pare",
-                  "pos": "noun",
-                  "meaning": "seems / appears"
+                  "pos": "verb",
+                  "meaning": "looks like"
                 },
                 {
                   "word": "un",
@@ -11485,13 +11485,13 @@ export const butterflyAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "to"
                 },
                 {
                   "word": "sorte",
                   "lemma": "sorte",
                   "pos": "noun",
-                  "meaning": "fate / lot"
+                  "meaning": "lot"
                 },
                 {
                   "word": "v",
@@ -11522,7 +11522,7 @@ export const butterflyAct1: Act = {
                   "word": "CUGINA",
                   "lemma": "cugino",
                   "pos": "noun",
-                  "meaning": "female equivalent of cugino , female cousin"
+                  "meaning": "COUSIN"
                 },
                 {
                   "word": "e",
@@ -11589,7 +11589,7 @@ export const butterflyAct1: Act = {
                   "word": "vo",
                   "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "I go"
+                  "meaning": "I want (voglio)"
                 }
               ]
             },
@@ -11731,13 +11731,13 @@ export const butterflyAct1: Act = {
                   "word": "fior",
                   "lemma": "fior",
                   "pos": "noun",
-                  "meaning": "flower / bloom"
+                  "meaning": "flower"
                 },
                 {
                   "word": "pur",
                   "lemma": "pur",
-                  "pos": "noun",
-                  "meaning": "even / yet / alas"
+                  "pos": "adverb",
+                  "meaning": "just"
                 },
                 {
                   "word": "or",
@@ -11762,7 +11762,7 @@ export const butterflyAct1: Act = {
                   "word": "CUGINA",
                   "lemma": "cugino",
                   "pos": "noun",
-                  "meaning": "female equivalent of cugino , female cousin"
+                  "meaning": "COUSIN"
                 },
                 {
                   "word": "e",
@@ -11939,8 +11939,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "assai",
                   "lemma": "assai",
-                  "pos": "noun",
-                  "meaning": "very / much / enough"
+                  "pos": "adverb",
+                  "meaning": "far"
                 }
               ]
             },
@@ -11953,7 +11953,7 @@ export const butterflyAct1: Act = {
                   "word": "CUGINA",
                   "lemma": "cugino",
                   "pos": "noun",
-                  "meaning": "female equivalent of cugino , female cousin"
+                  "meaning": "COUSIN"
                 },
                 {
                   "word": "e",
@@ -12008,7 +12008,7 @@ export const butterflyAct1: Act = {
                   "word": "ricercar",
                   "lemma": "ricercare",
                   "pos": "verb",
-                  "meaning": "to seek / to pursue"
+                  "meaning": "searching"
                 }
               ]
             },
@@ -12093,8 +12093,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "par",
                   "lemma": "par",
-                  "pos": "preposition",
-                  "meaning": "seems / appears / equal"
+                  "pos": "verb",
+                  "meaning": "seems"
                 }
               ]
             }
@@ -12144,7 +12144,7 @@ export const butterflyAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "than"
                 },
                 {
                   "word": "questa",
@@ -12156,7 +12156,7 @@ export const butterflyAct1: Act = {
                   "word": "Butterfly",
                   "lemma": "Butterfly",
                   "pos": "noun",
-                  "meaning": "Madama Butterfly (Cio-Cio-San)"
+                  "meaning": "Butterfly"
                 }
               ]
             },
@@ -12199,7 +12199,7 @@ export const butterflyAct1: Act = {
                   "word": "scede",
                   "lemma": "sceda",
                   "pos": "noun",
-                  "meaning": "goes down"
+                  "meaning": "jokes"
                 }
               ]
             },
@@ -12235,8 +12235,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "sua",
                   "lemma": "sua",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "her"
                 },
                 {
                   "word": "fede",
@@ -12262,20 +12262,20 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Badate",
                   "lemma": "badate",
-                  "pos": "noun",
-                  "meaning": "watch out / pay attention"
+                  "pos": "verb",
+                  "meaning": "watch"
                 },
                 {
                   "word": "attenti",
                   "lemma": "attenti",
-                  "pos": "noun",
-                  "meaning": "attentive / watch out"
+                  "pos": "adjective",
+                  "meaning": "attentive"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "me",
@@ -12299,8 +12299,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Si",
                   "lemma": "si",
-                  "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "pos": "adverb",
+                  "meaning": "yes (sì)"
                 },
                 {
                   "word": "è",
@@ -12361,7 +12361,7 @@ export const butterflyAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "by"
                 },
                 {
                   "word": "fede",
@@ -12390,8 +12390,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "colto",
                   "lemma": "colto",
-                  "pos": "noun",
-                  "meaning": "caught / cultured"
+                  "pos": "verb",
+                  "meaning": "plucked"
                 }
               ]
             },
@@ -12404,7 +12404,7 @@ export const butterflyAct1: Act = {
                   "word": "CUGINA",
                   "lemma": "cugino",
                   "pos": "noun",
-                  "meaning": "female equivalent of cugino , female cousin"
+                  "meaning": "COUSIN"
                 },
                 {
                   "word": "e",
@@ -12452,8 +12452,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "ne",
                   "lemma": "ne",
-                  "pos": "noun",
-                  "meaning": "of-it / of-them"
+                  "pos": "pronoun",
+                  "meaning": "of them"
                 },
                 {
                   "word": "trovo",
@@ -12470,8 +12470,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "miglior",
                   "lemma": "miglior",
-                  "pos": "noun",
-                  "meaning": "better / best"
+                  "pos": "adjective",
+                  "meaning": "better"
                 }
               ]
             },
@@ -12489,8 +12489,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "particle",
-                  "meaning": "to-him / the"
+                  "pos": "pronoun",
+                  "meaning": "to him"
                 },
                 {
                   "word": "dirò",
@@ -12507,8 +12507,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "bel",
                   "lemma": "bel",
-                  "pos": "noun",
-                  "meaning": "beautiful / fair"
+                  "pos": "adjective",
+                  "meaning": "flat (firm)"
                 },
                 {
                   "word": "no",
@@ -12532,8 +12532,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "particle",
-                  "meaning": "to-him / the"
+                  "pos": "pronoun",
+                  "meaning": "to him"
                 },
                 {
                   "word": "dirò",
@@ -12545,7 +12545,7 @@ export const butterflyAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "no",
@@ -12557,7 +12557,7 @@ export const butterflyAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "no",
@@ -12625,7 +12625,7 @@ export const butterflyAct1: Act = {
                   "word": "davvero",
                   "lemma": "davvero",
                   "pos": "adverb",
-                  "meaning": "truly / really"
+                  "meaning": "truly"
                 },
                 {
                   "word": "un",
@@ -12636,14 +12636,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "gran",
                   "lemma": "gran",
-                  "pos": "noun",
-                  "meaning": "great / big"
+                  "pos": "adjective",
+                  "meaning": "great"
                 },
                 {
                   "word": "signor",
                   "lemma": "signor",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "gentleman"
                 }
               ]
             },
@@ -12656,13 +12656,13 @@ export const butterflyAct1: Act = {
                   "word": "nè",
                   "lemma": "nè",
                   "pos": "conjunction",
-                  "meaning": "misspelling of né"
+                  "meaning": "nor (né)"
                 },
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "particle",
-                  "meaning": "to-him / the"
+                  "pos": "pronoun",
+                  "meaning": "to him"
                 },
                 {
                   "word": "direi",
@@ -12674,7 +12674,7 @@ export const butterflyAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "no",
@@ -12693,7 +12693,7 @@ export const butterflyAct1: Act = {
                   "word": "nè",
                   "lemma": "nè",
                   "pos": "conjunction",
-                  "meaning": "misspelling of né"
+                  "meaning": "nor (né)"
                 },
                 {
                   "word": "mai",
@@ -12711,7 +12711,7 @@ export const butterflyAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "no",
@@ -12723,7 +12723,7 @@ export const butterflyAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "no",
@@ -12790,8 +12790,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "badate",
                   "lemma": "badate",
-                  "pos": "noun",
-                  "meaning": "watch out / pay attention"
+                  "pos": "verb",
+                  "meaning": "be careful"
                 },
                 {
                   "word": "Ella",
@@ -12854,14 +12854,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Badate",
                   "lemma": "badate",
-                  "pos": "noun",
-                  "meaning": "watch out / pay attention"
+                  "pos": "verb",
+                  "meaning": "watch"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "me",
@@ -12872,8 +12872,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "attenti",
                   "lemma": "attenti",
-                  "pos": "noun",
-                  "meaning": "attentive / watch out"
+                  "pos": "adjective",
+                  "meaning": "attentive"
                 },
                 {
                   "word": "orsù",
@@ -12891,8 +12891,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "uno",
                   "lemma": "uno",
-                  "pos": "particle",
-                  "meaning": "a / an"
+                  "pos": "adjective",
+                  "meaning": "one"
                 },
                 {
                   "word": "due",
@@ -12921,8 +12921,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "giù",
                   "lemma": "giù",
-                  "pos": "noun",
-                  "meaning": "down / below"
+                  "pos": "adverb",
+                  "meaning": "down"
                 }
               ]
             },
@@ -12941,13 +12941,13 @@ export const butterflyAct1: Act = {
                   "word": "cenno",
                   "lemma": "cenno",
                   "pos": "noun",
-                  "meaning": "nod / sign / gesture"
+                  "meaning": "signal"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "Butterfly",
@@ -12965,7 +12965,7 @@ export const butterflyAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "themselves"
                 },
                 {
                   "word": "inchinano",
@@ -12976,8 +12976,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "innanzi",
                   "lemma": "innanzi",
-                  "pos": "noun",
-                  "meaning": "before / forward"
+                  "pos": "preposition",
+                  "meaning": "before"
                 },
                 {
                   "word": "a",
@@ -12989,7 +12989,7 @@ export const butterflyAct1: Act = {
                   "word": "Pinkerton",
                   "lemma": "Pinkerton",
                   "pos": "noun",
-                  "meaning": "B. F. Pinkerton (Lieutenant in the US Navy)"
+                  "meaning": "Pinkerton"
                 },
                 {
                   "word": "ed",
@@ -13007,7 +13007,7 @@ export const butterflyAct1: Act = {
                   "word": "Sharpless",
                   "lemma": "Sharpless",
                   "pos": "noun",
-                  "meaning": "Sharpless (United States consul at Nagasaki)"
+                  "meaning": "Sharpless"
                 }
               ]
             }
@@ -13108,7 +13108,7 @@ export const butterflyAct1: Act = {
                   "word": "Pinkerton",
                   "lemma": "Pinkerton",
                   "pos": "noun",
-                  "meaning": "B. F. Pinkerton (Lieutenant in the US Navy)"
+                  "meaning": "Pinkerton"
                 }
               ]
             },
@@ -13121,7 +13121,7 @@ export const butterflyAct1: Act = {
                   "word": "perdono",
                   "lemma": "perdono",
                   "pos": "noun",
-                  "meaning": "lose"
+                  "meaning": "forgive me"
                 }
               ]
             },
@@ -13165,7 +13165,7 @@ export const butterflyAct1: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "for"
                 },
                 {
                   "word": "donna",
@@ -13261,8 +13261,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "perché",
                   "lemma": "perché",
-                  "pos": "noun",
-                  "meaning": "why / because"
+                  "pos": "adverb",
+                  "meaning": "why"
                 },
                 {
                   "word": "mai",
@@ -13286,7 +13286,7 @@ export const butterflyAct1: Act = {
                   "word": "Butterfly",
                   "lemma": "Butterfly",
                   "pos": "noun",
-                  "meaning": "Madama Butterfly (Cio-Cio-San)"
+                  "meaning": "Butterfly"
                 }
               ]
             }
@@ -13313,7 +13313,7 @@ export const butterflyAct1: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "pipa",
@@ -13331,7 +13331,7 @@ export const butterflyAct1: Act = {
                   "word": "cintura",
                   "lemma": "cintura",
                   "pos": "noun",
-                  "meaning": "belt / girdle"
+                  "meaning": "sash"
                 }
               ]
             },
@@ -13350,19 +13350,19 @@ export const butterflyAct1: Act = {
                   "word": "piccolo",
                   "lemma": "piccolo",
                   "pos": "adjective",
-                  "meaning": "little / small"
+                  "meaning": "small"
                 },
                 {
                   "word": "fermaglio",
                   "lemma": "fermaglio",
                   "pos": "noun",
-                  "meaning": "clasp / paper clip"
+                  "meaning": "clasp"
                 },
                 {
                   "word": "Uno",
                   "lemma": "uno",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "specchio",
@@ -13414,7 +13414,7 @@ export const butterflyAct1: Act = {
                   "word": "barattolo",
                   "lemma": "barattolo",
                   "pos": "noun",
-                  "meaning": "pot, jar / can, tin"
+                  "meaning": "jar"
                 }
               ]
             }
@@ -13451,7 +13451,7 @@ export const butterflyAct1: Act = {
                   "word": "tintura",
                   "lemma": "tintura",
                   "pos": "noun",
-                  "meaning": "colouring/coloring, dye / dyeing"
+                  "meaning": "dye (rouge)"
                 }
               ]
             }
@@ -13549,7 +13549,7 @@ export const butterflyAct1: Act = {
                   "word": "Cosa",
                   "lemma": "cosa",
                   "pos": "noun",
-                  "meaning": "thing / what"
+                  "meaning": "something"
                 },
                 {
                   "word": "sacra",
@@ -13600,13 +13600,13 @@ export const butterflyAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one"
                 },
                 {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "may"
                 },
                 {
                   "word": "vedere",
@@ -13651,7 +13651,7 @@ export const butterflyAct1: Act = {
                   "word": "gente",
                   "lemma": "gente",
                   "pos": "noun",
-                  "meaning": "people / folk"
+                  "meaning": "people"
                 }
               ]
             },
@@ -13696,8 +13696,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "presente",
                   "lemma": "presente",
-                  "pos": "adjective",
-                  "meaning": "present / this"
+                  "pos": "noun",
+                  "meaning": "gift"
                 },
                 {
                   "word": "del",
@@ -13709,7 +13709,7 @@ export const butterflyAct1: Act = {
                   "word": "Mikado",
                   "lemma": "Mikado",
                   "pos": "noun",
-                  "meaning": "Emperor of Japan"
+                  "meaning": "Mikado"
                 },
                 {
                   "word": "a",
@@ -13746,7 +13746,7 @@ export const butterflyAct1: Act = {
                   "word": "invito",
                   "lemma": "invito",
                   "pos": "noun",
-                  "meaning": "invitation / request, call"
+                  "meaning": "invitation"
                 },
                 {
                   "word": "s",
@@ -14000,7 +14000,7 @@ export const butterflyAct1: Act = {
                   "word": "rispetto",
                   "lemma": "rispetto",
                   "pos": "noun",
-                  "meaning": "respect, deference / adherence"
+                  "meaning": "respect"
                 }
               ]
             }
@@ -14033,8 +14033,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "zitti",
                   "lemma": "zitto",
-                  "pos": "interjection",
-                  "meaning": "shut up"
+                  "pos": "adjective",
+                  "meaning": "quiet"
                 }
               ]
             }
@@ -14073,7 +14073,7 @@ export const butterflyAct1: Act = {
                   "word": "nominato",
                   "lemma": "nominato",
                   "pos": "adjective",
-                  "meaning": "named / mentioned"
+                  "meaning": "aforementioned"
                 }
               ]
             },
@@ -14098,7 +14098,7 @@ export const butterflyAct1: Act = {
                   "word": "Pinkerton",
                   "lemma": "Pinkerton",
                   "pos": "noun",
-                  "meaning": "B. F. Pinkerton (Lieutenant in the US Navy)"
+                  "meaning": "Pinkerton"
                 }
               ]
             },
@@ -14123,7 +14123,7 @@ export const butterflyAct1: Act = {
                   "word": "cannoniera",
                   "lemma": "cannoniera",
                   "pos": "noun",
-                  "meaning": "embrasure / gunboat"
+                  "meaning": "gunboat"
                 },
                 {
                   "word": "Lincoln",
@@ -14142,7 +14142,7 @@ export const butterflyAct1: Act = {
                   "word": "marina",
                   "lemma": "marina",
                   "pos": "noun",
-                  "meaning": "coast / seascape"
+                  "meaning": "navy"
                 },
                 {
                   "word": "degli",
@@ -14154,7 +14154,7 @@ export const butterflyAct1: Act = {
                   "word": "Stati",
                   "lemma": "stati",
                   "pos": "noun",
-                  "meaning": "been"
+                  "meaning": "States"
                 },
                 {
                   "word": "Uniti",
@@ -14202,14 +14202,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "damigella",
                   "lemma": "damigella",
-                  "pos": "verb",
-                  "meaning": "bridesmaid"
+                  "pos": "noun",
+                  "meaning": "Miss"
                 },
                 {
                   "word": "Butterfly",
                   "lemma": "Butterfly",
                   "pos": "noun",
-                  "meaning": "Madama Butterfly (Cio-Cio-San)"
+                  "meaning": "Butterfly"
                 }
               ]
             },
@@ -14283,13 +14283,13 @@ export const butterflyAct1: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "by"
                 },
                 {
                   "word": "dritto",
                   "lemma": "dritto",
                   "pos": "noun",
-                  "meaning": "straight / upright"
+                  "meaning": "right"
                 },
                 {
                   "word": "il",
@@ -14319,8 +14319,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "propria",
                   "lemma": "propria",
-                  "pos": "noun",
-                  "meaning": "own / proper"
+                  "pos": "adjective",
+                  "meaning": "own"
                 },
                 {
                   "word": "volontà",
@@ -14351,13 +14351,13 @@ export const butterflyAct1: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "by"
                 },
                 {
                   "word": "consenso",
                   "lemma": "consenso",
                   "pos": "noun",
-                  "meaning": "consent, assent, agreement, permission / approval, success"
+                  "meaning": "consent"
                 },
                 {
                   "word": "dei",
@@ -14400,7 +14400,7 @@ export const butterflyAct1: Act = {
                   "word": "atto",
                   "lemma": "atto",
                   "pos": "noun",
-                  "meaning": "act / deed"
+                  "meaning": "act"
                 }
               ]
             }
@@ -14427,7 +14427,7 @@ export const butterflyAct1: Act = {
                   "word": "sposo",
                   "lemma": "sposo",
                   "pos": "noun",
-                  "meaning": "groom / husband"
+                  "meaning": "groom"
                 }
               ]
             },
@@ -14439,8 +14439,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Poi",
                   "lemma": "poi",
-                  "pos": "noun",
-                  "meaning": "then / later"
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "la",
@@ -14452,7 +14452,7 @@ export const butterflyAct1: Act = {
                   "word": "sposa",
                   "lemma": "sposa",
                   "pos": "noun",
-                  "meaning": "bride / wife"
+                  "meaning": "bride"
                 }
               ]
             },
@@ -14483,7 +14483,7 @@ export const butterflyAct1: Act = {
                   "word": "fatto",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "done / made"
+                  "meaning": "done"
                 }
               ]
             }
@@ -14502,13 +14502,13 @@ export const butterflyAct1: Act = {
                   "word": "Madama",
                   "lemma": "madama",
                   "pos": "noun",
-                  "meaning": "madam / lady (Madama Butterfly)"
+                  "meaning": "Madame"
                 },
                 {
                   "word": "Butterfly",
                   "lemma": "Butterfly",
                   "pos": "noun",
-                  "meaning": "Madama Butterfly (Cio-Cio-San)"
+                  "meaning": "Butterfly"
                 }
               ]
             }
@@ -14529,7 +14529,7 @@ export const butterflyAct1: Act = {
                   "word": "Madama",
                   "lemma": "madama",
                   "pos": "noun",
-                  "meaning": "madam / lady (Madama Butterfly)"
+                  "meaning": "Mrs."
                 },
                 {
                   "word": "F",
@@ -14547,7 +14547,7 @@ export const butterflyAct1: Act = {
                   "word": "Pinkerton",
                   "lemma": "Pinkerton",
                   "pos": "noun",
-                  "meaning": "B. F. Pinkerton (Lieutenant in the US Navy)"
+                  "meaning": "Pinkerton"
                 }
               ]
             }
@@ -14634,7 +14634,7 @@ export const butterflyAct1: Act = {
                   "word": "signor",
                   "lemma": "signor",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "Mr."
                 },
                 {
                   "word": "Console",
@@ -14645,8 +14645,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "scende",
                   "lemma": "scende",
-                  "pos": "noun",
-                  "meaning": "descends / comes down"
+                  "pos": "verb",
+                  "meaning": "is coming down"
                 }
               ]
             }
@@ -14686,7 +14686,7 @@ export const butterflyAct1: Act = {
                   "word": "Ci",
                   "lemma": "ci",
                   "pos": "pronoun",
-                  "meaning": "us / to-us / there"
+                  "meaning": "each other"
                 },
                 {
                   "word": "vedrem",
@@ -14717,13 +14717,13 @@ export const butterflyAct1: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "meraviglia",
                   "lemma": "meraviglia",
                   "pos": "noun",
-                  "meaning": "wonder / marvel"
+                  "meaning": "wonder (a meraviglia)"
                 }
               ]
             }
@@ -14765,7 +14765,7 @@ export const butterflyAct1: Act = {
                   "word": "Mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "myself"
                 },
                 {
                   "word": "proverò",
@@ -14825,13 +14825,13 @@ export const butterflyAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "famiglia",
                   "lemma": "famiglia",
                   "pos": "noun",
-                  "meaning": "family / household"
+                  "meaning": "family"
                 }
               ]
             },
@@ -14861,20 +14861,20 @@ export const butterflyAct1: Act = {
                 {
                   "word": "presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quickly"
                 },
                 {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "modo",
                   "lemma": "modo",
                   "pos": "noun",
-                  "meaning": "way / manner"
+                  "meaning": "manner"
                 },
                 {
                   "word": "onesto",
@@ -14920,7 +14920,7 @@ export const butterflyAct1: Act = {
                   "word": "CORO",
                   "lemma": "coro",
                   "pos": "noun",
-                  "meaning": "chorus / choir"
+                  "meaning": "CHORUS"
                 },
                 {
                   "word": "degl'INVITATI",
@@ -15232,7 +15232,7 @@ export const butterflyAct1: Act = {
                   "word": "BUTTERFLY",
                   "lemma": "Butterfly",
                   "pos": "noun",
-                  "meaning": "Madama Butterfly (Cio-Cio-San)"
+                  "meaning": "Butterfly"
                 },
                 {
                   "word": "Invitati",
@@ -15251,7 +15251,7 @@ export const butterflyAct1: Act = {
                   "word": "Lo",
                   "lemma": "lo",
                   "pos": "particle",
-                  "meaning": "the / him / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "zio",
@@ -15263,7 +15263,7 @@ export const butterflyAct1: Act = {
                   "word": "Bonzo",
                   "lemma": "Bonzo",
                   "pos": "noun",
-                  "meaning": "the Bonze (Cio-Cio-San's uncle)"
+                  "meaning": "Bonze"
                 }
               ]
             }
@@ -15282,7 +15282,7 @@ export const butterflyAct1: Act = {
                   "word": "Un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "corno",
@@ -15325,7 +15325,7 @@ export const butterflyAct1: Act = {
                   "word": "leva",
                   "lemma": "leva",
                   "pos": "verb",
-                  "meaning": "leverage"
+                  "meaning": "will rid"
                 },
                 {
                   "word": "d",
@@ -15336,8 +15336,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "intorno",
                   "lemma": "intorno",
-                  "pos": "noun",
-                  "meaning": "around / about"
+                  "pos": "adverb",
+                  "meaning": "around"
                 }
               ]
             },
@@ -15425,8 +15425,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "hai",
                   "lemma": "hai",
-                  "pos": "noun",
-                  "meaning": "hast"
+                  "pos": "verb",
+                  "meaning": "have"
                 },
                 {
                   "word": "tu",
@@ -15438,7 +15438,7 @@ export const butterflyAct1: Act = {
                   "word": "fatto",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "done / made"
+                  "meaning": "done"
                 },
                 {
                   "word": "alla",
@@ -15497,8 +15497,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "pronoun",
+                  "meaning": "what"
                 },
                 {
                   "word": "mi",
@@ -15522,7 +15522,7 @@ export const butterflyAct1: Act = {
                   "word": "matto",
                   "lemma": "matto",
                   "pos": "noun",
-                  "meaning": "madman / mad"
+                  "meaning": "madman"
                 }
               ]
             }
@@ -15552,8 +15552,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "hai",
                   "lemma": "hai",
-                  "pos": "noun",
-                  "meaning": "hast"
+                  "pos": "verb",
+                  "meaning": "have"
                 },
                 {
                   "word": "tu",
@@ -15565,7 +15565,7 @@ export const butterflyAct1: Act = {
                   "word": "fatto",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "done / made"
+                  "meaning": "done"
                 }
               ]
             }
@@ -15610,14 +15610,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Come",
                   "lemma": "come",
-                  "pos": "noun",
-                  "meaning": "as / how / like"
+                  "pos": "interjection",
+                  "meaning": "what"
                 },
                 {
                   "word": "hai",
                   "lemma": "hai",
-                  "pos": "noun",
-                  "meaning": "hast"
+                  "pos": "verb",
+                  "meaning": "have"
                 },
                 {
                   "word": "tu",
@@ -15629,7 +15629,7 @@ export const butterflyAct1: Act = {
                   "word": "gli",
                   "lemma": "gli",
                   "pos": "particle",
-                  "meaning": "to-him / the"
+                  "meaning": "the"
                 },
                 {
                   "word": "occhi",
@@ -15659,8 +15659,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "dunque",
                   "lemma": "dunque",
-                  "pos": "noun",
-                  "meaning": "therefore / then"
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "questi",
@@ -15703,7 +15703,7 @@ export const butterflyAct1: Act = {
                   "word": "rinnegato",
                   "lemma": "rinnegare",
                   "pos": "verb",
-                  "meaning": "renegade"
+                  "meaning": "renounced"
                 },
                 {
                   "word": "tutti",
@@ -15755,7 +15755,7 @@ export const butterflyAct1: Act = {
                   "word": "Rinnegato",
                   "lemma": "rinnegare",
                   "pos": "verb",
-                  "meaning": "Renegade"
+                  "meaning": "renounced"
                 },
                 {
                   "word": "vi",
@@ -15786,7 +15786,7 @@ export const butterflyAct1: Act = {
                   "word": "culto",
                   "lemma": "culto",
                   "pos": "noun",
-                  "meaning": "religious devotion / liturgy"
+                  "meaning": "faith"
                 },
                 {
                   "word": "antico",
@@ -15925,7 +15925,7 @@ export const butterflyAct1: Act = {
                   "word": "supplizio",
                   "lemma": "supplizio",
                   "pos": "noun",
-                  "meaning": "torture / torment"
+                  "meaning": "torment"
                 },
                 {
                   "word": "sovrasta",
@@ -15963,14 +15963,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "basta",
                   "lemma": "basta",
-                  "pos": "noun",
-                  "meaning": "enough / it suffices"
+                  "pos": "interjection",
+                  "meaning": "enough"
                 },
                 {
                   "word": "basta",
                   "lemma": "basta",
-                  "pos": "noun",
-                  "meaning": "enough / it suffices"
+                  "pos": "interjection",
+                  "meaning": "enough"
                 }
               ]
             }
@@ -16021,14 +16021,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "hai",
                   "lemma": "hai",
-                  "pos": "noun",
-                  "meaning": "hast"
+                  "pos": "verb",
+                  "meaning": "have"
                 },
                 {
                   "word": "rinnegato",
                   "lemma": "rinnegare",
                   "pos": "verb",
-                  "meaning": "renegade"
+                  "meaning": "renounced"
                 },
                 {
                   "word": "e",
@@ -16053,7 +16053,7 @@ export const butterflyAct1: Act = {
                   "word": "BONZO",
                   "lemma": "Bonzo",
                   "pos": "noun",
-                  "meaning": "the Bonze (Cio-Cio-San's uncle)"
+                  "meaning": "BONZE"
                 },
                 {
                   "word": "Yakusidè",
@@ -16472,7 +16472,7 @@ export const butterflyAct1: Act = {
                   "word": "gracchiar",
                   "lemma": "gracchiare",
                   "pos": "verb",
-                  "meaning": "to caw / to croak"
+                  "meaning": "croaking"
                 },
                 {
                   "word": "di",
@@ -16644,7 +16644,7 @@ export const butterflyAct1: Act = {
                   "word": "pianto",
                   "lemma": "pianto",
                   "pos": "noun",
-                  "meaning": "weeping / tears"
+                  "meaning": "tears"
                 },
                 {
                   "word": "di",
@@ -16701,7 +16701,7 @@ export const butterflyAct1: Act = {
                   "word": "Davver",
                   "lemma": "davvero",
                   "pos": "adverb",
-                  "meaning": "truly / really (shortened poetic form)"
+                  "meaning": "really"
                 }
               ]
             },
@@ -16757,7 +16757,7 @@ export const butterflyAct1: Act = {
                   "word": "ripudio",
                   "lemma": "ripudio",
                   "pos": "noun",
-                  "meaning": "repudiation / disowning, rejection"
+                  "meaning": "repudiation"
                 },
                 {
                   "word": "non",
@@ -16825,7 +16825,7 @@ export const butterflyAct1: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "suonan",
@@ -16881,14 +16881,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "fai",
                   "lemma": "fai",
-                  "pos": "noun",
-                  "meaning": "doest / makest"
+                  "pos": "verb",
+                  "meaning": "are you doing"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "man",
@@ -16962,13 +16962,13 @@ export const butterflyAct1: Act = {
                   "word": "gente",
                   "lemma": "gente",
                   "pos": "noun",
-                  "meaning": "people / folk"
+                  "meaning": "people"
                 },
                 {
                   "word": "comstumata",
                   "lemma": "comstumata",
-                  "pos": "noun",
-                  "meaning": "custom"
+                  "pos": "adjective",
+                  "meaning": "well-mannered (costumata)"
                 }
               ]
             },
@@ -16999,7 +16999,7 @@ export const butterflyAct1: Act = {
                   "word": "segno",
                   "lemma": "segno",
                   "pos": "noun",
-                  "meaning": "sign / trace"
+                  "meaning": "sign"
                 },
                 {
                   "word": "del",
@@ -17017,7 +17017,7 @@ export const butterflyAct1: Act = {
                   "word": "rispetto",
                   "lemma": "rispetto",
                   "pos": "noun",
-                  "meaning": "respect, deference / adherence"
+                  "meaning": "respect"
                 }
               ]
             }
@@ -17170,7 +17170,7 @@ export const butterflyAct1: Act = {
                   "word": "lassù",
                   "lemma": "lassù",
                   "pos": "adverb",
-                  "meaning": "up there / up above, in heaven"
+                  "meaning": "up there"
                 }
               ]
             }
@@ -17197,7 +17197,7 @@ export const butterflyAct1: Act = {
                   "word": "Suzuki",
                   "lemma": "Suzuki",
                   "pos": "noun",
-                  "meaning": "Suzuki (Cio-Cio-San's servant)"
+                  "meaning": "Suzuki"
                 },
                 {
                   "word": "che",
@@ -17220,14 +17220,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "sua",
                   "lemma": "sua",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "her"
                 },
                 {
                   "word": "preghiera",
                   "lemma": "preghiera",
                   "pos": "noun",
-                  "meaning": "prayer / request"
+                  "meaning": "prayer"
                 },
                 {
                   "word": "seral",
@@ -17273,7 +17273,7 @@ export const butterflyAct1: Act = {
                   "word": "ombra",
                   "lemma": "ombra",
                   "pos": "noun",
-                  "meaning": "shadow / shade"
+                  "meaning": "shadow"
                 },
                 {
                   "word": "e",
@@ -17291,7 +17291,7 @@ export const butterflyAct1: Act = {
                   "word": "quiete",
                   "lemma": "quiete",
                   "pos": "noun",
-                  "meaning": "quiet, peace, calm, quietness, silence / rest"
+                  "meaning": "stillness"
                 }
               ]
             }
@@ -17361,13 +17361,13 @@ export const butterflyAct1: Act = {
                   "word": "rinnegata",
                   "lemma": "rinnegato",
                   "pos": "verb",
-                  "meaning": "renegade"
+                  "meaning": "renounced"
                 },
                 {
                   "word": "Rinnegata",
                   "lemma": "rinnegato",
                   "pos": "verb",
-                  "meaning": "Renegade"
+                  "meaning": "renounced"
                 }
               ]
             },
@@ -17407,7 +17407,7 @@ export const butterflyAct1: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "voi",
@@ -17418,8 +17418,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "chiudete",
                   "lemma": "chiudete",
-                  "pos": "noun",
-                  "meaning": "shut / close"
+                  "pos": "verb",
+                  "meaning": "close up"
                 }
               ]
             }
@@ -17528,13 +17528,13 @@ export const butterflyAct1: Act = {
                   "word": "Bonzo",
                   "lemma": "Bonzo",
                   "pos": "noun",
-                  "meaning": "the Bonze (Cio-Cio-San's uncle)"
+                  "meaning": "Bonze"
                 },
                 {
                   "word": "furibondo",
                   "lemma": "furibondo",
-                  "pos": "noun",
-                  "meaning": "furious / raging"
+                  "pos": "adjective",
+                  "meaning": "furious"
                 }
               ]
             }
@@ -17555,7 +17555,7 @@ export const butterflyAct1: Act = {
                   "word": "Suzuki",
                   "lemma": "Suzuki",
                   "pos": "noun",
-                  "meaning": "Suzuki (Cio-Cio-San's servant)"
+                  "meaning": "Suzuki"
                 },
                 {
                   "word": "le",
@@ -17637,19 +17637,19 @@ export const butterflyAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "sioglier",
                   "lemma": "sioglier",
-                  "pos": "noun",
-                  "meaning": "siglier"
+                  "pos": "verb",
+                  "meaning": "unfasten (sciogliere)"
                 },
                 {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "me"
                 },
                 {
                   "word": "tarda",
@@ -17668,13 +17668,13 @@ export const butterflyAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "herself"
                 },
                 {
                   "word": "vesta",
                   "lemma": "vesta",
-                  "pos": "noun",
-                  "meaning": "garment / gown / may wear"
+                  "pos": "verb",
+                  "meaning": "be dressed"
                 },
                 {
                   "word": "la",
@@ -17686,25 +17686,25 @@ export const butterflyAct1: Act = {
                   "word": "sposa",
                   "lemma": "sposa",
                   "pos": "noun",
-                  "meaning": "bride / wife"
+                  "meaning": "bride"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "in"
                 },
                 {
                   "word": "puro",
                   "lemma": "puro",
-                  "pos": "noun",
-                  "meaning": "pure / clean"
+                  "pos": "adjective",
+                  "meaning": "pure"
                 },
                 {
                   "word": "candor",
                   "lemma": "candore",
                   "pos": "noun",
-                  "meaning": "white / candor , candour"
+                  "meaning": "white"
                 }
               ]
             },
@@ -17717,13 +17717,13 @@ export const butterflyAct1: Act = {
                   "word": "Tra",
                   "lemma": "tra",
                   "pos": "preposition",
-                  "meaning": "between / among"
+                  "meaning": "with"
                 },
                 {
                   "word": "motti",
                   "lemma": "motto",
                   "pos": "noun",
-                  "meaning": "mottos"
+                  "meaning": "words"
                 },
                 {
                   "word": "sommessi",
@@ -17753,7 +17753,7 @@ export const butterflyAct1: Act = {
                   "word": "guarda",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "look! / he looks"
+                  "meaning": "watches"
                 }
               ]
             },
@@ -17771,14 +17771,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "pottessi",
                   "lemma": "pottessi",
-                  "pos": "noun",
-                  "meaning": "I could"
+                  "pos": "verb",
+                  "meaning": "I could (potessi)"
                 },
                 {
                   "word": "ne",
                   "lemma": "ne",
-                  "pos": "noun",
-                  "meaning": "of-it / of-them"
+                  "pos": "pronoun",
+                  "meaning": "from it"
                 },
                 {
                   "word": "ho",
@@ -17829,7 +17829,7 @@ export const butterflyAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "scoiattolo",
@@ -17865,7 +17865,7 @@ export const butterflyAct1: Act = {
                   "word": "scioglie",
                   "lemma": "sciogliere",
                   "pos": "verb",
-                  "meaning": "melts"
+                  "meaning": "unties"
                 }
               ]
             },
@@ -17944,14 +17944,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "tal",
                   "lemma": "tal",
-                  "pos": "noun",
-                  "meaning": "such a one / someone"
+                  "pos": "adjective",
+                  "meaning": "such"
                 },
                 {
                   "word": "grazia",
                   "lemma": "grazia",
                   "pos": "noun",
-                  "meaning": "favor / grace"
+                  "meaning": "grace"
                 },
                 {
                   "word": "dispiega",
@@ -17982,19 +17982,19 @@ export const butterflyAct1: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "myself"
                 },
                 {
                   "word": "strugge",
                   "lemma": "strugge",
-                  "pos": "noun",
-                  "meaning": "melts / pines away"
+                  "pos": "verb",
+                  "meaning": "am consumed"
                 },
                 {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "by"
                 },
                 {
                   "word": "la",
@@ -18023,8 +18023,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "subito",
                   "lemma": "subito",
-                  "pos": "noun",
-                  "meaning": "immediately / at once"
+                  "pos": "adjective",
+                  "meaning": "sudden"
                 },
                 {
                   "word": "desìo",
@@ -18106,13 +18106,13 @@ export const butterflyAct1: Act = {
                   "word": "Butterfly",
                   "lemma": "Butterfly",
                   "pos": "noun",
-                  "meaning": "Madama Butterfly (Cio-Cio-San)"
+                  "meaning": "Butterfly"
                 },
                 {
                   "word": "rinnegata",
                   "lemma": "rinnegato",
                   "pos": "verb",
-                  "meaning": "renegade"
+                  "meaning": "renounced"
                 }
               ]
             },
@@ -18125,7 +18125,7 @@ export const butterflyAct1: Act = {
                   "word": "Rinnegata",
                   "lemma": "rinnegato",
                   "pos": "verb",
-                  "meaning": "Renegade"
+                  "meaning": "renounced"
                 },
                 {
                   "word": "e",
@@ -18243,14 +18243,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "vestita",
                   "lemma": "vestita",
-                  "pos": "noun",
-                  "meaning": "dressed / clothed"
+                  "pos": "adjective",
+                  "meaning": "dressed"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "in"
                 },
                 {
                   "word": "giglio",
@@ -18269,7 +18269,7 @@ export const butterflyAct1: Act = {
                   "word": "Mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "piace",
@@ -18281,13 +18281,13 @@ export const butterflyAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "treccia",
                   "lemma": "treccia",
                   "pos": "noun",
-                  "meaning": "braid / plait"
+                  "meaning": "braid"
                 },
                 {
                   "word": "tua",
@@ -18298,8 +18298,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "bruna",
                   "lemma": "bruna",
-                  "pos": "noun",
-                  "meaning": "dark / brunette"
+                  "pos": "adjective",
+                  "meaning": "dark"
                 }
               ]
             },
@@ -18312,7 +18312,7 @@ export const butterflyAct1: Act = {
                   "word": "fra",
                   "lemma": "fra",
                   "pos": "preposition",
-                  "meaning": "between / among"
+                  "meaning": "amid"
                 },
                 {
                   "word": "i",
@@ -18324,7 +18324,7 @@ export const butterflyAct1: Act = {
                   "word": "candidi",
                   "lemma": "candido",
                   "pos": "adjective",
-                  "meaning": "candid"
+                  "meaning": "pure white"
                 },
                 {
                   "word": "veli",
@@ -18363,7 +18363,7 @@ export const butterflyAct1: Act = {
                   "word": "Dea",
                   "lemma": "dea",
                   "pos": "noun",
-                  "meaning": "goddess / female star"
+                  "meaning": "goddess"
                 },
                 {
                   "word": "della",
@@ -18400,7 +18400,7 @@ export const butterflyAct1: Act = {
                   "word": "Dea",
                   "lemma": "dea",
                   "pos": "noun",
-                  "meaning": "goddess / female star"
+                  "meaning": "goddess"
                 },
                 {
                   "word": "della",
@@ -18430,8 +18430,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "scende",
                   "lemma": "scende",
-                  "pos": "noun",
-                  "meaning": "descends / comes down"
+                  "pos": "verb",
+                  "meaning": "descends"
                 },
                 {
                   "word": "la",
@@ -18455,7 +18455,7 @@ export const butterflyAct1: Act = {
                   "word": "ponte",
                   "lemma": "ponte",
                   "pos": "noun",
-                  "meaning": "bridge / deck"
+                  "meaning": "bridge"
                 },
                 {
                   "word": "del",
@@ -18584,7 +18584,7 @@ export const butterflyAct1: Act = {
                   "word": "mantel",
                   "lemma": "mantel",
                   "pos": "noun",
-                  "meaning": "cloak / mantle"
+                  "meaning": "mantle"
                 }
               ]
             },
@@ -18671,7 +18671,7 @@ export const butterflyAct1: Act = {
                   "word": "intanto",
                   "lemma": "intanto",
                   "pos": "adverb",
-                  "meaning": "meanwhile / in the meantime"
+                  "meaning": "meanwhile"
                 },
                 {
                   "word": "finor",
@@ -18694,8 +18694,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "hai",
                   "lemma": "hai",
-                  "pos": "noun",
-                  "meaning": "hast"
+                  "pos": "verb",
+                  "meaning": "have"
                 },
                 {
                   "word": "detto",
@@ -18731,8 +18731,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "hai",
                   "lemma": "hai",
-                  "pos": "noun",
-                  "meaning": "hast"
+                  "pos": "verb",
+                  "meaning": "have"
                 },
                 {
                   "word": "detto",
@@ -18755,8 +18755,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "ami",
                   "lemma": "ami",
-                  "pos": "noun",
-                  "meaning": "lovest"
+                  "pos": "verb",
+                  "meaning": "love"
                 }
               ]
             },
@@ -18787,7 +18787,7 @@ export const butterflyAct1: Act = {
                   "word": "Dea",
                   "lemma": "dea",
                   "pos": "noun",
-                  "meaning": "goddess / female star"
+                  "meaning": "goddess"
                 },
                 {
                   "word": "le",
@@ -18878,7 +18878,7 @@ export const butterflyAct1: Act = {
                   "word": "vuole",
                   "lemma": "volere",
                   "pos": "verb",
-                  "meaning": "wants / needs"
+                  "meaning": "wants"
                 },
                 {
                   "word": "per",
@@ -18890,7 +18890,7 @@ export const butterflyAct1: Act = {
                   "word": "tema",
                   "lemma": "tema",
                   "pos": "noun",
-                  "meaning": "theme, subject / stem"
+                  "meaning": "fear"
                 },
                 {
                   "word": "d",
@@ -18933,7 +18933,7 @@ export const butterflyAct1: Act = {
                   "word": "tema",
                   "lemma": "tema",
                   "pos": "noun",
-                  "meaning": "theme, subject / stem"
+                  "meaning": "fear"
                 },
                 {
                   "word": "d",
@@ -18951,7 +18951,7 @@ export const butterflyAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "morir",
@@ -19227,7 +19227,7 @@ export const butterflyAct1: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "piaceste",
@@ -19263,8 +19263,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "vi",
@@ -19300,14 +19300,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "alto",
                   "lemma": "alto",
-                  "pos": "noun",
-                  "meaning": "tall / high"
+                  "pos": "adjective",
+                  "meaning": "tall"
                 },
                 {
                   "word": "forte",
                   "lemma": "forte",
-                  "pos": "noun",
-                  "meaning": "strong / loud"
+                  "pos": "adjective",
+                  "meaning": "strong"
                 }
               ]
             },
@@ -19337,8 +19337,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "pos": "adverb",
+                  "meaning": "so (sì)"
                 },
                 {
                   "word": "palesi",
@@ -19374,8 +19374,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "pronoun",
+                  "meaning": "that"
                 },
                 {
                   "word": "mai",
@@ -19455,7 +19455,7 @@ export const butterflyAct1: Act = {
                   "word": "bene",
                   "lemma": "bene",
                   "pos": "noun",
-                  "meaning": "well / good"
+                  "meaning": "love (voler bene)"
                 }
               ],
               "grammarNote": "'Love me with a little love, a gentle child-like love.' Butterfly's tender plea for affection and fidelity."
@@ -19475,7 +19475,7 @@ export const butterflyAct1: Act = {
                   "word": "ben",
                   "lemma": "ben",
                   "pos": "noun",
-                  "meaning": "well / good"
+                  "meaning": "love"
                 },
                 {
                   "word": "piccolino",
@@ -19500,13 +19500,13 @@ export const butterflyAct1: Act = {
                   "word": "bene",
                   "lemma": "bene",
                   "pos": "noun",
-                  "meaning": "well / good"
+                  "meaning": "love"
                 },
                 {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "bambino",
@@ -19524,14 +19524,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "quale",
                   "lemma": "quale",
-                  "pos": "noun",
-                  "meaning": "which / what"
+                  "pos": "conjunction",
+                  "meaning": "as"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "for"
                 },
                 {
                   "word": "me",
@@ -19543,13 +19543,13 @@ export const butterflyAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself"
                 },
                 {
                   "word": "conviene",
                   "lemma": "conviene",
-                  "pos": "noun",
-                  "meaning": "it is fitting / suits / must"
+                  "pos": "verb",
+                  "meaning": "is fitting"
                 }
               ]
             },
@@ -19568,7 +19568,7 @@ export const butterflyAct1: Act = {
                   "word": "bene",
                   "lemma": "bene",
                   "pos": "noun",
-                  "meaning": "well / good"
+                  "meaning": "love (voler bene)"
                 }
               ],
               "grammarNote": "'Love me with a little love, a gentle child-like love.' Butterfly's tender plea for affection and fidelity."
@@ -19594,7 +19594,7 @@ export const butterflyAct1: Act = {
                   "word": "gente",
                   "lemma": "gente",
                   "pos": "noun",
-                  "meaning": "people / folk"
+                  "meaning": "people"
                 },
                 {
                   "word": "avvezza",
@@ -19618,8 +19618,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "piccole",
                   "lemma": "piccole",
-                  "pos": "noun",
-                  "meaning": "small / little (fem. pl.)"
+                  "pos": "adjective",
+                  "meaning": "little"
                 },
                 {
                   "word": "cose",
@@ -19662,8 +19662,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "ad",
                   "lemma": "ad",
-                  "pos": "noun",
-                  "meaning": "to / at"
+                  "pos": "preposition",
+                  "meaning": "to"
                 },
                 {
                   "word": "una",
@@ -19785,8 +19785,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "ch",
                   "lemma": "ch",
-                  "pos": "noun",
-                  "meaning": "that / which"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "io",
@@ -19798,7 +19798,7 @@ export const butterflyAct1: Act = {
                   "word": "baci",
                   "lemma": "baciare",
                   "pos": "verb",
-                  "meaning": "kisses / you kiss"
+                  "meaning": "kiss"
                 },
                 {
                   "word": "le",
@@ -19841,7 +19841,7 @@ export const butterflyAct1: Act = {
                   "word": "Butterfly",
                   "lemma": "Butterfly",
                   "pos": "noun",
-                  "meaning": "Madama Butterfly (Cio-Cio-San)"
+                  "meaning": "Butterfly"
                 },
                 {
                   "word": "come",
@@ -19877,13 +19877,13 @@ export const butterflyAct1: Act = {
                   "word": "tenue",
                   "lemma": "tenue",
                   "pos": "adjective",
-                  "meaning": "soft / feeble"
+                  "meaning": "delicate"
                 },
                 {
                   "word": "farfalla",
                   "lemma": "farfalla",
                   "pos": "noun",
-                  "meaning": "butterfly / bow tie"
+                  "meaning": "butterfly"
                 }
               ]
             }
@@ -19915,8 +19915,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "oltre",
                   "lemma": "oltre",
-                  "pos": "adverb",
-                  "meaning": "farther, further, past, by, on / longer, more"
+                  "pos": "preposition",
+                  "meaning": "across"
                 },
                 {
                   "word": "mare",
@@ -19984,25 +19984,25 @@ export const butterflyAct1: Act = {
                   "word": "farfalla",
                   "lemma": "farfalla",
                   "pos": "noun",
-                  "meaning": "butterfly / bow tie"
+                  "meaning": "butterfly"
                 },
                 {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "with"
                 },
                 {
                   "word": "uno",
                   "lemma": "uno",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "spillo",
                   "lemma": "spillo",
                   "pos": "noun",
-                  "meaning": "pin / hatpin"
+                  "meaning": "pin"
                 },
                 {
                   "word": "è",
@@ -20033,7 +20033,7 @@ export const butterflyAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "on"
                 },
                 {
                   "word": "tavola",
@@ -20044,8 +20044,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "infitta",
                   "lemma": "infitto",
-                  "pos": "verb",
-                  "meaning": "thick"
+                  "pos": "adjective",
+                  "meaning": "pinned"
                 }
               ]
             }
@@ -20066,7 +20066,7 @@ export const butterflyAct1: Act = {
                   "word": "Un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "po",
@@ -20078,7 +20078,7 @@ export const butterflyAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "vero",
@@ -20120,8 +20120,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "sai",
@@ -20132,8 +20132,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "perché",
                   "lemma": "perché",
-                  "pos": "noun",
-                  "meaning": "why / because"
+                  "pos": "adverb",
+                  "meaning": "why"
                 }
               ]
             },
@@ -20145,8 +20145,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Perché",
                   "lemma": "perché",
-                  "pos": "noun",
-                  "meaning": "why / because"
+                  "pos": "conjunction",
+                  "meaning": "so that"
                 },
                 {
                   "word": "non",
@@ -20157,8 +20157,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "fugga",
                   "lemma": "fugga",
-                  "pos": "noun",
-                  "meaning": "may flee / let him flee"
+                  "pos": "verb",
+                  "meaning": "fly away"
                 },
                 {
                   "word": "più",
@@ -20214,7 +20214,7 @@ export const butterflyAct1: Act = {
                   "word": "serro",
                   "lemma": "serrare",
                   "pos": "verb",
-                  "meaning": "I lock"
+                  "meaning": "I hold"
                 },
                 {
                   "word": "palpitante",
@@ -20272,7 +20272,7 @@ export const butterflyAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "vita",
@@ -20317,8 +20317,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Via",
                   "lemma": "via",
-                  "pos": "noun",
-                  "meaning": "away / path"
+                  "pos": "adverb",
+                  "meaning": "away"
                 },
                 {
                   "word": "dall",
@@ -20336,13 +20336,13 @@ export const butterflyAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "pena",
                   "lemma": "pena",
                   "pos": "noun",
-                  "meaning": "pain / distress"
+                  "meaning": "distress"
                 }
               ]
             },
@@ -20405,7 +20405,7 @@ export const butterflyAct1: Act = {
                   "word": "Guarda",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "look! / he looks"
+                  "meaning": "look"
                 },
                 {
                   "word": "dorme",
@@ -20423,7 +20423,7 @@ export const butterflyAct1: Act = {
                   "word": "cosa",
                   "lemma": "cosa",
                   "pos": "noun",
-                  "meaning": "thing / what"
+                  "meaning": "thing"
                 }
               ]
             }
@@ -20450,7 +20450,7 @@ export const butterflyAct1: Act = {
                   "word": "Dolce",
                   "lemma": "dolce",
                   "pos": "adjective",
-                  "meaning": "sweet / tender"
+                  "meaning": "sweet"
                 },
                 {
                   "word": "notte",
@@ -20643,7 +20643,7 @@ export const butterflyAct1: Act = {
                   "word": "Guarda",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "look! / he looks"
+                  "meaning": "look"
                 },
                 {
                   "word": "dorme",
@@ -20661,7 +20661,7 @@ export const butterflyAct1: Act = {
                   "word": "cosa",
                   "lemma": "cosa",
                   "pos": "noun",
-                  "meaning": "thing / what"
+                  "meaning": "thing"
                 }
               ]
             }
@@ -20680,7 +20680,7 @@ export const butterflyAct1: Act = {
                   "word": "Dolce",
                   "lemma": "dolce",
                   "pos": "adjective",
-                  "meaning": "sweet / tender"
+                  "meaning": "sweet"
                 },
                 {
                   "word": "notte",
@@ -20821,8 +20821,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "brilla",
                   "lemma": "brilla",
-                  "pos": "noun",
-                  "meaning": "shines / sparkles"
+                  "pos": "verb",
+                  "meaning": "shines"
                 },
                 {
                   "word": "ogni",
@@ -20890,7 +20890,7 @@ export const butterflyAct1: Act = {
                   "word": "baglior",
                   "lemma": "baglior",
                   "pos": "noun",
-                  "meaning": "glow / flash / gleam"
+                  "meaning": "gleam"
                 },
                 {
                   "word": "d",
@@ -20908,7 +20908,7 @@ export const butterflyAct1: Act = {
                   "word": "pupilla",
                   "lemma": "pupilla",
                   "pos": "noun",
-                  "meaning": "pupil / ward / maiden"
+                  "meaning": "eye"
                 },
                 {
                   "word": "Oh",
@@ -20950,8 +20950,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "attenti",
                   "lemma": "attenti",
-                  "pos": "noun",
-                  "meaning": "attentive / watch out"
+                  "pos": "adjective",
+                  "meaning": "attentive"
                 }
               ]
             },
@@ -20976,19 +20976,19 @@ export const butterflyAct1: Act = {
                   "word": "parte",
                   "lemma": "parte",
                   "pos": "noun",
-                  "meaning": "part / departs"
+                  "meaning": "side"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "riguardar",
                   "lemma": "riguardare",
                   "pos": "verb",
-                  "meaning": "to concern, regard, be about, deal with, speak to"
+                  "meaning": "gazing"
                 }
               ]
             },
@@ -21000,8 +21000,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "pei",
                   "lemma": "pei",
-                  "pos": "verb",
-                  "meaning": "for the / through the"
+                  "pos": "preposition",
+                  "meaning": "through the (per i)"
                 },
                 {
                   "word": "firmamenti",
@@ -21012,14 +21012,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
-                  "meaning": "away / path"
+                  "pos": "adverb",
+                  "meaning": "across"
                 },
                 {
                   "word": "pei",
                   "lemma": "pei",
-                  "pos": "verb",
-                  "meaning": "for the / through the"
+                  "pos": "preposition",
+                  "meaning": "through the (per i)"
                 },
                 {
                   "word": "lidi",
@@ -21030,14 +21030,14 @@ export const butterflyAct1: Act = {
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
-                  "meaning": "away / path"
+                  "pos": "adverb",
+                  "meaning": "across"
                 },
                 {
                   "word": "pel",
                   "lemma": "pel",
-                  "pos": "noun",
-                  "meaning": "hair / skin"
+                  "pos": "preposition",
+                  "meaning": "across the (per il)"
                 },
                 {
                   "word": "mare",
@@ -21063,8 +21063,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "Via",
                   "lemma": "via",
-                  "pos": "noun",
-                  "meaning": "away / path"
+                  "pos": "adverb",
+                  "meaning": "away"
                 },
                 {
                   "word": "l",
@@ -21113,7 +21113,7 @@ export const butterflyAct1: Act = {
                   "word": "serro",
                   "lemma": "serrare",
                   "pos": "verb",
-                  "meaning": "I lock"
+                  "meaning": "I hold"
                 },
                 {
                   "word": "palpitante",
@@ -21193,7 +21193,7 @@ export const butterflyAct1: Act = {
                   "word": "guarda",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "look! / he looks"
+                  "meaning": "look"
                 },
                 {
                   "word": "dorme",
@@ -21211,7 +21211,7 @@ export const butterflyAct1: Act = {
                   "word": "cosa",
                   "lemma": "cosa",
                   "pos": "noun",
-                  "meaning": "thing / what"
+                  "meaning": "thing"
                 }
               ]
             },
@@ -21230,7 +21230,7 @@ export const butterflyAct1: Act = {
                   "word": "serro",
                   "lemma": "serrare",
                   "pos": "verb",
-                  "meaning": "I lock"
+                  "meaning": "I hold"
                 },
                 {
                   "word": "palpitante",
@@ -21290,8 +21290,8 @@ export const butterflyAct1: Act = {
                 {
                   "word": "attenti",
                   "lemma": "attenti",
-                  "pos": "noun",
-                  "meaning": "attentive / watch out"
+                  "pos": "adjective",
+                  "meaning": "attentive"
                 }
               ]
             },
@@ -21347,7 +21347,7 @@ export const butterflyAct1: Act = {
                   "word": "Dolce",
                   "lemma": "dolce",
                   "pos": "adjective",
-                  "meaning": "sweet / tender"
+                  "meaning": "sweet"
                 },
                 {
                   "word": "notte",
@@ -21421,7 +21421,7 @@ export const butterflyAct1: Act = {
                   "word": "Guarda",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "look! / he looks"
+                  "meaning": "look"
                 },
                 {
                   "word": "dorme",
@@ -21439,7 +21439,7 @@ export const butterflyAct1: Act = {
                   "word": "cosa",
                   "lemma": "cosa",
                   "pos": "noun",
-                  "meaning": "thing / what"
+                  "meaning": "thing"
                 }
               ]
             },
