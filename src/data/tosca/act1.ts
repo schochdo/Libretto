@@ -46,7 +46,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "Nel",
                   "lemma": "nel",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in-the"
                 },
                 {
@@ -171,7 +171,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "della",
                   "lemma": "della",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -287,7 +287,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -317,7 +317,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -435,7 +435,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -509,7 +509,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -743,7 +743,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -819,7 +819,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -843,7 +843,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -1018,7 +1018,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -1072,7 +1072,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -1103,7 +1103,7 @@ export const toscaAct1: Act = {
                   "word": "meraviglia",
                   "lemma": "meraviglia",
                   "pos": "noun",
-                  "meaning": "wonder, astonishment, amazement, surprise; feeling of wonder"
+                  "meaning": "wonder"
                 }
               ]
             },
@@ -1212,7 +1212,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "who"
                 },
                 {
@@ -1279,7 +1279,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -1306,7 +1306,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -1318,7 +1318,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -1349,7 +1349,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "nella",
                   "lemma": "nella",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in-the"
                 },
                 {
@@ -1398,7 +1398,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -1543,7 +1543,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -1615,7 +1615,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -1796,7 +1796,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -1838,7 +1838,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -1902,7 +1902,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -1984,7 +1984,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -2027,7 +2027,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -2132,7 +2132,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "ha",
                   "lemma": "ha",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "has"
                 },
                 {
@@ -2189,7 +2189,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -2246,7 +2246,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "nel",
                   "lemma": "nel",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in-the"
                 },
                 {
@@ -2308,13 +2308,13 @@ export const toscaAct1: Act = {
                 {
                   "word": "ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
                   "word": "nel",
                   "lemma": "nel",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in-the"
                 },
                 {
@@ -2421,7 +2421,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -2439,7 +2439,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "alle",
                   "lemma": "alle",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -2507,7 +2507,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -2544,7 +2544,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -2593,7 +2593,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -2618,7 +2618,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -2630,7 +2630,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "ha",
                   "lemma": "ha",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "has"
                 },
                 {
@@ -2679,7 +2679,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -2722,7 +2722,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "sono",
                   "lemma": "sono",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "are"
                 },
                 {
@@ -2777,7 +2777,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "della",
                   "lemma": "della",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -2900,7 +2900,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -2956,7 +2956,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -3014,7 +3014,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -3027,7 +3027,7 @@ export const toscaAct1: Act = {
                   "word": "trattenere",
                   "lemma": "trattenere",
                   "pos": "verb",
-                  "meaning": "to hold  ; to restrain; to harness, especially to stop from running away"
+                  "meaning": "to hold"
                 },
                 {
                   "word": "un",
@@ -3056,7 +3056,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -3104,7 +3104,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "which"
                 },
                 {
@@ -3316,7 +3316,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "alla",
                   "lemma": "alla",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -3388,7 +3388,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -3531,7 +3531,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -3549,7 +3549,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -3641,7 +3641,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -3684,7 +3684,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "ha",
                   "lemma": "ha",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "has"
                 },
                 {
@@ -3748,7 +3748,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "della",
                   "lemma": "della",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -3872,7 +3872,7 @@ export const toscaAct1: Act = {
                   "word": "Mario",
                   "lemma": "mario",
                   "pos": "noun",
-                  "meaning": "a male given name, equivalent to English Marius"
+                  "meaning": "Mario"
                 }
               ]
             }
@@ -3903,7 +3903,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -3952,7 +3952,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -3984,7 +3984,7 @@ export const toscaAct1: Act = {
                   "word": "Mario",
                   "lemma": "mario",
                   "pos": "noun",
-                  "meaning": "a male given name, equivalent to English Marius"
+                  "meaning": "Mario"
                 }
               ]
             }
@@ -4062,7 +4062,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -4113,7 +4113,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -4125,7 +4125,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -4202,7 +4202,7 @@ export const toscaAct1: Act = {
                   "word": "Mario",
                   "lemma": "mario",
                   "pos": "noun",
-                  "meaning": "a male given name, equivalent to English Marius"
+                  "meaning": "Mario"
                 }
               ]
             }
@@ -4588,7 +4588,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -4633,7 +4633,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "alla",
                   "lemma": "alla",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -4659,7 +4659,7 @@ export const toscaAct1: Act = {
                   "word": "Mario",
                   "lemma": "mario",
                   "pos": "noun",
-                  "meaning": "a male given name, equivalent to English Marius"
+                  "meaning": "Mario"
                 },
                 {
                   "word": "mio",
@@ -4733,7 +4733,7 @@ export const toscaAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself, himself, herself, itself, themselves"
+                  "meaning": "oneself"
                 },
                 {
                   "word": "avvicina",
@@ -4750,7 +4750,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "alla",
                   "lemma": "alla",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -4816,7 +4816,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "ha",
                   "lemma": "ha",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "has"
                 },
                 {
@@ -4852,7 +4852,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -4925,7 +4925,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "who"
                 },
                 {
@@ -4943,7 +4943,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -5029,13 +5029,13 @@ export const toscaAct1: Act = {
                 {
                   "word": "ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -5090,7 +5090,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "della",
                   "lemma": "della",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -5109,13 +5109,13 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
                   "word": "alla",
                   "lemma": "alla",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -5187,7 +5187,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -5212,7 +5212,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -5267,7 +5267,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -5398,7 +5398,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -5442,7 +5442,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -5460,7 +5460,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "nel",
                   "lemma": "nel",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in-the"
                 },
                 {
@@ -5521,7 +5521,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -5564,7 +5564,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -5589,7 +5589,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "Al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -5682,7 +5682,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "delle",
                   "lemma": "delle",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -5713,7 +5713,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -5775,7 +5775,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "dei",
                   "lemma": "dei",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -5881,7 +5881,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -5906,7 +5906,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -5986,7 +5986,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "nel",
                   "lemma": "nel",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in-the"
                 },
                 {
@@ -6173,7 +6173,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -6295,7 +6295,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -6391,7 +6391,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -6425,7 +6425,7 @@ export const toscaAct1: Act = {
                   "word": "Prezioso",
                   "lemma": "prezioso",
                   "pos": "adjective",
-                  "meaning": "precious , valuable , costly, invaluable"
+                  "meaning": "precious"
                 },
                 {
                   "word": "elogio",
@@ -6527,7 +6527,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -6623,7 +6623,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -6684,7 +6684,7 @@ export const toscaAct1: Act = {
                   "word": "vedi",
                   "lemma": "vedi",
                   "pos": "noun",
-                  "meaning": "seest"
+                  "meaning": "see"
                 },
                 {
                   "word": "T",
@@ -6721,7 +6721,7 @@ export const toscaAct1: Act = {
                   "word": "ami",
                   "lemma": "ami",
                   "pos": "noun",
-                  "meaning": "lovest"
+                  "meaning": "love"
                 }
               ]
             }
@@ -6786,7 +6786,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -6963,7 +6963,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -7025,7 +7025,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -7208,7 +7208,7 @@ export const toscaAct1: Act = {
                   "word": "Follia",
                   "lemma": "follia",
                   "pos": "noun",
-                  "meaning": "madness, insanity, craziness, rampage, spree"
+                  "meaning": "madness"
                 }
               ]
             }
@@ -7271,7 +7271,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -7359,7 +7359,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -7371,7 +7371,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -7481,7 +7481,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -7637,7 +7637,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -7800,13 +7800,13 @@ export const toscaAct1: Act = {
                 {
                   "word": "sono",
                   "lemma": "sono",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "am"
                 },
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -7843,7 +7843,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -7967,7 +7967,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -8041,7 +8041,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -8365,7 +8365,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -8377,7 +8377,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -8482,7 +8482,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -8643,7 +8643,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "alla",
                   "lemma": "alla",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -8670,7 +8670,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -8695,7 +8695,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -8769,7 +8769,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -8805,7 +8805,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -8835,7 +8835,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -8854,7 +8854,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -8909,7 +8909,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -8983,7 +8983,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -9032,7 +9032,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "degli",
                   "lemma": "degli",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -9338,7 +9338,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -9387,7 +9387,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -9542,7 +9542,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "ha",
                   "lemma": "ha",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "has"
                 },
                 {
@@ -9613,7 +9613,7 @@ export const toscaAct1: Act = {
                   "word": "Bigotto",
                   "lemma": "bigotto",
                   "pos": "adjective",
-                  "meaning": "over-devout; bigoted"
+                  "meaning": "over-devout"
                 },
                 {
                   "word": "satiro",
@@ -9693,19 +9693,19 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
                   "word": "strumento",
                   "lemma": "strumento",
                   "pos": "noun",
-                  "meaning": "instrument , tool, implement, means"
+                  "meaning": "instrument"
                 },
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -9748,7 +9748,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -9816,7 +9816,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -9846,7 +9846,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -9883,7 +9883,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -9977,7 +9977,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -10002,7 +10002,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -10075,7 +10075,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -10193,7 +10193,7 @@ export const toscaAct1: Act = {
                   "word": "femminili",
                   "lemma": "femminile",
                   "pos": "adjective",
-                  "meaning": "plural of femminile"
+                  "meaning": "feminine"
                 }
               ]
             }
@@ -10262,7 +10262,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -10286,7 +10286,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -10371,7 +10371,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -10383,7 +10383,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -10407,13 +10407,13 @@ export const toscaAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
                   "word": "nel",
                   "lemma": "nel",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in-the"
                 },
                 {
@@ -10432,7 +10432,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -10450,7 +10450,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "della",
                   "lemma": "della",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -10536,7 +10536,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -10573,7 +10573,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -10848,7 +10848,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -10860,7 +10860,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -11057,13 +11057,13 @@ export const toscaAct1: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -11155,7 +11155,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -11205,7 +11205,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -11267,7 +11267,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -11286,7 +11286,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -11311,7 +11311,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -11416,7 +11416,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -11572,7 +11572,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -11603,7 +11603,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -11653,7 +11653,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -11980,7 +11980,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -12013,7 +12013,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -12122,7 +12122,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "alle",
                   "lemma": "alle",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -12295,7 +12295,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -12357,7 +12357,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -12394,7 +12394,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "degli",
                   "lemma": "degli",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -12453,7 +12453,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -12586,12 +12586,12 @@ export const toscaAct1: Act = {
                   "word": "spiccato",
                   "lemma": "spiccato",
                   "pos": "adjective",
-                  "meaning": "strong, marked, broad, remarkable, distinct"
+                  "meaning": "strong"
                 },
                 {
                   "word": "ha",
                   "lemma": "ha",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "has"
                 },
                 {
@@ -12609,7 +12609,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -13026,14 +13026,14 @@ export const toscaAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
                   "word": "hai",
                   "lemma": "hai",
                   "pos": "noun",
-                  "meaning": "hast"
+                  "meaning": "have"
                 },
                 {
                   "word": "detto",
@@ -13051,7 +13051,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -13090,7 +13090,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "nella",
                   "lemma": "nella",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in-the"
                 },
                 {
@@ -13180,7 +13180,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -13198,7 +13198,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -13210,7 +13210,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -13247,7 +13247,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -13342,7 +13342,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -13396,7 +13396,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "Nella",
                   "lemma": "nella",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in-the"
                 },
                 {
@@ -13415,7 +13415,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -13532,7 +13532,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -13587,7 +13587,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -13636,7 +13636,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -13718,7 +13718,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -13749,7 +13749,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -13817,7 +13817,7 @@ export const toscaAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {

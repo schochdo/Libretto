@@ -9000,7 +9000,7 @@ export const normaAct1: Act = {
                   "word": "spietato",
                   "lemma": "spietato",
                   "pos": "adjective",
-                  "meaning": "merciless, ruthless, pitiless, cruel"
+                  "meaning": "merciless"
                 }
               ]
             },
@@ -9731,7 +9731,7 @@ export const normaAct1: Act = {
                 {
                   "word": "Dei",
                   "lemma": "dei",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "gods"
                 },
                 {

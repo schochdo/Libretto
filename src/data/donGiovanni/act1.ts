@@ -31,7 +31,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -100,7 +100,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -113,7 +113,7 @@ export const donGiovanniAct1: Act = {
                   "word": "sopportar",
                   "lemma": "sopportare",
                   "pos": "verb",
-                  "meaning": "to bear, sustain, carry, take, withstand"
+                  "meaning": "to bear"
                 }
               ]
             },
@@ -137,7 +137,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -193,13 +193,13 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -236,7 +236,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -368,13 +368,13 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -405,7 +405,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -448,7 +448,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -486,7 +486,7 @@ export const donGiovanniAct1: Act = {
                   "word": "Si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself, himself, herself, itself, themselves"
+                  "meaning": "oneself"
                 },
                 {
                   "word": "ritira",
@@ -534,7 +534,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -594,7 +594,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -644,7 +644,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -662,7 +662,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -794,7 +794,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -822,7 +822,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -846,7 +846,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -922,7 +922,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -953,7 +953,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -965,7 +965,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -1280,7 +1280,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -1525,7 +1525,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "ha",
                   "lemma": "ha",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "has"
                 },
                 {
@@ -1544,7 +1544,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -1655,7 +1655,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -1853,7 +1853,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -1865,7 +1865,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -1877,7 +1877,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -1976,7 +1976,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -2032,7 +2032,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -2081,7 +2081,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -2222,7 +2222,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "ha",
                   "lemma": "ha",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "has"
                 },
                 {
@@ -2260,7 +2260,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -2278,7 +2278,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "ha",
                   "lemma": "ha",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "has"
                 },
                 {
@@ -2309,7 +2309,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -2345,7 +2345,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 }
               ]
@@ -2401,7 +2401,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -2419,7 +2419,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -2467,7 +2467,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -2579,7 +2579,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -2643,7 +2643,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -2679,7 +2679,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Dei",
                   "lemma": "dei",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "gods"
                 }
               ]
@@ -2704,7 +2704,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "agli",
                   "lemma": "agli",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -2885,7 +2885,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -2897,7 +2897,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -2934,7 +2934,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -2965,7 +2965,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "ha",
                   "lemma": "ha",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "has"
                 },
                 {
@@ -3164,7 +3164,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -3367,7 +3367,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "agli",
                   "lemma": "agli",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -3530,13 +3530,13 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -3723,7 +3723,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "who"
                 },
                 {
@@ -3957,7 +3957,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -4080,7 +4080,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "agli",
                   "lemma": "agli",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -4117,7 +4117,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -4148,7 +4148,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -4166,7 +4166,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "dei",
                   "lemma": "dei",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "gods"
                 }
               ]
@@ -4179,7 +4179,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -4222,7 +4222,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -4368,7 +4368,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -4418,14 +4418,14 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
                   "word": "importantissimo",
                   "lemma": "importante",
                   "pos": "adjective",
-                  "meaning": "superlative degree of importante"
+                  "meaning": "most important"
                 }
               ]
             }
@@ -4486,7 +4486,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -4566,7 +4566,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -4578,7 +4578,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -4777,7 +4777,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -4852,7 +4852,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -4922,7 +4922,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -4953,7 +4953,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -5008,7 +5008,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -5026,7 +5026,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -5161,7 +5161,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -5185,7 +5185,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -5215,7 +5215,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -5375,7 +5375,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "sono",
                   "lemma": "sono",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "am"
                 },
                 {
@@ -5418,7 +5418,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -5491,7 +5491,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -5605,7 +5605,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -5679,13 +5679,13 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -5734,7 +5734,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -5869,7 +5869,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "whom"
                 },
                 {
@@ -5906,7 +5906,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "who"
                 },
                 {
@@ -5980,7 +5980,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -5998,7 +5998,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -6036,7 +6036,7 @@ export const donGiovanniAct1: Act = {
                   "word": "orrendo",
                   "lemma": "orrendo",
                   "pos": "adjective",
-                  "meaning": "horrible, horrendous, awful, dreadful, ghastly"
+                  "meaning": "horrible"
                 },
                 {
                   "word": "scempio",
@@ -6229,7 +6229,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -6279,7 +6279,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -6310,7 +6310,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -6446,7 +6446,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -6729,7 +6729,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -6852,7 +6852,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -6877,7 +6877,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "della",
                   "lemma": "della",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -6889,13 +6889,13 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -6907,7 +6907,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -7030,7 +7030,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -7061,7 +7061,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -7079,7 +7079,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -7258,7 +7258,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -7285,7 +7285,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -7304,13 +7304,13 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -7341,7 +7341,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -7353,7 +7353,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "sono",
                   "lemma": "sono",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "are"
                 }
               ]
@@ -7372,7 +7372,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -7421,7 +7421,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -7618,7 +7618,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -7769,7 +7769,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -7891,7 +7891,7 @@ export const donGiovanniAct1: Act = {
                   "word": "veramente",
                   "lemma": "veramente",
                   "pos": "adverb",
-                  "meaning": "really, indeed, actually, truly"
+                  "meaning": "really"
                 },
                 {
                   "word": "in",
@@ -7970,13 +7970,13 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -8015,7 +8015,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -8189,7 +8189,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -8326,7 +8326,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -8344,7 +8344,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -8356,13 +8356,13 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -8436,7 +8436,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -8454,7 +8454,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -8479,7 +8479,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "dei",
                   "lemma": "dei",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -8559,7 +8559,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -8628,7 +8628,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -8648,7 +8648,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Delle",
                   "lemma": "delle",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -8715,13 +8715,13 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -8795,7 +8795,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -8832,7 +8832,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -8894,7 +8894,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -8930,7 +8930,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -9055,7 +9055,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -9147,7 +9147,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Nella",
                   "lemma": "nella",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in-the"
                 },
                 {
@@ -9165,7 +9165,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "ha",
                   "lemma": "ha",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "has"
                 },
                 {
@@ -9221,7 +9221,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Nella",
                   "lemma": "nella",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in-the"
                 },
                 {
@@ -9252,7 +9252,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Nella",
                   "lemma": "nella",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in-the"
                 },
                 {
@@ -9357,7 +9357,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -9400,7 +9400,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -9425,7 +9425,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Delle",
                   "lemma": "delle",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -9524,7 +9524,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -9555,7 +9555,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -9690,7 +9690,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -9781,7 +9781,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -9812,7 +9812,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -10026,7 +10026,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -10068,7 +10068,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "who"
                 },
                 {
@@ -10099,7 +10099,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -10148,7 +10148,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "nel",
                   "lemma": "nel",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in-the"
                 },
                 {
@@ -10223,55 +10223,55 @@ export const donGiovanniAct1: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "la (sung syllable)"
+                  "meaning": "la"
                 },
                 {
                   "word": "ra",
                   "lemma": "ra",
                   "pos": "particle",
-                  "meaning": "ra (sung syllable)"
+                  "meaning": "ra"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "la (sung syllable)"
+                  "meaning": "la"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "la (sung syllable)"
+                  "meaning": "la"
                 },
                 {
                   "word": "ra",
                   "lemma": "ra",
                   "pos": "particle",
-                  "meaning": "ra (sung syllable)"
+                  "meaning": "ra"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "la (sung syllable)"
+                  "meaning": "la"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "la (sung syllable)"
+                  "meaning": "la"
                 },
                 {
                   "word": "ra",
                   "lemma": "ra",
                   "pos": "particle",
-                  "meaning": "ra (sung syllable)"
+                  "meaning": "ra"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "la (sung syllable)"
+                  "meaning": "la"
                 }
               ]
             },
@@ -10283,7 +10283,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -10295,7 +10295,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -10307,7 +10307,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -10334,7 +10334,7 @@ export const donGiovanniAct1: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "meaning": "la"
                 },
                 {
                   "word": "ra",
@@ -10548,7 +10548,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -10572,13 +10572,13 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "ha",
                   "lemma": "ha",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "has"
                 }
               ]
@@ -10598,7 +10598,7 @@ export const donGiovanniAct1: Act = {
                   "word": "ra",
                   "lemma": "ra",
                   "pos": "particle",
-                  "meaning": "ra (sung syllable)"
+                  "meaning": "ra"
                 },
                 {
                   "word": "la",
@@ -10616,7 +10616,7 @@ export const donGiovanniAct1: Act = {
                   "word": "ra",
                   "lemma": "ra",
                   "pos": "particle",
-                  "meaning": "ra (sung syllable)"
+                  "meaning": "ra"
                 },
                 {
                   "word": "la",
@@ -10634,7 +10634,7 @@ export const donGiovanniAct1: Act = {
                   "word": "ra",
                   "lemma": "ra",
                   "pos": "particle",
-                  "meaning": "ra (sung syllable)"
+                  "meaning": "ra"
                 },
                 {
                   "word": "la",
@@ -10645,7 +10645,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -10657,7 +10657,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -10669,7 +10669,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -10695,7 +10695,7 @@ export const donGiovanniAct1: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "meaning": "la"
                 },
                 {
                   "word": "ra",
@@ -10835,7 +10835,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -10847,7 +10847,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -10859,7 +10859,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -10905,7 +10905,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -10929,7 +10929,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 }
               ]
@@ -10954,7 +10954,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -11176,7 +11176,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -11219,7 +11219,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -11366,7 +11366,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -11484,7 +11484,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -11509,7 +11509,7 @@ export const donGiovanniAct1: Act = {
                   "word": "ottimo",
                   "lemma": "ottimo",
                   "pos": "adjective",
-                  "meaning": "very good, very fine, excellent, perfect, splendid"
+                  "meaning": "very good"
                 },
                 {
                   "word": "core",
@@ -11564,7 +11564,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -11632,7 +11632,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -11920,7 +11920,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "nel",
                   "lemma": "nel",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in-the"
                 },
                 {
@@ -12168,7 +12168,7 @@ export const donGiovanniAct1: Act = {
                   "word": "Hai",
                   "lemma": "hai",
                   "pos": "noun",
-                  "meaning": "hast"
+                  "meaning": "have"
                 },
                 {
                   "word": "capito",
@@ -12256,7 +12256,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 }
               ]
@@ -12306,7 +12306,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -12386,7 +12386,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -12475,7 +12475,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -12579,7 +12579,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -12653,7 +12653,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -12684,7 +12684,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -12709,7 +12709,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -12721,7 +12721,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -12844,7 +12844,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -12992,7 +12992,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -13072,7 +13072,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -13128,7 +13128,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -13321,7 +13321,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -13493,7 +13493,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -13561,7 +13561,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -13703,7 +13703,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -13814,7 +13814,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -13901,7 +13901,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -13931,7 +13931,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -14085,7 +14085,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -14122,7 +14122,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -14159,7 +14159,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -14184,13 +14184,13 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -14252,7 +14252,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "how"
                 },
                 {
@@ -14320,7 +14320,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -14345,7 +14345,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -14370,7 +14370,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "della",
                   "lemma": "della",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -14407,7 +14407,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "ha",
                   "lemma": "ha",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "has"
                 },
                 {
@@ -14456,7 +14456,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -14586,7 +14586,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -14617,7 +14617,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -14742,18 +14742,18 @@ export const donGiovanniAct1: Act = {
                   "word": "Vedi",
                   "lemma": "vedi",
                   "pos": "noun",
-                  "meaning": "seest"
+                  "meaning": "see"
                 },
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -14821,13 +14821,13 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -14895,7 +14895,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -14920,7 +14920,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -15074,7 +15074,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -15332,7 +15332,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "sono",
                   "lemma": "sono",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "am"
                 },
                 {
@@ -15496,7 +15496,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -15567,7 +15567,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -15647,7 +15647,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -15672,7 +15672,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -15746,7 +15746,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -15777,7 +15777,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -15802,7 +15802,7 @@ export const donGiovanniAct1: Act = {
                   "word": "fingere",
                   "lemma": "fingere",
                   "pos": "verb",
-                  "meaning": "to pretend; to feign; to dissemble"
+                  "meaning": "to pretend"
                 },
                 {
                   "word": "amore",
@@ -15926,7 +15926,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -15975,7 +15975,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -16087,7 +16087,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -16432,7 +16432,7 @@ export const donGiovanniAct1: Act = {
                   "word": "intoppo",
                   "lemma": "intoppo",
                   "pos": "noun",
-                  "meaning": "hitch, snag, obstacle, difficulty"
+                  "meaning": "obstacle"
                 }
               ]
             }
@@ -16579,7 +16579,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "ha",
                   "lemma": "ha",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "has"
                 },
                 {
@@ -16610,7 +16610,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -16623,7 +16623,7 @@ export const donGiovanniAct1: Act = {
                   "word": "Perchè",
                   "lemma": "perchè",
                   "pos": "adverb",
-                  "meaning": "misspelling of perché"
+                  "meaning": "why"
                 }
               ]
             }
@@ -16660,7 +16660,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "della",
                   "lemma": "della",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -16883,7 +16883,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -16915,7 +16915,7 @@ export const donGiovanniAct1: Act = {
                   "word": "perchè",
                   "lemma": "perchè",
                   "pos": "adverb",
-                  "meaning": "misspelling of perché"
+                  "meaning": "why"
                 },
                 {
                   "word": "così",
@@ -16963,7 +16963,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "who"
                 },
                 {
@@ -17000,7 +17000,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -17092,7 +17092,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -17242,7 +17242,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -17267,7 +17267,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -17391,7 +17391,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -17486,7 +17486,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -17498,7 +17498,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -17523,7 +17523,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -17535,7 +17535,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -17702,7 +17702,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -17757,7 +17757,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -17769,7 +17769,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -17812,7 +17812,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -17843,7 +17843,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -17888,13 +17888,13 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "ha",
                   "lemma": "ha",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "has"
                 },
                 {
@@ -18153,7 +18153,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -18203,7 +18203,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -18303,7 +18303,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "dei",
                   "lemma": "dei",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -18476,7 +18476,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -18719,7 +18719,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -18738,7 +18738,7 @@ export const donGiovanniAct1: Act = {
                   "word": "determinar",
                   "lemma": "determinare",
                   "pos": "verb",
-                  "meaning": "to determine, define, establish, set out, calculate"
+                  "meaning": "to determine"
                 }
               ]
             }
@@ -18805,7 +18805,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -19013,7 +19013,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -19119,7 +19119,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "dei",
                   "lemma": "dei",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "gods"
                 },
                 {
@@ -19131,7 +19131,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -19156,7 +19156,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -19187,7 +19187,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -19212,7 +19212,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -19255,7 +19255,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -19310,7 +19310,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "nel",
                   "lemma": "nel",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in-the"
                 },
                 {
@@ -19353,13 +19353,13 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "who"
                 },
                 {
                   "word": "nel",
                   "lemma": "nel",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in-the"
                 },
                 {
@@ -19415,7 +19415,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -19464,7 +19464,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -19711,13 +19711,13 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "whom"
                 },
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -19773,7 +19773,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -19798,7 +19798,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -19911,7 +19911,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -19997,7 +19997,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -20053,7 +20053,7 @@ export const donGiovanniAct1: Act = {
                   "word": "impedire",
                   "lemma": "impedire",
                   "pos": "verb",
-                  "meaning": "to prevent, to prohibit, to hamper, to hinder, to impede, to obstruct"
+                  "meaning": "to prevent"
                 },
                 {
                   "word": "la",
@@ -20077,7 +20077,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -20126,7 +20126,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -20286,7 +20286,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -20329,7 +20329,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -20515,7 +20515,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "nella",
                   "lemma": "nella",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in-the"
                 },
                 {
@@ -20539,7 +20539,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -20619,7 +20619,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -20644,13 +20644,13 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "who"
                 },
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -20860,7 +20860,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -20984,7 +20984,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -21329,7 +21329,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -21347,7 +21347,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -21632,7 +21632,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -21668,7 +21668,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -21687,13 +21687,13 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -21723,7 +21723,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -21735,7 +21735,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "ha",
                   "lemma": "ha",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "has"
                 }
               ]
@@ -22203,7 +22203,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -22506,7 +22506,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -22524,7 +22524,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -22678,7 +22678,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "who"
                 },
                 {
@@ -22728,7 +22728,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -22802,7 +22802,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -22857,7 +22857,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -22937,7 +22937,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -23049,7 +23049,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -23166,7 +23166,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -23258,7 +23258,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -23344,7 +23344,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -23462,7 +23462,7 @@ export const donGiovanniAct1: Act = {
                   "word": "finchè",
                   "lemma": "finchè",
                   "pos": "conjunction",
-                  "meaning": "misspelling of finché"
+                  "meaning": "until"
                 },
                 {
                   "word": "vien",
@@ -23574,7 +23574,7 @@ export const donGiovanniAct1: Act = {
                   "word": "preparar",
                   "lemma": "preparare",
                   "pos": "verb",
-                  "meaning": "to prepare, make ready, get ready, arrange"
+                  "meaning": "to prepare"
                 }
               ]
             },
@@ -23768,7 +23768,7 @@ export const donGiovanniAct1: Act = {
                   "word": "follia",
                   "lemma": "follia",
                   "pos": "noun",
-                  "meaning": "madness, insanity, craziness, rampage, spree"
+                  "meaning": "madness"
                 }
               ]
             },
@@ -23886,7 +23886,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -24006,7 +24006,7 @@ export const donGiovanniAct1: Act = {
                   "word": "aumentar",
                   "lemma": "aumentare",
                   "pos": "verb",
-                  "meaning": "to increase, to raise, to augment, to boost"
+                  "meaning": "to increase"
                 }
               ]
             }
@@ -24085,7 +24085,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -24117,7 +24117,7 @@ export const donGiovanniAct1: Act = {
                   "word": "Perchè",
                   "lemma": "perchè",
                   "pos": "adverb",
-                  "meaning": "misspelling of perché"
+                  "meaning": "why"
                 }
               ]
             }
@@ -24136,7 +24136,7 @@ export const donGiovanniAct1: Act = {
                   "word": "Perchè",
                   "lemma": "perchè",
                   "pos": "adverb",
-                  "meaning": "misspelling of perché"
+                  "meaning": "why"
                 },
                 {
                   "word": "mi",
@@ -24179,7 +24179,7 @@ export const donGiovanniAct1: Act = {
                   "word": "sopportar",
                   "lemma": "sopportare",
                   "pos": "verb",
-                  "meaning": "to bear, sustain, carry, take, withstand"
+                  "meaning": "to bear"
                 },
                 {
                   "word": "dovrei",
@@ -24271,7 +24271,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -24333,7 +24333,7 @@ export const donGiovanniAct1: Act = {
                   "word": "hai",
                   "lemma": "hai",
                   "pos": "noun",
-                  "meaning": "hast"
+                  "meaning": "have"
                 },
                 {
                   "word": "l",
@@ -24424,7 +24424,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "delle",
                   "lemma": "delle",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -24540,7 +24540,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -24565,7 +24565,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -24608,7 +24608,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -24632,7 +24632,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -24644,7 +24644,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -24687,7 +24687,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -24699,7 +24699,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -24743,7 +24743,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -24773,7 +24773,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "della",
                   "lemma": "della",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -24792,7 +24792,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -24915,7 +24915,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -24939,7 +24939,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -25174,7 +25174,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -25260,14 +25260,14 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "hai",
                   "lemma": "hai",
                   "pos": "noun",
-                  "meaning": "hast"
+                  "meaning": "have"
                 },
                 {
                   "word": "core",
@@ -25359,7 +25359,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -25403,7 +25403,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -25664,7 +25664,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -25703,7 +25703,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -25715,7 +25715,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 }
               ]
@@ -25935,7 +25935,7 @@ export const donGiovanniAct1: Act = {
                   "word": "Hai",
                   "lemma": "hai",
                   "pos": "noun",
-                  "meaning": "hast"
+                  "meaning": "have"
                 },
                 {
                   "word": "timor",
@@ -26112,7 +26112,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -26211,7 +26211,7 @@ export const donGiovanniAct1: Act = {
                   "word": "vai",
                   "lemma": "vai",
                   "pos": "noun",
-                  "meaning": "goest"
+                  "meaning": "go"
                 }
               ]
             },
@@ -26229,7 +26229,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -26303,7 +26303,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -26321,7 +26321,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -26401,7 +26401,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -26452,7 +26452,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -26489,7 +26489,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -26502,12 +26502,12 @@ export const donGiovanniAct1: Act = {
                   "word": "hai",
                   "lemma": "hai",
                   "pos": "noun",
-                  "meaning": "hast"
+                  "meaning": "have"
                 },
                 {
                   "word": "nella",
                   "lemma": "nella",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in-the"
                 },
                 {
@@ -26550,7 +26550,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -26569,7 +26569,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -26698,7 +26698,7 @@ export const donGiovanniAct1: Act = {
                   "word": "Sù",
                   "lemma": "sù",
                   "pos": "adverb",
-                  "meaning": "misspelling of su"
+                  "meaning": "up"
                 },
                 {
                   "word": "svegliatevi",
@@ -26729,7 +26729,7 @@ export const donGiovanniAct1: Act = {
                   "word": "Sù",
                   "lemma": "sù",
                   "pos": "adverb",
-                  "meaning": "misspelling of su"
+                  "meaning": "up"
                 },
                 {
                   "word": "coraggio",
@@ -26802,7 +26802,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -26821,7 +26821,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Alla",
                   "lemma": "alla",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -26833,7 +26833,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "della",
                   "lemma": "della",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -27149,7 +27149,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -27248,14 +27248,14 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "scappar",
                   "lemma": "scappare",
                   "pos": "verb",
-                  "meaning": "to run away, flee, escape, scarper or skedaddle"
+                  "meaning": "to run away"
                 }
               ]
             }
@@ -27600,7 +27600,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -27677,7 +27677,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -27696,7 +27696,7 @@ export const donGiovanniAct1: Act = {
                   "word": "perchè",
                   "lemma": "perchè",
                   "pos": "adverb",
-                  "meaning": "misspelling of perché"
+                  "meaning": "why"
                 }
               ]
             },
@@ -27739,7 +27739,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -27905,7 +27905,7 @@ export const donGiovanniAct1: Act = {
                   "word": "ormai",
                   "lemma": "ormai",
                   "pos": "adverb",
-                  "meaning": "by now, by this time, now, at this point, by then"
+                  "meaning": "by now"
                 },
                 {
                   "word": "con",
@@ -28101,7 +28101,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -28313,7 +28313,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -28351,7 +28351,7 @@ export const donGiovanniAct1: Act = {
                   "word": "imbroglio",
                   "lemma": "imbroglio",
                   "pos": "noun",
-                  "meaning": "tangle, entanglement, muddle, scrape"
+                  "meaning": "tangle"
                 }
               ]
             },
@@ -28394,7 +28394,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -28470,7 +28470,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -28574,7 +28574,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -28592,7 +28592,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "alla",
                   "lemma": "alla",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -28781,7 +28781,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -29042,7 +29042,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -29275,7 +29275,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -29921,7 +29921,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -30191,7 +30191,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -30403,7 +30403,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "sono",
                   "lemma": "sono",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "am"
                 }
               ]
@@ -30455,7 +30455,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -30487,7 +30487,7 @@ export const donGiovanniAct1: Act = {
                   "word": "quà",
                   "lemma": "quà",
                   "pos": "adverb",
-                  "meaning": "misspelling of qua"
+                  "meaning": "here"
                 },
                 {
                   "word": "Masetto",
@@ -30574,7 +30574,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -30692,7 +30692,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -30947,7 +30947,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Nel",
                   "lemma": "nel",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in-the"
                 },
                 {
@@ -31290,7 +31290,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "who"
                 },
                 {
@@ -31302,7 +31302,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "ha",
                   "lemma": "ha",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "has"
                 },
                 {
@@ -31321,7 +31321,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -31799,12 +31799,12 @@ export const donGiovanniAct1: Act = {
                   "word": "orrendo",
                   "lemma": "orrendo",
                   "pos": "adjective",
-                  "meaning": "horrible, horrendous, awful, dreadful, ghastly"
+                  "meaning": "horrible"
                 },
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -31872,7 +31872,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "della",
                   "lemma": "della",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -32010,7 +32010,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -32065,7 +32065,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -32102,7 +32102,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -32170,13 +32170,13 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -32213,7 +32213,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -32336,7 +32336,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -32373,7 +32373,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -32428,7 +32428,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -32496,13 +32496,13 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -32539,7 +32539,7 @@ export const donGiovanniAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {

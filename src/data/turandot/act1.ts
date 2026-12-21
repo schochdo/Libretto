@@ -3124,7 +3124,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -3326,7 +3326,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -4865,7 +4865,7 @@ export const turandotAct1: Act = {
                   "word": "Principessa",
                   "lemma": "principessa",
                   "pos": "noun",
-                  "meaning": "Princess (Princess Turandot)"
+                  "meaning": "Princess"
                 },
                 {
                   "word": "scendi",
@@ -13027,7 +13027,7 @@ export const turandotAct1: Act = {
                   "word": "rovina",
                   "lemma": "rovina",
                   "pos": "noun",
-                  "meaning": "ruin, destruction, downfall, collapse"
+                  "meaning": "ruin"
                 }
               ]
             },

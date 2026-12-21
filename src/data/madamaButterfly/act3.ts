@@ -203,7 +203,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -376,7 +376,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "degli",
                   "lemma": "degli",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -735,7 +735,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -889,7 +889,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -931,7 +931,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "nel",
                   "lemma": "nel",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in-the"
                 },
                 {
@@ -981,7 +981,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -1104,7 +1104,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -1240,7 +1240,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -1277,7 +1277,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -1295,7 +1295,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "nel",
                   "lemma": "nel",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in-the"
                 },
                 {
@@ -1368,7 +1368,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -1380,7 +1380,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 }
               ]
@@ -1444,7 +1444,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -1456,7 +1456,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 }
               ]
@@ -1477,7 +1477,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -1520,7 +1520,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -1532,7 +1532,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 }
               ]
@@ -1553,7 +1553,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -1598,7 +1598,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "degli",
                   "lemma": "degli",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -1617,7 +1617,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "Alla",
                   "lemma": "alla",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -1635,7 +1635,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -1672,7 +1672,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -1773,13 +1773,13 @@ export const butterflyAct3: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
                   "word": "alla",
                   "lemma": "alla",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -1861,7 +1861,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -1873,7 +1873,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -1912,13 +1912,13 @@ export const butterflyAct3: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
                   "word": "alle",
                   "lemma": "alle",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -1943,7 +1943,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -1974,13 +1974,13 @@ export const butterflyAct3: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -2049,7 +2049,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "who"
                 },
                 {
@@ -2061,7 +2061,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -2092,7 +2092,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -2178,7 +2178,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -2215,7 +2215,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -2240,7 +2240,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "dei",
                   "lemma": "dei",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -2289,7 +2289,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -2413,7 +2413,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -2468,7 +2468,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -2511,7 +2511,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -2542,7 +2542,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "alla",
                   "lemma": "alla",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -2656,7 +2656,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -2766,7 +2766,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "degli",
                   "lemma": "degli",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -2785,7 +2785,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "Alla",
                   "lemma": "alla",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -2803,7 +2803,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -2871,7 +2871,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "degli",
                   "lemma": "degli",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -2890,7 +2890,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "Alla",
                   "lemma": "alla",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -2908,7 +2908,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -2947,7 +2947,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -3114,7 +3114,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -3126,7 +3126,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "ha",
                   "lemma": "ha",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "has"
                 },
                 {
@@ -3144,7 +3144,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -3181,7 +3181,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -3247,7 +3247,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -3354,7 +3354,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -3595,7 +3595,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -3632,7 +3632,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "ai",
                   "lemma": "ai",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -3657,7 +3657,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "ai",
                   "lemma": "ai",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -3812,7 +3812,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -3824,7 +3824,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -3867,7 +3867,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -3892,7 +3892,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -3987,7 +3987,7 @@ export const butterflyAct3: Act = {
                   "word": "fiorito",
                   "lemma": "fiorito",
                   "pos": "adjective",
-                  "meaning": "in flower, flowering, in bloom, in blossom, full of flowers"
+                  "meaning": "in flower"
                 },
                 {
                   "word": "asil",
@@ -4017,7 +4017,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -4116,7 +4116,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -4146,7 +4146,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -4211,7 +4211,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -4248,7 +4248,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -4260,7 +4260,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -4291,7 +4291,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -4303,7 +4303,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -4365,7 +4365,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -4377,7 +4377,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -4512,7 +4512,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -4621,7 +4621,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -4744,7 +4744,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -4799,7 +4799,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "Nella",
                   "lemma": "nella",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in-the"
                 },
                 {
@@ -4966,7 +4966,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -5027,7 +5027,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -5087,7 +5087,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -5099,7 +5099,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -5130,7 +5130,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -5142,7 +5142,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -5186,7 +5186,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -5211,7 +5211,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -5223,7 +5223,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 }
               ]
@@ -5263,7 +5263,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -5354,7 +5354,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -5440,7 +5440,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "who"
                 },
                 {
@@ -5464,7 +5464,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -5483,7 +5483,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -5598,13 +5598,13 @@ export const butterflyAct3: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -5738,13 +5738,13 @@ export const butterflyAct3: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -5843,7 +5843,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -5925,7 +5925,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -5956,7 +5956,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -5993,7 +5993,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -6214,7 +6214,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -6327,7 +6327,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -6346,7 +6346,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -6358,7 +6358,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -6413,7 +6413,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -6485,7 +6485,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -6522,7 +6522,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -6772,7 +6772,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -6791,7 +6791,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -6877,7 +6877,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -7283,7 +7283,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -7308,7 +7308,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -7488,7 +7488,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "ai",
                   "lemma": "ai",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -7513,7 +7513,7 @@ export const butterflyAct3: Act = {
                   "word": "materno",
                   "lemma": "materno",
                   "pos": "adjective",
-                  "meaning": "mother; maternal, motherly"
+                  "meaning": "mother"
                 },
                 {
                   "word": "abbandono",
@@ -7660,7 +7660,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -7915,7 +7915,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -7940,7 +7940,7 @@ export const butterflyAct3: Act = {
                   "word": "trastullarsene",
                   "lemma": "trastullare",
                   "pos": "verb",
-                  "meaning": "to kill time; to play around; to distract with pastimes or playthings"
+                  "meaning": "to kill time"
                 },
                 {
                   "word": "mentre",
@@ -8005,7 +8005,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -8126,7 +8126,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -8168,7 +8168,7 @@ export const butterflyAct3: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {

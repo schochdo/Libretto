@@ -70,7 +70,7 @@ export const faustAct1: Act = {
                 {
                   "word": "mon",
                   "lemma": "mon",
-                  "pos": "pronoun",
+                  "pos": "adjective",
                   "meaning": "my (masc. sg.)"
                 },
                 {
@@ -168,7 +168,7 @@ export const faustAct1: Act = {
                 {
                   "word": "mon",
                   "lemma": "mon",
-                  "pos": "pronoun",
+                  "pos": "adjective",
                   "meaning": "my (masc. sg.)"
                 },
                 {
@@ -187,7 +187,7 @@ export const faustAct1: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "adjective",
+                  "pos": "particle",
                   "meaning": "a"
                 },
                 {
@@ -593,7 +593,7 @@ export const faustAct1: Act = {
                 {
                   "word": "ton",
                   "lemma": "ton",
-                  "pos": "pronoun",
+                  "pos": "adjective",
                   "meaning": "your (masc. sg.)"
                 },
                 {
@@ -716,7 +716,7 @@ export const faustAct1: Act = {
                 {
                   "word": "mon",
                   "lemma": "mon",
-                  "pos": "pronoun",
+                  "pos": "adjective",
                   "meaning": "my (masc. sg.)"
                 },
                 {
@@ -863,7 +863,7 @@ export const faustAct1: Act = {
                 {
                   "word": "mon",
                   "lemma": "mon",
-                  "pos": "pronoun",
+                  "pos": "adjective",
                   "meaning": "my (masc. sg.)"
                 },
                 {
@@ -1414,7 +1414,7 @@ export const faustAct1: Act = {
                 {
                   "word": "ma",
                   "lemma": "mon",
-                  "pos": "pronoun",
+                  "pos": "adjective",
                   "meaning": "my (fem. sg.)"
                 },
                 {
@@ -1557,7 +1557,7 @@ export const faustAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "adjective",
+                  "pos": "particle",
                   "meaning": "a"
                 },
                 {
@@ -2339,7 +2339,7 @@ export const faustAct1: Act = {
                 {
                   "word": "ma",
                   "lemma": "mon",
-                  "pos": "pronoun",
+                  "pos": "adjective",
                   "meaning": "my (fem. sg.)"
                 },
                 {
@@ -2475,7 +2475,7 @@ export const faustAct1: Act = {
                 {
                   "word": "ta",
                   "lemma": "ton",
-                  "pos": "pronoun",
+                  "pos": "adjective",
                   "meaning": "your (fem. sg.)"
                 },
                 {
@@ -3083,7 +3083,7 @@ export const faustAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "adjective",
+                  "pos": "particle",
                   "meaning": "a"
                 },
                 {
@@ -3232,7 +3232,7 @@ export const faustAct1: Act = {
                 {
                   "word": "leurs",
                   "lemma": "leur",
-                  "pos": "pronoun",
+                  "pos": "adjective",
                   "meaning": "their (pl.)"
                 },
                 {
@@ -3263,7 +3263,7 @@ export const faustAct1: Act = {
                 {
                   "word": "leurs",
                   "lemma": "leur",
-                  "pos": "pronoun",
+                  "pos": "adjective",
                   "meaning": "their (pl.)"
                 },
                 {
@@ -3468,7 +3468,7 @@ export const faustAct1: Act = {
                 {
                   "word": "ton",
                   "lemma": "ton",
-                  "pos": "pronoun",
+                  "pos": "adjective",
                   "meaning": "your (masc. sg.)"
                 },
                 {
@@ -3561,7 +3561,7 @@ export const faustAct1: Act = {
                 {
                   "word": "ton",
                   "lemma": "ton",
-                  "pos": "pronoun",
+                  "pos": "adjective",
                   "meaning": "your (masc. sg.)"
                 },
                 {
@@ -3678,7 +3678,7 @@ export const faustAct1: Act = {
                 {
                   "word": "ton",
                   "lemma": "ton",
-                  "pos": "pronoun",
+                  "pos": "adjective",
                   "meaning": "your (masc. sg.)"
                 },
                 {
@@ -3804,7 +3804,7 @@ export const faustAct1: Act = {
                 {
                   "word": "ta",
                   "lemma": "ton",
-                  "pos": "pronoun",
+                  "pos": "adjective",
                   "meaning": "your (fem. sg.)"
                 },
                 {

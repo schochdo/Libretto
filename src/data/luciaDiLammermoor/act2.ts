@@ -425,7 +425,7 @@ export const luciaDiLammermoorAct2: Act = {
                   "word": "spietato",
                   "lemma": "spietato",
                   "pos": "adjective",
-                  "meaning": "merciless, ruthless, pitiless, cruel"
+                  "meaning": "merciless"
                 }
               ]
             },
@@ -3652,7 +3652,7 @@ export const luciaDiLammermoorAct2: Act = {
                   "word": "rito",
                   "lemma": "rito",
                   "pos": "noun",
-                  "meaning": "rite; ritual"
+                  "meaning": "rite"
                 }
               ]
             },
@@ -6966,7 +6966,7 @@ export const luciaDiLammermoorAct2: Act = {
                   "word": "rito",
                   "lemma": "rito",
                   "pos": "noun",
-                  "meaning": "rite; ritual"
+                  "meaning": "rite"
                 }
               ]
             },

@@ -2266,7 +2266,7 @@ export const turandotAct3: Act = {
                   "word": "orrendo",
                   "lemma": "orrendo",
                   "pos": "adjective",
-                  "meaning": "horrible, horrendous, awful, dreadful, ghastly"
+                  "meaning": "horrible"
                 }
               ]
             },
@@ -2629,7 +2629,7 @@ export const turandotAct3: Act = {
                   "word": "spietato",
                   "lemma": "spietato",
                   "pos": "adjective",
-                  "meaning": "merciless, ruthless, pitiless, cruel"
+                  "meaning": "merciless"
                 },
                 {
                   "word": "crudele",
@@ -6762,7 +6762,7 @@ export const turandotAct3: Act = {
                   "word": "purissimo",
                   "lemma": "puro",
                   "pos": "adjective",
-                  "meaning": "superlative degree of puro"
+                  "meaning": "purest"
                 },
                 {
                   "word": "sangue",

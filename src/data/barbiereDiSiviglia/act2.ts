@@ -27,7 +27,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -187,7 +187,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -212,7 +212,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -243,7 +243,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -298,7 +298,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "della",
                   "lemma": "della",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -384,7 +384,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -434,7 +434,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -458,7 +458,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -501,7 +501,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -513,7 +513,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -559,7 +559,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -615,7 +615,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -652,7 +652,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -692,7 +692,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "Obbligato",
                   "lemma": "obbligato",
                   "pos": "adjective",
-                  "meaning": "obliged, compelled, constrained, forced, bound"
+                  "meaning": "obliged"
                 },
                 {
                   "word": "in",
@@ -728,7 +728,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -740,7 +740,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -759,7 +759,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -771,7 +771,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -790,7 +790,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -808,7 +808,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -833,7 +833,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -896,7 +896,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -1026,7 +1026,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -1044,7 +1044,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -1102,7 +1102,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -1133,7 +1133,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -1209,13 +1209,13 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -1240,13 +1240,13 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -1308,7 +1308,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -1353,7 +1353,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -1484,7 +1484,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "Insomma",
                   "lemma": "insomma",
                   "pos": "adverb",
-                  "meaning": "in short, in sum, in a word, in conclusion"
+                  "meaning": "in short"
                 },
                 {
                   "word": "mio",
@@ -1514,7 +1514,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -1809,13 +1809,13 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -1866,7 +1866,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -1916,7 +1916,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -1943,7 +1943,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -1955,7 +1955,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 }
               ]
@@ -2028,7 +2028,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 }
               ]
@@ -2107,7 +2107,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -2318,7 +2318,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "nella",
                   "lemma": "nella",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in-the"
                 },
                 {
@@ -2486,7 +2486,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -2498,7 +2498,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -2635,7 +2635,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "alla",
                   "lemma": "alla",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -2753,7 +2753,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -2821,7 +2821,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "alla",
                   "lemma": "alla",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -2895,7 +2895,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -3006,7 +3006,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -3095,7 +3095,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -3188,7 +3188,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "suggerimento",
                   "lemma": "suggerimento",
                   "pos": "noun",
-                  "meaning": "suggestion, tip, hint, advice, indication, point, feedback"
+                  "meaning": "suggestion"
                 }
               ]
             },
@@ -3313,7 +3313,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -3344,7 +3344,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -3381,7 +3381,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -3393,7 +3393,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -3412,7 +3412,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -3722,7 +3722,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "whom"
                 },
                 {
@@ -3841,7 +3841,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -3934,7 +3934,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -4087,14 +4087,14 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
                   "word": "vuoi",
                   "lemma": "vuoi",
                   "pos": "noun",
-                  "meaning": "wantest"
+                  "meaning": "want"
                 },
                 {
                   "word": "cantare",
@@ -4241,7 +4241,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -4253,7 +4253,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -4353,7 +4353,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -4633,7 +4633,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "how"
                 },
                 {
@@ -4645,7 +4645,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "how"
                 },
                 {
@@ -4750,7 +4750,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -4886,7 +4886,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -5193,7 +5193,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -5217,7 +5217,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -5516,7 +5516,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -5704,7 +5704,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -5933,7 +5933,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -5964,14 +5964,14 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "vuoi",
                   "lemma": "vuoi",
                   "pos": "noun",
-                  "meaning": "wantest"
+                  "meaning": "want"
                 },
                 {
                   "word": "Dimani",
@@ -5989,7 +5989,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -6103,7 +6103,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -6127,7 +6127,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -6146,7 +6146,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "alla",
                   "lemma": "alla",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -6277,7 +6277,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "avvocato",
                   "lemma": "avvocato",
                   "pos": "noun",
-                  "meaning": "lawyer, counsel, solicitor, barrister"
+                  "meaning": "lawyer"
                 },
                 {
                   "word": "Bernardone",
@@ -6295,7 +6295,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "who"
                 },
                 {
@@ -6338,7 +6338,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -6350,7 +6350,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -6362,7 +6362,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -6387,7 +6387,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -6443,7 +6443,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -6507,7 +6507,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -6556,7 +6556,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -6605,7 +6605,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -6624,13 +6624,13 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -6767,7 +6767,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -6805,12 +6805,12 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "vedi",
                   "lemma": "vedi",
                   "pos": "noun",
-                  "meaning": "seest"
+                  "meaning": "see"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -6972,7 +6972,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "delle",
                   "lemma": "delle",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -7015,13 +7015,13 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -7058,7 +7058,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -7107,7 +7107,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -7288,7 +7288,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "armadio",
                   "lemma": "armadio",
                   "pos": "noun",
-                  "meaning": "wardrobe, closet, cupboard, cabinet"
+                  "meaning": "wardrobe"
                 }
               ]
             },
@@ -7331,7 +7331,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -7370,7 +7370,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -7414,7 +7414,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -7445,7 +7445,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -7472,7 +7472,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -7496,7 +7496,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -7515,7 +7515,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "ha",
                   "lemma": "ha",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "has"
                 },
                 {
@@ -7639,7 +7639,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -7707,7 +7707,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -7740,7 +7740,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -7809,7 +7809,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -7833,7 +7833,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -7888,7 +7888,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -8002,7 +8002,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -8058,7 +8058,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "ha",
                   "lemma": "ha",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "has"
                 },
                 {
@@ -8134,7 +8134,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -8189,7 +8189,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -8239,7 +8239,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "maledettissimo",
                   "lemma": "maledetto",
                   "pos": "adjective",
-                  "meaning": "superlative degree of maledetto"
+                  "meaning": "very maledetto"
                 }
               ]
             },
@@ -8306,7 +8306,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -8343,7 +8343,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -8355,7 +8355,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -8367,7 +8367,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -8398,7 +8398,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -8560,7 +8560,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "intoppo",
                   "lemma": "intoppo",
                   "pos": "noun",
-                  "meaning": "hitch, snag, obstacle, difficulty"
+                  "meaning": "obstacle"
                 }
               ]
             }
@@ -8640,14 +8640,14 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
                   "word": "vuoi",
                   "lemma": "vuoi",
                   "pos": "noun",
-                  "meaning": "wantest"
+                  "meaning": "want"
                 },
                 {
                   "word": "dir",
@@ -8742,7 +8742,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -8845,7 +8845,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -8959,7 +8959,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -9050,7 +9050,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -9068,7 +9068,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -9087,13 +9087,13 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -9155,7 +9155,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -9465,7 +9465,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "della",
                   "lemma": "della",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -9514,7 +9514,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -9674,7 +9674,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -9699,7 +9699,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "disperar",
                   "lemma": "disperare",
                   "pos": "verb",
-                  "meaning": "to no longer have hope to achieve or obtain ; to despair; to give up hope"
+                  "meaning": "to despair"
                 }
               ]
             }
@@ -9762,7 +9762,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -9838,7 +9838,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "who"
                 },
                 {
@@ -9908,13 +9908,13 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -9984,7 +9984,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Sono",
                   "lemma": "sono",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "am"
                 },
                 {
@@ -10048,7 +10048,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -10144,7 +10144,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -10169,7 +10169,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "rovinar",
                   "lemma": "rovinare",
                   "pos": "verb",
-                  "meaning": "to ruin, to wreck, to spoil, to botch"
+                  "meaning": "to ruin"
                 }
               ]
             }
@@ -10392,7 +10392,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -10478,7 +10478,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -10503,7 +10503,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -10546,7 +10546,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -10571,7 +10571,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -10797,12 +10797,12 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "sonno",
                   "lemma": "sonno",
                   "pos": "noun",
-                  "meaning": "the state of being asleep; sleep, slumber"
+                  "meaning": "sleep"
                 },
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -10897,7 +10897,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -11005,7 +11005,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "bravissimo",
                   "lemma": "bravo",
                   "pos": "adjective",
-                  "meaning": "superlative degree of bravo; very good"
+                  "meaning": "very good"
                 }
               ]
             }
@@ -11163,7 +11163,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -11194,7 +11194,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -11206,7 +11206,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -11264,7 +11264,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -11301,7 +11301,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -11344,7 +11344,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -11575,7 +11575,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -11612,7 +11612,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -12020,7 +12020,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -12076,7 +12076,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -12145,7 +12145,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -12245,7 +12245,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -12257,7 +12257,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -12317,7 +12317,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -12348,7 +12348,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -12439,7 +12439,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -12463,7 +12463,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -12612,7 +12612,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -12648,7 +12648,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -12666,7 +12666,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -12784,7 +12784,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "alla",
                   "lemma": "alla",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -12803,7 +12803,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -12834,7 +12834,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -12911,7 +12911,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -12955,7 +12955,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -13004,7 +13004,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -13084,7 +13084,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -13096,7 +13096,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -13176,7 +13176,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -13194,7 +13194,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -13312,7 +13312,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -13337,7 +13337,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -13374,13 +13374,13 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -13392,7 +13392,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -13417,7 +13417,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -13454,7 +13454,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -13665,7 +13665,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -13769,7 +13769,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -13895,7 +13895,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -13951,7 +13951,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -14074,7 +14074,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -14359,7 +14359,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -14475,7 +14475,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -14505,7 +14505,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -14529,7 +14529,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -14667,7 +14667,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -14804,7 +14804,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -14823,7 +14823,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -15099,7 +15099,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "soltanto",
                   "lemma": "soltanto",
                   "pos": "adverb",
-                  "meaning": "only, just, but, alone, merely"
+                  "meaning": "only"
                 }
               ]
             },
@@ -15160,13 +15160,13 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "sono",
                   "lemma": "sono",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "am"
                 },
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -15209,7 +15209,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -15281,7 +15281,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -15312,7 +15312,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -15380,7 +15380,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "alle",
                   "lemma": "alle",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -15450,7 +15450,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -15548,7 +15548,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -15600,7 +15600,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "inaspettato",
                   "lemma": "inaspettato",
                   "pos": "adjective",
-                  "meaning": "unexpected, sudden, unforeseen, untimely"
+                  "meaning": "unexpected"
                 }
               ]
             },
@@ -15636,7 +15636,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -15667,7 +15667,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -15830,7 +15830,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -15888,7 +15888,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "inaspettato",
                   "lemma": "inaspettato",
                   "pos": "adjective",
-                  "meaning": "unexpected, sudden, unforeseen, untimely"
+                  "meaning": "unexpected"
                 }
               ]
             },
@@ -15955,7 +15955,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -16029,7 +16029,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -16041,7 +16041,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -16072,7 +16072,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -16084,7 +16084,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -16262,7 +16262,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -16380,7 +16380,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
@@ -16423,7 +16423,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Alla",
                   "lemma": "alla",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -16647,7 +16647,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -16672,7 +16672,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Alla",
                   "lemma": "alla",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -16715,7 +16715,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -16747,7 +16747,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "Hai",
                   "lemma": "hai",
                   "pos": "noun",
-                  "meaning": "hast"
+                  "meaning": "have"
                 },
                 {
                   "word": "veduto",
@@ -16822,7 +16822,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -16879,7 +16879,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -16922,7 +16922,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -17033,7 +17033,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -17120,7 +17120,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -17132,7 +17132,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -17157,7 +17157,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -17342,7 +17342,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -17508,7 +17508,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -17744,7 +17744,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -17825,7 +17825,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "Benissimo",
                   "lemma": "bene",
                   "pos": "adverb",
-                  "meaning": "superlative degree of bene: very well"
+                  "meaning": "very well"
                 }
               ]
             }
@@ -17843,7 +17843,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -17932,7 +17932,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -17963,7 +17963,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -18039,7 +18039,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "nel",
                   "lemma": "nel",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in-the"
                 },
                 {
@@ -18191,7 +18191,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -18215,7 +18215,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -18549,7 +18549,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -18628,7 +18628,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "sono",
                   "lemma": "sono",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "am"
                 }
               ]
@@ -18647,7 +18647,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -18714,7 +18714,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -18741,7 +18741,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -18784,7 +18784,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -18882,7 +18882,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "ha",
                   "lemma": "ha",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "has"
                 },
                 {
@@ -18931,7 +18931,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -19054,7 +19054,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -19085,7 +19085,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -19230,7 +19230,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -19279,7 +19279,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -19539,7 +19539,7 @@ export const barbiereDiSivigliaAct2: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {

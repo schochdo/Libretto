@@ -2969,7 +2969,7 @@ export const luciaDiLammermoorAct3: Act = {
                   "word": "Tremare",
                   "lemma": "tremare",
                   "pos": "verb",
-                  "meaning": "to tremble, shake, shiver, shudder"
+                  "meaning": "to tremble"
                 },
                 {
                   "word": "o",

@@ -1000,7 +1000,7 @@ export const carmenAct4: Act = {
                   "word": "Escamillo",
                   "lemma": "Escamillo",
                   "pos": "noun",
-                  "meaning": "Escamillo (celebrated torero, baritone)"
+                  "meaning": "Escamillo"
                 },
                 {
                   "word": "est",
@@ -1091,7 +1091,7 @@ export const carmenAct4: Act = {
                   "word": "Escamillo",
                   "lemma": "Escamillo",
                   "pos": "noun",
-                  "meaning": "Escamillo (celebrated torero, baritone)"
+                  "meaning": "Escamillo"
                 },
                 {
                   "word": "maintenant",
@@ -1177,7 +1177,7 @@ export const carmenAct4: Act = {
                   "word": "José",
                   "lemma": "Don José",
                   "pos": "noun",
-                  "meaning": "Don José (corporal of dragoons, tenor)"
+                  "meaning": "Don José"
                 },
                 {
                   "word": "sait-on",
@@ -1188,7 +1188,7 @@ export const carmenAct4: Act = {
                 {
                   "word": "ce",
                   "lemma": "ce",
-                  "pos": "pronoun",
+                  "pos": "adjective",
                   "meaning": "what"
                 },
                 {
@@ -1382,7 +1382,7 @@ export const carmenAct4: Act = {
                   "word": "José",
                   "lemma": "Don José",
                   "pos": "noun",
-                  "meaning": "Don José (corporal of dragoons, tenor)"
+                  "meaning": "Don José"
                 },
                 {
                   "word": "n",
@@ -1571,7 +1571,7 @@ export const carmenAct4: Act = {
                   "word": "Carmen",
                   "lemma": "Carmen",
                   "pos": "noun",
-                  "meaning": "Carmen (gypsy mezzo-soprano heroine)"
+                  "meaning": "Carmen"
                 },
                 {
                   "word": "je",
@@ -2656,7 +2656,7 @@ export const carmenAct4: Act = {
                   "word": "Escamillo",
                   "lemma": "Escamillo",
                   "pos": "noun",
-                  "meaning": "Escamillo (celebrated torero, baritone)"
+                  "meaning": "Escamillo"
                 }
               ]
             },
@@ -2669,7 +2669,7 @@ export const carmenAct4: Act = {
                   "word": "Escamillo",
                   "lemma": "Escamillo",
                   "pos": "noun",
-                  "meaning": "Escamillo (celebrated torero, baritone)"
+                  "meaning": "Escamillo"
                 },
                 {
                   "word": "bravo",
@@ -2715,13 +2715,13 @@ export const carmenAct4: Act = {
                   "word": "aimes",
                   "lemma": "aimer",
                   "pos": "verb",
-                  "meaning": "lovest (2nd sg. pres.)"
+                  "meaning": "love (2nd sg. pres.)"
                 },
                 {
                   "word": "Carmen",
                   "lemma": "Carmen",
                   "pos": "noun",
-                  "meaning": "Carmen (gypsy mezzo-soprano heroine)"
+                  "meaning": "Carmen"
                 },
                 {
                   "word": "tu",
@@ -2863,7 +2863,7 @@ export const carmenAct4: Act = {
                   "word": "Escamillo",
                   "lemma": "Escamillo",
                   "pos": "noun",
-                  "meaning": "Escamillo (celebrated torero, baritone)"
+                  "meaning": "Escamillo"
                 },
                 {
                   "word": "je",
@@ -2997,7 +2997,7 @@ export const carmenAct4: Act = {
                   "word": "Escamillo",
                   "lemma": "Escamillo",
                   "pos": "noun",
-                  "meaning": "Escamillo (celebrated torero, baritone)"
+                  "meaning": "Escamillo"
                 }
               ]
             },
@@ -3010,7 +3010,7 @@ export const carmenAct4: Act = {
                   "word": "Escamillo",
                   "lemma": "Escamillo",
                   "pos": "noun",
-                  "meaning": "Escamillo (celebrated torero, baritone)"
+                  "meaning": "Escamillo"
                 },
                 {
                   "word": "bravo",
@@ -3248,7 +3248,7 @@ export const carmenAct4: Act = {
                   "word": "Carmen",
                   "lemma": "Carmen",
                   "pos": "noun",
-                  "meaning": "Carmen (gypsy mezzo-soprano heroine)"
+                  "meaning": "Carmen"
                 },
                 {
                   "word": "un",
@@ -3433,7 +3433,7 @@ export const carmenAct4: Act = {
                   "word": "José",
                   "lemma": "Don José",
                   "pos": "noun",
-                  "meaning": "Don José (corporal of dragoons, tenor)"
+                  "meaning": "Don José"
                 },
                 {
                   "word": "Dans",
@@ -4045,7 +4045,7 @@ export const carmenAct4: Act = {
                 {
                   "word": "Notre",
                   "lemma": "notre",
-                  "pos": "pronoun",
+                  "pos": "adjective",
                   "meaning": "our (sg.)"
                 },
                 {
@@ -4083,7 +4083,7 @@ export const carmenAct4: Act = {
                   "word": "Carmen",
                   "lemma": "Carmen",
                   "pos": "noun",
-                  "meaning": "Carmen (gypsy mezzo-soprano heroine)"
+                  "meaning": "Carmen"
                 },
                 {
                   "word": "nous",
@@ -4237,7 +4237,7 @@ export const carmenAct4: Act = {
                   "word": "Carmen",
                   "lemma": "Carmen",
                   "pos": "noun",
-                  "meaning": "Carmen (gypsy mezzo-soprano heroine)"
+                  "meaning": "Carmen"
                 },
                 {
                   "word": "jamais",
@@ -4360,7 +4360,7 @@ export const carmenAct4: Act = {
                   "word": "Carmen",
                   "lemma": "Carmen",
                   "pos": "noun",
-                  "meaning": "Carmen (gypsy mezzo-soprano heroine)"
+                  "meaning": "Carmen"
                 },
                 {
                   "word": "il",
@@ -4409,7 +4409,7 @@ export const carmenAct4: Act = {
                   "word": "Carmen",
                   "lemma": "Carmen",
                   "pos": "noun",
-                  "meaning": "Carmen (gypsy mezzo-soprano heroine)"
+                  "meaning": "Carmen"
                 },
                 {
                   "word": "laisse-moi",
@@ -4611,7 +4611,7 @@ export const carmenAct4: Act = {
                   "word": "tueras",
                   "lemma": "tuer",
                   "pos": "verb",
-                  "meaning": "wilt kill (2nd sg. fut.)"
+                  "meaning": "will kill (2nd sg. fut.)"
                 }
               ]
             },
@@ -4728,7 +4728,7 @@ export const carmenAct4: Act = {
                   "word": "Carmen",
                   "lemma": "Carmen",
                   "pos": "noun",
-                  "meaning": "Carmen (gypsy mezzo-soprano heroine)"
+                  "meaning": "Carmen"
                 },
                 {
                   "word": "il",
@@ -4777,7 +4777,7 @@ export const carmenAct4: Act = {
                   "word": "Carmen",
                   "lemma": "Carmen",
                   "pos": "noun",
-                  "meaning": "Carmen (gypsy mezzo-soprano heroine)"
+                  "meaning": "Carmen"
                 },
                 {
                   "word": "laisse-moi",
@@ -5090,7 +5090,7 @@ export const carmenAct4: Act = {
                   "word": "aimes",
                   "lemma": "aimer",
                   "pos": "verb",
-                  "meaning": "lovest (2nd sg. pres.)"
+                  "meaning": "love (2nd sg. pres.)"
                 },
                 {
                   "word": "donc",
@@ -5133,7 +5133,7 @@ export const carmenAct4: Act = {
                   "word": "aimes",
                   "lemma": "aimer",
                   "pos": "verb",
-                  "meaning": "lovest (2nd sg. pres.)"
+                  "meaning": "love (2nd sg. pres.)"
                 },
                 {
                   "word": "donc",
@@ -5227,7 +5227,7 @@ export const carmenAct4: Act = {
                   "word": "Carmen",
                   "lemma": "Carmen",
                   "pos": "noun",
-                  "meaning": "Carmen (gypsy mezzo-soprano heroine)"
+                  "meaning": "Carmen"
                 },
                 {
                   "word": "je",
@@ -5264,13 +5264,13 @@ export const carmenAct4: Act = {
                   "word": "Carmen",
                   "lemma": "Carmen",
                   "pos": "noun",
-                  "meaning": "Carmen (gypsy mezzo-soprano heroine)"
+                  "meaning": "Carmen"
                 },
                 {
                   "word": "Carmen",
                   "lemma": "Carmen",
                   "pos": "noun",
-                  "meaning": "Carmen (gypsy mezzo-soprano heroine)"
+                  "meaning": "Carmen"
                 },
                 {
                   "word": "moi",
@@ -5483,7 +5483,7 @@ export const carmenAct4: Act = {
                   "word": "voudras",
                   "lemma": "vouloir",
                   "pos": "verb",
-                  "meaning": "wilt want (2nd sg. fut.)"
+                  "meaning": "will want (2nd sg. fut.)"
                 }
               ]
             },
@@ -5618,7 +5618,7 @@ export const carmenAct4: Act = {
                   "word": "Carmen",
                   "lemma": "Carmen",
                   "pos": "noun",
-                  "meaning": "Carmen (gypsy mezzo-soprano heroine)"
+                  "meaning": "Carmen"
                 },
                 {
                   "word": "ne",
@@ -6157,7 +6157,7 @@ export const carmenAct4: Act = {
                   "word": "Carmen",
                   "lemma": "Carmen",
                   "pos": "noun",
-                  "meaning": "Carmen (gypsy mezzo-soprano heroine)"
+                  "meaning": "Carmen"
                 },
                 {
                   "word": "tu",
@@ -6194,7 +6194,7 @@ export const carmenAct4: Act = {
                   "word": "Carmen",
                   "lemma": "Carmen",
                   "pos": "noun",
-                  "meaning": "Carmen (gypsy mezzo-soprano heroine)"
+                  "meaning": "Carmen"
                 },
                 {
                   "word": "c",
@@ -6230,7 +6230,7 @@ export const carmenAct4: Act = {
                   "word": "suivras",
                   "lemma": "suivre",
                   "pos": "verb",
-                  "meaning": "thou wilt follow"
+                  "meaning": "you will follow"
                 }
               ]
             }
@@ -6261,7 +6261,7 @@ export const carmenAct4: Act = {
                   "word": "José",
                   "lemma": "Don José",
                   "pos": "noun",
-                  "meaning": "Don José (corporal of dragoons, tenor)"
+                  "meaning": "Don José"
                 },
                 {
                   "word": "je",
@@ -6316,7 +6316,7 @@ export const carmenAct4: Act = {
                   "word": "vas",
                   "lemma": "aller",
                   "pos": "verb",
-                  "meaning": "goest (2nd sg. pres.)"
+                  "meaning": "go (2nd sg. pres.)"
                 },
                 {
                   "word": "le",
@@ -6346,7 +6346,7 @@ export const carmenAct4: Act = {
                   "word": "aimes",
                   "lemma": "aimer",
                   "pos": "verb",
-                  "meaning": "lovest (2nd sg. pres.)"
+                  "meaning": "love (2nd sg. pres.)"
                 },
                 {
                   "word": "donc",
@@ -6865,7 +6865,7 @@ export const carmenAct4: Act = {
                   "word": "iras",
                   "lemma": "aller",
                   "pos": "verb",
-                  "meaning": "wilt go (2nd sg. fut.)"
+                  "meaning": "will go (2nd sg. fut.)"
                 },
                 {
                   "word": "pas",
@@ -6884,7 +6884,7 @@ export const carmenAct4: Act = {
                   "word": "Carmen",
                   "lemma": "Carmen",
                   "pos": "noun",
-                  "meaning": "Carmen (gypsy mezzo-soprano heroine)"
+                  "meaning": "Carmen"
                 },
                 {
                   "word": "c",
@@ -6920,7 +6920,7 @@ export const carmenAct4: Act = {
                   "word": "suivras",
                   "lemma": "suivre",
                   "pos": "verb",
-                  "meaning": "thou wilt follow"
+                  "meaning": "you will follow"
                 }
               ]
             }
@@ -7530,7 +7530,7 @@ export const carmenAct4: Act = {
                   "word": "Carmen",
                   "lemma": "Carmen",
                   "pos": "noun",
-                  "meaning": "Carmen (gypsy mezzo-soprano heroine)"
+                  "meaning": "Carmen"
                 },
                 {
                   "word": "ma",
@@ -7542,7 +7542,7 @@ export const carmenAct4: Act = {
                   "word": "Carmen",
                   "lemma": "Carmen",
                   "pos": "noun",
-                  "meaning": "Carmen (gypsy mezzo-soprano heroine)"
+                  "meaning": "Carmen"
                 },
                 {
                   "word": "adorée",

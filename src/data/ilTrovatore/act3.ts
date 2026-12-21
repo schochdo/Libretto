@@ -43,7 +43,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -248,7 +248,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -310,7 +310,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -365,7 +365,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -383,7 +383,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -402,7 +402,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "Del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -495,7 +495,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -544,7 +544,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -670,7 +670,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "alla",
                   "lemma": "alla",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -793,7 +793,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -885,7 +885,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -934,7 +934,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -988,7 +988,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -1080,7 +1080,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -1098,7 +1098,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -1206,7 +1206,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -1385,7 +1385,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "nella",
                   "lemma": "nella",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in-the"
                 },
                 {
@@ -1454,7 +1454,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -1499,7 +1499,7 @@ export const trovatoreAct3: Act = {
                   "word": "hai",
                   "lemma": "hai",
                   "pos": "noun",
-                  "meaning": "hast"
+                  "meaning": "have"
                 },
                 {
                   "word": "tu",
@@ -1529,7 +1529,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "della",
                   "lemma": "della",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -1708,7 +1708,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -1785,7 +1785,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -1848,7 +1848,7 @@ export const trovatoreAct3: Act = {
                   "word": "vai",
                   "lemma": "vai",
                   "pos": "noun",
-                  "meaning": "goest"
+                  "meaning": "go"
                 }
               ]
             }
@@ -1891,7 +1891,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 }
               ]
@@ -1928,7 +1928,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -2003,7 +2003,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -2077,7 +2077,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -2121,7 +2121,7 @@ export const trovatoreAct3: Act = {
                   "word": "finora",
                   "lemma": "finora",
                   "pos": "adverb",
-                  "meaning": "so far, till now, up to now, yet"
+                  "meaning": "so far"
                 }
               ]
             },
@@ -2207,7 +2207,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -2287,7 +2287,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -2478,7 +2478,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -2583,7 +2583,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -2782,7 +2782,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -2825,7 +2825,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -2856,7 +2856,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -2899,7 +2899,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -3033,13 +3033,13 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "that"
                 },
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of-the"
                 },
                 {
@@ -3139,7 +3139,7 @@ export const trovatoreAct3: Act = {
                   "word": "vedi",
                   "lemma": "vedi",
                   "pos": "noun",
-                  "meaning": "seest"
+                  "meaning": "see"
                 }
               ]
             },
@@ -3226,7 +3226,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -3272,7 +3272,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -3284,7 +3284,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "who"
                 },
                 {
@@ -3403,7 +3403,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "Al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -3434,7 +3434,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -3588,7 +3588,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -3600,7 +3600,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -3613,7 +3613,7 @@ export const trovatoreAct3: Act = {
                   "word": "odi",
                   "lemma": "odi",
                   "pos": "noun",
-                  "meaning": "hearest"
+                  "meaning": "hear"
                 }
               ]
             },
@@ -3662,7 +3662,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -3917,7 +3917,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -4004,7 +4004,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -4035,7 +4035,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -4183,7 +4183,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -4245,7 +4245,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -4378,7 +4378,7 @@ export const trovatoreAct3: Act = {
                   "word": "vedrai",
                   "lemma": "vedrai",
                   "pos": "noun",
-                  "meaning": "wilt see"
+                  "meaning": "will see"
                 },
                 {
                   "word": "tra",
@@ -4658,7 +4658,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -4708,7 +4708,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "Alla",
                   "lemma": "alla",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -4764,7 +4764,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
@@ -4791,7 +4791,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -4853,7 +4853,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -4877,7 +4877,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -5152,7 +5152,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -5240,7 +5240,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -5414,7 +5414,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -5432,7 +5432,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "nella",
                   "lemma": "nella",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "in-the"
                 },
                 {
@@ -5469,7 +5469,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -5630,7 +5630,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -5761,7 +5761,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "to-the"
                 },
                 {
@@ -5873,7 +5873,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 }
               ]
@@ -6010,7 +6010,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -6154,7 +6154,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -6410,7 +6410,7 @@ export const trovatoreAct3: Act = {
                   "word": "orrendo",
                   "lemma": "orrendo",
                   "pos": "adjective",
-                  "meaning": "horrible, horrendous, awful, dreadful, ghastly"
+                  "meaning": "horrible"
                 },
                 {
                   "word": "foco",
@@ -6601,7 +6601,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -6733,7 +6733,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -6941,7 +6941,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -6978,7 +6978,7 @@ export const trovatoreAct3: Act = {
                   "word": "interno",
                   "lemma": "interno",
                   "pos": "adjective",
-                  "meaning": "inside, indoor; internal, interior, inner"
+                  "meaning": "inside"
                 },
                 {
                   "word": "fragor",
@@ -7001,7 +7001,7 @@ export const trovatoreAct3: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {

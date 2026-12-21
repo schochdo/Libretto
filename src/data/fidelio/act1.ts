@@ -10047,7 +10047,7 @@ export const fidelioAct1: Act = {
                   "word": "vor",
                   "lemma": "vorhaben",
                   "pos": "verb",
-                  "meaning": "planning (with 'hast')"
+                  "meaning": "planning (with 'have')"
                 },
                 {
                   "word": "Grimme",

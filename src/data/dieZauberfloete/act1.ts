@@ -15956,13 +15956,13 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "meaning": "la"
                 },
                 {
                   "word": "ra",
                   "lemma": "ra",
                   "pos": "interjection",
-                  "meaning": "ra (sung syllable)"
+                  "meaning": "ra"
                 }
               ]
             },
@@ -15995,13 +15995,13 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "meaning": "la"
                 },
                 {
                   "word": "ra",
                   "lemma": "ra",
                   "pos": "interjection",
-                  "meaning": "ra (sung syllable)"
+                  "meaning": "ra"
                 }
               ]
             }

@@ -796,7 +796,7 @@ export const laTraviataAct2: Act = {
                   "word": "donde",
                   "lemma": "donde",
                   "pos": "adverb",
-                  "meaning": "whence; from where or which"
+                  "meaning": "whence"
                 },
                 {
                   "word": "vieni",
@@ -2674,7 +2674,7 @@ export const laTraviataAct2: Act = {
                   "word": "finora",
                   "lemma": "finora",
                   "pos": "adverb",
-                  "meaning": "so far, till now, up to now, yet"
+                  "meaning": "so far"
                 }
               ]
             },
@@ -4706,7 +4706,7 @@ export const laTraviataAct2: Act = {
                   "word": "spietato",
                   "lemma": "spietato",
                   "pos": "adjective",
-                  "meaning": "merciless, ruthless, pitiless, cruel"
+                  "meaning": "merciless"
                 }
               ]
             },
@@ -10847,7 +10847,7 @@ export const laTraviataAct2: Act = {
                   "word": "finora",
                   "lemma": "finora",
                   "pos": "adverb",
-                  "meaning": "so far, till now, up to now, yet"
+                  "meaning": "so far"
                 }
               ]
             },
@@ -11810,7 +11810,7 @@ export const laTraviataAct2: Act = {
                   "word": "fedeltà",
                   "lemma": "fedeltà",
                   "pos": "noun",
-                  "meaning": "loyalty, faithfulness, fidelity, trustworthiness, allegiance"
+                  "meaning": "loyalty"
                 }
               ]
             }
@@ -15430,7 +15430,7 @@ export const laTraviataAct2: Act = {
                   "word": "spesa",
                   "lemma": "spesa",
                   "pos": "noun",
-                  "meaning": "expense; expenditure; spending; cost; charge"
+                  "meaning": "expense"
                 },
                 {
                   "word": "farà",
@@ -17732,7 +17732,7 @@ export const laTraviataAct2: Act = {
                   "word": "ignobile",
                   "lemma": "ignobile",
                   "pos": "adjective",
-                  "meaning": "ignoble, vile, base, poor, scurvy"
+                  "meaning": "ignoble"
                 }
               ]
             },
@@ -19184,7 +19184,7 @@ export const laTraviataAct2: Act = {
                   "word": "soltanto",
                   "lemma": "soltanto",
                   "pos": "adverb",
-                  "meaning": "only, just, but, alone, merely"
+                  "meaning": "only"
                 }
               ]
             },

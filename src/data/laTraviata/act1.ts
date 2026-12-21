@@ -1510,7 +1510,7 @@ export const laTraviataAct1: Act = {
                   "word": "soltanto",
                   "lemma": "soltanto",
                   "pos": "adverb",
-                  "meaning": "only, just, but, alone, merely"
+                  "meaning": "only"
                 }
               ]
             }
@@ -1914,7 +1914,7 @@ export const laTraviataAct1: Act = {
                   "word": "immortal",
                   "lemma": "immortale",
                   "pos": "adjective",
-                  "meaning": "immortal, eternal, everlasting, undying, deathless"
+                  "meaning": "immortal"
                 },
                 {
                   "word": "come",
@@ -5290,7 +5290,7 @@ export const laTraviataAct1: Act = {
                   "word": "Misterioso",
                   "lemma": "misterioso",
                   "pos": "adjective",
-                  "meaning": "mysterious, secret, enigmatic, puzzling"
+                  "meaning": "mysterious"
                 },
                 {
                   "word": "altero",
@@ -6399,7 +6399,7 @@ export const laTraviataAct1: Act = {
                   "word": "splendido",
                   "lemma": "splendido",
                   "pos": "adjective",
-                  "meaning": "splendid, brilliant, glorious, magnificent"
+                  "meaning": "splendid"
                 },
                 {
                   "word": "gioir",
@@ -7054,7 +7054,7 @@ export const laTraviataAct1: Act = {
                   "word": "modesto",
                   "lemma": "modesto",
                   "pos": "adjective",
-                  "meaning": "modest, unpretentious, plain, unassuming, reserved, humble"
+                  "meaning": "modest"
                 },
                 {
                   "word": "e",
@@ -7235,7 +7235,7 @@ export const laTraviataAct1: Act = {
                   "word": "Misterioso",
                   "lemma": "misterioso",
                   "pos": "adjective",
-                  "meaning": "mysterious, secret, enigmatic, puzzling"
+                  "meaning": "mysterious"
                 },
                 {
                   "word": "altero",
@@ -7596,7 +7596,7 @@ export const laTraviataAct1: Act = {
                   "word": "Misterioso",
                   "lemma": "misterioso",
                   "pos": "adjective",
-                  "meaning": "mysterious, secret, enigmatic, puzzling"
+                  "meaning": "mysterious"
                 },
                 {
                   "word": "altero",

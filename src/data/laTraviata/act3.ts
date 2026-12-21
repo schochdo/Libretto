@@ -2840,7 +2840,7 @@ export const laTraviataAct3: Act = {
                   "word": "docile",
                   "lemma": "docile",
                   "pos": "adjective",
-                  "meaning": "compliant, obedient, docile, meek"
+                  "meaning": "docile"
                 }
               ]
             },
