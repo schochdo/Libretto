@@ -34,7 +34,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "teure",
                   "lemma": "teuer",
                   "pos": "adjective",
-                  "meaning": "dear / beloved"
+                  "meaning": "dear"
                 },
                 {
                   "word": "Halle",
@@ -46,13 +46,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "grüss",
                   "lemma": "grüssen",
                   "pos": "verb",
-                  "meaning": "greet / salute"
+                  "meaning": "greet"
                 },
                 {
                   "word": "wieder",
                   "lemma": "wieder",
                   "pos": "adverb",
-                  "meaning": "again / once more"
+                  "meaning": "again"
                 }
               ],
               "grammarNote": "Fronted accusative pronoun 'Dich' addressed to the Hall of Song ('teure Halle'), personified as a revered space."
@@ -66,25 +66,25 @@ export const tannhaeuserAct2: Act = {
                   "word": "froh",
                   "lemma": "froh",
                   "pos": "adverb",
-                  "meaning": "joyfully / gladly"
+                  "meaning": "joyfully"
                 },
                 {
                   "word": "dich",
                   "lemma": "du",
                   "pos": "pronoun",
-                  "meaning": "thee / you (acc.)"
+                  "meaning": "you (acc.)"
                 },
                 {
                   "word": "geliebter",
                   "lemma": "geliebt",
                   "pos": "adjective",
-                  "meaning": "beloved / cherished"
+                  "meaning": "cherished"
                 },
                 {
                   "word": "Raum",
                   "lemma": "Raum",
                   "pos": "noun",
-                  "meaning": "room / space"
+                  "meaning": "place"
                 }
               ],
               "grammarNote": "Inversion with initial adverbial predicate 'froh'."
@@ -104,7 +104,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "erwachen",
                   "lemma": "erwachen",
                   "pos": "verb",
-                  "meaning": "awaken / stir to life"
+                  "meaning": "awaken"
                 },
                 {
                   "word": "seine",
@@ -130,7 +130,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "wecken",
                   "lemma": "wecken",
                   "pos": "verb",
-                  "meaning": "wake / awaken"
+                  "meaning": "wake"
                 },
                 {
                   "word": "mich",
@@ -142,7 +142,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "düstrem",
                   "lemma": "düster",
                   "pos": "adjective",
-                  "meaning": "gloomy / dark / somber"
+                  "meaning": "gloomy"
                 },
                 {
                   "word": "Traum",
@@ -161,7 +161,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Da",
                   "lemma": "da",
                   "pos": "conjunction",
-                  "meaning": "since / when"
+                  "meaning": "when"
                 },
                 {
                   "word": "er",
@@ -173,7 +173,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "geschieden",
                   "lemma": "scheiden",
                   "pos": "verb",
-                  "meaning": "departed / parted"
+                  "meaning": "departed"
                 }
               ],
               "grammarNote": "Subordinate clause with omitted auxiliary verb 'ist' ('Da er aus dir geschieden [ist]')."
@@ -193,13 +193,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "öd",
                   "lemma": "öde",
                   "pos": "adjective",
-                  "meaning": "desolate / bleak / empty"
+                  "meaning": "desolate"
                 },
                 {
                   "word": "erschienst",
                   "lemma": "erscheinen",
                   "pos": "verb",
-                  "meaning": "seemed / appeared (past 2nd sing.)"
+                  "meaning": "seemed (2nd sg. past)"
                 },
                 {
                   "word": "mir",
@@ -219,13 +219,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Aus",
                   "lemma": "aus",
                   "pos": "preposition",
-                  "meaning": "from / out of"
+                  "meaning": "from"
                 },
                 {
                   "word": "entfloh",
                   "lemma": "entfliehen",
                   "pos": "verb",
-                  "meaning": "fled / vanished"
+                  "meaning": "fled"
                 },
                 {
                   "word": "Frieden",
@@ -245,19 +245,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "Freude",
                   "lemma": "Freude",
                   "pos": "noun",
-                  "meaning": "joy / gladness"
+                  "meaning": "joy"
                 },
                 {
                   "word": "zog",
                   "lemma": "ziehen",
                   "pos": "verb",
-                  "meaning": "moved / departed"
+                  "meaning": "moved"
                 },
                 {
                   "word": "aus",
                   "lemma": "aus",
                   "pos": "preposition",
-                  "meaning": "out of / from"
+                  "meaning": "out of"
                 }
               ]
             },
@@ -270,7 +270,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Busen",
                   "lemma": "Busen",
                   "pos": "noun",
-                  "meaning": "bosom / breast"
+                  "meaning": "heart (lit. bosom)"
                 },
                 {
                   "word": "hoch",
@@ -282,7 +282,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "hebet",
                   "lemma": "heben",
                   "pos": "verb",
-                  "meaning": "heaves / rises (reflexive)"
+                  "meaning": "lifts (reflexive)"
                 }
               ],
               "grammarNote": "Reflexive verb 'sich heben' in subordinate clause with archaic third-person ending '-et'."
@@ -296,7 +296,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "scheinst",
                   "lemma": "scheinen",
                   "pos": "verb",
-                  "meaning": "seemest / appearest"
+                  "meaning": "seem"
                 },
                 {
                   "word": "stolz",
@@ -308,7 +308,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "hehr",
                   "lemma": "hehr",
                   "pos": "adjective",
-                  "meaning": "noble / sublime / exalted"
+                  "meaning": "noble"
                 }
               ],
               "grammarNote": "Correlative construction 'Wie... so...' linking Elisabeth's emotion with the hall's appearance."
@@ -322,19 +322,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "der",
                   "lemma": "der",
                   "pos": "pronoun",
-                  "meaning": "he who / the one that (relative pronoun)"
+                  "meaning": "he who"
                 },
                 {
                   "word": "neu",
                   "lemma": "neu",
                   "pos": "adverb",
-                  "meaning": "anew / newly"
+                  "meaning": "anew"
                 },
                 {
                   "word": "belebet",
                   "lemma": "beleben",
                   "pos": "verb",
-                  "meaning": "revives / animates"
+                  "meaning": "revives"
                 }
               ],
               "grammarNote": "Relative pronoun 'der' referring back to Tannhäuser ('he who...')."
@@ -348,19 +348,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "weilt",
                   "lemma": "weilen",
                   "pos": "verb",
-                  "meaning": "lingers / dwells"
+                  "meaning": "lingers"
                 },
                 {
                   "word": "ferne",
                   "lemma": "fern",
                   "pos": "adverb",
-                  "meaning": "far away / afar"
+                  "meaning": "far away"
                 },
                 {
                   "word": "mehr",
                   "lemma": "mehr",
                   "pos": "adverb",
-                  "meaning": "more / any longer"
+                  "meaning": "any longer"
                 }
               ]
             },
@@ -385,7 +385,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "gegrüsst",
                   "lemma": "grüssen",
                   "pos": "verb",
-                  "meaning": "greeted / saluted"
+                  "meaning": "greeted"
                 }
               ],
               "grammarNote": "Passive imperative construction with ethical/agentive dative 'mir', a classic formula of solemn salutation."
@@ -411,7 +411,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "gegrüsst",
                   "lemma": "grüssen",
                   "pos": "verb",
-                  "meaning": "greeted / saluted"
+                  "meaning": "greeted"
                 }
               ],
               "grammarNote": "Passive imperative construction with ethical/agentive dative 'mir', a classic formula of solemn salutation."
@@ -425,7 +425,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "teure",
                   "lemma": "teuer",
                   "pos": "adjective",
-                  "meaning": "dear / beloved"
+                  "meaning": "dear"
                 },
                 {
                   "word": "Halle",
@@ -457,7 +457,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "gegrüsst",
                   "lemma": "grüssen",
                   "pos": "verb",
-                  "meaning": "greeted / saluted"
+                  "meaning": "greeted"
                 }
               ],
               "grammarNote": "Passive imperative construction with ethical/agentive dative 'mir', a classic formula of solemn salutation."
@@ -508,7 +508,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "nahe dich",
                   "lemma": "nahen",
                   "pos": "verb",
-                  "meaning": "close to you"
+                  "meaning": "approach (reflexive)"
                 },
                 {
                   "word": "ihr",
@@ -549,13 +549,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "O",
                   "lemma": "o",
                   "pos": "interjection",
-                  "meaning": "oh / o"
+                  "meaning": "oh"
                 },
                 {
                   "word": "Fürstin",
                   "lemma": "Fürstin",
                   "pos": "noun",
-                  "meaning": "princess / sovereign lady"
+                  "meaning": "princess"
                 }
               ],
               "grammarNote": "Formal courtly vocative title addressed to Elisabeth."
@@ -577,13 +577,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Stehet auf",
                   "lemma": "aufstehen",
                   "pos": "verb",
-                  "meaning": "stand up / arise (formal 2nd pers. pl.)"
+                  "meaning": "stand up (formal)"
                 },
                 {
                   "word": "Lasst",
                   "lemma": "lassen",
                   "pos": "verb",
-                  "meaning": "leave / let (formal 2nd pers. pl.)"
+                  "meaning": "leave (formal)"
                 }
               ],
               "grammarNote": "Formal archaic 2nd-person plural address ('Stehet', 'Lasst') used in high courtly register."
@@ -597,7 +597,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "darf",
                   "lemma": "dürfen",
                   "pos": "verb",
-                  "meaning": "may / am permitted"
+                  "meaning": "must (with 'nicht')"
                 },
                 {
                   "word": "Euch",
@@ -636,7 +636,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "darfst",
                   "lemma": "dürfen",
                   "pos": "verb",
-                  "meaning": "mayest / art permitted"
+                  "meaning": "may"
                 },
                 {
                   "word": "bleib",
@@ -662,13 +662,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Füssen",
                   "lemma": "Fuss",
                   "pos": "noun",
-                  "meaning": "Fussen"
+                  "meaning": "feet"
                 },
                 {
                   "word": "deinen",
                   "lemma": "dein",
                   "pos": "pronoun",
-                  "meaning": "thy / your"
+                  "meaning": "your"
                 }
               ],
               "grammarNote": "Elliptical clause depending on 'lass' from the previous line."
@@ -690,13 +690,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "So",
                   "lemma": "so",
                   "pos": "adverb",
-                  "meaning": "then / so"
+                  "meaning": "then"
                 },
                 {
                   "word": "stehet auf",
                   "lemma": "aufstehen",
                   "pos": "verb",
-                  "meaning": "stands up"
+                  "meaning": "stand up"
                 }
               ]
             },
@@ -709,7 +709,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "sollet",
                   "lemma": "sollen",
                   "pos": "verb",
-                  "meaning": "should / ought (archaic 2nd pl.)"
+                  "meaning": "should (archaic 2nd pl.)"
                 },
                 {
                   "word": "knien",
@@ -727,7 +727,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "denn",
                   "lemma": "denn",
                   "pos": "conjunction",
-                  "meaning": "for / because"
+                  "meaning": "for"
                 }
               ],
               "grammarNote": "Inverted word order with courtly pronoun 'Ihr'."
@@ -747,13 +747,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Königreich",
                   "lemma": "Königreich",
                   "pos": "noun",
-                  "meaning": "kingdom / realm"
+                  "meaning": "kingdom"
                 },
                 {
                   "word": "stehet auf",
                   "lemma": "aufstehen",
                   "pos": "verb",
-                  "meaning": "arise / stand up"
+                  "meaning": "stand up"
                 }
               ]
             },
@@ -772,7 +772,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Dank",
                   "lemma": "Dank",
                   "pos": "noun",
-                  "meaning": "thanks / gratitude"
+                  "meaning": "thanks"
                 },
                 {
                   "word": "zurückgekehrt",
@@ -792,13 +792,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "weiltet",
                   "lemma": "weilen",
                   "pos": "verb",
-                  "meaning": "lingered / tarried (past 2nd pl.)"
+                  "meaning": "were staying (past 2nd pl.)"
                 },
                 {
                   "word": "lange",
                   "lemma": "lang",
                   "pos": "adverb",
-                  "meaning": "long / for a long time"
+                  "meaning": "long"
                 }
               ]
             }
@@ -842,7 +842,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "weiten",
                   "lemma": "weit",
                   "pos": "adjective",
-                  "meaning": "distant / far-flung"
+                  "meaning": "distant"
                 },
                 {
                   "word": "Landen",
@@ -854,13 +854,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "dichtes",
                   "lemma": "dicht",
                   "pos": "adjective",
-                  "meaning": "thick / dense"
+                  "meaning": "thick"
                 },
                 {
                   "word": "Vergessen",
                   "lemma": "Vergessen",
                   "pos": "noun",
-                  "meaning": "oblivion / forgetting"
+                  "meaning": "oblivion"
                 }
               ],
               "grammarNote": "Substantivized infinitive 'das Vergessen' meaning oblivion."
@@ -886,7 +886,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "gesenkt",
                   "lemma": "senken",
                   "pos": "verb",
-                  "meaning": "lowered / descended (reflexive)"
+                  "meaning": "descended (reflexive)"
                 }
               ],
               "grammarNote": "Reflexive perfect 'hat... sich gesenkt'."
@@ -900,7 +900,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Erinnern",
                   "lemma": "Erinnern",
                   "pos": "noun",
-                  "meaning": "memory / remembering"
+                  "meaning": "memory"
                 },
                 {
                   "word": "schnell",
@@ -912,7 +912,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "geschwunden",
                   "lemma": "schwinden",
                   "pos": "verb",
-                  "meaning": "vanished / faded"
+                  "meaning": "faded"
                 }
               ],
               "grammarNote": "Substantivized infinitive 'Erinnern' with dative of loss 'mir'."
@@ -932,7 +932,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "entsinnen",
                   "lemma": "entsinnen",
                   "pos": "verb",
-                  "meaning": "remember / recall (reflexive)"
+                  "meaning": "recall (reflexive)"
                 },
                 {
                   "word": "nur",
@@ -958,7 +958,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "begrüssen",
                   "lemma": "begrüssen",
                   "pos": "verb",
-                  "meaning": "greet / welcome"
+                  "meaning": "greet"
                 }
               ],
               "grammarNote": "Infinitive clause dependent on 'gehofft' with omitted auxiliary 'hatte'."
@@ -978,7 +978,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "erheben",
                   "lemma": "erheben",
                   "pos": "verb",
-                  "meaning": "raise / lift"
+                  "meaning": "lift"
                 }
               ]
             }
@@ -997,7 +997,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "zurückgeführt",
                   "lemma": "zurückführen",
                   "pos": "verb",
-                  "meaning": "brought back / led back"
+                  "meaning": "brought back"
                 }
               ],
               "grammarNote": "Relative clause with omitted auxiliary 'hat' ('das Euch zurückgeführt [hat]')."
@@ -1017,7 +1017,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Wunder",
                   "lemma": "Wunder",
                   "pos": "noun",
-                  "meaning": "miracle / wonder"
+                  "meaning": "miracle"
                 },
                 {
                   "word": "war's",
@@ -1037,19 +1037,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "unbegreiflich",
                   "lemma": "unbegreiflich",
                   "pos": "adverb",
-                  "meaning": "incomprehensibly / unfathomably"
+                  "meaning": "incomprehensibly"
                 },
                 {
                   "word": "hohes",
                   "lemma": "hoch",
                   "pos": "adjective",
-                  "meaning": "high / exalted"
+                  "meaning": "great"
                 },
                 {
                   "word": "Wunder",
                   "lemma": "Wunder",
                   "pos": "noun",
-                  "meaning": "miracle / wonder"
+                  "meaning": "miracle"
                 }
               ]
             }
@@ -1068,7 +1068,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "preise",
                   "lemma": "preisen",
                   "pos": "verb",
-                  "meaning": "praise / laud"
+                  "meaning": "praise"
                 },
                 {
                   "word": "Wunder",
@@ -1127,7 +1127,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "beginne",
                   "lemma": "beginnen",
                   "pos": "verb",
-                  "meaning": "undertake / do"
+                  "meaning": "am doing"
                 }
               ],
               "grammarNote": "Idiomatic use of 'beginnen' meaning 'to do / to conduct oneself'."
@@ -1173,13 +1173,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Macht",
                   "lemma": "Macht",
                   "pos": "noun",
-                  "meaning": "power / might"
+                  "meaning": "power"
                 },
                 {
                   "word": "preisgegeben",
                   "lemma": "preisgeben",
                   "pos": "verb",
-                  "meaning": "surrendered / abandoned"
+                  "meaning": "left helpless before"
                 }
               ],
               "grammarNote": "Polyptoton with 'machtlos' and 'Macht'. 'Preisgegeben' governs dative 'der Macht'."
@@ -1193,7 +1193,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Fast",
                   "lemma": "fast",
                   "pos": "adverb",
-                  "meaning": "almost / scarcely"
+                  "meaning": "scarcely"
                 },
                 {
                   "word": "helfet",
@@ -1213,7 +1213,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Rätsel",
                   "lemma": "Rätsel",
                   "pos": "noun",
-                  "meaning": "riddle / enigma"
+                  "meaning": "riddle"
                 },
                 {
                   "word": "Herzens",
@@ -1225,7 +1225,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "löse",
                   "lemma": "lösen",
                   "pos": "verb",
-                  "meaning": "solve / unravel"
+                  "meaning": "solve"
                 }
               ],
               "grammarNote": "Subjunctive I 'löse' expressing purpose."
@@ -1245,13 +1245,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "klugen",
                   "lemma": "klug",
                   "pos": "adjective",
-                  "meaning": "clever / artful"
+                  "meaning": "clever"
                 },
                 {
                   "word": "Weisen",
                   "lemma": "Weise",
                   "pos": "noun",
-                  "meaning": "ways"
+                  "meaning": "melodies"
                 }
               ],
               "grammarNote": "Fronted dative object dependent on 'lauscht ich' in the next line."
@@ -1271,7 +1271,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "sonst",
                   "lemma": "sonst",
                   "pos": "adverb",
-                  "meaning": "formerly / usually"
+                  "meaning": "formerly"
                 },
                 {
                   "word": "gern",
@@ -1283,13 +1283,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "viel",
                   "lemma": "viel",
                   "pos": "adverb",
-                  "meaning": "much / often"
+                  "meaning": "often"
                 },
                 {
                   "word": "wohl",
                   "lemma": "wohl",
                   "pos": "particle",
-                  "meaning": "indeed / likely (modal)"
+                  "meaning": "indeed (modal)"
                 }
               ],
               "grammarNote": "'Lauschen' governs dative 'Der Sänger klugen Weisen'."
@@ -1329,13 +1329,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "holdes",
                   "lemma": "hold",
                   "pos": "adjective",
-                  "meaning": "lovely / graceful"
+                  "meaning": "pleasant"
                 },
                 {
                   "word": "Spiel",
                   "lemma": "Spiel",
                   "pos": "noun",
-                  "meaning": "play / game / diversion"
+                  "meaning": "pastime"
                 }
               ]
             },
@@ -1348,7 +1348,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "seltsam",
                   "lemma": "seltsam",
                   "pos": "adjective",
-                  "meaning": "strange / wondrous"
+                  "meaning": "strange"
                 },
                 {
                   "word": "neues",
@@ -1380,7 +1380,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "rief",
                   "lemma": "rufen",
                   "pos": "verb",
-                  "meaning": "called / evoked"
+                  "meaning": "awakened"
                 },
                 {
                   "word": "Lied",
@@ -1392,7 +1392,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Brust",
                   "lemma": "Brust",
                   "pos": "noun",
-                  "meaning": "breast / heart"
+                  "meaning": "heart"
                 }
               ],
               "grammarNote": "Inversion with subject 'Euer Lied' and ethical dative 'mir'."
@@ -1412,13 +1412,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "durchbeben",
                   "lemma": "durchbeben",
                   "pos": "verb",
-                  "meaning": "quiver through / tremble through"
+                  "meaning": "shake through"
                 },
                 {
                   "word": "Schmerz",
                   "lemma": "Schmerz",
                   "pos": "noun",
-                  "meaning": "pain / grief"
+                  "meaning": "pain"
                 }
               ],
               "grammarNote": "Correlative 'Bald... bald...' ('at times... at other times...'). Modal 'wollte' expressing habitual emergence."
@@ -1432,19 +1432,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "drang's",
                   "lemma": "dringen",
                   "pos": "verb",
-                  "meaning": "it came"
+                  "meaning": "it pierced"
                 },
                 {
                   "word": "jähe",
                   "lemma": "jäh",
                   "pos": "adjective",
-                  "meaning": "sudden / fierce"
+                  "meaning": "sudden"
                 },
                 {
                   "word": "Lust",
                   "lemma": "Lust",
                   "pos": "noun",
-                  "meaning": "delight / joy / pleasure"
+                  "meaning": "joy"
                 }
               ],
               "grammarNote": "Contraction 'drang's' for 'drang es'."
@@ -1464,7 +1464,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "empfunden",
                   "lemma": "empfinden",
                   "pos": "verb",
-                  "meaning": "felt / experienced"
+                  "meaning": "felt"
                 }
               ],
               "grammarNote": "Relative clause with omitted auxiliary 'hatte'."
@@ -1478,7 +1478,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Verlangen",
                   "lemma": "Verlangen",
                   "pos": "noun",
-                  "meaning": "longing / desire"
+                  "meaning": "longing"
                 },
                 {
                   "word": "gekannt",
@@ -1498,13 +1498,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "lieblich",
                   "lemma": "lieblich",
                   "pos": "adjective",
-                  "meaning": "lovely / pleasing"
+                  "meaning": "lovely"
                 },
                 {
                   "word": "verschwunden",
                   "lemma": "verschwinden",
                   "pos": "verb",
-                  "meaning": "vanished / disappeared"
+                  "meaning": "vanished"
                 }
               ],
               "grammarNote": "Relative clause 'Was sonst mir lieblich [war]' with copula omitted."
@@ -1518,7 +1518,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Wonnen",
                   "lemma": "Wonne",
                   "pos": "noun",
-                  "meaning": "delights / raptures"
+                  "meaning": "delights"
                 },
                 {
                   "word": "genannt",
@@ -1538,7 +1538,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "gegangen",
                   "lemma": "gehen",
                   "pos": "verb",
-                  "meaning": "gone / departed"
+                  "meaning": "gone"
                 }
               ],
               "grammarNote": "Subordinate temporal clause with omitted auxiliary 'seid' ('gegangen [seid]')."
@@ -1558,13 +1558,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Lust",
                   "lemma": "Lust",
                   "pos": "noun",
-                  "meaning": "joy / delight"
+                  "meaning": "joy"
                 },
                 {
                   "word": "dahin",
                   "lemma": "dahin",
                   "pos": "adverb",
-                  "meaning": "gone / vanished"
+                  "meaning": "gone"
                 }
               ],
               "grammarNote": "Predicate adverb 'dahin' expressing complete departure."
@@ -1604,19 +1604,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "matt",
                   "lemma": "matt",
                   "pos": "adjective",
-                  "meaning": "faint / lifeless / dull"
+                  "meaning": "pale"
                 },
                 {
                   "word": "trüb",
                   "lemma": "trüb",
                   "pos": "adjective",
-                  "meaning": "dim / obscure / bleak"
+                  "meaning": "gloomy"
                 },
                 {
                   "word": "Sinn",
                   "lemma": "Sinn",
                   "pos": "noun",
-                  "meaning": "meaning / sense / spirit"
+                  "meaning": "meaning"
                 }
               ],
               "grammarNote": "Elliptical parallel clause '[und] trüb [war] ihr Sinn'."
@@ -1630,13 +1630,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "dumpfe",
                   "lemma": "dumpf",
                   "pos": "adjective",
-                  "meaning": "dull / heavy / hollow"
+                  "meaning": "dull"
                 },
                 {
                   "word": "Schmerzen",
                   "lemma": "Schmerz",
                   "pos": "noun",
-                  "meaning": "pains / aches"
+                  "meaning": "aches"
                 }
               ]
             },
@@ -1655,13 +1655,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "trübsel'ger",
                   "lemma": "trübselig",
                   "pos": "adjective",
-                  "meaning": "mournful / sorrowful"
+                  "meaning": "bleak"
                 },
                 {
                   "word": "Wahn",
                   "lemma": "Wahn",
                   "pos": "noun",
-                  "meaning": "delusion / madness"
+                  "meaning": "delusion"
                 }
               ],
               "grammarNote": "Substantivized infinitive 'das Wachen'. 'Ward' is archaic past tense 'of' 'werden'."
@@ -1681,7 +1681,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "zog",
                   "lemma": "ziehen",
                   "pos": "verb",
-                  "meaning": "departed / withdrew"
+                  "meaning": "departed"
                 },
                 {
                   "word": "Herzen",
@@ -1700,7 +1700,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "tatet",
                   "lemma": "antun",
                   "pos": "verb",
-                  "meaning": "did (to me) / inflicted"
+                  "meaning": "did (with 'an')"
                 }
               ],
               "grammarNote": "Separable verb 'antun' ('Was tatet Ihr mir an?') expressing infliction of emotional torment."
@@ -1787,7 +1787,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "hergeführt",
                   "lemma": "herführen",
                   "pos": "verb",
-                  "meaning": "led hither / guided here"
+                  "meaning": "led here"
                 }
               ],
               "grammarNote": "Fronted directional phrase 'zu dir'."
@@ -1839,7 +1839,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Macht",
                   "lemma": "Macht",
                   "pos": "noun",
-                  "meaning": "power / might"
+                  "meaning": "power"
                 }
               ],
               "grammarNote": "Passive blessing continuing from the previous line."
@@ -1853,19 +1853,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "die",
                   "lemma": "der",
                   "pos": "pronoun",
-                  "meaning": "that / which (relative pronoun)"
+                  "meaning": "that (rel. pron.)"
                 },
                 {
                   "word": "holde",
                   "lemma": "hold",
                   "pos": "adjective",
-                  "meaning": "sweet / lovely / gracious"
+                  "meaning": "sweet"
                 },
                 {
                   "word": "Kunde",
                   "lemma": "Kunde",
                   "pos": "noun",
-                  "meaning": "tidings / news"
+                  "meaning": "news"
                 }
               ],
               "grammarNote": "Relative clause with relative pronoun 'die' referring to 'die Macht'."
@@ -1885,7 +1885,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Näh'",
                   "lemma": "Nähe",
                   "pos": "noun",
-                  "meaning": "nearness / presence"
+                  "meaning": "nearness"
                 },
                 {
                   "word": "gebracht",
@@ -1905,7 +1905,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Wonneglanz",
                   "lemma": "Wonneglanz",
                   "pos": "noun",
-                  "meaning": "radiance of bliss / joyous splendor"
+                  "meaning": "glow of bliss"
                 },
                 {
                   "word": "umgeben",
@@ -1925,7 +1925,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "lacht",
                   "lemma": "lachen",
                   "pos": "verb",
-                  "meaning": "laughs / smiles"
+                  "meaning": "smiles"
                 },
                 {
                   "word": "Sonne",
@@ -1937,7 +1937,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Schein",
                   "lemma": "Schein",
                   "pos": "noun",
-                  "meaning": "radiance / gleam"
+                  "meaning": "radiance"
                 }
               ],
               "grammarNote": "Dative of interest 'mir' with pre-posed genitive 'der Sonne Schein'."
@@ -1976,7 +1976,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "nenn",
                   "lemma": "nennen",
                   "pos": "verb",
-                  "meaning": "call / name"
+                  "meaning": "call"
                 },
                 {
                   "word": "Freude",
@@ -2040,7 +2040,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Macht",
                   "lemma": "Macht",
                   "pos": "noun",
-                  "meaning": "power / might"
+                  "meaning": "power"
                 }
               ],
               "grammarNote": "Passive blessing continuing from the previous line."
@@ -2054,19 +2054,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "die",
                   "lemma": "der",
                   "pos": "pronoun",
-                  "meaning": "that / which (relative pronoun)"
+                  "meaning": "that (rel. pron.)"
                 },
                 {
                   "word": "holde",
                   "lemma": "hold",
                   "pos": "adjective",
-                  "meaning": "sweet / lovely / gracious"
+                  "meaning": "sweet"
                 },
                 {
                   "word": "Kunde",
                   "lemma": "Kunde",
                   "pos": "noun",
-                  "meaning": "tidings / news"
+                  "meaning": "news"
                 }
               ],
               "grammarNote": "Relative clause with relative pronoun 'die' referring to 'die Macht'."
@@ -2080,13 +2080,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "deinem",
                   "lemma": "dein",
                   "pos": "pronoun",
-                  "meaning": "thy"
+                  "meaning": "your"
                 },
                 {
                   "word": "Mund",
                   "lemma": "Mund",
                   "pos": "noun",
-                  "meaning": "mouth / lips"
+                  "meaning": "lips"
                 },
                 {
                   "word": "gebracht",
@@ -2112,7 +2112,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "erkannten",
                   "lemma": "erkennen",
                   "pos": "verb",
-                  "meaning": "recognized / discovered",
+                  "meaning": "discovered",
                   "notes": "Past participle (Partizip II) in verbal predicate."
                 },
                 {
@@ -2133,19 +2133,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "darf",
                   "lemma": "dürfen",
                   "pos": "verb",
-                  "meaning": "may / am permitted"
+                  "meaning": "can"
                 },
                 {
                   "word": "mutig",
                   "lemma": "mutig",
                   "pos": "adverb",
-                  "meaning": "courageously / boldly"
+                  "meaning": "courageously"
                 },
                 {
                   "word": "weihn",
                   "lemma": "weihen",
                   "pos": "verb",
-                  "meaning": "consecrate / dedicate"
+                  "meaning": "dedicate"
                 }
               ],
               "grammarNote": "Reflexive 'sich weihen' with modal 'darf'."
@@ -2165,7 +2165,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Beben",
                   "lemma": "Beben",
                   "pos": "noun",
-                  "meaning": "trembling / quiver"
+                  "meaning": "trembling"
                 }
               ],
               "grammarNote": "Poetic shortening in dative adjective 'freud'gem'."
@@ -2213,13 +2213,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "So",
                   "lemma": "so",
                   "pos": "adverb",
-                  "meaning": "thus / so"
+                  "meaning": "so"
                 },
                 {
                   "word": "flieht",
                   "lemma": "fliehen",
                   "pos": "verb",
-                  "meaning": "flees / departs"
+                  "meaning": "flees"
                 },
                 {
                   "word": "Leben",
@@ -2244,7 +2244,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Schein",
                   "lemma": "Schein",
                   "pos": "noun",
-                  "meaning": "gleam / light / semblance"
+                  "meaning": "glimmer"
                 }
               ],
               "grammarNote": "Dative of disadvantage 'mir' with pre-positioned genitive 'jeder Hoffnung Schein'."
@@ -2287,7 +2287,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "treff",
                   "lemma": "treffen",
                   "pos": "verb",
-                  "meaning": "meet / find"
+                  "meaning": "find"
                 },
                 {
                   "word": "Halle",
@@ -2299,7 +2299,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "gemieden",
                   "lemma": "meiden",
                   "pos": "verb",
-                  "meaning": "shunned / avoided"
+                  "meaning": "avoided"
                 }
               ],
               "grammarNote": "Interrogative inversion without auxiliary 'hast' in relative clause ('die so lange du gemieden [hast]')."
@@ -2313,19 +2313,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "Endlich",
                   "lemma": "endlich",
                   "pos": "adverb",
-                  "meaning": "at last / finally"
+                  "meaning": "at last"
                 },
                 {
                   "word": "lockt",
                   "lemma": "locken",
                   "pos": "verb",
-                  "meaning": "entices / attracts"
+                  "meaning": "draws"
                 },
                 {
                   "word": "Sängerfest",
                   "lemma": "Sängerfest",
                   "pos": "noun",
-                  "meaning": "minstrels' contest / festival"
+                  "meaning": "song festival"
                 },
                 {
                   "word": "bereiten",
@@ -2337,7 +2337,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "denn",
                   "lemma": "denn",
                   "pos": "particle",
-                  "meaning": "then / at last (modal)"
+                  "meaning": "then (modal)"
                 }
               ]
             }
@@ -2362,7 +2362,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "güt'ger",
                   "lemma": "gütig",
                   "pos": "adjective",
-                  "meaning": "kind / benevolent"
+                  "meaning": "kind"
                 },
                 {
                   "word": "Vater",
@@ -2388,13 +2388,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Drängt",
                   "lemma": "drängen",
                   "pos": "verb",
-                  "meaning": "urges / impels"
+                  "meaning": "moves"
                 },
                 {
                   "word": "es drängt",
                   "lemma": "es drängt",
                   "pos": "idiom",
-                  "meaning": "it urges / an inner urge impels (completed in next line)"
+                  "meaning": "you feel moved (with 'dich')"
                 }
               ],
               "grammarNote": "Impersonal verb 'es drängt' split across verse lines."
@@ -2414,13 +2414,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "endlich",
                   "lemma": "endlich",
                   "pos": "adverb",
-                  "meaning": "at last / finally"
+                  "meaning": "finally"
                 },
                 {
                   "word": "erschliessen",
                   "lemma": "erschliessen",
                   "pos": "verb",
-                  "meaning": "open / disclose"
+                  "meaning": "open"
                 }
               ],
               "grammarNote": "Infinitive clause dependent on impersonal 'drängt es dich'."
@@ -2478,13 +2478,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "unausgesprochen",
                   "lemma": "unausgesprochen",
                   "pos": "adjective",
-                  "meaning": "unspoken / unexpressed"
+                  "meaning": "unspoken"
                 },
                 {
                   "word": "denn",
                   "lemma": "denn",
                   "pos": "particle",
-                  "meaning": "then / therefore (modal)"
+                  "meaning": "then (modal)"
                 }
               ],
               "grammarNote": "Subjunctive wish 'bleibe'."
@@ -2504,13 +2504,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Geheimnis",
                   "lemma": "Geheimnis",
                   "pos": "noun",
-                  "meaning": "secret / mystery"
+                  "meaning": "secret"
                 },
                 {
                   "word": "kurze Frist",
                   "lemma": "kurze Frist",
                   "pos": "idiom",
-                  "meaning": "for a short time / brief span"
+                  "meaning": "for a short while"
                 }
               ],
               "grammarNote": "Accusative of duration 'kurze Frist'."
@@ -2524,7 +2524,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Zauber",
                   "lemma": "Zauber",
                   "pos": "noun",
-                  "meaning": "spell / magic / charm"
+                  "meaning": "spell"
                 },
                 {
                   "word": "ungebrochen",
@@ -2544,13 +2544,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Lösung",
                   "lemma": "Lösung",
                   "pos": "noun",
-                  "meaning": "solution / unraveling / resolution"
+                  "meaning": "explanation"
                 },
                 {
                   "word": "mächtig",
                   "lemma": "mächtig",
                   "pos": "adjective",
-                  "meaning": "capable of / master of"
+                  "meaning": "capable of"
                 }
               ],
               "grammarNote": "'Mächtig sein' governing genitive 'der Lösung'."
@@ -2570,7 +2570,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Gesang",
                   "lemma": "Gesang",
                   "pos": "noun",
-                  "meaning": "song / singing"
+                  "meaning": "song"
                 },
                 {
                   "word": "Wunderbares",
@@ -2596,7 +2596,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "angeregt",
                   "lemma": "anregen",
                   "pos": "verb",
-                  "meaning": "stimulated / inspired"
+                  "meaning": "stirred"
                 }
               ],
               "grammarNote": "Pronoun 'er' refers back to 'der Gesang'."
@@ -2610,13 +2610,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "enthüllen",
                   "lemma": "enthüllen",
                   "pos": "verb",
-                  "meaning": "reveal / unveil"
+                  "meaning": "reveal"
                 },
                 {
                   "word": "Vollendung",
                   "lemma": "Vollendung",
                   "pos": "noun",
-                  "meaning": "perfection / fulfillment"
+                  "meaning": "fulfillment"
                 },
                 {
                   "word": "krönen",
@@ -2635,7 +2635,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "holde",
                   "lemma": "hold",
                   "pos": "adjective",
-                  "meaning": "gracious / lovely"
+                  "meaning": "lovely"
                 },
                 {
                   "word": "Kunst",
@@ -2647,7 +2647,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Tat",
                   "lemma": "Tat",
                   "pos": "noun",
-                  "meaning": "deed / act / reality"
+                  "meaning": "reality (zur Tat werden)"
                 }
               ],
               "grammarNote": "'Zur Tat werden' idiom meaning 'to turn into reality / action'. Jussive subjunctive 'werde'."
@@ -2669,7 +2669,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "nahen sich",
                   "lemma": "nahen",
                   "pos": "verb",
-                  "meaning": "approach / draw near (reflexive)"
+                  "meaning": "approach (reflexive)"
                 },
                 {
                   "word": "Edlen",
@@ -2681,7 +2681,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Lande",
                   "lemma": "Land",
                   "pos": "noun",
-                  "meaning": "lands / territories"
+                  "meaning": "lands"
                 },
                 {
                   "word": "Schon",
@@ -2701,19 +2701,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "seltnen",
                   "lemma": "selten",
                   "pos": "adjective",
-                  "meaning": "rare / wondrous"
+                  "meaning": "rare"
                 },
                 {
                   "word": "Fest",
                   "lemma": "Fest",
                   "pos": "noun",
-                  "meaning": "festival / feast"
+                  "meaning": "festival"
                 },
                 {
                   "word": "beschied",
                   "lemma": "bescheiden",
                   "pos": "verb",
-                  "meaning": "summoned / bade to come"
+                  "meaning": "summoned"
                 }
               ],
               "grammarNote": "Relative pronoun 'die' referring to 'die Edlen'. Past tense 'beschied'."
@@ -2727,7 +2727,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "zahlreicher",
                   "lemma": "zahlreich",
                   "pos": "adverb",
-                  "meaning": "more numerously / in greater numbers"
+                  "meaning": "in greater numbers"
                 },
                 {
                   "word": "je",
@@ -2753,7 +2753,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Fürstin",
                   "lemma": "Fürstin",
                   "pos": "noun",
-                  "meaning": "princess / sovereign lady"
+                  "meaning": "princess"
                 },
                 {
                   "word": "sei'st",
@@ -2796,13 +2796,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Freudig",
                   "lemma": "freudig",
                   "pos": "adverb",
-                  "meaning": "joyfully / gladly"
+                  "meaning": "joyfully"
                 },
                 {
                   "word": "begrüssen",
                   "lemma": "begrüssen",
                   "pos": "verb",
-                  "meaning": "greet / welcome"
+                  "meaning": "greet"
                 },
                 {
                   "word": "edle",
@@ -2839,19 +2839,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "immer",
                   "lemma": "immer",
                   "pos": "adverb",
-                  "meaning": "ever / always"
+                  "meaning": "always"
                 },
                 {
                   "word": "verweil",
                   "lemma": "verweilen",
                   "pos": "verb",
-                  "meaning": "dwell / abide / linger"
+                  "meaning": "dwell (subjunctive)"
                 },
                 {
                   "word": "nur",
                   "lemma": "nur",
                   "pos": "particle",
-                  "meaning": "ever / always (modal with immer)"
+                  "meaning": "always (modal with immer)"
                 }
               ],
               "grammarNote": "Poetic shortening in subjunctive verb 'verweil' ('verweile') expressing wish/prayer."
@@ -2865,19 +2865,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "lange",
                   "lemma": "lang",
                   "pos": "adverb",
-                  "meaning": "long / for a long time"
+                  "meaning": "long"
                 },
                 {
                   "word": "Ruf",
                   "lemma": "Ruf",
                   "pos": "noun",
-                  "meaning": "call / acclaim / renown"
+                  "meaning": "cry"
                 },
                 {
                   "word": "erschalle",
                   "lemma": "erschallen",
                   "pos": "verb",
-                  "meaning": "resound / echo"
+                  "meaning": "resound"
                 }
               ],
               "grammarNote": "Subjunctive I 'erschalle'."
@@ -2903,7 +2903,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Heil",
                   "lemma": "Heil",
                   "pos": "interjection",
-                  "meaning": "hail / blessing"
+                  "meaning": "hail"
                 }
               ],
               "grammarNote": "Acclamation formula governing dative 'Thüringens Fürsten'."
@@ -2923,7 +2923,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Freudig",
                   "lemma": "freudig",
                   "pos": "adverb",
-                  "meaning": "joyfully / gladly"
+                  "meaning": "joyfully"
                 },
                 {
                   "word": "edle",
@@ -2960,19 +2960,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "immer",
                   "lemma": "immer",
                   "pos": "adverb",
-                  "meaning": "ever / always"
+                  "meaning": "always"
                 },
                 {
                   "word": "verweil",
                   "lemma": "verweilen",
                   "pos": "verb",
-                  "meaning": "dwell / abide / linger"
+                  "meaning": "dwell (subjunctive)"
                 },
                 {
                   "word": "nur",
                   "lemma": "nur",
                   "pos": "particle",
-                  "meaning": "ever / always (modal with immer)"
+                  "meaning": "always (modal with immer)"
                 }
               ],
               "grammarNote": "Poetic shortening in subjunctive verb 'verweil' ('verweile') expressing wish/prayer."
@@ -2986,19 +2986,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "lange",
                   "lemma": "lang",
                   "pos": "adverb",
-                  "meaning": "long / for a long time"
+                  "meaning": "long"
                 },
                 {
                   "word": "Ruf",
                   "lemma": "Ruf",
                   "pos": "noun",
-                  "meaning": "call / acclaim / renown"
+                  "meaning": "cry"
                 },
                 {
                   "word": "erschalle",
                   "lemma": "erschallen",
                   "pos": "verb",
-                  "meaning": "resound / echo"
+                  "meaning": "resound"
                 }
               ],
               "grammarNote": "Subjunctive I 'erschalle'."
@@ -3024,7 +3024,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Heil",
                   "lemma": "Heil",
                   "pos": "interjection",
-                  "meaning": "hail / blessing"
+                  "meaning": "hail"
                 }
               ],
               "grammarNote": "Acclamation formula governing dative 'Thüringens Fürsten'."
@@ -3051,7 +3051,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Gar viel",
                   "lemma": "gar viel",
                   "pos": "adverb",
-                  "meaning": "a great deal / very much"
+                  "meaning": "many fine things"
                 },
                 {
                   "word": "schön",
@@ -3083,13 +3083,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "lieben",
                   "lemma": "lieb",
                   "pos": "adjective",
-                  "meaning": "dear / beloved"
+                  "meaning": "dear"
                 },
                 {
                   "word": "Sänger",
                   "lemma": "Sänger",
                   "pos": "noun",
-                  "meaning": "singers / minstrels"
+                  "meaning": "minstrels"
                 },
                 {
                   "word": "gesungen",
@@ -3121,13 +3121,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Rätseln",
                   "lemma": "Rätsel",
                   "pos": "noun",
-                  "meaning": "riddles / enigmas"
+                  "meaning": "riddles"
                 },
                 {
                   "word": "heitern",
                   "lemma": "heiter",
                   "pos": "adjective",
-                  "meaning": "cheerful / bright"
+                  "meaning": "cheerful"
                 },
                 {
                   "word": "Liedern",
@@ -3146,19 +3146,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "erfreutet",
                   "lemma": "erfreuen",
                   "pos": "verb",
-                  "meaning": "delighted / gladdened (past 2nd pl.)"
+                  "meaning": "delighted (2nd pl. past)"
                 },
                 {
                   "word": "gleich",
                   "lemma": "gleich",
                   "pos": "adverb",
-                  "meaning": "equally / alike"
+                  "meaning": "equally"
                 },
                 {
                   "word": "sinnig",
                   "lemma": "sinnig",
                   "pos": "adverb",
-                  "meaning": "meaningfully / thoughtfully"
+                  "meaning": "thoughtfully"
                 },
                 {
                   "word": "Herz",
@@ -3183,19 +3183,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "blutig",
                   "lemma": "blutig",
                   "pos": "adverb",
-                  "meaning": "bloodily / bloody"
+                  "meaning": "bloodily"
                 },
                 {
                   "word": "ernstern",
                   "lemma": "ernst",
                   "pos": "adjective",
-                  "meaning": "sterner / graver (comparative)"
+                  "meaning": "sterner"
                 },
                 {
                   "word": "Kämpfen",
                   "lemma": "Kampf",
                   "pos": "noun",
-                  "meaning": "battles / struggles"
+                  "meaning": "battles"
                 }
               ],
               "grammarNote": "Temporal conditional clause."
@@ -3209,13 +3209,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "stritt",
                   "lemma": "streiten",
                   "pos": "verb",
-                  "meaning": "fought / strove"
+                  "meaning": "fought"
                 },
                 {
                   "word": "Reiches",
                   "lemma": "Reich",
                   "pos": "noun",
-                  "meaning": "Rich"
+                  "meaning": "empire (gen.)"
                 },
                 {
                   "word": "Majestät",
@@ -3235,7 +3235,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "grimmen",
                   "lemma": "grimm",
                   "pos": "adjective",
-                  "meaning": "fierce / wrathful"
+                  "meaning": "fierce"
                 },
                 {
                   "word": "Welfen",
@@ -3247,7 +3247,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "widerstanden",
                   "lemma": "widerstehen",
                   "pos": "verb",
-                  "meaning": "resisted / withstood"
+                  "meaning": "withstood"
                 }
               ],
               "grammarNote": "Historical reference to the Welf/Hohenstaufen conflict. 'Widerstehen' governs dative 'dem grimmen Welfen'."
@@ -3261,7 +3261,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "verderbenvollen",
                   "lemma": "verderbenvoll",
                   "pos": "adjective",
-                  "meaning": "ruinous / destructive"
+                  "meaning": "ruinous"
                 },
                 {
                   "word": "Zwiespalt",
@@ -3273,7 +3273,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "wehrten",
                   "lemma": "wehren",
                   "pos": "verb",
-                  "meaning": "resisted / held in check"
+                  "meaning": "warded off"
                 }
               ],
               "grammarNote": "'Wehren' governing dative 'dem verderbenvollen Zwiespalt'."
@@ -3287,19 +3287,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "minder",
                   "lemma": "minder",
                   "pos": "adjective",
-                  "meaning": "lesser / inferior"
+                  "meaning": "lesser"
                 },
                 {
                   "word": "Preis",
                   "lemma": "Preis",
                   "pos": "noun",
-                  "meaning": "prize / glory"
+                  "meaning": "prize"
                 },
                 {
                   "word": "errungen",
                   "lemma": "erringen",
                   "pos": "verb",
-                  "meaning": "won / achieved"
+                  "meaning": "won"
                 }
               ],
               "grammarNote": "Correlative 'Wenn... so...' with passive 'ward... errungen'."
@@ -3319,13 +3319,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "holden",
                   "lemma": "hold",
                   "pos": "adjective",
-                  "meaning": "gracious / lovely"
+                  "meaning": "gentle"
                 },
                 {
                   "word": "Sitte",
                   "lemma": "Sitte",
                   "pos": "noun",
-                  "meaning": "custom / decorum / morals"
+                  "meaning": "custom"
                 }
               ],
               "grammarNote": "Dative of interest governed by 'erstrittet' in line 123."
@@ -3351,7 +3351,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Glauben",
                   "lemma": "Glaube",
                   "pos": "noun",
-                  "meaning": "Believe"
+                  "meaning": "faith"
                 }
               ],
               "grammarNote": "Dative parallel to line 121."
@@ -3365,7 +3365,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "erstrittet",
                   "lemma": "erstreiten",
                   "pos": "verb",
-                  "meaning": "won by contest / achieved"
+                  "meaning": "won"
                 },
                 {
                   "word": "Kunst",
@@ -3384,7 +3384,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "hohen",
                   "lemma": "hoch",
                   "pos": "adjective",
-                  "meaning": "high / lofty"
+                  "meaning": "high"
                 },
                 {
                   "word": "herrlich",
@@ -3410,7 +3410,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Bereitet",
                   "lemma": "bereiten",
                   "pos": "verb",
-                  "meaning": "Prepares"
+                  "meaning": "prepare"
                 },
                 {
                   "word": "heute",
@@ -3422,7 +3422,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Fest",
                   "lemma": "Fest",
                   "pos": "noun",
-                  "meaning": "festival / feast"
+                  "meaning": "festival"
                 },
                 {
                   "word": "denn",
@@ -3441,13 +3441,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "kühne",
                   "lemma": "kühn",
                   "pos": "adjective",
-                  "meaning": "bold / daring"
+                  "meaning": "bold"
                 },
                 {
                   "word": "Sänger",
                   "lemma": "Sänger",
                   "pos": "noun",
-                  "meaning": "singer / minstrel"
+                  "meaning": "minstrel"
                 },
                 {
                   "word": "zurückgekehrt",
@@ -3467,13 +3467,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "ungern",
                   "lemma": "ungern",
                   "pos": "adverb",
-                  "meaning": "reluctantly / sorrowfully / regretfully"
+                  "meaning": "reluctantly"
                 },
                 {
                   "word": "lang",
                   "lemma": "lang",
                   "pos": "adverb",
-                  "meaning": "long / for a long time"
+                  "meaning": "long"
                 },
                 {
                   "word": "vermissten",
@@ -3493,13 +3493,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "wieder",
                   "lemma": "wieder",
                   "pos": "adverb",
-                  "meaning": "again / back"
+                  "meaning": "back"
                 },
                 {
                   "word": "Nähe",
                   "lemma": "Nähe",
                   "pos": "noun",
-                  "meaning": "proximity / presence"
+                  "meaning": "presence"
                 },
                 {
                   "word": "brachte",
@@ -3519,7 +3519,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "wunderbar",
                   "lemma": "wunderbar",
                   "pos": "adjective",
-                  "meaning": "wondrous / mysterious"
+                  "meaning": "marvelous"
                 },
                 {
                   "word": "Geheimnis",
@@ -3531,7 +3531,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "dünkt",
                   "lemma": "dünken",
                   "pos": "verb",
-                  "meaning": "seems / appears"
+                  "meaning": "seems"
                 }
               ],
               "grammarNote": "Impersonal verb 'dünken' governing accusative 'mich'."
@@ -3557,7 +3557,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "enthüllen",
                   "lemma": "enthüllen",
                   "pos": "verb",
-                  "meaning": "reveal / unveil"
+                  "meaning": "reveal"
                 }
               ],
               "grammarNote": "Pre-positioned genitive 'Liedes Kunst'."
@@ -3583,7 +3583,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "stell",
                   "lemma": "stellen",
                   "pos": "verb",
-                  "meaning": "put / pose"
+                  "meaning": "put"
                 }
               ],
               "grammarNote": "'Eine Frage stellen an' idiom."
@@ -3603,13 +3603,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Wesen",
                   "lemma": "Wesen",
                   "pos": "noun",
-                  "meaning": "nature / essence"
+                  "meaning": "nature"
                 },
                 {
                   "word": "ergründen",
                   "lemma": "ergründen",
                   "pos": "verb",
-                  "meaning": "fathom / plumb / discover"
+                  "meaning": "fathom"
                 }
               ],
               "grammarNote": "Pre-positioned genitive 'der Liebe Wesen'. The central dramatic theme of the contest."
@@ -3623,7 +3623,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "vermag",
                   "lemma": "vermögen",
                   "pos": "verb",
-                  "meaning": "is capable / is able"
+                  "meaning": "can"
                 },
                 {
                   "word": "würdigsten",
@@ -3635,7 +3635,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "besingt",
                   "lemma": "besingen",
                   "pos": "verb",
-                  "meaning": "sings of / praises in song"
+                  "meaning": "sings of"
                 }
               ],
               "grammarNote": "Relative conditional clause 'Wer...'. 'sie' refers to 'die Liebe'."
@@ -3649,7 +3649,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "reich'",
                   "lemma": "reichen",
                   "pos": "verb",
-                  "meaning": "reach / give / bestow"
+                  "meaning": "hand (subjunctive)"
                 },
                 {
                   "word": "Preis",
@@ -3701,13 +3701,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "sorge",
                   "lemma": "sorgen",
                   "pos": "verb",
-                  "meaning": "shall ensure / take care"
+                  "meaning": "will ensure"
                 },
                 {
                   "word": "gewähren",
                   "lemma": "gewähren",
                   "pos": "verb",
-                  "meaning": "grant / bestow"
+                  "meaning": "grant"
                 },
                 {
                   "word": "solle",
@@ -3727,13 +3727,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Auf",
                   "lemma": "auf",
                   "pos": "interjection",
-                  "meaning": "up! / arise!"
+                  "meaning": "up!"
                 },
                 {
                   "word": "Greifet",
                   "lemma": "greifen",
                   "pos": "verb",
-                  "meaning": "Grabs"
+                  "meaning": "strike (imperative)"
                 },
                 {
                   "word": "Saiten",
@@ -3753,19 +3753,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "Aufgab'",
                   "lemma": "Aufgabe",
                   "pos": "noun",
-                  "meaning": "task / theme"
+                  "meaning": "task"
                 },
                 {
                   "word": "gestellt",
                   "lemma": "stellen",
                   "pos": "verb",
-                  "meaning": "set / posed"
+                  "meaning": "set"
                 },
                 {
                   "word": "kämpft",
                   "lemma": "kämpfen",
                   "pos": "verb",
-                  "meaning": "fights"
+                  "meaning": "compete"
                 },
                 {
                   "word": "Preis",
@@ -3785,13 +3785,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "nehmet",
                   "lemma": "nehmen",
                   "pos": "verb",
-                  "meaning": "takes"
+                  "meaning": "accept"
                 },
                 {
                   "word": "im voraus",
                   "lemma": "im voraus",
                   "pos": "adverb",
-                  "meaning": "in advance / beforehand"
+                  "meaning": "in advance"
                 },
                 {
                   "word": "Dank",
@@ -3842,7 +3842,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "holden",
                   "lemma": "hold",
                   "pos": "adjective",
-                  "meaning": "gracious / lovely"
+                  "meaning": "gentle"
                 },
                 {
                   "word": "Kunst",
@@ -3921,7 +3921,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Sängerkrieg",
                   "lemma": "Sängerkrieg",
                   "pos": "noun",
-                  "meaning": "singers' contest / song contest"
+                  "meaning": "song contest"
                 }
               ],
               "grammarNote": "Title / cue announcement."
@@ -3942,13 +3942,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Blick",
                   "lemma": "blicken",
                   "pos": "verb",
-                  "meaning": "look / gaze"
+                  "meaning": "look"
                 },
                 {
                   "word": "umher",
                   "lemma": "umher",
                   "pos": "adverb",
-                  "meaning": "around / about"
+                  "meaning": "around"
                 },
                 {
                   "word": "edlen",
@@ -3974,19 +3974,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "hoher",
                   "lemma": "hoch",
                   "pos": "adjective",
-                  "meaning": "lofty / noble"
+                  "meaning": "lofty"
                 },
                 {
                   "word": "Anblick",
                   "lemma": "Anblick",
                   "pos": "noun",
-                  "meaning": "sight / spectacle"
+                  "meaning": "sight"
                 },
                 {
                   "word": "erglühn",
                   "lemma": "erglühen",
                   "pos": "verb",
-                  "meaning": "glow / catch fire"
+                  "meaning": "glow"
                 }
               ],
               "grammarNote": "Causative construction 'macht... erglühn'."
@@ -4006,7 +4006,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "tapfer",
                   "lemma": "tapfer",
                   "pos": "adjective",
-                  "meaning": "valiant / brave"
+                  "meaning": "brave"
                 },
                 {
                   "word": "deutsch",
@@ -4044,7 +4044,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "herrlich",
                   "lemma": "herrlich",
                   "pos": "adjective",
-                  "meaning": "magnificent / splendid"
+                  "meaning": "splendid"
                 },
                 {
                   "word": "grün",
@@ -4064,7 +4064,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "hold",
                   "lemma": "hold",
                   "pos": "adjective",
-                  "meaning": "gracious / lovely"
+                  "meaning": "lovely"
                 },
                 {
                   "word": "tugendsam",
@@ -4076,13 +4076,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "erblick",
                   "lemma": "erblicken",
                   "pos": "verb",
-                  "meaning": "behold / perceive"
+                  "meaning": "see"
                 },
                 {
                   "word": "Frauen",
                   "lemma": "Frau",
                   "pos": "noun",
-                  "meaning": "women / noble ladies"
+                  "meaning": "women"
                 }
               ],
               "grammarNote": "Fronted adjectives acting as predicate adjectives to the object 'Frauen'."
@@ -4096,7 +4096,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "lieblicher",
                   "lemma": "lieblich",
                   "pos": "adjective",
-                  "meaning": "lovely / sweet"
+                  "meaning": "fair"
                 },
                 {
                   "word": "Blüten",
@@ -4108,13 +4108,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "düftereichsten",
                   "lemma": "duftreich",
                   "pos": "adjective",
-                  "meaning": "most fragrant / richest in scent (superlative)"
+                  "meaning": "most fragrant"
                 },
                 {
                   "word": "Kranz",
                   "lemma": "Kranz",
                   "pos": "noun",
-                  "meaning": "garland / wreath"
+                  "meaning": "garland"
                 }
               ],
               "grammarNote": "Metaphor comparing the court ladies to a garland of sweet blossoms."
@@ -4128,19 +4128,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "Blick",
                   "lemma": "Blick",
                   "pos": "noun",
-                  "meaning": "gaze / glance"
+                  "meaning": "gaze"
                 },
                 {
                   "word": "trunken",
                   "lemma": "trunken",
                   "pos": "adjective",
-                  "meaning": "drunk / intoxicated"
+                  "meaning": "intoxicated"
                 },
                 {
                   "word": "Schauen",
                   "lemma": "Schauen",
                   "pos": "noun",
-                  "meaning": "beholding / looking"
+                  "meaning": "gazing"
                 },
                 {
                   "word": "wohl",
@@ -4160,7 +4160,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "verstummt",
                   "lemma": "verstummen",
                   "pos": "verb",
-                  "meaning": "falls silent / is hushed"
+                  "meaning": "falls silent"
                 },
                 {
                   "word": "Anmut",
@@ -4172,7 +4172,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Glanz",
                   "lemma": "Glanz",
                   "pos": "noun",
-                  "meaning": "splendor / radiance"
+                  "meaning": "radiance"
                 }
               ],
               "grammarNote": "Pre-positioned genitive 'solcher Anmut Glanz'."
@@ -4186,7 +4186,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "blick auf",
                   "lemma": "aufblicken",
                   "pos": "verb",
-                  "meaning": "look up / gaze up"
+                  "meaning": "look up"
                 },
                 {
                   "word": "Sterne",
@@ -4198,7 +4198,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "nur",
                   "lemma": "nur",
                   "pos": "particle",
-                  "meaning": "only / just"
+                  "meaning": "just"
                 }
               ],
               "grammarNote": "Wolfram shifts his gaze to Elisabeth, idealized as an unattainable star."
@@ -4212,13 +4212,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Himmel",
                   "lemma": "Himmel",
                   "pos": "noun",
-                  "meaning": "heaven / sky"
+                  "meaning": "heaven"
                 },
                 {
                   "word": "blendet",
                   "lemma": "blenden",
                   "pos": "verb",
-                  "meaning": "dazzles / blinds"
+                  "meaning": "dazzles"
                 },
                 {
                   "word": "steht",
@@ -4238,13 +4238,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "sammelt",
                   "lemma": "sammeln",
                   "pos": "verb",
-                  "meaning": "gathers / collects (reflexive)"
+                  "meaning": "gathers (reflexive)"
                 },
                 {
                   "word": "Geist",
                   "lemma": "Geist",
                   "pos": "noun",
-                  "meaning": "spirit / mind"
+                  "meaning": "spirit"
                 },
                 {
                   "word": "Ferne",
@@ -4264,7 +4264,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "andächtig",
                   "lemma": "andächtig",
                   "pos": "adverb",
-                  "meaning": "devoutly / reverently"
+                  "meaning": "devoutly"
                 },
                 {
                   "word": "sinkt",
@@ -4301,13 +4301,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "zeiget",
                   "lemma": "zeigen",
                   "pos": "verb",
-                  "meaning": "shows / reveals (reflexive)"
+                  "meaning": "appears (reflexive)"
                 },
                 {
                   "word": "Wunderbronnen",
                   "lemma": "Wunderbronnen",
                   "pos": "noun",
-                  "meaning": "miraculous wellspring / fountain"
+                  "meaning": "miraculous spring"
                 }
               ],
               "grammarNote": "Archaic 'Bronnen' for 'Brunnen'. Reflexive 'sich zeigen'."
@@ -4347,19 +4347,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "schöpfet",
                   "lemma": "schöpfen",
                   "pos": "verb",
-                  "meaning": "draws (water / delight)"
+                  "meaning": "draws"
                 },
                 {
                   "word": "gnadenreiche",
                   "lemma": "gnadenreich",
                   "pos": "adjective",
-                  "meaning": "grace-filled / gracious"
+                  "meaning": "grace-filled"
                 },
                 {
                   "word": "Wonnen",
                   "lemma": "Wonne",
                   "pos": "noun",
-                  "meaning": "delights / raptures"
+                  "meaning": "delights"
                 }
               ],
               "grammarNote": "Pronoun 'er' refers to 'mein Geist'."
@@ -4373,13 +4373,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "namenlos",
                   "lemma": "namenlos",
                   "pos": "adverb",
-                  "meaning": "ineffably / beyond words"
+                  "meaning": "beyond words"
                 },
                 {
                   "word": "erquickt",
                   "lemma": "erquicken",
                   "pos": "verb",
-                  "meaning": "refreshes / revives"
+                  "meaning": "refreshes"
                 }
               ],
               "grammarNote": "Relative clause with 'durch die' referring to 'gnadenreiche Wonnen'."
@@ -4405,7 +4405,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "trüben",
                   "lemma": "trüben",
                   "pos": "verb",
-                  "meaning": "trouble / muddy / defile"
+                  "meaning": "cloud"
                 }
               ],
               "grammarNote": "Subjunctive II 'möchte' expressing respectful reluctance. Metaphor of keeping the wellspring pure."
@@ -4425,19 +4425,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "Quell",
                   "lemma": "Quell",
                   "pos": "noun",
-                  "meaning": "spring / fountainhead"
+                  "meaning": "source"
                 },
                 {
                   "word": "frevlem",
                   "lemma": "frevel",
                   "pos": "adjective",
-                  "meaning": "sacrilegious / insolent"
+                  "meaning": "reckless"
                 },
                 {
                   "word": "Mut",
                   "lemma": "Mut",
                   "pos": "noun",
-                  "meaning": "spirit / mood / disposition"
+                  "meaning": "spirit"
                 }
               ],
               "grammarNote": "'Mut' in the Middle High German / poetic sense of 'Gemüt / Gesinnung' (mindset, spirit)."
@@ -4451,7 +4451,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Anbetung",
                   "lemma": "Anbetung",
                   "pos": "noun",
-                  "meaning": "adoration / worship"
+                  "meaning": "adoration"
                 },
                 {
                   "word": "opfernd",
@@ -4463,7 +4463,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "üben",
                   "lemma": "üben",
                   "pos": "verb",
-                  "meaning": "occupy oneself / practice"
+                  "meaning": "devote myself"
                 }
               ],
               "grammarNote": "Reflexive 'sich üben in' meaning to practice or dedicate oneself to."
@@ -4477,7 +4477,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "vergiessen",
                   "lemma": "vergiessen",
                   "pos": "verb",
-                  "meaning": "shed / pour out"
+                  "meaning": "shed"
                 },
                 {
                   "word": "froh",
@@ -4489,7 +4489,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Herzensblut",
                   "lemma": "Herzensblut",
                   "pos": "noun",
-                  "meaning": "heart's blood / lifeblood"
+                  "meaning": "lifeblood"
                 }
               ],
               "grammarNote": "Infinitive dependent on 'möchte ich' from line 162."
@@ -4515,7 +4515,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "lesen",
                   "lemma": "lesen",
                   "pos": "verb",
-                  "meaning": "read / discern"
+                  "meaning": "read"
                 }
               ]
             },
@@ -4528,7 +4528,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "erkenn",
                   "lemma": "erkennen",
                   "pos": "verb",
-                  "meaning": "perceive / recognize"
+                  "meaning": "understand"
                 },
                 {
                   "word": "reinstes",
@@ -4540,7 +4540,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Wesen",
                   "lemma": "Wesen",
                   "pos": "noun",
-                  "meaning": "nature / essence"
+                  "meaning": "essence"
                 }
               ],
               "grammarNote": "Pre-positioned genitive 'der Liebe reinstes Wesen'."
@@ -4608,19 +4608,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "der du",
                   "lemma": "der du",
                   "pos": "pronoun",
-                  "meaning": "who / thou that (relative pronoun with 2nd pers.)"
+                  "meaning": "who"
                 },
                 {
                   "word": "also",
                   "lemma": "also",
                   "pos": "adverb",
-                  "meaning": "thus / in this manner"
+                  "meaning": "like that"
                 },
                 {
                   "word": "sangest",
                   "lemma": "singen",
                   "pos": "verb",
-                  "meaning": "didst sing (archaic 2nd pers. past)"
+                  "meaning": "sang"
                 }
               ],
               "grammarNote": "Archaic relative construction incorporating 2nd-person pronoun 'der du sangest'."
@@ -4634,13 +4634,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "arg",
                   "lemma": "arg",
                   "pos": "adverb",
-                  "meaning": "badly / grievously"
+                  "meaning": "badly"
                 },
                 {
                   "word": "entstellt",
                   "lemma": "entstellen",
                   "pos": "verb",
-                  "meaning": "disfigured / misrepresented"
+                  "meaning": "distorted"
                 }
               ]
             },
@@ -4653,13 +4653,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Schmachten",
                   "lemma": "Schmachten",
                   "pos": "noun",
-                  "meaning": "languishing / yearning"
+                  "meaning": "yearning"
                 },
                 {
                   "word": "bangest",
                   "lemma": "bangen",
                   "pos": "verb",
-                  "meaning": "art anxious / pinest"
+                  "meaning": "tremble"
                 }
               ],
               "grammarNote": "Substantivized infinitive 'das Schmachten'."
@@ -4679,7 +4679,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "wahrlich",
                   "lemma": "wahrlich",
                   "pos": "adverb",
-                  "meaning": "truly / in truth"
+                  "meaning": "truly"
                 },
                 {
                   "word": "Welt",
@@ -4691,7 +4691,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "wohl",
                   "lemma": "wohl",
                   "pos": "particle",
-                  "meaning": "surely / indeed (modal)"
+                  "meaning": "indeed (modal)"
                 }
               ],
               "grammarNote": "Subjunctive II 'versiegte' expressing hypothetical consequence."
@@ -4717,14 +4717,14 @@ export const tannhaeuserAct2: Act = {
                   "word": "erhabne",
                   "lemma": "erhaben",
                   "pos": "verb",
-                  "meaning": "exalted / sublime",
+                  "meaning": "exalted",
                   "notes": "Past participle (Partizip II) in verbal predicate."
                 },
                 {
                   "word": "Fernen",
                   "lemma": "Ferne",
                   "pos": "noun",
-                  "meaning": "distances / heights"
+                  "meaning": "distances"
                 }
               ]
             },
@@ -4763,13 +4763,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Anbetung",
                   "lemma": "Anbetung",
                   "pos": "noun",
-                  "meaning": "adoration / worship"
+                  "meaning": "worship"
                 },
                 {
                   "word": "Wundern",
                   "lemma": "Wunder",
                   "pos": "noun",
-                  "meaning": "Wonder"
+                  "meaning": "wonders"
                 },
                 {
                   "word": "zollt",
@@ -4789,19 +4789,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "conjunction",
-                  "meaning": "since / as"
+                  "meaning": "since"
                 },
                 {
                   "word": "begreifen",
                   "lemma": "begreifen",
                   "pos": "verb",
-                  "meaning": "comprehend / grasp"
+                  "meaning": "grasp"
                 },
                 {
                   "word": "sollt",
                   "lemma": "sollen",
                   "pos": "verb",
-                  "meaning": "are meant to / should"
+                  "meaning": "are meant to"
                 }
               ],
               "grammarNote": "'sie' refers to 'solchen Wundern' (plural pronoun 'them')."
@@ -4821,7 +4821,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "beuget",
                   "lemma": "beugen",
                   "pos": "verb",
-                  "meaning": "yields / bends (reflexive)"
+                  "meaning": "yields (reflexive)"
                 },
                 {
                   "word": "Doch",
@@ -4847,13 +4847,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Sinnen",
                   "lemma": "Sinn",
                   "pos": "noun",
-                  "meaning": "Sense"
+                  "meaning": "senses"
                 },
                 {
                   "word": "nahe",
                   "lemma": "nah",
                   "pos": "adverb",
-                  "meaning": "close / near"
+                  "meaning": "close"
                 }
               ],
               "grammarNote": "Dative of reference 'euch'."
@@ -4867,19 +4867,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "gleichem",
                   "lemma": "gleich",
                   "pos": "adjective",
-                  "meaning": "same / equal"
+                  "meaning": "same"
                 },
                 {
                   "word": "Stoff",
                   "lemma": "Stoff",
                   "pos": "noun",
-                  "meaning": "substance / matter"
+                  "meaning": "substance"
                 },
                 {
                   "word": "erzeuget",
                   "lemma": "erzeugen",
                   "pos": "verb",
-                  "meaning": "generated / produced"
+                  "meaning": "made"
                 }
               ],
               "grammarNote": "Appositive participial phrase referring to human bodily nature."
@@ -4899,13 +4899,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Formung",
                   "lemma": "Formung",
                   "pos": "noun",
-                  "meaning": "contour / shaping"
+                  "meaning": "contour"
                 },
                 {
                   "word": "schmiegt",
                   "lemma": "schmiegen",
                   "pos": "verb",
-                  "meaning": "nestles / clings (reflexive)"
+                  "meaning": "nestles (reflexive)"
                 }
               ],
               "grammarNote": "Reflexive 'sich schmiegen an'."
@@ -4931,7 +4931,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Quell",
                   "lemma": "Quell",
                   "pos": "noun",
-                  "meaning": "spring / wellspring"
+                  "meaning": "spring"
                 },
                 {
                   "word": "Wonnen",
@@ -4951,7 +4951,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Zagen",
                   "lemma": "Zagen",
                   "pos": "noun",
-                  "meaning": "hesitation / wavering / dread"
+                  "meaning": "hesitation"
                 },
                 {
                   "word": "mischt",
@@ -4971,19 +4971,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "unversiegbar",
                   "lemma": "unversiegbar",
                   "pos": "adjective",
-                  "meaning": "inexhaustible / unquenchable"
+                  "meaning": "inexhaustible"
                 },
                 {
                   "word": "Bronnen",
                   "lemma": "Bronnen",
                   "pos": "noun",
-                  "meaning": "fountain / wellspring"
+                  "meaning": "spring"
                 },
                 {
                   "word": "denn",
                   "lemma": "denn",
                   "pos": "conjunction",
-                  "meaning": "for / because"
+                  "meaning": "for"
                 }
               ],
               "grammarNote": "Fronted predicate adjective."
@@ -4997,13 +4997,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Verlangen",
                   "lemma": "Verlangen",
                   "pos": "noun",
-                  "meaning": "longing / desire"
+                  "meaning": "desire"
                 },
                 {
                   "word": "erlischt",
                   "lemma": "erlöschen",
                   "pos": "verb",
-                  "meaning": "is extinguished / goes out"
+                  "meaning": "dies out"
                 }
               ]
             },
@@ -5016,13 +5016,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Sehnen",
                   "lemma": "Sehnen",
                   "pos": "noun",
-                  "meaning": "yearning / longing"
+                  "meaning": "longing"
                 },
                 {
                   "word": "ewig",
                   "lemma": "ewig",
                   "pos": "adverb",
-                  "meaning": "eternally / ever"
+                  "meaning": "forever"
                 },
                 {
                   "word": "brenne",
@@ -5042,7 +5042,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "lab",
                   "lemma": "laben",
                   "pos": "verb",
-                  "meaning": "refresh / quench (reflexive)"
+                  "meaning": "refresh (reflexive)"
                 },
                 {
                   "word": "Quell",
@@ -5068,7 +5068,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "erkenne",
                   "lemma": "erkennen",
                   "pos": "verb",
-                  "meaning": "perceive / recognize"
+                  "meaning": "understand"
                 }
               ],
               "grammarNote": "Imperative 'wisse' with enjambment into line 186."
@@ -5088,7 +5088,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Wesen",
                   "lemma": "Wesen",
                   "pos": "noun",
-                  "meaning": "nature / essence"
+                  "meaning": "essence"
                 }
               ],
               "grammarNote": "Completes line 185: 'so erkenne der Liebe wahrstes Wesen ich' (with final emphatic subject 'ich')."
@@ -5115,13 +5115,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Heraus",
                   "lemma": "heraus",
                   "pos": "interjection",
-                  "meaning": "come forth! / out!"
+                  "meaning": "come out!"
                 },
                 {
                   "word": "Kampfe",
                   "lemma": "Kampf",
                   "pos": "noun",
-                  "meaning": "combat / battle"
+                  "meaning": "fight"
                 }
               ],
               "grammarNote": "Elliptical imperative challenge."
@@ -5141,13 +5141,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "ruhig",
                   "lemma": "ruhig",
                   "pos": "adjective",
-                  "meaning": "calm / quiet"
+                  "meaning": "calm"
                 },
                 {
                   "word": "hört",
                   "lemma": "hören",
                   "pos": "verb",
-                  "meaning": "hears / hearing"
+                  "meaning": "hearing"
                 }
               ],
               "grammarNote": "Rhetorical question with subjunctive II 'bliebe' and inverted conditional 'hört er dich'."
@@ -5187,7 +5187,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Lästrer",
                   "lemma": "Lästerer",
                   "pos": "noun",
-                  "meaning": "blasphemer / slanderer"
+                  "meaning": "blasphemer"
                 }
               ],
               "grammarNote": "Vocative insult 'Lästrer'."
@@ -5201,13 +5201,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "begeistert",
                   "lemma": "begeistern",
                   "pos": "verb",
-                  "meaning": "inspires / animates"
+                  "meaning": "inspires"
                 },
                 {
                   "word": "hohe",
                   "lemma": "hoch",
                   "pos": "adjective",
-                  "meaning": "lofty / noble"
+                  "meaning": "noble"
                 },
                 {
                   "word": "Liebe",
@@ -5226,7 +5226,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "stählt",
                   "lemma": "stählen",
                   "pos": "verb",
-                  "meaning": "steels / tempers"
+                  "meaning": "steels"
                 },
                 {
                   "word": "Waffen",
@@ -5252,7 +5252,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "ungeschmäht",
                   "lemma": "ungeschmäht",
                   "pos": "adjective",
-                  "meaning": "unreviled / undefiled"
+                  "meaning": "unsullied"
                 },
                 {
                   "word": "bliebe",
@@ -5272,7 +5272,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "vergöss'",
                   "lemma": "vergiessen",
                   "pos": "verb",
-                  "meaning": "forget"
+                  "meaning": "would shed"
                 },
                 {
                   "word": "stolz",
@@ -5324,7 +5324,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "kämpf",
                   "lemma": "kämpfen",
                   "pos": "verb",
-                  "meaning": "fight / battle"
+                  "meaning": "fight"
                 },
                 {
                   "word": "Schwert",
@@ -5343,13 +5343,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Genuss",
                   "lemma": "Genuss",
                   "pos": "noun",
-                  "meaning": "pleasure / sensual enjoyment"
+                  "meaning": "pleasure"
                 },
                 {
                   "word": "beut",
                   "lemma": "bieten",
                   "pos": "verb",
-                  "meaning": "offers / presents (archaic)"
+                  "meaning": "offers (archaic)"
                 },
                 {
                   "word": "Jugend",
@@ -5361,7 +5361,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "doch",
                   "lemma": "doch",
                   "pos": "conjunction",
-                  "meaning": "but / yet"
+                  "meaning": "but"
                 }
               ],
               "grammarNote": "Archaic strong present tense 'beut' for 'bietet'."
@@ -5375,13 +5375,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "wohlfeil",
                   "lemma": "wohlfeil",
                   "pos": "adjective",
-                  "meaning": "cheap / vulgar / paltry"
+                  "meaning": "cheap"
                 },
                 {
                   "word": "Streiches",
                   "lemma": "Streich",
                   "pos": "noun",
-                  "meaning": "prank"
+                  "meaning": "sword-stroke"
                 },
                 {
                   "word": "wert",
@@ -5449,7 +5449,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Prahler",
                   "lemma": "Prahler",
                   "pos": "noun",
-                  "meaning": "braggart / boaster"
+                  "meaning": "braggart"
                 }
               ]
             },
@@ -5462,7 +5462,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "grimmer",
                   "lemma": "grimm",
                   "pos": "adjective",
-                  "meaning": "grim / fierce"
+                  "meaning": "grim"
                 },
                 {
                   "word": "Wolf",
@@ -5482,13 +5482,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Gewisslich",
                   "lemma": "gewisslich",
                   "pos": "adverb",
-                  "meaning": "certainly / assuredly"
+                  "meaning": "certainly"
                 },
                 {
                   "word": "gemeint",
                   "lemma": "meinen",
                   "pos": "verb",
-                  "meaning": "meant / intended"
+                  "meaning": "meant"
                 }
               ]
             },
@@ -5501,14 +5501,14 @@ export const tannhaeuserAct2: Act = {
                   "word": "geniessenswert",
                   "lemma": "geniessenswert",
                   "pos": "verb",
-                  "meaning": "worthy of enjoyment / relishable",
+                  "meaning": "worth enjoying",
                   "notes": "Past participle (Partizip II) in verbal predicate."
                 },
                 {
                   "word": "erscheint",
                   "lemma": "erscheinen",
                   "pos": "verb",
-                  "meaning": "seems / appears"
+                  "meaning": "seems"
                 }
               ]
             },
@@ -5521,19 +5521,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "Ärmster",
                   "lemma": "arm",
                   "pos": "noun",
-                  "meaning": "Poor thing"
+                  "meaning": "poor wretch"
                 },
                 {
                   "word": "genossen",
                   "lemma": "geniessen",
                   "pos": "verb",
-                  "meaning": "enjoyed / tasted"
+                  "meaning": "enjoyed"
                 },
                 {
                   "word": "wohl",
                   "lemma": "wohl",
                   "pos": "particle",
-                  "meaning": "ever / I wonder (modal)"
+                  "meaning": "ever (modal)"
                 }
               ],
               "grammarNote": "Rhetorical taunt with 'wohl' ('ever / indeed')."
@@ -5553,7 +5553,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "liebereich",
                   "lemma": "liebereich",
                   "pos": "adjective",
-                  "meaning": "rich in love / loving"
+                  "meaning": "rich in love"
                 }
               ]
             },
@@ -5572,7 +5572,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "entsprossen",
                   "lemma": "entsprießen",
                   "pos": "verb",
-                  "meaning": "sprouted / sprang forth"
+                  "meaning": "sprang up"
                 }
               ],
               "grammarNote": "Partitive construction 'was von Freuden'."
@@ -5586,7 +5586,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "galt",
                   "lemma": "gelten",
                   "pos": "verb",
-                  "meaning": "was worth / counted for"
+                  "meaning": "was worth"
                 },
                 {
                   "word": "wahrlich",
@@ -5598,13 +5598,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Streich",
                   "lemma": "Streich",
                   "pos": "noun",
-                  "meaning": "stroke / blow"
+                  "meaning": "stroke"
                 },
                 {
                   "word": "wohl",
                   "lemma": "wohl",
                   "pos": "particle",
-                  "meaning": "indeed / probably (modal)"
+                  "meaning": "indeed (modal)"
                 }
               ],
               "grammarNote": "'Gelten' governing accusative of value 'keinen Streich'."
@@ -5626,19 +5626,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "enden",
                   "lemma": "enden",
                   "pos": "verb",
-                  "meaning": "finish / conclude"
+                  "meaning": "finish"
                 },
                 {
                   "word": "Wehret",
                   "lemma": "wehren",
                   "pos": "verb",
-                  "meaning": "restrain! / ward off!"
+                  "meaning": "stop"
                 },
                 {
                   "word": "Kühnheit",
                   "lemma": "Kühnheit",
                   "pos": "noun",
-                  "meaning": "boldness / insolence"
+                  "meaning": "insolence"
                 }
               ],
               "grammarNote": "'Wehren' governing dative 'seiner Kühnheit'."
@@ -5694,25 +5694,25 @@ export const tannhaeuserAct2: Act = {
                   "word": "Himmel",
                   "lemma": "Himmel",
                   "pos": "noun",
-                  "meaning": "heaven / sky"
+                  "meaning": "heaven"
                 },
                 {
                   "word": "lass'",
                   "lemma": "lassen",
                   "pos": "verb",
-                  "meaning": "let's"
+                  "meaning": "let"
                 },
                 {
                   "word": "jetzt",
                   "lemma": "jetzt",
                   "pos": "adverb",
-                  "meaning": "now / at this moment"
+                  "meaning": "now"
                 },
                 {
                   "word": "erflehen",
                   "lemma": "erflehen",
                   "pos": "verb",
-                  "meaning": "implore / entreat / obtain by prayer"
+                  "meaning": "be entreated"
                 }
               ],
               "grammarNote": "Imperative 'lass'' (shortened form of 'lasse') with reflexive passive sense: 'lass dich erflehen' ('allow thyself to be entreated/moved by prayer')."
@@ -5732,7 +5732,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "meinem",
                   "lemma": "mein",
                   "pos": "pronoun",
-                  "meaning": "mine"
+                  "meaning": "my"
                 },
                 {
                   "word": "Lied",
@@ -5744,13 +5744,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Weihe",
                   "lemma": "Weihe",
                   "pos": "noun",
-                  "meaning": "consecration / dedication / solemnity"
+                  "meaning": "consecration"
                 },
                 {
                   "word": "Preis",
                   "lemma": "Preis",
                   "pos": "noun",
-                  "meaning": "prize / praise"
+                  "meaning": "prize"
                 }
               ],
               "grammarNote": "Direct object 'Preis' with qualifying genitive attribute 'der Weihe' and indirect dative object 'meinem Lied'."
@@ -5764,14 +5764,14 @@ export const tannhaeuserAct2: Act = {
                   "word": "Gebannt",
                   "lemma": "bannen",
                   "pos": "verb",
-                  "meaning": "banished / cast out / spellbound",
+                  "meaning": "banished",
                   "notes": "Past participle (Partizip II) in verbal predicate."
                 },
                 {
                   "word": "lass'",
                   "lemma": "lassen",
                   "pos": "verb",
-                  "meaning": "let's"
+                  "meaning": "let"
                 },
                 {
                   "word": "Sünde",
@@ -5783,7 +5783,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "sehen",
                   "lemma": "sehen",
                   "pos": "verb",
-                  "meaning": "see / behold"
+                  "meaning": "see"
                 }
               ],
               "grammarNote": "Fronted participial adjective 'Gebannt' functioning as predicative complement to 'die Sünde'."
@@ -5797,7 +5797,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "aus",
                   "lemma": "aus",
                   "pos": "preposition",
-                  "meaning": "from / out of"
+                  "meaning": "from"
                 },
                 {
                   "word": "edlen",
@@ -5809,13 +5809,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "reinen",
                   "lemma": "rein",
                   "pos": "adjective",
-                  "meaning": "pure / clean"
+                  "meaning": "pure"
                 },
                 {
                   "word": "Kreis",
                   "lemma": "Kreis",
                   "pos": "noun",
-                  "meaning": "circle / assembly"
+                  "meaning": "circle"
                 }
               ],
               "grammarNote": "Prepositional phrase modifying 'Gebannt' with dative masculine adjectives in '-en'."
@@ -5835,7 +5835,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "hohe",
                   "lemma": "hoch",
                   "pos": "adjective",
-                  "meaning": "high / sublime / lofty"
+                  "meaning": "lofty"
                 },
                 {
                   "word": "Liebe",
@@ -5861,7 +5861,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "begeistert",
                   "lemma": "begeistern",
                   "pos": "adverb",
-                  "meaning": "inspiredly / with fervor"
+                  "meaning": "with inspiration"
                 },
                 {
                   "word": "mein",
@@ -5873,7 +5873,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Gesang",
                   "lemma": "Gesang",
                   "pos": "noun",
-                  "meaning": "song / singing"
+                  "meaning": "song"
                 }
               ],
               "grammarNote": "Adverbial participle 'begeistert' modifying the subject 'mein Gesang'."
@@ -5887,7 +5887,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "die",
                   "lemma": "der",
                   "pos": "pronoun",
-                  "meaning": "which / who (relative pronoun fem.)"
+                  "meaning": "who (rel. pron. fem.)"
                 },
                 {
                   "word": "mir",
@@ -5913,7 +5913,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "tief",
                   "lemma": "tief",
                   "pos": "adverb",
-                  "meaning": "deep / deeply"
+                  "meaning": "deep"
                 },
                 {
                   "word": "Seele",
@@ -5925,7 +5925,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "drang",
                   "lemma": "dringen",
                   "pos": "verb",
-                  "meaning": "penetrated / pressed (past)"
+                  "meaning": "entered"
                 }
               ],
               "grammarNote": "Past tense verb 'drang' concluding the relative clause with directional accusative 'in die Seele'."
@@ -5939,7 +5939,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "nahst",
                   "lemma": "nahen",
                   "pos": "verb",
-                  "meaning": "approachest / drawest near"
+                  "meaning": "draw near"
                 },
                 {
                   "word": "als",
@@ -5951,7 +5951,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Gottgesandte",
                   "lemma": "Gottgesandte",
                   "pos": "noun",
-                  "meaning": "divine messenger / one sent by God (fem.)"
+                  "meaning": "messenger of God (fem.)"
                 }
               ],
               "grammarNote": "Nominalized feminine participle 'Gottgesandte' referring to holy love (and implicitly Elisabeth)."
@@ -5971,19 +5971,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "aus",
                   "lemma": "aus",
                   "pos": "preposition",
-                  "meaning": "from / out of"
+                  "meaning": "from"
                 },
                 {
                   "word": "holder",
                   "lemma": "hold",
                   "pos": "adjective",
-                  "meaning": "gracious / lovely / sweet"
+                  "meaning": "reverent"
                 },
                 {
                   "word": "Fern",
                   "lemma": "Ferne",
                   "pos": "noun",
-                  "meaning": "distance / afar"
+                  "meaning": "distance"
                 }
               ],
               "grammarNote": "Poetic shortening in verb 'folg' ('folge') and noun 'Fern' ('Ferne'), typical of Wagnerian poetic meter."
@@ -5997,13 +5997,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "so",
                   "lemma": "so",
                   "pos": "adverb",
-                  "meaning": "thus / so"
+                  "meaning": "thus"
                 },
                 {
                   "word": "führst",
                   "lemma": "führen",
                   "pos": "verb",
-                  "meaning": "leadest / guidest"
+                  "meaning": "lead"
                 },
                 {
                   "word": "Lande",
@@ -6029,13 +6029,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "ewig",
                   "lemma": "ewig",
                   "pos": "adverb",
-                  "meaning": "eternally / ever"
+                  "meaning": "eternally"
                 },
                 {
                   "word": "strahlt",
                   "lemma": "strahlen",
                   "pos": "verb",
-                  "meaning": "shines / radiates"
+                  "meaning": "shines"
                 },
                 {
                   "word": "Stern",
@@ -6075,7 +6075,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "soll",
                   "lemma": "sollen",
                   "pos": "verb",
-                  "meaning": "shall / ought to"
+                  "meaning": "shall"
                 },
                 {
                   "word": "Lied",
@@ -6087,7 +6087,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "ertönen",
                   "lemma": "ertönen",
                   "pos": "verb",
-                  "meaning": "resound / ring out"
+                  "meaning": "ring out"
                 }
               ],
               "grammarNote": "Fronted dative apostrophe 'Dir, Göttin der Liebe' governing modal verb 'soll'."
@@ -6107,7 +6107,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "laut",
                   "lemma": "laut",
                   "pos": "adverb",
-                  "meaning": "loudly / aloud"
+                  "meaning": "aloud"
                 },
                 {
                   "word": "sei",
@@ -6145,13 +6145,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Reiz",
                   "lemma": "Reiz",
                   "pos": "noun",
-                  "meaning": "charm / allure / attraction"
+                  "meaning": "charm"
                 },
                 {
                   "word": "Quelle",
                   "lemma": "Quelle",
                   "pos": "noun",
-                  "meaning": "source / spring / fountain"
+                  "meaning": "source"
                 },
                 {
                   "word": "Schönen",
@@ -6171,25 +6171,25 @@ export const tannhaeuserAct2: Act = {
                   "word": "jedes",
                   "lemma": "jeder",
                   "pos": "pronoun",
-                  "meaning": "every / each"
+                  "meaning": "every"
                 },
                 {
                   "word": "holde",
                   "lemma": "hold",
                   "pos": "adjective",
-                  "meaning": "lovely / gracious / sweet"
+                  "meaning": "lovely"
                 },
                 {
                   "word": "Wunder",
                   "lemma": "Wunder",
                   "pos": "noun",
-                  "meaning": "wonder / miracle"
+                  "meaning": "wonder"
                 },
                 {
                   "word": "stammt",
                   "lemma": "stammen",
                   "pos": "verb",
-                  "meaning": "stems / originates / springs"
+                  "meaning": "comes"
                 }
               ],
               "grammarNote": "Verb 'stammen' taking prepositional object 'von dir'."
@@ -6203,13 +6203,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Wer",
                   "lemma": "wer",
                   "pos": "pronoun",
-                  "meaning": "whoever / he who (relative pronoun)"
+                  "meaning": "whoever"
                 },
                 {
                   "word": "Glut",
                   "lemma": "Glut",
                   "pos": "noun",
-                  "meaning": "ardour / fire / glow / passion"
+                  "meaning": "passion"
                 },
                 {
                   "word": "Arme",
@@ -6247,13 +6247,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "der",
                   "lemma": "der",
                   "pos": "pronoun",
-                  "meaning": "he / that one (demonstrative pronoun)"
+                  "meaning": "he (dem. pron.)"
                 },
                 {
                   "word": "allein",
                   "lemma": "allein",
                   "pos": "adverb",
-                  "meaning": "alone / only"
+                  "meaning": "alone"
                 },
                 {
                   "word": "nur",
@@ -6273,7 +6273,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Armsel'ge",
                   "lemma": "armselig",
                   "pos": "adjective",
-                  "meaning": "wretched / poor / pitiable"
+                  "meaning": "pitiful creatures"
                 },
                 {
                   "word": "die",
@@ -6285,13 +6285,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "ihr",
                   "lemma": "ihr",
                   "pos": "pronoun",
-                  "meaning": "her"
+                  "meaning": "you (pl.)"
                 },
                 {
                   "word": "genossen",
                   "lemma": "geniessen",
                   "pos": "verb",
-                  "meaning": "enjoyed / tasted"
+                  "meaning": "enjoyed"
                 }
               ],
               "grammarNote": "Vocative nominalized adjective 'Armsel'ge' followed by relative clause with pronoun agreement 'die ihr... [habt] genossen' (omitted auxiliary 'habt')."
@@ -6305,13 +6305,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "zieht hin",
                   "lemma": "hinziehen",
                   "pos": "verb",
-                  "meaning": "pulls over"
+                  "meaning": "go there!"
                 },
                 {
                   "word": "Berg",
                   "lemma": "Berg",
                   "pos": "noun",
-                  "meaning": "mountain / mount"
+                  "meaning": "mountain"
                 },
                 {
                   "word": "Venus",
@@ -6323,7 +6323,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "zieht ein",
                   "lemma": "einziehen",
                   "pos": "verb",
-                  "meaning": "moves in"
+                  "meaning": "enter!"
                 }
               ],
               "grammarNote": "Separable verbs 'hinziehen' and 'einziehen' used imperatively (2nd person plural)."
@@ -6356,7 +6356,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Verruchte",
                   "lemma": "Verruchte",
                   "pos": "noun",
-                  "meaning": "villain / wicked one / villainous wretch"
+                  "meaning": "wicked wretch"
                 },
                 {
                   "word": "Fliehet",
@@ -6394,7 +6394,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Venusberg",
                   "lemma": "Venusberg",
                   "pos": "noun",
-                  "meaning": "Venusberg / Mountain of Venus"
+                  "meaning": "Venusberg"
                 }
               ],
               "grammarNote": "Imperative 'Hört' followed by declarative clause revealing the scandal."
@@ -6420,7 +6420,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Verruchte",
                   "lemma": "Verruchte",
                   "pos": "noun",
-                  "meaning": "villain / wicked one / villainous wretch"
+                  "meaning": "wicked wretch"
                 },
                 {
                   "word": "Fliehet",
@@ -6458,7 +6458,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Venusberg",
                   "lemma": "Venusberg",
                   "pos": "noun",
-                  "meaning": "Venusberg / Mountain of Venus"
+                  "meaning": "Venusberg"
                 }
               ],
               "grammarNote": "Imperative 'Hört' followed by declarative clause revealing the scandal."
@@ -6472,13 +6472,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Hinweg",
                   "lemma": "hinweg",
                   "pos": "adverb",
-                  "meaning": "away / begone"
+                  "meaning": "away!"
                 },
                 {
                   "word": "aus",
                   "lemma": "aus",
                   "pos": "preposition",
-                  "meaning": "out of / from"
+                  "meaning": "from"
                 },
                 {
                   "word": "seiner",
@@ -6490,7 +6490,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Näh'",
                   "lemma": "Nähe",
                   "pos": "noun",
-                  "meaning": "proximity / vicinity / presence"
+                  "meaning": "presence"
                 }
               ],
               "grammarNote": "Shortened form of 'Nähe' ('Näh'') governed by preposition 'aus' (dative feminine)."
@@ -6529,7 +6529,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "frevler",
                   "lemma": "frevel",
                   "pos": "adjective",
-                  "meaning": "wicked / insolent / sinful"
+                  "meaning": "sacrilegious"
                 },
                 {
                   "word": "Mund",
@@ -6549,7 +6549,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "tat kund",
                   "lemma": "kundtun",
                   "pos": "verb",
-                  "meaning": "made known / proclaimed / revealed"
+                  "meaning": "declared"
                 },
                 {
                   "word": "Verbrechen",
@@ -6561,7 +6561,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "schrecklich",
                   "lemma": "schrecklich",
                   "pos": "adverb",
-                  "meaning": "terribly / dreadfully"
+                  "meaning": "terribly"
                 }
               ],
               "grammarNote": "Separable verb 'kundtun' split across the clause ('tat... kund')."
@@ -6581,13 +6581,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Lust",
                   "lemma": "Lust",
                   "pos": "noun",
-                  "meaning": "pleasure / delight / lust"
+                  "meaning": "lust"
                 },
                 {
                   "word": "geteilt",
                   "lemma": "teilen",
                   "pos": "verb",
-                  "meaning": "shared / partaken in"
+                  "meaning": "shared"
                 }
               ],
               "grammarNote": "Genitive attribute 'der Hölle' preceding governing noun 'Lust' ('der Hölle Lust' = hell's pleasure)."
@@ -6613,7 +6613,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "geweilt",
                   "lemma": "weilen",
                   "pos": "verb",
-                  "meaning": "lingered / dwelt / resided"
+                  "meaning": "lingered"
                 }
               ],
               "grammarNote": "Fronted prepositional locative 'im Venusberg' causing subject-auxiliary inversion ('hat er')."
@@ -6627,19 +6627,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "Entsetzlich",
                   "lemma": "entsetzlich",
                   "pos": "adjective",
-                  "meaning": "horrible / dreadful"
+                  "meaning": "appalling"
                 },
                 {
                   "word": "Scheusslich",
                   "lemma": "scheusslich",
                   "pos": "adjective",
-                  "meaning": "hideous / abominable"
+                  "meaning": "monstrous"
                 },
                 {
                   "word": "Fluchenswert",
                   "lemma": "fluchenswert",
                   "pos": "adjective",
-                  "meaning": "accursed / deserving of execration"
+                  "meaning": "deserving of a curse"
                 }
               ],
               "grammarNote": "Asyndetic triplet of exclamatory evaluative adjectives."
@@ -6659,7 +6659,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "netzt",
                   "lemma": "netzen",
                   "pos": "verb",
-                  "meaning": "nets"
+                  "meaning": "wet (imperative)"
                 },
                 {
                   "word": "Schwert",
@@ -6679,7 +6679,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Höllenpfuhl",
                   "lemma": "Höllenpfuhl",
                   "pos": "noun",
-                  "meaning": "pool of hell / abyss of hell"
+                  "meaning": "pit of hell"
                 },
                 {
                   "word": "zurückgesandt",
@@ -6705,14 +6705,14 @@ export const tannhaeuserAct2: Act = {
                   "word": "gefehmt",
                   "lemma": "fehmen",
                   "pos": "verb",
-                  "meaning": "outlawed / condemned under the Vehmic court",
+                  "meaning": "condemned (Vehmic court)",
                   "notes": "Past participle (Partizip II) in verbal predicate."
                 },
                 {
                   "word": "gebannt",
                   "lemma": "bannen",
                   "pos": "verb",
-                  "meaning": "banished / excommunicated / proscribed",
+                  "meaning": "banished",
                   "notes": "Past participle (Partizip II) in verbal predicate."
                 }
               ],
@@ -6740,19 +6740,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "Haltet",
                   "lemma": "halten",
                   "pos": "verb",
-                  "meaning": "Hold on"
+                  "meaning": "stop (with 'ein')"
                 },
                 {
                   "word": "ein",
                   "lemma": "ein",
                   "pos": "particle",
-                  "meaning": "back / in (separable verbal prefix)"
+                  "meaning": "stop! (sep. prefix of 'einhalten')"
                 },
                 {
                   "word": "Haltet ein",
                   "lemma": "einhalten",
                   "pos": "verb",
-                  "meaning": "Hold on"
+                  "meaning": "stop!"
                 }
               ],
               "grammarNote": "Separable imperative verb 'einhalten' (2nd person plural)."
@@ -6811,19 +6811,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "keusche",
                   "lemma": "keusch",
                   "pos": "adjective",
-                  "meaning": "chaste / pure"
+                  "meaning": "pure"
                 },
                 {
                   "word": "Jungfrau",
                   "lemma": "Jungfrau",
                   "pos": "noun",
-                  "meaning": "maiden / virgin"
+                  "meaning": "young woman"
                 },
                 {
                   "word": "für",
                   "lemma": "für",
                   "pos": "preposition",
-                  "meaning": "for / on behalf of"
+                  "meaning": "for"
                 },
                 {
                   "word": "Sünder",
@@ -6851,7 +6851,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Zurück",
                   "lemma": "zurück",
                   "pos": "adverb",
-                  "meaning": "back / stand back"
+                  "meaning": "stand back!"
                 },
                 {
                   "word": "Todes",
@@ -6863,13 +6863,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "achte",
                   "lemma": "achten",
                   "pos": "verb",
-                  "meaning": "care / reck / heed"
+                  "meaning": "care for"
                 },
                 {
                   "word": "sonst",
                   "lemma": "sonst",
                   "pos": "adverb",
-                  "meaning": "otherwise / else"
+                  "meaning": "otherwise"
                 }
               ],
               "grammarNote": "Genitive object 'Des Todes' governed by the archaic construction 'achten' with genitive ('einer Sache achten')."
@@ -6895,13 +6895,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Eisens",
                   "lemma": "Eisen",
                   "pos": "noun",
-                  "meaning": "iron / steel / weapon"
+                  "meaning": "steel"
                 },
                 {
                   "word": "gegen",
                   "lemma": "gegen",
                   "pos": "preposition",
-                  "meaning": "against / compared to"
+                  "meaning": "compared to"
                 }
               ],
               "grammarNote": "Preposition 'gegen' used in comparative sense ('compared to'), governing the accusative in the following line."
@@ -6915,13 +6915,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Todesstoss",
                   "lemma": "Todesstoss",
                   "pos": "noun",
-                  "meaning": "death-blow / fatal blow"
+                  "meaning": "fatal blow"
                 },
                 {
                   "word": "den",
                   "lemma": "der",
                   "pos": "pronoun",
-                  "meaning": "that / which (relative pronoun masc. acc.)"
+                  "meaning": "that (rel. pron.)"
                 },
                 {
                   "word": "empfing",
@@ -6979,7 +6979,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "liess",
                   "lemma": "lassen",
                   "pos": "verb",
-                  "meaning": "let / allow (past)"
+                  "meaning": "let (past)"
                 },
                 {
                   "word": "Herz",
@@ -6991,7 +6991,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "betören",
                   "lemma": "betören",
                   "pos": "verb",
-                  "meaning": "beguile / infatuate / bewitch"
+                  "meaning": "delude"
                 }
               ],
               "grammarNote": "Causative/permissive construction 'liess... dich... betören' with past tense 'liess'."
@@ -7017,13 +7017,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Strafe",
                   "lemma": "Strafe",
                   "pos": "noun",
-                  "meaning": "punishment / penalty"
+                  "meaning": "punishment"
                 },
                 {
                   "word": "beschwören",
                   "lemma": "beschwören",
                   "pos": "verb",
-                  "meaning": "avert / ward off by pleading"
+                  "meaning": "plead away"
                 }
               ],
               "grammarNote": "Infinitive clause 'zu beschwören' with 'von dem' meaning to plead away/avert punishment from someone."
@@ -7043,13 +7043,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "auch",
                   "lemma": "auch",
                   "pos": "adverb",
-                  "meaning": "also / even"
+                  "meaning": "as well"
                 },
                 {
                   "word": "furchtbar",
                   "lemma": "furchtbar",
                   "pos": "adverb",
-                  "meaning": "dreadfully / terribly"
+                  "meaning": "terribly"
                 },
                 {
                   "word": "verriet",
@@ -7075,19 +7075,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "liessest",
                   "lemma": "lassen",
                   "pos": "verb",
-                  "meaning": "let / allow (past 2nd sing.)"
+                  "meaning": "let (2nd sg. past)"
                 },
                 {
                   "word": "dich",
                   "lemma": "du",
                   "pos": "pronoun",
-                  "meaning": "thyself / you (reflexive)"
+                  "meaning": "yourself"
                 },
                 {
                   "word": "betören",
                   "lemma": "betören",
                   "pos": "verb",
-                  "meaning": "beguile / infatuate"
+                  "meaning": "be deluded"
                 }
               ],
               "grammarNote": "Archaic second-person past tense 'liessest' in reflexive causative construction 'liessest du dich... betören'."
@@ -7113,13 +7113,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Strafe",
                   "lemma": "Strafe",
                   "pos": "noun",
-                  "meaning": "punishment / penalty"
+                  "meaning": "punishment"
                 },
                 {
                   "word": "beschwören",
                   "lemma": "beschwören",
                   "pos": "verb",
-                  "meaning": "avert / ward off by pleading"
+                  "meaning": "plead away"
                 }
               ],
               "grammarNote": "Infinitive clause 'zu beschwören' with 'von dem' meaning to plead away/avert punishment from someone."
@@ -7139,13 +7139,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "auch",
                   "lemma": "auch",
                   "pos": "adverb",
-                  "meaning": "also / even"
+                  "meaning": "as well"
                 },
                 {
                   "word": "furchtbar",
                   "lemma": "furchtbar",
                   "pos": "adverb",
-                  "meaning": "dreadfully / terribly"
+                  "meaning": "terribly"
                 },
                 {
                   "word": "verriet",
@@ -7171,7 +7171,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "liegt an",
                   "lemma": "liegen an",
                   "pos": "verb",
-                  "meaning": "matter / be of importance to"
+                  "meaning": "matters to"
                 },
                 {
                   "word": "mir",
@@ -7183,7 +7183,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Heil",
                   "lemma": "Heil",
                   "pos": "noun",
-                  "meaning": "salvation / spiritual welfare"
+                  "meaning": "salvation"
                 },
                 {
                   "word": "Doch",
@@ -7203,7 +7203,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Wollt",
                   "lemma": "wollen",
                   "pos": "verb",
-                  "meaning": "would / want to (2nd pl.)"
+                  "meaning": "would you"
                 },
                 {
                   "word": "ewig",
@@ -7221,7 +7221,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "rauben",
                   "lemma": "rauben",
                   "pos": "verb",
-                  "meaning": "rob / deprive"
+                  "meaning": "rob"
                 }
               ],
               "grammarNote": "Double object construction: accusative direct object 'sein ewig Heil' with dative of disadvantage 'ihm'."
@@ -7241,7 +7241,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Verworfen",
                   "lemma": "verwerfen",
                   "pos": "verb",
-                  "meaning": "Discarded"
+                  "meaning": "forfeited"
                 },
                 {
                   "word": "Hoffen",
@@ -7267,7 +7267,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "wird",
                   "lemma": "werden",
                   "pos": "verb",
-                  "meaning": "becomes / falls to"
+                  "meaning": "will be"
                 },
                 {
                   "word": "Heils",
@@ -7279,7 +7279,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Gewinn",
                   "lemma": "Gewinn",
                   "pos": "noun",
-                  "meaning": "gain / attainment / acquisition"
+                  "meaning": "reward"
                 }
               ],
               "grammarNote": "Construction 'jemandem (dative) zuteil werden/sein' with genitive 'des Heils'."
@@ -7333,7 +7333,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "fahr hin",
                   "lemma": "hinfahren",
                   "pos": "verb",
-                  "meaning": "depart / go to hell / perish"
+                  "meaning": "perish"
                 }
               ],
               "grammarNote": "Subjunctive wish: 'fahr er hin'. (from 'hinfahren', meaning to perish/go down)."
@@ -7353,7 +7353,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Zurück",
                   "lemma": "zurück",
                   "pos": "adverb",
-                  "meaning": "back / away"
+                  "meaning": "step back!"
                 },
                 {
                   "word": "von",
@@ -7379,19 +7379,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "Grausame",
                   "lemma": "grausam",
                   "pos": "noun",
-                  "meaning": "cruel ones / cruel men (nominalized adj.)"
+                  "meaning": "cruel men"
                 },
                 {
                   "word": "Werft",
                   "lemma": "werfen",
                   "pos": "verb",
-                  "meaning": "shipyard"
+                  "meaning": "throw down"
                 },
                 {
                   "word": "wilde",
                   "lemma": "wild",
                   "pos": "adjective",
-                  "meaning": "wild / ferocious / violent"
+                  "meaning": "fierce"
                 },
                 {
                   "word": "Schwert",
@@ -7417,19 +7417,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "Gehör",
                   "lemma": "Gehör",
                   "pos": "noun",
-                  "meaning": "hearing / ear / audience"
+                  "meaning": "ear (Gehör geben = listen)"
                 },
                 {
                   "word": "reinen",
                   "lemma": "rein",
                   "pos": "adjective",
-                  "meaning": "pure / chaste"
+                  "meaning": "innocent"
                 },
                 {
                   "word": "Jungfrau",
                   "lemma": "Jungfrau",
                   "pos": "noun",
-                  "meaning": "maiden / virgin"
+                  "meaning": "young woman"
                 },
                 {
                   "word": "Wort",
@@ -7449,7 +7449,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Vernehmt",
                   "lemma": "vernehmen",
                   "pos": "verb",
-                  "meaning": "Heard"
+                  "meaning": "hear (imperative)"
                 },
                 {
                   "word": "durch",
@@ -7481,7 +7481,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Unglücksel'ge",
                   "lemma": "unglückselig",
                   "pos": "noun",
-                  "meaning": "unfortunate one / wretched man"
+                  "meaning": "wretched man"
                 },
                 {
                   "word": "den",
@@ -7493,7 +7493,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "gefangen",
                   "lemma": "fangen",
                   "pos": "verb",
-                  "meaning": "captive / imprisoned",
+                  "meaning": "captive",
                   "notes": "Past participle (Partizip II) in verbal predicate."
                 }
               ],
@@ -7508,19 +7508,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "furchtbar",
                   "lemma": "furchtbar",
                   "pos": "adverb",
-                  "meaning": "dreadfully / terribly"
+                  "meaning": "terribly"
                 },
                 {
                   "word": "mächt'ger",
                   "lemma": "mächtig",
                   "pos": "adjective",
-                  "meaning": "mighty / powerful"
+                  "meaning": "powerful"
                 },
                 {
                   "word": "Zauber",
                   "lemma": "Zauber",
                   "pos": "noun",
-                  "meaning": "spell / magic / charm"
+                  "meaning": "spell"
                 },
                 {
                   "word": "hält",
@@ -7558,7 +7558,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "gelangen",
                   "lemma": "gelangen",
                   "pos": "verb",
-                  "meaning": "attain / reach / arrive at"
+                  "meaning": "reach"
                 }
               ],
               "grammarNote": "Rhetorical question in subjunctive II ('sollt' for 'sollte')."
@@ -7572,19 +7572,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "durch",
                   "lemma": "durch",
                   "pos": "preposition",
-                  "meaning": "through / by means of"
+                  "meaning": "through"
                 },
                 {
                   "word": "Sühn'",
                   "lemma": "Sühne",
                   "pos": "noun",
-                  "meaning": "atonement / expiation"
+                  "meaning": "atonement"
                 },
                 {
                   "word": "Buss'",
                   "lemma": "Busse",
                   "pos": "noun",
-                  "meaning": "penance / repentance"
+                  "meaning": "penance"
                 },
                 {
                   "word": "Welt",
@@ -7604,7 +7604,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Die",
                   "lemma": "der",
                   "pos": "pronoun",
-                  "meaning": "ye who / those who (relative pronoun pl.)"
+                  "meaning": "you who (rel. pron. pl.)"
                 },
                 {
                   "word": "ihr",
@@ -7636,7 +7636,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "verkennt",
                   "lemma": "verkennen",
                   "pos": "verb",
-                  "meaning": "misunderstand / fail to recognize"
+                  "meaning": "misunderstand"
                 },
                 {
                   "word": "Höchsten",
@@ -7648,7 +7648,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Rat",
                   "lemma": "Rat",
                   "pos": "noun",
-                  "meaning": "counsel / decree / design"
+                  "meaning": "counsel"
                 }
               ],
               "grammarNote": "Preposed genitive 'des Höchsten' modifying 'Rat'."
@@ -7662,7 +7662,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Wollt",
                   "lemma": "wollen",
                   "pos": "verb",
-                  "meaning": "want / wish (2nd pl.)"
+                  "meaning": "want"
                 },
                 {
                   "word": "Sünders",
@@ -7680,7 +7680,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "rauben",
                   "lemma": "rauben",
                   "pos": "verb",
-                  "meaning": "rob / steal"
+                  "meaning": "steal"
                 }
               ],
               "grammarNote": "V1 conditional protasis: 'Wollt ihr...' ('If you want to...')."
@@ -7694,13 +7694,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "so",
                   "lemma": "so",
                   "pos": "conjunction",
-                  "meaning": "then / so"
+                  "meaning": "then"
                 },
                 {
                   "word": "sagt",
                   "lemma": "sagen",
                   "pos": "verb",
-                  "meaning": "says"
+                  "meaning": "tell"
                 },
                 {
                   "word": "Leides",
@@ -7732,7 +7732,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Jungfrau",
                   "lemma": "Jungfrau",
                   "pos": "noun",
-                  "meaning": "maiden / virgin"
+                  "meaning": "young woman"
                 },
                 {
                   "word": "deren",
@@ -7744,7 +7744,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Blüte",
                   "lemma": "Blüte",
                   "pos": "noun",
-                  "meaning": "bloom / blossom"
+                  "meaning": "bloom"
                 }
               ],
               "grammarNote": "Relative genitive pronoun 'deren' modifying 'Blüte'."
@@ -7758,19 +7758,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "jähen",
                   "lemma": "jäh",
                   "pos": "adjective",
-                  "meaning": "sudden / abrupt / swift"
+                  "meaning": "sudden"
                 },
                 {
                   "word": "Schlag",
                   "lemma": "Schlag",
                   "pos": "noun",
-                  "meaning": "blow / strike"
+                  "meaning": "blow"
                 },
                 {
                   "word": "brach",
                   "lemma": "brechen",
                   "pos": "verb",
-                  "meaning": "broke / crushed"
+                  "meaning": "broke"
                 }
               ],
               "grammarNote": "Prepositional instrumental phrase 'mit einem jähen Schlag'."
@@ -7796,7 +7796,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Gemüte",
                   "lemma": "Gemüt",
                   "pos": "noun",
-                  "meaning": "heart / mind / soul"
+                  "meaning": "soul"
                 }
               ],
               "grammarNote": "Relative clause modifying 'die Jungfrau' with archaic dative ending in '-e' ('Gemüte') and omitted auxiliary 'hat'."
@@ -7810,13 +7810,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "der",
                   "lemma": "der",
                   "pos": "pronoun",
-                  "meaning": "whose / to whom (relative pronoun fem. dat.)"
+                  "meaning": "whose (dat. rel. pron.)"
                 },
                 {
                   "word": "jubelnd",
                   "lemma": "jubeln",
                   "pos": "adverb",
-                  "meaning": "exultantly / triumphantly / rejoicingly"
+                  "meaning": "while rejoicing"
                 },
                 {
                   "word": "Herz",
@@ -7828,7 +7828,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "zerstach",
                   "lemma": "zerstechen",
                   "pos": "verb",
-                  "meaning": "pierced through / stabbed"
+                  "meaning": "stabbed"
                 }
               ],
               "grammarNote": "Dative of inalienable possession 'der' ('der er das Herz zerstach' = whose heart he pierced)."
@@ -7842,13 +7842,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "fleh",
                   "lemma": "flehen",
                   "pos": "verb",
-                  "meaning": "plead / beg / pray"
+                  "meaning": "plead"
                 },
                 {
                   "word": "flehe",
                   "lemma": "flehen",
                   "pos": "verb",
-                  "meaning": "plead / implore"
+                  "meaning": "plead"
                 },
                 {
                   "word": "Leben",
@@ -7868,13 +7868,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "reuvoll",
                   "lemma": "reuvoll",
                   "pos": "adverb",
-                  "meaning": "repentantly / contritely"
+                  "meaning": "remorsefully"
                 },
                 {
                   "word": "Busse",
                   "lemma": "Busse",
                   "pos": "noun",
-                  "meaning": "penance / repentance"
+                  "meaning": "penance"
                 },
                 {
                   "word": "lenke",
@@ -7938,7 +7938,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Erlöser",
                   "lemma": "Erlöser",
                   "pos": "noun",
-                  "meaning": "Redeemer / Savior"
+                  "meaning": "Redeemer"
                 },
                 {
                   "word": "litt",
@@ -7966,7 +7966,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Weh",
                   "lemma": "weh",
                   "pos": "interjection",
-                  "meaning": "woe / alas"
+                  "meaning": "woe"
                 },
                 {
                   "word": "mir",
@@ -7978,7 +7978,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Unglücksel'gem",
                   "lemma": "unglückselig",
                   "pos": "adjective",
-                  "meaning": "Unlucky gem"
+                  "meaning": "wretched one"
                 }
               ],
               "grammarNote": "Exclamatory interjection governing dative of reference 'mir Unglücksel'gem' with contraction."
@@ -8006,19 +8006,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "stieg",
                   "lemma": "steigen",
                   "pos": "verb",
-                  "meaning": "descended / stepped / climbed"
+                  "meaning": "descended"
                 },
                 {
                   "word": "lichtem",
                   "lemma": "licht",
                   "pos": "adjective",
-                  "meaning": "luminous / radiant / bright"
+                  "meaning": "radiant"
                 },
                 {
                   "word": "Äther",
                   "lemma": "Äther",
                   "pos": "noun",
-                  "meaning": "ether / celestial realm"
+                  "meaning": "heaven"
                 }
               ],
               "grammarNote": "Past tense 'stieg aus' with strong dative adjective 'lichtem'."
@@ -8032,7 +8032,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "künden",
                   "lemma": "künden",
                   "pos": "verb",
-                  "meaning": "proclaim / make known / announce"
+                  "meaning": "proclaim"
                 },
                 {
                   "word": "Gottes",
@@ -8044,13 +8044,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "heil'gen",
                   "lemma": "heilig",
                   "pos": "adjective",
-                  "meaning": "holy / sacred"
+                  "meaning": "holy"
                 },
                 {
                   "word": "Rat",
                   "lemma": "Rat",
                   "pos": "noun",
-                  "meaning": "counsel / decree"
+                  "meaning": "counsel"
                 }
               ],
               "grammarNote": "Infinitive clause of purpose with syncopated adjective 'heil'gen'."
@@ -8070,7 +8070,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "schändlicher",
                   "lemma": "schändlich",
                   "pos": "adjective",
-                  "meaning": "shameful / ignominious / disgraceful"
+                  "meaning": "shameful"
                 },
                 {
                   "word": "Verräter",
@@ -8090,19 +8090,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "Werd inne",
                   "lemma": "innewerden",
                   "pos": "verb",
-                  "meaning": "Stop"
+                  "meaning": "recognize"
                 },
                 {
                   "word": "deiner",
                   "lemma": "dein",
                   "pos": "pronoun",
-                  "meaning": "thy / your"
+                  "meaning": "your"
                 },
                 {
                   "word": "Missetat",
                   "lemma": "Missetat",
                   "pos": "noun",
-                  "meaning": "misdeed / transgression"
+                  "meaning": "crime"
                 }
               ],
               "grammarNote": "Idiomatic construction 'einer Sache (genitive) innewerden' with apocopated imperative 'Werd'."
@@ -8116,7 +8116,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "gabst",
                   "lemma": "geben",
                   "pos": "verb",
-                  "meaning": "gavest / gave"
+                  "meaning": "dealt"
                 },
                 {
                   "word": "Tod",
@@ -8128,7 +8128,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "bittet",
                   "lemma": "bitten",
                   "pos": "verb",
-                  "meaning": "prays / pleads / asks"
+                  "meaning": "begs"
                 },
                 {
                   "word": "Leben",
@@ -8160,13 +8160,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "rauh",
                   "lemma": "rauh",
                   "pos": "adjective",
-                  "meaning": "harsh / rough / unyielding"
+                  "meaning": "harsh"
                 },
                 {
                   "word": "Flehn",
                   "lemma": "Flehen",
                   "pos": "noun",
-                  "meaning": "pleading / supplication"
+                  "meaning": "plea"
                 }
               ],
               "grammarNote": "Subjunctive II 'bliebe' with conditional inversion in second half ('hört er...' = 'if he hears')."
@@ -8180,7 +8180,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Darf",
                   "lemma": "dürfen",
                   "pos": "verb",
-                  "meaning": "may / am permitted"
+                  "meaning": "may"
                 },
                 {
                   "word": "Schuldigen",
@@ -8206,7 +8206,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Himmelswort",
                   "lemma": "Himmelswort",
                   "pos": "noun",
-                  "meaning": "heaven's word / celestial voice"
+                  "meaning": "voice of heaven"
                 },
                 {
                   "word": "kann",
@@ -8218,7 +8218,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "widerstehn",
                   "lemma": "widerstehen",
                   "pos": "verb",
-                  "meaning": "resist / withstand"
+                  "meaning": "resist"
                 }
               ],
               "grammarNote": "Fronted dative object 'dem Himmelswort' governed by 'widerstehn', with emphatic postposed negation 'kann nicht ich'."
@@ -8244,7 +8244,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "schändlicher",
                   "lemma": "schändlich",
                   "pos": "adjective",
-                  "meaning": "shameful / infamous"
+                  "meaning": "shameful"
                 },
                 {
                   "word": "Verräter",
@@ -8270,7 +8270,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "auf",
                   "lemma": "auf",
                   "pos": "preposition",
-                  "meaning": "upon / at"
+                  "meaning": "at"
                 },
                 {
                   "word": "sie",
@@ -8290,7 +8290,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "gabst",
                   "lemma": "geben",
                   "pos": "verb",
-                  "meaning": "gavest / gave"
+                  "meaning": "dealt"
                 },
                 {
                   "word": "Tod",
@@ -8302,7 +8302,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "bittet",
                   "lemma": "bitten",
                   "pos": "verb",
-                  "meaning": "prays / pleads / asks"
+                  "meaning": "begs"
                 },
                 {
                   "word": "Leben",
@@ -8334,13 +8334,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "rauh",
                   "lemma": "rauh",
                   "pos": "adjective",
-                  "meaning": "harsh / rough / unyielding"
+                  "meaning": "harsh"
                 },
                 {
                   "word": "Flehn",
                   "lemma": "Flehen",
                   "pos": "noun",
-                  "meaning": "pleading / supplication"
+                  "meaning": "plea"
                 }
               ],
               "grammarNote": "Subjunctive II 'bliebe' with conditional inversion in second half ('hört er...' = 'if he hears')."
@@ -8392,13 +8392,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "darf",
                   "lemma": "dürfen",
                   "pos": "verb",
-                  "meaning": "may / am permitted"
+                  "meaning": "must (with 'nicht')"
                 },
                 {
                   "word": "widerstehn",
                   "lemma": "widerstehen",
                   "pos": "verb",
-                  "meaning": "resist / oppose"
+                  "meaning": "resist"
                 }
               ],
               "grammarNote": "Dative object 'dem Engelswort' fronted before modal verb 'darf'."
@@ -8424,13 +8424,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Sündigen",
                   "lemma": "Sündige",
                   "pos": "noun",
-                  "meaning": "sinful one / sinner (acc.)"
+                  "meaning": "sinner"
                 },
                 {
                   "word": "führen",
                   "lemma": "führen",
                   "pos": "verb",
-                  "meaning": "lead / guide"
+                  "meaning": "lead"
                 }
               ],
               "grammarNote": "Infinitive clause of purpose 'zu führen' preceding the main clause."
@@ -8444,13 +8444,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Gottgesandte",
                   "lemma": "Gottgesandte",
                   "pos": "noun",
-                  "meaning": "divine messenger / one sent by God"
+                  "meaning": "messenger of God"
                 },
                 {
                   "word": "nahte",
                   "lemma": "nahen",
                   "pos": "verb",
-                  "meaning": "approached / drew near (past)"
+                  "meaning": "drew near"
                 },
                 {
                   "word": "mir",
@@ -8470,19 +8470,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "doch",
                   "lemma": "doch",
                   "pos": "conjunction",
-                  "meaning": "yet / but"
+                  "meaning": "yet"
                 },
                 {
                   "word": "ach",
                   "lemma": "ach",
                   "pos": "interjection",
-                  "meaning": "alas / ah"
+                  "meaning": "ah"
                 },
                 {
                   "word": "frevelnd",
                   "lemma": "freveln",
                   "pos": "adverb",
-                  "meaning": "profanely / wickedly / sacrilegiously"
+                  "meaning": "sacrilegiously"
                 },
                 {
                   "word": "berühren",
@@ -8502,13 +8502,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "hob",
                   "lemma": "heben",
                   "pos": "verb",
-                  "meaning": "raised / lifted"
+                  "meaning": "raised"
                 },
                 {
                   "word": "Lästerblick",
                   "lemma": "Lästerblick",
                   "pos": "noun",
-                  "meaning": "blasphemous gaze / profane look"
+                  "meaning": "blasphemous gaze"
                 },
                 {
                   "word": "ihr",
@@ -8534,13 +8534,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "über",
                   "lemma": "über",
                   "pos": "preposition",
-                  "meaning": "above / over"
+                  "meaning": "above"
                 },
                 {
                   "word": "Erdengründen",
                   "lemma": "Erdengrund",
                   "pos": "noun",
-                  "meaning": "earthly grounds / earthly realms"
+                  "meaning": "earthly realm"
                 }
               ],
               "grammarNote": "Vocative apostrophe to the divine power ('O du...')."
@@ -8592,13 +8592,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "mein",
                   "lemma": "ich",
                   "pos": "pronoun",
-                  "meaning": "my"
+                  "meaning": "on me (archaic gen.)"
                 },
                 {
                   "word": "tief",
                   "lemma": "tief",
                   "pos": "adverb",
-                  "meaning": "deep / deeply"
+                  "meaning": "deep"
                 },
                 {
                   "word": "Sünden",
@@ -8618,7 +8618,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "schmachvoll",
                   "lemma": "schmachvoll",
                   "pos": "adverb",
-                  "meaning": "shamefully / ignominiously"
+                  "meaning": "shamefully"
                 },
                 {
                   "word": "Himmels",
@@ -8630,13 +8630,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Mittlerin",
                   "lemma": "Mittlerin",
                   "pos": "noun",
-                  "meaning": "mediatrix / female mediator"
+                  "meaning": "mediator (fem.)"
                 },
                 {
                   "word": "verkannt",
                   "lemma": "verkennen",
                   "pos": "verb",
-                  "meaning": "misjudged / failed to recognize"
+                  "meaning": "failed to recognize"
                 }
               ],
               "grammarNote": "Participle with omitted auxiliary '[habe]' completing relative clause from line 87; 'Mittlerin' refers to Elisabeth as mediatrix."
@@ -8656,7 +8656,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "mein",
                   "lemma": "ich",
                   "pos": "pronoun",
-                  "meaning": "my"
+                  "meaning": "on me (archaic gen.)"
                 }
               ],
               "grammarNote": "Solemn liturgical supplication with archaic genitive of personal pronoun 'mein'."
@@ -8670,7 +8670,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Ach",
                   "lemma": "ach",
                   "pos": "interjection",
-                  "meaning": "ah / alas"
+                  "meaning": "ah"
                 },
                 {
                   "word": "erbarm dich",
@@ -8682,7 +8682,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "mein",
                   "lemma": "ich",
                   "pos": "pronoun",
-                  "meaning": "my"
+                  "meaning": "on me (archaic gen.)"
                 }
               ],
               "grammarNote": "Interjection 'Ach' introducing the plea."
@@ -8702,13 +8702,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "fleh'",
                   "lemma": "flehen",
                   "pos": "verb",
-                  "meaning": "plead / pray"
+                  "meaning": "plead"
                 },
                 {
                   "word": "flehe",
                   "lemma": "flehen",
                   "pos": "verb",
-                  "meaning": "plead / implore"
+                  "meaning": "plead"
                 },
                 {
                   "word": "Leben",
@@ -8766,7 +8766,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Erlöser",
                   "lemma": "Erlöser",
                   "pos": "noun",
-                  "meaning": "Redeemer / Savior"
+                  "meaning": "Redeemer"
                 },
                 {
                   "word": "litt",
@@ -8799,7 +8799,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "furchtbares",
                   "lemma": "furchtbar",
                   "pos": "adjective",
-                  "meaning": "terrible / dreadful"
+                  "meaning": "terrible"
                 },
                 {
                   "word": "Verbrechen",
@@ -8831,19 +8831,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "stahl sich",
                   "lemma": "stehlen",
                   "pos": "verb",
-                  "meaning": "stole / crept (reflexive past)"
+                  "meaning": "stole (reflexive past)"
                 },
                 {
                   "word": "heuchlerischer",
                   "lemma": "heuchlerisch",
                   "pos": "adjective",
-                  "meaning": "hypocritical / deceitful"
+                  "meaning": "hypocritical"
                 },
                 {
                   "word": "Larve",
                   "lemma": "Larve",
                   "pos": "noun",
-                  "meaning": "mask / disguise"
+                  "meaning": "mask"
                 }
               ],
               "grammarNote": "Expletive 'es' with reflexive verb 'stahl sich' governing prepositional phrase with dative feminine."
@@ -8863,7 +8863,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "fluchbeladner",
                   "lemma": "fluchbeladen",
                   "pos": "adjective",
-                  "meaning": "curse-laden / burdened with curses"
+                  "meaning": "curse-laden"
                 },
                 {
                   "word": "Sohn",
@@ -8883,7 +8883,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "stossen",
                   "lemma": "stossen",
                   "pos": "verb",
-                  "meaning": "cast / thrust / expel"
+                  "meaning": "cast out"
                 },
                 {
                   "word": "von",
@@ -8895,7 +8895,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "darfst",
                   "lemma": "dürfen",
                   "pos": "verb",
-                  "meaning": "mayest / art permitted"
+                  "meaning": "may"
                 }
               ],
               "grammarNote": "Enjambment carrying modal 'darfst du' to infinitive 'nicht weilen' in next line."
@@ -8909,19 +8909,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "weilen",
                   "lemma": "weilen",
                   "pos": "verb",
-                  "meaning": "dwell / linger / abide"
+                  "meaning": "remain"
                 },
                 {
                   "word": "Schmachbefleckt",
                   "lemma": "schmachbefleckt",
                   "pos": "adjective",
-                  "meaning": "stained with shame / disgrace-besmirched"
+                  "meaning": "stained with disgrace"
                 },
                 {
                   "word": "Herd",
                   "lemma": "Herd",
                   "pos": "noun",
-                  "meaning": "hearth / home"
+                  "meaning": "hearth"
                 }
               ],
               "grammarNote": "Fronted predicate adjective 'Schmachbefleckt' followed by inverted copula and subject."
@@ -8935,19 +8935,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "dräuend",
                   "lemma": "dräuen",
                   "pos": "adverb",
-                  "meaning": "threateningly / menacingly"
+                  "meaning": "threateningly"
                 },
                 {
                   "word": "blickt",
                   "lemma": "blicken",
                   "pos": "verb",
-                  "meaning": "looks / gazes"
+                  "meaning": "looks"
                 },
                 {
                   "word": "Himmel",
                   "lemma": "Himmel",
                   "pos": "noun",
-                  "meaning": "heaven / sky"
+                  "meaning": "heaven"
                 },
                 {
                   "word": "selbst",
@@ -8979,7 +8979,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "birgt",
                   "lemma": "bergen",
                   "pos": "verb",
-                  "meaning": "shelters / conceals / harbors"
+                  "meaning": "shelters"
                 },
                 {
                   "word": "schon",
@@ -8999,13 +8999,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Rettung",
                   "lemma": "Rettung",
                   "pos": "noun",
-                  "meaning": "rescue / salvation / deliverance"
+                  "meaning": "salvation"
                 },
                 {
                   "word": "doch",
                   "lemma": "doch",
                   "pos": "conjunction",
-                  "meaning": "yet / however"
+                  "meaning": "yet"
                 },
                 {
                   "word": "ewigem",
@@ -9017,7 +9017,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Verderben",
                   "lemma": "Verderben",
                   "pos": "noun",
-                  "meaning": "ruin / damnation / perdition"
+                  "meaning": "damnation"
                 }
               ],
               "grammarNote": "Prepositional phrase modifying 'steht offen' in the following line."
@@ -9037,7 +9037,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Weg",
                   "lemma": "Weg",
                   "pos": "noun",
-                  "meaning": "way / path"
+                  "meaning": "path"
                 },
                 {
                   "word": "stossend",
@@ -9063,13 +9063,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "nütz",
                   "lemma": "nützen",
                   "pos": "verb",
-                  "meaning": "useful"
+                  "meaning": "use (imperative)"
                 },
                 {
                   "word": "Heil",
                   "lemma": "Heil",
                   "pos": "noun",
-                  "meaning": "salvation / welfare"
+                  "meaning": "salvation"
                 }
               ],
               "grammarNote": "Poetic shortening in verbs 'zeig' and imperative 'nütz'."
@@ -9109,7 +9109,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "bussfert'ge",
                   "lemma": "bussfertig",
                   "pos": "adjective",
-                  "meaning": "penitent / ready for penance"
+                  "meaning": "penitent"
                 },
                 {
                   "word": "Pilger",
@@ -9141,19 +9141,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "ältren",
                   "lemma": "alt",
                   "pos": "noun",
-                  "meaning": "older ones / elders"
+                  "meaning": "older ones"
                 },
                 {
                   "word": "voran",
                   "lemma": "voran",
                   "pos": "adverb",
-                  "meaning": "ahead / forward"
+                  "meaning": "ahead"
                 },
                 {
                   "word": "wandten sich",
                   "lemma": "wenden",
                   "pos": "verb",
-                  "meaning": "turned / set out (past reflexive)"
+                  "meaning": "set out (reflexive past)"
                 },
                 {
                   "word": "schon",
@@ -9179,7 +9179,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "rasten",
                   "lemma": "rasten",
                   "pos": "verb",
-                  "meaning": "rest / repose"
+                  "meaning": "rest"
                 },
                 {
                   "word": "Tal",
@@ -9205,7 +9205,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "geringer",
                   "lemma": "gering",
                   "pos": "adjective",
-                  "meaning": "slight / minor / small"
+                  "meaning": "minor"
                 },
                 {
                   "word": "Sünde",
@@ -9237,7 +9237,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Ruhe",
                   "lemma": "Ruhe",
                   "pos": "noun",
-                  "meaning": "rest / peace"
+                  "meaning": "peace"
                 },
                 {
                   "word": "ihnen",
@@ -9249,7 +9249,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "lässt",
                   "lemma": "lassen",
                   "pos": "verb",
-                  "meaning": "leaves / allows"
+                  "meaning": "gives (allows)"
                 }
               ],
               "grammarNote": "Collocation 'keine Ruhe lassen' here phrased poetically as 'nicht Ruhe ihnen lässt'."
@@ -9269,19 +9269,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "frommen",
                   "lemma": "fromm",
                   "pos": "adjective",
-                  "meaning": "pious / devout"
+                  "meaning": "pious"
                 },
                 {
                   "word": "Drang",
                   "lemma": "Drang",
                   "pos": "noun",
-                  "meaning": "urge / impulse / desire"
+                  "meaning": "urge"
                 },
                 {
                   "word": "stillen",
                   "lemma": "stillen",
                   "pos": "verb",
-                  "meaning": "still / appease / satisfy"
+                  "meaning": "satisfy"
                 }
               ],
               "grammarNote": "Preposed genitive 'der Busse' modifying noun phrase 'frommen Drang'."
@@ -9295,7 +9295,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "ziehn",
                   "lemma": "ziehen",
                   "pos": "verb",
-                  "meaning": "journey / march / go"
+                  "meaning": "are marching"
                 },
                 {
                   "word": "Rom",
@@ -9307,7 +9307,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Gnadenfest",
                   "lemma": "Gnadenfest",
                   "pos": "noun",
-                  "meaning": "feast of grace / jubilee"
+                  "meaning": "feast of grace"
                 }
               ],
               "grammarNote": "Contraction 'ziehn' ('ziehen') describing pilgrimage."
@@ -9333,13 +9333,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "sollst",
                   "lemma": "sollen",
                   "pos": "verb",
-                  "meaning": "shalt / ought to"
+                  "meaning": "shall"
                 },
                 {
                   "word": "wallen",
                   "lemma": "wallen",
                   "pos": "verb",
-                  "meaning": "pilgrimage / wander as a pilgrim"
+                  "meaning": "make pilgrimage"
                 }
               ],
               "grammarNote": "Modal auxiliary 'sollst' governing a chain of infinitives: 'wallen', 'niederfallen', 'büssen'."
@@ -9359,7 +9359,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Gnadenhuld",
                   "lemma": "Gnadenhuld",
                   "pos": "noun",
-                  "meaning": "gracious mercy / grace and favor"
+                  "meaning": "mercy and grace"
                 }
               ],
               "grammarNote": "Compound noun 'Gnadenhuld' in genitive referring to Rome as the seat of papal absolution."
@@ -9385,7 +9385,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "niederfallen",
                   "lemma": "niederfallen",
                   "pos": "verb",
-                  "meaning": "fall down / prostrate oneself"
+                  "meaning": "fall down"
                 }
               ],
               "grammarNote": "Infinitive dependent on 'sollst' from line 110."
@@ -9399,19 +9399,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "büssen",
                   "lemma": "büssen",
                   "pos": "verb",
-                  "meaning": "atone for / expiate"
+                  "meaning": "do penance for"
                 },
                 {
                   "word": "deine",
                   "lemma": "dein",
                   "pos": "pronoun",
-                  "meaning": "thy / your"
+                  "meaning": "your"
                 },
                 {
                   "word": "Schuld",
                   "lemma": "Schuld",
                   "pos": "noun",
-                  "meaning": "guilt / sin / debt"
+                  "meaning": "guilt"
                 }
               ],
               "grammarNote": "Infinitive continuing the command sequence."
@@ -9425,13 +9425,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "stürz dich",
                   "lemma": "stürzen",
                   "pos": "verb",
-                  "meaning": "pounce"
+                  "meaning": "throw yourself"
                 },
                 {
                   "word": "darnieder",
                   "lemma": "darnieder",
                   "pos": "adverb",
-                  "meaning": "down / prostrate"
+                  "meaning": "down (prostrate)"
                 }
               ],
               "grammarNote": "Reflexive imperative 'stürz dich' combined with separable adverb 'darnieder'."
@@ -9457,13 +9457,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Urteil",
                   "lemma": "Urteil",
                   "pos": "noun",
-                  "meaning": "judgment / sentence"
+                  "meaning": "judgment"
                 },
                 {
                   "word": "spricht",
                   "lemma": "sprechen",
                   "pos": "verb",
-                  "meaning": "speaks / pronounces"
+                  "meaning": "pronounces"
                 }
               ],
               "grammarNote": "Relative clause defining 'ihm' (referring to the Pope in Rome)."
@@ -9477,7 +9477,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Doch",
                   "lemma": "doch",
                   "pos": "conjunction",
-                  "meaning": "yet / but"
+                  "meaning": "yet"
                 },
                 {
                   "word": "kehre wieder",
@@ -9503,7 +9503,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "ward",
                   "lemma": "werden",
                   "pos": "verb",
-                  "meaning": "was / became (archaic)"
+                  "meaning": "was (archaic)"
                 },
                 {
                   "word": "dir",
@@ -9529,7 +9529,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Musst",
                   "lemma": "müssen",
                   "pos": "verb",
-                  "meaning": "must / had to (past/pres. archaic)"
+                  "meaning": "had to"
                 },
                 {
                   "word": "unsre",
@@ -9541,13 +9541,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Rache",
                   "lemma": "Rache",
                   "pos": "noun",
-                  "meaning": "vengeance / revenge"
+                  "meaning": "vengeance"
                 },
                 {
                   "word": "weichen",
                   "lemma": "weichen",
                   "pos": "verb",
-                  "meaning": "yield / give way"
+                  "meaning": "give way"
                 }
               ],
               "grammarNote": "Concessive conditional inversion: 'Musst unsre Rache weichen' ('Even though our vengeance must yield')."
@@ -9605,7 +9605,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "erreichen",
                   "lemma": "erreichen",
                   "pos": "verb",
-                  "meaning": "reach / overtake"
+                  "meaning": "reach"
                 }
               ],
               "grammarNote": "Future tense 'wird... erreichen' stating the retribution."
@@ -9619,7 +9619,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "harrst",
                   "lemma": "harren",
                   "pos": "verb",
-                  "meaning": "persistest / waitest / abidest"
+                  "meaning": "persist"
                 },
                 {
                   "word": "Sünd'",
@@ -9631,7 +9631,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Schmach",
                   "lemma": "Schmach",
                   "pos": "noun",
-                  "meaning": "shame / disgrace / dishonour"
+                  "meaning": "shame"
                 }
               ],
               "grammarNote": "Conditional clause with V1 verb inversion ('harrst du...' = 'if thou stayest/persistest')."
@@ -9651,19 +9651,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "Lass'",
                   "lemma": "lassen",
                   "pos": "verb",
-                  "meaning": "Let's"
+                  "meaning": "let"
                 },
                 {
                   "word": "hin zu",
                   "lemma": "hin zu",
                   "pos": "preposition",
-                  "meaning": "forth to / toward"
+                  "meaning": "toward"
                 },
                 {
                   "word": "wallen",
                   "lemma": "wallen",
                   "pos": "verb",
-                  "meaning": "pilgrimage / wander"
+                  "meaning": "make pilgrimage"
                 }
               ],
               "grammarNote": "Imperative 'Lass'' governing infinitive 'wallen' with directional compound 'hin zu dir'."
@@ -9689,7 +9689,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Huld",
                   "lemma": "Huld",
                   "pos": "noun",
-                  "meaning": "mercy / favor"
+                  "meaning": "grace"
                 }
               ],
               "grammarNote": "Vocative apostrophe with apocopated genitive 'Gnad'' ('Gnade')."
@@ -9709,13 +9709,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "tief",
                   "lemma": "tief",
                   "pos": "adverb",
-                  "meaning": "deep / low"
+                  "meaning": "deeply"
                 },
                 {
                   "word": "gefallen",
                   "lemma": "fallen",
                   "pos": "verb",
-                  "meaning": "liked"
+                  "meaning": "fallen"
                 }
               ],
               "grammarNote": "Fronted dative pronoun 'Ihm' with relative clause omitting auxiliary 'ist' ('gefallen [ist]')."
@@ -9741,7 +9741,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Schuld",
                   "lemma": "Schuld",
                   "pos": "noun",
-                  "meaning": "guilt / debt"
+                  "meaning": "guilt"
                 }
               ],
               "grammarNote": "Imperative 'vergib' governing dative 'Ihm' (line 124) and accusative object 'Schuld' with genitive 'der Sünden'."
@@ -9767,13 +9767,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "nur",
                   "lemma": "nur",
                   "pos": "adverb",
-                  "meaning": "only / alone"
+                  "meaning": "alone"
                 },
                 {
                   "word": "flehen",
                   "lemma": "flehen",
                   "pos": "verb",
-                  "meaning": "plead / pray"
+                  "meaning": "pray"
                 }
               ],
               "grammarNote": "Fronted prepositional phrase 'Für ihn nur' with modal verb 'will'."
@@ -9819,13 +9819,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Leuchten",
                   "lemma": "Leuchten",
                   "pos": "noun",
-                  "meaning": "radiance / shining / light (nominalized inf.)"
+                  "meaning": "light"
                 },
                 {
                   "word": "sehen",
                   "lemma": "sehen",
                   "pos": "verb",
-                  "meaning": "see / behold"
+                  "meaning": "see"
                 }
               ],
               "grammarNote": "Imperative 'Lass' with accusative object 'ihn' and dependent infinitive 'sehen'."
@@ -9839,7 +9839,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "eh'",
                   "lemma": "ehe",
                   "pos": "conjunction",
-                  "meaning": "before / ere"
+                  "meaning": "before"
                 },
                 {
                   "word": "Nacht",
@@ -9851,7 +9851,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "vergeht",
                   "lemma": "vergehen",
                   "pos": "verb",
-                  "meaning": "perishes / vanishes / fades away"
+                  "meaning": "perishes"
                 }
               ],
               "grammarNote": "Temporal clause introduced by syncopated conjunction 'eh'' ('ehe')."
@@ -9865,13 +9865,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "freudigem",
                   "lemma": "freudig",
                   "pos": "adjective",
-                  "meaning": "joyful / glad"
+                  "meaning": "joyful"
                 },
                 {
                   "word": "Erbeben",
                   "lemma": "Erbeben",
                   "pos": "noun",
-                  "meaning": "trembling / shudder (nominalized inf.)"
+                  "meaning": "trembling"
                 }
               ],
               "grammarNote": "Modal prepositional phrase with dative neuter adjective in '-em'."
@@ -9885,7 +9885,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "lass'",
                   "lemma": "lassen",
                   "pos": "verb",
-                  "meaning": "let's"
+                  "meaning": "let"
                 },
                 {
                   "word": "dir",
@@ -9897,13 +9897,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Opfer",
                   "lemma": "Opfer",
                   "pos": "noun",
-                  "meaning": "sacrifice / offering"
+                  "meaning": "sacrifice"
                 },
                 {
                   "word": "weihn",
                   "lemma": "weihen",
                   "pos": "verb",
-                  "meaning": "consecrate / dedicate"
+                  "meaning": "dedicate"
                 }
               ],
               "grammarNote": "Poetic shortening in 'lass'' and syncopated infinitive 'weihn' ('weihen')."
@@ -9943,13 +9943,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "nenn",
                   "lemma": "nennen",
                   "pos": "verb",
-                  "meaning": "call / name"
+                  "meaning": "call"
                 },
                 {
                   "word": "nicht mehr",
                   "lemma": "nicht mehr",
                   "pos": "adverb",
-                  "meaning": "no longer / no more"
+                  "meaning": "no longer"
                 },
                 {
                   "word": "mein",
@@ -9981,13 +9981,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "soll",
                   "lemma": "sollen",
                   "pos": "verb",
-                  "meaning": "shall / should"
+                  "meaning": "shall"
                 },
                 {
                   "word": "Gnade",
                   "lemma": "Gnade",
                   "pos": "noun",
-                  "meaning": "grace / mercy"
+                  "meaning": "mercy"
                 },
                 {
                   "word": "finden",
@@ -10007,7 +10007,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "büssen",
                   "lemma": "büssen",
                   "pos": "verb",
-                  "meaning": "atone for / expiate"
+                  "meaning": "atone for"
                 },
                 {
                   "word": "meine",
@@ -10045,7 +10045,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "entschwinden",
                   "lemma": "entschwinden",
                   "pos": "verb",
-                  "meaning": "vanish / disappear"
+                  "meaning": "vanish"
                 }
               ],
               "grammarNote": "Accusative and infinitive construction: 'sah ich [mein Heil] entschwinden'."
@@ -10065,7 +10065,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "flieht",
                   "lemma": "fliehen",
                   "pos": "verb",
-                  "meaning": "flees / shuns"
+                  "meaning": "flees"
                 },
                 {
                   "word": "Himmels",
@@ -10077,7 +10077,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Huld",
                   "lemma": "Huld",
                   "pos": "noun",
-                  "meaning": "favor / grace"
+                  "meaning": "grace"
                 }
               ],
               "grammarNote": "Fronted accusative object 'mich' with transitive use of 'fliehen' ('jemanden fliehen')."
@@ -10091,25 +10091,25 @@ export const tannhaeuserAct2: Act = {
                   "word": "Doch",
                   "lemma": "doch",
                   "pos": "conjunction",
-                  "meaning": "yet / but"
+                  "meaning": "yet"
                 },
                 {
                   "word": "will",
                   "lemma": "wollen",
                   "pos": "verb",
-                  "meaning": "will / want to"
+                  "meaning": "will"
                 },
                 {
                   "word": "büssend",
                   "lemma": "büssen",
                   "pos": "adverb",
-                  "meaning": "penitently / doing penance"
+                  "meaning": "penitently"
                 },
                 {
                   "word": "wallen",
                   "lemma": "wallen",
                   "pos": "verb",
-                  "meaning": "pilgrimage / wander"
+                  "meaning": "go as a pilgrim"
                 }
               ],
               "grammarNote": "Present participle 'büssend' functioning adverbially with modal verb 'will'."
@@ -10123,7 +10123,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "zerschlagen",
                   "lemma": "zerschlagen",
                   "pos": "verb",
-                  "meaning": "beat / strike / bruise"
+                  "meaning": "beating"
                 },
                 {
                   "word": "meine",
@@ -10135,7 +10135,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Brust",
                   "lemma": "Brust",
                   "pos": "noun",
-                  "meaning": "breast / chest"
+                  "meaning": "breast"
                 }
               ],
               "grammarNote": "Infinitive dependent on 'will' from line 138, expressing traditional penitential self-mortification."
@@ -10155,7 +10155,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "niederfallen",
                   "lemma": "niederfallen",
                   "pos": "verb",
-                  "meaning": "fall down / prostrate oneself"
+                  "meaning": "falling down"
                 }
               ],
               "grammarNote": "Infinitive with dative ending '-e' in 'Staube'."
@@ -10169,7 +10169,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Zerknirschung",
                   "lemma": "Zerknirschung",
                   "pos": "noun",
-                  "meaning": "contrition / compunction"
+                  "meaning": "contrition"
                 },
                 {
                   "word": "sei",
@@ -10181,7 +10181,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Lust",
                   "lemma": "Lust",
                   "pos": "noun",
-                  "meaning": "joy / delight / pleasure"
+                  "meaning": "joy"
                 }
               ],
               "grammarNote": "Subjunctive wish with dative of interest 'mir'."
@@ -10195,7 +10195,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "O",
                   "lemma": "o",
                   "pos": "interjection",
-                  "meaning": "oh / o"
+                  "meaning": "oh"
                 },
                 {
                   "word": "dass",
@@ -10213,7 +10213,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "versöhnet",
                   "lemma": "versöhnen",
                   "pos": "verb",
-                  "meaning": "reconciled / appeased"
+                  "meaning": "reconciled"
                 }
               ],
               "grammarNote": "Subjunctive prayer or wish introduced by 'O, dass...' with passive/stative participle 'versöhnet [werde/sei]'."
@@ -10239,7 +10239,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Not",
                   "lemma": "Not",
                   "pos": "noun",
-                  "meaning": "distress / plight / agony"
+                  "meaning": "distress"
                 }
               ],
               "grammarNote": "Apposition to the subject pronoun 'er' (referring to 'der Engel', i.e. Elisabeth)."
@@ -10259,13 +10259,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "frech",
                   "lemma": "frech",
                   "pos": "adverb",
-                  "meaning": "insolently / brazenly"
+                  "meaning": "brazenly"
                 },
                 {
                   "word": "verhöhnet",
                   "lemma": "verhöhnen",
                   "pos": "verb",
-                  "meaning": "mocked / derided"
+                  "meaning": "mocked"
                 }
               ],
               "grammarNote": "Reflexive pronoun 'sich' belonging to 'bot' in line 145, separated by parenthetical participial phrase 'so frech verhöhnet'."
@@ -10279,13 +10279,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "Opfer",
                   "lemma": "Opfer",
                   "pos": "noun",
-                  "meaning": "sacrifice / offering"
+                  "meaning": "sacrifice"
                 },
                 {
                   "word": "doch",
                   "lemma": "doch",
                   "pos": "particle",
-                  "meaning": "yet / nonetheless"
+                  "meaning": "still (modal)"
                 },
                 {
                   "word": "bot",
@@ -10313,13 +10313,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "hohen",
                   "lemma": "hoch",
                   "pos": "adjective",
-                  "meaning": "high / solemn"
+                  "meaning": "high"
                 },
                 {
                   "word": "Fest",
                   "lemma": "Fest",
                   "pos": "noun",
-                  "meaning": "feast / festival"
+                  "meaning": "feast"
                 },
                 {
                   "word": "Gnad'",
@@ -10331,7 +10331,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Huld",
                   "lemma": "Huld",
                   "pos": "noun",
-                  "meaning": "mercy / favor"
+                  "meaning": "grace"
                 }
               ],
               "grammarNote": "Prepositional temporal phrase 'Am hohen Fest' with coordinated genitives 'der Gnad' und Huld'."
@@ -10345,19 +10345,19 @@ export const tannhaeuserAct2: Act = {
                   "word": "Demut",
                   "lemma": "Demut",
                   "pos": "noun",
-                  "meaning": "humility / meekness"
+                  "meaning": "humility"
                 },
                 {
                   "word": "sühn",
                   "lemma": "sühnen",
                   "pos": "verb",
-                  "meaning": "atone for / expiate"
+                  "meaning": "atone for"
                 },
                 {
                   "word": "Schuld",
                   "lemma": "Schuld",
                   "pos": "noun",
-                  "meaning": "guilt / sin"
+                  "meaning": "guilt"
                 }
               ],
               "grammarNote": "Poetic shortening in 'sühn' ('sühne') with fronted prepositional manner phrase 'in Demut'."
@@ -10378,7 +10378,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "wer",
                   "lemma": "wer",
                   "pos": "pronoun",
-                  "meaning": "who / he who"
+                  "meaning": "whoever"
                 },
                 {
                   "word": "Glauben",
@@ -10390,7 +10390,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "treu",
                   "lemma": "treu",
                   "pos": "adjective",
-                  "meaning": "true / faithful"
+                  "meaning": "faithful"
                 }
               ],
               "grammarNote": "Elliptical beatitude formula with copula omission: 'Gesegnet [ist], wer im Glauben treu [ist]'."
@@ -10404,13 +10404,13 @@ export const tannhaeuserAct2: Act = {
                   "word": "wird erlöst",
                   "lemma": "erlösen",
                   "pos": "verb",
-                  "meaning": "is redeemed / will be redeemed (passive)"
+                  "meaning": "will be redeemed"
                 },
                 {
                   "word": "durch",
                   "lemma": "durch",
                   "pos": "preposition",
-                  "meaning": "through / by"
+                  "meaning": "through"
                 },
                 {
                   "word": "Buss'",
@@ -10422,7 +10422,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Reu'",
                   "lemma": "Reue",
                   "pos": "noun",
-                  "meaning": "remorse / repentance"
+                  "meaning": "repentance"
                 }
               ],
               "grammarNote": "Future/present passive 'wird erlöst' with rhyming apocopated feminine nouns 'Büss'' and 'Reu''."
@@ -10451,7 +10451,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Nach",
                   "lemma": "nach",
                   "pos": "preposition",
-                  "meaning": "to / toward"
+                  "meaning": "to"
                 },
                 {
                   "word": "Rom",
@@ -10479,7 +10479,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Nach",
                   "lemma": "nach",
                   "pos": "preposition",
-                  "meaning": "to / toward"
+                  "meaning": "to"
                 },
                 {
                   "word": "Rom",
