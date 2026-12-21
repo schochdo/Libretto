@@ -158,7 +158,7 @@ export const normaAct2: Act = {
                   "word": "supplizio",
                   "lemma": "supplizio",
                   "pos": "noun",
-                  "meaning": "torture / torment"
+                  "meaning": "torture"
                 }
               ]
             },
@@ -189,13 +189,13 @@ export const normaAct2: Act = {
                   "word": "obbrobrio",
                   "lemma": "obbrobrio",
                   "pos": "noun",
-                  "meaning": "disgrace, shame, opprobrium / mess, eyesore"
+                  "meaning": "disgrace"
                 },
                 {
                   "word": "avrian",
                   "lemma": "avrian",
-                  "pos": "noun",
-                  "meaning": "they would have"
+                  "pos": "verb",
+                  "meaning": "they would have (poetic 'avrebbero')"
                 }
               ]
             },
@@ -214,13 +214,13 @@ export const normaAct2: Act = {
                   "word": "supplizio",
                   "lemma": "supplizio",
                   "pos": "noun",
-                  "meaning": "torture / torment"
+                  "meaning": "torture"
                 },
                 {
                   "word": "assai",
                   "lemma": "assai",
-                  "pos": "noun",
-                  "meaning": "very / much / enough"
+                  "pos": "adverb",
+                  "meaning": "far (very)"
                 }
               ]
             },
@@ -276,7 +276,7 @@ export const normaAct2: Act = {
                   "word": "Giammai",
                   "lemma": "giammai",
                   "pos": "adverb",
-                  "meaning": "never / sometimes, at times"
+                  "meaning": "never"
                 }
               ]
             },
@@ -339,7 +339,7 @@ export const normaAct2: Act = {
                   "word": "gel",
                   "lemma": "gel",
                   "pos": "noun",
-                  "meaning": "frost / chill"
+                  "meaning": "icy chill"
                 },
                 {
                   "word": "mi",
@@ -370,25 +370,25 @@ export const normaAct2: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "on"
                 },
                 {
                   "word": "fronte",
                   "lemma": "fronte",
                   "pos": "noun",
-                  "meaning": "forehead / brow"
+                  "meaning": "brow (forehead)"
                 },
                 {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself"
                 },
                 {
                   "word": "solleva",
@@ -468,14 +468,14 @@ export const normaAct2: Act = {
                 {
                   "word": "pur",
                   "lemma": "pur",
-                  "pos": "noun",
-                  "meaning": "even / yet / alas"
+                  "pos": "adverb",
+                  "meaning": "just"
                 },
                 {
                   "word": "dianzi",
                   "lemma": "dianzi",
-                  "pos": "noun",
-                  "meaning": "just now / a moment ago"
+                  "pos": "adverb",
+                  "meaning": "just now"
                 },
                 {
                   "word": "delizia",
@@ -511,8 +511,8 @@ export const normaAct2: Act = {
                 {
                   "word": "cui",
                   "lemma": "cui",
-                  "pos": "noun",
-                  "meaning": "whom / whose"
+                  "pos": "pronoun",
+                  "meaning": "whose"
                 },
                 {
                   "word": "sorriso",
@@ -537,7 +537,7 @@ export const normaAct2: Act = {
                   "word": "perdono",
                   "lemma": "perdono",
                   "pos": "noun",
-                  "meaning": "lose"
+                  "meaning": "forgiveness"
                 },
                 {
                   "word": "del",
@@ -592,7 +592,7 @@ export const normaAct2: Act = {
                   "word": "svenerò",
                   "lemma": "svenare",
                   "pos": "verb",
-                  "meaning": "I will faint"
+                  "meaning": "I will slaughter"
                 }
               ]
             },
@@ -622,8 +622,8 @@ export const normaAct2: Act = {
                 {
                   "word": "rei",
                   "lemma": "rei",
-                  "pos": "noun",
-                  "meaning": "guilty ones / wicked ones"
+                  "pos": "adjective",
+                  "meaning": "guilty"
                 }
               ]
             },
@@ -636,7 +636,7 @@ export const normaAct2: Act = {
                   "word": "Di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "Pollione",
@@ -666,8 +666,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "interjection",
+                  "meaning": "there is"
                 },
                 {
                   "word": "il",
@@ -679,7 +679,7 @@ export const normaAct2: Act = {
                   "word": "delitto",
                   "lemma": "delitto",
                   "pos": "noun",
-                  "meaning": "crime, offence/offense, felony, misdemeanour"
+                  "meaning": "crime"
                 }
               ]
             },
@@ -698,7 +698,7 @@ export const normaAct2: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "me",
@@ -729,7 +729,7 @@ export const normaAct2: Act = {
                   "word": "Muoian",
                   "lemma": "muoian",
                   "pos": "verb",
-                  "meaning": "I die"
+                  "meaning": "let them die"
                 },
                 {
                   "word": "per",
@@ -772,13 +772,13 @@ export const normaAct2: Act = {
                   "word": "pena",
                   "lemma": "pena",
                   "pos": "noun",
-                  "meaning": "pain / distress"
+                  "meaning": "punishment"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "pronoun",
+                  "meaning": "that"
                 },
                 {
                   "word": "la",
@@ -789,14 +789,14 @@ export const normaAct2: Act = {
                 {
                   "word": "sua",
                   "lemma": "sua",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "his"
                 },
                 {
                   "word": "somigli",
                   "lemma": "somigliare",
                   "pos": "verb",
-                  "meaning": "you look alike"
+                  "meaning": "resembles"
                 }
               ]
             },
@@ -809,7 +809,7 @@ export const normaAct2: Act = {
                   "word": "Feriam",
                   "lemma": "ferire",
                   "pos": "verb",
-                  "meaning": "Weekday"
+                  "meaning": "let me strike"
                 }
               ]
             },
@@ -859,7 +859,7 @@ export const normaAct2: Act = {
                   "word": "Olà",
                   "lemma": "olà",
                   "pos": "interjection",
-                  "meaning": "hallo! / hey!"
+                  "meaning": "ho there"
                 },
                 {
                   "word": "Clotilde",
@@ -916,8 +916,8 @@ export const normaAct2: Act = {
                 {
                   "word": "guida",
                   "lemma": "guida",
-                  "pos": "noun",
-                  "meaning": "guide / driving"
+                  "pos": "verb",
+                  "meaning": "lead (bring)"
                 }
               ]
             }
@@ -949,8 +949,8 @@ export const normaAct2: Act = {
                 {
                   "word": "presso",
                   "lemma": "presso",
-                  "pos": "noun",
-                  "meaning": "near / beside"
+                  "pos": "adverb",
+                  "meaning": "nearby"
                 }
               ]
             },
@@ -962,20 +962,20 @@ export const normaAct2: Act = {
                 {
                   "word": "Solitaria",
                   "lemma": "solitaria",
-                  "pos": "noun",
-                  "meaning": "a single-handed achievement"
+                  "pos": "adjective",
+                  "meaning": "alone"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "herself"
                 },
                 {
                   "word": "aggira",
                   "lemma": "aggira",
                   "pos": "verb",
-                  "meaning": "bypass"
+                  "meaning": "wanders"
                 }
               ]
             },
@@ -993,8 +993,8 @@ export const normaAct2: Act = {
                 {
                   "word": "prega",
                   "lemma": "prega",
-                  "pos": "noun",
-                  "meaning": "prays / begs"
+                  "pos": "verb",
+                  "meaning": "prays"
                 },
                 {
                   "word": "e",
@@ -1031,7 +1031,7 @@ export const normaAct2: Act = {
                   "word": "Si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself (passive)"
                 },
                 {
                   "word": "emendi",
@@ -1055,7 +1055,7 @@ export const normaAct2: Act = {
                   "word": "fallo",
                   "lemma": "fallo",
                   "pos": "noun",
-                  "meaning": "fault / sin / do it"
+                  "meaning": "sin"
                 }
               ]
             },
@@ -1073,20 +1073,20 @@ export const normaAct2: Act = {
                 {
                   "word": "poi",
                   "lemma": "poi",
-                  "pos": "noun",
-                  "meaning": "then / later"
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one (impersonal)"
                 },
                 {
                   "word": "mora",
                   "lemma": "mora",
-                  "pos": "noun",
-                  "meaning": "mulberry ; fruit of a plant of the genus Morus"
+                  "pos": "verb",
+                  "meaning": "let me die (poetic 'muoia')"
                 }
               ]
             }
@@ -1121,14 +1121,14 @@ export const normaAct2: Act = {
                 {
                   "word": "chiami",
                   "lemma": "chiami",
-                  "pos": "noun",
-                  "meaning": "callest"
+                  "pos": "verb",
+                  "meaning": "you call"
                 },
                 {
                   "word": "o",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "Norma",
@@ -1153,7 +1153,7 @@ export const normaAct2: Act = {
                   "word": "ti",
                   "lemma": "ti",
                   "pos": "pronoun",
-                  "meaning": "you / to-you"
+                  "meaning": "your"
                 },
                 {
                   "word": "copre",
@@ -1171,7 +1171,7 @@ export const normaAct2: Act = {
                   "word": "volto",
                   "lemma": "volto",
                   "pos": "noun",
-                  "meaning": "face / visage"
+                  "meaning": "face"
                 },
                 {
                   "word": "tristo",
@@ -1245,7 +1245,7 @@ export const normaAct2: Act = {
                   "word": "onta",
                   "lemma": "onta",
                   "pos": "noun",
-                  "meaning": "shame, disgrace / insult, affront"
+                  "meaning": "shame"
                 },
                 {
                   "word": "mia",
@@ -1276,13 +1276,13 @@ export const normaAct2: Act = {
                   "word": "Una",
                   "lemma": "una",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "one"
                 },
                 {
                   "word": "preghiera",
                   "lemma": "preghiera",
                   "pos": "noun",
-                  "meaning": "prayer / request"
+                  "meaning": "prayer"
                 },
                 {
                   "word": "sola",
@@ -1293,8 +1293,8 @@ export const normaAct2: Act = {
                 {
                   "word": "odi",
                   "lemma": "odi",
-                  "pos": "noun",
-                  "meaning": "hearest"
+                  "pos": "verb",
+                  "meaning": "listen"
                 },
                 {
                   "word": "e",
@@ -1319,30 +1319,30 @@ export const normaAct2: Act = {
             {
               "id": "a2_s3_c2_l4",
               "original": "Si pietà pur merta",
-              "literal": "If my present grief",
+              "literal": "If pity is still deserved",
               "tokens": [
                 {
                   "word": "Si",
                   "lemma": "si",
-                  "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "pos": "conjunction",
+                  "meaning": "if (poetic 'se')"
                 },
                 {
                   "word": "pietà",
                   "lemma": "pietà",
                   "pos": "noun",
-                  "meaning": "pity / mercy / piety"
+                  "meaning": "pity"
                 },
                 {
                   "word": "pur",
                   "lemma": "pur",
-                  "pos": "noun",
-                  "meaning": "even / yet / alas"
+                  "pos": "adverb",
+                  "meaning": "still"
                 },
                 {
                   "word": "merta",
                   "lemma": "merta",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "deserves"
                 }
               ]
@@ -1350,7 +1350,7 @@ export const normaAct2: Act = {
             {
               "id": "a2_s3_c2_l5",
               "original": "Il presente mio duol,",
-              "literal": "And my future grief",
+              "literal": "By my present grief,",
               "tokens": [
                 {
                   "word": "Il",
@@ -1362,7 +1362,7 @@ export const normaAct2: Act = {
                   "word": "presente",
                   "lemma": "presente",
                   "pos": "adjective",
-                  "meaning": "present / this"
+                  "meaning": "present"
                 },
                 {
                   "word": "mio",
@@ -1374,14 +1374,14 @@ export const normaAct2: Act = {
                   "word": "duol",
                   "lemma": "duolo",
                   "pos": "noun",
-                  "meaning": "sorrow / grief / pain"
+                  "meaning": "grief"
                 }
               ]
             },
             {
               "id": "a2_s3_c2_l6",
               "original": "E il duol futuro.",
-              "literal": "Still deserve pity.",
+              "literal": "And my future grief.",
               "tokens": [
                 {
                   "word": "E",
@@ -1399,13 +1399,13 @@ export const normaAct2: Act = {
                   "word": "duol",
                   "lemma": "duolo",
                   "pos": "noun",
-                  "meaning": "sorrow / grief / pain"
+                  "meaning": "grief"
                 },
                 {
                   "word": "futuro",
                   "lemma": "futuro",
                   "pos": "adjective",
-                  "meaning": "future / soon-to-be"
+                  "meaning": "future"
                 }
               ]
             }
@@ -1466,8 +1466,8 @@ export const normaAct2: Act = {
                 {
                   "word": "giura",
                   "lemma": "giura",
-                  "pos": "noun",
-                  "meaning": "guild"
+                  "pos": "verb",
+                  "meaning": "swear"
                 }
               ]
             }
@@ -1491,8 +1491,8 @@ export const normaAct2: Act = {
                 {
                   "word": "giuro",
                   "lemma": "giuro",
-                  "pos": "noun",
-                  "meaning": "swear"
+                  "pos": "verb",
+                  "meaning": "I swear"
                 }
               ]
             }
@@ -1510,8 +1510,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Odi",
                   "lemma": "odi",
-                  "pos": "noun",
-                  "meaning": "hearest"
+                  "pos": "verb",
+                  "meaning": "listen"
                 },
                 {
                   "word": "Purgar",
@@ -1585,13 +1585,13 @@ export const normaAct2: Act = {
                   "word": "nè",
                   "lemma": "nè",
                   "pos": "conjunction",
-                  "meaning": "misspelling of né"
+                  "meaning": "nor (poetic 'né')"
                 },
                 {
                   "word": "trar",
                   "lemma": "trar",
                   "pos": "verb",
-                  "meaning": "to draw / bring"
+                  "meaning": "to take"
                 },
                 {
                   "word": "meco",
@@ -1658,8 +1658,8 @@ export const normaAct2: Act = {
                 {
                   "word": "affido",
                   "lemma": "affido",
-                  "pos": "noun",
-                  "meaning": "synonym of affidamento ”)"
+                  "pos": "verb",
+                  "meaning": "I entrust"
                 }
               ]
             }
@@ -1733,7 +1733,7 @@ export const normaAct2: Act = {
                   "word": "romano",
                   "lemma": "romano",
                   "pos": "adjective",
-                  "meaning": "Roman / Roman Catholic"
+                  "meaning": "Roman"
                 },
                 {
                   "word": "campo",
@@ -1745,7 +1745,7 @@ export const normaAct2: Act = {
                   "word": "guidali",
                   "lemma": "guida",
                   "pos": "verb",
-                  "meaning": "guide / driving (li: them)"
+                  "meaning": "lead them"
                 },
                 {
                   "word": "a",
@@ -1776,7 +1776,7 @@ export const normaAct2: Act = {
                   "word": "nominar",
                   "lemma": "nominare",
                   "pos": "verb",
-                  "meaning": "to name, call, dub / to mention"
+                  "meaning": "to name"
                 },
                 {
                   "word": "non",
@@ -1818,14 +1818,14 @@ export const normaAct2: Act = {
                 {
                   "word": "mai",
                   "lemma": "mai",
-                  "pos": "noun",
-                  "meaning": "never / ever"
+                  "pos": "adverb",
+                  "meaning": "ever"
                 },
                 {
                   "word": "chiedi",
                   "lemma": "chiedi",
-                  "pos": "noun",
-                  "meaning": "you ask / demand"
+                  "pos": "verb",
+                  "meaning": "are you asking"
                 }
               ]
             }
@@ -1844,7 +1844,7 @@ export const normaAct2: Act = {
                   "word": "Sposo",
                   "lemma": "sposo",
                   "pos": "noun",
-                  "meaning": "groom / husband"
+                  "meaning": "husband"
                 },
                 {
                   "word": "ti",
@@ -1868,7 +1868,7 @@ export const normaAct2: Act = {
                   "word": "crudo",
                   "lemma": "crudo",
                   "pos": "adjective",
-                  "meaning": "raw, uncooked / hard"
+                  "meaning": "cruel (harsh)"
                 }
               ]
             },
@@ -1886,14 +1886,14 @@ export const normaAct2: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "particle",
-                  "meaning": "to-him / the"
+                  "pos": "pronoun",
+                  "meaning": "to him"
                 },
                 {
                   "word": "perdono",
                   "lemma": "perdono",
-                  "pos": "noun",
-                  "meaning": "lose"
+                  "pos": "verb",
+                  "meaning": "I forgive"
                 },
                 {
                   "word": "e",
@@ -1904,8 +1904,8 @@ export const normaAct2: Act = {
                 {
                   "word": "moro",
                   "lemma": "moro",
-                  "pos": "noun",
-                  "meaning": "mulberry tree"
+                  "pos": "verb",
+                  "meaning": "I die (poetic 'muoio')"
                 }
               ]
             }
@@ -1924,7 +1924,7 @@ export const normaAct2: Act = {
                   "word": "Sposo",
                   "lemma": "sposo",
                   "pos": "noun",
-                  "meaning": "groom / husband"
+                  "meaning": "husband"
                 },
                 {
                   "word": "Ah",
@@ -1954,8 +1954,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Pei",
                   "lemma": "pei",
-                  "pos": "verb",
-                  "meaning": "for the / through the"
+                  "pos": "preposition",
+                  "meaning": "for the (per i)"
                 },
                 {
                   "word": "figli",
@@ -1966,8 +1966,8 @@ export const normaAct2: Act = {
                 {
                   "word": "suoi",
                   "lemma": "suoi",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "his"
                 },
                 {
                   "word": "t",
@@ -1992,7 +1992,7 @@ export const normaAct2: Act = {
                   "word": "Deh",
                   "lemma": "deh",
                   "pos": "interjection",
-                  "meaning": "pray! / ah! / alas!"
+                  "meaning": "ah"
                 },
                 {
                   "word": "Con",
@@ -2015,8 +2015,8 @@ export const normaAct2: Act = {
                 {
                   "word": "prendi",
                   "lemma": "prendi",
-                  "pos": "noun",
-                  "meaning": "takest"
+                  "pos": "verb",
+                  "meaning": "take"
                 }
               ]
             },
@@ -2066,13 +2066,13 @@ export const normaAct2: Act = {
                   "word": "ti",
                   "lemma": "ti",
                   "pos": "pronoun",
-                  "meaning": "you / to-you"
+                  "meaning": "for you"
                 },
                 {
                   "word": "chiedo",
                   "lemma": "chiedo",
-                  "pos": "noun",
-                  "meaning": "ask / demand"
+                  "pos": "verb",
+                  "meaning": "I ask"
                 },
                 {
                   "word": "onori",
@@ -2090,7 +2090,7 @@ export const normaAct2: Act = {
                   "word": "fasci",
                   "lemma": "fascio",
                   "pos": "noun",
-                  "meaning": "bundles"
+                  "meaning": "high office (fasces)"
                 }
               ]
             },
@@ -2103,7 +2103,7 @@ export const normaAct2: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "for"
                 },
                 {
                   "word": "tuoi",
@@ -2133,7 +2133,7 @@ export const normaAct2: Act = {
                   "word": "serbati",
                   "lemma": "serbato",
                   "pos": "verb",
-                  "meaning": "keep yourself"
+                  "meaning": "reserved"
                 }
               ]
             },
@@ -2146,13 +2146,13 @@ export const normaAct2: Act = {
                   "word": "Prego",
                   "lemma": "pregare",
                   "pos": "verb",
-                  "meaning": "you're welcome / please / I pray"
+                  "meaning": "I pray"
                 },
                 {
                   "word": "sol",
                   "lemma": "sol",
-                  "pos": "noun",
-                  "meaning": "only / sun"
+                  "pos": "adverb",
+                  "meaning": "only"
                 },
                 {
                   "word": "che",
@@ -2182,7 +2182,7 @@ export const normaAct2: Act = {
                   "word": "lasci",
                   "lemma": "lasciare",
                   "pos": "verb",
-                  "meaning": "you let / leave"
+                  "meaning": "you leave"
                 }
               ]
             },
@@ -2226,7 +2226,7 @@ export const normaAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "for"
                 },
                 {
                   "word": "te",
@@ -2306,13 +2306,13 @@ export const normaAct2: Act = {
                   "word": "deh",
                   "lemma": "deh",
                   "pos": "interjection",
-                  "meaning": "pray! / ah! / alas!"
+                  "meaning": "ah"
                 },
                 {
                   "word": "ti",
                   "lemma": "ti",
                   "pos": "pronoun",
-                  "meaning": "you / to-you"
+                  "meaning": "you"
                 },
                 {
                   "word": "muova",
@@ -2337,7 +2337,7 @@ export const normaAct2: Act = {
                   "word": "strazio",
                   "lemma": "strazio",
                   "pos": "noun",
-                  "meaning": "slaughter / torture"
+                  "meaning": "torment"
                 },
                 {
                   "word": "del",
@@ -2391,8 +2391,8 @@ export const normaAct2: Act = {
                 {
                   "word": "ancora",
                   "lemma": "ancora",
-                  "pos": "noun",
-                  "meaning": "still / again / yet"
+                  "pos": "adverb",
+                  "meaning": "still"
                 },
                 {
                   "word": "amata",
@@ -2416,20 +2416,20 @@ export const normaAct2: Act = {
                 {
                   "word": "ancora",
                   "lemma": "ancora",
-                  "pos": "noun",
-                  "meaning": "still / again / yet"
+                  "pos": "adverb",
+                  "meaning": "still"
                 },
                 {
                   "word": "sarai",
                   "lemma": "sarai",
-                  "pos": "noun",
-                  "meaning": "wilt be"
+                  "pos": "verb",
+                  "meaning": "you will be"
                 },
                 {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "me",
@@ -2448,7 +2448,7 @@ export const normaAct2: Act = {
                   "word": "Tienti",
                   "lemma": "tienti",
                   "pos": "verb",
-                  "meaning": "Hold on"
+                  "meaning": "keep"
                 },
                 {
                   "word": "i",
@@ -2515,8 +2515,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Ch",
                   "lemma": "ch",
-                  "pos": "noun",
-                  "meaning": "that / which"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "io",
@@ -2528,19 +2528,19 @@ export const normaAct2: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "myself"
                 },
                 {
                   "word": "tolga",
                   "lemma": "togliere",
                   "pos": "verb",
-                  "meaning": "remove"
+                  "meaning": "take away (leave)"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "from"
                 },
                 {
                   "word": "queste",
@@ -2552,7 +2552,7 @@ export const normaAct2: Act = {
                   "word": "arene",
                   "lemma": "arena",
                   "pos": "noun",
-                  "meaning": "arenas"
+                  "meaning": "shores (sands)"
                 }
               ]
             }
@@ -2633,7 +2633,7 @@ export const normaAct2: Act = {
                   "word": "bene",
                   "lemma": "bene",
                   "pos": "noun",
-                  "meaning": "well / good"
+                  "meaning": "good"
                 },
                 {
                   "word": "il",
@@ -2644,8 +2644,8 @@ export const normaAct2: Act = {
                 {
                   "word": "sol",
                   "lemma": "sol",
-                  "pos": "noun",
-                  "meaning": "only / sun"
+                  "pos": "adjective",
+                  "meaning": "only"
                 },
                 {
                   "word": "tuo",
@@ -2657,7 +2657,7 @@ export const normaAct2: Act = {
                   "word": "bene",
                   "lemma": "bene",
                   "pos": "noun",
-                  "meaning": "well / good"
+                  "meaning": "good"
                 }
               ]
             },
@@ -2743,7 +2743,7 @@ export const normaAct2: Act = {
                   "word": "lamenti",
                   "lemma": "lamenti",
                   "pos": "noun",
-                  "meaning": "laments / moans"
+                  "meaning": "laments"
                 }
               ]
             },
@@ -2767,8 +2767,8 @@ export const normaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "pronoun",
+                  "meaning": "that"
                 },
                 {
                   "word": "m",
@@ -2779,8 +2779,8 @@ export const normaAct2: Act = {
                 {
                   "word": "hai",
                   "lemma": "hai",
-                  "pos": "noun",
-                  "meaning": "hast"
+                  "pos": "verb",
+                  "meaning": "you have"
                 },
                 {
                   "word": "destato",
@@ -2848,7 +2848,7 @@ export const normaAct2: Act = {
                   "word": "natura",
                   "lemma": "natura",
                   "pos": "noun",
-                  "meaning": "nature / essence, character"
+                  "meaning": "nature"
                 }
               ]
             },
@@ -2861,7 +2861,7 @@ export const normaAct2: Act = {
                   "word": "Ridestar",
                   "lemma": "ridestare",
                   "pos": "verb",
-                  "meaning": "to reawaken / to revive, resurrect"
+                  "meaning": "to reawaken"
                 },
                 {
                   "word": "in",
@@ -2878,8 +2878,8 @@ export const normaAct2: Act = {
                 {
                   "word": "vedrai",
                   "lemma": "vedrai",
-                  "pos": "noun",
-                  "meaning": "wilt see"
+                  "pos": "verb",
+                  "meaning": "you will see"
                 }
               ]
             },
@@ -2922,7 +2922,7 @@ export const normaAct2: Act = {
                   "word": "secura",
                   "lemma": "securo",
                   "pos": "adjective",
-                  "meaning": "safe"
+                  "meaning": "certain"
                 }
               ]
             },
@@ -3015,7 +3015,7 @@ export const normaAct2: Act = {
                   "word": "Giammai",
                   "lemma": "giammai",
                   "pos": "adverb",
-                  "meaning": "never / sometimes, at times"
+                  "meaning": "never"
                 },
                 {
                   "word": "Ah",
@@ -3052,13 +3052,13 @@ export const normaAct2: Act = {
                   "word": "ti",
                   "lemma": "ti",
                   "pos": "pronoun",
-                  "meaning": "you / to-you"
+                  "meaning": "yourself"
                 },
                 {
                   "word": "piega",
                   "lemma": "piega",
-                  "pos": "noun",
-                  "meaning": "fold / pleat"
+                  "pos": "verb",
+                  "meaning": "yield"
                 }
               ]
             }
@@ -3151,7 +3151,7 @@ export const normaAct2: Act = {
                   "word": "Giammai",
                   "lemma": "giammai",
                   "pos": "adverb",
-                  "meaning": "never / sometimes, at times"
+                  "meaning": "never"
                 },
                 {
                   "word": "Ah",
@@ -3175,14 +3175,14 @@ export const normaAct2: Act = {
                 {
                   "word": "Mira",
                   "lemma": "mira",
-                  "pos": "noun",
-                  "meaning": "aim / goal / behold"
+                  "pos": "verb",
+                  "meaning": "look"
                 },
                 {
                   "word": "o",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "Norma",
@@ -3257,19 +3257,19 @@ export const normaAct2: Act = {
                   "word": "Pietade",
                   "lemma": "pietà",
                   "pos": "noun",
-                  "meaning": "pity / mercy / compassion"
+                  "meaning": "pity"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "for"
                 },
                 {
                   "word": "lor",
                   "lemma": "lor",
-                  "pos": "noun",
-                  "meaning": "their / them"
+                  "pos": "pronoun",
+                  "meaning": "them"
                 },
                 {
                   "word": "ti",
@@ -3280,8 +3280,8 @@ export const normaAct2: Act = {
                 {
                   "word": "tocchi",
                   "lemma": "tocchi",
-                  "pos": "noun",
-                  "meaning": "touches / strokes"
+                  "pos": "verb",
+                  "meaning": "touch"
                 }
               ]
             },
@@ -3305,14 +3305,14 @@ export const normaAct2: Act = {
                 {
                   "word": "hai",
                   "lemma": "hai",
-                  "pos": "noun",
-                  "meaning": "hast"
+                  "pos": "verb",
+                  "meaning": "you have"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "for"
                 },
                 {
                   "word": "te",
@@ -3349,13 +3349,13 @@ export const normaAct2: Act = {
                   "word": "Perchè",
                   "lemma": "perchè",
                   "pos": "adverb",
-                  "meaning": "misspelling of perché"
+                  "meaning": "why (poetic 'perché')"
                 },
                 {
                   "word": "perchè",
                   "lemma": "perchè",
                   "pos": "adverb",
-                  "meaning": "misspelling of perché"
+                  "meaning": "why (poetic 'perché')"
                 },
                 {
                   "word": "la",
@@ -3373,7 +3373,7 @@ export const normaAct2: Act = {
                   "word": "costanza",
                   "lemma": "costanza",
                   "pos": "noun",
-                  "meaning": "constancy / steadfastness"
+                  "meaning": "resolve (constancy)"
                 }
               ]
             },
@@ -3385,14 +3385,14 @@ export const normaAct2: Act = {
                 {
                   "word": "Vuoi",
                   "lemma": "vuoi",
-                  "pos": "noun",
-                  "meaning": "wantest"
+                  "pos": "verb",
+                  "meaning": "do you want"
                 },
                 {
                   "word": "scemar",
                   "lemma": "scemare",
                   "pos": "verb",
-                  "meaning": "to decrease, to reduce, to diminish"
+                  "meaning": "to weaken"
                 },
                 {
                   "word": "con",
@@ -3429,7 +3429,7 @@ export const normaAct2: Act = {
                   "word": "lusinghe",
                   "lemma": "lusinghe",
                   "pos": "noun",
-                  "meaning": "flatteries / enticements"
+                  "meaning": "illusions (enticements)"
                 },
                 {
                   "word": "ah",
@@ -3459,14 +3459,14 @@ export const normaAct2: Act = {
                 {
                   "word": "Presso",
                   "lemma": "presso",
-                  "pos": "noun",
-                  "meaning": "near / beside"
+                  "pos": "adverb",
+                  "meaning": "near"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "morte",
@@ -3478,7 +3478,7 @@ export const normaAct2: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "cor",
@@ -3514,8 +3514,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Mira",
                   "lemma": "mira",
-                  "pos": "noun",
-                  "meaning": "aim / goal / behold"
+                  "pos": "verb",
+                  "meaning": "look"
                 },
                 {
                   "word": "questi",
@@ -3569,8 +3569,8 @@ export const normaAct2: Act = {
                 {
                   "word": "vedi",
                   "lemma": "vedi",
-                  "pos": "noun",
-                  "meaning": "seest"
+                  "pos": "verb",
+                  "meaning": "you see"
                 },
                 {
                   "word": "ah",
@@ -3718,7 +3718,7 @@ export const normaAct2: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / on"
+                  "meaning": "for"
                 },
                 {
                   "word": "te",
@@ -3779,7 +3779,7 @@ export const normaAct2: Act = {
                   "word": "costanza",
                   "lemma": "costanza",
                   "pos": "noun",
-                  "meaning": "constancy / resolve"
+                  "meaning": "resolve (constancy)"
                 }
               ]
             },
@@ -3798,7 +3798,7 @@ export const normaAct2: Act = {
                   "word": "scemar",
                   "lemma": "scemare",
                   "pos": "verb",
-                  "meaning": "to diminish / lessen"
+                  "meaning": "to weaken"
                 },
                 {
                   "word": "con",
@@ -3816,7 +3816,7 @@ export const normaAct2: Act = {
                   "word": "pianti",
                   "lemma": "pianto",
                   "pos": "noun",
-                  "meaning": "tears / weeping"
+                  "meaning": "tears"
                 }
               ]
             },
@@ -3829,7 +3829,7 @@ export const normaAct2: Act = {
                   "word": "Più",
                   "lemma": "più",
                   "pos": "adverb",
-                  "meaning": "more / longer"
+                  "meaning": "no longer (with 'non')"
                 },
                 {
                   "word": "non",
@@ -3847,7 +3847,7 @@ export const normaAct2: Act = {
                   "word": "ha",
                   "lemma": "avere",
                   "pos": "verb",
-                  "meaning": "is / has (3rd sg. pres.)"
+                  "meaning": "is (impersonal 'v'ha')"
                 },
                 {
                   "word": "per",
@@ -3933,7 +3933,7 @@ export const normaAct2: Act = {
                   "word": "Deh",
                   "lemma": "deh",
                   "pos": "interjection",
-                  "meaning": "pray! / ah! / alas!"
+                  "meaning": "ah"
                 },
                 {
                   "word": "cedi",
@@ -4012,14 +4012,14 @@ export const normaAct2: Act = {
                 {
                   "word": "sen",
                   "lemma": "sen",
-                  "pos": "noun",
-                  "meaning": "breast / bosom (or se ne)"
+                  "pos": "pronoun",
+                  "meaning": "of it (se ne)"
                 },
                 {
                   "word": "pente",
                   "lemma": "pentirsi",
                   "pos": "verb",
-                  "meaning": "sorry"
+                  "meaning": "repents"
                 }
               ]
             }
@@ -4093,8 +4093,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Sol",
                   "lemma": "sol",
-                  "pos": "noun",
-                  "meaning": "only / sun"
+                  "pos": "adverb",
+                  "meaning": "only"
                 },
                 {
                   "word": "l",
@@ -4118,7 +4118,7 @@ export const normaAct2: Act = {
                   "word": "sente",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "feels / hears"
+                  "meaning": "feels"
                 }
               ]
             }
@@ -4136,8 +4136,8 @@ export const normaAct2: Act = {
                 {
                   "word": "O",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "giovinetta",
@@ -4154,8 +4154,8 @@ export const normaAct2: Act = {
                 {
                   "word": "vuoi",
                   "lemma": "vuoi",
-                  "pos": "noun",
-                  "meaning": "wantest"
+                  "pos": "verb",
+                  "meaning": "do you wish"
                 }
               ]
             }
@@ -4174,7 +4174,7 @@ export const normaAct2: Act = {
                   "word": "Renderti",
                   "lemma": "renderti",
                   "pos": "verb",
-                  "meaning": "Make you"
+                  "meaning": "to restore to you"
                 },
                 {
                   "word": "i",
@@ -4186,7 +4186,7 @@ export const normaAct2: Act = {
                   "word": "dritti",
                   "lemma": "dritto",
                   "pos": "noun",
-                  "meaning": "straight"
+                  "meaning": "rights"
                 },
                 {
                   "word": "tuoi",
@@ -4211,7 +4211,7 @@ export const normaAct2: Act = {
                   "word": "teco",
                   "lemma": "teco",
                   "pos": "pronoun",
-                  "meaning": "with thee / with you"
+                  "meaning": "with you"
                 },
                 {
                   "word": "al",
@@ -4223,7 +4223,7 @@ export const normaAct2: Act = {
                   "word": "cielo",
                   "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "heaven / sky"
+                  "meaning": "heaven"
                 },
                 {
                   "word": "agli",
@@ -4247,8 +4247,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Giuro",
                   "lemma": "giuro",
-                  "pos": "noun",
-                  "meaning": "swear"
+                  "pos": "verb",
+                  "meaning": "I swear"
                 },
                 {
                   "word": "celarmi",
@@ -4260,7 +4260,7 @@ export const normaAct2: Act = {
                   "word": "ognor",
                   "lemma": "ognora",
                   "pos": "adverb",
-                  "meaning": "always / ever"
+                  "meaning": "forever (always)"
                 }
               ]
             }
@@ -4284,14 +4284,14 @@ export const normaAct2: Act = {
                 {
                   "word": "Hai",
                   "lemma": "hai",
-                  "pos": "noun",
-                  "meaning": "hast"
+                  "pos": "verb",
+                  "meaning": "you have"
                 },
                 {
                   "word": "vinto",
                   "lemma": "vinto",
-                  "pos": "noun",
-                  "meaning": "vanquished / defeated"
+                  "pos": "verb",
+                  "meaning": "won"
                 },
                 {
                   "word": "Abbracciami",
@@ -4404,8 +4404,8 @@ export const normaAct2: Act = {
                 {
                   "word": "avrai",
                   "lemma": "avrai",
-                  "pos": "noun",
-                  "meaning": "wilt have"
+                  "pos": "verb",
+                  "meaning": "you will have"
                 }
               ]
             },
@@ -4418,13 +4418,13 @@ export const normaAct2: Act = {
                   "word": "Per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "ricovrarci",
                   "lemma": "ricovrare",
                   "pos": "verb",
-                  "meaning": "synonym of ricoverare (ci: us)"
+                  "meaning": "to shelter us"
                 },
                 {
                   "word": "insieme",
@@ -4442,8 +4442,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Ampia",
                   "lemma": "ampia",
-                  "pos": "noun",
-                  "meaning": "ample / spacious"
+                  "pos": "adjective",
+                  "meaning": "wide"
                 },
                 {
                   "word": "è",
@@ -4455,19 +4455,19 @@ export const normaAct2: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "terra",
                   "lemma": "terra",
                   "pos": "noun",
-                  "meaning": "earth / ground"
+                  "meaning": "earth"
                 },
                 {
                   "word": "assai",
                   "lemma": "assai",
-                  "pos": "noun",
-                  "meaning": "very / much / enough"
+                  "pos": "adverb",
+                  "meaning": "enough"
                 }
               ]
             },
@@ -4480,7 +4480,7 @@ export const normaAct2: Act = {
                   "word": "Teco",
                   "lemma": "teco",
                   "pos": "pronoun",
-                  "meaning": "with thee / with you"
+                  "meaning": "with you"
                 },
                 {
                   "word": "del",
@@ -4504,7 +4504,7 @@ export const normaAct2: Act = {
                   "word": "onte",
                   "lemma": "onta",
                   "pos": "noun",
-                  "meaning": "ont"
+                  "meaning": "insults (shame)"
                 }
               ]
             },
@@ -4516,14 +4516,14 @@ export const normaAct2: Act = {
                 {
                   "word": "Ferma",
                   "lemma": "ferma",
-                  "pos": "noun",
-                  "meaning": "stops / firm"
+                  "pos": "adjective",
+                  "meaning": "firm"
                 },
                 {
                   "word": "opporrò",
                   "lemma": "opporre",
                   "pos": "verb",
-                  "meaning": "I will object"
+                  "meaning": "I will oppose"
                 },
                 {
                   "word": "la",
@@ -4535,7 +4535,7 @@ export const normaAct2: Act = {
                   "word": "fronte",
                   "lemma": "fronte",
                   "pos": "noun",
-                  "meaning": "forehead / brow"
+                  "meaning": "brow (face)"
                 }
               ]
             },
@@ -4548,7 +4548,7 @@ export const normaAct2: Act = {
                   "word": "Finchè",
                   "lemma": "finchè",
                   "pos": "conjunction",
-                  "meaning": "misspelling of finché"
+                  "meaning": "as long as (poetic 'finché')"
                 },
                 {
                   "word": "il",
@@ -4572,7 +4572,7 @@ export const normaAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "battere",
@@ -4597,7 +4597,7 @@ export const normaAct2: Act = {
                   "word": "senta",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "listen"
+                  "meaning": "I feel"
                 },
                 {
                   "word": "sul",
@@ -4722,14 +4722,14 @@ export const normaAct2: Act = {
                 {
                   "word": "feri",
                   "lemma": "feri",
-                  "pos": "noun",
-                  "meaning": "wounds"
+                  "pos": "adjective",
+                  "meaning": "fierce"
                 },
                 {
                   "word": "carmi",
                   "lemma": "carmi",
                   "pos": "noun",
-                  "meaning": "verses / poems / incantations"
+                  "meaning": "songs (verses)"
                 }
               ]
             },
@@ -4748,7 +4748,7 @@ export const normaAct2: Act = {
                   "word": "fragor",
                   "lemma": "fragore",
                   "pos": "noun",
-                  "meaning": "roar / rumble"
+                  "meaning": "din (roar)"
                 },
                 {
                   "word": "dell",
@@ -4760,7 +4760,7 @@ export const normaAct2: Act = {
                   "word": "armi",
                   "lemma": "armi",
                   "pos": "noun",
-                  "meaning": "arms / weapons"
+                  "meaning": "arms (weapons)"
                 },
                 {
                   "word": "il",
@@ -4803,7 +4803,7 @@ export const normaAct2: Act = {
                   "word": "armi",
                   "lemma": "armi",
                   "pos": "noun",
-                  "meaning": "arms / weapons"
+                  "meaning": "arms (weapons)"
                 }
               ]
             },
@@ -4822,7 +4822,7 @@ export const normaAct2: Act = {
                   "word": "insegne",
                   "lemma": "insegna",
                   "pos": "noun",
-                  "meaning": "insignia"
+                  "meaning": "standards (banners)"
                 },
                 {
                   "word": "il",
@@ -4834,7 +4834,7 @@ export const normaAct2: Act = {
                   "word": "ventilar",
                   "lemma": "ventilare",
                   "pos": "verb",
-                  "meaning": "to ventilate, to air / to air"
+                  "meaning": "fluttering"
                 }
               ]
             },
@@ -4852,14 +4852,14 @@ export const normaAct2: Act = {
                 {
                   "word": "breve",
                   "lemma": "breve",
-                  "pos": "noun",
-                  "meaning": "brief / short"
+                  "pos": "adjective",
+                  "meaning": "brief"
                 },
                 {
                   "word": "inciampo",
                   "lemma": "inciampo",
                   "pos": "noun",
-                  "meaning": "obstacle / stumbling block"
+                  "meaning": "setback (obstacle)"
                 }
               ]
             },
@@ -4901,8 +4901,8 @@ export const normaAct2: Act = {
                 {
                   "word": "arresti",
                   "lemma": "arresto",
-                  "pos": "noun",
-                  "meaning": "arrests"
+                  "pos": "verb",
+                  "meaning": "stop"
                 }
               ]
             },
@@ -4939,14 +4939,14 @@ export const normaAct2: Act = {
                 {
                   "word": "breve",
                   "lemma": "breve",
-                  "pos": "noun",
-                  "meaning": "brief / short"
+                  "pos": "adjective",
+                  "meaning": "brief"
                 },
                 {
                   "word": "inciampo",
                   "lemma": "inciampo",
                   "pos": "noun",
-                  "meaning": "obstacle / stumbling block"
+                  "meaning": "setback (obstacle)"
                 }
               ]
             },
@@ -4988,8 +4988,8 @@ export const normaAct2: Act = {
                 {
                   "word": "arresti",
                   "lemma": "arresto",
-                  "pos": "noun",
-                  "meaning": "arrests"
+                  "pos": "verb",
+                  "meaning": "stop"
                 }
               ]
             },
@@ -5069,7 +5069,7 @@ export const normaAct2: Act = {
                   "word": "consumar",
                   "lemma": "consumare",
                   "pos": "verb",
-                  "meaning": "to consume, use, use up, wear out, burn"
+                  "meaning": "to carry out"
                 }
               ]
             }
@@ -5129,8 +5129,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Credea",
                   "lemma": "Credea",
-                  "pos": "noun",
-                  "meaning": "He believed"
+                  "pos": "verb",
+                  "meaning": "I thought (poetic 'credevo')"
                 },
                 {
                   "word": "foriero",
@@ -5147,14 +5147,14 @@ export const normaAct2: Act = {
                 {
                   "word": "avvenir",
                   "lemma": "avvenire",
-                  "pos": "verb",
-                  "meaning": "to happen, to occur"
+                  "pos": "noun",
+                  "meaning": "future"
                 },
                 {
                   "word": "migliore",
                   "lemma": "migliore",
                   "pos": "adjective",
-                  "meaning": "better / the best"
+                  "meaning": "better"
                 }
               ]
             },
@@ -5173,13 +5173,13 @@ export const normaAct2: Act = {
                   "word": "generoso",
                   "lemma": "generoso",
                   "pos": "adjective",
-                  "meaning": "generous / liberal, prodigal"
+                  "meaning": "noble"
                 },
                 {
                   "word": "ardore",
                   "lemma": "ardore",
                   "pos": "noun",
-                  "meaning": "ardor / passion"
+                  "meaning": "ardor"
                 }
               ]
             },
@@ -5216,19 +5216,19 @@ export const normaAct2: Act = {
                   "word": "sen",
                   "lemma": "sen",
                   "pos": "noun",
-                  "meaning": "breast / bosom (or se ne)"
+                  "meaning": "breast"
                 },
                 {
                   "word": "vi",
                   "lemma": "vi",
                   "pos": "pronoun",
-                  "meaning": "you / to-you / there"
+                  "meaning": "your (to you)"
                 },
                 {
                   "word": "bolle",
                   "lemma": "bolle",
-                  "pos": "noun",
-                  "meaning": "bubbles / boils"
+                  "pos": "verb",
+                  "meaning": "boils"
                 }
               ]
             },
@@ -5246,14 +5246,14 @@ export const normaAct2: Act = {
                 {
                   "word": "credea",
                   "lemma": "credea",
-                  "pos": "noun",
-                  "meaning": "I believed"
+                  "pos": "verb",
+                  "meaning": "I thought (poetic 'credevo')"
                 },
                 {
                   "word": "secondar",
                   "lemma": "secondare",
                   "pos": "verb",
-                  "meaning": "to follow, to come behind / to follow, to understand"
+                  "meaning": "to support"
                 }
               ]
             },
@@ -5308,8 +5308,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Come",
                   "lemma": "come",
-                  "pos": "noun",
-                  "meaning": "as / how / like"
+                  "pos": "adverb",
+                  "meaning": "how (what?)"
                 },
                 {
                   "word": "Le",
@@ -5364,7 +5364,7 @@ export const normaAct2: Act = {
                   "word": "lascia",
                   "lemma": "lasciare",
                   "pos": "verb",
-                  "meaning": "leaves / lets"
+                  "meaning": "leaves"
                 }
               ]
             },
@@ -5382,8 +5382,8 @@ export const normaAct2: Act = {
                 {
                   "word": "riede",
                   "lemma": "riede",
-                  "pos": "noun",
-                  "meaning": "laughs again"
+                  "pos": "verb",
+                  "meaning": "is returning"
                 },
                 {
                   "word": "al",
@@ -5438,7 +5438,7 @@ export const normaAct2: Act = {
                   "word": "fiero",
                   "lemma": "fiero",
                   "pos": "adjective",
-                  "meaning": "fierce, specifically: / cruel, merciless"
+                  "meaning": "fierce"
                 }
               ]
             },
@@ -5457,7 +5457,7 @@ export const normaAct2: Act = {
                   "word": "condottiero",
                   "lemma": "condottiero",
                   "pos": "noun",
-                  "meaning": "leader / condottiere"
+                  "meaning": "commander"
                 }
               ]
             },
@@ -5470,7 +5470,7 @@ export const normaAct2: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "Pollione",
@@ -5482,7 +5482,7 @@ export const normaAct2: Act = {
                   "word": "succede",
                   "lemma": "succedere",
                   "pos": "verb",
-                  "meaning": "it happens"
+                  "meaning": "succeeds"
                 }
               ]
             }
@@ -5532,7 +5532,7 @@ export const normaAct2: Act = {
                   "word": "Di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "pace",
@@ -5550,7 +5550,7 @@ export const normaAct2: Act = {
                   "word": "consigliera",
                   "lemma": "consigliere",
                   "pos": "noun",
-                  "meaning": "female equivalent of consigliere"
+                  "meaning": "counselor (fem.)"
                 },
                 {
                   "word": "ancor",
@@ -5581,7 +5581,7 @@ export const normaAct2: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "Norma",
@@ -5593,7 +5593,7 @@ export const normaAct2: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "mente",
@@ -5641,8 +5641,8 @@ export const normaAct2: Act = {
                 {
                   "word": "pensi",
                   "lemma": "pensi",
-                  "pos": "noun",
-                  "meaning": "thinkest"
+                  "pos": "verb",
+                  "meaning": "do you plan (think)"
                 }
               ]
             }
@@ -5673,19 +5673,19 @@ export const normaAct2: Act = {
                   "word": "piegar",
                   "lemma": "piegare",
                   "pos": "verb",
-                  "meaning": "to fold / to fold up"
+                  "meaning": "to bow"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "fronte",
                   "lemma": "fronte",
                   "pos": "noun",
-                  "meaning": "forehead / brow"
+                  "meaning": "brow (head)"
                 }
               ]
             },
@@ -5715,8 +5715,8 @@ export const normaAct2: Act = {
                 {
                   "word": "lasciar",
                   "lemma": "lasciare",
-                  "pos": "noun",
-                  "meaning": "to leave / let"
+                  "pos": "verb",
+                  "meaning": "to leave"
                 },
                 {
                   "word": "sospetto",
@@ -5772,7 +5772,7 @@ export const normaAct2: Act = {
                   "word": "finger",
                   "lemma": "finger",
                   "pos": "verb",
-                  "meaning": "to feign / pretend"
+                  "meaning": "to pretend"
                 },
                 {
                   "word": "sempre",
@@ -5799,13 +5799,13 @@ export const normaAct2: Act = {
                   "word": "Cruda",
                   "lemma": "crudo",
                   "pos": "adjective",
-                  "meaning": "Raw"
+                  "meaning": "harsh"
                 },
                 {
                   "word": "legge",
                   "lemma": "legge",
                   "pos": "noun",
-                  "meaning": "law / reads"
+                  "meaning": "law"
                 },
                 {
                   "word": "Il",
@@ -5817,7 +5817,7 @@ export const normaAct2: Act = {
                   "word": "sento",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "I feel / hear"
+                  "meaning": "I feel"
                 }
               ]
             },
@@ -5854,13 +5854,13 @@ export const normaAct2: Act = {
                   "word": "giogo",
                   "lemma": "giogo",
                   "pos": "noun",
-                  "meaning": "yoke / summit, ridge"
+                  "meaning": "yoke"
                 },
                 {
                   "word": "indegno",
                   "lemma": "indegno",
                   "pos": "adjective",
-                  "meaning": "unworthy, undeserving / disgusting, despicable"
+                  "meaning": "unworthy"
                 }
               ]
             },
@@ -5872,8 +5872,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Fremo",
                   "lemma": "fremo",
-                  "pos": "noun",
-                  "meaning": "I quiver / shudder"
+                  "pos": "verb",
+                  "meaning": "I rage"
                 },
                 {
                   "word": "io",
@@ -5884,8 +5884,8 @@ export const normaAct2: Act = {
                 {
                   "word": "pure",
                   "lemma": "pure",
-                  "pos": "noun",
-                  "meaning": "also / yet / pure"
+                  "pos": "adverb",
+                  "meaning": "also (too)"
                 }
               ]
             },
@@ -5904,7 +5904,7 @@ export const normaAct2: Act = {
                   "word": "armi",
                   "lemma": "armi",
                   "pos": "noun",
-                  "meaning": "arms / weapons"
+                  "meaning": "arms (weapons)"
                 },
                 {
                   "word": "anelo",
@@ -5953,7 +5953,7 @@ export const normaAct2: Act = {
                   "word": "cielo",
                   "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "heaven / sky"
+                  "meaning": "heaven"
                 }
               ]
             },
@@ -5972,7 +5972,7 @@ export const normaAct2: Act = {
                   "word": "consiglio",
                   "lemma": "consiglio",
                   "pos": "noun",
-                  "meaning": "counsel / council"
+                  "meaning": "prudence (counsel)"
                 },
                 {
                   "word": "è",
@@ -6033,13 +6033,13 @@ export const normaAct2: Act = {
                   "word": "finger",
                   "lemma": "finger",
                   "pos": "verb",
-                  "meaning": "to feign / pretend"
+                  "meaning": "to pretend"
                 },
                 {
                   "word": "giovi",
                   "lemma": "giovare",
                   "pos": "verb",
-                  "meaning": "cheers"
+                  "meaning": "helps"
                 }
               ]
             },
@@ -6064,7 +6064,7 @@ export const normaAct2: Act = {
                   "word": "furor",
                   "lemma": "furor",
                   "pos": "noun",
-                  "meaning": "fury / rage"
+                  "meaning": "fury"
                 },
                 {
                   "word": "in",
@@ -6076,19 +6076,19 @@ export const normaAct2: Act = {
                   "word": "sen",
                   "lemma": "sen",
                   "pos": "noun",
-                  "meaning": "breast / bosom (or se ne)"
+                  "meaning": "breast"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself"
                 },
                 {
                   "word": "covi",
                   "lemma": "covare",
                   "pos": "verb",
-                  "meaning": "dens"
+                  "meaning": "smolders"
                 }
               ]
             }
@@ -6125,13 +6125,13 @@ export const normaAct2: Act = {
                   "word": "lo",
                   "lemma": "lo",
                   "pos": "particle",
-                  "meaning": "the / him / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "sdegno",
                   "lemma": "sdegno",
                   "pos": "noun",
-                  "meaning": "indignation, resentment / enmity, animosity"
+                  "meaning": "scorn (indignation)"
                 }
               ]
             },
@@ -6143,8 +6143,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Tal",
                   "lemma": "tal",
-                  "pos": "noun",
-                  "meaning": "such a one / someone"
+                  "pos": "adverb",
+                  "meaning": "so"
                 },
                 {
                   "word": "che",
@@ -6162,7 +6162,7 @@ export const normaAct2: Act = {
                   "word": "estinto",
                   "lemma": "estinto",
                   "pos": "adjective",
-                  "meaning": "extinguished / extinct"
+                  "meaning": "extinguished"
                 },
                 {
                   "word": "il",
@@ -6180,14 +6180,14 @@ export const normaAct2: Act = {
             },
             {
               "id": "a2_s5_c11_l3",
-              "original": "Di verrà, sì, che desto ei rieda",
+              "original": "Dì verrà, sì, che desto ei rieda",
               "literal": "The day will come, yes, when it awakens",
               "tokens": [
                 {
-                  "word": "Di",
-                  "lemma": "di",
-                  "pos": "preposition",
-                  "meaning": "of / by"
+                  "word": "Dì",
+                  "lemma": "dì",
+                  "pos": "noun",
+                  "meaning": "day"
                 },
                 {
                   "word": "verrà",
@@ -6204,8 +6204,8 @@ export const normaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "when"
                 },
                 {
                   "word": "desto",
@@ -6241,8 +6241,8 @@ export const normaAct2: Act = {
                 {
                   "word": "tremendo",
                   "lemma": "tremendo",
-                  "pos": "noun",
-                  "meaning": "tremendous / dreadful"
+                  "pos": "adjective",
+                  "meaning": "terrible"
                 },
                 {
                   "word": "a",
@@ -6272,14 +6272,14 @@ export const normaAct2: Act = {
                 {
                   "word": "Guai",
                   "lemma": "guai",
-                  "pos": "noun",
-                  "meaning": "woes / trouble"
+                  "pos": "interjection",
+                  "meaning": "woe (doom)"
                 },
                 {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "Roma",
@@ -6290,14 +6290,14 @@ export const normaAct2: Act = {
                 {
                   "word": "allor",
                   "lemma": "allor",
-                  "pos": "noun",
-                  "meaning": "then / at that time"
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "when"
                 },
                 {
                   "word": "il",
@@ -6309,7 +6309,7 @@ export const normaAct2: Act = {
                   "word": "segno",
                   "lemma": "segno",
                   "pos": "noun",
-                  "meaning": "sign / trace"
+                  "meaning": "signal"
                 }
               ]
             },
@@ -6321,8 +6321,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Dia",
                   "lemma": "dia",
-                  "pos": "noun",
-                  "meaning": "gives / may give"
+                  "pos": "verb",
+                  "meaning": "gives"
                 },
                 {
                   "word": "dell",
@@ -6334,7 +6334,7 @@ export const normaAct2: Act = {
                   "word": "armi",
                   "lemma": "armi",
                   "pos": "noun",
-                  "meaning": "arms / weapons"
+                  "meaning": "arms (weapons)"
                 },
                 {
                   "word": "il",
@@ -6395,13 +6395,13 @@ export const normaAct2: Act = {
                   "word": "finger",
                   "lemma": "finger",
                   "pos": "verb",
-                  "meaning": "to feign / pretend"
+                  "meaning": "to pretend"
                 },
                 {
                   "word": "giovi",
                   "lemma": "giovare",
                   "pos": "verb",
-                  "meaning": "cheers"
+                  "meaning": "helps"
                 }
               ]
             },
@@ -6426,7 +6426,7 @@ export const normaAct2: Act = {
                   "word": "furore",
                   "lemma": "furore",
                   "pos": "noun",
-                  "meaning": "fury, violence / frenzy"
+                  "meaning": "fury"
                 },
                 {
                   "word": "in",
@@ -6438,19 +6438,19 @@ export const normaAct2: Act = {
                   "word": "sen",
                   "lemma": "sen",
                   "pos": "noun",
-                  "meaning": "breast / bosom (or se ne)"
+                  "meaning": "breast"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself"
                 },
                 {
                   "word": "covi",
                   "lemma": "covare",
                   "pos": "verb",
-                  "meaning": "dens"
+                  "meaning": "smolders"
                 }
               ]
             },
@@ -6462,14 +6462,14 @@ export const normaAct2: Act = {
                 {
                   "word": "Guai",
                   "lemma": "guai",
-                  "pos": "noun",
-                  "meaning": "woes / trouble"
+                  "pos": "interjection",
+                  "meaning": "woe (doom)"
                 },
                 {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "Roma",
@@ -6480,14 +6480,14 @@ export const normaAct2: Act = {
                 {
                   "word": "allor",
                   "lemma": "allor",
-                  "pos": "noun",
-                  "meaning": "then / at that time"
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "when"
                 },
                 {
                   "word": "il",
@@ -6499,7 +6499,7 @@ export const normaAct2: Act = {
                   "word": "segno",
                   "lemma": "segno",
                   "pos": "noun",
-                  "meaning": "sign / trace"
+                  "meaning": "signal"
                 }
               ]
             },
@@ -6511,8 +6511,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Dia",
                   "lemma": "dia",
-                  "pos": "noun",
-                  "meaning": "gives / may give"
+                  "pos": "verb",
+                  "meaning": "gives"
                 },
                 {
                   "word": "dell",
@@ -6524,7 +6524,7 @@ export const normaAct2: Act = {
                   "word": "armi",
                   "lemma": "armi",
                   "pos": "noun",
-                  "meaning": "arms / weapons"
+                  "meaning": "arms (weapons)"
                 },
                 {
                   "word": "il",
@@ -6586,7 +6586,7 @@ export const normaAct2: Act = {
                   "word": "consiglio",
                   "lemma": "consiglio",
                   "pos": "noun",
-                  "meaning": "counsel / council"
+                  "meaning": "prudence (counsel)"
                 },
                 {
                   "word": "è",
@@ -6610,14 +6610,14 @@ export const normaAct2: Act = {
             },
             {
               "id": "a2_s5_c13_l3",
-              "original": "Di verrà, che desto ei rieda",
+              "original": "Dì verrà, che desto ei rieda",
               "literal": "The day will come when it awakens",
               "tokens": [
                 {
-                  "word": "Di",
-                  "lemma": "di",
-                  "pos": "preposition",
-                  "meaning": "of / by"
+                  "word": "Dì",
+                  "lemma": "dì",
+                  "pos": "noun",
+                  "meaning": "day"
                 },
                 {
                   "word": "verrà",
@@ -6628,8 +6628,8 @@ export const normaAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "when"
                 },
                 {
                   "word": "desto",
@@ -6665,8 +6665,8 @@ export const normaAct2: Act = {
                 {
                   "word": "tremendo",
                   "lemma": "tremendo",
-                  "pos": "noun",
-                  "meaning": "tremendous / dreadful"
+                  "pos": "adjective",
+                  "meaning": "terrible"
                 },
                 {
                   "word": "a",
@@ -6715,7 +6715,7 @@ export const normaAct2: Act = {
                   "word": "consiglio",
                   "lemma": "consiglio",
                   "pos": "noun",
-                  "meaning": "counsel / council"
+                  "meaning": "prudence (counsel)"
                 },
                 {
                   "word": "il",
@@ -6807,7 +6807,7 @@ export const normaAct2: Act = {
                   "word": "fidanza",
                   "lemma": "fidanza",
                   "pos": "noun",
-                  "meaning": "trust, faith / safe-conduct"
+                  "meaning": "trust"
                 },
                 {
                   "word": "è",
@@ -6818,8 +6818,8 @@ export const normaAct2: Act = {
                 {
                   "word": "posta",
                   "lemma": "posta",
-                  "pos": "noun",
-                  "meaning": "mail, post / post office"
+                  "pos": "verb",
+                  "meaning": "placed"
                 },
                 {
                   "word": "in",
@@ -6855,8 +6855,8 @@ export const normaAct2: Act = {
                 {
                   "word": "pentito",
                   "lemma": "pentito",
-                  "pos": "noun",
-                  "meaning": "repented / contrite"
+                  "pos": "adjective",
+                  "meaning": "repentant"
                 }
               ]
             },
@@ -6899,8 +6899,8 @@ export const normaAct2: Act = {
                 {
                   "word": "tal",
                   "lemma": "tal",
-                  "pos": "noun",
-                  "meaning": "such a one / someone"
+                  "pos": "adjective",
+                  "meaning": "such (that)"
                 },
                 {
                   "word": "pensiero",
@@ -6936,8 +6936,8 @@ export const normaAct2: Act = {
                 {
                   "word": "nero",
                   "lemma": "nero",
-                  "pos": "noun",
-                  "meaning": "black / dark"
+                  "pos": "adjective",
+                  "meaning": "dark"
                 }
               ]
             },
@@ -6956,7 +6956,7 @@ export const normaAct2: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "my (to me)"
                 },
                 {
                   "word": "premea",
@@ -6968,13 +6968,13 @@ export const normaAct2: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "fronte",
                   "lemma": "fronte",
                   "pos": "noun",
-                  "meaning": "forehead / brow"
+                  "meaning": "brow (forehead)"
                 }
               ]
             },
@@ -6999,7 +6999,7 @@ export const normaAct2: Act = {
                   "word": "sol",
                   "lemma": "sol",
                   "pos": "noun",
-                  "meaning": "only / sun"
+                  "meaning": "sun"
                 },
                 {
                   "word": "m",
@@ -7054,7 +7054,7 @@ export const normaAct2: Act = {
                   "word": "dì",
                   "lemma": "dì",
                   "pos": "noun",
-                  "meaning": "day / say!"
+                  "meaning": "days"
                 }
               ]
             },
@@ -7073,7 +7073,7 @@ export const normaAct2: Act = {
                   "word": "dì",
                   "lemma": "dì",
                   "pos": "noun",
-                  "meaning": "day / say!"
+                  "meaning": "days"
                 },
                 {
                   "word": "felici",
@@ -7141,7 +7141,7 @@ export const normaAct2: Act = {
                   "word": "ardir",
                   "lemma": "ardire",
                   "pos": "noun",
-                  "meaning": "daring / boldness"
+                  "meaning": "courage (daring)"
                 }
               ]
             }
@@ -7184,8 +7184,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Lassa",
                   "lemma": "lassa",
-                  "pos": "noun",
-                  "meaning": "laisse, tirade / lead, leash"
+                  "pos": "interjection",
+                  "meaning": "wretched me"
                 }
               ]
             }
@@ -7203,14 +7203,14 @@ export const normaAct2: Act = {
                 {
                   "word": "Favella",
                   "lemma": "favella",
-                  "pos": "noun",
-                  "meaning": "speech / speech, utterance"
+                  "pos": "verb",
+                  "meaning": "speak"
                 },
                 {
                   "word": "Favella",
                   "lemma": "favella",
-                  "pos": "noun",
-                  "meaning": "speech / speech, utterance"
+                  "pos": "verb",
+                  "meaning": "speak"
                 }
               ]
             }
@@ -7229,7 +7229,7 @@ export const normaAct2: Act = {
                   "word": "Indarno",
                   "lemma": "indarno",
                   "pos": "adverb",
-                  "meaning": "in vain / fruitlessly"
+                  "meaning": "in vain"
                 },
                 {
                   "word": "parlò",
@@ -7290,7 +7290,7 @@ export const normaAct2: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "in (of)"
                 },
                 {
                   "word": "lei",
@@ -7301,8 +7301,8 @@ export const normaAct2: Act = {
                 {
                   "word": "dovea",
                   "lemma": "dovea",
-                  "pos": "noun",
-                  "meaning": "where"
+                  "pos": "verb",
+                  "meaning": "had to (poetic 'dovevo')"
                 }
               ]
             },
@@ -7315,7 +7315,7 @@ export const normaAct2: Act = {
                   "word": "Di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / from"
+                  "meaning": "from"
                 },
                 {
                   "word": "mano",
@@ -7364,7 +7364,7 @@ export const normaAct2: Act = {
                   "word": "dolore",
                   "lemma": "dolore",
                   "pos": "noun",
-                  "meaning": "pain / grief"
+                  "meaning": "grief"
                 }
               ]
             },
@@ -7388,8 +7388,8 @@ export const normaAct2: Act = {
                 {
                   "word": "empio",
                   "lemma": "empio",
-                  "pos": "adjective",
-                  "meaning": "impious, profane / cruel"
+                  "pos": "noun",
+                  "meaning": "wicked man"
                 },
                 {
                   "word": "ella",
@@ -7438,7 +7438,7 @@ export const normaAct2: Act = {
                   "word": "tempio",
                   "lemma": "tempio",
                   "pos": "noun",
-                  "meaning": "temple / temple"
+                  "meaning": "temple"
                 }
               ]
             },
@@ -7476,7 +7476,7 @@ export const normaAct2: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "profferir",
@@ -7487,14 +7487,14 @@ export const normaAct2: Act = {
                 {
                   "word": "suoi",
                   "lemma": "suoi",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "her"
                 },
                 {
                   "word": "voti",
                   "lemma": "votare",
-                  "pos": "verb",
-                  "meaning": "votes"
+                  "pos": "noun",
+                  "meaning": "vows"
                 }
               ]
             }
@@ -7555,8 +7555,8 @@ export const normaAct2: Act = {
                 {
                   "word": "giura",
                   "lemma": "giura",
-                  "pos": "noun",
-                  "meaning": "guild"
+                  "pos": "verb",
+                  "meaning": "swears"
                 }
               ]
             },
@@ -7569,7 +7569,7 @@ export const normaAct2: Act = {
                   "word": "Anco",
                   "lemma": "anco",
                   "pos": "adverb",
-                  "meaning": "also / even"
+                  "meaning": "even"
                 },
                 {
                   "word": "all",
@@ -7626,7 +7626,7 @@ export const normaAct2: Act = {
                   "word": "fellon",
                   "lemma": "fellone",
                   "pos": "noun",
-                  "meaning": "traitor, felon / scoundrel, villain"
+                  "meaning": "villain"
                 },
                 {
                   "word": "presume",
@@ -7651,7 +7651,7 @@ export const normaAct2: Act = {
                   "word": "previen",
                   "lemma": "prevenire",
                   "pos": "verb",
-                  "meaning": "prevent"
+                  "meaning": "forestalls"
                 },
                 {
                   "word": "mia",
@@ -7663,7 +7663,7 @@ export const normaAct2: Act = {
                   "word": "vendetta",
                   "lemma": "vendetta",
                   "pos": "noun",
-                  "meaning": "vengeance / revenge"
+                  "meaning": "vengeance"
                 }
               ]
             },
@@ -7767,7 +7767,7 @@ export const normaAct2: Act = {
                   "word": "bronzo",
                   "lemma": "bronzo",
                   "pos": "noun",
-                  "meaning": "bronze / bell, especially church bell"
+                  "meaning": "bronze (bell)"
                 },
                 {
                   "word": "del",
@@ -7829,7 +7829,7 @@ export const normaAct2: Act = {
                   "word": "scudo",
                   "lemma": "scudo",
                   "pos": "noun",
-                  "meaning": "crown / coin / shield"
+                  "meaning": "shield"
                 },
                 {
                   "word": "d",
@@ -7866,7 +7866,7 @@ export const normaAct2: Act = {
                   "word": "terra",
                   "lemma": "terra",
                   "pos": "noun",
-                  "meaning": "earth / ground"
+                  "meaning": "earth"
                 },
                 {
                   "word": "decreti",
@@ -7877,8 +7877,8 @@ export const normaAct2: Act = {
                 {
                   "word": "intima",
                   "lemma": "intimo",
-                  "pos": "adjective",
-                  "meaning": "intimate"
+                  "pos": "verb",
+                  "meaning": "proclaims"
                 }
               ]
             }
@@ -7909,7 +7909,7 @@ export const normaAct2: Act = {
                   "word": "sterminio",
                   "lemma": "sterminio",
                   "pos": "noun",
-                  "meaning": "extermination, eradication / an enormous amount or quantity"
+                  "meaning": "extermination"
                 }
               ]
             }
@@ -7928,7 +7928,7 @@ export const normaAct2: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "on"
                 },
                 {
                   "word": "noi",
@@ -7939,14 +7939,14 @@ export const normaAct2: Act = {
                 {
                   "word": "pur",
                   "lemma": "pur",
-                  "pos": "noun",
-                  "meaning": "even / yet / alas"
+                  "pos": "adverb",
+                  "meaning": "just"
                 },
                 {
                   "word": "dianzi",
                   "lemma": "dianzi",
-                  "pos": "noun",
-                  "meaning": "just now / a moment ago"
+                  "pos": "adverb",
+                  "meaning": "just now"
                 },
                 {
                   "word": "pace",
@@ -7976,8 +7976,8 @@ export const normaAct2: Act = {
                 {
                   "word": "pel",
                   "lemma": "pel",
-                  "pos": "noun",
-                  "meaning": "hair / skin"
+                  "pos": "preposition",
+                  "meaning": "by the (per il)"
                 },
                 {
                   "word": "tuo",
@@ -8039,7 +8039,7 @@ export const normaAct2: Act = {
                   "word": "furore",
                   "lemma": "furore",
                   "pos": "noun",
-                  "meaning": "fury, violence / frenzy"
+                  "meaning": "fury"
                 },
                 {
                   "word": "e",
@@ -8088,7 +8088,7 @@ export const normaAct2: Act = {
                   "word": "alzate",
                   "lemma": "alzare",
                   "pos": "verb",
-                  "meaning": "get up"
+                  "meaning": "raise"
                 },
                 {
                   "word": "o",
@@ -8144,7 +8144,7 @@ export const normaAct2: Act = {
                   "word": "Vendetta",
                   "lemma": "vendetta",
                   "pos": "noun",
-                  "meaning": "vengeance / revenge"
+                  "meaning": "vengeance"
                 }
               ]
             },
@@ -8256,8 +8256,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Qual",
                   "lemma": "qual",
-                  "pos": "noun",
-                  "meaning": "what / which"
+                  "pos": "adverb",
+                  "meaning": "like"
                 },
                 {
                   "word": "sul",
@@ -8318,7 +8318,7 @@ export const normaAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "cader",
@@ -8361,7 +8361,7 @@ export const normaAct2: Act = {
                   "word": "scuri",
                   "lemma": "scure",
                   "pos": "noun",
-                  "meaning": "dark"
+                  "meaning": "axes"
                 }
               ]
             },
@@ -8386,7 +8386,7 @@ export const normaAct2: Act = {
                   "word": "tronco",
                   "lemma": "tronco",
                   "pos": "noun",
-                  "meaning": "trunk / severed"
+                  "meaning": "haft (handle)"
                 },
                 {
                   "word": "bagnate",
@@ -8397,8 +8397,8 @@ export const normaAct2: Act = {
                 {
                   "word": "ne",
                   "lemma": "ne",
-                  "pos": "noun",
-                  "meaning": "of-it / of-them"
+                  "pos": "pronoun",
+                  "meaning": "with it"
                 },
                 {
                   "word": "son",
@@ -8478,7 +8478,7 @@ export const normaAct2: Act = {
                   "word": "funebre",
                   "lemma": "funebre",
                   "pos": "adjective",
-                  "meaning": "funeral / funereal, mournful"
+                  "meaning": "funereal"
                 },
                 {
                   "word": "suon",
@@ -8509,13 +8509,13 @@ export const normaAct2: Act = {
                   "word": "sterminio",
                   "lemma": "sterminio",
                   "pos": "noun",
-                  "meaning": "extermination, eradication / an enormous amount or quantity"
+                  "meaning": "extermination"
                 },
                 {
                   "word": "vendetta",
                   "lemma": "vendetta",
                   "pos": "noun",
-                  "meaning": "vengeance / revenge"
+                  "meaning": "vengeance"
                 }
               ]
             },
@@ -8540,7 +8540,7 @@ export const normaAct2: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself (passive)"
                 },
                 {
                   "word": "compie",
@@ -8577,7 +8577,7 @@ export const normaAct2: Act = {
                   "word": "biade",
                   "lemma": "biada",
                   "pos": "noun",
-                  "meaning": "fodder"
+                  "meaning": "grain"
                 },
                 {
                   "word": "da",
@@ -8607,14 +8607,14 @@ export const normaAct2: Act = {
                 {
                   "word": "Son",
                   "lemma": "son",
-                  "pos": "noun",
-                  "meaning": "am / are"
+                  "pos": "verb",
+                  "meaning": "have (are)"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "Roma",
@@ -8650,8 +8650,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Tronchi",
                   "lemma": "tronco",
-                  "pos": "noun",
-                  "meaning": "Logs"
+                  "pos": "adjective",
+                  "meaning": "clipped (severed)"
                 },
                 {
                   "word": "i",
@@ -8675,13 +8675,13 @@ export const normaAct2: Act = {
                   "word": "gli",
                   "lemma": "gli",
                   "pos": "particle",
-                  "meaning": "to-him / the"
+                  "meaning": "the"
                 },
                 {
                   "word": "artigli",
                   "lemma": "artigli",
                   "pos": "noun",
-                  "meaning": "claws / talons"
+                  "meaning": "talons"
                 }
               ]
             },
@@ -8693,14 +8693,14 @@ export const normaAct2: Act = {
                 {
                   "word": "Abbattuta",
                   "lemma": "abbattuta",
-                  "pos": "noun",
-                  "meaning": "synonym of abbattimento"
+                  "pos": "verb",
+                  "meaning": "struck down"
                 },
                 {
                   "word": "ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "interjection",
+                  "meaning": "look (here is)"
                 },
                 {
                   "word": "l",
@@ -8712,7 +8712,7 @@ export const normaAct2: Act = {
                   "word": "aquila",
                   "lemma": "aquila",
                   "pos": "noun",
-                  "meaning": "eagle / eagle"
+                  "meaning": "eagle"
                 },
                 {
                   "word": "al",
@@ -8724,7 +8724,7 @@ export const normaAct2: Act = {
                   "word": "suol",
                   "lemma": "suol",
                   "pos": "noun",
-                  "meaning": "soil / ground / is wont"
+                  "meaning": "ground"
                 }
               ]
             },
@@ -8743,7 +8743,7 @@ export const normaAct2: Act = {
                   "word": "mirare",
                   "lemma": "mirare",
                   "pos": "verb",
-                  "meaning": "to aim, to take aim, to sight, to point"
+                  "meaning": "to behold (see)"
                 },
                 {
                   "word": "il",
@@ -8779,8 +8779,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "interjection",
+                  "meaning": "look (here is)"
                 },
                 {
                   "word": "il",
@@ -8810,7 +8810,7 @@ export const normaAct2: Act = {
                   "word": "raggio",
                   "lemma": "raggio",
                   "pos": "noun",
-                  "meaning": "ray / beam of light"
+                  "meaning": "ray"
                 },
                 {
                   "word": "di",
@@ -8822,7 +8822,7 @@ export const normaAct2: Act = {
                   "word": "sol",
                   "lemma": "sol",
                   "pos": "noun",
-                  "meaning": "only / sun"
+                  "meaning": "sun"
                 }
               ]
             }
@@ -8963,8 +8963,8 @@ export const normaAct2: Act = {
                 {
                   "word": "tremendo",
                   "lemma": "tremendo",
-                  "pos": "noun",
-                  "meaning": "tremendous / dreadful"
+                  "pos": "adjective",
+                  "meaning": "dreadful"
                 }
               ]
             },
@@ -8977,7 +8977,7 @@ export const normaAct2: Act = {
                   "word": "Di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "vittime",
@@ -8989,7 +8989,7 @@ export const normaAct2: Act = {
                   "word": "mancò",
                   "lemma": "mancare",
                   "pos": "verb",
-                  "meaning": "missed"
+                  "meaning": "lacked"
                 }
               ]
             },
@@ -9014,7 +9014,7 @@ export const normaAct2: Act = {
                   "word": "tumulto",
                   "lemma": "tumulto",
                   "pos": "noun",
-                  "meaning": "commotion, uproar / turmoil, tumult"
+                  "meaning": "uproar"
                 }
               ]
             }
@@ -9056,13 +9056,13 @@ export const normaAct2: Act = {
                   "word": "tempio",
                   "lemma": "tempio",
                   "pos": "noun",
-                  "meaning": "temple / temple"
+                  "meaning": "temple"
                 },
                 {
                   "word": "insulto",
                   "lemma": "insulto",
                   "pos": "noun",
-                  "meaning": "insult, abuse, slur / insult"
+                  "meaning": "outrage (insult)"
                 }
               ]
             },
@@ -9074,20 +9074,20 @@ export const normaAct2: Act = {
                 {
                   "word": "Fece",
                   "lemma": "fece",
-                  "pos": "noun",
-                  "meaning": "did / made"
+                  "pos": "verb",
+                  "meaning": "committed (made)"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "Romano",
                   "lemma": "romano",
-                  "pos": "adjective",
-                  "meaning": "Roman / Roman Catholic"
+                  "pos": "noun",
+                  "meaning": "Roman"
                 }
               ]
             },
@@ -9112,7 +9112,7 @@ export const normaAct2: Act = {
                   "word": "chiostra",
                   "lemma": "chiostra",
                   "pos": "noun",
-                  "meaning": "circle, ring / enclosure"
+                  "meaning": "cloister"
                 }
               ]
             },
@@ -9154,8 +9154,8 @@ export const normaAct2: Act = {
                 {
                   "word": "colto",
                   "lemma": "colto",
-                  "pos": "noun",
-                  "meaning": "caught / cultured"
+                  "pos": "verb",
+                  "meaning": "caught"
                 }
               ]
             }
@@ -9179,8 +9179,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Romano",
                   "lemma": "romano",
-                  "pos": "adjective",
-                  "meaning": "Roman / Roman Catholic"
+                  "pos": "noun",
+                  "meaning": "Roman"
                 }
               ]
             }
@@ -9204,8 +9204,8 @@ export const normaAct2: Act = {
                 {
                   "word": "ascolto",
                   "lemma": "ascolto",
-                  "pos": "noun",
-                  "meaning": "listening / reception"
+                  "pos": "verb",
+                  "meaning": "I hear"
                 },
                 {
                   "word": "Se",
@@ -9216,8 +9216,8 @@ export const normaAct2: Act = {
                 {
                   "word": "mai",
                   "lemma": "mai",
-                  "pos": "noun",
-                  "meaning": "never / ever"
+                  "pos": "adverb",
+                  "meaning": "ever"
                 },
                 {
                   "word": "foss'egli",
@@ -9259,8 +9259,8 @@ export const normaAct2: Act = {
                 {
                   "word": "tratto",
                   "lemma": "tratto",
-                  "pos": "noun",
-                  "meaning": "stroke / manner / pulled"
+                  "pos": "verb",
+                  "meaning": "brought (led)"
                 }
               ]
             }
@@ -9294,7 +9294,7 @@ export const normaAct2: Act = {
                   "word": "desso",
                   "lemma": "desso",
                   "pos": "pronoun",
-                  "meaning": "now"
+                  "meaning": "he himself"
                 }
               ]
             }
@@ -9418,7 +9418,7 @@ export const normaAct2: Act = {
                   "word": "violar",
                   "lemma": "violare",
                   "pos": "verb",
-                  "meaning": "to break, violate, infringe, profane, run afoul of / to rape"
+                  "meaning": "to violate"
                 },
                 {
                   "word": "queste",
@@ -9497,8 +9497,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Ferisci",
                   "lemma": "ferisci",
-                  "pos": "noun",
-                  "meaning": "strike! / wound!"
+                  "pos": "verb",
+                  "meaning": "strike"
                 },
                 {
                   "word": "Ma",
@@ -9549,7 +9549,7 @@ export const normaAct2: Act = {
                   "word": "deggio",
                   "lemma": "deggio",
                   "pos": "verb",
-                  "meaning": "I deggio"
+                  "meaning": "I must (poetic 'devo')"
                 }
               ]
             },
@@ -9586,8 +9586,8 @@ export const normaAct2: Act = {
                 {
                   "word": "veggio",
                   "lemma": "veggio",
-                  "pos": "noun",
-                  "meaning": "hot water bottle"
+                  "pos": "verb",
+                  "meaning": "I see (poetic 'vedo')"
                 },
                 {
                   "word": "Norma",
@@ -9655,7 +9655,7 @@ export const normaAct2: Act = {
                   "word": "impugna",
                   "lemma": "impugnare",
                   "pos": "verb",
-                  "meaning": "challenge"
+                  "meaning": "grasp"
                 }
               ]
             },
@@ -9707,7 +9707,7 @@ export const normaAct2: Act = {
                   "word": "Feriam",
                   "lemma": "ferire",
                   "pos": "verb",
-                  "meaning": "Weekday"
+                  "meaning": "let me strike"
                 }
               ]
             },
@@ -9843,8 +9843,8 @@ export const normaAct2: Act = {
                 {
                   "word": "sentir",
                   "lemma": "sentire",
-                  "pos": "noun",
-                  "meaning": "to feel / hear"
+                  "pos": "verb",
+                  "meaning": "to feel"
                 },
                 {
                   "word": "pietà",
@@ -9868,8 +9868,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Ferisci",
                   "lemma": "ferisci",
-                  "pos": "noun",
-                  "meaning": "strike! / wound!"
+                  "pos": "verb",
+                  "meaning": "strike"
                 }
               ]
             }
@@ -9894,7 +9894,7 @@ export const normaAct2: Act = {
                   "word": "deggio",
                   "lemma": "deggio",
                   "pos": "verb",
-                  "meaning": "I deggio"
+                  "meaning": "I must (poetic 'devo')"
                 },
                 {
                   "word": "interrogarlo",
@@ -9962,7 +9962,7 @@ export const normaAct2: Act = {
                   "word": "ministra",
                   "lemma": "ministro",
                   "pos": "noun",
-                  "meaning": "female equivalent of ministro"
+                  "meaning": "minister (priestess)"
                 }
               ]
             },
@@ -9974,8 +9974,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "pronoun",
+                  "meaning": "who"
                 },
                 {
                   "word": "il",
@@ -10005,13 +10005,13 @@ export const normaAct2: Act = {
                   "word": "fallo",
                   "lemma": "fallo",
                   "pos": "noun",
-                  "meaning": "fault / sin / do it"
+                  "meaning": "sin (crime)"
                 },
                 {
                   "word": "estremo",
                   "lemma": "estremo",
                   "pos": "adjective",
-                  "meaning": "extreme,  utmost,  farthest, terminal,  outermost / drastic"
+                  "meaning": "extreme"
                 }
               ]
             },
@@ -10035,8 +10035,8 @@ export const normaAct2: Act = {
                 {
                   "word": "poco",
                   "lemma": "poco",
-                  "pos": "noun",
-                  "meaning": "little / few"
+                  "pos": "adverb",
+                  "meaning": "a moment (a little)"
                 }
               ]
             }
@@ -10093,8 +10093,8 @@ export const normaAct2: Act = {
                 {
                   "word": "fremo",
                   "lemma": "fremo",
-                  "pos": "noun",
-                  "meaning": "I quiver / shudder"
+                  "pos": "verb",
+                  "meaning": "I rage"
                 }
               ]
             }
@@ -10139,8 +10139,8 @@ export const normaAct2: Act = {
                 {
                   "word": "alfin",
                   "lemma": "alfin",
-                  "pos": "noun",
-                  "meaning": "at last / finally"
+                  "pos": "adverb",
+                  "meaning": "at last"
                 },
                 {
                   "word": "tu",
@@ -10172,7 +10172,7 @@ export const normaAct2: Act = {
                   "word": "potria",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "could / might"
+                  "meaning": "could (poetic 'potrebbe')"
                 },
                 {
                   "word": "spezzar",
@@ -10208,8 +10208,8 @@ export const normaAct2: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "posso",
@@ -10239,14 +10239,14 @@ export const normaAct2: Act = {
                 {
                   "word": "nol",
                   "lemma": "non lo",
-                  "pos": "particle",
-                  "meaning": "not it / not him (non + lo)"
+                  "pos": "pronoun",
+                  "meaning": "not it (non lo)"
                 },
                 {
                   "word": "dei",
                   "lemma": "dei",
-                  "pos": "noun",
-                  "meaning": "of-the"
+                  "pos": "verb",
+                  "meaning": "must (poetic 'devi')"
                 }
               ]
             }
@@ -10270,8 +10270,8 @@ export const normaAct2: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "voglio",
@@ -10326,8 +10326,8 @@ export const normaAct2: Act = {
                 {
                   "word": "odi",
                   "lemma": "odi",
-                  "pos": "noun",
-                  "meaning": "hearest"
+                  "pos": "verb",
+                  "meaning": "listen"
                 }
               ]
             },
@@ -10339,8 +10339,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Pel",
                   "lemma": "pel",
-                  "pos": "noun",
-                  "meaning": "hair / skin"
+                  "pos": "preposition",
+                  "meaning": "by the (per il)"
                 },
                 {
                   "word": "tuo",
@@ -10357,8 +10357,8 @@ export const normaAct2: Act = {
                 {
                   "word": "pei",
                   "lemma": "pei",
-                  "pos": "verb",
-                  "meaning": "for the / through the"
+                  "pos": "preposition",
+                  "meaning": "by the (per i)"
                 },
                 {
                   "word": "figli",
@@ -10388,8 +10388,8 @@ export const normaAct2: Act = {
                 {
                   "word": "dei",
                   "lemma": "dei",
-                  "pos": "noun",
-                  "meaning": "of-the"
+                  "pos": "verb",
+                  "meaning": "must (poetic 'devi')"
                 },
                 {
                   "word": "che",
@@ -10413,13 +10413,13 @@ export const normaAct2: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "on"
                 },
                 {
                   "word": "poi",
                   "lemma": "poi",
-                  "pos": "noun",
-                  "meaning": "then / later"
+                  "pos": "adverb",
+                  "meaning": "now on"
                 }
               ]
             },
@@ -10468,14 +10468,14 @@ export const normaAct2: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
+                  "pos": "pronoun",
+                  "meaning": "her"
                 },
                 {
                   "word": "torrai",
                   "lemma": "torrai",
-                  "pos": "noun",
-                  "meaning": "I'll take it"
+                  "pos": "verb",
+                  "meaning": "you will take (from 'togliere')"
                 }
               ]
             },
@@ -10494,7 +10494,7 @@ export const normaAct2: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "vita",
@@ -10512,13 +10512,13 @@ export const normaAct2: Act = {
                   "word": "ti",
                   "lemma": "ti",
                   "pos": "pronoun",
-                  "meaning": "you / to-you"
+                  "meaning": "to you"
                 },
                 {
                   "word": "perdono",
                   "lemma": "perdono",
-                  "pos": "noun",
-                  "meaning": "lose"
+                  "pos": "verb",
+                  "meaning": "I spare (forgive)"
                 }
               ]
             },
@@ -10567,8 +10567,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Giura",
                   "lemma": "giura",
-                  "pos": "noun",
-                  "meaning": "guild"
+                  "pos": "verb",
+                  "meaning": "swear"
                 }
               ]
             }
@@ -10592,14 +10592,14 @@ export const normaAct2: Act = {
                 {
                   "word": "Si",
                   "lemma": "si",
-                  "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "pos": "adverb",
+                  "meaning": "so (poetic 'sì')"
                 },
                 {
                   "word": "vil",
                   "lemma": "vil",
-                  "pos": "noun",
-                  "meaning": "vile / coward"
+                  "pos": "adjective",
+                  "meaning": "vile"
                 },
                 {
                   "word": "non",
@@ -10629,14 +10629,14 @@ export const normaAct2: Act = {
                 {
                   "word": "Giura",
                   "lemma": "giura",
-                  "pos": "noun",
-                  "meaning": "guild"
+                  "pos": "verb",
+                  "meaning": "swear"
                 },
                 {
                   "word": "giura",
                   "lemma": "giura",
-                  "pos": "noun",
-                  "meaning": "guild"
+                  "pos": "verb",
+                  "meaning": "swear"
                 }
               ]
             }
@@ -10660,8 +10660,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Pria",
                   "lemma": "pria",
-                  "pos": "noun",
-                  "meaning": "before / first"
+                  "pos": "adverb",
+                  "meaning": "sooner (before)"
                 },
                 {
                   "word": "morrò",
@@ -10722,7 +10722,7 @@ export const normaAct2: Act = {
                   "word": "furore",
                   "lemma": "furore",
                   "pos": "noun",
-                  "meaning": "fury, violence / frenzy"
+                  "meaning": "fury"
                 }
               ]
             },
@@ -10765,8 +10765,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Ch",
                   "lemma": "ch",
-                  "pos": "noun",
-                  "meaning": "that / which"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "ei",
@@ -10778,7 +10778,7 @@ export const normaAct2: Act = {
                   "word": "piombi",
                   "lemma": "piombare",
                   "pos": "verb",
-                  "meaning": "leads"
+                  "meaning": "falls (plunges)"
                 },
                 {
                   "word": "attendo",
@@ -10900,8 +10900,8 @@ export const normaAct2: Act = {
                 {
                   "word": "intendo",
                   "lemma": "intendo",
-                  "pos": "noun",
-                  "meaning": "I understand / intend"
+                  "pos": "verb",
+                  "meaning": "do I hear"
                 }
               ]
             }
@@ -10932,7 +10932,7 @@ export const normaAct2: Act = {
                   "word": "alzai",
                   "lemma": "alzare",
                   "pos": "verb",
-                  "meaning": "I got up"
+                  "meaning": "I raised"
                 },
                 {
                   "word": "la",
@@ -10944,7 +10944,7 @@ export const normaAct2: Act = {
                   "word": "punta",
                   "lemma": "punta",
                   "pos": "noun",
-                  "meaning": "point, head, tip, top, peak, end / toe"
+                  "meaning": "point"
                 }
               ]
             },
@@ -10956,14 +10956,14 @@ export const normaAct2: Act = {
                 {
                   "word": "Vedi",
                   "lemma": "vedi",
-                  "pos": "noun",
-                  "meaning": "seest"
+                  "pos": "verb",
+                  "meaning": "see"
                 },
                 {
                   "word": "vedi",
                   "lemma": "vedi",
-                  "pos": "noun",
-                  "meaning": "seest"
+                  "pos": "verb",
+                  "meaning": "see"
                 },
                 {
                   "word": "a",
@@ -10980,14 +10980,14 @@ export const normaAct2: Act = {
                 {
                   "word": "son",
                   "lemma": "son",
-                  "pos": "noun",
-                  "meaning": "am / are"
+                  "pos": "verb",
+                  "meaning": "I have (am)"
                 },
                 {
                   "word": "giunta",
                   "lemma": "giunta",
-                  "pos": "noun",
-                  "meaning": "arrived / addition"
+                  "pos": "verb",
+                  "meaning": "come (arrived)"
                 }
               ]
             },
@@ -11017,8 +11017,8 @@ export const normaAct2: Act = {
                 {
                   "word": "tosto",
                   "lemma": "tosto",
-                  "pos": "noun",
-                  "meaning": "soon / quick"
+                  "pos": "adverb",
+                  "meaning": "soon"
                 },
                 {
                   "word": "adesso",
@@ -11037,7 +11037,7 @@ export const normaAct2: Act = {
                   "word": "Consumar",
                   "lemma": "consumare",
                   "pos": "verb",
-                  "meaning": "to consume, use, use up, wear out, burn"
+                  "meaning": "to carry out"
                 },
                 {
                   "word": "potrei",
@@ -11055,7 +11055,7 @@ export const normaAct2: Act = {
                   "word": "eccesso",
                   "lemma": "eccesso",
                   "pos": "noun",
-                  "meaning": "excess, surplus / glut"
+                  "meaning": "deed (excess)"
                 }
               ]
             },
@@ -11068,7 +11068,7 @@ export const normaAct2: Act = {
                   "word": "Un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "one"
                 },
                 {
                   "word": "istante",
@@ -11111,7 +11111,7 @@ export const normaAct2: Act = {
                   "word": "Mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "myself"
                 },
                 {
                   "word": "poss'io",
@@ -11160,7 +11160,7 @@ export const normaAct2: Act = {
                   "word": "sen",
                   "lemma": "sen",
                   "pos": "noun",
-                  "meaning": "breast / bosom (or se ne)"
+                  "meaning": "breast"
                 },
                 {
                   "word": "del",
@@ -11202,14 +11202,14 @@ export const normaAct2: Act = {
                 {
                   "word": "dei",
                   "lemma": "dei",
-                  "pos": "noun",
-                  "meaning": "of-the"
+                  "pos": "verb",
+                  "meaning": "must (poetic 'devi')"
                 },
                 {
                   "word": "vibrar",
                   "lemma": "vibrare",
                   "pos": "verb",
-                  "meaning": "to vibrate / to rattle"
+                  "meaning": "to plunge (thrust)"
                 }
               ]
             },
@@ -11283,14 +11283,14 @@ export const normaAct2: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "let (that)"
                 },
                 {
                   "word": "spento",
                   "lemma": "spegnere",
-                  "pos": "verb",
-                  "meaning": "extinguished / blown out"
+                  "pos": "adjective",
+                  "meaning": "dead (extinguished)"
                 },
                 {
                   "word": "cada",
@@ -11307,8 +11307,8 @@ export const normaAct2: Act = {
                 {
                   "word": "solo",
                   "lemma": "solo",
-                  "pos": "adverb",
-                  "meaning": "only / alone"
+                  "pos": "adjective",
+                  "meaning": "alone"
                 }
               ]
             }
@@ -11326,8 +11326,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Solo",
                   "lemma": "solo",
-                  "pos": "adverb",
-                  "meaning": "only / alone"
+                  "pos": "adjective",
+                  "meaning": "alone"
                 },
                 {
                   "word": "Tutti",
@@ -11358,7 +11358,7 @@ export const normaAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "by"
                 },
                 {
                   "word": "cento",
@@ -11370,7 +11370,7 @@ export const normaAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "by"
                 },
                 {
                   "word": "cento",
@@ -11464,7 +11464,7 @@ export const normaAct2: Act = {
                   "word": "Infedele",
                   "lemma": "infedele",
                   "pos": "adjective",
-                  "meaning": "unfaithful, faithless, false / unfaithful, adulterous"
+                  "meaning": "unfaithful"
                 },
                 {
                   "word": "a",
@@ -11475,14 +11475,14 @@ export const normaAct2: Act = {
                 {
                   "word": "suoi",
                   "lemma": "suoi",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "her"
                 },
                 {
                   "word": "voti",
                   "lemma": "votare",
-                  "pos": "verb",
-                  "meaning": "votes"
+                  "pos": "noun",
+                  "meaning": "vows"
                 }
               ]
             }
@@ -11600,13 +11600,13 @@ export const normaAct2: Act = {
                   "word": "Ti",
                   "lemma": "ti",
                   "pos": "pronoun",
-                  "meaning": "you / to-you"
+                  "meaning": "yourself (to you)"
                 },
                 {
                   "word": "prendi",
                   "lemma": "prendi",
-                  "pos": "noun",
-                  "meaning": "takest"
+                  "pos": "verb",
+                  "meaning": "take"
                 },
                 {
                   "word": "la",
@@ -11643,7 +11643,7 @@ export const normaAct2: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "on"
                 },
                 {
                   "word": "lei",
@@ -11655,7 +11655,7 @@ export const normaAct2: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "on"
                 },
                 {
                   "word": "lei",
@@ -11705,7 +11705,7 @@ export const normaAct2: Act = {
                   "word": "Indegno",
                   "lemma": "indegno",
                   "pos": "adjective",
-                  "meaning": "unworthy, undeserving / disgusting, despicable"
+                  "meaning": "unworthy"
                 },
                 {
                   "word": "È",
@@ -11828,19 +11828,19 @@ export const normaAct2: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "myself"
                 },
                 {
                   "word": "pasco",
                   "lemma": "pasco",
-                  "pos": "noun",
-                  "meaning": "pasture / feeding"
+                  "pos": "verb",
+                  "meaning": "I feast"
                 },
                 {
                   "word": "ne",
                   "lemma": "ne",
-                  "pos": "noun",
-                  "meaning": "of-it / of-them"
+                  "pos": "preposition",
+                  "meaning": "on (in the)"
                 },
                 {
                   "word": "tuoi",
@@ -11877,7 +11877,7 @@ export const normaAct2: Act = {
                   "word": "duol",
                   "lemma": "duolo",
                   "pos": "noun",
-                  "meaning": "sorrow / grief / pain"
+                  "meaning": "grief"
                 },
                 {
                   "word": "del",
@@ -11956,14 +11956,14 @@ export const normaAct2: Act = {
                 {
                   "word": "par",
                   "lemma": "par",
-                  "pos": "preposition",
-                  "meaning": "seems / appears / equal"
+                  "pos": "adjective",
+                  "meaning": "equal (like)"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "me",
@@ -12074,7 +12074,7 @@ export const normaAct2: Act = {
                   "word": "In",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "on"
                 },
                 {
                   "word": "me",
@@ -12104,7 +12104,7 @@ export const normaAct2: Act = {
                   "word": "furore",
                   "lemma": "furore",
                   "pos": "noun",
-                  "meaning": "fury, violence / frenzy"
+                  "meaning": "fury"
                 }
               ]
             },
@@ -12197,19 +12197,19 @@ export const normaAct2: Act = {
                   "word": "sveni",
                   "lemma": "svenare",
                   "pos": "verb",
-                  "meaning": "faint"
+                  "meaning": "kill myself (from 'svenarsi')"
                 },
                 {
                   "word": "innanzi",
                   "lemma": "innanzi",
-                  "pos": "noun",
-                  "meaning": "before / forward"
+                  "pos": "adverb",
+                  "meaning": "before"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "te",
@@ -12425,7 +12425,7 @@ export const normaAct2: Act = {
                   "word": "In",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "on"
                 },
                 {
                   "word": "me",
@@ -12455,7 +12455,7 @@ export const normaAct2: Act = {
                   "word": "furore",
                   "lemma": "furore",
                   "pos": "noun",
-                  "meaning": "fury, violence / frenzy"
+                  "meaning": "fury"
                 }
               ]
             },
@@ -12517,7 +12517,7 @@ export const normaAct2: Act = {
                   "word": "pasco",
                   "lemma": "pascere",
                   "pos": "verb",
-                  "meaning": "I feast / feed (1st sg. pres.)"
+                  "meaning": "I feast"
                 },
                 {
                   "word": "ne",
@@ -12535,7 +12535,7 @@ export const normaAct2: Act = {
                   "word": "sguardi",
                   "lemma": "sguardo",
                   "pos": "noun",
-                  "meaning": "looks / glances"
+                  "meaning": "glances"
                 }
               ]
             },
@@ -12548,7 +12548,7 @@ export const normaAct2: Act = {
                   "word": "del",
                   "lemma": "del",
                   "pos": "preposition",
-                  "meaning": "of / for the"
+                  "meaning": "with the"
                 },
                 {
                   "word": "tuo",
@@ -12560,13 +12560,13 @@ export const normaAct2: Act = {
                   "word": "pene",
                   "lemma": "pena",
                   "pos": "noun",
-                  "meaning": "pains / punishments"
+                  "meaning": "suffering"
                 },
                 {
                   "word": "omai",
                   "lemma": "omai",
                   "pos": "adverb",
-                  "meaning": "now / by now (poetic)"
+                  "meaning": "now"
                 },
                 {
                   "word": "son",
@@ -12578,7 +12578,7 @@ export const normaAct2: Act = {
                   "word": "paga",
                   "lemma": "pago",
                   "pos": "adjective",
-                  "meaning": "satisfied / content"
+                  "meaning": "satisfied"
                 }
               ]
             },
@@ -12597,7 +12597,7 @@ export const normaAct2: Act = {
                   "word": "ardir",
                   "lemma": "ardire",
                   "pos": "noun",
-                  "meaning": "boldness / courage"
+                  "meaning": "daring"
                 },
                 {
                   "word": "mio",
@@ -12615,7 +12615,7 @@ export const normaAct2: Act = {
                   "word": "renda",
                   "lemma": "rendere",
                   "pos": "verb",
-                  "meaning": "make / render (3rd sg. subj.)"
+                  "meaning": "make (render)"
                 },
                 {
                   "word": "pago",
@@ -12652,7 +12652,7 @@ export const normaAct2: Act = {
                   "word": "par",
                   "lemma": "pari",
                   "pos": "adjective",
-                  "meaning": "equal / like"
+                  "meaning": "equal"
                 },
                 {
                   "word": "di",
@@ -12713,7 +12713,7 @@ export const normaAct2: Act = {
                   "word": "dolore",
                   "lemma": "dolore",
                   "pos": "noun",
-                  "meaning": "pain / grief"
+                  "meaning": "grief"
                 }
               ]
             },
@@ -12725,8 +12725,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Ch",
                   "lemma": "ch",
-                  "pos": "noun",
-                  "meaning": "that / which"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "io",
@@ -12744,19 +12744,19 @@ export const normaAct2: Act = {
                   "word": "sveni",
                   "lemma": "svenare",
                   "pos": "verb",
-                  "meaning": "faint"
+                  "meaning": "kill myself (from 'svenarsi')"
                 },
                 {
                   "word": "innanzi",
                   "lemma": "innanzi",
-                  "pos": "noun",
-                  "meaning": "before / forward"
+                  "pos": "adverb",
+                  "meaning": "before"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "te",
@@ -12874,7 +12874,7 @@ export const normaAct2: Act = {
                   "word": "Olà",
                   "lemma": "olà",
                   "pos": "interjection",
-                  "meaning": "hallo! / hey!"
+                  "meaning": "ho there"
                 },
                 {
                   "word": "ministri",
@@ -12944,8 +12944,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Nuova",
                   "lemma": "nuova",
-                  "pos": "noun",
-                  "meaning": "news"
+                  "pos": "adjective",
+                  "meaning": "new"
                 },
                 {
                   "word": "vittima",
@@ -12982,7 +12982,7 @@ export const normaAct2: Act = {
                   "word": "spergiura",
                   "lemma": "spergiuro",
                   "pos": "adjective",
-                  "meaning": "perjures himself"
+                  "meaning": "perjured"
                 },
                 {
                   "word": "sacerdotessa",
@@ -13012,8 +13012,8 @@ export const normaAct2: Act = {
                 {
                   "word": "voti",
                   "lemma": "votare",
-                  "pos": "verb",
-                  "meaning": "votes"
+                  "pos": "noun",
+                  "meaning": "vows"
                 },
                 {
                   "word": "infranse",
@@ -13032,7 +13032,7 @@ export const normaAct2: Act = {
                   "word": "Tradì",
                   "lemma": "tradire",
                   "pos": "verb",
-                  "meaning": "He cheated"
+                  "meaning": "betrayed"
                 },
                 {
                   "word": "la",
@@ -13112,7 +13112,7 @@ export const normaAct2: Act = {
                   "word": "delitto",
                   "lemma": "delitto",
                   "pos": "noun",
-                  "meaning": "crime, offence/offense, felony, misdemeanour"
+                  "meaning": "crime"
                 },
                 {
                   "word": "O",
@@ -13124,7 +13124,7 @@ export const normaAct2: Act = {
                   "word": "furor",
                   "lemma": "furor",
                   "pos": "noun",
-                  "meaning": "fury / rage"
+                  "meaning": "fury"
                 }
               ]
             },
@@ -13143,7 +13143,7 @@ export const normaAct2: Act = {
                   "word": "fa",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "does / makes"
+                  "meaning": "make"
                 },
                 {
                   "word": "palese",
@@ -13186,7 +13186,7 @@ export const normaAct2: Act = {
                   "word": "rogo",
                   "lemma": "rogo",
                   "pos": "noun",
-                  "meaning": "pyre / bonfire; any great fire"
+                  "meaning": "pyre"
                 }
               ]
             }
@@ -13223,7 +13223,7 @@ export const normaAct2: Act = {
                   "word": "prego",
                   "lemma": "pregare",
                   "pos": "verb",
-                  "meaning": "you're welcome / please / I pray"
+                  "meaning": "I beg"
                 }
               ]
             },
@@ -13304,8 +13304,8 @@ export const normaAct2: Act = {
                 {
                   "word": "rea",
                   "lemma": "rea",
-                  "pos": "noun",
-                  "meaning": "guilty / wicked (fem.)"
+                  "pos": "adjective",
+                  "meaning": "guilty (fem.)"
                 },
                 {
                   "word": "l",
@@ -13323,7 +13323,7 @@ export const normaAct2: Act = {
                   "word": "accusar",
                   "lemma": "accusare",
                   "pos": "verb",
-                  "meaning": "to accuse / to blame"
+                  "meaning": "accuse"
                 }
               ]
             },
@@ -13342,7 +13342,7 @@ export const normaAct2: Act = {
                   "word": "fallo",
                   "lemma": "fallo",
                   "pos": "noun",
-                  "meaning": "fault / sin / do it"
+                  "meaning": "sin"
                 },
                 {
                   "word": "mio",
@@ -13440,8 +13440,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Son",
                   "lemma": "son",
-                  "pos": "noun",
-                  "meaning": "am / are"
+                  "pos": "verb",
+                  "meaning": "am"
                 },
                 {
                   "word": "io",
@@ -13496,8 +13496,8 @@ export const normaAct2: Act = {
                 {
                   "word": "stessa",
                   "lemma": "stessa",
-                  "pos": "noun",
-                  "meaning": "same / self"
+                  "pos": "pronoun",
+                  "meaning": "myself"
                 },
                 {
                   "word": "Il",
@@ -13509,13 +13509,13 @@ export const normaAct2: Act = {
                   "word": "rogo",
                   "lemma": "rogo",
                   "pos": "noun",
-                  "meaning": "pyre / bonfire; any great fire"
+                  "meaning": "pyre"
                 },
                 {
                   "word": "ergete",
                   "lemma": "ergere",
                   "pos": "verb",
-                  "meaning": "stand"
+                  "meaning": "raise"
                 }
               ]
             }
@@ -13540,7 +13540,7 @@ export const normaAct2: Act = {
                   "word": "orrore",
                   "lemma": "orrore",
                   "pos": "noun",
-                  "meaning": "horror / disgust, loathing"
+                  "meaning": "horror"
                 },
                 {
                   "word": "io",
@@ -13551,8 +13551,8 @@ export const normaAct2: Act = {
                 {
                   "word": "gelo",
                   "lemma": "gelo",
-                  "pos": "noun",
-                  "meaning": "frost / bitter cold"
+                  "pos": "verb",
+                  "meaning": "I freeze"
                 }
               ]
             }
@@ -13576,8 +13576,8 @@ export const normaAct2: Act = {
                 {
                   "word": "manca",
                   "lemma": "manca",
-                  "pos": "noun",
-                  "meaning": "left hand / left"
+                  "pos": "verb",
+                  "meaning": "fails"
                 },
                 {
                   "word": "il",
@@ -13614,7 +13614,7 @@ export const normaAct2: Act = {
                   "word": "delinquente",
                   "lemma": "delinquente",
                   "pos": "noun",
-                  "meaning": "delinquent, criminal / scoundrel, wretch"
+                  "meaning": "criminal"
                 }
               ]
             }
@@ -13675,8 +13675,8 @@ export const normaAct2: Act = {
                 {
                   "word": "mente",
                   "lemma": "mente",
-                  "pos": "noun",
-                  "meaning": "mind"
+                  "pos": "verb",
+                  "meaning": "lies"
                 }
               ]
             }
@@ -13707,7 +13707,7 @@ export const normaAct2: Act = {
                   "word": "rossor",
                   "lemma": "rossor",
                   "pos": "noun",
-                  "meaning": "redness"
+                  "meaning": "shame (blush)"
                 }
               ]
             }
@@ -13731,8 +13731,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Quale",
                   "lemma": "quale",
-                  "pos": "noun",
-                  "meaning": "which / what"
+                  "pos": "adjective",
+                  "meaning": "what"
                 },
                 {
                   "word": "orror",
@@ -13769,7 +13769,7 @@ export const normaAct2: Act = {
                   "word": "tradisti",
                   "lemma": "tradire",
                   "pos": "verb",
-                  "meaning": "traitors"
+                  "meaning": "you betrayed"
                 },
                 {
                   "word": "qual",
@@ -13823,8 +13823,8 @@ export const normaAct2: Act = {
                 {
                   "word": "manifesti",
                   "lemma": "manifesto",
-                  "pos": "adjective",
-                  "meaning": "posters"
+                  "pos": "verb",
+                  "meaning": "may show"
                 }
               ]
             },
@@ -13879,8 +13879,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Romano",
                   "lemma": "romano",
-                  "pos": "adjective",
-                  "meaning": "Roman / Roman Catholic"
+                  "pos": "noun",
+                  "meaning": "Roman"
                 },
                 {
                   "word": "tu",
@@ -13941,7 +13941,7 @@ export const normaAct2: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "than"
                 },
                 {
                   "word": "te",
@@ -13958,8 +13958,8 @@ export const normaAct2: Act = {
                 {
                   "word": "forte",
                   "lemma": "forte",
-                  "pos": "noun",
-                  "meaning": "strong / loud"
+                  "pos": "adjective",
+                  "meaning": "strong"
                 }
               ]
             },
@@ -13978,7 +13978,7 @@ export const normaAct2: Act = {
                   "word": "vuole",
                   "lemma": "volere",
                   "pos": "verb",
-                  "meaning": "wants / needs"
+                  "meaning": "wills (wants)"
                 },
                 {
                   "word": "uniti",
@@ -14033,7 +14033,7 @@ export const normaAct2: Act = {
                   "word": "rogo",
                   "lemma": "rogo",
                   "pos": "noun",
-                  "meaning": "pyre / bonfire; any great fire"
+                  "meaning": "pyre"
                 },
                 {
                   "word": "istesso",
@@ -14075,8 +14075,8 @@ export const normaAct2: Act = {
                 {
                   "word": "ancora",
                   "lemma": "ancora",
-                  "pos": "noun",
-                  "meaning": "still / again / yet"
+                  "pos": "adverb",
+                  "meaning": "still (too)"
                 },
                 {
                   "word": "sarò",
@@ -14322,13 +14322,13 @@ export const normaAct2: Act = {
                   "word": "estremo",
                   "lemma": "estremo",
                   "pos": "adjective",
-                  "meaning": "extreme,  utmost,  farthest, terminal,  outermost / drastic"
+                  "meaning": "final (utmost)"
                 },
                 {
                   "word": "accento",
                   "lemma": "accento",
                   "pos": "noun",
-                  "meaning": "stress / accent"
+                  "meaning": "word (utterance)"
                 },
                 {
                   "word": "sarà",
@@ -14413,14 +14413,14 @@ export const normaAct2: Act = {
                 {
                   "word": "Pria",
                   "lemma": "pria",
-                  "pos": "noun",
-                  "meaning": "before / first"
+                  "pos": "adverb",
+                  "meaning": "before"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "morire",
@@ -14431,14 +14431,14 @@ export const normaAct2: Act = {
                 {
                   "word": "perdona",
                   "lemma": "perdona",
-                  "pos": "noun",
-                  "meaning": "pardons / forgives"
+                  "pos": "verb",
+                  "meaning": "forgive"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "me",
@@ -14462,8 +14462,8 @@ export const normaAct2: Act = {
                 {
                   "word": "feci",
                   "lemma": "feci",
-                  "pos": "noun",
-                  "meaning": "faeces/feces"
+                  "pos": "verb",
+                  "meaning": "have I done"
                 },
                 {
                   "word": "o",
@@ -14500,7 +14500,7 @@ export const normaAct2: Act = {
                   "word": "In",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "to (in)"
                 },
                 {
                   "word": "te",
@@ -14569,8 +14569,8 @@ export const normaAct2: Act = {
                 {
                   "word": "rea",
                   "lemma": "rea",
-                  "pos": "noun",
-                  "meaning": "guilty / wicked (fem.)"
+                  "pos": "adjective",
+                  "meaning": "guilty (fem.)"
                 }
               ]
             }
@@ -14589,7 +14589,7 @@ export const normaAct2: Act = {
                   "word": "Canuto",
                   "lemma": "canuto",
                   "pos": "adjective",
-                  "meaning": "grey, hoary, white / hoary-haired"
+                  "meaning": "gray-haired"
                 },
                 {
                   "word": "padre",
@@ -14606,8 +14606,8 @@ export const normaAct2: Act = {
                 {
                   "word": "ne",
                   "lemma": "ne",
-                  "pos": "noun",
-                  "meaning": "of-it / of-them"
+                  "pos": "pronoun",
+                  "meaning": "about it (of it)"
                 },
                 {
                   "word": "scongiura",
@@ -14625,8 +14625,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "preposition",
-                  "meaning": "of / by"
+                  "pos": "verb",
+                  "meaning": "say (poetic 'di'')"
                 },
                 {
                   "word": "che",
@@ -14638,13 +14638,13 @@ export const normaAct2: Act = {
                   "word": "deliri",
                   "lemma": "delirare",
                   "pos": "verb",
-                  "meaning": "delusions"
+                  "meaning": "you are raving"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
-                  "pos": "preposition",
-                  "meaning": "of / by"
+                  "pos": "verb",
+                  "meaning": "say (poetic 'di'')"
                 },
                 {
                   "word": "che",
@@ -14661,8 +14661,8 @@ export const normaAct2: Act = {
                 {
                   "word": "menti",
                   "lemma": "mente",
-                  "pos": "noun",
-                  "meaning": "lies"
+                  "pos": "verb",
+                  "meaning": "you are lying"
                 }
               ]
             },
@@ -14693,13 +14693,13 @@ export const normaAct2: Act = {
                   "word": "uscir",
                   "lemma": "uscire",
                   "pos": "verb",
-                  "meaning": "to go out / exit"
+                  "meaning": "left (came out)"
                 },
                 {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "from"
                 },
                 {
                   "word": "te",
@@ -14730,7 +14730,7 @@ export const normaAct2: Act = {
                   "word": "severo",
                   "lemma": "severo",
                   "pos": "adjective",
-                  "meaning": "severe / strict"
+                  "meaning": "stern"
                 },
                 {
                   "word": "che",
@@ -14754,7 +14754,7 @@ export const normaAct2: Act = {
                   "word": "intende",
                   "lemma": "intende",
                   "pos": "verb",
-                  "meaning": "he means"
+                  "meaning": "hears"
                 }
               ]
             },
@@ -14772,14 +14772,14 @@ export const normaAct2: Act = {
                 {
                   "word": "stassi",
                   "lemma": "stassi",
-                  "pos": "noun",
-                  "meaning": "a surname"
+                  "pos": "verb",
+                  "meaning": "remains (poetic 'si sta')"
                 },
                 {
                   "word": "muto",
                   "lemma": "muto",
-                  "pos": "noun",
-                  "meaning": "mute / silent"
+                  "pos": "adjective",
+                  "meaning": "silent"
                 },
                 {
                   "word": "se",
@@ -14816,7 +14816,7 @@ export const normaAct2: Act = {
                   "word": "Indizio",
                   "lemma": "indizio",
                   "pos": "noun",
-                  "meaning": "evidence / clue, inkling"
+                  "meaning": "sign"
                 },
                 {
                   "word": "è",
@@ -14834,7 +14834,7 @@ export const normaAct2: Act = {
                   "word": "indizio",
                   "lemma": "indizio",
                   "pos": "noun",
-                  "meaning": "evidence / clue, inkling"
+                  "meaning": "sign"
                 },
                 {
                   "word": "espresso",
@@ -14865,7 +14865,7 @@ export const normaAct2: Act = {
                   "word": "eccesso",
                   "lemma": "eccesso",
                   "pos": "noun",
-                  "meaning": "excess, surplus / glut"
+                  "meaning": "crime (excess)"
                 },
                 {
                   "word": "punir",
@@ -14882,8 +14882,8 @@ export const normaAct2: Act = {
                 {
                   "word": "de",
                   "lemma": "de",
-                  "pos": "preposition",
-                  "meaning": "de"
+                  "pos": "verb",
+                  "meaning": "must (poetic 'deve')"
                 }
               ]
             },
@@ -14937,8 +14937,8 @@ export const normaAct2: Act = {
                 {
                   "word": "de",
                   "lemma": "de",
-                  "pos": "preposition",
-                  "meaning": "de"
+                  "pos": "verb",
+                  "meaning": "must (poetic 'deve')"
                 }
               ]
             },
@@ -14957,7 +14957,7 @@ export const normaAct2: Act = {
                   "word": "Deh",
                   "lemma": "deh",
                   "pos": "interjection",
-                  "meaning": "pray! / ah! / alas!"
+                  "meaning": "ah"
                 },
                 {
                   "word": "Norma",
@@ -14969,7 +14969,7 @@ export const normaAct2: Act = {
                   "word": "scolpati",
                   "lemma": "scolpato",
                   "pos": "verb",
-                  "meaning": "sculpted"
+                  "meaning": "clear yourself"
                 }
               ]
             },
@@ -14981,26 +14981,26 @@ export const normaAct2: Act = {
                 {
                   "word": "Taci",
                   "lemma": "taci",
-                  "pos": "noun",
-                  "meaning": "be silent! / hush!"
+                  "pos": "verb",
+                  "meaning": "you are silent"
                 },
                 {
                   "word": "Ne",
                   "lemma": "ne",
-                  "pos": "noun",
-                  "meaning": "of-it / of-them"
+                  "pos": "pronoun",
+                  "meaning": "us"
                 },
                 {
                   "word": "ascolti",
                   "lemma": "ascolti",
-                  "pos": "noun",
-                  "meaning": "listenest"
+                  "pos": "verb",
+                  "meaning": "you hear"
                 },
                 {
                   "word": "appena",
                   "lemma": "appena",
-                  "pos": "noun",
-                  "meaning": "as soon as / hardly"
+                  "pos": "adverb",
+                  "meaning": "barely"
                 }
               ]
             }
@@ -15020,8 +15020,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Cielo",
                   "lemma": "cielo",
-                  "pos": "noun",
-                  "meaning": "heaven / sky"
+                  "pos": "interjection",
+                  "meaning": "heaven"
                 },
                 {
                   "word": "E",
@@ -15082,7 +15082,7 @@ export const normaAct2: Act = {
                   "word": "pena",
                   "lemma": "pena",
                   "pos": "noun",
-                  "meaning": "pain / distress"
+                  "meaning": "pain"
                 }
               ]
             }
@@ -15142,7 +15142,7 @@ export const normaAct2: Act = {
                   "word": "pena",
                   "lemma": "pena",
                   "pos": "noun",
-                  "meaning": "pain / distress"
+                  "meaning": "pain"
                 }
               ]
             }
@@ -15172,8 +15172,8 @@ export const normaAct2: Act = {
                 {
                   "word": "rea",
                   "lemma": "rea",
-                  "pos": "noun",
-                  "meaning": "guilty / wicked (fem.)"
+                  "pos": "adjective",
+                  "meaning": "guilty (fem.)"
                 },
                 {
                   "word": "Parla",
@@ -15203,8 +15203,8 @@ export const normaAct2: Act = {
                 {
                   "word": "oltre",
                   "lemma": "oltre",
-                  "pos": "adverb",
-                  "meaning": "farther, further, past, by, on / longer, more"
+                  "pos": "preposition",
+                  "meaning": "beyond"
                 },
                 {
                   "word": "umana",
@@ -15267,8 +15267,8 @@ export const normaAct2: Act = {
                 {
                   "word": "odi",
                   "lemma": "odi",
-                  "pos": "noun",
-                  "meaning": "hearest"
+                  "pos": "verb",
+                  "meaning": "hear"
                 }
               ]
             }
@@ -15308,13 +15308,13 @@ export const normaAct2: Act = {
                   "word": "Deh",
                   "lemma": "deh",
                   "pos": "interjection",
-                  "meaning": "pray! / ah! / alas!"
+                  "meaning": "ah"
                 },
                 {
                   "word": "Deh",
                   "lemma": "deh",
                   "pos": "interjection",
-                  "meaning": "pray! / ah! / alas!"
+                  "meaning": "ah"
                 },
                 {
                   "word": "M",
@@ -15325,8 +15325,8 @@ export const normaAct2: Act = {
                 {
                   "word": "odi",
                   "lemma": "odi",
-                  "pos": "noun",
-                  "meaning": "hearest"
+                  "pos": "verb",
+                  "meaning": "hear"
                 }
               ]
             }
@@ -15357,7 +15357,7 @@ export const normaAct2: Act = {
                   "word": "dolor",
                   "lemma": "dolore",
                   "pos": "noun",
-                  "meaning": "ache, pain / sorrow, grief"
+                  "meaning": "grief"
                 }
               ]
             }
@@ -15484,7 +15484,7 @@ export const normaAct2: Act = {
                   "word": "raccogli",
                   "lemma": "raccogliere",
                   "pos": "verb",
-                  "meaning": "collect"
+                  "meaning": "take in"
                 },
                 {
                   "word": "e",
@@ -15514,8 +15514,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Gl'invola",
                   "lemma": "Gl'invola",
-                  "pos": "noun",
-                  "meaning": "He takes it away"
+                  "pos": "verb",
+                  "meaning": "hide (snatch away) them"
                 },
                 {
                   "word": "insiem",
@@ -15558,7 +15558,7 @@ export const normaAct2: Act = {
                   "word": "Giammai",
                   "lemma": "giammai",
                   "pos": "adverb",
-                  "meaning": "never / sometimes, at times"
+                  "meaning": "never"
                 },
                 {
                   "word": "Va",
@@ -15622,19 +15622,19 @@ export const normaAct2: Act = {
                   "word": "Un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "one"
                 },
                 {
                   "word": "prego",
                   "lemma": "pregare",
-                  "pos": "verb",
-                  "meaning": "you're welcome / please / I pray"
+                  "pos": "noun",
+                  "meaning": "prayer"
                 },
                 {
                   "word": "ancor",
                   "lemma": "ancor",
-                  "pos": "noun",
-                  "meaning": "still / again"
+                  "pos": "adverb",
+                  "meaning": "more (again)"
                 }
               ]
             }
@@ -15665,7 +15665,7 @@ export const normaAct2: Act = {
                   "word": "dolor",
                   "lemma": "dolore",
                   "pos": "noun",
-                  "meaning": "ache, pain / sorrow, grief"
+                  "meaning": "grief"
                 }
               ]
             }
@@ -15717,7 +15717,7 @@ export const normaAct2: Act = {
                   "word": "Deh",
                   "lemma": "deh",
                   "pos": "interjection",
-                  "meaning": "pray! / ah! / alas!"
+                  "meaning": "ah"
                 },
                 {
                   "word": "Non",
@@ -15760,8 +15760,8 @@ export const normaAct2: Act = {
                 {
                   "word": "fatale",
                   "lemma": "fatale",
-                  "pos": "noun",
-                  "meaning": "fatal / fateful"
+                  "pos": "adjective",
+                  "meaning": "fatal"
                 },
                 {
                   "word": "errore",
@@ -15780,7 +15780,7 @@ export const normaAct2: Act = {
                   "word": "Deh",
                   "lemma": "deh",
                   "pos": "interjection",
-                  "meaning": "pray! / ah! / alas!"
+                  "meaning": "ah"
                 },
                 {
                   "word": "Non",
@@ -15792,7 +15792,7 @@ export const normaAct2: Act = {
                   "word": "troncar",
                   "lemma": "troncar",
                   "pos": "verb",
-                  "meaning": "truncate"
+                  "meaning": "cut down"
                 },
                 {
                   "word": "sul",
@@ -15885,19 +15885,19 @@ export const normaAct2: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "on"
                 },
                 {
                   "word": "lor",
                   "lemma": "lor",
-                  "pos": "noun",
-                  "meaning": "their / them"
+                  "pos": "pronoun",
+                  "meaning": "them"
                 },
                 {
                   "word": "pietade",
                   "lemma": "pietà",
                   "pos": "noun",
-                  "meaning": "pity / mercy / compassion"
+                  "meaning": "pity"
                 }
               ]
             },
@@ -15928,13 +15928,13 @@ export const normaAct2: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "on"
                 },
                 {
                   "word": "lor",
                   "lemma": "lor",
-                  "pos": "noun",
-                  "meaning": "their / them"
+                  "pos": "pronoun",
+                  "meaning": "them"
                 },
                 {
                   "word": "pietà",
@@ -15958,8 +15958,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Commosso",
                   "lemma": "commosso",
-                  "pos": "noun",
-                  "meaning": "moved / touched"
+                  "pos": "adjective",
+                  "meaning": "moved"
                 },
                 {
                   "word": "è",
@@ -15990,13 +15990,13 @@ export const normaAct2: Act = {
                   "word": "Piange",
                   "lemma": "piangere",
                   "pos": "verb",
-                  "meaning": "weeps / cries"
+                  "meaning": "he weeps"
                 },
                 {
                   "word": "Prega",
                   "lemma": "prega",
-                  "pos": "noun",
-                  "meaning": "prays / begs"
+                  "pos": "verb",
+                  "meaning": "she prays"
                 }
               ]
             }
@@ -16026,8 +16026,8 @@ export const normaAct2: Act = {
                 {
                   "word": "piangi",
                   "lemma": "piangi",
-                  "pos": "noun",
-                  "meaning": "weepest"
+                  "pos": "verb",
+                  "meaning": "are you weeping"
                 }
               ]
             },
@@ -16039,8 +16039,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Piangi",
                   "lemma": "piangi",
-                  "pos": "noun",
-                  "meaning": "weepest"
+                  "pos": "verb",
+                  "meaning": "weep"
                 },
                 {
                   "word": "e",
@@ -16051,8 +16051,8 @@ export const normaAct2: Act = {
                 {
                   "word": "perdona",
                   "lemma": "perdona",
-                  "pos": "noun",
-                  "meaning": "pardons / forgives"
+                  "pos": "verb",
+                  "meaning": "forgive"
                 }
               ]
             },
@@ -16076,8 +16076,8 @@ export const normaAct2: Act = {
                 {
                   "word": "perdoni",
                   "lemma": "perdoni",
-                  "pos": "noun",
-                  "meaning": "forgive! / you forgive"
+                  "pos": "verb",
+                  "meaning": "you forgive"
                 }
               ]
             },
@@ -16096,7 +16096,7 @@ export const normaAct2: Act = {
                   "word": "pianto",
                   "lemma": "pianto",
                   "pos": "noun",
-                  "meaning": "weeping / tears"
+                  "meaning": "tears (weeping)"
                 },
                 {
                   "word": "il",
@@ -16138,8 +16138,8 @@ export const normaAct2: Act = {
                 {
                   "word": "chiedo",
                   "lemma": "chiedo",
-                  "pos": "noun",
-                  "meaning": "ask / demand"
+                  "pos": "verb",
+                  "meaning": "I ask"
                 },
                 {
                   "word": "Io",
@@ -16182,7 +16182,7 @@ export const normaAct2: Act = {
                   "word": "rogo",
                   "lemma": "rogo",
                   "pos": "noun",
-                  "meaning": "pyre / bonfire; any great fire"
+                  "meaning": "pyre"
                 },
                 {
                   "word": "io",
@@ -16267,8 +16267,8 @@ export const normaAct2: Act = {
                 {
                   "word": "chiedo",
                   "lemma": "chiedo",
-                  "pos": "noun",
-                  "meaning": "ask / demand"
+                  "pos": "verb",
+                  "meaning": "I ask"
                 }
               ]
             },
@@ -16280,8 +16280,8 @@ export const normaAct2: Act = {
                 {
                   "word": "Contento",
                   "lemma": "contento",
-                  "pos": "noun",
-                  "meaning": "glad / contented"
+                  "pos": "adjective",
+                  "meaning": "content"
                 },
                 {
                   "word": "il",
@@ -16293,7 +16293,7 @@ export const normaAct2: Act = {
                   "word": "rogo",
                   "lemma": "rogo",
                   "pos": "noun",
-                  "meaning": "pyre / bonfire; any great fire"
+                  "meaning": "pyre"
                 },
                 {
                   "word": "io",
@@ -16360,8 +16360,8 @@ export const normaAct2: Act = {
                 {
                   "word": "vinto",
                   "lemma": "vinto",
-                  "pos": "noun",
-                  "meaning": "vanquished / defeated"
+                  "pos": "verb",
+                  "meaning": "conquered"
                 },
                 {
                   "word": "amor",
@@ -16410,7 +16410,7 @@ export const normaAct2: Act = {
                   "word": "duol",
                   "lemma": "duolo",
                   "pos": "noun",
-                  "meaning": "sorrow / grief / pain"
+                  "meaning": "grief"
                 },
                 {
                   "word": "Oh",
@@ -16422,7 +16422,7 @@ export const normaAct2: Act = {
                   "word": "duol",
                   "lemma": "duolo",
                   "pos": "noun",
-                  "meaning": "sorrow / grief / pain"
+                  "meaning": "grief"
                 }
               ]
             },
@@ -16502,8 +16502,8 @@ export const normaAct2: Act = {
                 {
                   "word": "mai",
                   "lemma": "mai",
-                  "pos": "noun",
-                  "meaning": "never / ever"
+                  "pos": "adverb",
+                  "meaning": "ever"
                 },
                 {
                   "word": "spera",
@@ -16540,13 +16540,13 @@ export const normaAct2: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "preghiera",
                   "lemma": "preghiera",
                   "pos": "noun",
-                  "meaning": "prayer / request"
+                  "meaning": "prayer"
                 }
               ]
             },
@@ -16565,7 +16565,7 @@ export const normaAct2: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one (impersonal)"
                 },
                 {
                   "word": "spogli",
@@ -16595,7 +16595,7 @@ export const normaAct2: Act = {
                   "word": "serto",
                   "lemma": "serto",
                   "pos": "noun",
-                  "meaning": "garland / wreath"
+                  "meaning": "garland"
                 }
               ]
             },
@@ -16614,7 +16614,7 @@ export const normaAct2: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one (impersonal)"
                 },
                 {
                   "word": "copra",
@@ -16626,13 +16626,13 @@ export const normaAct2: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "with"
                 },
                 {
                   "word": "squallor",
                   "lemma": "squallore",
                   "pos": "noun",
-                  "meaning": "wretchedness, bleakness / misery"
+                  "meaning": "mourning (bleakness)"
                 }
               ]
             },
@@ -16651,7 +16651,7 @@ export const normaAct2: Act = {
                   "word": "piange",
                   "lemma": "piangere",
                   "pos": "verb",
-                  "meaning": "weeps / cries"
+                  "meaning": "he weeps"
                 }
               ]
             }
@@ -16724,8 +16724,8 @@ export const normaAct2: Act = {
                 {
                   "word": "perdoni",
                   "lemma": "perdoni",
-                  "pos": "noun",
-                  "meaning": "forgive! / you forgive"
+                  "pos": "verb",
+                  "meaning": "you forgive"
                 }
               ]
             },
@@ -16738,13 +16738,13 @@ export const normaAct2: Act = {
                   "word": "Quel",
                   "lemma": "quello",
                   "pos": "adjective",
-                  "meaning": "that / those"
+                  "meaning": "that"
                 },
                 {
                   "word": "pianto",
                   "lemma": "pianto",
                   "pos": "noun",
-                  "meaning": "weeping / tears"
+                  "meaning": "tears (weeping)"
                 },
                 {
                   "word": "il",
@@ -16787,7 +16787,7 @@ export const normaAct2: Act = {
                   "word": "Deh",
                   "lemma": "deh",
                   "pos": "interjection",
-                  "meaning": "ah / pray"
+                  "meaning": "ah"
                 },
                 {
                   "word": "non",
@@ -16817,7 +16817,7 @@ export const normaAct2: Act = {
                   "word": "estrema",
                   "lemma": "estremo",
                   "pos": "adjective",
-                  "meaning": "last / extreme"
+                  "meaning": "final (last)"
                 }
               ]
             }
@@ -16909,7 +16909,7 @@ export const normaAct2: Act = {
                   "word": "rogo",
                   "lemma": "rogo",
                   "pos": "noun",
-                  "meaning": "funeral pyre / stake"
+                  "meaning": "pyre"
                 },
                 {
                   "word": "o",
@@ -16920,8 +16920,8 @@ export const normaAct2: Act = {
                 {
                   "word": "cara",
                   "lemma": "caro",
-                  "pos": "adjective",
-                  "meaning": "dear / beloved"
+                  "pos": "noun",
+                  "meaning": "dear one"
                 }
               ]
             }
@@ -16970,8 +16970,8 @@ export const normaAct2: Act = {
                 {
                   "word": "tel",
                   "lemma": "tele",
-                  "pos": "noun",
-                  "meaning": "telly , TV"
+                  "pos": "pronoun",
+                  "meaning": "it to you (te lo)"
                 },
                 {
                   "word": "prometto",
@@ -17020,7 +17020,7 @@ export const normaAct2: Act = {
                   "word": "duol",
                   "lemma": "duolo",
                   "pos": "noun",
-                  "meaning": "sorrow / grief / pain"
+                  "meaning": "grief"
                 },
                 {
                   "word": "Oh",
@@ -17032,7 +17032,7 @@ export const normaAct2: Act = {
                   "word": "duol",
                   "lemma": "duolo",
                   "pos": "noun",
-                  "meaning": "sorrow / grief / pain"
+                  "meaning": "grief"
                 }
               ]
             },
@@ -17145,7 +17145,7 @@ export const normaAct2: Act = {
                   "word": "accenda",
                   "lemma": "accendere",
                   "pos": "verb",
-                  "meaning": "ignite / inflame (3rd sg. subj.)"
+                  "meaning": "be kindled"
                 }
               ]
             },
@@ -17170,7 +17170,7 @@ export const normaAct2: Act = {
                   "word": "rogo",
                   "lemma": "rogo",
                   "pos": "noun",
-                  "meaning": "pyre / stake"
+                  "meaning": "pyre"
                 }
               ]
             }
@@ -17222,7 +17222,7 @@ export const normaAct2: Act = {
                   "word": "addio",
                   "lemma": "addio",
                   "pos": "interjection",
-                  "meaning": "farewell / goodbye"
+                  "meaning": "farewell"
                 }
               ]
             }
@@ -17253,7 +17253,7 @@ export const normaAct2: Act = {
                   "word": "rogo",
                   "lemma": "rogo",
                   "pos": "noun",
-                  "meaning": "pyre / bonfire; any great fire"
+                  "meaning": "pyre"
                 },
                 {
                   "word": "ed",
@@ -17276,8 +17276,8 @@ export const normaAct2: Act = {
                 {
                   "word": "scempio",
                   "lemma": "scempio",
-                  "pos": "adjective",
-                  "meaning": "single / single"
+                  "pos": "noun",
+                  "meaning": "death (slaughter)"
                 }
               ]
             },
@@ -17302,7 +17302,7 @@ export const normaAct2: Act = {
                   "word": "ara",
                   "lemma": "ara",
                   "pos": "noun",
-                  "meaning": "the base upon which objects were sacrificed to the gods by fire"
+                  "meaning": "altar"
                 },
                 {
                   "word": "e",
@@ -17313,8 +17313,8 @@ export const normaAct2: Act = {
                 {
                   "word": "lavi",
                   "lemma": "lavi",
-                  "pos": "noun",
-                  "meaning": "you wash"
+                  "pos": "verb",
+                  "meaning": "cleanse"
                 },
                 {
                   "word": "il",
@@ -17326,7 +17326,7 @@ export const normaAct2: Act = {
                   "word": "tempio",
                   "lemma": "tempio",
                   "pos": "noun",
-                  "meaning": "temple / temple"
+                  "meaning": "temple"
                 }
               ]
             },
@@ -17350,8 +17350,8 @@ export const normaAct2: Act = {
                 {
                   "word": "ancor",
                   "lemma": "ancor",
-                  "pos": "noun",
-                  "meaning": "still / again"
+                  "pos": "adverb",
+                  "meaning": "even (still)"
                 }
               ]
             }
@@ -17382,7 +17382,7 @@ export const normaAct2: Act = {
                   "word": "rogo",
                   "lemma": "rogo",
                   "pos": "noun",
-                  "meaning": "pyre / bonfire; any great fire"
+                  "meaning": "pyre"
                 },
                 {
                   "word": "o",
@@ -17436,8 +17436,8 @@ export const normaAct2: Act = {
                 {
                   "word": "santo",
                   "lemma": "santo",
-                  "pos": "noun",
-                  "meaning": "holy / saint"
+                  "pos": "adjective",
+                  "meaning": "holier (holy)"
                 }
               ]
             },
@@ -17489,7 +17489,7 @@ export const normaAct2: Act = {
                   "word": "Addio",
                   "lemma": "addio",
                   "pos": "interjection",
-                  "meaning": "farewell / goodbye"
+                  "meaning": "farewell"
                 }
               ]
             }
@@ -17510,7 +17510,7 @@ export const normaAct2: Act = {
                   "word": "Addio",
                   "lemma": "addio",
                   "pos": "interjection",
-                  "meaning": "farewell / goodbye"
+                  "meaning": "farewell"
                 }
               ]
             },
@@ -17535,7 +17535,7 @@ export const normaAct2: Act = {
                   "word": "pianto",
                   "lemma": "pianto",
                   "pos": "noun",
-                  "meaning": "weeping / tears"
+                  "meaning": "tears (weeping)"
                 }
               ]
             },
@@ -17585,7 +17585,7 @@ export const normaAct2: Act = {
                   "word": "Pollione",
                   "lemma": "Pollione",
                   "pos": "noun",
-                  "meaning": "Pollio"
+                  "meaning": "Pollione"
                 },
                 {
                   "word": "e",
@@ -17597,7 +17597,7 @@ export const normaAct2: Act = {
                   "word": "Norma",
                   "lemma": "Norma",
                   "pos": "noun",
-                  "meaning": "Norm"
+                  "meaning": "Norma"
                 },
                 {
                   "word": "sono",
@@ -17621,7 +17621,7 @@ export const normaAct2: Act = {
                   "word": "rogo",
                   "lemma": "rogo",
                   "pos": "noun",
-                  "meaning": "pyre / stake"
+                  "meaning": "pyre"
                 }
               ]
             }
