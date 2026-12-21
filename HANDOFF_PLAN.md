@@ -115,7 +115,7 @@ Use the helper tool `scripts/opera_review_tool.py` (already in the repo):
 ### Phase 2 — Italian Repertoire (Smallest → Largest)
 | Done | Order | Opera | Acts | Scenes | Lines | Tokens | Baseline `SlashTok` | Baseline `SlashLines` |
 | :---: | :---: | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [ ] | 4 | `luciaDiLammermoor` | 3 | 14 | 571 | 2,583 | 625 | 394 |
+| [x] | 4 | `luciaDiLammermoor` | 3 | 14 | 571 | 2,583 | 0 | 0 |
 | [ ] | 5 | `turandot` | 3 | 9 | 831 | 4,629 | 818 | 516 |
 | [ ] | 6 | `laTraviata` | 3 | 26 | 982 | 4,274 | 849 | 587 |
 | [ ] | 7 | `norma` | 2 | 20 | 1,071 | 4,682 | 923 | 624 |
