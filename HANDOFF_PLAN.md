@@ -136,7 +136,7 @@ Use the helper tool `scripts/opera_review_tool.py` (already in the repo):
 | Done | Order | Opera | Acts | Scenes | Lines | Tokens | Baseline `SlashTok` | Baseline `SlashLines` |
 | :---: | :---: | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | [x] | 20 | `faust` | 5 | 19 | 1,087 | 5,307 | 0 | 0 |
-| [ ] | 21 | `carmen` | 4 | 25 | 1,491 | 10,654 | 4,635 | 1,316 |
+| [x] | 21 | `carmen` | 4 | 25 | 1,491 | 10,654 | 0 | 0 |
 
 ---
 
@@ -484,12 +484,20 @@ Update this section whenever a new systematic failure mode is discovered in Phas
 - MT hallucinations fixed across `fidelio`, `tannhaeuser`, `dieZauberfloete`: `weihn`, `werft`, `Schoss`, `verleih`, `gefallen`, `Berücke`, `Kehrest`, `vergöss'`, `Unglücksel'gem`, `des Bundes`, `unterläge`, `Stricken`, `Reisgefährten`, `gebracht`.
 - Keep modal particles clear and remove faux-archaic English (`thee`, `thou`, `wast`, `sayest`, `darest`).
 
-### 6.4 Learner Context & Gloss Style
+### 6.4 Recurring French Traps (Phase 3 — Completed 2/2)
+- Both French operas (`faust` and `carmen`) are heavily Wiktionary-scraped with systematic homograph, POS, and surface-form bugs:
+  - **`La(int)=la (sung syllable)`** on virtually every feminine definite article `la` (and object pronoun `"her"`/`"it"`).
+  - **`A(ver)=has (3rd sg. pres.)`** on unaccented preposition `À` (`"to"`/`"at"`).
+  - **Pervasive POS errors:** `des`/`du`/`au`/`aux` tagged `par`/`pre`, `en` tagged `pro` when preposition, `ce`/`cet`/`cette`/`ces`/`mon`/`ma`/`mes`/`ton`/`ta`/`son`/`sa`/`ses`/`notre`/`nos`/`votre`/`vos`/`leur`/`leurs` tagged `pro` when adjective, `un`/`une` tagged `adj` when article, `as(nou)=ace (in cards)` for *tu as*.
+  - **Notable Wiktionary homographs fixed in `faust`:** `plonge` `"the work of washing dishes"` → `"plunges"`, `glisse` `"skiing"` → `"slips"`, `attache` `"Fastener."` → `"binds"`, `tremble` `"aspen"` → `"trembles"`, `brise` `"to break"` → `"breeze"`, `Valsons` `"Waltons"` → `"let us waltz"`, `écus` `"ECU"` → `"crowns"`, `dès` `"Audio ):"` → `"from"`, `Ouf` `"Used to represent the cry of a pig."` → `"phew"`, `Verse` `"only used in sinus verse"` → `"pour"`, `ris` `"reef"` → `"laugh"`, `but` `"aim / goal"` → `"drank"`, `mûre` `"mulberry / blackberry"` → `"ripe"`, `glace` `"ice cream"` → `"mirror"`, `Jetée` `"Pier"` → `"thrown"`, `élats` `"states"` (typo for *éclats*), `a4_s4_c3_l1` literal `"Her brother!"` → `"Her sister!"`.
+  - **Notable Wiktionary homographs fixed in `carmen`:** `donnée` `"data"` → `"given"`, `ailles` `"wings"` → `"go (subj.)"`, `allée` `"driveway"` → `"gone"`, `été` `"summer"` → `"been"`, `jetée` `"pier"` → `"thrown"`, `mise` `"putting"` → `"placed"`, `arrivée` `"arrival"` → `"arrived"`, `aie` `"ouch"` → `"have (subj.)"`, `as` `"ace (in cards)"` → `"have"`, `perdant` `"loser"` → `"losing"`, `adresse` `"address / send"` → `"skill"`, `Est-elle` `"east (est-elle)"` → `"is it"`, `Mets-toi` `"dish (mets-toi)"` → `"sit"`, `Écoute-moi` `"the act of listening"` → `"listen to me"`, `tiens-toi` `"used to show uncertainty; like, you know"` → `"keep yourself"`, `fait-il` `"fact (fait-il)"` → `"is he doing"`, `durent` `"had to / must have"` → `"last"`, `tarde` `"late (fem.)"` → `"delays"`, `épargnes` `"savings"` → `"spare"`, `voyant` `"indicator"` → `"seeing"`, `Étincelle` `"spark"` → `"sparkles"`, `épouvante` `"dread / terror / horror"` → `"frightens"`, `rive` `"bank / shore"` → `"rivets"`, `fier` `"proud (masc.)"` → `"trust"`, `part` `"departs"` → `"part"` / `"behalf"`, `lance` `"throws / casts / flings"` → `"lance"`, `arme` `"weapon / arm"` → `"cocks"`, `manche` `"sleeve / handle"` → `"game"`, `court` `"short / brief"` → `"runs"`, `entre` `"between / among"` → `"enter"`, `Drôle` `"strange / funny / odd"` → `"rogue"`, `partie` `"departed"` → `"part"`, `rêve` `"to dream"` → `"dream"`.
+
+### 6.5 Learner Context & Gloss Style
 - The user knows German well, but is still learning Italian and French.
 - For Italian/French, prefer **plain modern English + a concise parenthetical anchor only when a form is contracted, apocopated, or poetic** (e.g. `"for the (per il)"`, `"it to you (ve lo)"`, `"must I (poetic 'devo io')"`, `"one (impersonal)"`).
 - **Non-obvious notes only:** strip junk Wiktionary name stubs (`"a male given name..."`, `"a female given name..."`), verbose encyclopedia definitions, and redundant character bios (e.g., `Aida (Ethiopian princess)` → `"Aida"`, `Radamès (captain of the Egyptian guard)` → `"Radamès"`).
 
-### 6.5 Tooling & Validator Gotchas
+### 6.6 Tooling & Validator Gotchas
 - `scripts/opera_review_tool.py extract` for 100-line chunks can exceed `run_command` inline truncation (~23KB): **always redirect `extract` to a scratch file** and read it with `read_file`.
 - Patch JSON schema for `apply`:
   ```json

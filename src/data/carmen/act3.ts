@@ -26,19 +26,19 @@ export const carmenAct3: Act = {
                   "word": "Écoute",
                   "lemma": "écouter",
                   "pos": "verb",
-                  "meaning": "to listen (1st/3rd sg. pres.)"
+                  "meaning": "listen"
                 },
                 {
                   "word": "compagnon",
                   "lemma": "compagnon",
                   "pos": "noun",
-                  "meaning": "companion / comrade"
+                  "meaning": "comrade"
                 },
                 {
                   "word": "écoute",
                   "lemma": "écouter",
                   "pos": "verb",
-                  "meaning": "to listen (1st/3rd sg. pres.)"
+                  "meaning": "listen"
                 }
               ]
             },
@@ -50,14 +50,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "fortune",
                   "lemma": "fortune",
                   "pos": "noun",
-                  "meaning": "fortune / wealth / destiny"
+                  "meaning": "fortune"
                 },
                 {
                   "word": "est",
@@ -69,7 +69,7 @@ export const carmenAct3: Act = {
                   "word": "là-bas",
                   "lemma": "là-bas",
                   "pos": "adverb",
-                  "meaning": "over there / yonder / down there"
+                  "meaning": "down there"
                 }
               ]
             },
@@ -88,31 +88,31 @@ export const carmenAct3: Act = {
                   "word": "prends",
                   "lemma": "prendre",
                   "pos": "verb",
-                  "meaning": "take (1st/2nd sg. pres.)"
+                  "meaning": "take"
                 },
                 {
                   "word": "garde",
                   "lemma": "garde",
                   "pos": "noun",
-                  "meaning": "guard / watch"
+                  "meaning": "care"
                 },
                 {
                   "word": "pendant",
                   "lemma": "pendant",
-                  "pos": "conjunction",
-                  "meaning": "while / during"
+                  "pos": "preposition",
+                  "meaning": "during"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "route",
                   "lemma": "route",
                   "pos": "noun",
-                  "meaning": "road / route / way (en route: on the way)"
+                  "meaning": "way"
                 }
               ]
             },
@@ -125,37 +125,37 @@ export const carmenAct3: Act = {
                   "word": "Prends",
                   "lemma": "prendre",
                   "pos": "verb",
-                  "meaning": "take (1st/2nd sg. pres.)"
+                  "meaning": "take"
                 },
                 {
                   "word": "garde",
                   "lemma": "garde",
                   "pos": "noun",
-                  "meaning": "guard / watch"
+                  "meaning": "care"
                 },
                 {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "faire",
                   "lemma": "faire",
                   "pos": "verb",
-                  "meaning": "to do / to make"
+                  "meaning": "to do"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "adjective",
+                  "pos": "particle",
                   "meaning": "a"
                 },
                 {
                   "word": "faux",
                   "lemma": "faux",
                   "pos": "adjective",
-                  "meaning": "false / fake"
+                  "meaning": "false"
                 },
                 {
                   "word": "pas",
@@ -187,7 +187,7 @@ export const carmenAct3: Act = {
                   "word": "métier",
                   "lemma": "métier",
                   "pos": "noun",
-                  "meaning": "trade / profession / craft"
+                  "meaning": "trade"
                 },
                 {
                   "word": "est",
@@ -199,7 +199,7 @@ export const carmenAct3: Act = {
                   "word": "bon",
                   "lemma": "bon",
                   "pos": "adjective",
-                  "meaning": "good / kind (masc.)"
+                  "meaning": "good"
                 },
                 {
                   "word": "mais",
@@ -211,7 +211,7 @@ export const carmenAct3: Act = {
                   "word": "pour",
                   "lemma": "pour",
                   "pos": "preposition",
-                  "meaning": "for / in order to"
+                  "meaning": "for"
                 },
                 {
                   "word": "le",
@@ -223,7 +223,7 @@ export const carmenAct3: Act = {
                   "word": "faire",
                   "lemma": "faire",
                   "pos": "verb",
-                  "meaning": "to do / to make"
+                  "meaning": "to do"
                 },
                 {
                   "word": "il",
@@ -235,7 +235,7 @@ export const carmenAct3: Act = {
                   "word": "faut",
                   "lemma": "falloir",
                   "pos": "verb",
-                  "meaning": "must / is necessary (3rd sg. pres.)"
+                  "meaning": "must"
                 }
               ]
             },
@@ -254,19 +254,19 @@ export const carmenAct3: Act = {
                   "word": "une",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an (fem.)"
+                  "meaning": "a"
                 },
                 {
                   "word": "âme",
                   "lemma": "âme",
                   "pos": "noun",
-                  "meaning": "soul / spirit"
+                  "meaning": "soul"
                 },
                 {
                   "word": "forte",
                   "lemma": "fort",
                   "pos": "adjective",
-                  "meaning": "strong / powerful (fem.)"
+                  "meaning": "strong"
                 }
               ]
             },
@@ -285,7 +285,7 @@ export const carmenAct3: Act = {
                   "word": "péril",
                   "lemma": "péril",
                   "pos": "noun",
-                  "meaning": "peril / danger"
+                  "meaning": "peril"
                 },
                 {
                   "word": "est",
@@ -296,14 +296,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "en",
                   "lemma": "en",
-                  "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "bas",
                   "lemma": "bas",
-                  "pos": "adjective",
-                  "meaning": "low / down (en bas: downstairs / below)"
+                  "pos": "noun",
+                  "meaning": "bottom"
                 },
                 {
                   "word": "le",
@@ -315,7 +315,7 @@ export const carmenAct3: Act = {
                   "word": "péril",
                   "lemma": "péril",
                   "pos": "noun",
-                  "meaning": "peril / danger"
+                  "meaning": "peril"
                 },
                 {
                   "word": "est",
@@ -326,14 +326,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "en",
                   "lemma": "en",
-                  "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "haut",
                   "lemma": "haut",
-                  "pos": "adjective",
-                  "meaning": "high / loud / top"
+                  "pos": "noun",
+                  "meaning": "top"
                 }
               ]
             },
@@ -383,25 +383,25 @@ export const carmenAct3: Act = {
                   "word": "Nous",
                   "lemma": "nous",
                   "pos": "pronoun",
-                  "meaning": "we / us / to us"
+                  "meaning": "we"
                 },
                 {
                   "word": "allons",
                   "lemma": "aller",
                   "pos": "verb",
-                  "meaning": "go / let us go (1st pl. pres.)"
+                  "meaning": "come"
                 },
                 {
                   "word": "devant",
                   "lemma": "devant",
                   "pos": "preposition",
-                  "meaning": "in front of / before (space)"
+                  "meaning": "ahead"
                 },
                 {
                   "word": "nous",
                   "lemma": "nous",
                   "pos": "pronoun",
-                  "meaning": "we / us / to us"
+                  "meaning": "us"
                 },
                 {
                   "word": "sans",
@@ -413,19 +413,19 @@ export const carmenAct3: Act = {
                   "word": "souci",
                   "lemma": "souci",
                   "pos": "noun",
-                  "meaning": "worry / care / anxiety"
+                  "meaning": "care"
                 },
                 {
                   "word": "du",
                   "lemma": "du",
                   "pos": "particle",
-                  "meaning": "of the / some (masc. partitive)"
+                  "meaning": "of the"
                 },
                 {
                   "word": "torrent",
                   "lemma": "torrent",
                   "pos": "noun",
-                  "meaning": "torrent / rushing stream"
+                  "meaning": "torrent"
                 }
               ]
             },
@@ -444,13 +444,13 @@ export const carmenAct3: Act = {
                   "word": "souci",
                   "lemma": "souci",
                   "pos": "noun",
-                  "meaning": "worry / care / anxiety"
+                  "meaning": "care"
                 },
                 {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "l",
@@ -462,7 +462,7 @@ export const carmenAct3: Act = {
                   "word": "orage",
                   "lemma": "orage",
                   "pos": "noun",
-                  "meaning": "storm / thunderstorm"
+                  "meaning": "storm"
                 }
               ]
             },
@@ -481,13 +481,13 @@ export const carmenAct3: Act = {
                   "word": "souci",
                   "lemma": "souci",
                   "pos": "noun",
-                  "meaning": "worry / care / anxiety"
+                  "meaning": "care"
                 },
                 {
                   "word": "du",
                   "lemma": "du",
                   "pos": "particle",
-                  "meaning": "of the / some (masc. partitive)"
+                  "meaning": "of the"
                 },
                 {
                   "word": "soldat",
@@ -505,7 +505,7 @@ export const carmenAct3: Act = {
                   "word": "là-bas",
                   "lemma": "là-bas",
                   "pos": "adverb",
-                  "meaning": "over there / yonder / down there"
+                  "meaning": "down there"
                 },
                 {
                   "word": "nous",
@@ -517,7 +517,7 @@ export const carmenAct3: Act = {
                   "word": "attend",
                   "lemma": "attendre",
                   "pos": "verb",
-                  "meaning": "waits / awaits (3rd sg. pres.)"
+                  "meaning": "awaits"
                 }
               ]
             },
@@ -542,19 +542,19 @@ export const carmenAct3: Act = {
                   "word": "guette",
                   "lemma": "guetter",
                   "pos": "verb",
-                  "meaning": "watches / lies in wait"
+                  "meaning": "watches"
                 },
                 {
                   "word": "au",
                   "lemma": "au",
                   "pos": "preposition",
-                  "meaning": "to the / at the (masc.)"
+                  "meaning": "to the"
                 },
                 {
                   "word": "passage",
                   "lemma": "passage",
                   "pos": "noun",
-                  "meaning": "passage / passing through / lane"
+                  "meaning": "passage"
                 }
               ]
             },
@@ -567,19 +567,19 @@ export const carmenAct3: Act = {
                   "word": "Écoute",
                   "lemma": "écouter",
                   "pos": "verb",
-                  "meaning": "to listen (1st/3rd sg. pres.)"
+                  "meaning": "listen"
                 },
                 {
                   "word": "compagnon",
                   "lemma": "compagnon",
                   "pos": "noun",
-                  "meaning": "companion / comrade"
+                  "meaning": "comrade"
                 },
                 {
                   "word": "écoute",
                   "lemma": "écouter",
                   "pos": "verb",
-                  "meaning": "to listen (1st/3rd sg. pres.)"
+                  "meaning": "listen"
                 }
               ]
             },
@@ -591,14 +591,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "fortune",
                   "lemma": "fortune",
                   "pos": "noun",
-                  "meaning": "fortune / wealth / destiny"
+                  "meaning": "fortune"
                 },
                 {
                   "word": "est",
@@ -610,7 +610,7 @@ export const carmenAct3: Act = {
                   "word": "là-bas",
                   "lemma": "là-bas",
                   "pos": "adverb",
-                  "meaning": "over there / yonder / down there"
+                  "meaning": "down there"
                 }
               ]
             },
@@ -629,31 +629,31 @@ export const carmenAct3: Act = {
                   "word": "prends",
                   "lemma": "prendre",
                   "pos": "verb",
-                  "meaning": "take (1st/2nd sg. pres.)"
+                  "meaning": "take"
                 },
                 {
                   "word": "garde",
                   "lemma": "garde",
                   "pos": "noun",
-                  "meaning": "guard / watch"
+                  "meaning": "care"
                 },
                 {
                   "word": "pendant",
                   "lemma": "pendant",
-                  "pos": "conjunction",
-                  "meaning": "while / during"
+                  "pos": "preposition",
+                  "meaning": "during"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "route",
                   "lemma": "route",
                   "pos": "noun",
-                  "meaning": "road / route / way (en route: on the way)"
+                  "meaning": "way"
                 }
               ]
             },
@@ -666,37 +666,37 @@ export const carmenAct3: Act = {
                   "word": "Prends",
                   "lemma": "prendre",
                   "pos": "verb",
-                  "meaning": "take (1st/2nd sg. pres.)"
+                  "meaning": "take"
                 },
                 {
                   "word": "garde",
                   "lemma": "garde",
                   "pos": "noun",
-                  "meaning": "guard / watch"
+                  "meaning": "care"
                 },
                 {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "faire",
                   "lemma": "faire",
                   "pos": "verb",
-                  "meaning": "to do / to make"
+                  "meaning": "to do"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "adjective",
+                  "pos": "particle",
                   "meaning": "a"
                 },
                 {
                   "word": "faux",
                   "lemma": "faux",
                   "pos": "adjective",
-                  "meaning": "false / fake"
+                  "meaning": "false"
                 },
                 {
                   "word": "pas",
@@ -721,7 +721,7 @@ export const carmenAct3: Act = {
                   "word": "Halte",
                   "lemma": "halte",
                   "pos": "interjection",
-                  "meaning": "halt! / stop!"
+                  "meaning": "halt"
                 },
                 {
                   "word": "nous",
@@ -733,7 +733,7 @@ export const carmenAct3: Act = {
                   "word": "allons",
                   "lemma": "aller",
                   "pos": "verb",
-                  "meaning": "go / let us go (1st pl. pres.)"
+                  "meaning": "come"
                 },
                 {
                   "word": "nous",
@@ -745,7 +745,7 @@ export const carmenAct3: Act = {
                   "word": "arrêter",
                   "lemma": "arrêter",
                   "pos": "verb",
-                  "meaning": "to stop / to arrest"
+                  "meaning": "to arrest"
                 },
                 {
                   "word": "ici",
@@ -757,7 +757,7 @@ export const carmenAct3: Act = {
                   "word": "ceux",
                   "lemma": "celui",
                   "pos": "pronoun",
-                  "meaning": "those / the ones (masc. pl.)"
+                  "meaning": "those"
                 },
                 {
                   "word": "qui",
@@ -775,13 +775,13 @@ export const carmenAct3: Act = {
                   "word": "sommeil",
                   "lemma": "sommeil",
                   "pos": "noun",
-                  "meaning": "sleep / slumber"
+                  "meaning": "sleep"
                 },
                 {
                   "word": "pourront",
                   "lemma": "pouvoir",
                   "pos": "verb",
-                  "meaning": "will be able to / can"
+                  "meaning": "may"
                 },
                 {
                   "word": "dormir",
@@ -792,14 +792,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "pendant",
                   "lemma": "pendant",
-                  "pos": "conjunction",
-                  "meaning": "while / during"
+                  "pos": "preposition",
+                  "meaning": "during"
                 },
                 {
                   "word": "une",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an (fem.)"
+                  "meaning": "a"
                 },
                 {
                   "word": "demi-heure",
@@ -857,7 +857,7 @@ export const carmenAct3: Act = {
                   "word": "moi",
                   "lemma": "moi",
                   "pos": "pronoun",
-                  "meaning": "me (disjunctive / tonic pronoun)"
+                  "meaning": "me"
                 },
                 {
                   "word": "voir",
@@ -869,19 +869,19 @@ export const carmenAct3: Act = {
                   "word": "s",
                   "lemma": "se",
                   "pos": "pronoun",
-                  "meaning": "himself / herself (elided)"
+                  "meaning": "himself (elided)"
                 },
                 {
                   "word": "il",
                   "lemma": "il",
                   "pos": "pronoun",
-                  "meaning": "he / it"
+                  "meaning": "he"
                 },
                 {
                   "word": "y",
                   "lemma": "y",
                   "pos": "pronoun",
-                  "meaning": "there / to it / in it"
+                  "meaning": "there"
                 },
                 {
                   "word": "a",
@@ -893,19 +893,19 @@ export const carmenAct3: Act = {
                   "word": "moyen",
                   "lemma": "moyen",
                   "pos": "noun",
-                  "meaning": "means / way (le moyen: how could one)"
+                  "meaning": "way"
                 },
                 {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "faire",
                   "lemma": "faire",
                   "pos": "verb",
-                  "meaning": "to do / to make"
+                  "meaning": "to do"
                 },
                 {
                   "word": "entrer",
@@ -923,43 +923,43 @@ export const carmenAct3: Act = {
                   "word": "marchandises",
                   "lemma": "marchandise",
                   "pos": "noun",
-                  "meaning": "goods / merchandise / contraband"
+                  "meaning": "goods"
                 },
                 {
                   "word": "dans",
                   "lemma": "dans",
                   "pos": "preposition",
-                  "meaning": "in / inside / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "ville",
                   "lemma": "ville",
                   "pos": "noun",
-                  "meaning": "town / city"
+                  "meaning": "city"
                 },
                 {
                   "word": "Une",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an (fem.)"
+                  "meaning": "a"
                 },
                 {
                   "word": "brèche",
                   "lemma": "brèche",
                   "pos": "noun",
-                  "meaning": "breach / gap"
+                  "meaning": "breach"
                 },
                 {
                   "word": "s",
                   "lemma": "se",
                   "pos": "pronoun",
-                  "meaning": "himself / herself (elided)"
+                  "meaning": "himself (elided)"
                 },
                 {
                   "word": "est",
@@ -971,13 +971,13 @@ export const carmenAct3: Act = {
                   "word": "faite",
                   "lemma": "faire",
                   "pos": "verb",
-                  "meaning": "does / makes (3rd sg. pres.) (fem.)"
+                  "meaning": "opened"
                 },
                 {
                   "word": "dans",
                   "lemma": "dans",
                   "pos": "preposition",
-                  "meaning": "in / inside / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "le",
@@ -995,13 +995,13 @@ export const carmenAct3: Act = {
                   "word": "d",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from (elided)"
+                  "meaning": "of (elided)"
                 },
                 {
                   "word": "enceinte",
                   "lemma": "enceinte",
                   "pos": "noun",
-                  "meaning": "enclosure / precinct / walls"
+                  "meaning": "enclosure"
                 },
                 {
                   "word": "et",
@@ -1019,19 +1019,19 @@ export const carmenAct3: Act = {
                   "word": "pourrions",
                   "lemma": "pouvoir",
                   "pos": "verb",
-                  "meaning": "could / might be able to"
+                  "meaning": "could"
                 },
                 {
                   "word": "passer",
                   "lemma": "passer",
                   "pos": "verb",
-                  "meaning": "to pass / to spend time"
+                  "meaning": "to spend"
                 },
                 {
                   "word": "par",
                   "lemma": "par",
                   "pos": "preposition",
-                  "meaning": "by / through / per"
+                  "meaning": "by"
                 },
                 {
                   "word": "là",
@@ -1043,13 +1043,13 @@ export const carmenAct3: Act = {
                   "word": "malheureusement",
                   "lemma": "malheureusement",
                   "pos": "adverb",
-                  "meaning": "unfortunately / unhappily"
+                  "meaning": "unfortunately"
                 },
                 {
                   "word": "on",
                   "lemma": "on",
                   "pos": "pronoun",
-                  "meaning": "one / we / they (impersonal subject)"
+                  "meaning": "one"
                 },
                 {
                   "word": "a",
@@ -1066,38 +1066,38 @@ export const carmenAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "adjective",
+                  "pos": "particle",
                   "meaning": "a"
                 },
                 {
                   "word": "factionnaire",
                   "lemma": "factionnaire",
                   "pos": "noun",
-                  "meaning": "sentry / guard on post"
+                  "meaning": "sentry"
                 },
                 {
                   "word": "pour",
                   "lemma": "pour",
                   "pos": "preposition",
-                  "meaning": "for / in order to"
+                  "meaning": "for"
                 },
                 {
                   "word": "garder",
                   "lemma": "garder",
                   "pos": "verb",
-                  "meaning": "to keep / to guard"
+                  "meaning": "to keep"
                 },
                 {
                   "word": "cette",
                   "lemma": "ce",
-                  "pos": "pronoun",
-                  "meaning": "this / that (fem.)"
+                  "pos": "adjective",
+                  "meaning": "this"
                 },
                 {
                   "word": "brèche",
                   "lemma": "brèche",
                   "pos": "noun",
-                  "meaning": "breach / gap"
+                  "meaning": "breach"
                 }
               ]
             }
@@ -1140,7 +1140,7 @@ export const carmenAct3: Act = {
                   "word": "fait",
                   "lemma": "faire",
                   "pos": "verb",
-                  "meaning": "does / makes (3rd sg. pres.)"
+                  "meaning": "made"
                 },
                 {
                   "word": "savoir",
@@ -1157,8 +1157,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "cette",
                   "lemma": "ce",
-                  "pos": "pronoun",
-                  "meaning": "this / that (fem.)"
+                  "pos": "adjective",
+                  "meaning": "this"
                 },
                 {
                   "word": "nuit",
@@ -1169,14 +1169,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "ce",
                   "lemma": "ce",
-                  "pos": "pronoun",
-                  "meaning": "this / that / it"
+                  "pos": "adjective",
+                  "meaning": "this"
                 },
                 {
                   "word": "factionnaire",
                   "lemma": "factionnaire",
                   "pos": "noun",
-                  "meaning": "sentry / guard on post"
+                  "meaning": "sentry"
                 },
                 {
                   "word": "serait",
@@ -1187,8 +1187,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "adjective",
-                  "meaning": "one / a"
+                  "pos": "particle",
+                  "meaning": "a"
                 },
                 {
                   "word": "homme",
@@ -1255,19 +1255,19 @@ export const carmenAct3: Act = {
                   "word": "pu",
                   "lemma": "pouvoir",
                   "pos": "verb",
-                  "meaning": "been able / may have"
+                  "meaning": "may have"
                 },
                 {
                   "word": "se",
                   "lemma": "se",
                   "pos": "pronoun",
-                  "meaning": "himself / herself / themselves / each other"
+                  "meaning": "oneself"
                 },
                 {
                   "word": "tromper",
                   "lemma": "tromper",
                   "pos": "verb",
-                  "meaning": "to deceive / to trick"
+                  "meaning": "to be mistaken"
                 },
                 {
                   "word": "le",
@@ -1279,19 +1279,19 @@ export const carmenAct3: Act = {
                   "word": "factionnaire",
                   "lemma": "factionnaire",
                   "pos": "noun",
-                  "meaning": "sentry / guard on post"
+                  "meaning": "sentry"
                 },
                 {
                   "word": "qu",
                   "lemma": "que",
-                  "pos": "pronoun",
-                  "meaning": "that / which (elided)"
+                  "pos": "conjunction",
+                  "meaning": "that (elided)"
                 },
                 {
                   "word": "il",
                   "lemma": "il",
                   "pos": "pronoun",
-                  "meaning": "he / it"
+                  "meaning": "he"
                 },
                 {
                   "word": "veut",
@@ -1303,7 +1303,7 @@ export const carmenAct3: Act = {
                   "word": "dire",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "to say / to tell"
+                  "meaning": "to tell"
                 },
                 {
                   "word": "a",
@@ -1315,7 +1315,7 @@ export const carmenAct3: Act = {
                   "word": "pu",
                   "lemma": "pouvoir",
                   "pos": "verb",
-                  "meaning": "been able / may have"
+                  "meaning": "may have"
                 },
                 {
                   "word": "être",
@@ -1339,7 +1339,7 @@ export const carmenAct3: Act = {
                   "word": "d",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from (elided)"
+                  "meaning": "of (elided)"
                 },
                 {
                   "word": "aller",
@@ -1351,13 +1351,13 @@ export const carmenAct3: Act = {
                   "word": "plus",
                   "lemma": "plus",
                   "pos": "adverb",
-                  "meaning": "more / no more / any more"
+                  "meaning": "more"
                 },
                 {
                   "word": "loin",
                   "lemma": "loin",
                   "pos": "adverb",
-                  "meaning": "far / distant"
+                  "meaning": "far"
                 },
                 {
                   "word": "je",
@@ -1375,7 +1375,7 @@ export const carmenAct3: Act = {
                   "word": "trouve",
                   "lemma": "trouver",
                   "pos": "verb",
-                  "meaning": "to find (1st/3rd sg. pres.)"
+                  "meaning": "finds"
                 },
                 {
                   "word": "pas",
@@ -1387,13 +1387,13 @@ export const carmenAct3: Act = {
                   "word": "mauvais",
                   "lemma": "mauvais",
                   "pos": "adjective",
-                  "meaning": "bad / wicked"
+                  "meaning": "bad"
                 },
                 {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "m",
@@ -1405,13 +1405,13 @@ export const carmenAct3: Act = {
                   "word": "assurer",
                   "lemma": "assurer",
                   "pos": "verb",
-                  "meaning": "to assure / ensure"
+                  "meaning": "to make sure"
                 },
                 {
                   "word": "par",
                   "lemma": "par",
                   "pos": "preposition",
-                  "meaning": "by / through / per"
+                  "meaning": "by"
                 },
                 {
                   "word": "moi-même",
@@ -1472,7 +1472,7 @@ export const carmenAct3: Act = {
                   "word": "Debout",
                   "lemma": "debout",
                   "pos": "adverb",
-                  "meaning": "upright / standing"
+                  "meaning": "up"
                 },
                 {
                   "word": "tu",
@@ -1502,7 +1502,7 @@ export const carmenAct3: Act = {
                   "word": "moi",
                   "lemma": "moi",
                   "pos": "pronoun",
-                  "meaning": "me (disjunctive / tonic pronoun)"
+                  "meaning": "me"
                 }
               ]
             }
@@ -1527,7 +1527,7 @@ export const carmenAct3: Act = {
                   "word": "patron",
                   "lemma": "patron",
                   "pos": "noun",
-                  "meaning": "boss / patron / master"
+                  "meaning": "boss"
                 }
               ]
             }
@@ -1552,7 +1552,7 @@ export const carmenAct3: Act = {
                   "word": "est-ce",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is it / is this (est-ce que: does / is)"
+                  "meaning": "is it"
                 },
                 {
                   "word": "que",
@@ -1589,19 +1589,19 @@ export const carmenAct3: Act = {
                   "word": "Voilà",
                   "lemma": "voilà",
                   "pos": "preposition",
-                  "meaning": "there is / behold / there comes"
+                  "meaning": "there is"
                 },
                 {
                   "word": "patron",
                   "lemma": "patron",
                   "pos": "noun",
-                  "meaning": "boss / patron / master"
+                  "meaning": "boss"
                 },
                 {
                   "word": "voilà",
                   "lemma": "voilà",
                   "pos": "preposition",
-                  "meaning": "there is / behold / there comes"
+                  "meaning": "there is"
                 }
               ]
             }
@@ -1622,19 +1622,19 @@ export const carmenAct3: Act = {
                   "word": "Allons",
                   "lemma": "aller",
                   "pos": "verb",
-                  "meaning": "go / let us go (1st pl. pres.)"
+                  "meaning": "come"
                 },
                 {
                   "word": "passe",
                   "lemma": "passer",
                   "pos": "verb",
-                  "meaning": "to pass / to spend time (1st/3rd sg. pres.)"
+                  "meaning": "go"
                 },
                 {
                   "word": "devant",
                   "lemma": "devant",
                   "pos": "preposition",
-                  "meaning": "in front of / before (space)"
+                  "meaning": "ahead"
                 }
               ]
             }
@@ -1659,19 +1659,19 @@ export const carmenAct3: Act = {
                   "word": "moi",
                   "lemma": "moi",
                   "pos": "pronoun",
-                  "meaning": "me (disjunctive / tonic pronoun)"
+                  "meaning": "me"
                 },
                 {
                   "word": "qui",
                   "lemma": "qui",
                   "pos": "pronoun",
-                  "meaning": "who / whom / which"
+                  "meaning": "who"
                 },
                 {
                   "word": "rêvais",
                   "lemma": "rêver",
                   "pos": "verb",
-                  "meaning": "to dream (1st/2nd sg. imperf.)"
+                  "meaning": "was dreaming"
                 },
                 {
                   "word": "que",
@@ -1689,13 +1689,13 @@ export const carmenAct3: Act = {
                   "word": "allais",
                   "lemma": "aller",
                   "pos": "verb",
-                  "meaning": "was going (1st/2nd sg. imperf.)"
+                  "meaning": "was going"
                 },
                 {
                   "word": "pouvoir",
                   "lemma": "pouvoir",
                   "pos": "verb",
-                  "meaning": "to be able / can"
+                  "meaning": "to be able"
                 },
                 {
                   "word": "dormir",
@@ -1707,7 +1707,7 @@ export const carmenAct3: Act = {
                   "word": "C",
                   "lemma": "ce",
                   "pos": "pronoun",
-                  "meaning": "this / it (elided)"
+                  "meaning": "it (elided)"
                 },
                 {
                   "word": "était",
@@ -1718,14 +1718,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "adjective",
+                  "pos": "particle",
                   "meaning": "a"
                 },
                 {
                   "word": "rêve",
                   "lemma": "rêver",
-                  "pos": "verb",
-                  "meaning": "to dream (1st/3rd sg. pres.)"
+                  "pos": "noun",
+                  "meaning": "dream"
                 },
                 {
                   "word": "hélas",
@@ -1737,7 +1737,7 @@ export const carmenAct3: Act = {
                   "word": "c",
                   "lemma": "ce",
                   "pos": "pronoun",
-                  "meaning": "this / it (elided)"
+                  "meaning": "it (elided)"
                 },
                 {
                   "word": "était",
@@ -1748,14 +1748,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "adjective",
+                  "pos": "particle",
                   "meaning": "a"
                 },
                 {
                   "word": "rêve",
                   "lemma": "rêver",
-                  "pos": "verb",
-                  "meaning": "to dream (1st/3rd sg. pres.)"
+                  "pos": "noun",
+                  "meaning": "dream"
                 }
               ]
             }
@@ -1785,7 +1785,7 @@ export const carmenAct3: Act = {
                   "word": "Voyons",
                   "lemma": "voir",
                   "pos": "verb",
-                  "meaning": "see / let us see (1st pl. pres.)"
+                  "meaning": "come"
                 },
                 {
                   "word": "Carmen",
@@ -1797,7 +1797,7 @@ export const carmenAct3: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "conjunction",
-                  "meaning": "if / whether / so"
+                  "meaning": "if"
                 },
                 {
                   "word": "je",
@@ -1827,13 +1827,13 @@ export const carmenAct3: Act = {
                   "word": "trop",
                   "lemma": "trop",
                   "pos": "adverb",
-                  "meaning": "too / too much"
+                  "meaning": "too"
                 },
                 {
                   "word": "durement",
                   "lemma": "durement",
                   "pos": "adverb",
-                  "meaning": "hard / harshly / severely"
+                  "meaning": "harshly"
                 },
                 {
                   "word": "je",
@@ -1850,32 +1850,32 @@ export const carmenAct3: Act = {
                 {
                   "word": "en",
                   "lemma": "en",
-                  "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "demande",
                   "lemma": "demander",
                   "pos": "verb",
-                  "meaning": "to ask / to request (1st/3rd sg. pres.)"
+                  "meaning": "ask"
                 },
                 {
                   "word": "pardon",
                   "lemma": "pardon",
                   "pos": "noun",
-                  "meaning": "pardon / forgiveness"
+                  "meaning": "pardon"
                 },
                 {
                   "word": "faisons",
                   "lemma": "faire",
                   "pos": "verb",
-                  "meaning": "do / make (1st pl. pres.)"
+                  "meaning": "let us make"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "paix",
@@ -1943,13 +1943,13 @@ export const carmenAct3: Act = {
                   "word": "plus",
                   "lemma": "plus",
                   "pos": "adverb",
-                  "meaning": "more / no more / any more"
+                  "meaning": "more"
                 },
                 {
                   "word": "alors",
                   "lemma": "alors",
                   "pos": "adverb",
-                  "meaning": "then / at that time"
+                  "meaning": "then"
                 }
               ]
             }
@@ -1968,7 +1968,7 @@ export const carmenAct3: Act = {
                   "word": "Ce",
                   "lemma": "ce",
                   "pos": "pronoun",
-                  "meaning": "this / that / it"
+                  "meaning": "what"
                 },
                 {
                   "word": "qui",
@@ -1986,13 +1986,13 @@ export const carmenAct3: Act = {
                   "word": "sûr",
                   "lemma": "sûr",
                   "pos": "adjective",
-                  "meaning": "sure / certain / safe"
+                  "meaning": "sure"
                 },
                 {
                   "word": "c",
                   "lemma": "ce",
                   "pos": "pronoun",
-                  "meaning": "this / it (elided)"
+                  "meaning": "it (elided)"
                 },
                 {
                   "word": "est",
@@ -2003,8 +2003,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "que",
                   "lemma": "que",
-                  "pos": "pronoun",
-                  "meaning": "that / which / whom / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "je",
@@ -2022,31 +2022,31 @@ export const carmenAct3: Act = {
                   "word": "aime",
                   "lemma": "aimer",
                   "pos": "verb",
-                  "meaning": "love (1st/3rd sg. pres.)"
+                  "meaning": "love"
                 },
                 {
                   "word": "beaucoup",
                   "lemma": "beaucoup",
                   "pos": "adverb",
-                  "meaning": "much / a lot / many"
+                  "meaning": "many"
                 },
                 {
                   "word": "moins",
                   "lemma": "moins",
                   "pos": "adverb",
-                  "meaning": "less / least (au moins: at least)"
+                  "meaning": "less"
                 },
                 {
                   "word": "qu",
                   "lemma": "que",
-                  "pos": "pronoun",
-                  "meaning": "that / which (elided)"
+                  "pos": "conjunction",
+                  "meaning": "that (elided)"
                 },
                 {
                   "word": "autrefois",
                   "lemma": "autrefois",
                   "pos": "adverb",
-                  "meaning": "formerly / in the past"
+                  "meaning": "formerly"
                 },
                 {
                   "word": "et",
@@ -2057,14 +2057,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "que",
                   "lemma": "que",
-                  "pos": "pronoun",
-                  "meaning": "that / which / whom / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
                   "pos": "conjunction",
-                  "meaning": "if / whether / so"
+                  "meaning": "if"
                 },
                 {
                   "word": "tu",
@@ -2076,13 +2076,13 @@ export const carmenAct3: Act = {
                   "word": "continues",
                   "lemma": "continuer",
                   "pos": "verb",
-                  "meaning": "continuest / continuest"
+                  "meaning": "continue"
                 },
                 {
                   "word": "à",
                   "lemma": "à",
                   "pos": "preposition",
-                  "meaning": "to / at / in"
+                  "meaning": "to"
                 },
                 {
                   "word": "t",
@@ -2094,7 +2094,7 @@ export const carmenAct3: Act = {
                   "word": "y",
                   "lemma": "y",
                   "pos": "pronoun",
-                  "meaning": "there / to it / in it"
+                  "meaning": "there"
                 },
                 {
                   "word": "prendre",
@@ -2106,13 +2106,13 @@ export const carmenAct3: Act = {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "cette",
                   "lemma": "ce",
-                  "pos": "pronoun",
-                  "meaning": "this / that (fem.)"
+                  "pos": "adjective",
+                  "meaning": "this"
                 },
                 {
                   "word": "façon-là",
@@ -2130,13 +2130,13 @@ export const carmenAct3: Act = {
                   "word": "finirai",
                   "lemma": "finir",
                   "pos": "verb",
-                  "meaning": "shall finish / end"
+                  "meaning": "will end"
                 },
                 {
                   "word": "par",
                   "lemma": "par",
                   "pos": "preposition",
-                  "meaning": "by / through / per"
+                  "meaning": "by"
                 },
                 {
                   "word": "ne",
@@ -2148,7 +2148,7 @@ export const carmenAct3: Act = {
                   "word": "plus",
                   "lemma": "plus",
                   "pos": "adverb",
-                  "meaning": "more / no more / any more"
+                  "meaning": "more"
                 },
                 {
                   "word": "t",
@@ -2166,13 +2166,13 @@ export const carmenAct3: Act = {
                   "word": "du",
                   "lemma": "du",
                   "pos": "particle",
-                  "meaning": "of the / some (masc. partitive)"
+                  "meaning": "of the"
                 },
                 {
                   "word": "tout",
                   "lemma": "tout",
                   "pos": "pronoun",
-                  "meaning": "all / everything / whole (masc. sg.)"
+                  "meaning": "everything"
                 },
                 {
                   "word": "Je",
@@ -2190,7 +2190,7 @@ export const carmenAct3: Act = {
                   "word": "veux",
                   "lemma": "vouloir",
                   "pos": "verb",
-                  "meaning": "want / wish (1st/2nd sg. pres.)"
+                  "meaning": "want"
                 },
                 {
                   "word": "pas",
@@ -2208,37 +2208,37 @@ export const carmenAct3: Act = {
                   "word": "tourmentée",
                   "lemma": "tourmenter",
                   "pos": "verb",
-                  "meaning": "tormented / anguished (fem.)"
+                  "meaning": "tormented"
                 },
                 {
                   "word": "ni",
                   "lemma": "ni",
                   "pos": "conjunction",
-                  "meaning": "neither / nor"
+                  "meaning": "nor"
                 },
                 {
                   "word": "surtout",
                   "lemma": "surtout",
                   "pos": "adverb",
-                  "meaning": "above all / especially"
+                  "meaning": "above all"
                 },
                 {
                   "word": "commandée",
                   "lemma": "commander",
                   "pos": "verb",
-                  "meaning": "commanded / ordered"
+                  "meaning": "commanded"
                 },
                 {
                   "word": "Ce",
                   "lemma": "ce",
                   "pos": "pronoun",
-                  "meaning": "this / that / it"
+                  "meaning": "what"
                 },
                 {
                   "word": "que",
                   "lemma": "que",
-                  "pos": "pronoun",
-                  "meaning": "that / which / whom / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "je",
@@ -2250,13 +2250,13 @@ export const carmenAct3: Act = {
                   "word": "veux",
                   "lemma": "vouloir",
                   "pos": "verb",
-                  "meaning": "want / wish (1st/2nd sg. pres.)"
+                  "meaning": "want"
                 },
                 {
                   "word": "c",
                   "lemma": "ce",
                   "pos": "pronoun",
-                  "meaning": "this / it (elided)"
+                  "meaning": "it (elided)"
                 },
                 {
                   "word": "est",
@@ -2274,7 +2274,7 @@ export const carmenAct3: Act = {
                   "word": "libre",
                   "lemma": "libre",
                   "pos": "adjective",
-                  "meaning": "free / unconstrained"
+                  "meaning": "free"
                 },
                 {
                   "word": "et",
@@ -2286,13 +2286,13 @@ export const carmenAct3: Act = {
                   "word": "faire",
                   "lemma": "faire",
                   "pos": "verb",
-                  "meaning": "to do / to make"
+                  "meaning": "to do"
                 },
                 {
                   "word": "ce",
                   "lemma": "ce",
                   "pos": "pronoun",
-                  "meaning": "this / that / it"
+                  "meaning": "what"
                 },
                 {
                   "word": "qui",
@@ -2304,7 +2304,7 @@ export const carmenAct3: Act = {
                   "word": "me",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me / to me"
+                  "meaning": "me"
                 },
                 {
                   "word": "plaît",
@@ -2335,7 +2335,7 @@ export const carmenAct3: Act = {
                   "word": "es",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "art / are (2nd sg. pres.)"
+                  "meaning": "are"
                 },
                 {
                   "word": "le",
@@ -2384,7 +2384,7 @@ export const carmenAct3: Act = {
                   "word": "est-ce",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is it / is this (est-ce que: does / is)"
+                  "meaning": "is it"
                 },
                 {
                   "word": "que",
@@ -2402,7 +2402,7 @@ export const carmenAct3: Act = {
                   "word": "regardes",
                   "lemma": "regarder",
                   "pos": "verb",
-                  "meaning": "to look at / to watch (2nd sg. pres.)"
+                  "meaning": "are looking at"
                 },
                 {
                   "word": "là",
@@ -2451,13 +2451,13 @@ export const carmenAct3: Act = {
                   "word": "me",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me / to me"
+                  "meaning": "me"
                 },
                 {
                   "word": "dis",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "say (1st/2nd sg. pres.)"
+                  "meaning": "say"
                 },
                 {
                   "word": "que",
@@ -2469,13 +2469,13 @@ export const carmenAct3: Act = {
                   "word": "là-bas",
                   "lemma": "là-bas",
                   "pos": "adverb",
-                  "meaning": "over there / yonder / down there"
+                  "meaning": "down there"
                 },
                 {
                   "word": "à",
                   "lemma": "à",
                   "pos": "preposition",
-                  "meaning": "to / at / in"
+                  "meaning": "to"
                 },
                 {
                   "word": "sept",
@@ -2516,32 +2516,32 @@ export const carmenAct3: Act = {
                 {
                   "word": "tout",
                   "lemma": "tout",
-                  "pos": "pronoun",
-                  "meaning": "all / everything / whole (masc. sg.)"
+                  "pos": "adverb",
+                  "meaning": "at"
                 },
                 {
                   "word": "au",
                   "lemma": "au",
                   "pos": "preposition",
-                  "meaning": "to the / at the (masc.)"
+                  "meaning": "to the"
                 },
                 {
                   "word": "plus",
                   "lemma": "plus",
                   "pos": "adverb",
-                  "meaning": "more / no more / any more"
+                  "meaning": "more"
                 },
                 {
                   "word": "il",
                   "lemma": "il",
                   "pos": "pronoun",
-                  "meaning": "he / it"
+                  "meaning": "he"
                 },
                 {
                   "word": "y",
                   "lemma": "y",
                   "pos": "pronoun",
-                  "meaning": "there / to it / in it"
+                  "meaning": "there"
                 },
                 {
                   "word": "a",
@@ -2552,14 +2552,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "adjective",
-                  "meaning": "an"
+                  "pos": "particle",
+                  "meaning": "a"
                 },
                 {
                   "word": "village",
                   "lemma": "village",
                   "pos": "noun",
-                  "meaning": "village / hometown"
+                  "meaning": "village"
                 },
                 {
                   "word": "et",
@@ -2571,31 +2571,31 @@ export const carmenAct3: Act = {
                   "word": "dans",
                   "lemma": "dans",
                   "pos": "preposition",
-                  "meaning": "in / inside / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "ce",
                   "lemma": "ce",
-                  "pos": "pronoun",
-                  "meaning": "this / that / it"
+                  "pos": "adjective",
+                  "meaning": "this"
                 },
                 {
                   "word": "village",
                   "lemma": "village",
                   "pos": "noun",
-                  "meaning": "village / hometown"
+                  "meaning": "village"
                 },
                 {
                   "word": "une",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an (fem.)"
+                  "meaning": "a"
                 },
                 {
                   "word": "bonne",
                   "lemma": "bon",
                   "pos": "adjective",
-                  "meaning": "good / kind (fem.)"
+                  "meaning": "good"
                 },
                 {
                   "word": "vieille",
@@ -2607,13 +2607,13 @@ export const carmenAct3: Act = {
                   "word": "femme",
                   "lemma": "femme",
                   "pos": "noun",
-                  "meaning": "woman / wife"
+                  "meaning": "woman"
                 },
                 {
                   "word": "qui",
                   "lemma": "qui",
                   "pos": "pronoun",
-                  "meaning": "who / whom / which"
+                  "meaning": "who"
                 },
                 {
                   "word": "croit",
@@ -2648,14 +2648,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "adjective",
-                  "meaning": "an"
+                  "pos": "particle",
+                  "meaning": "a"
                 },
                 {
                   "word": "honnête",
                   "lemma": "honnête",
                   "pos": "adjective",
-                  "meaning": "honest / respectable / honorable"
+                  "meaning": "honest"
                 },
                 {
                   "word": "homme",
@@ -2680,13 +2680,13 @@ export const carmenAct3: Act = {
                   "word": "Une",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an (fem.)"
+                  "meaning": "a"
                 },
                 {
                   "word": "bonne",
                   "lemma": "bon",
                   "pos": "adjective",
-                  "meaning": "good / kind (fem.)"
+                  "meaning": "good"
                 },
                 {
                   "word": "vieille",
@@ -2698,7 +2698,7 @@ export const carmenAct3: Act = {
                   "word": "femme",
                   "lemma": "femme",
                   "pos": "noun",
-                  "meaning": "woman / wife"
+                  "meaning": "woman"
                 }
               ]
             }
@@ -2722,8 +2722,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "ma",
                   "lemma": "mon",
-                  "pos": "pronoun",
-                  "meaning": "my (fem. sg.)"
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "mère",
@@ -2747,8 +2747,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "Ta",
                   "lemma": "ton",
-                  "pos": "pronoun",
-                  "meaning": "your (fem. sg.)"
+                  "pos": "adjective",
+                  "meaning": "your"
                 },
                 {
                   "word": "mère",
@@ -2760,13 +2760,13 @@ export const carmenAct3: Act = {
                   "word": "Eh",
                   "lemma": "eh",
                   "pos": "interjection",
-                  "meaning": "eh! / well!"
+                  "meaning": "well"
                 },
                 {
                   "word": "bien",
                   "lemma": "bien",
                   "pos": "adverb",
-                  "meaning": "well / very / indeed"
+                  "meaning": "well"
                 },
                 {
                   "word": "là",
@@ -2778,7 +2778,7 @@ export const carmenAct3: Act = {
                   "word": "vrai",
                   "lemma": "vrai",
                   "pos": "adjective",
-                  "meaning": "true / real (masc.)"
+                  "meaning": "true"
                 },
                 {
                   "word": "tu",
@@ -2796,7 +2796,7 @@ export const carmenAct3: Act = {
                   "word": "ferais",
                   "lemma": "faire",
                   "pos": "verb",
-                  "meaning": "would do / make (cond.)"
+                  "meaning": "would do"
                 },
                 {
                   "word": "pas",
@@ -2808,13 +2808,13 @@ export const carmenAct3: Act = {
                   "word": "mal",
                   "lemma": "mal",
                   "pos": "adverb",
-                  "meaning": "badly / poorly / evil"
+                  "meaning": "badly"
                 },
                 {
                   "word": "d",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from (elided)"
+                  "meaning": "of (elided)"
                 },
                 {
                   "word": "aller",
@@ -2825,26 +2825,26 @@ export const carmenAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "pronoun",
+                  "meaning": "her"
                 },
                 {
                   "word": "retrouver",
                   "lemma": "retrouver",
                   "pos": "verb",
-                  "meaning": "to find again / meet again"
+                  "meaning": "to go back to"
                 },
                 {
                   "word": "car",
                   "lemma": "car",
                   "pos": "conjunction",
-                  "meaning": "for / because"
+                  "meaning": "for"
                 },
                 {
                   "word": "décidément",
                   "lemma": "décidément",
                   "pos": "adverb",
-                  "meaning": "decidedly / definitely"
+                  "meaning": "decidedly"
                 },
                 {
                   "word": "tu",
@@ -2862,7 +2862,7 @@ export const carmenAct3: Act = {
                   "word": "es",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "art / are (2nd sg. pres.)"
+                  "meaning": "are"
                 },
                 {
                   "word": "pas",
@@ -2874,7 +2874,7 @@ export const carmenAct3: Act = {
                   "word": "fait",
                   "lemma": "faire",
                   "pos": "verb",
-                  "meaning": "does / makes (3rd sg. pres.)"
+                  "meaning": "made"
                 },
                 {
                   "word": "pour",
@@ -2928,7 +2928,7 @@ export const carmenAct3: Act = {
                   "word": "font",
                   "lemma": "faire",
                   "pos": "verb",
-                  "meaning": "do / make (3rd pl. pres.)"
+                  "meaning": "keep"
                 },
                 {
                   "word": "pas",
@@ -2946,13 +2946,13 @@ export const carmenAct3: Act = {
                   "word": "bon",
                   "lemma": "bon",
                   "pos": "adjective",
-                  "meaning": "good / kind (masc.)"
+                  "meaning": "good"
                 },
                 {
                   "word": "ménage",
                   "lemma": "ménage",
                   "pos": "noun",
-                  "meaning": "household / housekeeping"
+                  "meaning": "household"
                 }
               ]
             }
@@ -2996,7 +2996,7 @@ export const carmenAct3: Act = {
                   "word": "compter",
                   "lemma": "compter",
                   "pos": "verb",
-                  "meaning": "to count / intend / reckon"
+                  "meaning": "to count"
                 },
                 {
                   "word": "que",
@@ -3014,7 +3014,7 @@ export const carmenAct3: Act = {
                   "word": "métier",
                   "lemma": "métier",
                   "pos": "noun",
-                  "meaning": "trade / profession / craft"
+                  "meaning": "trade"
                 },
                 {
                   "word": "n",
@@ -3044,7 +3044,7 @@ export const carmenAct3: Act = {
                   "word": "péril",
                   "lemma": "péril",
                   "pos": "noun",
-                  "meaning": "peril / danger"
+                  "meaning": "peril"
                 },
                 {
                   "word": "pour",
@@ -3056,13 +3056,13 @@ export const carmenAct3: Act = {
                   "word": "ceux",
                   "lemma": "celui",
                   "pos": "pronoun",
-                  "meaning": "those / the ones (masc. pl.)"
+                  "meaning": "those"
                 },
                 {
                   "word": "qui",
                   "lemma": "qui",
                   "pos": "pronoun",
-                  "meaning": "who / whom / which"
+                  "meaning": "who"
                 },
                 {
                   "word": "comme",
@@ -3074,7 +3074,7 @@ export const carmenAct3: Act = {
                   "word": "toi",
                   "lemma": "toi",
                   "pos": "pronoun",
-                  "meaning": "you (disjunctive / tonic pronoun)"
+                  "meaning": "you"
                 },
                 {
                   "word": "refusent",
@@ -3092,7 +3092,7 @@ export const carmenAct3: Act = {
                   "word": "se",
                   "lemma": "se",
                   "pos": "pronoun",
-                  "meaning": "himself / herself / themselves / each other"
+                  "meaning": "oneself"
                 },
                 {
                   "word": "cacher",
@@ -3122,13 +3122,13 @@ export const carmenAct3: Act = {
                   "word": "des",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "some / of the (pl.)"
+                  "meaning": "of the"
                 },
                 {
                   "word": "coups",
                   "lemma": "coup",
                   "pos": "noun",
-                  "meaning": "blows / shots / strikes"
+                  "meaning": "shots"
                 },
                 {
                   "word": "de",
@@ -3140,31 +3140,31 @@ export const carmenAct3: Act = {
                   "word": "fusil",
                   "lemma": "fusil",
                   "pos": "noun",
-                  "meaning": "rifle / gun"
+                  "meaning": "gun"
                 },
                 {
                   "word": "plusieurs",
                   "lemma": "plusieurs",
-                  "pos": "pronoun",
-                  "meaning": "several / multiple"
+                  "pos": "adjective",
+                  "meaning": "several"
                 },
                 {
                   "word": "des",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "some / of the (pl.)"
+                  "meaning": "of the"
                 },
                 {
                   "word": "nôtres",
                   "lemma": "nôtre",
                   "pos": "pronoun",
-                  "meaning": "ours / our people (les nôtres)"
+                  "meaning": "ours"
                 },
                 {
                   "word": "y",
                   "lemma": "y",
                   "pos": "pronoun",
-                  "meaning": "there / to it / in it"
+                  "meaning": "there"
                 },
                 {
                   "word": "ont",
@@ -3181,26 +3181,26 @@ export const carmenAct3: Act = {
                 {
                   "word": "leur",
                   "lemma": "leur",
-                  "pos": "pronoun",
-                  "meaning": "them / to them / their"
+                  "pos": "adjective",
+                  "meaning": "their"
                 },
                 {
                   "word": "peau",
                   "lemma": "peau",
                   "pos": "noun",
-                  "meaning": "skin / hide"
+                  "meaning": "skin"
                 },
                 {
                   "word": "ton",
                   "lemma": "ton",
-                  "pos": "pronoun",
-                  "meaning": "your (masc. sg.)"
+                  "pos": "adjective",
+                  "meaning": "your"
                 },
                 {
                   "word": "tour",
                   "lemma": "tour",
                   "pos": "noun",
-                  "meaning": "turn / trick / tower (à tour de bras: with all one's might)"
+                  "meaning": "turn"
                 },
                 {
                   "word": "viendra",
@@ -3237,19 +3237,19 @@ export const carmenAct3: Act = {
                   "word": "tien",
                   "lemma": "tien",
                   "pos": "pronoun",
-                  "meaning": "thine / yours (le tien)"
+                  "meaning": "yours"
                 },
                 {
                   "word": "aussi",
                   "lemma": "aussi",
                   "pos": "adverb",
-                  "meaning": "also / as well / too"
+                  "meaning": "also"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
                   "pos": "conjunction",
-                  "meaning": "if / whether / so"
+                  "meaning": "if"
                 },
                 {
                   "word": "tu",
@@ -3261,13 +3261,13 @@ export const carmenAct3: Act = {
                   "word": "me",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me / to me"
+                  "meaning": "me"
                 },
                 {
                   "word": "parles",
                   "lemma": "parler",
                   "pos": "verb",
-                  "meaning": "to speak / to talk (2nd sg. pres.)"
+                  "meaning": "speak"
                 },
                 {
                   "word": "encore",
@@ -3285,13 +3285,13 @@ export const carmenAct3: Act = {
                   "word": "nous",
                   "lemma": "nous",
                   "pos": "pronoun",
-                  "meaning": "we / us / to us"
+                  "meaning": "us"
                 },
                 {
                   "word": "séparer",
                   "lemma": "séparer",
                   "pos": "verb",
-                  "meaning": "to separate / part"
+                  "meaning": "to separate"
                 },
                 {
                   "word": "et",
@@ -3303,7 +3303,7 @@ export const carmenAct3: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "conjunction",
-                  "meaning": "if / whether / so"
+                  "meaning": "if"
                 },
                 {
                   "word": "tu",
@@ -3321,13 +3321,13 @@ export const carmenAct3: Act = {
                   "word": "te",
                   "lemma": "te",
                   "pos": "pronoun",
-                  "meaning": "you / to you"
+                  "meaning": "you"
                 },
                 {
                   "word": "conduis",
                   "lemma": "conduire",
                   "pos": "verb",
-                  "meaning": "lead / guide / conduct"
+                  "meaning": "conduct yourself"
                 },
                 {
                   "word": "pas",
@@ -3345,7 +3345,7 @@ export const carmenAct3: Act = {
                   "word": "moi",
                   "lemma": "moi",
                   "pos": "pronoun",
-                  "meaning": "me (disjunctive / tonic pronoun)"
+                  "meaning": "me"
                 },
                 {
                   "word": "comme",
@@ -3363,13 +3363,13 @@ export const carmenAct3: Act = {
                   "word": "veux",
                   "lemma": "vouloir",
                   "pos": "verb",
-                  "meaning": "want / wish (1st/2nd sg. pres.)"
+                  "meaning": "want"
                 },
                 {
                   "word": "que",
                   "lemma": "que",
-                  "pos": "pronoun",
-                  "meaning": "that / which / whom / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "tu",
@@ -3381,7 +3381,7 @@ export const carmenAct3: Act = {
                   "word": "conduises",
                   "lemma": "conduire",
                   "pos": "verb",
-                  "meaning": "may lead / conduct"
+                  "meaning": "conduct yourself"
                 }
               ]
             }
@@ -3406,7 +3406,7 @@ export const carmenAct3: Act = {
                   "word": "me",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me / to me"
+                  "meaning": "me"
                 },
                 {
                   "word": "tuerais",
@@ -3418,7 +3418,7 @@ export const carmenAct3: Act = {
                   "word": "peut-être",
                   "lemma": "peut-être",
                   "pos": "adverb",
-                  "meaning": "perhaps / maybe"
+                  "meaning": "perhaps"
                 }
               ]
             },
@@ -3431,25 +3431,25 @@ export const carmenAct3: Act = {
                   "word": "À",
                   "lemma": "à",
                   "pos": "preposition",
-                  "meaning": "to / at / in"
+                  "meaning": "to"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "bonne",
                   "lemma": "bon",
                   "pos": "adjective",
-                  "meaning": "good / kind (fem.)"
+                  "meaning": "good"
                 },
                 {
                   "word": "heure",
                   "lemma": "heure",
                   "pos": "noun",
-                  "meaning": "hour / time"
+                  "meaning": "hour"
                 },
                 {
                   "word": "j",
@@ -3472,8 +3472,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "plusieurs",
                   "lemma": "plusieurs",
-                  "pos": "pronoun",
-                  "meaning": "several / multiple"
+                  "pos": "adjective",
+                  "meaning": "several"
                 },
                 {
                   "word": "fois",
@@ -3485,7 +3485,7 @@ export const carmenAct3: Act = {
                   "word": "dans",
                   "lemma": "dans",
                   "pos": "preposition",
-                  "meaning": "in / inside / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "les",
@@ -3515,13 +3515,13 @@ export const carmenAct3: Act = {
                   "word": "devions",
                   "lemma": "devoir",
                   "pos": "verb",
-                  "meaning": "were supposed to / ought to"
+                  "meaning": "were to"
                 },
                 {
                   "word": "finir",
                   "lemma": "finir",
                   "pos": "verb",
-                  "meaning": "to finish / end"
+                  "meaning": "to end"
                 },
                 {
                   "word": "ensemble",
@@ -3540,25 +3540,25 @@ export const carmenAct3: Act = {
                   "word": "Bah",
                   "lemma": "bah",
                   "pos": "interjection",
-                  "meaning": "bah! / pooh! / well!"
+                  "meaning": "bah"
                 },
                 {
                   "word": "arrive",
                   "lemma": "arriver",
                   "pos": "verb",
-                  "meaning": "to arrive (1st/3rd sg. pres.)"
+                  "meaning": "come"
                 },
                 {
                   "word": "qui",
                   "lemma": "qui",
                   "pos": "pronoun",
-                  "meaning": "who / whom / which"
+                  "meaning": "who"
                 },
                 {
                   "word": "plante",
                   "lemma": "planter",
                   "pos": "verb",
-                  "meaning": "plants / thrusts / drives in"
+                  "meaning": "may"
                 }
               ]
             }
@@ -3585,7 +3585,7 @@ export const carmenAct3: Act = {
                   "word": "es",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "art / are (2nd sg. pres.)"
+                  "meaning": "are"
                 },
                 {
                   "word": "le",
@@ -3640,7 +3640,7 @@ export const carmenAct3: Act = {
                   "word": "te",
                   "lemma": "te",
                   "pos": "pronoun",
-                  "meaning": "you / to you"
+                  "meaning": "you"
                 },
                 {
                   "word": "l",
@@ -3664,7 +3664,7 @@ export const carmenAct3: Act = {
                   "word": "dit",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "says / said (3rd sg. pres. / past part.)"
+                  "meaning": "said"
                 }
               ]
             }
@@ -3685,7 +3685,7 @@ export const carmenAct3: Act = {
                   "word": "Mêlons",
                   "lemma": "mêler",
                   "pos": "verb",
-                  "meaning": "to mix / to shuffle (1st pl. pres.)"
+                  "meaning": "let us shuffle"
                 }
               ]
             }
@@ -3736,7 +3736,7 @@ export const carmenAct3: Act = {
                   "word": "bien",
                   "lemma": "bien",
                   "pos": "adverb",
-                  "meaning": "well / very / indeed"
+                  "meaning": "well"
                 },
                 {
                   "word": "cela",
@@ -3823,19 +3823,19 @@ export const carmenAct3: Act = {
                   "word": "maintenant",
                   "lemma": "maintenant",
                   "pos": "adverb",
-                  "meaning": "now / at present"
+                  "meaning": "now"
                 },
                 {
                   "word": "parlez",
                   "lemma": "parler",
                   "pos": "verb",
-                  "meaning": "to speak / to talk (2nd pl. pres.)"
+                  "meaning": "speak"
                 },
                 {
                   "word": "mes",
                   "lemma": "mon",
-                  "pos": "pronoun",
-                  "meaning": "my (pl.)"
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "belles",
@@ -3878,13 +3878,13 @@ export const carmenAct3: Act = {
                   "word": "des",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "some / of the (pl.)"
+                  "meaning": "of the"
                 },
                 {
                   "word": "nouvelles",
                   "lemma": "nouvelle",
                   "pos": "noun",
-                  "meaning": "news / tidings (fem. pl.)"
+                  "meaning": "news"
                 }
               ]
             },
@@ -3965,7 +3965,7 @@ export const carmenAct3: Act = {
                   "word": "Moi",
                   "lemma": "moi",
                   "pos": "pronoun",
-                  "meaning": "me (disjunctive / tonic pronoun)"
+                  "meaning": "me"
                 },
                 {
                   "word": "je",
@@ -3977,12 +3977,12 @@ export const carmenAct3: Act = {
                   "word": "vois",
                   "lemma": "voir",
                   "pos": "verb",
-                  "meaning": "see (1st/2nd sg. pres.)"
+                  "meaning": "see"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "adjective",
+                  "pos": "particle",
                   "meaning": "a"
                 },
                 {
@@ -3995,7 +3995,7 @@ export const carmenAct3: Act = {
                   "word": "amoureux",
                   "lemma": "amoureux",
                   "pos": "adjective",
-                  "meaning": "in love / lover"
+                  "meaning": "in love"
                 }
               ]
             },
@@ -4020,13 +4020,13 @@ export const carmenAct3: Act = {
                   "word": "aime",
                   "lemma": "aimer",
                   "pos": "verb",
-                  "meaning": "love (1st/3rd sg. pres.)"
+                  "meaning": "love"
                 },
                 {
                   "word": "on",
                   "lemma": "on",
                   "pos": "pronoun",
-                  "meaning": "one / we / they (impersonal subject)"
+                  "meaning": "one"
                 },
                 {
                   "word": "ne",
@@ -4038,13 +4038,13 @@ export const carmenAct3: Act = {
                   "word": "peut",
                   "lemma": "pouvoir",
                   "pos": "verb",
-                  "meaning": "can / is able (3rd sg. pres.)"
+                  "meaning": "can"
                 },
                 {
                   "word": "davantage",
                   "lemma": "davantage",
                   "pos": "adverb",
-                  "meaning": "more / further"
+                  "meaning": "more"
                 }
               ]
             }
@@ -4087,7 +4087,7 @@ export const carmenAct3: Act = {
                   "word": "riche",
                   "lemma": "riche",
                   "pos": "adjective",
-                  "meaning": "rich / wealthy"
+                  "meaning": "rich"
                 },
                 {
                   "word": "et",
@@ -4130,7 +4130,7 @@ export const carmenAct3: Act = {
                   "word": "parle",
                   "lemma": "parler",
                   "pos": "verb",
-                  "meaning": "to speak / to talk (1st/3rd sg. pres.)"
+                  "meaning": "speaks"
                 },
                 {
                   "word": "de",
@@ -4142,7 +4142,7 @@ export const carmenAct3: Act = {
                   "word": "mariage",
                   "lemma": "mariage",
                   "pos": "noun",
-                  "meaning": "marriage / wedding"
+                  "meaning": "marriage"
                 }
               ]
             }
@@ -4167,25 +4167,25 @@ export const carmenAct3: Act = {
                   "word": "me",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me / to me"
+                  "meaning": "me"
                 },
                 {
                   "word": "campe",
                   "lemma": "camper",
                   "pos": "verb",
-                  "meaning": "camps / stands firm"
+                  "meaning": "sets"
                 },
                 {
                   "word": "sur",
                   "lemma": "sur",
                   "pos": "preposition",
-                  "meaning": "on / upon / over"
+                  "meaning": "on"
                 },
                 {
                   "word": "son",
                   "lemma": "son",
-                  "pos": "pronoun",
-                  "meaning": "his / her / its (masc. sg.)"
+                  "pos": "adjective",
+                  "meaning": "his"
                 },
                 {
                   "word": "cheval",
@@ -4210,13 +4210,13 @@ export const carmenAct3: Act = {
                   "word": "dans",
                   "lemma": "dans",
                   "pos": "preposition",
-                  "meaning": "in / inside / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "montagne",
@@ -4240,7 +4240,7 @@ export const carmenAct3: Act = {
                   "word": "entraîne",
                   "lemma": "entraîner",
                   "pos": "verb",
-                  "meaning": "draws / carries away / drags along"
+                  "meaning": "carries away"
                 }
               ]
             }
@@ -4259,31 +4259,31 @@ export const carmenAct3: Act = {
                   "word": "Dans",
                   "lemma": "dans",
                   "pos": "preposition",
-                  "meaning": "in / inside / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "adjective",
-                  "meaning": "an"
+                  "pos": "particle",
+                  "meaning": "a"
                 },
                 {
                   "word": "château",
                   "lemma": "château",
                   "pos": "noun",
-                  "meaning": "castle / palace"
+                  "meaning": "castle"
                 },
                 {
                   "word": "presque",
                   "lemma": "presque",
                   "pos": "adverb",
-                  "meaning": "almost / nearly"
+                  "meaning": "almost"
                 },
                 {
                   "word": "royal",
                   "lemma": "royal",
                   "pos": "adjective",
-                  "meaning": "royal / kingly"
+                  "meaning": "royal"
                 }
               ]
             },
@@ -4314,19 +4314,19 @@ export const carmenAct3: Act = {
                   "word": "installe",
                   "lemma": "installer",
                   "pos": "verb",
-                  "meaning": "settles / installs (s'installer)"
+                  "meaning": "establishes"
                 },
                 {
                   "word": "en",
                   "lemma": "en",
-                  "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "souveraine",
                   "lemma": "souverain",
-                  "pos": "adjective",
-                  "meaning": "sovereign / supreme (fem.)"
+                  "pos": "noun",
+                  "meaning": "sovereign"
                 }
               ]
             }
@@ -4345,7 +4345,7 @@ export const carmenAct3: Act = {
                   "word": "De",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "l",
@@ -4357,13 +4357,13 @@ export const carmenAct3: Act = {
                   "word": "amour",
                   "lemma": "amour",
                   "pos": "noun",
-                  "meaning": "love / passion"
+                  "meaning": "love"
                 },
                 {
                   "word": "à",
                   "lemma": "à",
                   "pos": "preposition",
-                  "meaning": "to / at / in"
+                  "meaning": "to"
                 },
                 {
                   "word": "n",
@@ -4375,19 +4375,19 @@ export const carmenAct3: Act = {
                   "word": "en",
                   "lemma": "en",
                   "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "meaning": "of it"
                 },
                 {
                   "word": "plus",
                   "lemma": "plus",
                   "pos": "adverb",
-                  "meaning": "more / no more / any more"
+                  "meaning": "more"
                 },
                 {
                   "word": "finir",
                   "lemma": "finir",
                   "pos": "verb",
-                  "meaning": "to finish / end"
+                  "meaning": "to end"
                 }
               ]
             },
@@ -4400,7 +4400,7 @@ export const carmenAct3: Act = {
                   "word": "Tous",
                   "lemma": "tout",
                   "pos": "pronoun",
-                  "meaning": "all / everyone (masc. pl.)"
+                  "meaning": "all"
                 },
                 {
                   "word": "les",
@@ -4417,14 +4417,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "nouvelles",
                   "lemma": "nouvelle",
-                  "pos": "noun",
-                  "meaning": "news / tidings (fem. pl.)"
+                  "pos": "adjective",
+                  "meaning": "new"
                 },
                 {
                   "word": "folies",
                   "lemma": "folie",
                   "pos": "noun",
-                  "meaning": "follies / mad escapades"
+                  "meaning": "follies"
                 }
               ]
             }
@@ -4455,19 +4455,19 @@ export const carmenAct3: Act = {
                   "word": "or",
                   "lemma": "or",
                   "pos": "noun",
-                  "meaning": "gold / conjunction: now / yet"
+                  "meaning": "gold"
                 },
                 {
                   "word": "tant",
                   "lemma": "tant",
                   "pos": "adverb",
-                  "meaning": "so much / so many"
+                  "meaning": "so much"
                 },
                 {
                   "word": "que",
                   "lemma": "que",
-                  "pos": "pronoun",
-                  "meaning": "that / which / whom / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "j",
@@ -4478,8 +4478,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "en",
                   "lemma": "en",
-                  "pos": "pronoun",
-                  "meaning": "of it"
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "puis",
@@ -4491,7 +4491,7 @@ export const carmenAct3: Act = {
                   "word": "tenir",
                   "lemma": "tenir",
                   "pos": "verb",
-                  "meaning": "to hold / to keep"
+                  "meaning": "to hold"
                 }
               ]
             },
@@ -4504,7 +4504,7 @@ export const carmenAct3: Act = {
                   "word": "Des",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "some / of the (pl.)"
+                  "meaning": "of the"
                 },
                 {
                   "word": "diamants",
@@ -4516,13 +4516,13 @@ export const carmenAct3: Act = {
                   "word": "des",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "some / of the (pl.)"
+                  "meaning": "of the"
                 },
                 {
                   "word": "pierreries",
                   "lemma": "pierreries",
                   "pos": "noun",
-                  "meaning": "precious stones / gems / jewels"
+                  "meaning": "precious stones"
                 }
               ]
             }
@@ -4558,20 +4558,20 @@ export const carmenAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "adjective",
+                  "pos": "particle",
                   "meaning": "a"
                 },
                 {
                   "word": "chef",
                   "lemma": "chef",
                   "pos": "noun",
-                  "meaning": "chief / leader / head"
+                  "meaning": "chief"
                 },
                 {
                   "word": "fameux",
                   "lemma": "fameux",
                   "pos": "adjective",
-                  "meaning": "famous / notorious"
+                  "meaning": "famous"
                 }
               ]
             },
@@ -4596,7 +4596,7 @@ export const carmenAct3: Act = {
                   "word": "marchent",
                   "lemma": "marcher",
                   "pos": "verb",
-                  "meaning": "to march / to walk (3rd pl. pres.)"
+                  "meaning": "march"
                 },
                 {
                   "word": "à",
@@ -4607,14 +4607,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "sa",
                   "lemma": "son",
-                  "pos": "pronoun",
-                  "meaning": "his / her / its (fem. sg.)"
+                  "pos": "adjective",
+                  "meaning": "his"
                 },
                 {
                   "word": "suite",
                   "lemma": "suite",
                   "pos": "noun",
-                  "meaning": "following / retinue (tout de suite: immediately)"
+                  "meaning": "train"
                 }
               ]
             }
@@ -4645,7 +4645,7 @@ export const carmenAct3: Act = {
                   "word": "en",
                   "lemma": "en",
                   "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "meaning": "it"
                 },
                 {
                   "word": "croirai-je",
@@ -4656,8 +4656,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "mes",
                   "lemma": "mon",
-                  "pos": "pronoun",
-                  "meaning": "my (pl.)"
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "yeux",
@@ -4737,25 +4737,25 @@ export const carmenAct3: Act = {
                   "word": "Parlez",
                   "lemma": "parler",
                   "pos": "verb",
-                  "meaning": "to speak / to talk (2nd pl. pres.)"
+                  "meaning": "speak"
                 },
                 {
                   "word": "encor",
                   "lemma": "encore",
                   "pos": "adverb",
-                  "meaning": "still / yet / again"
+                  "meaning": "still"
                 },
                 {
                   "word": "parlez",
                   "lemma": "parler",
                   "pos": "verb",
-                  "meaning": "to speak / to talk (2nd pl. pres.)"
+                  "meaning": "speak"
                 },
                 {
                   "word": "mes",
                   "lemma": "mon",
-                  "pos": "pronoun",
-                  "meaning": "my (pl.)"
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "belles",
@@ -4798,13 +4798,13 @@ export const carmenAct3: Act = {
                   "word": "des",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "some / of the (pl.)"
+                  "meaning": "of the"
                 },
                 {
                   "word": "nouvelles",
                   "lemma": "nouvelle",
                   "pos": "noun",
-                  "meaning": "news / tidings (fem. pl.)"
+                  "meaning": "news"
                 }
               ]
             },
@@ -4887,7 +4887,7 @@ export const carmenAct3: Act = {
                   "word": "Fortune",
                   "lemma": "fortune",
                   "pos": "noun",
-                  "meaning": "fortune / wealth / destiny"
+                  "meaning": "fortune"
                 }
               ]
             }
@@ -4906,7 +4906,7 @@ export const carmenAct3: Act = {
                   "word": "Amour",
                   "lemma": "amour",
                   "pos": "noun",
-                  "meaning": "love / passion"
+                  "meaning": "love"
                 }
               ]
             }
@@ -4932,8 +4932,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "que",
                   "lemma": "que",
-                  "pos": "pronoun",
-                  "meaning": "that / which / whom / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "j",
@@ -4945,7 +4945,7 @@ export const carmenAct3: Act = {
                   "word": "essaie",
                   "lemma": "essayer",
                   "pos": "verb",
-                  "meaning": "try / tries / attempt"
+                  "meaning": "try"
                 },
                 {
                   "word": "à",
@@ -4956,14 +4956,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "mon",
                   "lemma": "mon",
-                  "pos": "pronoun",
-                  "meaning": "my (masc. sg.)"
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "tour",
                   "lemma": "tour",
                   "pos": "noun",
-                  "meaning": "turn / trick / tower (à tour de bras: with all one's might)"
+                  "meaning": "turn"
                 }
               ]
             },
@@ -4987,8 +4987,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "mort",
@@ -5019,7 +5019,7 @@ export const carmenAct3: Act = {
                   "word": "bien",
                   "lemma": "bien",
                   "pos": "adverb",
-                  "meaning": "well / very / indeed"
+                  "meaning": "well"
                 },
                 {
                   "word": "lu",
@@ -5031,19 +5031,19 @@ export const carmenAct3: Act = {
                   "word": "moi",
                   "lemma": "moi",
                   "pos": "pronoun",
-                  "meaning": "me (disjunctive / tonic pronoun)"
+                  "meaning": "me"
                 },
                 {
                   "word": "d",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from (elided)"
+                  "meaning": "of (elided)"
                 },
                 {
                   "word": "abord",
                   "lemma": "abord",
                   "pos": "noun",
-                  "meaning": "first / approach (d'abord: at first)"
+                  "meaning": "first"
                 }
               ]
             },
@@ -5056,7 +5056,7 @@ export const carmenAct3: Act = {
                   "word": "Ensuite",
                   "lemma": "ensuite",
                   "pos": "adverb",
-                  "meaning": "then / afterwards / next"
+                  "meaning": "then"
                 },
                 {
                   "word": "lui",
@@ -5074,7 +5074,7 @@ export const carmenAct3: Act = {
                   "word": "tous",
                   "lemma": "tout",
                   "pos": "pronoun",
-                  "meaning": "all / everyone (masc. pl.)"
+                  "meaning": "all"
                 },
                 {
                   "word": "les",
@@ -5091,8 +5091,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "mort",
@@ -5110,26 +5110,26 @@ export const carmenAct3: Act = {
                 {
                   "word": "En",
                   "lemma": "en",
-                  "pos": "pronoun",
+                  "pos": "preposition",
                   "meaning": "in"
                 },
                 {
                   "word": "vain",
                   "lemma": "vain",
                   "pos": "adjective",
-                  "meaning": "vain / idle (en vain: in vain)"
+                  "meaning": "vain"
                 },
                 {
                   "word": "pour",
                   "lemma": "pour",
                   "pos": "preposition",
-                  "meaning": "for / in order to"
+                  "meaning": "for"
                 },
                 {
                   "word": "éviter",
                   "lemma": "éviter",
                   "pos": "verb",
-                  "meaning": "to avoid / shun"
+                  "meaning": "to avoid"
                 },
                 {
                   "word": "les",
@@ -5141,7 +5141,7 @@ export const carmenAct3: Act = {
                   "word": "réponses",
                   "lemma": "réponse",
                   "pos": "noun",
-                  "meaning": "answers / replies"
+                  "meaning": "replies"
                 },
                 {
                   "word": "amères",
@@ -5159,14 +5159,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "En",
                   "lemma": "en",
-                  "pos": "pronoun",
+                  "pos": "preposition",
                   "meaning": "in"
                 },
                 {
                   "word": "vain",
                   "lemma": "vain",
                   "pos": "adjective",
-                  "meaning": "vain / idle (en vain: in vain)"
+                  "meaning": "vain"
                 },
                 {
                   "word": "tu",
@@ -5178,7 +5178,7 @@ export const carmenAct3: Act = {
                   "word": "mêleras",
                   "lemma": "mêler",
                   "pos": "verb",
-                  "meaning": "to mix / to shuffle (2nd sg. fut.)"
+                  "meaning": "will shuffle"
                 }
               ]
             },
@@ -5203,19 +5203,19 @@ export const carmenAct3: Act = {
                   "word": "sert",
                   "lemma": "servir",
                   "pos": "verb",
-                  "meaning": "serves / is of use (ne sert à rien: is useless)"
+                  "meaning": "serves"
                 },
                 {
                   "word": "à",
                   "lemma": "à",
                   "pos": "preposition",
-                  "meaning": "to / at / in"
+                  "meaning": "to"
                 },
                 {
                   "word": "rien",
                   "lemma": "rien",
-                  "pos": "adverb",
-                  "meaning": "nothing / anything"
+                  "pos": "pronoun",
+                  "meaning": "nothing"
                 },
                 {
                   "word": "les",
@@ -5239,7 +5239,7 @@ export const carmenAct3: Act = {
                   "word": "sincères",
                   "lemma": "sincère",
                   "pos": "adjective",
-                  "meaning": "sincere / truthful (pl.)"
+                  "meaning": "sincere"
                 }
               ]
             },
@@ -5264,7 +5264,7 @@ export const carmenAct3: Act = {
                   "word": "mentiront",
                   "lemma": "mentir",
                   "pos": "verb",
-                  "meaning": "shall lie / will deceive"
+                  "meaning": "will lie"
                 },
                 {
                   "word": "pas",
@@ -5283,7 +5283,7 @@ export const carmenAct3: Act = {
                   "word": "Dans",
                   "lemma": "dans",
                   "pos": "preposition",
-                  "meaning": "in / inside / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "le",
@@ -5295,43 +5295,43 @@ export const carmenAct3: Act = {
                   "word": "livre",
                   "lemma": "livre",
                   "pos": "noun",
-                  "meaning": "book / pound"
+                  "meaning": "book"
                 },
                 {
                   "word": "d",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from (elided)"
+                  "meaning": "of (elided)"
                 },
                 {
                   "word": "en",
                   "lemma": "en",
-                  "pos": "pronoun",
+                  "pos": "preposition",
                   "meaning": "in"
                 },
                 {
                   "word": "haut",
                   "lemma": "haut",
-                  "pos": "adjective",
-                  "meaning": "high / loud / top"
+                  "pos": "noun",
+                  "meaning": "top"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
                   "pos": "conjunction",
-                  "meaning": "if / whether / so"
+                  "meaning": "if"
                 },
                 {
                   "word": "ta",
                   "lemma": "ton",
-                  "pos": "pronoun",
-                  "meaning": "your (fem. sg.)"
+                  "pos": "adjective",
+                  "meaning": "your"
                 },
                 {
                   "word": "page",
                   "lemma": "page",
                   "pos": "noun",
-                  "meaning": "page / pageboy"
+                  "meaning": "page"
                 },
                 {
                   "word": "est",
@@ -5343,7 +5343,7 @@ export const carmenAct3: Act = {
                   "word": "heureuse",
                   "lemma": "heureux",
                   "pos": "adjective",
-                  "meaning": "happy / fortunate (fem.)"
+                  "meaning": "happy"
                 }
               ]
             },
@@ -5356,7 +5356,7 @@ export const carmenAct3: Act = {
                   "word": "Mêle",
                   "lemma": "mêler",
                   "pos": "verb",
-                  "meaning": "to mix / to shuffle (1st/3rd sg. pres.)"
+                  "meaning": "shuffle"
                 },
                 {
                   "word": "et",
@@ -5368,7 +5368,7 @@ export const carmenAct3: Act = {
                   "word": "coupe",
                   "lemma": "couper",
                   "pos": "verb",
-                  "meaning": "to cut (1st/3rd sg. pres.)"
+                  "meaning": "cut"
                 },
                 {
                   "word": "sans",
@@ -5392,20 +5392,20 @@ export const carmenAct3: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "carte",
                   "lemma": "carte",
                   "pos": "noun",
-                  "meaning": "card / map"
+                  "meaning": "card"
                 },
                 {
                   "word": "sous",
                   "lemma": "sous",
                   "pos": "preposition",
-                  "meaning": "under / beneath"
+                  "meaning": "under"
                 },
                 {
                   "word": "tes",
@@ -5423,7 +5423,7 @@ export const carmenAct3: Act = {
                   "word": "se",
                   "lemma": "se",
                   "pos": "pronoun",
-                  "meaning": "himself / herself / themselves / each other"
+                  "meaning": "oneself"
                 },
                 {
                   "word": "tournera",
@@ -5435,7 +5435,7 @@ export const carmenAct3: Act = {
                   "word": "joyeuse",
                   "lemma": "joyeux",
                   "pos": "adjective",
-                  "meaning": "joyful / merry (fem.)"
+                  "meaning": "joyful"
                 }
               ]
             },
@@ -5454,7 +5454,7 @@ export const carmenAct3: Act = {
                   "word": "annonçant",
                   "lemma": "annoncer",
                   "pos": "verb",
-                  "meaning": "announcing / proclaiming"
+                  "meaning": "announcing"
                 },
                 {
                   "word": "le",
@@ -5466,7 +5466,7 @@ export const carmenAct3: Act = {
                   "word": "bonheur",
                   "lemma": "bonheur",
                   "pos": "noun",
-                  "meaning": "happiness / joy / good fortune"
+                  "meaning": "happiness"
                 }
               ]
             },
@@ -5485,7 +5485,7 @@ export const carmenAct3: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "conjunction",
-                  "meaning": "if / whether / so"
+                  "meaning": "if"
                 },
                 {
                   "word": "tu",
@@ -5497,7 +5497,7 @@ export const carmenAct3: Act = {
                   "word": "dois",
                   "lemma": "devoir",
                   "pos": "verb",
-                  "meaning": "must / owe (1st/2nd sg. pres.)"
+                  "meaning": "must"
                 },
                 {
                   "word": "mourir",
@@ -5509,7 +5509,7 @@ export const carmenAct3: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "conjunction",
-                  "meaning": "if / whether / so"
+                  "meaning": "if"
                 },
                 {
                   "word": "le",
@@ -5527,7 +5527,7 @@ export const carmenAct3: Act = {
                   "word": "redoutable",
                   "lemma": "redoutable",
                   "pos": "adjective",
-                  "meaning": "fearsome / formidable / redoubtable"
+                  "meaning": "dreadful"
                 }
               ]
             },
@@ -5546,13 +5546,13 @@ export const carmenAct3: Act = {
                   "word": "écrit",
                   "lemma": "écrire",
                   "pos": "verb",
-                  "meaning": "writes / written"
+                  "meaning": "written"
                 },
                 {
                   "word": "par",
                   "lemma": "par",
                   "pos": "preposition",
-                  "meaning": "by / through / per"
+                  "meaning": "by"
                 },
                 {
                   "word": "le",
@@ -5564,7 +5564,7 @@ export const carmenAct3: Act = {
                   "word": "sort",
                   "lemma": "sort",
                   "pos": "noun",
-                  "meaning": "fate / destiny / lot / goes out"
+                  "meaning": "fate"
                 }
               ]
             },
@@ -5577,7 +5577,7 @@ export const carmenAct3: Act = {
                   "word": "Recommence",
                   "lemma": "recommencer",
                   "pos": "verb",
-                  "meaning": "begins again / restart"
+                  "meaning": "begin again"
                 },
                 {
                   "word": "vingt",
@@ -5594,20 +5594,20 @@ export const carmenAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "carte",
                   "lemma": "carte",
                   "pos": "noun",
-                  "meaning": "card / map"
+                  "meaning": "card"
                 },
                 {
                   "word": "impitoyable",
                   "lemma": "impitoyable",
                   "pos": "adjective",
-                  "meaning": "pitiless / merciless / ruthless"
+                  "meaning": "pitiless"
                 }
               ]
             },
@@ -5626,13 +5626,13 @@ export const carmenAct3: Act = {
                   "word": "toujours",
                   "lemma": "toujours",
                   "pos": "adverb",
-                  "meaning": "always / still"
+                  "meaning": "always"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "mort",
@@ -5651,7 +5651,7 @@ export const carmenAct3: Act = {
                   "word": "Bah",
                   "lemma": "bah",
                   "pos": "interjection",
-                  "meaning": "bah! / pooh! / well!"
+                  "meaning": "bah"
                 },
                 {
                   "word": "qu",
@@ -5675,7 +5675,7 @@ export const carmenAct3: Act = {
                   "word": "tout",
                   "lemma": "tout",
                   "pos": "pronoun",
-                  "meaning": "all / everything / whole (masc. sg.)"
+                  "meaning": "everything"
                 },
                 {
                   "word": "qu",
@@ -5706,13 +5706,13 @@ export const carmenAct3: Act = {
                   "word": "bravera",
                   "lemma": "braver",
                   "pos": "verb",
-                  "meaning": "will brave / defy"
+                  "meaning": "will brave"
                 },
                 {
                   "word": "tout",
                   "lemma": "tout",
                   "pos": "pronoun",
-                  "meaning": "all / everything / whole (masc. sg.)"
+                  "meaning": "everything"
                 },
                 {
                   "word": "Carmen",
@@ -5729,20 +5729,20 @@ export const carmenAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "plus",
                   "lemma": "plus",
                   "pos": "adverb",
-                  "meaning": "more / no more / any more"
+                  "meaning": "more"
                 },
                 {
                   "word": "forte",
                   "lemma": "fort",
                   "pos": "adjective",
-                  "meaning": "strong / powerful (fem.)"
+                  "meaning": "strong"
                 }
               ]
             }
@@ -5764,25 +5764,25 @@ export const carmenAct3: Act = {
                   "word": "Parlez",
                   "lemma": "parler",
                   "pos": "verb",
-                  "meaning": "to speak / to talk (2nd pl. pres.)"
+                  "meaning": "speak"
                 },
                 {
                   "word": "encor",
                   "lemma": "encore",
                   "pos": "adverb",
-                  "meaning": "still / yet / again"
+                  "meaning": "still"
                 },
                 {
                   "word": "parlez",
                   "lemma": "parler",
                   "pos": "verb",
-                  "meaning": "to speak / to talk (2nd pl. pres.)"
+                  "meaning": "speak"
                 },
                 {
                   "word": "mes",
                   "lemma": "mon",
-                  "pos": "pronoun",
-                  "meaning": "my (pl.)"
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "belles",
@@ -5825,13 +5825,13 @@ export const carmenAct3: Act = {
                   "word": "des",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "some / of the (pl.)"
+                  "meaning": "of the"
                 },
                 {
                   "word": "nouvelles",
                   "lemma": "nouvelle",
                   "pos": "noun",
-                  "meaning": "news / tidings (fem. pl.)"
+                  "meaning": "news"
                 }
               ]
             },
@@ -5921,13 +5921,13 @@ export const carmenAct3: Act = {
                   "word": "Eh",
                   "lemma": "eh",
                   "pos": "interjection",
-                  "meaning": "eh! / well!"
+                  "meaning": "well"
                 },
                 {
                   "word": "bien",
                   "lemma": "bien",
                   "pos": "adverb",
-                  "meaning": "well / very / indeed"
+                  "meaning": "well"
                 }
               ]
             }
@@ -5946,13 +5946,13 @@ export const carmenAct3: Act = {
                   "word": "Eh",
                   "lemma": "eh",
                   "pos": "interjection",
-                  "meaning": "eh! / well!"
+                  "meaning": "well"
                 },
                 {
                   "word": "bien",
                   "lemma": "bien",
                   "pos": "adverb",
-                  "meaning": "well / very / indeed"
+                  "meaning": "well"
                 },
                 {
                   "word": "j",
@@ -5964,13 +5964,13 @@ export const carmenAct3: Act = {
                   "word": "avais",
                   "lemma": "avoir",
                   "pos": "verb",
-                  "meaning": "had (1st/2nd sg. imperf.)"
+                  "meaning": "had"
                 },
                 {
                   "word": "raison",
                   "lemma": "raison",
                   "pos": "noun",
-                  "meaning": "reason / right (avoir raison: to be right)"
+                  "meaning": "reason"
                 },
                 {
                   "word": "de",
@@ -5994,25 +5994,25 @@ export const carmenAct3: Act = {
                   "word": "me",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me / to me"
+                  "meaning": "me"
                 },
                 {
                   "word": "fier",
                   "lemma": "fier",
-                  "pos": "adjective",
-                  "meaning": "proud (masc.)"
+                  "pos": "verb",
+                  "meaning": "trust"
                 },
                 {
                   "word": "aux",
                   "lemma": "au",
                   "pos": "preposition",
-                  "meaning": "to the / at the (pl.)"
+                  "meaning": "to the"
                 },
                 {
                   "word": "renseignements",
                   "lemma": "renseignement",
                   "pos": "noun",
-                  "meaning": "information / inquiries"
+                  "meaning": "information"
                 },
                 {
                   "word": "de",
@@ -6065,14 +6065,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "son",
                   "lemma": "son",
-                  "pos": "pronoun",
-                  "meaning": "his / her / its (masc. sg.)"
+                  "pos": "adjective",
+                  "meaning": "his"
                 },
                 {
                   "word": "factionnaire",
                   "lemma": "factionnaire",
                   "pos": "noun",
-                  "meaning": "sentry / guard on post"
+                  "meaning": "sentry"
                 },
                 {
                   "word": "mais",
@@ -6083,14 +6083,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "en",
                   "lemma": "en",
-                  "pos": "pronoun",
+                  "pos": "preposition",
                   "meaning": "in"
                 },
                 {
                   "word": "revanche",
                   "lemma": "revanche",
                   "pos": "noun",
-                  "meaning": "revenge / return (en revanche: in return)"
+                  "meaning": "compensation"
                 },
                 {
                   "word": "nous",
@@ -6108,7 +6108,7 @@ export const carmenAct3: Act = {
                   "word": "aperçu",
                   "lemma": "apercevoir",
                   "pos": "verb",
-                  "meaning": "perceived / caught sight of"
+                  "meaning": "caught sight of"
                 },
                 {
                   "word": "trois",
@@ -6132,19 +6132,19 @@ export const carmenAct3: Act = {
                   "word": "gardaient",
                   "lemma": "garder",
                   "pos": "verb",
-                  "meaning": "to keep / to guard (3rd pl. imperf.)"
+                  "meaning": "were guarding"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "brèche",
                   "lemma": "brèche",
                   "pos": "noun",
-                  "meaning": "breach / gap"
+                  "meaning": "breach"
                 },
                 {
                   "word": "et",
@@ -6161,20 +6161,20 @@ export const carmenAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "gardaient",
                   "lemma": "garder",
                   "pos": "verb",
-                  "meaning": "to keep / to guard (3rd pl. imperf.)"
+                  "meaning": "were guarding"
                 },
                 {
                   "word": "bien",
                   "lemma": "bien",
                   "pos": "adverb",
-                  "meaning": "well / very / indeed"
+                  "meaning": "well"
                 },
                 {
                   "word": "je",
@@ -6192,7 +6192,7 @@ export const carmenAct3: Act = {
                   "word": "assure",
                   "lemma": "assurer",
                   "pos": "verb",
-                  "meaning": "assures / assure"
+                  "meaning": "assure"
                 }
               ]
             }
@@ -6229,13 +6229,13 @@ export const carmenAct3: Act = {
                   "word": "à",
                   "lemma": "à",
                   "pos": "preposition",
-                  "meaning": "to / at / in"
+                  "meaning": "to"
                 },
                 {
                   "word": "ces",
                   "lemma": "ce",
-                  "pos": "pronoun",
-                  "meaning": "these / those"
+                  "pos": "adjective",
+                  "meaning": "these"
                 },
                 {
                   "word": "douaniers",
@@ -6260,7 +6260,7 @@ export const carmenAct3: Act = {
                   "word": "Certainement",
                   "lemma": "certainement",
                   "pos": "adverb",
-                  "meaning": "certainly / definitely"
+                  "meaning": "certainly"
                 },
                 {
                   "word": "nous",
@@ -6277,8 +6277,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "leurs",
                   "lemma": "leur",
-                  "pos": "pronoun",
-                  "meaning": "their (pl.)"
+                  "pos": "adjective",
+                  "meaning": "their"
                 },
                 {
                   "word": "noms",
@@ -6296,7 +6296,7 @@ export const carmenAct3: Act = {
                   "word": "est-ce",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is it / is this (est-ce que: does / is)"
+                  "meaning": "is it"
                 },
                 {
                   "word": "qui",
@@ -6326,7 +6326,7 @@ export const carmenAct3: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "conjunction",
-                  "meaning": "if / whether / so"
+                  "meaning": "if"
                 },
                 {
                   "word": "nous",
@@ -6350,7 +6350,7 @@ export const carmenAct3: Act = {
                   "word": "connaissions",
                   "lemma": "connaître",
                   "pos": "verb",
-                  "meaning": "knew / were acquainted with"
+                  "meaning": "knew"
                 },
                 {
                   "word": "pas",
@@ -6362,13 +6362,13 @@ export const carmenAct3: Act = {
                   "word": "Il",
                   "lemma": "il",
                   "pos": "pronoun",
-                  "meaning": "he / it"
+                  "meaning": "he"
                 },
                 {
                   "word": "y",
                   "lemma": "y",
                   "pos": "pronoun",
-                  "meaning": "there / to it / in it"
+                  "meaning": "there"
                 },
                 {
                   "word": "avait",
@@ -6499,7 +6499,7 @@ export const carmenAct3: Act = {
                   "word": "Dancaïre",
                   "lemma": "Le Dancaïre",
                   "pos": "noun",
-                  "meaning": "Le Dancaïre (smuggler chief, tenor/baritone)"
+                  "meaning": "Le Dancaïre"
                 },
                 {
                   "word": "nous",
@@ -6517,25 +6517,25 @@ export const carmenAct3: Act = {
                   "word": "en",
                   "lemma": "en",
                   "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "meaning": "for it"
                 },
                 {
                   "word": "répondons",
                   "lemma": "répondre",
                   "pos": "verb",
-                  "meaning": "we answer / let us answer"
+                  "meaning": "answer"
                 },
                 {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "vos",
                   "lemma": "votre",
-                  "pos": "pronoun",
-                  "meaning": "your (pl.)"
+                  "pos": "adjective",
+                  "meaning": "your"
                 },
                 {
                   "word": "trois",
@@ -6595,7 +6595,7 @@ export const carmenAct3: Act = {
                   "word": "toi",
                   "lemma": "toi",
                   "pos": "pronoun",
-                  "meaning": "you (disjunctive / tonic pronoun)"
+                  "meaning": "you"
                 },
                 {
                   "word": "tu",
@@ -6613,19 +6613,19 @@ export const carmenAct3: Act = {
                   "word": "nous",
                   "lemma": "nous",
                   "pos": "pronoun",
-                  "meaning": "we / us / to us"
+                  "meaning": "us"
                 },
                 {
                   "word": "laisser",
                   "lemma": "laisser",
                   "pos": "verb",
-                  "meaning": "to leave / to let"
+                  "meaning": "to let"
                 },
                 {
                   "word": "tranquilles",
                   "lemma": "tranquille",
                   "pos": "adjective",
-                  "meaning": "quiet / peaceful (pl.)"
+                  "meaning": "in peace"
                 },
                 {
                   "word": "avec",
@@ -6636,14 +6636,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "ta",
                   "lemma": "ton",
-                  "pos": "pronoun",
-                  "meaning": "your (fem. sg.)"
+                  "pos": "adjective",
+                  "meaning": "your"
                 },
                 {
                   "word": "jalousie",
                   "lemma": "jalousie",
                   "pos": "noun",
-                  "meaning": "jealousy / Venetian blind"
+                  "meaning": "jealousy"
                 },
                 {
                   "word": "le",
@@ -6655,7 +6655,7 @@ export const carmenAct3: Act = {
                   "word": "jour",
                   "lemma": "jour",
                   "pos": "noun",
-                  "meaning": "day / daylight"
+                  "meaning": "day"
                 },
                 {
                   "word": "vient",
@@ -6673,7 +6673,7 @@ export const carmenAct3: Act = {
                   "word": "nous",
                   "lemma": "nous",
                   "pos": "pronoun",
-                  "meaning": "we / us / to us"
+                  "meaning": "us"
                 },
                 {
                   "word": "n",
@@ -6697,19 +6697,19 @@ export const carmenAct3: Act = {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "temps",
                   "lemma": "temps",
                   "pos": "noun",
-                  "meaning": "time / weather"
+                  "meaning": "time"
                 },
                 {
                   "word": "à",
                   "lemma": "à",
                   "pos": "preposition",
-                  "meaning": "to / at / in"
+                  "meaning": "to"
                 },
                 {
                   "word": "perdre",
@@ -6720,14 +6720,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "En",
                   "lemma": "en",
-                  "pos": "pronoun",
+                  "pos": "preposition",
                   "meaning": "in"
                 },
                 {
                   "word": "route",
                   "lemma": "route",
                   "pos": "noun",
-                  "meaning": "road / route / way (en route: on the way)"
+                  "meaning": "way"
                 },
                 {
                   "word": "les",
@@ -6752,19 +6752,19 @@ export const carmenAct3: Act = {
                   "word": "Quant",
                   "lemma": "quant",
                   "pos": "preposition",
-                  "meaning": "as for / regarding (quant à)"
+                  "meaning": "as for"
                 },
                 {
                   "word": "à",
                   "lemma": "à",
                   "pos": "preposition",
-                  "meaning": "to / at / in"
+                  "meaning": "to"
                 },
                 {
                   "word": "toi",
                   "lemma": "toi",
                   "pos": "pronoun",
-                  "meaning": "you (disjunctive / tonic pronoun)"
+                  "meaning": "you"
                 }
               ]
             },
@@ -6783,37 +6783,37 @@ export const carmenAct3: Act = {
                   "word": "te",
                   "lemma": "te",
                   "pos": "pronoun",
-                  "meaning": "you / to you"
+                  "meaning": "you"
                 },
                 {
                   "word": "confie",
                   "lemma": "confier",
                   "pos": "verb",
-                  "meaning": "entrust / confides"
+                  "meaning": "entrust"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "garde",
                   "lemma": "garde",
                   "pos": "noun",
-                  "meaning": "guard / watch"
+                  "meaning": "care"
                 },
                 {
                   "word": "des",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "some / of the (pl.)"
+                  "meaning": "of the"
                 },
                 {
                   "word": "marchandises",
                   "lemma": "marchandise",
                   "pos": "noun",
-                  "meaning": "goods / merchandise / contraband"
+                  "meaning": "goods"
                 },
                 {
                   "word": "que",
@@ -6837,7 +6837,7 @@ export const carmenAct3: Act = {
                   "word": "emporterons",
                   "lemma": "emporter",
                   "pos": "verb",
-                  "meaning": "shall carry off / take away"
+                  "meaning": "will take away"
                 },
                 {
                   "word": "pas",
@@ -6861,13 +6861,13 @@ export const carmenAct3: Act = {
                   "word": "te",
                   "lemma": "te",
                   "pos": "pronoun",
-                  "meaning": "you / to you"
+                  "meaning": "you"
                 },
                 {
                   "word": "placer",
                   "lemma": "placer",
                   "pos": "verb",
-                  "meaning": "to place / put / invest"
+                  "meaning": "to place"
                 },
                 {
                   "word": "là",
@@ -6879,19 +6879,19 @@ export const carmenAct3: Act = {
                   "word": "sur",
                   "lemma": "sur",
                   "pos": "preposition",
-                  "meaning": "on / upon / over"
+                  "meaning": "on"
                 },
                 {
                   "word": "cette",
                   "lemma": "ce",
-                  "pos": "pronoun",
-                  "meaning": "this / that (fem.)"
+                  "pos": "adjective",
+                  "meaning": "this"
                 },
                 {
                   "word": "hauteur",
                   "lemma": "hauteur",
                   "pos": "noun",
-                  "meaning": "height / arrogance"
+                  "meaning": "height"
                 },
                 {
                   "word": "tu",
@@ -6903,7 +6903,7 @@ export const carmenAct3: Act = {
                   "word": "y",
                   "lemma": "y",
                   "pos": "pronoun",
-                  "meaning": "there / to it / in it"
+                  "meaning": "there"
                 },
                 {
                   "word": "seras",
@@ -6915,19 +6915,19 @@ export const carmenAct3: Act = {
                   "word": "à",
                   "lemma": "à",
                   "pos": "preposition",
-                  "meaning": "to / at / in"
+                  "meaning": "to"
                 },
                 {
                   "word": "merveille",
                   "lemma": "merveille",
                   "pos": "noun",
-                  "meaning": "marvel / wonder (à merveille: wonderfully)"
+                  "meaning": "marvelously"
                 },
                 {
                   "word": "pour",
                   "lemma": "pour",
                   "pos": "preposition",
-                  "meaning": "for / in order to"
+                  "meaning": "for"
                 },
                 {
                   "word": "voir",
@@ -6939,7 +6939,7 @@ export const carmenAct3: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "conjunction",
-                  "meaning": "if / whether / so"
+                  "meaning": "if"
                 },
                 {
                   "word": "nous",
@@ -6963,7 +6963,7 @@ export const carmenAct3: Act = {
                   "word": "dans",
                   "lemma": "dans",
                   "pos": "preposition",
-                  "meaning": "in / inside / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "le",
@@ -6975,13 +6975,13 @@ export const carmenAct3: Act = {
                   "word": "cas",
                   "lemma": "cas",
                   "pos": "noun",
-                  "meaning": "case / instance"
+                  "meaning": "case"
                 },
                 {
                   "word": "où",
                   "lemma": "où",
-                  "pos": "pronoun",
-                  "meaning": "where / when"
+                  "pos": "adverb",
+                  "meaning": "where"
                 },
                 {
                   "word": "tu",
@@ -6993,13 +6993,13 @@ export const carmenAct3: Act = {
                   "word": "apercevrais",
                   "lemma": "apercevoir",
                   "pos": "verb",
-                  "meaning": "would perceive / notice"
+                  "meaning": "should catch sight of"
                 },
                 {
                   "word": "quelqu'un",
                   "lemma": "quelqu'un",
                   "pos": "pronoun",
-                  "meaning": "one / someone, somebody, anyone, anybody"
+                  "meaning": "someone"
                 },
                 {
                   "word": "je",
@@ -7017,37 +7017,37 @@ export const carmenAct3: Act = {
                   "word": "autorise",
                   "lemma": "autoriser",
                   "pos": "verb",
-                  "meaning": "authorizes / permits"
+                  "meaning": "authorize"
                 },
                 {
                   "word": "à",
                   "lemma": "à",
                   "pos": "preposition",
-                  "meaning": "to / at / in"
+                  "meaning": "to"
                 },
                 {
                   "word": "passer",
                   "lemma": "passer",
                   "pos": "verb",
-                  "meaning": "to pass / to spend time"
+                  "meaning": "to spend"
                 },
                 {
                   "word": "ta",
                   "lemma": "ton",
-                  "pos": "pronoun",
-                  "meaning": "your (fem. sg.)"
+                  "pos": "adjective",
+                  "meaning": "your"
                 },
                 {
                   "word": "colère",
                   "lemma": "colère",
                   "pos": "noun",
-                  "meaning": "anger / rage / wrath"
+                  "meaning": "wrath"
                 },
                 {
                   "word": "sur",
                   "lemma": "sur",
                   "pos": "preposition",
-                  "meaning": "on / upon / over"
+                  "meaning": "on"
                 },
                 {
                   "word": "l",
@@ -7059,7 +7059,7 @@ export const carmenAct3: Act = {
                   "word": "indiscret",
                   "lemma": "indiscret",
                   "pos": "adjective",
-                  "meaning": "indiscreet / prying / intrusive"
+                  "meaning": "indiscreet"
                 },
                 {
                   "word": "Nous",
@@ -7071,7 +7071,7 @@ export const carmenAct3: Act = {
                   "word": "y",
                   "lemma": "y",
                   "pos": "pronoun",
-                  "meaning": "there / to it / in it"
+                  "meaning": "there"
                 },
                 {
                   "word": "sommes",
@@ -7104,7 +7104,7 @@ export const carmenAct3: Act = {
                   "word": "patron",
                   "lemma": "patron",
                   "pos": "noun",
-                  "meaning": "boss / patron / master"
+                  "meaning": "boss"
                 }
               ]
             }
@@ -7122,20 +7122,20 @@ export const carmenAct3: Act = {
                 {
                   "word": "En",
                   "lemma": "en",
-                  "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "route",
                   "lemma": "route",
                   "pos": "noun",
-                  "meaning": "road / route / way (en route: on the way)"
+                  "meaning": "way"
                 },
                 {
                   "word": "alors",
                   "lemma": "alors",
                   "pos": "adverb",
-                  "meaning": "then / at that time"
+                  "meaning": "then"
                 }
               ]
             },
@@ -7190,7 +7190,7 @@ export const carmenAct3: Act = {
                   "word": "me",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me / to me"
+                  "meaning": "me"
                 },
                 {
                   "word": "répondez",
@@ -7202,19 +7202,19 @@ export const carmenAct3: Act = {
                   "word": "vraiment",
                   "lemma": "vraiment",
                   "pos": "adverb",
-                  "meaning": "truly / really"
+                  "meaning": "truly"
                 },
                 {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "ces",
                   "lemma": "ce",
-                  "pos": "pronoun",
-                  "meaning": "these / those"
+                  "pos": "adjective",
+                  "meaning": "these"
                 },
                 {
                   "word": "trois",
@@ -7271,7 +7271,7 @@ export const carmenAct3: Act = {
                   "word": "Dancaïre",
                   "lemma": "Le Dancaïre",
                   "pos": "noun",
-                  "meaning": "Le Dancaïre (smuggler chief, tenor/baritone)"
+                  "meaning": "Le Dancaïre"
                 }
               ]
             }
@@ -7290,13 +7290,13 @@ export const carmenAct3: Act = {
                   "word": "Quant",
                   "lemma": "quant",
                   "pos": "preposition",
-                  "meaning": "as for / regarding (quant à)"
+                  "meaning": "as for"
                 },
                 {
                   "word": "au",
                   "lemma": "au",
                   "pos": "preposition",
-                  "meaning": "to the / at the (masc.)"
+                  "meaning": "to the"
                 },
                 {
                   "word": "douanier",
@@ -7319,14 +7319,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "notre",
                   "lemma": "notre",
-                  "pos": "pronoun",
-                  "meaning": "our (sg.)"
+                  "pos": "adjective",
+                  "meaning": "our"
                 },
                 {
                   "word": "affaire",
                   "lemma": "affaire",
                   "pos": "noun",
-                  "meaning": "matter / business / affair"
+                  "meaning": "affair"
                 }
               ]
             },
@@ -7338,8 +7338,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "Tout",
                   "lemma": "tout",
-                  "pos": "pronoun",
-                  "meaning": "all / everything / whole (masc. sg.)"
+                  "pos": "adverb",
+                  "meaning": "just"
                 },
                 {
                   "word": "comme",
@@ -7350,14 +7350,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "adjective",
-                  "meaning": "one / a"
+                  "pos": "particle",
+                  "meaning": "a"
                 },
                 {
                   "word": "autre",
                   "lemma": "autre",
-                  "pos": "pronoun",
-                  "meaning": "other / another"
+                  "pos": "adjective",
+                  "meaning": "other"
                 },
                 {
                   "word": "il",
@@ -7369,7 +7369,7 @@ export const carmenAct3: Act = {
                   "word": "aime",
                   "lemma": "aimer",
                   "pos": "verb",
-                  "meaning": "love (1st/3rd sg. pres.)"
+                  "meaning": "love"
                 },
                 {
                   "word": "à",
@@ -7400,7 +7400,7 @@ export const carmenAct3: Act = {
                   "word": "aime",
                   "lemma": "aimer",
                   "pos": "verb",
-                  "meaning": "love (1st/3rd sg. pres.)"
+                  "meaning": "love"
                 },
                 {
                   "word": "à",
@@ -7412,7 +7412,7 @@ export const carmenAct3: Act = {
                   "word": "faire",
                   "lemma": "faire",
                   "pos": "verb",
-                  "meaning": "to do / to make"
+                  "meaning": "to do"
                 },
                 {
                   "word": "le",
@@ -7424,7 +7424,7 @@ export const carmenAct3: Act = {
                   "word": "galant",
                   "lemma": "galant",
                   "pos": "adjective",
-                  "meaning": "gallant / suitor / courteous"
+                  "meaning": "gallant"
                 }
               ]
             },
@@ -7437,19 +7437,19 @@ export const carmenAct3: Act = {
                   "word": "Laissez-nous",
                   "lemma": "laisser",
                   "pos": "verb",
-                  "meaning": "leave us / let us (laisser + nous)"
+                  "meaning": "let us"
                 },
                 {
                   "word": "passer",
                   "lemma": "passer",
                   "pos": "verb",
-                  "meaning": "to pass / to spend time"
+                  "meaning": "to spend"
                 },
                 {
                   "word": "en",
                   "lemma": "en",
-                  "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "avant",
@@ -7474,13 +7474,13 @@ export const carmenAct3: Act = {
                   "word": "Quant",
                   "lemma": "quant",
                   "pos": "preposition",
-                  "meaning": "as for / regarding (quant à)"
+                  "meaning": "as for"
                 },
                 {
                   "word": "au",
                   "lemma": "au",
                   "pos": "preposition",
-                  "meaning": "to the / at the (masc.)"
+                  "meaning": "to the"
                 },
                 {
                   "word": "douanier",
@@ -7503,14 +7503,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "notre",
                   "lemma": "notre",
-                  "pos": "pronoun",
-                  "meaning": "our (sg.)"
+                  "pos": "adjective",
+                  "meaning": "our"
                 },
                 {
                   "word": "affaire",
                   "lemma": "affaire",
                   "pos": "noun",
-                  "meaning": "matter / business / affair"
+                  "meaning": "affair"
                 }
               ]
             },
@@ -7523,19 +7523,19 @@ export const carmenAct3: Act = {
                   "word": "Laissez-nous",
                   "lemma": "laisser",
                   "pos": "verb",
-                  "meaning": "leave us / let us (laisser + nous)"
+                  "meaning": "let us"
                 },
                 {
                   "word": "passer",
                   "lemma": "passer",
                   "pos": "verb",
-                  "meaning": "to pass / to spend time"
+                  "meaning": "to spend"
                 },
                 {
                   "word": "en",
                   "lemma": "en",
-                  "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "avant",
@@ -7584,7 +7584,7 @@ export const carmenAct3: Act = {
                   "word": "clément",
                   "lemma": "clément",
                   "pos": "adjective",
-                  "meaning": "clement / merciful"
+                  "meaning": "lenient"
                 }
               ]
             }
@@ -7627,7 +7627,7 @@ export const carmenAct3: Act = {
                   "word": "charmant",
                   "lemma": "charmant",
                   "pos": "adjective",
-                  "meaning": "charming / lovely"
+                  "meaning": "charming"
                 }
               ]
             }
@@ -7657,14 +7657,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "même",
                   "lemma": "même",
-                  "pos": "pronoun",
-                  "meaning": "same / even / self"
+                  "pos": "adjective",
+                  "meaning": "same"
                 },
                 {
                   "word": "entreprenant",
                   "lemma": "entreprenant",
                   "pos": "adjective",
-                  "meaning": "enterprising / bold"
+                  "meaning": "enterprising"
                 }
               ]
             }
@@ -7683,13 +7683,13 @@ export const carmenAct3: Act = {
                   "word": "Quant",
                   "lemma": "quant",
                   "pos": "preposition",
-                  "meaning": "as for / regarding (quant à)"
+                  "meaning": "as for"
                 },
                 {
                   "word": "au",
                   "lemma": "au",
                   "pos": "preposition",
-                  "meaning": "to the / at the (masc.)"
+                  "meaning": "to the"
                 },
                 {
                   "word": "douanier",
@@ -7712,14 +7712,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "notre",
                   "lemma": "notre",
-                  "pos": "pronoun",
-                  "meaning": "our (sg.)"
+                  "pos": "adjective",
+                  "meaning": "our"
                 },
                 {
                   "word": "affaire",
                   "lemma": "affaire",
                   "pos": "noun",
-                  "meaning": "matter / business / affair"
+                  "meaning": "affair"
                 }
               ]
             },
@@ -7731,8 +7731,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "Tout",
                   "lemma": "tout",
-                  "pos": "pronoun",
-                  "meaning": "all / everything / whole (masc. sg.)"
+                  "pos": "adverb",
+                  "meaning": "just"
                 },
                 {
                   "word": "comme",
@@ -7743,14 +7743,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "adjective",
-                  "meaning": "one / a"
+                  "pos": "particle",
+                  "meaning": "a"
                 },
                 {
                   "word": "autre",
                   "lemma": "autre",
-                  "pos": "pronoun",
-                  "meaning": "other / another"
+                  "pos": "adjective",
+                  "meaning": "other"
                 },
                 {
                   "word": "il",
@@ -7762,7 +7762,7 @@ export const carmenAct3: Act = {
                   "word": "aime",
                   "lemma": "aimer",
                   "pos": "verb",
-                  "meaning": "love (1st/3rd sg. pres.)"
+                  "meaning": "love"
                 },
                 {
                   "word": "à",
@@ -7793,7 +7793,7 @@ export const carmenAct3: Act = {
                   "word": "aime",
                   "lemma": "aimer",
                   "pos": "verb",
-                  "meaning": "love (1st/3rd sg. pres.)"
+                  "meaning": "love"
                 },
                 {
                   "word": "à",
@@ -7805,7 +7805,7 @@ export const carmenAct3: Act = {
                   "word": "faire",
                   "lemma": "faire",
                   "pos": "verb",
-                  "meaning": "to do / to make"
+                  "meaning": "to do"
                 },
                 {
                   "word": "le",
@@ -7817,7 +7817,7 @@ export const carmenAct3: Act = {
                   "word": "galant",
                   "lemma": "galant",
                   "pos": "adjective",
-                  "meaning": "gallant / suitor / courteous"
+                  "meaning": "gallant"
                 }
               ]
             },
@@ -7830,19 +7830,19 @@ export const carmenAct3: Act = {
                   "word": "Laissez-nous",
                   "lemma": "laisser",
                   "pos": "verb",
-                  "meaning": "leave us / let us (laisser + nous)"
+                  "meaning": "let us"
                 },
                 {
                   "word": "passer",
                   "lemma": "passer",
                   "pos": "verb",
-                  "meaning": "to pass / to spend time"
+                  "meaning": "to spend"
                 },
                 {
                   "word": "en",
                   "lemma": "en",
-                  "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "avant",
@@ -7867,13 +7867,13 @@ export const carmenAct3: Act = {
                   "word": "Quant",
                   "lemma": "quant",
                   "pos": "preposition",
-                  "meaning": "as for / regarding (quant à)"
+                  "meaning": "as for"
                 },
                 {
                   "word": "au",
                   "lemma": "au",
                   "pos": "preposition",
-                  "meaning": "to the / at the (masc.)"
+                  "meaning": "to the"
                 },
                 {
                   "word": "douanier",
@@ -7896,14 +7896,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "leur",
                   "lemma": "leur",
-                  "pos": "pronoun",
-                  "meaning": "them / to them / their"
+                  "pos": "adjective",
+                  "meaning": "their"
                 },
                 {
                   "word": "affaire",
                   "lemma": "affaire",
                   "pos": "noun",
-                  "meaning": "matter / business / affair"
+                  "meaning": "affair"
                 }
               ]
             },
@@ -7915,8 +7915,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "Tout",
                   "lemma": "tout",
-                  "pos": "pronoun",
-                  "meaning": "all / everything / whole (masc. sg.)"
+                  "pos": "adverb",
+                  "meaning": "just"
                 },
                 {
                   "word": "comme",
@@ -7927,14 +7927,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "adjective",
-                  "meaning": "one / a"
+                  "pos": "particle",
+                  "meaning": "a"
                 },
                 {
                   "word": "autre",
                   "lemma": "autre",
-                  "pos": "pronoun",
-                  "meaning": "other / another"
+                  "pos": "adjective",
+                  "meaning": "other"
                 },
                 {
                   "word": "il",
@@ -7946,7 +7946,7 @@ export const carmenAct3: Act = {
                   "word": "aime",
                   "lemma": "aimer",
                   "pos": "verb",
-                  "meaning": "love (1st/3rd sg. pres.)"
+                  "meaning": "love"
                 },
                 {
                   "word": "à",
@@ -7977,7 +7977,7 @@ export const carmenAct3: Act = {
                   "word": "aime",
                   "lemma": "aimer",
                   "pos": "verb",
-                  "meaning": "love (1st/3rd sg. pres.)"
+                  "meaning": "love"
                 },
                 {
                   "word": "à",
@@ -7989,7 +7989,7 @@ export const carmenAct3: Act = {
                   "word": "faire",
                   "lemma": "faire",
                   "pos": "verb",
-                  "meaning": "to do / to make"
+                  "meaning": "to do"
                 },
                 {
                   "word": "le",
@@ -8001,7 +8001,7 @@ export const carmenAct3: Act = {
                   "word": "galant",
                   "lemma": "galant",
                   "pos": "adjective",
-                  "meaning": "gallant / suitor / courteous"
+                  "meaning": "gallant"
                 }
               ]
             },
@@ -8020,13 +8020,13 @@ export const carmenAct3: Act = {
                   "word": "passer",
                   "lemma": "passer",
                   "pos": "verb",
-                  "meaning": "to pass / to spend time"
+                  "meaning": "to spend"
                 },
                 {
                   "word": "en",
                   "lemma": "en",
-                  "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "avant",
@@ -8063,19 +8063,19 @@ export const carmenAct3: Act = {
                   "word": "s",
                   "lemma": "se",
                   "pos": "pronoun",
-                  "meaning": "himself / herself (elided)"
+                  "meaning": "himself (elided)"
                 },
                 {
                   "word": "agit",
                   "lemma": "agir",
                   "pos": "verb",
-                  "meaning": "acts / is about"
+                  "meaning": "is a question"
                 },
                 {
                   "word": "plus",
                   "lemma": "plus",
                   "pos": "adverb",
-                  "meaning": "more / no more / any more"
+                  "meaning": "more"
                 },
                 {
                   "word": "de",
@@ -8087,7 +8087,7 @@ export const carmenAct3: Act = {
                   "word": "bataille",
                   "lemma": "bataille",
                   "pos": "noun",
-                  "meaning": "battle / fight"
+                  "meaning": "battle"
                 }
               ]
             },
@@ -8112,25 +8112,25 @@ export const carmenAct3: Act = {
                   "word": "s",
                   "lemma": "se",
                   "pos": "pronoun",
-                  "meaning": "himself / herself (elided)"
+                  "meaning": "himself (elided)"
                 },
                 {
                   "word": "agit",
                   "lemma": "agir",
                   "pos": "verb",
-                  "meaning": "acts / is about"
+                  "meaning": "is a question"
                 },
                 {
                   "word": "tout",
                   "lemma": "tout",
-                  "pos": "pronoun",
-                  "meaning": "all / everything / whole (masc. sg.)"
+                  "pos": "adverb",
+                  "meaning": "simply"
                 },
                 {
                   "word": "simplement",
                   "lemma": "simplement",
                   "pos": "adverb",
-                  "meaning": "simply / merely"
+                  "meaning": "simply"
                 }
               ]
             },
@@ -8149,13 +8149,13 @@ export const carmenAct3: Act = {
                   "word": "se",
                   "lemma": "se",
                   "pos": "pronoun",
-                  "meaning": "himself / herself / themselves / each other"
+                  "meaning": "oneself"
                 },
                 {
                   "word": "laisser",
                   "lemma": "laisser",
                   "pos": "verb",
-                  "meaning": "to leave / to let"
+                  "meaning": "to let"
                 },
                 {
                   "word": "prendre",
@@ -8166,14 +8166,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "taille",
                   "lemma": "taille",
                   "pos": "noun",
-                  "meaning": "waist / figure / stature / size"
+                  "meaning": "waist"
                 }
               ]
             },
@@ -8192,7 +8192,7 @@ export const carmenAct3: Act = {
                   "word": "d",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from (elided)"
+                  "meaning": "of (elided)"
                 },
                 {
                   "word": "écouter",
@@ -8203,7 +8203,7 @@ export const carmenAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "adjective",
+                  "pos": "particle",
                   "meaning": "a"
                 },
                 {
@@ -8247,7 +8247,7 @@ export const carmenAct3: Act = {
                   "word": "c",
                   "lemma": "ce",
                   "pos": "pronoun",
-                  "meaning": "it / this"
+                  "meaning": "it (elided)"
                 },
                 {
                   "word": "est",
@@ -8265,7 +8265,7 @@ export const carmenAct3: Act = {
                   "word": "affaire",
                   "lemma": "affaire",
                   "pos": "noun",
-                  "meaning": "affair / business"
+                  "meaning": "affair"
                 }
               ]
             },
@@ -8278,7 +8278,7 @@ export const carmenAct3: Act = {
                   "word": "tout",
                   "lemma": "tout",
                   "pos": "adverb",
-                  "meaning": "just / completely"
+                  "meaning": "just"
                 },
                 {
                   "word": "comme",
@@ -8308,7 +8308,7 @@ export const carmenAct3: Act = {
                   "word": "aime",
                   "lemma": "aimer",
                   "pos": "verb",
-                  "meaning": "likes / loves (3rd sg. pres.)"
+                  "meaning": "love"
                 },
                 {
                   "word": "à",
@@ -8351,7 +8351,7 @@ export const carmenAct3: Act = {
                   "word": "faire",
                   "lemma": "faire",
                   "pos": "verb",
-                  "meaning": "to make / do / play"
+                  "meaning": "to do"
                 },
                 {
                   "word": "le",
@@ -8362,8 +8362,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "galant",
                   "lemma": "galant",
-                  "pos": "noun",
-                  "meaning": "gallant / courteous man"
+                  "pos": "adjective",
+                  "meaning": "gallant"
                 }
               ]
             },
@@ -8394,13 +8394,13 @@ export const carmenAct3: Act = {
                   "word": "en",
                   "lemma": "en",
                   "pos": "preposition",
-                  "meaning": "in / on"
+                  "meaning": "in"
                 },
                 {
                   "word": "avant",
                   "lemma": "avant",
                   "pos": "adverb",
-                  "meaning": "ahead / forward"
+                  "meaning": "ahead"
                 }
               ]
             }
@@ -8418,8 +8418,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "S",
                   "lemma": "se",
-                  "pos": "pronoun",
-                  "meaning": "himself / herself (elided)"
+                  "pos": "conjunction",
+                  "meaning": "if (elided)"
                 },
                 {
                   "word": "il",
@@ -8431,7 +8431,7 @@ export const carmenAct3: Act = {
                   "word": "faut",
                   "lemma": "falloir",
                   "pos": "verb",
-                  "meaning": "must / is necessary (3rd sg. pres.)"
+                  "meaning": "must"
                 },
                 {
                   "word": "aller",
@@ -8443,13 +8443,13 @@ export const carmenAct3: Act = {
                   "word": "jusqu",
                   "lemma": "jusque",
                   "pos": "preposition",
-                  "meaning": "until / as far as (jusqu'à)"
+                  "meaning": "until (elided)"
                 },
                 {
                   "word": "au",
                   "lemma": "au",
                   "pos": "preposition",
-                  "meaning": "to the / at the (masc.)"
+                  "meaning": "to the"
                 },
                 {
                   "word": "sourire",
@@ -8474,13 +8474,13 @@ export const carmenAct3: Act = {
                   "word": "voulez-vous",
                   "lemma": "vouloir",
                   "pos": "verb",
-                  "meaning": "do you want / would you like"
+                  "meaning": "will you"
                 },
                 {
                   "word": "on",
                   "lemma": "on",
                   "pos": "pronoun",
-                  "meaning": "one / we / they (impersonal subject)"
+                  "meaning": "one"
                 },
                 {
                   "word": "sourira",
@@ -8505,13 +8505,13 @@ export const carmenAct3: Act = {
                   "word": "d",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from (elided)"
+                  "meaning": "of (elided)"
                 },
                 {
                   "word": "avance",
                   "lemma": "avancer",
                   "pos": "verb",
-                  "meaning": "to advance / to step forward (1st/3rd sg. pres.)"
+                  "meaning": "advances"
                 },
                 {
                   "word": "je",
@@ -8535,7 +8535,7 @@ export const carmenAct3: Act = {
                   "word": "dire",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "to say / to tell"
+                  "meaning": "to tell"
                 }
               ]
             },
@@ -8547,20 +8547,20 @@ export const carmenAct3: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "contrebande",
                   "lemma": "contrebande",
                   "pos": "noun",
-                  "meaning": "smuggling / contraband"
+                  "meaning": "contraband"
                 },
                 {
                   "word": "passera",
                   "lemma": "passer",
                   "pos": "verb",
-                  "meaning": "to pass / to spend time (3rd sg. fut.)"
+                  "meaning": "will pass"
                 }
               ]
             }
@@ -8597,7 +8597,7 @@ export const carmenAct3: Act = {
                   "word": "c",
                   "lemma": "ce",
                   "pos": "pronoun",
-                  "meaning": "it / this"
+                  "meaning": "it (elided)"
                 },
                 {
                   "word": "est",
@@ -8615,7 +8615,7 @@ export const carmenAct3: Act = {
                   "word": "affaire",
                   "lemma": "affaire",
                   "pos": "noun",
-                  "meaning": "affair / business"
+                  "meaning": "affair"
                 }
               ]
             },
@@ -8628,7 +8628,7 @@ export const carmenAct3: Act = {
                   "word": "tout",
                   "lemma": "tout",
                   "pos": "adverb",
-                  "meaning": "just / completely"
+                  "meaning": "just"
                 },
                 {
                   "word": "comme",
@@ -8658,7 +8658,7 @@ export const carmenAct3: Act = {
                   "word": "aime",
                   "lemma": "aimer",
                   "pos": "verb",
-                  "meaning": "likes / loves (3rd sg. pres.)"
+                  "meaning": "love"
                 },
                 {
                   "word": "à",
@@ -8701,7 +8701,7 @@ export const carmenAct3: Act = {
                   "word": "faire",
                   "lemma": "faire",
                   "pos": "verb",
-                  "meaning": "to make / do / play"
+                  "meaning": "to do"
                 },
                 {
                   "word": "le",
@@ -8712,8 +8712,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "galant",
                   "lemma": "galant",
-                  "pos": "noun",
-                  "meaning": "gallant / courteous man"
+                  "pos": "adjective",
+                  "meaning": "gallant"
                 }
               ]
             },
@@ -8744,13 +8744,13 @@ export const carmenAct3: Act = {
                   "word": "en",
                   "lemma": "en",
                   "pos": "preposition",
-                  "meaning": "in / on"
+                  "meaning": "in"
                 },
                 {
                   "word": "avant",
                   "lemma": "avant",
                   "pos": "adverb",
-                  "meaning": "ahead / forward"
+                  "meaning": "ahead"
                 }
               ]
             }
@@ -8784,7 +8784,7 @@ export const carmenAct3: Act = {
                   "word": "y",
                   "lemma": "y",
                   "pos": "pronoun",
-                  "meaning": "there / to it / in it"
+                  "meaning": "there"
                 },
                 {
                   "word": "sommes",
@@ -8850,13 +8850,13 @@ export const carmenAct3: Act = {
                   "word": "vilain",
                   "lemma": "vilain",
                   "pos": "adjective",
-                  "meaning": "ugly / nasty / base / wretched"
+                  "meaning": "ugly"
                 },
                 {
                   "word": "endroit",
                   "lemma": "endroit",
                   "pos": "noun",
-                  "meaning": "place / spot"
+                  "meaning": "place"
                 },
                 {
                   "word": "n",
@@ -8868,7 +8868,7 @@ export const carmenAct3: Act = {
                   "word": "est-ce",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is it / is this (est-ce que: does / is)"
+                  "meaning": "is it"
                 },
                 {
                   "word": "pas",
@@ -8898,13 +8898,13 @@ export const carmenAct3: Act = {
                   "word": "du",
                   "lemma": "du",
                   "pos": "particle",
-                  "meaning": "of the / some (masc. partitive)"
+                  "meaning": "of the"
                 },
                 {
                   "word": "tout",
                   "lemma": "tout",
                   "pos": "pronoun",
-                  "meaning": "all / everything / whole (masc. sg.)"
+                  "meaning": "everything"
                 }
               ]
             }
@@ -8936,13 +8936,13 @@ export const carmenAct3: Act = {
                   "word": "vois",
                   "lemma": "voir",
                   "pos": "verb",
-                  "meaning": "see (1st/2nd sg. pres.)"
+                  "meaning": "see"
                 },
                 {
                   "word": "personne",
                   "lemma": "personne",
                   "pos": "pronoun",
-                  "meaning": "nobody / anyone / person"
+                  "meaning": "nobody"
                 }
               ]
             }
@@ -8979,7 +8979,7 @@ export const carmenAct3: Act = {
                   "word": "partir",
                   "lemma": "partir",
                   "pos": "verb",
-                  "meaning": "to depart / to leave"
+                  "meaning": "to leave"
                 },
                 {
                   "word": "mais",
@@ -8997,7 +8997,7 @@ export const carmenAct3: Act = {
                   "word": "reviendront",
                   "lemma": "revenir",
                   "pos": "verb",
-                  "meaning": "will return / come back"
+                  "meaning": "will return"
                 },
                 {
                   "word": "bientôt",
@@ -9009,7 +9009,7 @@ export const carmenAct3: Act = {
                   "word": "car",
                   "lemma": "car",
                   "pos": "conjunction",
-                  "meaning": "for / because"
+                  "meaning": "for"
                 },
                 {
                   "word": "ils",
@@ -9039,7 +9039,7 @@ export const carmenAct3: Act = {
                   "word": "emporté",
                   "lemma": "emporter",
                   "pos": "verb",
-                  "meaning": "carried away / swept away"
+                  "meaning": "taken"
                 },
                 {
                   "word": "toutes",
@@ -9050,14 +9050,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "leurs",
                   "lemma": "leur",
-                  "pos": "pronoun",
-                  "meaning": "their (pl.)"
+                  "pos": "adjective",
+                  "meaning": "their"
                 },
                 {
                   "word": "marchandises",
                   "lemma": "marchandise",
                   "pos": "noun",
-                  "meaning": "goods / merchandise / contraband"
+                  "meaning": "goods"
                 },
                 {
                   "word": "Je",
@@ -9069,19 +9069,19 @@ export const carmenAct3: Act = {
                   "word": "connais",
                   "lemma": "connaître",
                   "pos": "verb",
-                  "meaning": "know / am acquainted with"
+                  "meaning": "know"
                 },
                 {
                   "word": "leurs",
                   "lemma": "leur",
-                  "pos": "pronoun",
-                  "meaning": "their (pl.)"
+                  "pos": "adjective",
+                  "meaning": "their"
                 },
                 {
                   "word": "habitudes",
                   "lemma": "habitude",
                   "pos": "noun",
-                  "meaning": "habits / customs"
+                  "meaning": "habits"
                 },
                 {
                   "word": "prenez",
@@ -9093,7 +9093,7 @@ export const carmenAct3: Act = {
                   "word": "garde",
                   "lemma": "garde",
                   "pos": "noun",
-                  "meaning": "guard / watch"
+                  "meaning": "care"
                 },
                 {
                   "word": "l",
@@ -9104,8 +9104,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "adjective",
-                  "meaning": "one"
+                  "pos": "particle",
+                  "meaning": "a"
                 },
                 {
                   "word": "de",
@@ -9116,14 +9116,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "leurs",
                   "lemma": "leur",
-                  "pos": "pronoun",
-                  "meaning": "their (pl.)"
+                  "pos": "adjective",
+                  "meaning": "their"
                 },
                 {
                   "word": "doit",
                   "lemma": "devoir",
                   "pos": "verb",
-                  "meaning": "must / owes (3rd sg. pres.)"
+                  "meaning": "must"
                 },
                 {
                   "word": "être",
@@ -9134,26 +9134,26 @@ export const carmenAct3: Act = {
                 {
                   "word": "en",
                   "lemma": "en",
-                  "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "sentinelle",
                   "lemma": "sentinelle",
                   "pos": "noun",
-                  "meaning": "sentry / sentinel"
+                  "meaning": "sentinel"
                 },
                 {
                   "word": "quelque",
                   "lemma": "quelque",
-                  "pos": "pronoun",
-                  "meaning": "some / whatever"
+                  "pos": "adjective",
+                  "meaning": "some"
                 },
                 {
                   "word": "part",
                   "lemma": "partir",
-                  "pos": "verb",
-                  "meaning": "departs (3rd sg. pres.)"
+                  "pos": "noun",
+                  "meaning": "part"
                 },
                 {
                   "word": "et",
@@ -9165,7 +9165,7 @@ export const carmenAct3: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "conjunction",
-                  "meaning": "if / whether / so"
+                  "meaning": "if"
                 },
                 {
                   "word": "l",
@@ -9177,7 +9177,7 @@ export const carmenAct3: Act = {
                   "word": "on",
                   "lemma": "on",
                   "pos": "pronoun",
-                  "meaning": "one / we / they (impersonal subject)"
+                  "meaning": "one"
                 },
                 {
                   "word": "nous",
@@ -9189,7 +9189,7 @@ export const carmenAct3: Act = {
                   "word": "apercevait",
                   "lemma": "apercevoir",
                   "pos": "verb",
-                  "meaning": "perceived / noticed / glimpsed"
+                  "meaning": "were to spot"
                 }
               ]
             }
@@ -9220,13 +9220,13 @@ export const carmenAct3: Act = {
                   "word": "espère",
                   "lemma": "espérer",
                   "pos": "verb",
-                  "meaning": "hopes / hope"
+                  "meaning": "hope"
                 },
                 {
                   "word": "bien",
                   "lemma": "bien",
                   "pos": "adverb",
-                  "meaning": "well / very / indeed"
+                  "meaning": "well"
                 },
                 {
                   "word": "qu",
@@ -9238,7 +9238,7 @@ export const carmenAct3: Act = {
                   "word": "on",
                   "lemma": "on",
                   "pos": "pronoun",
-                  "meaning": "one / we / they (impersonal subject)"
+                  "meaning": "one"
                 },
                 {
                   "word": "m",
@@ -9250,13 +9250,13 @@ export const carmenAct3: Act = {
                   "word": "apercevra",
                   "lemma": "apercevoir",
                   "pos": "verb",
-                  "meaning": "will perceive / notice"
+                  "meaning": "will spot"
                 },
                 {
                   "word": "puisque",
                   "lemma": "puisque",
                   "pos": "conjunction",
-                  "meaning": "since / seeing that"
+                  "meaning": "since"
                 },
                 {
                   "word": "je",
@@ -9285,26 +9285,26 @@ export const carmenAct3: Act = {
                 {
                   "word": "tout",
                   "lemma": "tout",
-                  "pos": "pronoun",
-                  "meaning": "all / everything / whole (masc. sg.)"
+                  "pos": "adverb",
+                  "meaning": "quite"
                 },
                 {
                   "word": "justement",
                   "lemma": "justement",
                   "pos": "adverb",
-                  "meaning": "justly / exactly / precisely"
+                  "meaning": "specifically"
                 },
                 {
                   "word": "pour",
                   "lemma": "pour",
                   "pos": "preposition",
-                  "meaning": "for / in order to"
+                  "meaning": "for"
                 },
                 {
                   "word": "parler",
                   "lemma": "parler",
                   "pos": "verb",
-                  "meaning": "to speak / to talk"
+                  "meaning": "to speak"
                 },
                 {
                   "word": "à",
@@ -9316,13 +9316,13 @@ export const carmenAct3: Act = {
                   "word": "pour",
                   "lemma": "pour",
                   "pos": "preposition",
-                  "meaning": "for / in order to"
+                  "meaning": "for"
                 },
                 {
                   "word": "parler",
                   "lemma": "parler",
                   "pos": "verb",
-                  "meaning": "to speak / to talk"
+                  "meaning": "to speak"
                 },
                 {
                   "word": "à",
@@ -9333,8 +9333,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "adjective",
-                  "meaning": "one"
+                  "pos": "particle",
+                  "meaning": "a"
                 },
                 {
                   "word": "de",
@@ -9345,8 +9345,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "ces",
                   "lemma": "ce",
-                  "pos": "pronoun",
-                  "meaning": "these / those"
+                  "pos": "adjective",
+                  "meaning": "these"
                 },
                 {
                   "word": "contrebandiers",
@@ -9371,13 +9371,13 @@ export const carmenAct3: Act = {
                   "word": "Eh",
                   "lemma": "eh",
                   "pos": "interjection",
-                  "meaning": "eh! / well!"
+                  "meaning": "well"
                 },
                 {
                   "word": "bien",
                   "lemma": "bien",
                   "pos": "adverb",
-                  "meaning": "well / very / indeed"
+                  "meaning": "well"
                 },
                 {
                   "word": "là",
@@ -9389,7 +9389,7 @@ export const carmenAct3: Act = {
                   "word": "vrai",
                   "lemma": "vrai",
                   "pos": "adjective",
-                  "meaning": "true / real (masc.)"
+                  "meaning": "true"
                 },
                 {
                   "word": "vous",
@@ -9413,7 +9413,7 @@ export const carmenAct3: Act = {
                   "word": "vanter",
                   "lemma": "vanter",
                   "pos": "verb",
-                  "meaning": "to boast / brag / praise (se vanter)"
+                  "meaning": "to boast"
                 },
                 {
                   "word": "d",
@@ -9431,25 +9431,25 @@ export const carmenAct3: Act = {
                   "word": "du",
                   "lemma": "du",
                   "pos": "particle",
-                  "meaning": "of the / some (masc. partitive)"
+                  "meaning": "of the"
                 },
                 {
                   "word": "courage",
                   "lemma": "courage",
                   "pos": "noun",
-                  "meaning": "courage / bravery"
+                  "meaning": "courage"
                 },
                 {
                   "word": "tout",
                   "lemma": "tout",
-                  "pos": "pronoun",
-                  "meaning": "all / everything / whole (masc. sg.)"
+                  "pos": "adverb",
+                  "meaning": "just"
                 },
                 {
                   "word": "à",
                   "lemma": "à",
                   "pos": "preposition",
-                  "meaning": "to / at / in"
+                  "meaning": "to"
                 },
                 {
                   "word": "l",
@@ -9461,7 +9461,7 @@ export const carmenAct3: Act = {
                   "word": "heure",
                   "lemma": "heure",
                   "pos": "noun",
-                  "meaning": "hour / time"
+                  "meaning": "hour"
                 },
                 {
                   "word": "quand",
@@ -9497,37 +9497,37 @@ export const carmenAct3: Act = {
                   "word": "au",
                   "lemma": "au",
                   "pos": "preposition",
-                  "meaning": "to the / at the (masc.)"
+                  "meaning": "to the"
                 },
                 {
                   "word": "milieu",
                   "lemma": "milieu",
                   "pos": "noun",
-                  "meaning": "midst / middle (au milieu de: in the middle of)"
+                  "meaning": "midst"
                 },
                 {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "ce",
                   "lemma": "ce",
-                  "pos": "pronoun",
-                  "meaning": "this / that / it"
+                  "pos": "adjective",
+                  "meaning": "this"
                 },
                 {
                   "word": "troupeau",
                   "lemma": "troupeau",
                   "pos": "noun",
-                  "meaning": "flock / herd"
+                  "meaning": "herd"
                 },
                 {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "taureaux",
@@ -9551,7 +9551,7 @@ export const carmenAct3: Act = {
                   "word": "conduisait",
                   "lemma": "conduire",
                   "pos": "verb",
-                  "meaning": "was leading / conducted"
+                  "meaning": "led"
                 },
                 {
                   "word": "le",
@@ -9563,7 +9563,7 @@ export const carmenAct3: Act = {
                   "word": "célèbre",
                   "lemma": "célèbre",
                   "pos": "adjective",
-                  "meaning": "famous / celebrated"
+                  "meaning": "celebrated"
                 },
                 {
                   "word": "Escamillo",
@@ -9599,7 +9599,7 @@ export const carmenAct3: Act = {
                   "word": "tremblé",
                   "lemma": "trembler",
                   "pos": "verb",
-                  "meaning": "trembled / shook"
+                  "meaning": "trembled"
                 },
                 {
                   "word": "et",
@@ -9611,7 +9611,7 @@ export const carmenAct3: Act = {
                   "word": "maintenant",
                   "lemma": "maintenant",
                   "pos": "adverb",
-                  "meaning": "now / at present"
+                  "meaning": "now"
                 },
                 {
                   "word": "venir",
@@ -9623,19 +9623,19 @@ export const carmenAct3: Act = {
                   "word": "ainsi",
                   "lemma": "ainsi",
                   "pos": "adverb",
-                  "meaning": "thus / so / in this way"
+                  "meaning": "thus"
                 },
                 {
                   "word": "affronter",
                   "lemma": "affronter",
                   "pos": "verb",
-                  "meaning": "to face / brave / confront"
+                  "meaning": "to confront"
                 },
                 {
                   "word": "ces",
                   "lemma": "ce",
-                  "pos": "pronoun",
-                  "meaning": "these / those"
+                  "pos": "adjective",
+                  "meaning": "these"
                 },
                 {
                   "word": "bohémiens",
@@ -9696,7 +9696,7 @@ export const carmenAct3: Act = {
                   "word": "effrayer",
                   "lemma": "effrayer",
                   "pos": "verb",
-                  "meaning": "to frighten / scare"
+                  "meaning": "to frighten"
                 }
               ]
             }
@@ -9757,13 +9757,13 @@ export const carmenAct3: Act = {
                   "word": "près",
                   "lemma": "près",
                   "pos": "preposition",
-                  "meaning": "near / close to"
+                  "meaning": "near"
                 },
                 {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "vous",
@@ -9781,7 +9781,7 @@ export const carmenAct3: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "conjunction",
-                  "meaning": "if / whether / so"
+                  "meaning": "if"
                 },
                 {
                   "word": "vous",
@@ -9798,14 +9798,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "toute",
                   "lemma": "tout",
-                  "pos": "pronoun",
-                  "meaning": "all / whole (fem. sg.)"
+                  "pos": "adverb",
+                  "meaning": "all"
                 },
                 {
                   "word": "seule",
                   "lemma": "seul",
                   "pos": "adjective",
-                  "meaning": "alone / only (fem.)"
+                  "meaning": "alone"
                 }
               ]
             }
@@ -9836,7 +9836,7 @@ export const carmenAct3: Act = {
                   "word": "aurais",
                   "lemma": "avoir",
                   "pos": "verb",
-                  "meaning": "would have (1st/2nd sg. cond.)"
+                  "meaning": "would have"
                 },
                 {
                   "word": "pas",
@@ -9866,7 +9866,7 @@ export const carmenAct3: Act = {
                   "word": "assure",
                   "lemma": "assurer",
                   "pos": "verb",
-                  "meaning": "assures / assure"
+                  "meaning": "assure"
                 }
               ]
             }
@@ -9885,13 +9885,13 @@ export const carmenAct3: Act = {
                   "word": "Bien",
                   "lemma": "bien",
                   "pos": "adverb",
-                  "meaning": "well / very / indeed"
+                  "meaning": "quite"
                 },
                 {
                   "word": "vrai",
                   "lemma": "vrai",
                   "pos": "adjective",
-                  "meaning": "true / real (masc.)"
+                  "meaning": "true"
                 }
               ]
             }
@@ -9910,13 +9910,13 @@ export const carmenAct3: Act = {
                   "word": "Bien",
                   "lemma": "bien",
                   "pos": "adverb",
-                  "meaning": "well / very / indeed"
+                  "meaning": "quite"
                 },
                 {
                   "word": "vrai",
                   "lemma": "vrai",
                   "pos": "adjective",
-                  "meaning": "true / real (masc.)"
+                  "meaning": "true"
                 }
               ]
             }
@@ -9935,7 +9935,7 @@ export const carmenAct3: Act = {
                   "word": "Alors",
                   "lemma": "alors",
                   "pos": "adverb",
-                  "meaning": "then / at that time"
+                  "meaning": "then"
                 },
                 {
                   "word": "je",
@@ -9953,19 +9953,19 @@ export const carmenAct3: Act = {
                   "word": "demanderai",
                   "lemma": "demander",
                   "pos": "verb",
-                  "meaning": "to ask / to request (1st sg. fut.)"
+                  "meaning": "will ask"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "permission",
                   "lemma": "permission",
                   "pos": "noun",
-                  "meaning": "permission / leave"
+                  "meaning": "permission"
                 },
                 {
                   "word": "de",
@@ -9983,7 +9983,7 @@ export const carmenAct3: Act = {
                   "word": "en",
                   "lemma": "en",
                   "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "meaning": "away"
                 },
                 {
                   "word": "aller",
@@ -10007,13 +10007,13 @@ export const carmenAct3: Act = {
                   "word": "consenti",
                   "lemma": "consentir",
                   "pos": "verb",
-                  "meaning": "consented / agreed"
+                  "meaning": "consented"
                 },
                 {
                   "word": "à",
                   "lemma": "à",
                   "pos": "preposition",
-                  "meaning": "to / at / in"
+                  "meaning": "to"
                 },
                 {
                   "word": "vous",
@@ -10025,7 +10025,7 @@ export const carmenAct3: Act = {
                   "word": "servir",
                   "lemma": "servir",
                   "pos": "verb",
-                  "meaning": "to serve / be of use"
+                  "meaning": "to serve"
                 },
                 {
                   "word": "de",
@@ -10037,7 +10037,7 @@ export const carmenAct3: Act = {
                   "word": "guide",
                   "lemma": "guide",
                   "pos": "noun",
-                  "meaning": "guide / leader"
+                  "meaning": "guide"
                 },
                 {
                   "word": "parce",
@@ -10048,8 +10048,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "que",
                   "lemma": "que",
-                  "pos": "pronoun",
-                  "meaning": "that / which / whom / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "vous",
@@ -10073,7 +10073,7 @@ export const carmenAct3: Act = {
                   "word": "bien",
                   "lemma": "bien",
                   "pos": "adverb",
-                  "meaning": "well / very / indeed"
+                  "meaning": "well"
                 },
                 {
                   "word": "payé",
@@ -10091,13 +10091,13 @@ export const carmenAct3: Act = {
                   "word": "maintenant",
                   "lemma": "maintenant",
                   "pos": "adverb",
-                  "meaning": "now / at present"
+                  "meaning": "now"
                 },
                 {
                   "word": "que",
                   "lemma": "que",
-                  "pos": "pronoun",
-                  "meaning": "that / which / whom / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "vous",
@@ -10115,19 +10115,19 @@ export const carmenAct3: Act = {
                   "word": "arrivée",
                   "lemma": "arriver",
                   "pos": "verb",
-                  "meaning": "arrival"
+                  "meaning": "arrived"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
                   "pos": "conjunction",
-                  "meaning": "if / whether / so"
+                  "meaning": "if"
                 },
                 {
                   "word": "ça",
                   "lemma": "cela",
                   "pos": "pronoun",
-                  "meaning": "that / it (colloquial)"
+                  "meaning": "that"
                 },
                 {
                   "word": "ne",
@@ -10145,13 +10145,13 @@ export const carmenAct3: Act = {
                   "word": "fait",
                   "lemma": "faire",
                   "pos": "verb",
-                  "meaning": "does / makes (3rd sg. pres.)"
+                  "meaning": "made"
                 },
                 {
                   "word": "rien",
                   "lemma": "rien",
-                  "pos": "adverb",
-                  "meaning": "nothing / anything"
+                  "pos": "pronoun",
+                  "meaning": "nothing"
                 },
                 {
                   "word": "j",
@@ -10175,7 +10175,7 @@ export const carmenAct3: Act = {
                   "word": "attendre",
                   "lemma": "attendre",
                   "pos": "verb",
-                  "meaning": "to wait / to await"
+                  "meaning": "to wait"
                 },
                 {
                   "word": "là",
@@ -10186,8 +10186,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "où",
                   "lemma": "où",
-                  "pos": "pronoun",
-                  "meaning": "where / when"
+                  "pos": "adverb",
+                  "meaning": "where"
                 },
                 {
                   "word": "vous",
@@ -10217,7 +10217,7 @@ export const carmenAct3: Act = {
                   "word": "à",
                   "lemma": "à",
                   "pos": "preposition",
-                  "meaning": "to / at / in"
+                  "meaning": "to"
                 },
                 {
                   "word": "l",
@@ -10229,13 +10229,13 @@ export const carmenAct3: Act = {
                   "word": "auberge",
                   "lemma": "auberge",
                   "pos": "noun",
-                  "meaning": "inn / hostel"
+                  "meaning": "inn"
                 },
                 {
                   "word": "qui",
                   "lemma": "qui",
                   "pos": "pronoun",
-                  "meaning": "who / whom / which"
+                  "meaning": "who"
                 },
                 {
                   "word": "est",
@@ -10247,13 +10247,13 @@ export const carmenAct3: Act = {
                   "word": "au",
                   "lemma": "au",
                   "pos": "preposition",
-                  "meaning": "to the / at the (masc.)"
+                  "meaning": "to the"
                 },
                 {
                   "word": "bas",
                   "lemma": "bas",
-                  "pos": "adjective",
-                  "meaning": "low / down (en bas: downstairs / below)"
+                  "pos": "noun",
+                  "meaning": "bottom"
                 },
                 {
                   "word": "de",
@@ -10264,8 +10264,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "montagne",
@@ -10292,7 +10292,7 @@ export const carmenAct3: Act = {
                   "word": "C",
                   "lemma": "ce",
                   "pos": "pronoun",
-                  "meaning": "this / it (elided)"
+                  "meaning": "it (elided)"
                 },
                 {
                   "word": "est",
@@ -10322,7 +10322,7 @@ export const carmenAct3: Act = {
                   "word": "attendre",
                   "lemma": "attendre",
                   "pos": "verb",
-                  "meaning": "to wait / to await"
+                  "meaning": "to wait"
                 }
               ]
             }
@@ -10347,13 +10347,13 @@ export const carmenAct3: Act = {
                   "word": "restez",
                   "lemma": "rester",
                   "pos": "verb",
-                  "meaning": "to remain / to stay (2nd pl. pres.)"
+                  "meaning": "are staying"
                 },
                 {
                   "word": "décidément",
                   "lemma": "décidément",
                   "pos": "adverb",
-                  "meaning": "decidedly / definitely"
+                  "meaning": "decidedly"
                 }
               ]
             }
@@ -10383,8 +10383,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "reste",
                   "lemma": "rester",
-                  "pos": "verb",
-                  "meaning": "to remain / to stay (1st/3rd sg. pres.)"
+                  "pos": "noun",
+                  "meaning": "rest"
                 }
               ]
             }
@@ -10409,7 +10409,7 @@ export const carmenAct3: Act = {
                   "word": "tous",
                   "lemma": "tout",
                   "pos": "pronoun",
-                  "meaning": "all / everyone (masc. pl.)"
+                  "meaning": "all"
                 },
                 {
                   "word": "les",
@@ -10427,13 +10427,13 @@ export const carmenAct3: Act = {
                   "word": "du",
                   "lemma": "du",
                   "pos": "particle",
-                  "meaning": "of the / some (masc. partitive)"
+                  "meaning": "of the"
                 },
                 {
                   "word": "paradis",
                   "lemma": "paradis",
                   "pos": "noun",
-                  "meaning": "paradise / heaven"
+                  "meaning": "paradise"
                 },
                 {
                   "word": "vous",
@@ -10450,20 +10450,20 @@ export const carmenAct3: Act = {
                 {
                   "word": "en",
                   "lemma": "en",
-                  "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "aide",
                   "lemma": "aider",
-                  "pos": "verb",
-                  "meaning": "help / assist"
+                  "pos": "noun",
+                  "meaning": "aid"
                 },
                 {
                   "word": "alors",
                   "lemma": "alors",
                   "pos": "adverb",
-                  "meaning": "then / at that time"
+                  "meaning": "then"
                 },
                 {
                   "word": "mais",
@@ -10487,13 +10487,13 @@ export const carmenAct3: Act = {
                   "word": "une",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an (fem.)"
+                  "meaning": "a"
                 },
                 {
                   "word": "drôle",
                   "lemma": "drôle",
                   "pos": "adjective",
-                  "meaning": "strange / funny / odd"
+                  "meaning": "strange"
                 },
                 {
                   "word": "d",
@@ -10505,7 +10505,7 @@ export const carmenAct3: Act = {
                   "word": "idée",
                   "lemma": "idée",
                   "pos": "noun",
-                  "meaning": "idea / thought"
+                  "meaning": "idea"
                 },
                 {
                   "word": "que",
@@ -10556,14 +10556,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "Mon",
                   "lemma": "mon",
-                  "pos": "pronoun",
-                  "meaning": "my (masc. sg.)"
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "guide",
                   "lemma": "guide",
                   "pos": "noun",
-                  "meaning": "guide / leader"
+                  "meaning": "guide"
                 },
                 {
                   "word": "avait",
@@ -10575,7 +10575,7 @@ export const carmenAct3: Act = {
                   "word": "raison",
                   "lemma": "raison",
                   "pos": "noun",
-                  "meaning": "reason / right (avoir raison: to be right)"
+                  "meaning": "reason"
                 },
                 {
                   "word": "l",
@@ -10587,7 +10587,7 @@ export const carmenAct3: Act = {
                   "word": "endroit",
                   "lemma": "endroit",
                   "pos": "noun",
-                  "meaning": "place / spot"
+                  "meaning": "place"
                 },
                 {
                   "word": "n",
@@ -10604,20 +10604,20 @@ export const carmenAct3: Act = {
                 {
                   "word": "rien",
                   "lemma": "rien",
-                  "pos": "adverb",
-                  "meaning": "nothing / anything"
+                  "pos": "pronoun",
+                  "meaning": "nothing"
                 },
                 {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "bien",
                   "lemma": "bien",
                   "pos": "adverb",
-                  "meaning": "well / very / indeed"
+                  "meaning": "well"
                 },
                 {
                   "word": "rassurant",
@@ -10642,7 +10642,7 @@ export const carmenAct3: Act = {
                   "word": "dis",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "say (1st/2nd sg. pres.)"
+                  "meaning": "say"
                 },
                 {
                   "word": "que",
@@ -10653,8 +10653,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "rien",
                   "lemma": "rien",
-                  "pos": "adverb",
-                  "meaning": "nothing / anything"
+                  "pos": "pronoun",
+                  "meaning": "nothing"
                 },
                 {
                   "word": "ne",
@@ -10671,8 +10671,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "épouvante",
                   "lemma": "épouvante",
-                  "pos": "noun",
-                  "meaning": "dread / terror / horror"
+                  "pos": "verb",
+                  "meaning": "frightens"
                 }
               ]
             },
@@ -10691,7 +10691,7 @@ export const carmenAct3: Act = {
                   "word": "dis",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "say (1st/2nd sg. pres.)"
+                  "meaning": "say"
                 },
                 {
                   "word": "que",
@@ -10709,19 +10709,19 @@ export const carmenAct3: Act = {
                   "word": "réponds",
                   "lemma": "répondre",
                   "pos": "verb",
-                  "meaning": "answer (1st/2nd sg. pres.)"
+                  "meaning": "answer"
                 },
                 {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "moi",
                   "lemma": "moi",
                   "pos": "pronoun",
-                  "meaning": "me (disjunctive / tonic pronoun)"
+                  "meaning": "me"
                 }
               ]
             },
@@ -10751,26 +10751,26 @@ export const carmenAct3: Act = {
                 {
                   "word": "beau",
                   "lemma": "beau",
-                  "pos": "adjective",
-                  "meaning": "beautiful / handsome (masc.)"
+                  "pos": "adverb",
+                  "meaning": "however much"
                 },
                 {
                   "word": "faire",
                   "lemma": "faire",
                   "pos": "verb",
-                  "meaning": "to do / to make"
+                  "meaning": "to do"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "vaillante",
                   "lemma": "vaillant",
                   "pos": "adjective",
-                  "meaning": "valiant / brave (fem.)"
+                  "meaning": "brave"
                 }
               ]
             },
@@ -10783,25 +10783,25 @@ export const carmenAct3: Act = {
                   "word": "Au",
                   "lemma": "au",
                   "pos": "preposition",
-                  "meaning": "to the / at the (masc.)"
+                  "meaning": "to the"
                 },
                 {
                   "word": "fond",
                   "lemma": "fond",
                   "pos": "noun",
-                  "meaning": "bottom / depth / background"
+                  "meaning": "bottom"
                 },
                 {
                   "word": "du",
                   "lemma": "du",
                   "pos": "particle",
-                  "meaning": "of the / some (masc. partitive)"
+                  "meaning": "of the"
                 },
                 {
                   "word": "cœur",
                   "lemma": "cœur",
                   "pos": "noun",
-                  "meaning": "hearts (card suit) / heart"
+                  "meaning": "heart"
                 },
                 {
                   "word": "je",
@@ -10813,7 +10813,7 @@ export const carmenAct3: Act = {
                   "word": "meurs",
                   "lemma": "mourir",
                   "pos": "verb",
-                  "meaning": "die (1st/2nd sg. pres.)"
+                  "meaning": "am dying"
                 },
                 {
                   "word": "d",
@@ -10825,7 +10825,7 @@ export const carmenAct3: Act = {
                   "word": "effroi",
                   "lemma": "effroi",
                   "pos": "noun",
-                  "meaning": "terror / dread / fright"
+                  "meaning": "fright"
                 }
               ]
             },
@@ -10837,38 +10837,38 @@ export const carmenAct3: Act = {
                 {
                   "word": "Toute",
                   "lemma": "tout",
-                  "pos": "pronoun",
-                  "meaning": "all / whole (fem. sg.)"
+                  "pos": "adverb",
+                  "meaning": "all"
                 },
                 {
                   "word": "seule",
                   "lemma": "seul",
                   "pos": "adjective",
-                  "meaning": "alone / only (fem.)"
+                  "meaning": "alone"
                 },
                 {
                   "word": "en",
                   "lemma": "en",
-                  "pos": "pronoun",
+                  "pos": "preposition",
                   "meaning": "in"
                 },
                 {
                   "word": "ce",
                   "lemma": "ce",
-                  "pos": "pronoun",
-                  "meaning": "this / that / it"
+                  "pos": "adjective",
+                  "meaning": "this"
                 },
                 {
                   "word": "lieu",
                   "lemma": "lieu",
                   "pos": "noun",
-                  "meaning": "place / spot (au lieu de: instead of)"
+                  "meaning": "place"
                 },
                 {
                   "word": "sauvage",
                   "lemma": "sauvage",
                   "pos": "adjective",
-                  "meaning": "wild / savage"
+                  "meaning": "wild"
                 }
               ]
             },
@@ -10923,7 +10923,7 @@ export const carmenAct3: Act = {
                   "word": "d",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from (elided)"
+                  "meaning": "of (elided)"
                 },
                 {
                   "word": "avoir",
@@ -10954,7 +10954,7 @@ export const carmenAct3: Act = {
                   "word": "me",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me / to me"
+                  "meaning": "me"
                 },
                 {
                   "word": "donnerez",
@@ -10966,13 +10966,13 @@ export const carmenAct3: Act = {
                   "word": "du",
                   "lemma": "du",
                   "pos": "particle",
-                  "meaning": "of the / some (masc. partitive)"
+                  "meaning": "of the"
                 },
                 {
                   "word": "courage",
                   "lemma": "courage",
                   "pos": "noun",
-                  "meaning": "courage / bravery"
+                  "meaning": "courage"
                 }
               ]
             },
@@ -10991,19 +10991,19 @@ export const carmenAct3: Act = {
                   "word": "me",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me / to me"
+                  "meaning": "me"
                 },
                 {
                   "word": "protégerez",
                   "lemma": "protéger",
                   "pos": "verb",
-                  "meaning": "you will protect / shield"
+                  "meaning": "will protect"
                 },
                 {
                   "word": "Seigneur",
                   "lemma": "seigneur",
                   "pos": "noun",
-                  "meaning": "Lord / noble / master"
+                  "meaning": "Lord"
                 }
               ]
             },
@@ -11022,7 +11022,7 @@ export const carmenAct3: Act = {
                   "word": "Seigneur",
                   "lemma": "seigneur",
                   "pos": "noun",
-                  "meaning": "Lord / noble / master"
+                  "meaning": "Lord"
                 }
               ]
             },
@@ -11066,25 +11066,25 @@ export const carmenAct3: Act = {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "près",
                   "lemma": "près",
                   "pos": "preposition",
-                  "meaning": "near / close to"
+                  "meaning": "near"
                 },
                 {
                   "word": "cette",
                   "lemma": "ce",
-                  "pos": "pronoun",
-                  "meaning": "this / that (fem.)"
+                  "pos": "adjective",
+                  "meaning": "this"
                 },
                 {
                   "word": "femme",
                   "lemma": "femme",
                   "pos": "noun",
-                  "meaning": "woman / wife"
+                  "meaning": "woman"
                 }
               ]
             },
@@ -11097,7 +11097,7 @@ export const carmenAct3: Act = {
                   "word": "Dont",
                   "lemma": "dont",
                   "pos": "pronoun",
-                  "meaning": "of which / whose / of whom"
+                  "meaning": "whose"
                 },
                 {
                   "word": "les",
@@ -11109,13 +11109,13 @@ export const carmenAct3: Act = {
                   "word": "artifices",
                   "lemma": "artifice",
                   "pos": "noun",
-                  "meaning": "artifices / tricks / devices"
+                  "meaning": "wiles"
                 },
                 {
                   "word": "maudits",
                   "lemma": "maudire",
-                  "pos": "verb",
-                  "meaning": "cursed / accursed (pl.)"
+                  "pos": "adjective",
+                  "meaning": "accursed"
                 }
               ]
             },
@@ -11134,31 +11134,31 @@ export const carmenAct3: Act = {
                   "word": "fini",
                   "lemma": "finir",
                   "pos": "verb",
-                  "meaning": "finished / done"
+                  "meaning": "finished"
                 },
                 {
                   "word": "par",
                   "lemma": "par",
                   "pos": "preposition",
-                  "meaning": "by / through / per"
+                  "meaning": "by"
                 },
                 {
                   "word": "faire",
                   "lemma": "faire",
                   "pos": "verb",
-                  "meaning": "to do / to make"
+                  "meaning": "to do"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "adjective",
+                  "pos": "particle",
                   "meaning": "a"
                 },
                 {
                   "word": "infâme",
                   "lemma": "infâme",
-                  "pos": "adjective",
-                  "meaning": "infamous / vile / abominable"
+                  "pos": "noun",
+                  "meaning": "vile wretch"
                 }
               ]
             },
@@ -11177,7 +11177,7 @@ export const carmenAct3: Act = {
                   "word": "celui",
                   "lemma": "celui",
                   "pos": "pronoun",
-                  "meaning": "the one / he / that one (masc.)"
+                  "meaning": "the one"
                 },
                 {
                   "word": "que",
@@ -11195,13 +11195,13 @@ export const carmenAct3: Act = {
                   "word": "aimais",
                   "lemma": "aimer",
                   "pos": "verb",
-                  "meaning": "loved (1st/2nd sg. imperf.)"
+                  "meaning": "loved"
                 },
                 {
                   "word": "jadis",
                   "lemma": "jadis",
                   "pos": "adverb",
-                  "meaning": "formerly / long ago / of old"
+                  "meaning": "formerly"
                 }
               ]
             },
@@ -11214,7 +11214,7 @@ export const carmenAct3: Act = {
                   "word": "Elle",
                   "lemma": "elle",
                   "pos": "pronoun",
-                  "meaning": "she / it"
+                  "meaning": "she"
                 },
                 {
                   "word": "est",
@@ -11232,7 +11232,7 @@ export const carmenAct3: Act = {
                   "word": "elle",
                   "lemma": "elle",
                   "pos": "pronoun",
-                  "meaning": "she / it"
+                  "meaning": "she"
                 },
                 {
                   "word": "est",
@@ -11275,7 +11275,7 @@ export const carmenAct3: Act = {
                   "word": "veux",
                   "lemma": "vouloir",
                   "pos": "verb",
-                  "meaning": "want / wish (1st/2nd sg. pres.)"
+                  "meaning": "want"
                 },
                 {
                   "word": "pas",
@@ -11312,25 +11312,25 @@ export const carmenAct3: Act = {
                   "word": "parlerai",
                   "lemma": "parler",
                   "pos": "verb",
-                  "meaning": "to speak / to talk (1st sg. fut.)"
+                  "meaning": "will speak"
                 },
                 {
                   "word": "haut",
                   "lemma": "haut",
-                  "pos": "adjective",
-                  "meaning": "high / loud / top"
+                  "pos": "adverb",
+                  "meaning": "aloud"
                 },
                 {
                   "word": "devant",
                   "lemma": "devant",
                   "pos": "preposition",
-                  "meaning": "in front of / before (space)"
+                  "meaning": "ahead"
                 },
                 {
                   "word": "elle",
                   "lemma": "elle",
                   "pos": "pronoun",
-                  "meaning": "she / it"
+                  "meaning": "she"
                 }
               ]
             },
@@ -11349,7 +11349,7 @@ export const carmenAct3: Act = {
                   "word": "Seigneur",
                   "lemma": "seigneur",
                   "pos": "noun",
-                  "meaning": "Lord / noble / master"
+                  "meaning": "Lord"
                 }
               ]
             },
@@ -11380,13 +11380,13 @@ export const carmenAct3: Act = {
                   "word": "me",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me / to me"
+                  "meaning": "me"
                 },
                 {
                   "word": "trompe",
                   "lemma": "tromper",
                   "pos": "verb",
-                  "meaning": "to deceive / to trick (1st/3rd sg. pres.)"
+                  "meaning": "am mistaken"
                 },
                 {
                   "word": "pas",
@@ -11398,7 +11398,7 @@ export const carmenAct3: Act = {
                   "word": "à",
                   "lemma": "à",
                   "pos": "preposition",
-                  "meaning": "to / at / in"
+                  "meaning": "to"
                 },
                 {
                   "word": "cent",
@@ -11428,25 +11428,25 @@ export const carmenAct3: Act = {
                   "word": "sur",
                   "lemma": "sur",
                   "pos": "preposition",
-                  "meaning": "on / upon / over"
+                  "meaning": "on"
                 },
                 {
                   "word": "ce",
                   "lemma": "ce",
-                  "pos": "pronoun",
-                  "meaning": "this / that / it"
+                  "pos": "adjective",
+                  "meaning": "this"
                 },
                 {
                   "word": "rocher",
                   "lemma": "rocher",
                   "pos": "noun",
-                  "meaning": "rock / crag"
+                  "meaning": "rock"
                 },
                 {
                   "word": "c",
                   "lemma": "ce",
                   "pos": "pronoun",
-                  "meaning": "this / it (elided)"
+                  "meaning": "it (elided)"
                 },
                 {
                   "word": "est",
@@ -11508,7 +11508,7 @@ export const carmenAct3: Act = {
                   "word": "fait-il",
                   "lemma": "fait",
                   "pos": "verb",
-                  "meaning": "fact (fait-il)"
+                  "meaning": "is he doing"
                 },
                 {
                   "word": "Il",
@@ -11526,7 +11526,7 @@ export const carmenAct3: Act = {
                   "word": "regarde",
                   "lemma": "regarder",
                   "pos": "verb",
-                  "meaning": "to look at / to watch (1st/3rd sg. pres.)"
+                  "meaning": "watches"
                 },
                 {
                   "word": "pas",
@@ -11538,13 +11538,13 @@ export const carmenAct3: Act = {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "mon",
                   "lemma": "mon",
-                  "pos": "pronoun",
-                  "meaning": "my (masc. sg.)"
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "côté",
@@ -11561,20 +11561,20 @@ export const carmenAct3: Act = {
                 {
                   "word": "arme",
                   "lemma": "arme",
-                  "pos": "noun",
-                  "meaning": "weapon / arm"
+                  "pos": "verb",
+                  "meaning": "cocks"
                 },
                 {
                   "word": "sa",
                   "lemma": "son",
-                  "pos": "pronoun",
-                  "meaning": "his / her / its (fem. sg.)"
+                  "pos": "adjective",
+                  "meaning": "his"
                 },
                 {
                   "word": "carabine",
                   "lemma": "carabine",
                   "pos": "noun",
-                  "meaning": "carbine / rifle"
+                  "meaning": "carbine"
                 },
                 {
                   "word": "il",
@@ -11586,7 +11586,7 @@ export const carmenAct3: Act = {
                   "word": "ajuste",
                   "lemma": "ajuster",
                   "pos": "verb",
-                  "meaning": "aims / adjusts"
+                  "meaning": "aims"
                 },
                 {
                   "word": "il",
@@ -11598,13 +11598,13 @@ export const carmenAct3: Act = {
                   "word": "fait",
                   "lemma": "faire",
                   "pos": "verb",
-                  "meaning": "does / makes (3rd sg. pres.)"
+                  "meaning": "made"
                 },
                 {
                   "word": "feu",
                   "lemma": "feu",
                   "pos": "noun",
-                  "meaning": "fire / light"
+                  "meaning": "fire"
                 }
               ]
             },
@@ -11622,8 +11622,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "mon",
                   "lemma": "mon",
-                  "pos": "pronoun",
-                  "meaning": "my (masc. sg.)"
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "Dieu",
@@ -11647,31 +11647,31 @@ export const carmenAct3: Act = {
                   "word": "trop",
                   "lemma": "trop",
                   "pos": "adverb",
-                  "meaning": "too / too much"
+                  "meaning": "too"
                 },
                 {
                   "word": "présumé",
                   "lemma": "présumer",
                   "pos": "verb",
-                  "meaning": "presumed / assumed"
+                  "meaning": "presumed"
                 },
                 {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "mon",
                   "lemma": "mon",
-                  "pos": "pronoun",
-                  "meaning": "my (masc. sg.)"
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "courage",
                   "lemma": "courage",
                   "pos": "noun",
-                  "meaning": "courage / bravery"
+                  "meaning": "courage"
                 },
                 {
                   "word": "j",
@@ -11736,8 +11736,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "Quelques",
                   "lemma": "quelque",
-                  "pos": "pronoun",
-                  "meaning": "some / a few"
+                  "pos": "adjective",
+                  "meaning": "a few"
                 },
                 {
                   "word": "lignes",
@@ -11749,13 +11749,13 @@ export const carmenAct3: Act = {
                   "word": "plus",
                   "lemma": "plus",
                   "pos": "adverb",
-                  "meaning": "more / no more / any more"
+                  "meaning": "more"
                 },
                 {
                   "word": "bas",
                   "lemma": "bas",
-                  "pos": "adjective",
-                  "meaning": "low / down (en bas: downstairs / below)"
+                  "pos": "adverb",
+                  "meaning": "lower"
                 },
                 {
                   "word": "et",
@@ -11766,8 +11766,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "ce",
                   "lemma": "ce",
-                  "pos": "pronoun",
-                  "meaning": "this / that / it"
+                  "pos": "adjective",
+                  "meaning": "this"
                 },
                 {
                   "word": "n",
@@ -11791,13 +11791,13 @@ export const carmenAct3: Act = {
                   "word": "moi",
                   "lemma": "moi",
                   "pos": "pronoun",
-                  "meaning": "me (disjunctive / tonic pronoun)"
+                  "meaning": "me"
                 },
                 {
                   "word": "qui",
                   "lemma": "qui",
                   "pos": "pronoun",
-                  "meaning": "who / whom / which"
+                  "meaning": "who"
                 },
                 {
                   "word": "à",
@@ -11808,26 +11808,26 @@ export const carmenAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "course",
                   "lemma": "course",
                   "pos": "noun",
-                  "meaning": "course / run / bullfight (course de taureaux)"
+                  "meaning": "bullfight"
                 },
                 {
                   "word": "prochaine",
                   "lemma": "prochain",
                   "pos": "adjective",
-                  "meaning": "next / forthcoming (fem.)"
+                  "meaning": "next"
                 },
                 {
                   "word": "aurais",
                   "lemma": "avoir",
                   "pos": "verb",
-                  "meaning": "would have (1st/2nd sg. cond.)"
+                  "meaning": "would have"
                 },
                 {
                   "word": "eu",
@@ -11845,7 +11845,7 @@ export const carmenAct3: Act = {
                   "word": "plaisir",
                   "lemma": "plaisir",
                   "pos": "noun",
-                  "meaning": "pleasure / delight"
+                  "meaning": "pleasure"
                 },
                 {
                   "word": "de",
@@ -11887,7 +11887,7 @@ export const carmenAct3: Act = {
                   "word": "conduis",
                   "lemma": "conduire",
                   "pos": "verb",
-                  "meaning": "lead / guide / conduct"
+                  "meaning": "conduct yourself"
                 }
               ]
             }
@@ -11954,7 +11954,7 @@ export const carmenAct3: Act = {
                   "word": "doucement",
                   "lemma": "doucement",
                   "pos": "adverb",
-                  "meaning": "gently / softly / quietly"
+                  "meaning": "gently"
                 }
               ]
             }
@@ -11993,7 +11993,7 @@ export const carmenAct3: Act = {
                   "word": "torero",
                   "lemma": "torero",
                   "pos": "noun",
-                  "meaning": "bullfighter / torero"
+                  "meaning": "bullfighter"
                 },
                 {
                   "word": "de",
@@ -12055,7 +12055,7 @@ export const carmenAct3: Act = {
                   "word": "moi",
                   "lemma": "moi",
                   "pos": "pronoun",
-                  "meaning": "me (disjunctive / tonic pronoun)"
+                  "meaning": "me"
                 }
               ]
             }
@@ -12080,13 +12080,13 @@ export const carmenAct3: Act = {
                   "word": "connais",
                   "lemma": "connaître",
                   "pos": "verb",
-                  "meaning": "know / am acquainted with"
+                  "meaning": "know"
                 },
                 {
                   "word": "votre",
                   "lemma": "votre",
-                  "pos": "pronoun",
-                  "meaning": "your (sg./formal)"
+                  "pos": "adjective",
+                  "meaning": "your"
                 },
                 {
                   "word": "nom",
@@ -12129,7 +12129,7 @@ export const carmenAct3: Act = {
                   "word": "vraiment",
                   "lemma": "vraiment",
                   "pos": "adverb",
-                  "meaning": "truly / really"
+                  "meaning": "truly"
                 },
                 {
                   "word": "camarade",
@@ -12154,19 +12154,19 @@ export const carmenAct3: Act = {
                   "word": "pouviez",
                   "lemma": "pouvoir",
                   "pos": "verb",
-                  "meaning": "could / were able to"
+                  "meaning": "could"
                 },
                 {
                   "word": "y",
                   "lemma": "y",
                   "pos": "pronoun",
-                  "meaning": "there / to it / in it"
+                  "meaning": "there"
                 },
                 {
                   "word": "rester",
                   "lemma": "rester",
                   "pos": "verb",
-                  "meaning": "to remain / to stay"
+                  "meaning": "to stay"
                 }
               ]
             }
@@ -12205,7 +12205,7 @@ export const carmenAct3: Act = {
                   "word": "dis",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "say (1st/2nd sg. pres.)"
+                  "meaning": "say"
                 },
                 {
                   "word": "pas",
@@ -12248,37 +12248,37 @@ export const carmenAct3: Act = {
                   "word": "amoureux",
                   "lemma": "amoureux",
                   "pos": "adjective",
-                  "meaning": "in love / lover"
+                  "meaning": "in love"
                 },
                 {
                   "word": "mon",
                   "lemma": "mon",
-                  "pos": "pronoun",
-                  "meaning": "my (masc. sg.)"
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "cher",
                   "lemma": "cher",
                   "pos": "adjective",
-                  "meaning": "dear / beloved / expensive (masc.)"
+                  "meaning": "dear"
                 },
                 {
                   "word": "à",
                   "lemma": "à",
                   "pos": "preposition",
-                  "meaning": "to / at / in"
+                  "meaning": "to"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "folie",
                   "lemma": "folie",
                   "pos": "noun",
-                  "meaning": "madness / folly"
+                  "meaning": "distraction"
                 }
               ]
             },
@@ -12297,7 +12297,7 @@ export const carmenAct3: Act = {
                   "word": "celui-là",
                   "lemma": "celui-là",
                   "pos": "pronoun",
-                  "meaning": "that one / the former"
+                  "meaning": "that one"
                 },
                 {
                   "word": "serait",
@@ -12308,20 +12308,20 @@ export const carmenAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "adjective",
+                  "pos": "particle",
                   "meaning": "a"
                 },
                 {
                   "word": "pauvre",
                   "lemma": "pauvre",
                   "pos": "adjective",
-                  "meaning": "poor / wretched"
+                  "meaning": "poor"
                 },
                 {
                   "word": "compagnon",
                   "lemma": "compagnon",
                   "pos": "noun",
-                  "meaning": "companion / comrade"
+                  "meaning": "comrade"
                 }
               ]
             },
@@ -12340,7 +12340,7 @@ export const carmenAct3: Act = {
                   "word": "pour",
                   "lemma": "pour",
                   "pos": "preposition",
-                  "meaning": "for / in order to"
+                  "meaning": "for"
                 },
                 {
                   "word": "voir",
@@ -12351,14 +12351,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "ses",
                   "lemma": "son",
-                  "pos": "pronoun",
-                  "meaning": "his / her / its (pl.)"
+                  "pos": "adjective",
+                  "meaning": "his"
                 },
                 {
                   "word": "amours",
                   "lemma": "amour",
                   "pos": "noun",
-                  "meaning": "loves / amours (pl.)"
+                  "meaning": "loves"
                 },
                 {
                   "word": "ne",
@@ -12375,8 +12375,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "sa",
                   "lemma": "son",
-                  "pos": "pronoun",
-                  "meaning": "his / her / its (fem. sg.)"
+                  "pos": "adjective",
+                  "meaning": "his"
                 },
                 {
                   "word": "vie",
@@ -12401,7 +12401,7 @@ export const carmenAct3: Act = {
                   "word": "Celle",
                   "lemma": "celui",
                   "pos": "pronoun",
-                  "meaning": "the one / that one (fem.)"
+                  "meaning": "she"
                 },
                 {
                   "word": "que",
@@ -12450,7 +12450,7 @@ export const carmenAct3: Act = {
                   "word": "Justement",
                   "lemma": "justement",
                   "pos": "adverb",
-                  "meaning": "justly / exactly / precisely"
+                  "meaning": "precisely"
                 }
               ]
             },
@@ -12463,7 +12463,7 @@ export const carmenAct3: Act = {
                   "word": "C",
                   "lemma": "ce",
                   "pos": "pronoun",
-                  "meaning": "this / it (elided)"
+                  "meaning": "it (elided)"
                 },
                 {
                   "word": "est",
@@ -12475,25 +12475,25 @@ export const carmenAct3: Act = {
                   "word": "une",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an (fem.)"
+                  "meaning": "a"
                 },
                 {
                   "word": "zingara",
                   "lemma": "zingara",
                   "pos": "noun",
-                  "meaning": "gypsy woman / zingara"
+                  "meaning": "zingara"
                 },
                 {
                   "word": "mon",
                   "lemma": "mon",
-                  "pos": "pronoun",
-                  "meaning": "my (masc. sg.)"
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "cher",
                   "lemma": "cher",
                   "pos": "adjective",
-                  "meaning": "dear / beloved / expensive (masc.)"
+                  "meaning": "dear"
                 }
               ]
             }
@@ -12512,19 +12512,19 @@ export const carmenAct3: Act = {
                   "word": "Elle",
                   "lemma": "elle",
                   "pos": "pronoun",
-                  "meaning": "she / it"
+                  "meaning": "she"
                 },
                 {
                   "word": "s",
                   "lemma": "se",
                   "pos": "pronoun",
-                  "meaning": "himself / herself (elided)"
+                  "meaning": "himself (elided)"
                 },
                 {
                   "word": "appelle",
                   "lemma": "appeler",
                   "pos": "verb",
-                  "meaning": "calls / call / name"
+                  "meaning": "calls"
                 }
               ]
             }
@@ -12581,7 +12581,7 @@ export const carmenAct3: Act = {
                   "word": "Elle",
                   "lemma": "elle",
                   "pos": "pronoun",
-                  "meaning": "she / it"
+                  "meaning": "she"
                 },
                 {
                   "word": "avait",
@@ -12611,7 +12611,7 @@ export const carmenAct3: Act = {
                 {
                   "word": "Un",
                   "lemma": "un",
-                  "pos": "adjective",
+                  "pos": "particle",
                   "meaning": "a"
                 },
                 {
@@ -12630,7 +12630,7 @@ export const carmenAct3: Act = {
                   "word": "jadis",
                   "lemma": "jadis",
                   "pos": "adverb",
-                  "meaning": "formerly / long ago / of old"
+                  "meaning": "formerly"
                 },
                 {
                   "word": "a",
@@ -12642,7 +12642,7 @@ export const carmenAct3: Act = {
                   "word": "déserté",
                   "lemma": "déserter",
                   "pos": "verb",
-                  "meaning": "deserted / abandoned"
+                  "meaning": "deserted"
                 },
                 {
                   "word": "pour",
@@ -12654,7 +12654,7 @@ export const carmenAct3: Act = {
                   "word": "elle",
                   "lemma": "elle",
                   "pos": "pronoun",
-                  "meaning": "she / it"
+                  "meaning": "she"
                 }
               ]
             }
@@ -12698,7 +12698,7 @@ export const carmenAct3: Act = {
                   "word": "s",
                   "lemma": "se",
                   "pos": "pronoun",
-                  "meaning": "himself / herself (elided)"
+                  "meaning": "himself (elided)"
                 },
                 {
                   "word": "adoraient",
@@ -12728,7 +12728,7 @@ export const carmenAct3: Act = {
                   "word": "fini",
                   "lemma": "finir",
                   "pos": "verb",
-                  "meaning": "finished / done"
+                  "meaning": "finished"
                 },
                 {
                   "word": "je",
@@ -12740,7 +12740,7 @@ export const carmenAct3: Act = {
                   "word": "crois",
                   "lemma": "croire",
                   "pos": "verb",
-                  "meaning": "believe (1st/2nd sg. pres.)"
+                  "meaning": "believe"
                 }
               ]
             },
@@ -12759,7 +12759,7 @@ export const carmenAct3: Act = {
                   "word": "amours",
                   "lemma": "amour",
                   "pos": "noun",
-                  "meaning": "loves / amours (pl.)"
+                  "meaning": "loves"
                 },
                 {
                   "word": "de",
@@ -12783,7 +12783,7 @@ export const carmenAct3: Act = {
                   "word": "durent",
                   "lemma": "devoir",
                   "pos": "verb",
-                  "meaning": "had to / must have"
+                  "meaning": "last"
                 },
                 {
                   "word": "pas",
@@ -12838,7 +12838,7 @@ export const carmenAct3: Act = {
                   "word": "cependant",
                   "lemma": "cependant",
                   "pos": "adverb",
-                  "meaning": "meanwhile / yet / however"
+                  "meaning": "nevertheless"
                 }
               ]
             }
@@ -12869,7 +12869,7 @@ export const carmenAct3: Act = {
                   "word": "aime",
                   "lemma": "aimer",
                   "pos": "verb",
-                  "meaning": "love (1st/3rd sg. pres.)"
+                  "meaning": "love"
                 }
               ]
             }
@@ -12894,31 +12894,31 @@ export const carmenAct3: Act = {
                   "word": "pour",
                   "lemma": "pour",
                   "pos": "preposition",
-                  "meaning": "for / in order to"
+                  "meaning": "for"
                 },
                 {
                   "word": "nous",
                   "lemma": "nous",
                   "pos": "pronoun",
-                  "meaning": "us"
+                  "meaning": "from us"
                 },
                 {
                   "word": "enlever",
                   "lemma": "enlever",
                   "pos": "verb",
-                  "meaning": "to abduct / remove / carry off"
+                  "meaning": "to carry off"
                 },
                 {
                   "word": "nos",
                   "lemma": "notre",
-                  "pos": "pronoun",
-                  "meaning": "our (pl.)"
+                  "pos": "adjective",
+                  "meaning": "our"
                 },
                 {
                   "word": "filles",
                   "lemma": "fille",
                   "pos": "noun",
-                  "meaning": "girls / daughters (pl.)"
+                  "meaning": "girls"
                 },
                 {
                   "word": "de",
@@ -12930,7 +12930,7 @@ export const carmenAct3: Act = {
                   "word": "Bohême",
                   "lemma": "Bohême",
                   "pos": "noun",
-                  "meaning": "Bohemia (gypsy origins / gypsy life)"
+                  "meaning": "Bohemia"
                 }
               ]
             },
@@ -12949,7 +12949,7 @@ export const carmenAct3: Act = {
                   "word": "bien",
                   "lemma": "bien",
                   "pos": "adverb",
-                  "meaning": "well / very / indeed"
+                  "meaning": "well"
                 },
                 {
                   "word": "qu",
@@ -12961,13 +12961,13 @@ export const carmenAct3: Act = {
                   "word": "il",
                   "lemma": "il",
                   "pos": "pronoun",
-                  "meaning": "he / it"
+                  "meaning": "he"
                 },
                 {
                   "word": "faut",
                   "lemma": "falloir",
                   "pos": "verb",
-                  "meaning": "must / is necessary (3rd sg. pres.)"
+                  "meaning": "must"
                 },
                 {
                   "word": "payer",
@@ -12998,7 +12998,7 @@ export const carmenAct3: Act = {
                   "word": "on",
                   "lemma": "on",
                   "pos": "pronoun",
-                  "meaning": "one / we / they (impersonal subject)"
+                  "meaning": "one"
                 },
                 {
                   "word": "paiera",
@@ -13041,31 +13041,31 @@ export const carmenAct3: Act = {
                   "word": "prix",
                   "lemma": "prix",
                   "pos": "noun",
-                  "meaning": "price / prize / cost"
+                  "meaning": "price"
                 },
                 {
                   "word": "se",
                   "lemma": "se",
                   "pos": "pronoun",
-                  "meaning": "himself / herself / themselves / each other"
+                  "meaning": "oneself"
                 },
                 {
                   "word": "paie",
                   "lemma": "payer",
                   "pos": "verb",
-                  "meaning": "pays / pay"
+                  "meaning": "pay"
                 },
                 {
                   "word": "à",
                   "lemma": "à",
                   "pos": "preposition",
-                  "meaning": "to / at / in"
+                  "meaning": "to"
                 },
                 {
                   "word": "coups",
                   "lemma": "coup",
                   "pos": "noun",
-                  "meaning": "blows / shots / strikes"
+                  "meaning": "shots"
                 },
                 {
                   "word": "de",
@@ -13115,7 +13115,7 @@ export const carmenAct3: Act = {
                   "word": "discours",
                   "lemma": "discours",
                   "pos": "noun",
-                  "meaning": "speech / talk / discourse"
+                  "meaning": "speech"
                 },
                 {
                   "word": "est",
@@ -13133,7 +13133,7 @@ export const carmenAct3: Act = {
                   "word": "net",
                   "lemma": "net",
                   "pos": "adjective",
-                  "meaning": "clear / clean / plain / blunt"
+                  "meaning": "clear"
                 }
               ]
             },
@@ -13145,8 +13145,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "Ce",
                   "lemma": "ce",
-                  "pos": "pronoun",
-                  "meaning": "this / that / it"
+                  "pos": "adjective",
+                  "meaning": "this"
                 },
                 {
                   "word": "déserteur",
@@ -13157,14 +13157,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "ce",
                   "lemma": "ce",
-                  "pos": "pronoun",
-                  "meaning": "this / that / it"
+                  "pos": "adjective",
+                  "meaning": "this"
                 },
                 {
                   "word": "beau",
                   "lemma": "beau",
                   "pos": "adjective",
-                  "meaning": "beautiful / handsome (masc.)"
+                  "meaning": "handsome"
                 },
                 {
                   "word": "soldat",
@@ -13175,20 +13175,20 @@ export const carmenAct3: Act = {
                 {
                   "word": "qu",
                   "lemma": "que",
-                  "pos": "pronoun",
-                  "meaning": "that / which (elided)"
+                  "pos": "conjunction",
+                  "meaning": "that (elided)"
                 },
                 {
                   "word": "elle",
                   "lemma": "elle",
                   "pos": "pronoun",
-                  "meaning": "she / it"
+                  "meaning": "she"
                 },
                 {
                   "word": "aime",
                   "lemma": "aimer",
                   "pos": "verb",
-                  "meaning": "love (1st/3rd sg. pres.)"
+                  "meaning": "love"
                 }
               ]
             },
@@ -13207,13 +13207,13 @@ export const carmenAct3: Act = {
                   "word": "du",
                   "lemma": "du",
                   "pos": "particle",
-                  "meaning": "of the / some (masc. partitive)"
+                  "meaning": "of the"
                 },
                 {
                   "word": "moins",
                   "lemma": "moins",
                   "pos": "adverb",
-                  "meaning": "less / least (au moins: at least)"
+                  "meaning": "less"
                 },
                 {
                   "word": "qu",
@@ -13225,7 +13225,7 @@ export const carmenAct3: Act = {
                   "word": "elle",
                   "lemma": "elle",
                   "pos": "pronoun",
-                  "meaning": "she / it"
+                  "meaning": "she"
                 },
                 {
                   "word": "aimait",
@@ -13249,7 +13249,7 @@ export const carmenAct3: Act = {
                   "word": "donc",
                   "lemma": "donc",
                   "pos": "conjunction",
-                  "meaning": "therefore / then / so"
+                  "meaning": "then"
                 },
                 {
                   "word": "vous",
@@ -13311,7 +13311,7 @@ export const carmenAct3: Act = {
                   "word": "en",
                   "lemma": "en",
                   "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "meaning": "at it"
                 },
                 {
                   "word": "suis",
@@ -13322,20 +13322,20 @@ export const carmenAct3: Act = {
                 {
                   "word": "ravi",
                   "lemma": "ravir",
-                  "pos": "verb",
-                  "meaning": "delighted / enraptured"
+                  "pos": "adjective",
+                  "meaning": "delighted"
                 },
                 {
                   "word": "mon",
                   "lemma": "mon",
-                  "pos": "pronoun",
-                  "meaning": "my (masc. sg.)"
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "cher",
                   "lemma": "cher",
                   "pos": "adjective",
-                  "meaning": "dear / beloved / expensive (masc.)"
+                  "meaning": "dear"
                 },
                 {
                   "word": "et",
@@ -13353,7 +13353,7 @@ export const carmenAct3: Act = {
                   "word": "tour",
                   "lemma": "tour",
                   "pos": "noun",
-                  "meaning": "turn / trick / tower (à tour de bras: with all one's might)"
+                  "meaning": "turn"
                 },
                 {
                   "word": "est",
@@ -13365,7 +13365,7 @@ export const carmenAct3: Act = {
                   "word": "complet",
                   "lemma": "complet",
                   "pos": "adjective",
-                  "meaning": "complete / full"
+                  "meaning": "complete"
                 }
               ]
             }
@@ -13386,19 +13386,19 @@ export const carmenAct3: Act = {
                   "word": "Enfin",
                   "lemma": "enfin",
                   "pos": "adverb",
-                  "meaning": "finally / at last"
+                  "meaning": "finally"
                 },
                 {
                   "word": "ma",
                   "lemma": "mon",
-                  "pos": "pronoun",
-                  "meaning": "my (fem. sg.)"
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "colère",
                   "lemma": "colère",
                   "pos": "noun",
-                  "meaning": "anger / rage / wrath"
+                  "meaning": "wrath"
                 }
               ]
             },
@@ -13411,7 +13411,7 @@ export const carmenAct3: Act = {
                   "word": "Trouve",
                   "lemma": "trouver",
                   "pos": "verb",
-                  "meaning": "to find (1st/3rd sg. pres.)"
+                  "meaning": "finds"
                 },
                 {
                   "word": "à",
@@ -13423,13 +13423,13 @@ export const carmenAct3: Act = {
                   "word": "qui",
                   "lemma": "qui",
                   "pos": "pronoun",
-                  "meaning": "who / whom / which"
+                  "meaning": "who"
                 },
                 {
                   "word": "parler",
                   "lemma": "parler",
                   "pos": "verb",
-                  "meaning": "to speak / to talk"
+                  "meaning": "to speak"
                 }
               ]
             },
@@ -13466,7 +13466,7 @@ export const carmenAct3: Act = {
                   "word": "espère",
                   "lemma": "espérer",
                   "pos": "verb",
-                  "meaning": "hopes / hope"
+                  "meaning": "hope"
                 }
               ]
             },
@@ -13491,7 +13491,7 @@ export const carmenAct3: Act = {
                   "word": "couler",
                   "lemma": "couler",
                   "pos": "verb",
-                  "meaning": "to flow / run / cast"
+                  "meaning": "to flow"
                 }
               ]
             }
@@ -13510,13 +13510,13 @@ export const carmenAct3: Act = {
                   "word": "Quelle",
                   "lemma": "quel",
                   "pos": "adjective",
-                  "meaning": "what / which (fem.)"
+                  "meaning": "what"
                 },
                 {
                   "word": "maladresse",
                   "lemma": "maladresse",
                   "pos": "noun",
-                  "meaning": "clumsiness / awkwardness / blunder"
+                  "meaning": "awkwardness"
                 }
               ]
             },
@@ -13535,7 +13535,7 @@ export const carmenAct3: Act = {
                   "word": "en",
                   "lemma": "en",
                   "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "meaning": "at it"
                 },
                 {
                   "word": "rirais",
@@ -13547,7 +13547,7 @@ export const carmenAct3: Act = {
                   "word": "vraiment",
                   "lemma": "vraiment",
                   "pos": "adverb",
-                  "meaning": "truly / really"
+                  "meaning": "truly"
                 }
               ]
             },
@@ -13560,13 +13560,13 @@ export const carmenAct3: Act = {
                   "word": "Chercher",
                   "lemma": "chercher",
                   "pos": "verb",
-                  "meaning": "to search / to look for"
+                  "meaning": "to seek"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "maîtresse",
@@ -13621,14 +13621,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "en",
                   "lemma": "en",
-                  "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "garde",
                   "lemma": "garde",
                   "pos": "noun",
-                  "meaning": "guard / watch"
+                  "meaning": "care"
                 }
               ]
             },
@@ -13647,13 +13647,13 @@ export const carmenAct3: Act = {
                   "word": "veillez",
                   "lemma": "veiller",
                   "pos": "verb",
-                  "meaning": "watch / look after / stay awake"
+                  "meaning": "watch"
                 },
                 {
                   "word": "sur",
                   "lemma": "sur",
                   "pos": "preposition",
-                  "meaning": "on / upon / over"
+                  "meaning": "on"
                 },
                 {
                   "word": "vous",
@@ -13672,13 +13672,13 @@ export const carmenAct3: Act = {
                   "word": "Tant",
                   "lemma": "tant",
                   "pos": "adverb",
-                  "meaning": "so much / so many"
+                  "meaning": "so much"
                 },
                 {
                   "word": "pis",
                   "lemma": "pis",
                   "pos": "adverb",
-                  "meaning": "worse / worst (tant pis: so much the worse)"
+                  "meaning": "worse"
                 },
                 {
                   "word": "pour",
@@ -13695,8 +13695,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "tarde",
                   "lemma": "tard",
-                  "pos": "adverb",
-                  "meaning": "late (fem.)"
+                  "pos": "verb",
+                  "meaning": "delays"
                 }
               ]
             },
@@ -13715,7 +13715,7 @@ export const carmenAct3: Act = {
                   "word": "parer",
                   "lemma": "parer",
                   "pos": "verb",
-                  "meaning": "to parry / ward off / adorn"
+                  "meaning": "to parry"
                 },
                 {
                   "word": "les",
@@ -13727,7 +13727,7 @@ export const carmenAct3: Act = {
                   "word": "coups",
                   "lemma": "coup",
                   "pos": "noun",
-                  "meaning": "blows / shots / strikes"
+                  "meaning": "shots"
                 }
               ]
             }
@@ -13753,32 +13753,32 @@ export const carmenAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "connais",
                   "lemma": "connaître",
                   "pos": "verb",
-                  "meaning": "know / am acquainted with"
+                  "meaning": "know"
                 },
                 {
                   "word": "ta",
                   "lemma": "ton",
-                  "pos": "pronoun",
-                  "meaning": "your (fem. sg.)"
+                  "pos": "adjective",
+                  "meaning": "your"
                 },
                 {
                   "word": "garde",
                   "lemma": "garde",
                   "pos": "noun",
-                  "meaning": "guard / watch"
+                  "meaning": "care"
                 },
                 {
                   "word": "navarraise",
                   "lemma": "navarrais",
                   "pos": "adjective",
-                  "meaning": "Navarrese woman / Navarrese (fem.)"
+                  "meaning": "Navarrese"
                 }
               ]
             },
@@ -13803,19 +13803,19 @@ export const carmenAct3: Act = {
                   "word": "te",
                   "lemma": "te",
                   "pos": "pronoun",
-                  "meaning": "you / to you"
+                  "meaning": "you"
                 },
                 {
                   "word": "préviens",
                   "lemma": "prévenir",
                   "pos": "verb",
-                  "meaning": "warn / notify"
+                  "meaning": "warn"
                 },
                 {
                   "word": "en",
                   "lemma": "en",
-                  "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "ami",
@@ -13840,7 +13840,7 @@ export const carmenAct3: Act = {
                   "word": "elle",
                   "lemma": "elle",
                   "pos": "pronoun",
-                  "meaning": "she / it"
+                  "meaning": "she"
                 },
                 {
                   "word": "ne",
@@ -13857,8 +13857,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "rien",
                   "lemma": "rien",
-                  "pos": "adverb",
-                  "meaning": "nothing / anything"
+                  "pos": "pronoun",
+                  "meaning": "nothing"
                 }
               ]
             },
@@ -13871,19 +13871,19 @@ export const carmenAct3: Act = {
                   "word": "À",
                   "lemma": "à",
                   "pos": "preposition",
-                  "meaning": "to / at / in"
+                  "meaning": "to"
                 },
                 {
                   "word": "ton",
                   "lemma": "ton",
-                  "pos": "pronoun",
-                  "meaning": "your (masc. sg.)"
+                  "pos": "adjective",
+                  "meaning": "your"
                 },
                 {
                   "word": "aise",
                   "lemma": "aise",
                   "pos": "noun",
-                  "meaning": "ease / glad / pleased"
+                  "meaning": "ease"
                 }
               ]
             },
@@ -13914,19 +13914,19 @@ export const carmenAct3: Act = {
                   "word": "du",
                   "lemma": "du",
                   "pos": "particle",
-                  "meaning": "of the / some (masc. partitive)"
+                  "meaning": "of the"
                 },
                 {
                   "word": "moins",
                   "lemma": "moins",
                   "pos": "adverb",
-                  "meaning": "less / least (au moins: at least)"
+                  "meaning": "less"
                 },
                 {
                   "word": "averti",
                   "lemma": "avertir",
                   "pos": "verb",
-                  "meaning": "warned / notified"
+                  "meaning": "warned"
                 }
               ]
             }
@@ -13958,14 +13958,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "épargnes",
                   "lemma": "épargne",
-                  "pos": "noun",
-                  "meaning": "savings"
+                  "pos": "verb",
+                  "meaning": "spare"
                 },
                 {
                   "word": "maudit",
                   "lemma": "maudire",
-                  "pos": "verb",
-                  "meaning": "cursed / accursed"
+                  "pos": "adjective",
+                  "meaning": "cursed"
                 }
               ]
             }
@@ -13989,20 +13989,20 @@ export const carmenAct3: Act = {
                 {
                   "word": "ce",
                   "lemma": "ce",
-                  "pos": "pronoun",
-                  "meaning": "this / that / it"
+                  "pos": "adjective",
+                  "meaning": "this"
                 },
                 {
                   "word": "jeu",
                   "lemma": "jeu",
                   "pos": "noun",
-                  "meaning": "game / deck of cards / play"
+                  "meaning": "game"
                 },
                 {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "couteau",
@@ -14033,13 +14033,13 @@ export const carmenAct3: Act = {
                   "word": "trop",
                   "lemma": "trop",
                   "pos": "adverb",
-                  "meaning": "too / too much"
+                  "meaning": "too"
                 },
                 {
                   "word": "fort",
                   "lemma": "fort",
                   "pos": "adjective",
-                  "meaning": "strong / loud / very"
+                  "meaning": "strong"
                 },
                 {
                   "word": "pour",
@@ -14051,7 +14051,7 @@ export const carmenAct3: Act = {
                   "word": "toi",
                   "lemma": "toi",
                   "pos": "pronoun",
-                  "meaning": "you (disjunctive / tonic pronoun)"
+                  "meaning": "you"
                 }
               ]
             }
@@ -14070,7 +14070,7 @@ export const carmenAct3: Act = {
                   "word": "Voyons",
                   "lemma": "voir",
                   "pos": "verb",
-                  "meaning": "see / let us see (1st pl. pres.)"
+                  "meaning": "come"
                 },
                 {
                   "word": "cela",
@@ -14096,14 +14096,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "Tout",
                   "lemma": "tout",
-                  "pos": "pronoun",
-                  "meaning": "all / everything / whole (masc. sg.)"
+                  "pos": "adverb",
+                  "meaning": "gently"
                 },
                 {
                   "word": "beau",
                   "lemma": "beau",
                   "pos": "adjective",
-                  "meaning": "beautiful / handsome (masc.)"
+                  "meaning": "easy"
                 }
               ]
             },
@@ -14115,8 +14115,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "Ta",
                   "lemma": "ton",
-                  "pos": "pronoun",
-                  "meaning": "your (fem. sg.)"
+                  "pos": "adjective",
+                  "meaning": "your"
                 },
                 {
                   "word": "vie",
@@ -14134,13 +14134,13 @@ export const carmenAct3: Act = {
                   "word": "à",
                   "lemma": "à",
                   "pos": "preposition",
-                  "meaning": "to / at / in"
+                  "meaning": "to"
                 },
                 {
                   "word": "moi",
                   "lemma": "moi",
                   "pos": "pronoun",
-                  "meaning": "me (disjunctive / tonic pronoun)"
+                  "meaning": "me"
                 },
                 {
                   "word": "mais",
@@ -14151,14 +14151,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "en",
                   "lemma": "en",
-                  "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "somme",
                   "lemma": "somme",
                   "pos": "noun",
-                  "meaning": "sum / amount (en somme: in short)"
+                  "meaning": "whole"
                 }
               ]
             },
@@ -14183,25 +14183,25 @@ export const carmenAct3: Act = {
                   "word": "pour",
                   "lemma": "pour",
                   "pos": "preposition",
-                  "meaning": "for / in order to"
+                  "meaning": "for"
                 },
                 {
                   "word": "métier",
                   "lemma": "métier",
                   "pos": "noun",
-                  "meaning": "trade / profession / craft"
+                  "meaning": "trade"
                 },
                 {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "frapper",
                   "lemma": "frapper",
                   "pos": "verb",
-                  "meaning": "to strike / to knock"
+                  "meaning": "to strike"
                 },
                 {
                   "word": "le",
@@ -14238,7 +14238,7 @@ export const carmenAct3: Act = {
                   "word": "trouer",
                   "lemma": "trouer",
                   "pos": "verb",
-                  "meaning": "to pierce / bore / make holes"
+                  "meaning": "to pierce"
                 },
                 {
                   "word": "le",
@@ -14250,7 +14250,7 @@ export const carmenAct3: Act = {
                   "word": "cœur",
                   "lemma": "cœur",
                   "pos": "noun",
-                  "meaning": "hearts (card suit) / heart"
+                  "meaning": "heart"
                 },
                 {
                   "word": "de",
@@ -14287,7 +14287,7 @@ export const carmenAct3: Act = {
                   "word": "Frappe",
                   "lemma": "frapper",
                   "pos": "verb",
-                  "meaning": "to strike / to knock (1st/3rd sg. pres.)"
+                  "meaning": "strike"
                 },
                 {
                   "word": "ou",
@@ -14299,13 +14299,13 @@ export const carmenAct3: Act = {
                   "word": "bien",
                   "lemma": "bien",
                   "pos": "adverb",
-                  "meaning": "well / very / indeed"
+                  "meaning": "well"
                 },
                 {
                   "word": "meurs",
                   "lemma": "mourir",
                   "pos": "verb",
-                  "meaning": "die (1st/2nd sg. pres.)"
+                  "meaning": "am dying"
                 },
                 {
                   "word": "Ceci",
@@ -14334,14 +14334,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "adjective",
+                  "pos": "particle",
                   "meaning": "a"
                 },
                 {
                   "word": "jeu",
                   "lemma": "jeu",
                   "pos": "noun",
-                  "meaning": "game / deck of cards / play"
+                  "meaning": "game"
                 }
               ]
             }
@@ -14372,31 +14372,31 @@ export const carmenAct3: Act = {
                   "word": "au",
                   "lemma": "au",
                   "pos": "preposition",
-                  "meaning": "to the / at the (masc.)"
+                  "meaning": "to the"
                 },
                 {
                   "word": "moins",
                   "lemma": "moins",
                   "pos": "adverb",
-                  "meaning": "less / least (au moins: at least)"
+                  "meaning": "less"
                 },
                 {
                   "word": "respire",
                   "lemma": "respirer",
                   "pos": "verb",
-                  "meaning": "breathes / breathe"
+                  "meaning": "breathe"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "adjective",
+                  "pos": "particle",
                   "meaning": "a"
                 },
                 {
                   "word": "peu",
                   "lemma": "peu",
                   "pos": "adverb",
-                  "meaning": "little / few"
+                  "meaning": "little"
                 }
               ]
             }
@@ -14417,7 +14417,7 @@ export const carmenAct3: Act = {
                   "word": "Enfin",
                   "lemma": "enfin",
                   "pos": "adverb",
-                  "meaning": "at last / finally"
+                  "meaning": "finally"
                 },
                 {
                   "word": "ma",
@@ -14429,7 +14429,7 @@ export const carmenAct3: Act = {
                   "word": "colère",
                   "lemma": "colère",
                   "pos": "noun",
-                  "meaning": "anger / rage"
+                  "meaning": "wrath"
                 }
               ]
             },
@@ -14454,7 +14454,7 @@ export const carmenAct3: Act = {
                   "word": "qui",
                   "lemma": "qui",
                   "pos": "pronoun",
-                  "meaning": "whom / who"
+                  "meaning": "who"
                 },
                 {
                   "word": "parler",
@@ -14510,7 +14510,7 @@ export const carmenAct3: Act = {
                   "word": "va",
                   "lemma": "aller",
                   "pos": "verb",
-                  "meaning": "goes / will (3rd sg. pres.)"
+                  "meaning": "is going"
                 },
                 {
                   "word": "bientôt",
@@ -14522,7 +14522,7 @@ export const carmenAct3: Act = {
                   "word": "couler",
                   "lemma": "couler",
                   "pos": "verb",
-                  "meaning": "to flow / run"
+                  "meaning": "to flow"
                 }
               ]
             }
@@ -14547,7 +14547,7 @@ export const carmenAct3: Act = {
                   "word": "maladresse",
                   "lemma": "maladresse",
                   "pos": "noun",
-                  "meaning": "clumsiness / awkwardness"
+                  "meaning": "awkwardness"
                 }
               ]
             },
@@ -14566,7 +14566,7 @@ export const carmenAct3: Act = {
                   "word": "en",
                   "lemma": "en",
                   "pos": "pronoun",
-                  "meaning": "at it / of it"
+                  "meaning": "at it"
                 },
                 {
                   "word": "rirais",
@@ -14578,7 +14578,7 @@ export const carmenAct3: Act = {
                   "word": "vraiment",
                   "lemma": "vraiment",
                   "pos": "adverb",
-                  "meaning": "truly / really"
+                  "meaning": "truly"
                 }
               ]
             },
@@ -14609,7 +14609,7 @@ export const carmenAct3: Act = {
                   "word": "maîtresse",
                   "lemma": "maîtresse",
                   "pos": "noun",
-                  "meaning": "mistress / lady"
+                  "meaning": "mistress"
                 }
               ]
             },
@@ -14661,7 +14661,7 @@ export const carmenAct3: Act = {
                   "word": "Holà",
                   "lemma": "holà",
                   "pos": "interjection",
-                  "meaning": "hey there! / stop!"
+                  "meaning": "hey"
                 },
                 {
                   "word": "José",
@@ -14686,7 +14686,7 @@ export const carmenAct3: Act = {
                   "word": "Vrai",
                   "lemma": "vrai",
                   "pos": "adjective",
-                  "meaning": "true / real (masc.)"
+                  "meaning": "truly"
                 },
                 {
                   "word": "j",
@@ -14710,13 +14710,13 @@ export const carmenAct3: Act = {
                   "word": "âme",
                   "lemma": "âme",
                   "pos": "noun",
-                  "meaning": "soul / spirit"
+                  "meaning": "soul"
                 },
                 {
                   "word": "ravie",
                   "lemma": "ravir",
-                  "pos": "verb",
-                  "meaning": "delighted / enraptured (fem.)"
+                  "pos": "adjective",
+                  "meaning": "enchanted"
                 }
               ]
             },
@@ -14734,8 +14734,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "ce",
                   "lemma": "ce",
-                  "pos": "pronoun",
-                  "meaning": "this / that / it"
+                  "pos": "adjective",
+                  "meaning": "this"
                 },
                 {
                   "word": "soit",
@@ -14759,25 +14759,25 @@ export const carmenAct3: Act = {
                   "word": "qui",
                   "lemma": "qui",
                   "pos": "pronoun",
-                  "meaning": "who / whom / which"
+                  "meaning": "who"
                 },
                 {
                   "word": "me",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me / to me"
+                  "meaning": "me"
                 },
                 {
                   "word": "sauviez",
                   "lemma": "sauver",
                   "pos": "verb",
-                  "meaning": "to save / to rescue (2nd pl. imperf.)"
+                  "meaning": "save"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "vie",
@@ -14823,25 +14823,25 @@ export const carmenAct3: Act = {
                   "word": "Quant",
                   "lemma": "quant",
                   "pos": "preposition",
-                  "meaning": "as for / regarding (quant à)"
+                  "meaning": "as for"
                 },
                 {
                   "word": "à",
                   "lemma": "à",
                   "pos": "preposition",
-                  "meaning": "to / at / in"
+                  "meaning": "to"
                 },
                 {
                   "word": "toi",
                   "lemma": "toi",
                   "pos": "pronoun",
-                  "meaning": "you (disjunctive / tonic pronoun)"
+                  "meaning": "you"
                 },
                 {
                   "word": "beau",
                   "lemma": "beau",
                   "pos": "adjective",
-                  "meaning": "beautiful / handsome (masc.)"
+                  "meaning": "handsome"
                 },
                 {
                   "word": "soldat",
@@ -14872,19 +14872,19 @@ export const carmenAct3: Act = {
                   "word": "manche",
                   "lemma": "manche",
                   "pos": "noun",
-                  "meaning": "sleeve / handle"
+                  "meaning": "game"
                 },
                 {
                   "word": "à",
                   "lemma": "à",
                   "pos": "preposition",
-                  "meaning": "to / at / in"
+                  "meaning": "to"
                 },
                 {
                   "word": "manche",
                   "lemma": "manche",
                   "pos": "noun",
-                  "meaning": "sleeve / handle"
+                  "meaning": "game"
                 },
                 {
                   "word": "et",
@@ -14907,8 +14907,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "belle",
@@ -14933,13 +14933,13 @@ export const carmenAct3: Act = {
                   "word": "jour",
                   "lemma": "jour",
                   "pos": "noun",
-                  "meaning": "day / daylight"
+                  "meaning": "day"
                 },
                 {
                   "word": "où",
                   "lemma": "où",
-                  "pos": "pronoun",
-                  "meaning": "where / when"
+                  "pos": "adverb",
+                  "meaning": "where"
                 },
                 {
                   "word": "tu",
@@ -14957,7 +14957,7 @@ export const carmenAct3: Act = {
                   "word": "reprendre",
                   "lemma": "reprendre",
                   "pos": "verb",
-                  "meaning": "to take back / resume / recover"
+                  "meaning": "to resume"
                 },
                 {
                   "word": "le",
@@ -14969,7 +14969,7 @@ export const carmenAct3: Act = {
                   "word": "combat",
                   "lemma": "combat",
                   "pos": "noun",
-                  "meaning": "fight / combat"
+                  "meaning": "combat"
                 }
               ]
             }
@@ -15002,25 +15002,25 @@ export const carmenAct3: Act = {
                   "word": "bon",
                   "lemma": "bon",
                   "pos": "adjective",
-                  "meaning": "good / kind (masc.)"
+                  "meaning": "good"
                 },
                 {
                   "word": "plus",
                   "lemma": "plus",
                   "pos": "adverb",
-                  "meaning": "more / no more / any more"
+                  "meaning": "more"
                 },
                 {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "querelle",
                   "lemma": "querelle",
                   "pos": "noun",
-                  "meaning": "quarrel / fight / dispute"
+                  "meaning": "quarreling"
                 }
               ]
             },
@@ -15045,13 +15045,13 @@ export const carmenAct3: Act = {
                   "word": "allons",
                   "lemma": "aller",
                   "pos": "verb",
-                  "meaning": "go / let us go (1st pl. pres.)"
+                  "meaning": "come"
                 },
                 {
                   "word": "partir",
                   "lemma": "partir",
                   "pos": "verb",
-                  "meaning": "to depart / to leave"
+                  "meaning": "to leave"
                 }
               ]
             },
@@ -15070,7 +15070,7 @@ export const carmenAct3: Act = {
                   "word": "toi",
                   "lemma": "toi",
                   "pos": "pronoun",
-                  "meaning": "you (disjunctive / tonic pronoun)"
+                  "meaning": "you"
                 },
                 {
                   "word": "l",
@@ -15109,19 +15109,19 @@ export const carmenAct3: Act = {
                   "word": "Souffrez",
                   "lemma": "souffrir",
                   "pos": "verb",
-                  "meaning": "suffer / allow / endure (you)"
+                  "meaning": "permit"
                 },
                 {
                   "word": "au",
                   "lemma": "au",
                   "pos": "preposition",
-                  "meaning": "to the / at the (masc.)"
+                  "meaning": "to the"
                 },
                 {
                   "word": "moins",
                   "lemma": "moins",
                   "pos": "adverb",
-                  "meaning": "less / least (au moins: at least)"
+                  "meaning": "less"
                 },
                 {
                   "word": "qu",
@@ -15139,7 +15139,7 @@ export const carmenAct3: Act = {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "vous",
@@ -15151,13 +15151,13 @@ export const carmenAct3: Act = {
                   "word": "dire",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "to say / to tell"
+                  "meaning": "to tell"
                 },
                 {
                   "word": "au",
                   "lemma": "au",
                   "pos": "preposition",
-                  "meaning": "to the / at the (masc.)"
+                  "meaning": "to the"
                 },
                 {
                   "word": "revoir",
@@ -15188,25 +15188,25 @@ export const carmenAct3: Act = {
                   "word": "invite",
                   "lemma": "inviter",
                   "pos": "verb",
-                  "meaning": "invites / invite"
+                  "meaning": "invite"
                 },
                 {
                   "word": "tous",
                   "lemma": "tout",
                   "pos": "pronoun",
-                  "meaning": "all / everyone (masc. pl.)"
+                  "meaning": "all"
                 },
                 {
                   "word": "aux",
                   "lemma": "au",
                   "pos": "preposition",
-                  "meaning": "to the / at the (pl.)"
+                  "meaning": "to the"
                 },
                 {
                   "word": "courses",
                   "lemma": "course",
                   "pos": "noun",
-                  "meaning": "courses / bullfights / errands"
+                  "meaning": "bullfights"
                 },
                 {
                   "word": "de",
@@ -15237,7 +15237,7 @@ export const carmenAct3: Act = {
                   "word": "compte",
                   "lemma": "compter",
                   "pos": "verb",
-                  "meaning": "counts / intends / accounts"
+                  "meaning": "count"
                 },
                 {
                   "word": "pour",
@@ -15248,38 +15248,38 @@ export const carmenAct3: Act = {
                 {
                   "word": "ma",
                   "lemma": "mon",
-                  "pos": "pronoun",
-                  "meaning": "my (fem. sg.)"
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "part",
                   "lemma": "partir",
-                  "pos": "verb",
-                  "meaning": "departs (3rd sg. pres.)"
+                  "pos": "noun",
+                  "meaning": "part"
                 },
                 {
                   "word": "y",
                   "lemma": "y",
                   "pos": "pronoun",
-                  "meaning": "there / to it / in it"
+                  "meaning": "there"
                 },
                 {
                   "word": "briller",
                   "lemma": "briller",
                   "pos": "verb",
-                  "meaning": "to shine / to gleam"
+                  "meaning": "to shine"
                 },
                 {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "mon",
                   "lemma": "mon",
-                  "pos": "pronoun",
-                  "meaning": "my (masc. sg.)"
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "mieux",
@@ -15304,7 +15304,7 @@ export const carmenAct3: Act = {
                   "word": "qui",
                   "lemma": "qui",
                   "pos": "pronoun",
-                  "meaning": "who / whom / which"
+                  "meaning": "who"
                 },
                 {
                   "word": "m",
@@ -15316,13 +15316,13 @@ export const carmenAct3: Act = {
                   "word": "aime",
                   "lemma": "aimer",
                   "pos": "verb",
-                  "meaning": "love (1st/3rd sg. pres.)"
+                  "meaning": "love"
                 },
                 {
                   "word": "y",
                   "lemma": "y",
                   "pos": "pronoun",
-                  "meaning": "there / to it / in it"
+                  "meaning": "there"
                 },
                 {
                   "word": "viendra",
@@ -15353,13 +15353,13 @@ export const carmenAct3: Act = {
                   "word": "tiens-toi",
                   "lemma": "tiens",
                   "pos": "verb",
-                  "meaning": "used to show uncertainty; like, you know"
+                  "meaning": "keep yourself"
                 },
                 {
                   "word": "tranquille",
                   "lemma": "tranquille",
                   "pos": "adjective",
-                  "meaning": "quiet / calm / peaceful"
+                  "meaning": "in peace"
                 }
               ]
             },
@@ -15384,13 +15384,13 @@ export const carmenAct3: Act = {
                   "word": "tout",
                   "lemma": "tout",
                   "pos": "pronoun",
-                  "meaning": "all / everything / whole (masc. sg.)"
+                  "meaning": "everything"
                 },
                 {
                   "word": "dit",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "says / said (3rd sg. pres. / past part.)"
+                  "meaning": "said"
                 },
                 {
                   "word": "et",
@@ -15414,13 +15414,13 @@ export const carmenAct3: Act = {
                   "word": "plus",
                   "lemma": "plus",
                   "pos": "adverb",
-                  "meaning": "more / no more / any more"
+                  "meaning": "more"
                 },
                 {
                   "word": "qu",
                   "lemma": "que",
-                  "pos": "pronoun",
-                  "meaning": "that / which (elided)"
+                  "pos": "conjunction",
+                  "meaning": "that (elided)"
                 },
                 {
                   "word": "à",
@@ -15432,19 +15432,19 @@ export const carmenAct3: Act = {
                   "word": "faire",
                   "lemma": "faire",
                   "pos": "verb",
-                  "meaning": "to do / to make"
+                  "meaning": "to do"
                 },
                 {
                   "word": "mes",
                   "lemma": "mon",
-                  "pos": "pronoun",
-                  "meaning": "my (pl.)"
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "adieux",
                   "lemma": "adieu",
                   "pos": "noun",
-                  "meaning": "farewells / goodbyes"
+                  "meaning": "farewells"
                 }
               ]
             }
@@ -15465,25 +15465,25 @@ export const carmenAct3: Act = {
                   "word": "Prends",
                   "lemma": "prendre",
                   "pos": "verb",
-                  "meaning": "take (1st/2nd sg. pres.)"
+                  "meaning": "take"
                 },
                 {
                   "word": "garde",
                   "lemma": "garde",
                   "pos": "noun",
-                  "meaning": "guard / watch"
+                  "meaning": "care"
                 },
                 {
                   "word": "à",
                   "lemma": "à",
                   "pos": "preposition",
-                  "meaning": "to / at / in"
+                  "meaning": "to"
                 },
                 {
                   "word": "toi",
                   "lemma": "toi",
                   "pos": "pronoun",
-                  "meaning": "you (disjunctive / tonic pronoun)"
+                  "meaning": "you"
                 },
                 {
                   "word": "Carmen",
@@ -15519,7 +15519,7 @@ export const carmenAct3: Act = {
                   "word": "souffrir",
                   "lemma": "souffrir",
                   "pos": "verb",
-                  "meaning": "to suffer / endure / allow"
+                  "meaning": "to suffer"
                 }
               ]
             }
@@ -15539,44 +15539,44 @@ export const carmenAct3: Act = {
                 {
                   "word": "En",
                   "lemma": "en",
-                  "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "route",
                   "lemma": "route",
                   "pos": "noun",
-                  "meaning": "road / route / way (en route: on the way)"
+                  "meaning": "way"
                 },
                 {
                   "word": "en",
                   "lemma": "en",
-                  "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "route",
                   "lemma": "route",
                   "pos": "noun",
-                  "meaning": "road / route / way (en route: on the way)"
+                  "meaning": "way"
                 },
                 {
                   "word": "il",
                   "lemma": "il",
                   "pos": "pronoun",
-                  "meaning": "he / it"
+                  "meaning": "he"
                 },
                 {
                   "word": "faut",
                   "lemma": "falloir",
                   "pos": "verb",
-                  "meaning": "must / is necessary (3rd sg. pres.)"
+                  "meaning": "must"
                 },
                 {
                   "word": "partir",
                   "lemma": "partir",
                   "pos": "verb",
-                  "meaning": "to depart / to leave"
+                  "meaning": "to leave"
                 }
               ]
             }
@@ -15594,44 +15594,44 @@ export const carmenAct3: Act = {
                 {
                   "word": "En",
                   "lemma": "en",
-                  "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "route",
                   "lemma": "route",
                   "pos": "noun",
-                  "meaning": "road / route / way (en route: on the way)"
+                  "meaning": "way"
                 },
                 {
                   "word": "en",
                   "lemma": "en",
-                  "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "route",
                   "lemma": "route",
                   "pos": "noun",
-                  "meaning": "road / route / way (en route: on the way)"
+                  "meaning": "way"
                 },
                 {
                   "word": "il",
                   "lemma": "il",
                   "pos": "pronoun",
-                  "meaning": "he / it"
+                  "meaning": "he"
                 },
                 {
                   "word": "faut",
                   "lemma": "falloir",
                   "pos": "verb",
-                  "meaning": "must / is necessary (3rd sg. pres.)"
+                  "meaning": "must"
                 },
                 {
                   "word": "partir",
                   "lemma": "partir",
                   "pos": "verb",
-                  "meaning": "to depart / to leave"
+                  "meaning": "to leave"
                 }
               ]
             }
@@ -15650,13 +15650,13 @@ export const carmenAct3: Act = {
                   "word": "Halte",
                   "lemma": "halte",
                   "pos": "interjection",
-                  "meaning": "halt! / stop!"
+                  "meaning": "halt"
                 },
                 {
                   "word": "quelqu'un",
                   "lemma": "quelqu'un",
                   "pos": "pronoun",
-                  "meaning": "one / someone, somebody, anyone, anybody"
+                  "meaning": "someone"
                 },
                 {
                   "word": "est",
@@ -15680,7 +15680,7 @@ export const carmenAct3: Act = {
                   "word": "cherche",
                   "lemma": "chercher",
                   "pos": "verb",
-                  "meaning": "to search / to look for (1st/3rd sg. pres.)"
+                  "meaning": "is trying"
                 },
                 {
                   "word": "à",
@@ -15692,7 +15692,7 @@ export const carmenAct3: Act = {
                   "word": "se",
                   "lemma": "se",
                   "pos": "pronoun",
-                  "meaning": "himself / herself / themselves / each other"
+                  "meaning": "oneself"
                 },
                 {
                   "word": "cacher",
@@ -15719,13 +15719,13 @@ export const carmenAct3: Act = {
                   "word": "Une",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an (fem.)"
+                  "meaning": "a"
                 },
                 {
                   "word": "femme",
                   "lemma": "femme",
                   "pos": "noun",
-                  "meaning": "woman / wife"
+                  "meaning": "woman"
                 }
               ]
             }
@@ -15744,13 +15744,13 @@ export const carmenAct3: Act = {
                   "word": "Pardieu",
                   "lemma": "pardieu",
                   "pos": "interjection",
-                  "meaning": "by God! / indeed! / of course!"
+                  "meaning": "by God"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "surprise",
@@ -15768,7 +15768,7 @@ export const carmenAct3: Act = {
                   "word": "heureuse",
                   "lemma": "heureux",
                   "pos": "adjective",
-                  "meaning": "happy / fortunate (fem.)"
+                  "meaning": "happy"
                 }
               ]
             }
@@ -15833,7 +15833,7 @@ export const carmenAct3: Act = {
                   "word": "Malheureuse",
                   "lemma": "malheureux",
                   "pos": "adjective",
-                  "meaning": "unfortunate / unhappy / wretched (fem.)"
+                  "meaning": "unhappy"
                 }
               ]
             },
@@ -15852,13 +15852,13 @@ export const carmenAct3: Act = {
                   "word": "viens-tu",
                   "lemma": "venir",
                   "pos": "verb",
-                  "meaning": "art thou coming / do you come"
+                  "meaning": "do you come"
                 },
                 {
                   "word": "faire",
                   "lemma": "faire",
                   "pos": "verb",
-                  "meaning": "to do / to make"
+                  "meaning": "to do"
                 },
                 {
                   "word": "ici",
@@ -15883,7 +15883,7 @@ export const carmenAct3: Act = {
                   "word": "Moi",
                   "lemma": "moi",
                   "pos": "pronoun",
-                  "meaning": "me (disjunctive / tonic pronoun)"
+                  "meaning": "me"
                 },
                 {
                   "word": "je",
@@ -15895,19 +15895,19 @@ export const carmenAct3: Act = {
                   "word": "viens",
                   "lemma": "venir",
                   "pos": "verb",
-                  "meaning": "come (1st/2nd sg. pres.)"
+                  "meaning": "come"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
                   "pos": "pronoun",
-                  "meaning": "you / to you"
+                  "meaning": "you"
                 },
                 {
                   "word": "chercher",
                   "lemma": "chercher",
                   "pos": "verb",
-                  "meaning": "to search / to look for"
+                  "meaning": "to seek"
                 }
               ]
             },
@@ -15920,7 +15920,7 @@ export const carmenAct3: Act = {
                   "word": "Là-bas",
                   "lemma": "là-bas",
                   "pos": "adverb",
-                  "meaning": "over there / yonder / down there"
+                  "meaning": "down there"
                 },
                 {
                   "word": "est",
@@ -15931,14 +15931,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "chaumière",
                   "lemma": "chaumière",
                   "pos": "noun",
-                  "meaning": "cottage / thatched cottage"
+                  "meaning": "cottage"
                 }
               ]
             },
@@ -15950,8 +15950,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "Où",
                   "lemma": "où",
-                  "pos": "pronoun",
-                  "meaning": "where / when"
+                  "pos": "adverb",
+                  "meaning": "where"
                 },
                 {
                   "word": "sans",
@@ -15963,7 +15963,7 @@ export const carmenAct3: Act = {
                   "word": "cesse",
                   "lemma": "cesser",
                   "pos": "verb",
-                  "meaning": "ceases / stops (sans cesse: without ceasing)"
+                  "meaning": "ceasing"
                 },
                 {
                   "word": "priant",
@@ -15982,7 +15982,7 @@ export const carmenAct3: Act = {
                   "word": "Une",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an (fem.)"
+                  "meaning": "a"
                 },
                 {
                   "word": "mère",
@@ -15993,8 +15993,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "ta",
                   "lemma": "ton",
-                  "pos": "pronoun",
-                  "meaning": "your (fem. sg.)"
+                  "pos": "adjective",
+                  "meaning": "your"
                 },
                 {
                   "word": "mère",
@@ -16013,19 +16013,19 @@ export const carmenAct3: Act = {
                   "word": "Pleure",
                   "lemma": "pleurer",
                   "pos": "verb",
-                  "meaning": "to weep / to cry (1st/3rd sg. pres.)"
+                  "meaning": "weeps"
                 },
                 {
                   "word": "sur",
                   "lemma": "sur",
                   "pos": "preposition",
-                  "meaning": "on / upon / over"
+                  "meaning": "on"
                 },
                 {
                   "word": "son",
                   "lemma": "son",
-                  "pos": "pronoun",
-                  "meaning": "his / her / its (masc. sg.)"
+                  "pos": "adjective",
+                  "meaning": "his"
                 },
                 {
                   "word": "enfant",
@@ -16044,13 +16044,13 @@ export const carmenAct3: Act = {
                   "word": "Elle",
                   "lemma": "elle",
                   "pos": "pronoun",
-                  "meaning": "she / it"
+                  "meaning": "she"
                 },
                 {
                   "word": "pleure",
                   "lemma": "pleurer",
                   "pos": "verb",
-                  "meaning": "to weep / to cry (1st/3rd sg. pres.)"
+                  "meaning": "weeps"
                 },
                 {
                   "word": "et",
@@ -16068,7 +16068,7 @@ export const carmenAct3: Act = {
                   "word": "appelle",
                   "lemma": "appeler",
                   "pos": "verb",
-                  "meaning": "calls / call / name"
+                  "meaning": "calls"
                 }
               ]
             },
@@ -16081,19 +16081,19 @@ export const carmenAct3: Act = {
                   "word": "Elle",
                   "lemma": "elle",
                   "pos": "pronoun",
-                  "meaning": "she / it"
+                  "meaning": "she"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
                   "pos": "pronoun",
-                  "meaning": "you / to you"
+                  "meaning": "you"
                 },
                 {
                   "word": "tend",
                   "lemma": "tendre",
                   "pos": "verb",
-                  "meaning": "holds out / stretches / tends"
+                  "meaning": "stretches out"
                 },
                 {
                   "word": "les",
@@ -16105,7 +16105,7 @@ export const carmenAct3: Act = {
                   "word": "bras",
                   "lemma": "bras",
                   "pos": "noun",
-                  "meaning": "arm / arms"
+                  "meaning": "arms"
                 }
               ]
             },
@@ -16130,19 +16130,19 @@ export const carmenAct3: Act = {
                   "word": "pitié",
                   "lemma": "pitié",
                   "pos": "noun",
-                  "meaning": "pity / mercy / compassion"
+                  "meaning": "pity"
                 },
                 {
                   "word": "d",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from (elided)"
+                  "meaning": "of (elided)"
                 },
                 {
                   "word": "elle",
                   "lemma": "elle",
                   "pos": "pronoun",
-                  "meaning": "she / it"
+                  "meaning": "she"
                 }
               ]
             },
@@ -16167,7 +16167,7 @@ export const carmenAct3: Act = {
                   "word": "me",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me / to me"
+                  "meaning": "me"
                 },
                 {
                   "word": "suivras",
@@ -16198,13 +16198,13 @@ export const carmenAct3: Act = {
                   "word": "en",
                   "lemma": "en",
                   "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "meaning": "away"
                 },
                 {
                   "word": "en",
                   "lemma": "en",
                   "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "meaning": "away"
                 },
                 {
                   "word": "tu",
@@ -16216,13 +16216,13 @@ export const carmenAct3: Act = {
                   "word": "feras",
                   "lemma": "faire",
                   "pos": "verb",
-                  "meaning": "wilt do / make (2nd sg. fut.)"
+                  "meaning": "will do"
                 },
                 {
                   "word": "bien",
                   "lemma": "bien",
                   "pos": "adverb",
-                  "meaning": "well / very / indeed"
+                  "meaning": "well"
                 }
               ]
             },
@@ -16241,7 +16241,7 @@ export const carmenAct3: Act = {
                   "word": "métier",
                   "lemma": "métier",
                   "pos": "noun",
-                  "meaning": "trade / profession / craft"
+                  "meaning": "trade"
                 },
                 {
                   "word": "ne",
@@ -16253,7 +16253,7 @@ export const carmenAct3: Act = {
                   "word": "te",
                   "lemma": "te",
                   "pos": "pronoun",
-                  "meaning": "you / to you"
+                  "meaning": "you"
                 },
                 {
                   "word": "vaut",
@@ -16264,8 +16264,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "rien",
                   "lemma": "rien",
-                  "pos": "adverb",
-                  "meaning": "nothing / anything"
+                  "pos": "pronoun",
+                  "meaning": "nothing"
                 }
               ]
             }
@@ -16292,25 +16292,25 @@ export const carmenAct3: Act = {
                   "word": "me",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me / to me"
+                  "meaning": "me"
                 },
                 {
                   "word": "dis",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "say (1st/2nd sg. pres.)"
+                  "meaning": "say"
                 },
                 {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "pronoun",
+                  "meaning": "her"
                 },
                 {
                   "word": "suivre",
@@ -16349,13 +16349,13 @@ export const carmenAct3: Act = {
                   "word": "devrais",
                   "lemma": "devoir",
                   "pos": "verb",
-                  "meaning": "should / ought to (cond.)"
+                  "meaning": "ought to"
                 },
                 {
                   "word": "partir",
                   "lemma": "partir",
                   "pos": "verb",
-                  "meaning": "to depart / to leave"
+                  "meaning": "to leave"
                 }
               ]
             }
@@ -16374,7 +16374,7 @@ export const carmenAct3: Act = {
                   "word": "Pour",
                   "lemma": "pour",
                   "pos": "preposition",
-                  "meaning": "for / in order to"
+                  "meaning": "for"
                 },
                 {
                   "word": "que",
@@ -16386,7 +16386,7 @@ export const carmenAct3: Act = {
                   "word": "toi",
                   "lemma": "toi",
                   "pos": "pronoun",
-                  "meaning": "you (disjunctive / tonic pronoun)"
+                  "meaning": "you"
                 },
                 {
                   "word": "tu",
@@ -16422,8 +16422,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "ton",
                   "lemma": "ton",
-                  "pos": "pronoun",
-                  "meaning": "your (masc. sg.)"
+                  "pos": "adjective",
+                  "meaning": "your"
                 },
                 {
                   "word": "nouvel",
@@ -16454,7 +16454,7 @@ export const carmenAct3: Act = {
                   "word": "vraiment",
                   "lemma": "vraiment",
                   "pos": "adverb",
-                  "meaning": "truly / really"
+                  "meaning": "truly"
                 }
               ]
             },
@@ -16479,7 +16479,7 @@ export const carmenAct3: Act = {
                   "word": "en",
                   "lemma": "en",
                   "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "meaning": "it"
                 },
                 {
                   "word": "coûter",
@@ -16490,8 +16490,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "vie",
@@ -16552,8 +16552,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "chaîne",
@@ -16577,7 +16577,7 @@ export const carmenAct3: Act = {
                   "word": "lie",
                   "lemma": "lier",
                   "pos": "verb",
-                  "meaning": "to tie / to bind (1st/3rd sg. pres.)"
+                  "meaning": "binds"
                 }
               ]
             },
@@ -16596,25 +16596,25 @@ export const carmenAct3: Act = {
                   "word": "liera",
                   "lemma": "lier",
                   "pos": "verb",
-                  "meaning": "to tie / to bind (3rd sg. fut.)"
+                  "meaning": "will bind"
                 },
                 {
                   "word": "jusqu",
                   "lemma": "jusque",
                   "pos": "preposition",
-                  "meaning": "until / as far as (jusqu'à)"
+                  "meaning": "until (elided)"
                 },
                 {
                   "word": "au",
                   "lemma": "au",
                   "pos": "preposition",
-                  "meaning": "to the / at the (masc.)"
+                  "meaning": "to the"
                 },
                 {
                   "word": "trépas",
                   "lemma": "trépas",
                   "pos": "noun",
-                  "meaning": "death / demise / passing"
+                  "meaning": "death"
                 }
               ]
             },
@@ -16651,7 +16651,7 @@ export const carmenAct3: Act = {
                   "word": "plus",
                   "lemma": "plus",
                   "pos": "adverb",
-                  "meaning": "more / no more / any more"
+                  "meaning": "more"
                 },
                 {
                   "word": "qu",
@@ -16676,7 +16676,7 @@ export const carmenAct3: Act = {
                   "word": "Puisque",
                   "lemma": "puisque",
                   "pos": "conjunction",
-                  "meaning": "since / seeing that"
+                  "meaning": "since"
                 },
                 {
                   "word": "je",
@@ -16694,19 +16694,19 @@ export const carmenAct3: Act = {
                   "word": "aime",
                   "lemma": "aimer",
                   "pos": "verb",
-                  "meaning": "love (1st/3rd sg. pres.)"
+                  "meaning": "love"
                 },
                 {
                   "word": "encor",
                   "lemma": "encore",
                   "pos": "adverb",
-                  "meaning": "still / yet / again"
+                  "meaning": "still"
                 },
                 {
                   "word": "moi",
                   "lemma": "moi",
                   "pos": "pronoun",
-                  "meaning": "me (disjunctive / tonic pronoun)"
+                  "meaning": "me"
                 }
               ]
             },
@@ -16718,8 +16718,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "Cette",
                   "lemma": "ce",
-                  "pos": "pronoun",
-                  "meaning": "this / that (fem.)"
+                  "pos": "adjective",
+                  "meaning": "this"
                 },
                 {
                   "word": "main",
@@ -16737,13 +16737,13 @@ export const carmenAct3: Act = {
                   "word": "assez",
                   "lemma": "assez",
                   "pos": "adverb",
-                  "meaning": "enough / rather / quite"
+                  "meaning": "rather"
                 },
                 {
                   "word": "forte",
                   "lemma": "fort",
                   "pos": "adjective",
-                  "meaning": "strong / powerful (fem.)"
+                  "meaning": "strong"
                 }
               ]
             },
@@ -16762,25 +16762,25 @@ export const carmenAct3: Act = {
                   "word": "me",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me / to me"
+                  "meaning": "me"
                 },
                 {
                   "word": "répondre",
                   "lemma": "répondre",
                   "pos": "verb",
-                  "meaning": "to answer / to reply"
+                  "meaning": "to answer"
                 },
                 {
                   "word": "de",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "toi",
                   "lemma": "toi",
                   "pos": "pronoun",
-                  "meaning": "you (disjunctive / tonic pronoun)"
+                  "meaning": "you"
                 }
               ]
             },
@@ -16799,25 +16799,25 @@ export const carmenAct3: Act = {
                   "word": "te",
                   "lemma": "te",
                   "pos": "pronoun",
-                  "meaning": "you / to you"
+                  "meaning": "you"
                 },
                 {
                   "word": "tiens",
                   "lemma": "tenir",
                   "pos": "verb",
-                  "meaning": "hold / keep (1st/2nd sg. pres.)"
+                  "meaning": "look"
                 },
                 {
                   "word": "fille",
                   "lemma": "fille",
                   "pos": "noun",
-                  "meaning": "girl / daughter"
+                  "meaning": "girl"
                 },
                 {
                   "word": "damnée",
                   "lemma": "damner",
-                  "pos": "verb",
-                  "meaning": "damned / doomed (fem.)"
+                  "pos": "adjective",
+                  "meaning": "damned"
                 }
               ]
             },
@@ -16842,19 +16842,19 @@ export const carmenAct3: Act = {
                   "word": "te",
                   "lemma": "te",
                   "pos": "pronoun",
-                  "meaning": "you / to you"
+                  "meaning": "you"
                 },
                 {
                   "word": "forcerai",
                   "lemma": "forcer",
                   "pos": "verb",
-                  "meaning": "shall force / compel"
+                  "meaning": "will force"
                 },
                 {
                   "word": "bien",
                   "lemma": "bien",
                   "pos": "adverb",
-                  "meaning": "well / very / indeed"
+                  "meaning": "well"
                 }
               ]
             },
@@ -16873,19 +16873,19 @@ export const carmenAct3: Act = {
                   "word": "subir",
                   "lemma": "subir",
                   "pos": "verb",
-                  "meaning": "to undergo / endure / suffer"
+                  "meaning": "to undergo"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "destinée",
                   "lemma": "destinée",
                   "pos": "noun",
-                  "meaning": "destiny / fate"
+                  "meaning": "destiny"
                 }
               ]
             },
@@ -16903,26 +16903,26 @@ export const carmenAct3: Act = {
                 {
                   "word": "rive",
                   "lemma": "rive",
-                  "pos": "noun",
-                  "meaning": "bank / shore"
+                  "pos": "verb",
+                  "meaning": "rivets"
                 },
                 {
                   "word": "ton",
                   "lemma": "ton",
-                  "pos": "pronoun",
-                  "meaning": "your (masc. sg.)"
+                  "pos": "adjective",
+                  "meaning": "your"
                 },
                 {
                   "word": "sort",
                   "lemma": "sort",
                   "pos": "noun",
-                  "meaning": "fate / destiny / lot / goes out"
+                  "meaning": "fate"
                 },
                 {
                   "word": "au",
                   "lemma": "au",
                   "pos": "preposition",
-                  "meaning": "to the / at the (masc.)"
+                  "meaning": "to the"
                 },
                 {
                   "word": "mien",
@@ -16953,7 +16953,7 @@ export const carmenAct3: Act = {
                   "word": "en",
                   "lemma": "en",
                   "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "meaning": "it"
                 },
                 {
                   "word": "coûter",
@@ -16964,8 +16964,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "vie",
@@ -17026,8 +17026,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "chaîne",
@@ -17051,7 +17051,7 @@ export const carmenAct3: Act = {
                   "word": "lie",
                   "lemma": "lier",
                   "pos": "verb",
-                  "meaning": "to tie / to bind (1st/3rd sg. pres.)"
+                  "meaning": "binds"
                 }
               ]
             },
@@ -17070,25 +17070,25 @@ export const carmenAct3: Act = {
                   "word": "liera",
                   "lemma": "lier",
                   "pos": "verb",
-                  "meaning": "to tie / to bind (3rd sg. fut.)"
+                  "meaning": "will bind"
                 },
                 {
                   "word": "jusqu",
                   "lemma": "jusque",
                   "pos": "preposition",
-                  "meaning": "until / as far as (jusqu'à)"
+                  "meaning": "until (elided)"
                 },
                 {
                   "word": "au",
                   "lemma": "au",
                   "pos": "preposition",
-                  "meaning": "to the / at the (masc.)"
+                  "meaning": "to the"
                 },
                 {
                   "word": "trépas",
                   "lemma": "trépas",
                   "pos": "noun",
-                  "meaning": "death / demise / passing"
+                  "meaning": "death"
                 }
               ]
             }
@@ -17107,7 +17107,7 @@ export const carmenAct3: Act = {
                   "word": "Écoute-moi",
                   "lemma": "écoute",
                   "pos": "verb",
-                  "meaning": "the act of listening"
+                  "meaning": "listen to me"
                 },
                 {
                   "word": "je",
@@ -17124,14 +17124,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "en",
                   "lemma": "en",
-                  "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "prie",
                   "lemma": "prier",
                   "pos": "verb",
-                  "meaning": "to pray / to beg (1st/3rd sg. pres.)"
+                  "meaning": "beg"
                 }
               ]
             },
@@ -17143,8 +17143,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "Ta",
                   "lemma": "ton",
-                  "pos": "pronoun",
-                  "meaning": "your (fem. sg.)"
+                  "pos": "adjective",
+                  "meaning": "your"
                 },
                 {
                   "word": "mère",
@@ -17156,13 +17156,13 @@ export const carmenAct3: Act = {
                   "word": "te",
                   "lemma": "te",
                   "pos": "pronoun",
-                  "meaning": "you / to you"
+                  "meaning": "you"
                 },
                 {
                   "word": "tend",
                   "lemma": "tendre",
                   "pos": "verb",
-                  "meaning": "holds out / stretches / tends"
+                  "meaning": "stretches out"
                 },
                 {
                   "word": "les",
@@ -17174,7 +17174,7 @@ export const carmenAct3: Act = {
                   "word": "bras",
                   "lemma": "bras",
                   "pos": "noun",
-                  "meaning": "arm / arms"
+                  "meaning": "arms"
                 }
               ]
             },
@@ -17186,8 +17186,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "Cette",
                   "lemma": "ce",
-                  "pos": "pronoun",
-                  "meaning": "this / that (fem.)"
+                  "pos": "adjective",
+                  "meaning": "this"
                 },
                 {
                   "word": "chaîne",
@@ -17205,13 +17205,13 @@ export const carmenAct3: Act = {
                   "word": "te",
                   "lemma": "te",
                   "pos": "pronoun",
-                  "meaning": "you / to you"
+                  "meaning": "you"
                 },
                 {
                   "word": "lie",
                   "lemma": "lier",
                   "pos": "verb",
-                  "meaning": "to tie / to bind (1st/3rd sg. pres.)"
+                  "meaning": "binds"
                 }
               ]
             },
@@ -17235,14 +17235,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "briseras",
                   "lemma": "briser",
                   "pos": "verb",
-                  "meaning": "to break / to shatter (2nd sg. fut.)"
+                  "meaning": "will break"
                 }
               ]
             }
@@ -17273,7 +17273,7 @@ export const carmenAct3: Act = {
                   "word": "en",
                   "lemma": "en",
                   "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "meaning": "it"
                 },
                 {
                   "word": "coûtera",
@@ -17284,8 +17284,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "vie",
@@ -17310,7 +17310,7 @@ export const carmenAct3: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "conjunction",
-                  "meaning": "if / whether / so"
+                  "meaning": "if"
                 },
                 {
                   "word": "tu",
@@ -17328,7 +17328,7 @@ export const carmenAct3: Act = {
                   "word": "pars",
                   "lemma": "partir",
                   "pos": "verb",
-                  "meaning": "depart (1st/2nd sg. pres.)"
+                  "meaning": "depart"
                 },
                 {
                   "word": "pas",
@@ -17352,8 +17352,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "chaîne",
@@ -17377,7 +17377,7 @@ export const carmenAct3: Act = {
                   "word": "lie",
                   "lemma": "lier",
                   "pos": "verb",
-                  "meaning": "to tie / to bind (1st/3rd sg. pres.)"
+                  "meaning": "binds"
                 }
               ]
             },
@@ -17390,31 +17390,31 @@ export const carmenAct3: Act = {
                   "word": "Se",
                   "lemma": "se",
                   "pos": "pronoun",
-                  "meaning": "himself / herself / themselves / each other"
+                  "meaning": "itself"
                 },
                 {
                   "word": "rompra",
                   "lemma": "rompre",
                   "pos": "verb",
-                  "meaning": "will break / shatter"
+                  "meaning": "will break"
                 },
                 {
                   "word": "par",
                   "lemma": "par",
                   "pos": "preposition",
-                  "meaning": "by / through / per"
+                  "meaning": "by"
                 },
                 {
                   "word": "ton",
                   "lemma": "ton",
-                  "pos": "pronoun",
-                  "meaning": "your (masc. sg.)"
+                  "pos": "adjective",
+                  "meaning": "your"
                 },
                 {
                   "word": "trépas",
                   "lemma": "trépas",
                   "pos": "noun",
-                  "meaning": "death / demise / passing"
+                  "meaning": "death"
                 }
               ]
             }
@@ -17433,7 +17433,7 @@ export const carmenAct3: Act = {
                   "word": "C",
                   "lemma": "ce",
                   "pos": "pronoun",
-                  "meaning": "this / it (elided)"
+                  "meaning": "it (elided)"
                 },
                 {
                   "word": "était",
@@ -17445,7 +17445,7 @@ export const carmenAct3: Act = {
                   "word": "écrit",
                   "lemma": "écrire",
                   "pos": "verb",
-                  "meaning": "writes / written"
+                  "meaning": "written"
                 },
                 {
                   "word": "cela",
@@ -17457,7 +17457,7 @@ export const carmenAct3: Act = {
                   "word": "doit",
                   "lemma": "devoir",
                   "pos": "verb",
-                  "meaning": "must / owes (3rd sg. pres.)"
+                  "meaning": "must"
                 },
                 {
                   "word": "être",
@@ -17476,19 +17476,19 @@ export const carmenAct3: Act = {
                   "word": "Moi",
                   "lemma": "moi",
                   "pos": "pronoun",
-                  "meaning": "me (disjunctive / tonic pronoun)"
+                  "meaning": "me"
                 },
                 {
                   "word": "d",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of / from (elided)"
+                  "meaning": "of (elided)"
                 },
                 {
                   "word": "abord",
                   "lemma": "abord",
                   "pos": "noun",
-                  "meaning": "first / approach (d'abord: at first)"
+                  "meaning": "first"
                 },
                 {
                   "word": "et",
@@ -17500,7 +17500,7 @@ export const carmenAct3: Act = {
                   "word": "puis",
                   "lemma": "puis",
                   "pos": "adverb",
-                  "meaning": "then / and then"
+                  "meaning": "then"
                 },
                 {
                   "word": "lui",
@@ -17518,7 +17518,7 @@ export const carmenAct3: Act = {
                   "word": "destin",
                   "lemma": "destin",
                   "pos": "noun",
-                  "meaning": "destiny / fate"
+                  "meaning": "destiny"
                 },
                 {
                   "word": "est",
@@ -17536,7 +17536,7 @@ export const carmenAct3: Act = {
                   "word": "maître",
                   "lemma": "maître",
                   "pos": "noun",
-                  "meaning": "master / teacher"
+                  "meaning": "master"
                 }
               ]
             }
@@ -17586,7 +17586,7 @@ export const carmenAct3: Act = {
                   "word": "car",
                   "lemma": "car",
                   "pos": "conjunction",
-                  "meaning": "for / because"
+                  "meaning": "for"
                 },
                 {
                   "word": "je",
@@ -17603,8 +17603,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "condamné",
                   "lemma": "condamner",
-                  "pos": "verb",
-                  "meaning": "condemned / doomed"
+                  "pos": "adjective",
+                  "meaning": "damned"
                 }
               ]
             }
@@ -17623,25 +17623,25 @@ export const carmenAct3: Act = {
                   "word": "Une",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an (fem.)"
+                  "meaning": "a"
                 },
                 {
                   "word": "parole",
                   "lemma": "parole",
                   "pos": "noun",
-                  "meaning": "word / speech / promise"
+                  "meaning": "word"
                 },
                 {
                   "word": "encor",
                   "lemma": "encore",
                   "pos": "adverb",
-                  "meaning": "still / yet / again"
+                  "meaning": "still"
                 },
                 {
                   "word": "ce",
                   "lemma": "ce",
-                  "pos": "pronoun",
-                  "meaning": "this / that / it"
+                  "pos": "adjective",
+                  "meaning": "this"
                 },
                 {
                   "word": "sera",
@@ -17652,14 +17652,14 @@ export const carmenAct3: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "interjection",
-                  "meaning": "la (sung syllable)"
+                  "pos": "particle",
+                  "meaning": "the"
                 },
                 {
                   "word": "dernière",
                   "lemma": "dernier",
                   "pos": "adjective",
-                  "meaning": "last / final (fem.)"
+                  "meaning": "last"
                 }
               ]
             },
@@ -17671,8 +17671,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "Ta",
                   "lemma": "ton",
-                  "pos": "pronoun",
-                  "meaning": "your (fem. sg.)"
+                  "pos": "adjective",
+                  "meaning": "your"
                 },
                 {
                   "word": "mère",
@@ -17684,7 +17684,7 @@ export const carmenAct3: Act = {
                   "word": "se",
                   "lemma": "se",
                   "pos": "pronoun",
-                  "meaning": "himself / herself / themselves / each other"
+                  "meaning": "oneself"
                 },
                 {
                   "word": "meurt",
@@ -17701,8 +17701,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "ta",
                   "lemma": "ton",
-                  "pos": "pronoun",
-                  "meaning": "your (fem. sg.)"
+                  "pos": "adjective",
+                  "meaning": "your"
                 },
                 {
                   "word": "mère",
@@ -17763,7 +17763,7 @@ export const carmenAct3: Act = {
                   "word": "pardonné",
                   "lemma": "pardonner",
                   "pos": "verb",
-                  "meaning": "forgiven / pardoned"
+                  "meaning": "forgiven"
                 }
               ]
             }
@@ -17781,8 +17781,8 @@ export const carmenAct3: Act = {
                 {
                   "word": "Ma",
                   "lemma": "mon",
-                  "pos": "pronoun",
-                  "meaning": "my (fem. sg.)"
+                  "pos": "adjective",
+                  "meaning": "my"
                 },
                 {
                   "word": "mère",
@@ -17794,13 +17794,13 @@ export const carmenAct3: Act = {
                   "word": "elle",
                   "lemma": "elle",
                   "pos": "pronoun",
-                  "meaning": "she / it"
+                  "meaning": "she"
                 },
                 {
                   "word": "se",
                   "lemma": "se",
                   "pos": "pronoun",
-                  "meaning": "himself / herself / themselves / each other"
+                  "meaning": "oneself"
                 },
                 {
                   "word": "meurt",
@@ -17856,7 +17856,7 @@ export const carmenAct3: Act = {
                   "word": "Partons",
                   "lemma": "partir",
                   "pos": "verb",
-                  "meaning": "depart (1st pl. pres.)"
+                  "meaning": "let us depart"
                 }
               ]
             },
@@ -17875,7 +17875,7 @@ export const carmenAct3: Act = {
                   "word": "contente",
                   "lemma": "content",
                   "pos": "adjective",
-                  "meaning": "glad / satisfied / pleased (fem.)"
+                  "meaning": "content"
                 },
                 {
                   "word": "je",
@@ -17887,7 +17887,7 @@ export const carmenAct3: Act = {
                   "word": "pars",
                   "lemma": "partir",
                   "pos": "verb",
-                  "meaning": "depart (1st/2nd sg. pres.)"
+                  "meaning": "depart"
                 },
                 {
                   "word": "mais",
@@ -17932,19 +17932,19 @@ export const carmenAct3: Act = {
                   "word": "Toréador",
                   "lemma": "toréador",
                   "pos": "noun",
-                  "meaning": "toreador / bullfighter"
+                  "meaning": "toreador"
                 },
                 {
                   "word": "en",
                   "lemma": "en",
-                  "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "garde",
                   "lemma": "garde",
                   "pos": "noun",
-                  "meaning": "guard / watch"
+                  "meaning": "care"
                 }
               ]
             },
@@ -17963,19 +17963,19 @@ export const carmenAct3: Act = {
                   "word": "songe",
                   "lemma": "songer",
                   "pos": "verb",
-                  "meaning": "to dream / to reflect (1st/3rd sg. pres.)"
+                  "meaning": "think"
                 },
                 {
                   "word": "en",
                   "lemma": "en",
-                  "pos": "pronoun",
-                  "meaning": "of it / from there / in"
+                  "pos": "preposition",
+                  "meaning": "in"
                 },
                 {
                   "word": "combattant",
                   "lemma": "combattant",
-                  "pos": "noun",
-                  "meaning": "combatant / fighter"
+                  "pos": "verb",
+                  "meaning": "fighting"
                 }
               ]
             },
@@ -17993,7 +17993,7 @@ export const carmenAct3: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "adjective",
+                  "pos": "particle",
                   "meaning": "a"
                 },
                 {
@@ -18006,19 +18006,19 @@ export const carmenAct3: Act = {
                   "word": "noir",
                   "lemma": "noir",
                   "pos": "adjective",
-                  "meaning": "black / dark (masc.)"
+                  "meaning": "dark"
                 },
                 {
                   "word": "te",
                   "lemma": "te",
                   "pos": "pronoun",
-                  "meaning": "you / to you"
+                  "meaning": "you"
                 },
                 {
                   "word": "regarde",
                   "lemma": "regarder",
                   "pos": "verb",
-                  "meaning": "to look at / to watch (1st/3rd sg. pres.)"
+                  "meaning": "watches"
                 }
               ]
             },
@@ -18049,7 +18049,7 @@ export const carmenAct3: Act = {
                   "word": "amour",
                   "lemma": "amour",
                   "pos": "noun",
-                  "meaning": "love / passion"
+                  "meaning": "love"
                 },
                 {
                   "word": "t",
@@ -18061,7 +18061,7 @@ export const carmenAct3: Act = {
                   "word": "attend",
                   "lemma": "attendre",
                   "pos": "verb",
-                  "meaning": "waits / awaits (3rd sg. pres.)"
+                  "meaning": "awaits"
                 }
               ]
             }
