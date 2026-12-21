@@ -196,8 +196,18 @@ export const LinguisticInspector: React.FC<LinguisticInspectorProps> = ({
                         className="p-1 rounded hover:opacity-80 transition-opacity"
                         style={{ color: 'var(--accent)' }}
                         title="Pronounce word"
+                        aria-label="Pronounce word"
                       >
                         <Volume2 className="w-4 h-4" />
+                      </button>
+                      <button
+                        onClick={() => stopSpeech()}
+                        className="p-1 rounded opacity-75 hover:opacity-100 transition-opacity"
+                        style={{ color: 'var(--text-secondary)' }}
+                        title="Stop audio"
+                        aria-label="Stop audio"
+                      >
+                        <Square className="w-3.5 h-3.5" />
                       </button>
                     </div>
 

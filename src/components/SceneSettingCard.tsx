@@ -436,7 +436,7 @@ export const SceneSettingCard: React.FC<SceneSettingCardProps> = ({
                                 type="button"
                                 onClick={() => handleSpeak(seg.original, seg.id)}
                                 className={`p-1 rounded-md shrink-0 transition-opacity cursor-pointer ${
-                                  isHovered || isPlaying ? 'opacity-100' : 'opacity-0 md:opacity-40'
+                                  isHovered || isPlaying ? 'opacity-100' : 'opacity-60 md:opacity-40'
                                 }`}
                                 style={{ color: 'var(--accent)' }}
                                 title={isPlaying ? 'Stop reading' : 'Listen to this sentence'}
@@ -468,6 +468,7 @@ export const SceneSettingCard: React.FC<SceneSettingCardProps> = ({
                       <div className="font-libretto italic text-base sm:text-lg opacity-95 space-y-1">
                         {section.segments.map((seg) => {
                           const isHovered = hoveredSegmentId === seg.id;
+                          const isPlaying = activeAudioId === seg.id;
                           return (
                             <span
                               key={seg.id}
@@ -475,13 +476,13 @@ export const SceneSettingCard: React.FC<SceneSettingCardProps> = ({
                               onMouseLeave={() => setHoveredSegmentId(null)}
                               onClick={() => seg.original && handleSpeak(seg.original, seg.id)}
                               className={`cursor-pointer rounded px-1 transition-colors duration-150 inline ${
-                                isHovered ? 'underline decoration-2' : ''
+                                isHovered || isPlaying ? 'underline decoration-2' : ''
                               }`}
                               style={{
-                                backgroundColor: isHovered ? 'var(--bg-active)' : 'transparent',
-                                textDecorationColor: isHovered ? 'var(--accent)' : 'transparent'
+                                backgroundColor: isPlaying ? 'var(--bg-active)' : isHovered ? 'var(--bg-active)' : 'transparent',
+                                textDecorationColor: isPlaying || isHovered ? 'var(--accent)' : 'transparent'
                               }}
-                              title="Click to listen; hover to align translation"
+                              title={isPlaying ? 'Tap to stop reading' : 'Click to listen; hover to align translation'}
                             >
                               {seg.original}{' '}
                             </span>

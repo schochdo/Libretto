@@ -371,7 +371,7 @@ export const App: React.FC = () => {
   const displayedScene = currentScene;
 
   return (
-    <div className="fixed inset-0 flex flex-col overflow-hidden transition-colors selection:bg-amber-500/20">
+    <div className="h-[100dvh] w-full flex flex-col overflow-hidden transition-colors selection:bg-amber-500/20">
       
       {/* Top Navigation Bar */}
       <Navbar
@@ -401,9 +401,9 @@ export const App: React.FC = () => {
           onOpenAbout={() => setIsAboutOpen(true)}
         />
       ) : (
-        <div className="flex-1 flex overflow-hidden">
+        <div className="flex-1 flex overflow-hidden min-h-0">
         {/* Main Reader Column */}
-        <section className="flex-1 flex flex-col overflow-hidden min-w-0">
+        <section className="flex-1 flex flex-col overflow-hidden min-w-0 min-h-0">
           {/* Pinned Top Scene Navigation Bar - cleanly positioned above the scroll container */}
           {displayedScene && currentOpera && (
             <div 

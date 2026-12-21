@@ -489,7 +489,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   };
 
   return (
-    <header className={`relative z-30 shrink-0 border-b transition-all ${isFullscreen ? 'py-1 sm:py-1.5' : 'py-2 sm:py-2.5'}`}
+    <header className={`relative z-30 shrink-0 border-b opacity-100 transition-colors ${isFullscreen ? 'py-1 sm:py-1.5' : 'py-2 sm:py-2.5'}`}
       style={{
         backgroundColor: 'var(--bg-secondary)',
         borderColor: 'var(--border-color)',
@@ -1055,8 +1055,27 @@ export const Navbar: React.FC<NavbarProps> = ({
             </div>
           </div>
 
-          {/* Secondary Utilities: Voice, About, Fullscreen (Always rendered & never cropped) */}
+          {/* Secondary Utilities: Mute, Voice, About, Fullscreen (Always rendered & never cropped) */}
           <div className="flex items-center gap-1.5 shrink-0">
+            <button
+              type="button"
+              onClick={() => {
+                const next = !getMuted();
+                setMuted(next);
+                setIsMuted(next);
+              }}
+              className="p-1.5 rounded-lg border transition-colors hover:opacity-85 active:scale-95 shadow-2xs cursor-pointer min-w-[32px] min-h-[32px] flex items-center justify-center shrink-0"
+              style={{
+                backgroundColor: isMuted ? 'var(--bg-tertiary)' : 'var(--bg-primary)',
+                borderColor: isMuted ? 'var(--border-active)' : 'var(--border-color)',
+                color: isMuted ? 'var(--accent)' : 'var(--text-secondary)'
+              }}
+              title={isMuted ? 'Unmute audio' : 'Mute / stop all audio'}
+              aria-label={isMuted ? 'Unmute audio' : 'Mute / stop all audio'}
+            >
+              {isMuted ? <VolumeX className="w-3.5 h-3.5" /> : <Volume2 className="w-3.5 h-3.5" />}
+            </button>
+
             <button
               onClick={onOpenVoiceSettings}
               className="flex items-center gap-1.5 px-2 sm:px-2.5 py-1.5 text-xs rounded-lg border transition-all hover:opacity-85 shadow-2xs cursor-pointer min-h-[32px]"
