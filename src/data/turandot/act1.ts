@@ -50,18 +50,18 @@ export const turandotAct1: Act = {
                   "word": "legge",
                   "lemma": "legge",
                   "pos": "noun",
-                  "meaning": "law / reads"
+                  "meaning": "law"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
                   "word": "questa",
                   "lemma": "questa",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "this"
                 }
               ],
@@ -94,12 +94,12 @@ export const turandotAct1: Act = {
                   "word": "sposa",
                   "lemma": "sposa",
                   "pos": "noun",
-                  "meaning": "bride / wife"
+                  "meaning": "bride"
                 },
                 {
                   "word": "sarà",
                   "lemma": "sarà",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "will be"
                 },
                 {
@@ -111,8 +111,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "chi",
                   "lemma": "chi",
-                  "pos": "noun",
-                  "meaning": "who"
+                  "pos": "pronoun",
+                  "meaning": "him who"
                 }
               ]
             },
@@ -130,14 +130,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "sangue",
                   "lemma": "sangue",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "blood"
                 },
                 {
                   "word": "regio",
                   "lemma": "regio",
                   "pos": "adjective",
-                  "meaning": "royal / grand, excellent"
+                  "meaning": "royal"
                 }
               ]
             },
@@ -150,7 +150,7 @@ export const turandotAct1: Act = {
                   "word": "spieghi",
                   "lemma": "spiegare",
                   "pos": "verb",
-                  "meaning": "explain"
+                  "meaning": "solves"
                 },
                 {
                   "word": "i",
@@ -168,13 +168,13 @@ export const turandotAct1: Act = {
                   "word": "enigmi",
                   "lemma": "enigma",
                   "pos": "noun",
-                  "meaning": "puzzles"
+                  "meaning": "riddles"
                 },
                 {
                   "word": "ch",
                   "lemma": "ch",
-                  "pos": "noun",
-                  "meaning": "that / which"
+                  "pos": "pronoun",
+                  "meaning": "that"
                 },
                 {
                   "word": "ella",
@@ -198,20 +198,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
                   "word": "chi",
                   "lemma": "chi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "whoever"
                 },
                 {
                   "word": "affronta",
                   "lemma": "affrontare",
                   "pos": "verb",
-                  "meaning": "face"
+                  "meaning": "faces"
                 },
                 {
                   "word": "il",
@@ -223,7 +223,7 @@ export const turandotAct1: Act = {
                   "word": "cimento",
                   "lemma": "cimento",
                   "pos": "noun",
-                  "meaning": "mixture or concoction used by goldsmiths to purify or assay precious metals"
+                  "meaning": "trial"
                 }
               ]
             },
@@ -235,32 +235,32 @@ export const turandotAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
                   "word": "vinto",
                   "lemma": "vinto",
-                  "pos": "noun",
-                  "meaning": "vanquished / defeated"
+                  "pos": "adjective",
+                  "meaning": "defeated"
                 },
                 {
                   "word": "resta",
                   "lemma": "resta",
-                  "pos": "noun",
-                  "meaning": "remains / stays"
+                  "pos": "verb",
+                  "meaning": "remains"
                 },
                 {
                   "word": "porga",
                   "lemma": "porgere",
                   "pos": "verb",
-                  "meaning": "hand"
+                  "meaning": "must offer"
                 },
                 {
                   "word": "alla",
                   "lemma": "alla",
-                  "pos": "noun",
-                  "meaning": "to-the"
+                  "pos": "preposition",
+                  "meaning": "to the"
                 },
                 {
                   "word": "scure",
@@ -278,7 +278,7 @@ export const turandotAct1: Act = {
                   "word": "superba",
                   "lemma": "superbo",
                   "pos": "adjective",
-                  "meaning": "superb"
+                  "meaning": "proud"
                 },
                 {
                   "word": "testa",
@@ -302,14 +302,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ah",
                   "lemma": "ah",
-                  "pos": "noun",
-                  "meaning": "Oh"
+                  "pos": "interjection",
+                  "meaning": "ah"
                 },
                 {
                   "word": "Ah",
                   "lemma": "ah",
-                  "pos": "noun",
-                  "meaning": "Oh"
+                  "pos": "interjection",
+                  "meaning": "ah"
                 }
               ]
             }
@@ -357,14 +357,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "ebbe",
                   "lemma": "ebbe",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "had"
                 },
                 {
                   "word": "fortuna",
                   "lemma": "fortuna",
                   "pos": "noun",
-                  "meaning": "fortune / luck"
+                  "meaning": "fortune"
                 }
               ]
             },
@@ -376,20 +376,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "Al",
                   "lemma": "al",
-                  "pos": "noun",
-                  "meaning": "to-the"
+                  "pos": "preposition",
+                  "meaning": "at the"
                 },
                 {
                   "word": "sorger",
                   "lemma": "sorger",
                   "pos": "verb",
-                  "meaning": "arise"
+                  "meaning": "rising"
                 },
                 {
                   "word": "della",
                   "lemma": "della",
-                  "pos": "noun",
-                  "meaning": "of-the"
+                  "pos": "preposition",
+                  "meaning": "of the"
                 },
                 {
                   "word": "luna",
@@ -401,7 +401,7 @@ export const turandotAct1: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "by"
                 },
                 {
                   "word": "la",
@@ -418,8 +418,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
-                  "meaning": "of-the"
+                  "pos": "preposition",
+                  "meaning": "of the"
                 },
                 {
                   "word": "boia",
@@ -430,8 +430,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "muoia",
                   "lemma": "muoia",
-                  "pos": "noun",
-                  "meaning": "may die / let him die"
+                  "pos": "verb",
+                  "meaning": "let him die"
                 }
               ]
             }
@@ -449,20 +449,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "Muoia",
                   "lemma": "muoia",
-                  "pos": "noun",
-                  "meaning": "may die / let him die"
+                  "pos": "verb",
+                  "meaning": "let him die"
                 },
                 {
                   "word": "Sì",
                   "lemma": "sì",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "yes"
                 },
                 {
                   "word": "muoia",
                   "lemma": "muoia",
-                  "pos": "noun",
-                  "meaning": "may die / let him die"
+                  "pos": "verb",
+                  "meaning": "let him die"
                 }
               ]
             },
@@ -480,7 +480,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "vogliamo",
                   "lemma": "vogliamo",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "want"
                 },
                 {
@@ -493,7 +493,7 @@ export const turandotAct1: Act = {
                   "word": "carnefice",
                   "lemma": "carnefice",
                   "pos": "noun",
-                  "meaning": "executioner / torturer, tormentor, persecutor"
+                  "meaning": "executioner"
                 }
               ]
             },
@@ -505,26 +505,26 @@ export const turandotAct1: Act = {
                 {
                   "word": "Presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quickly"
                 },
                 {
                   "word": "presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quickly"
                 },
                 {
                   "word": "Muoia",
                   "lemma": "muoia",
-                  "pos": "noun",
-                  "meaning": "may die / let him die"
+                  "pos": "verb",
+                  "meaning": "let him die"
                 },
                 {
                   "word": "Muoia",
                   "lemma": "muoia",
-                  "pos": "noun",
-                  "meaning": "may die / let him die"
+                  "pos": "verb",
+                  "meaning": "let him die"
                 }
               ]
             },
@@ -536,26 +536,26 @@ export const turandotAct1: Act = {
                 {
                   "word": "Al",
                   "lemma": "al",
-                  "pos": "noun",
-                  "meaning": "to-the"
+                  "pos": "preposition",
+                  "meaning": "to the"
                 },
                 {
                   "word": "supplizio",
                   "lemma": "supplizio",
                   "pos": "noun",
-                  "meaning": "torture / torment"
+                  "meaning": "execution block"
                 },
                 {
                   "word": "Muoia",
                   "lemma": "muoia",
-                  "pos": "noun",
-                  "meaning": "may die / let him die"
+                  "pos": "verb",
+                  "meaning": "let him die"
                 },
                 {
                   "word": "muoia",
                   "lemma": "muoia",
-                  "pos": "noun",
-                  "meaning": "may die / let him die"
+                  "pos": "verb",
+                  "meaning": "let him die"
                 }
               ]
             },
@@ -567,25 +567,25 @@ export const turandotAct1: Act = {
                 {
                   "word": "Presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quickly"
                 },
                 {
                   "word": "presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quickly"
                 },
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "pronoun",
+                  "pos": "conjunction",
                   "meaning": "if"
                 },
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -604,7 +604,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -642,38 +642,38 @@ export const turandotAct1: Act = {
                 {
                   "word": "Alla",
                   "lemma": "alla",
-                  "pos": "noun",
-                  "meaning": "to-the"
+                  "pos": "preposition",
+                  "meaning": "to the"
                 },
                 {
                   "word": "reggia",
                   "lemma": "reggia",
                   "pos": "noun",
-                  "meaning": "royal palace / the home of a god"
+                  "meaning": "royal palace"
                 },
                 {
                   "word": "Alla",
                   "lemma": "alla",
-                  "pos": "noun",
-                  "meaning": "to-the"
+                  "pos": "preposition",
+                  "meaning": "to the"
                 },
                 {
                   "word": "reggia",
                   "lemma": "reggia",
                   "pos": "noun",
-                  "meaning": "royal palace / the home of a god"
+                  "meaning": "royal palace"
                 },
                 {
                   "word": "Alla",
                   "lemma": "alla",
-                  "pos": "noun",
-                  "meaning": "to-the"
+                  "pos": "preposition",
+                  "meaning": "to the"
                 },
                 {
                   "word": "reggia",
                   "lemma": "reggia",
                   "pos": "noun",
-                  "meaning": "royal palace / the home of a god"
+                  "meaning": "royal palace"
                 }
               ]
             }
@@ -728,26 +728,26 @@ export const turandotAct1: Act = {
                 {
                   "word": "Oh",
                   "lemma": "oh",
-                  "pos": "noun",
+                  "pos": "interjection",
                   "meaning": "oh"
                 },
                 {
                   "word": "crudeli",
                   "lemma": "crudeli",
-                  "pos": "noun",
-                  "meaning": "cruel (pl.)"
+                  "pos": "adjective",
+                  "meaning": "cruel ones"
                 },
                 {
                   "word": "Pel",
                   "lemma": "pel",
-                  "pos": "noun",
-                  "meaning": "hair / skin"
+                  "pos": "preposition",
+                  "meaning": "for the (per il)"
                 },
                 {
                   "word": "cielo",
                   "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "heaven / sky"
+                  "meaning": "heaven"
                 },
                 {
                   "word": "fermi",
@@ -765,7 +765,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "Oh",
                   "lemma": "oh",
-                  "pos": "noun",
+                  "pos": "interjection",
                   "meaning": "oh"
                 },
                 {
@@ -777,7 +777,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "mia",
                   "lemma": "mia",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "my"
                 }
               ]
@@ -821,8 +821,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ahì",
                   "lemma": "Ahì",
-                  "pos": "noun",
-                  "meaning": "Ouch"
+                  "pos": "interjection",
+                  "meaning": "ow"
                 },
                 {
                   "word": "I",
@@ -833,7 +833,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "miei",
                   "lemma": "miei",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "my"
                 },
                 {
@@ -845,8 +845,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "Crudeli",
                   "lemma": "crudeli",
-                  "pos": "noun",
-                  "meaning": "cruel (pl.)"
+                  "pos": "adjective",
+                  "meaning": "cruel ones"
                 }
               ]
             },
@@ -858,7 +858,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "Oh",
                   "lemma": "oh",
-                  "pos": "noun",
+                  "pos": "interjection",
                   "meaning": "oh"
                 },
                 {
@@ -870,14 +870,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "mia",
                   "lemma": "mia",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "my"
                 },
                 {
                   "word": "Crudeli",
                   "lemma": "crudeli",
-                  "pos": "noun",
-                  "meaning": "cruel (pl.)"
+                  "pos": "adjective",
+                  "meaning": "cruel ones"
                 }
               ]
             },
@@ -902,7 +902,7 @@ export const turandotAct1: Act = {
                   "word": "cielo",
                   "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "heaven / sky"
+                  "meaning": "heaven"
                 },
                 {
                   "word": "fermi",
@@ -932,7 +932,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "Oh",
                   "lemma": "oh",
-                  "pos": "noun",
+                  "pos": "interjection",
                   "meaning": "oh"
                 },
                 {
@@ -944,7 +944,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "mia",
                   "lemma": "mia",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "my"
                 }
               ]
@@ -994,25 +994,25 @@ export const turandotAct1: Act = {
                 {
                   "word": "mio",
                   "lemma": "mio",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "my"
                 },
                 {
                   "word": "vecchio",
                   "lemma": "vecchio",
                   "pos": "noun",
-                  "meaning": "old man / old"
+                  "meaning": "old man"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
-                  "meaning": "is"
+                  "pos": "verb",
+                  "meaning": "is (has)"
                 },
                 {
                   "word": "caduto",
                   "lemma": "caduto",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "fallen"
                 }
               ]
@@ -1031,32 +1031,32 @@ export const turandotAct1: Act = {
                 {
                   "word": "Crudeli",
                   "lemma": "crudeli",
-                  "pos": "noun",
-                  "meaning": "cruel (pl.)"
+                  "pos": "adjective",
+                  "meaning": "cruel ones"
                 },
                 {
                   "word": "Siate",
                   "lemma": "siate",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "be"
                 },
                 {
                   "word": "umani",
                   "lemma": "umano",
                   "pos": "adjective",
-                  "meaning": "humans"
+                  "meaning": "humane"
                 },
                 {
                   "word": "Pel",
                   "lemma": "pel",
-                  "pos": "noun",
-                  "meaning": "hair / skin"
+                  "pos": "preposition",
+                  "meaning": "for the (per il)"
                 },
                 {
                   "word": "cielo",
                   "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "heaven / sky"
+                  "meaning": "heaven"
                 },
                 {
                   "word": "fermi",
@@ -1074,26 +1074,26 @@ export const turandotAct1: Act = {
                 {
                   "word": "Crudeli",
                   "lemma": "crudeli",
-                  "pos": "noun",
-                  "meaning": "cruel (pl.)"
+                  "pos": "adjective",
+                  "meaning": "cruel ones"
                 },
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "fateci",
                   "lemma": "fateci",
                   "pos": "verb",
-                  "meaning": "do it"
+                  "meaning": "do to us"
                 },
                 {
                   "word": "male",
                   "lemma": "male",
                   "pos": "noun",
-                  "meaning": "badly / evil"
+                  "meaning": "harm"
                 }
               ]
             }
@@ -1136,26 +1136,26 @@ export const turandotAct1: Act = {
                 {
                   "word": "Chi",
                   "lemma": "chi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "who"
                 },
                 {
                   "word": "m",
                   "lemma": "m",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
                   "word": "aiuta",
                   "lemma": "aiutare",
                   "pos": "verb",
-                  "meaning": "it helps"
+                  "meaning": "helps"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "sorreggerlo",
@@ -1179,25 +1179,25 @@ export const turandotAct1: Act = {
                 {
                   "word": "mio",
                   "lemma": "mio",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "my"
                 },
                 {
                   "word": "vecchio",
                   "lemma": "vecchio",
                   "pos": "noun",
-                  "meaning": "old man / old"
+                  "meaning": "old man"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
-                  "meaning": "is"
+                  "pos": "verb",
+                  "meaning": "is (has)"
                 },
                 {
                   "word": "caduto",
                   "lemma": "caduto",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "fallen"
                 },
                 {
@@ -1228,7 +1228,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "Mio",
                   "lemma": "mio",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "my"
                 },
                 {
@@ -1272,8 +1272,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "O",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "padre",
@@ -1284,7 +1284,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "sì",
                   "lemma": "sì",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "yes"
                 },
                 {
@@ -1296,8 +1296,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "ritrovo",
                   "lemma": "ritrovo",
-                  "pos": "noun",
-                  "meaning": "haunt / meeting-place"
+                  "pos": "verb",
+                  "meaning": "I find again"
                 }
               ]
             }
@@ -1315,8 +1315,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "Crudeli",
                   "lemma": "crudeli",
-                  "pos": "noun",
-                  "meaning": "cruel (pl.)"
+                  "pos": "adjective",
+                  "meaning": "cruel ones"
                 }
               ]
             }
@@ -1340,13 +1340,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -1371,8 +1371,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "Perché",
                   "lemma": "perché",
-                  "pos": "noun",
-                  "meaning": "why / because"
+                  "pos": "adverb",
+                  "meaning": "why"
                 },
                 {
                   "word": "ci",
@@ -1389,7 +1389,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ahimè",
                   "lemma": "ahimè",
-                  "pos": "noun",
+                  "pos": "interjection",
                   "meaning": "alas"
                 }
               ]
@@ -1408,14 +1408,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "Mio",
                   "lemma": "mio",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "my"
                 },
                 {
                   "word": "signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "lord"
                 }
               ]
             }
@@ -1470,8 +1470,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "Son",
                   "lemma": "son",
-                  "pos": "noun",
-                  "meaning": "am / are"
+                  "pos": "verb",
+                  "meaning": "am"
                 },
                 {
                   "word": "io",
@@ -1489,19 +1489,19 @@ export const turandotAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
                   "word": "benedetto",
                   "lemma": "benedetto",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "blessed"
                 },
                 {
                   "word": "sia",
                   "lemma": "sia",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "be"
                 },
                 {
@@ -1514,7 +1514,7 @@ export const turandotAct1: Act = {
                   "word": "dolor",
                   "lemma": "dolore",
                   "pos": "noun",
-                  "meaning": "ache, pain / sorrow, grief"
+                  "meaning": "suffering"
                 },
                 {
                   "word": "per",
@@ -1525,7 +1525,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "questa",
                   "lemma": "questa",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "this"
                 },
                 {
@@ -1544,7 +1544,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "that"
                 },
                 {
@@ -1557,7 +1557,7 @@ export const turandotAct1: Act = {
                   "word": "dona",
                   "lemma": "dona",
                   "pos": "verb",
-                  "meaning": "donate"
+                  "meaning": "grants"
                 },
                 {
                   "word": "un",
@@ -1575,7 +1575,7 @@ export const turandotAct1: Act = {
                   "word": "pietoso",
                   "lemma": "pietoso",
                   "pos": "adjective",
-                  "meaning": "pitiful, pathetic"
+                  "meaning": "merciful"
                 }
               ]
             }
@@ -1593,13 +1593,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "O",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "mio",
                   "lemma": "mio",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "my"
                 },
                 {
@@ -1617,8 +1617,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "Vivo",
                   "lemma": "vivere",
-                  "pos": "verb",
-                  "meaning": "I live"
+                  "pos": "adjective",
+                  "meaning": "alive"
                 }
               ]
             }
@@ -1636,13 +1636,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "Taci",
                   "lemma": "taci",
-                  "pos": "noun",
-                  "meaning": "be silent! / hush!"
+                  "pos": "verb",
+                  "meaning": "hush"
                 },
                 {
                   "word": "Chi",
                   "lemma": "chi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "whoever"
                 },
                 {
@@ -1660,7 +1660,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "tua",
                   "lemma": "tua",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "your"
                 },
                 {
@@ -1685,13 +1685,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "cerca",
                   "lemma": "cerca",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "seeks"
                 },
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -1716,26 +1716,26 @@ export const turandotAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "c",
                   "lemma": "c",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "there"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
                   "word": "asilo",
                   "lemma": "asilo",
                   "pos": "noun",
-                  "meaning": "refuge / sanctuary"
+                  "meaning": "refuge"
                 },
                 {
                   "word": "per",
@@ -1747,7 +1747,7 @@ export const turandotAct1: Act = {
                   "word": "noi",
                   "lemma": "noi",
                   "pos": "pronoun",
-                  "meaning": "we"
+                  "meaning": "us"
                 },
                 {
                   "word": "padre",
@@ -1758,8 +1758,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "nel",
                   "lemma": "nel",
-                  "pos": "noun",
-                  "meaning": "in-the"
+                  "pos": "preposition",
+                  "meaning": "in the"
                 },
                 {
                   "word": "mondo",
@@ -1783,13 +1783,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "T",
                   "lemma": "t",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
                   "word": "ho",
                   "lemma": "ho",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "have"
                 },
                 {
@@ -1807,25 +1807,25 @@ export const turandotAct1: Act = {
                 {
                   "word": "mio",
                   "lemma": "mio",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "my"
                 },
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
                   "word": "t",
                   "lemma": "t",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
                   "word": "ho",
                   "lemma": "ho",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "have"
                 },
                 {
@@ -1856,20 +1856,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "T",
                   "lemma": "t",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "you"
                 },
                 {
                   "word": "ho",
                   "lemma": "ho",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "have"
                 },
                 {
                   "word": "pianto",
                   "lemma": "pianto",
-                  "pos": "noun",
-                  "meaning": "weeping / tears"
+                  "pos": "verb",
+                  "meaning": "wept"
                 },
                 {
                   "word": "padre…e",
@@ -1880,13 +1880,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "bacio",
                   "lemma": "bacio",
-                  "pos": "noun",
-                  "meaning": "kiss"
+                  "pos": "verb",
+                  "meaning": "I kiss"
                 },
                 {
                   "word": "queste",
                   "lemma": "queste",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "these"
                 },
                 {
@@ -1917,8 +1917,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "O",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "figlio",
@@ -1929,8 +1929,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "ritrovato",
                   "lemma": "ritrovare",
-                  "pos": "verb",
-                  "meaning": "found"
+                  "pos": "adjective",
+                  "meaning": "found again"
                 }
               ]
             }
@@ -1948,8 +1948,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "particle",
+                  "meaning": "here are"
                 },
                 {
                   "word": "i",
@@ -1966,8 +1966,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
-                  "meaning": "of-the"
+                  "pos": "preposition",
+                  "meaning": "of the"
                 },
                 {
                   "word": "boia",
@@ -1978,8 +1978,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "Muoia",
                   "lemma": "muoia",
-                  "pos": "noun",
-                  "meaning": "may die / let him die"
+                  "pos": "verb",
+                  "meaning": "let him die"
                 }
               ]
             },
@@ -1991,20 +1991,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "Muoia",
                   "lemma": "muoia",
-                  "pos": "noun",
-                  "meaning": "may die / let him die"
+                  "pos": "verb",
+                  "meaning": "let him die"
                 },
                 {
                   "word": "Muoia",
                   "lemma": "muoia",
-                  "pos": "noun",
-                  "meaning": "may die / let him die"
+                  "pos": "verb",
+                  "meaning": "let him die"
                 },
                 {
                   "word": "Muoia",
                   "lemma": "muoia",
-                  "pos": "noun",
-                  "meaning": "may die / let him die"
+                  "pos": "verb",
+                  "meaning": "let him die"
                 }
               ]
             }
@@ -2040,8 +2040,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "vecchio",
                   "lemma": "vecchio",
-                  "pos": "noun",
-                  "meaning": "old man / old"
+                  "pos": "adjective",
+                  "meaning": "old"
                 },
                 {
                   "word": "re",
@@ -2059,26 +2059,26 @@ export const turandotAct1: Act = {
                 {
                   "word": "senza",
                   "lemma": "senza",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "without"
                 },
                 {
                   "word": "regno",
                   "lemma": "regno",
                   "pos": "noun",
-                  "meaning": "reign / kingdom"
+                  "meaning": "kingdom"
                 },
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
                   "word": "fuggente",
                   "lemma": "fuggire",
-                  "pos": "verb",
-                  "meaning": "fleeting"
+                  "pos": "adjective",
+                  "meaning": "fleeing"
                 }
               ]
             },
@@ -2108,7 +2108,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "that"
                 },
                 {
@@ -2121,7 +2121,7 @@ export const turandotAct1: Act = {
                   "word": "diceva",
                   "lemma": "diceva",
                   "pos": "verb",
-                  "meaning": "he said"
+                  "meaning": "said"
                 }
               ]
             },
@@ -2133,8 +2133,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "Vien",
                   "lemma": "vien",
-                  "pos": "noun",
-                  "meaning": "comes"
+                  "pos": "verb",
+                  "meaning": "come"
                 },
                 {
                   "word": "con",
@@ -2151,20 +2151,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "sarò",
                   "lemma": "sarò",
-                  "pos": "noun",
-                  "meaning": "will be"
+                  "pos": "verb",
+                  "meaning": "I will be"
                 },
                 {
                   "word": "tua",
                   "lemma": "tua",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "your"
                 },
                 {
                   "word": "guida",
                   "lemma": "guidare",
-                  "pos": "verb",
-                  "meaning": "guides / leads / guide"
+                  "pos": "noun",
+                  "meaning": "guide"
                 }
               ]
             },
@@ -2176,7 +2176,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "Era",
                   "lemma": "era",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "was"
                 },
                 {
@@ -2201,8 +2201,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "Sia",
                   "lemma": "sia",
-                  "pos": "noun",
-                  "meaning": "be"
+                  "pos": "verb",
+                  "meaning": "may be"
                 },
                 {
                   "word": "benedetta",
@@ -2226,7 +2226,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ed",
                   "lemma": "ed",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -2244,8 +2244,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "affranto",
                   "lemma": "affrangere",
-                  "pos": "verb",
-                  "meaning": "heartbroken"
+                  "pos": "adjective",
+                  "meaning": "exhausted"
                 }
               ]
             },
@@ -2257,14 +2257,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
                   "word": "m",
                   "lemma": "m",
-                  "pos": "noun",
-                  "meaning": "me"
+                  "pos": "pronoun",
+                  "meaning": "my"
                 },
                 {
                   "word": "asciugava",
@@ -2282,13 +2282,13 @@ export const turandotAct1: Act = {
                   "word": "pianto",
                   "lemma": "pianto",
                   "pos": "noun",
-                  "meaning": "weeping / tears"
+                  "meaning": "tears"
                 },
                 {
                   "word": "mendicava",
                   "lemma": "mendicare",
                   "pos": "verb",
-                  "meaning": "he was begging"
+                  "meaning": "begged"
                 },
                 {
                   "word": "per",
@@ -2324,7 +2324,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "chi",
                   "lemma": "chi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "who"
                 },
                 {
@@ -2349,14 +2349,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "Nulla",
                   "lemma": "nulla",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "nothing"
                 },
                 {
                   "word": "sono",
                   "lemma": "sono",
-                  "pos": "noun",
-                  "meaning": "am"
+                  "pos": "verb",
+                  "meaning": "I am"
                 },
                 {
                   "word": "Una",
@@ -2368,19 +2368,19 @@ export const turandotAct1: Act = {
                   "word": "schiava",
                   "lemma": "schiavo",
                   "pos": "noun",
-                  "meaning": "female equivalent of schiavo"
+                  "meaning": "slave girl"
                 },
                 {
                   "word": "mio",
                   "lemma": "mio",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "my"
                 },
                 {
                   "word": "signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "lord"
                 }
               ]
             }
@@ -2411,7 +2411,7 @@ export const turandotAct1: Act = {
                   "word": "cote",
                   "lemma": "cote",
                   "pos": "noun",
-                  "meaning": "sharpening stone / hone"
+                  "meaning": "whetstone"
                 }
               ],
               "grammarNote": "'Turn the whetstone, turn, turn! Sparkle the blade, sharpen the edge!' The executioner's henchmen grinding the axe for the Prince of Persia."
@@ -2430,20 +2430,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
                   "word": "perché",
                   "lemma": "perché",
-                  "pos": "noun",
-                  "meaning": "why / because"
+                  "pos": "adverb",
+                  "meaning": "why"
                 },
                 {
                   "word": "tanta",
                   "lemma": "tanta",
-                  "pos": "noun",
-                  "meaning": "so much (fem.)"
+                  "pos": "adjective",
+                  "meaning": "so much"
                 },
                 {
                   "word": "angoscia",
@@ -2454,14 +2454,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "hai",
                   "lemma": "hai",
-                  "pos": "noun",
-                  "meaning": "hast"
+                  "pos": "verb",
+                  "meaning": "have"
                 },
                 {
                   "word": "diviso",
                   "lemma": "diviso",
-                  "pos": "adjective",
-                  "meaning": "divided"
+                  "pos": "verb",
+                  "meaning": "shared"
                 }
               ]
             }
@@ -2479,50 +2479,50 @@ export const turandotAct1: Act = {
                 {
                   "word": "Perché",
                   "lemma": "perché",
-                  "pos": "noun",
-                  "meaning": "why / because"
+                  "pos": "conjunction",
+                  "meaning": "because"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "one"
                 },
                 {
                   "word": "dì",
                   "lemma": "dì",
                   "pos": "noun",
-                  "meaning": "day / say!"
+                  "meaning": "day"
                 },
                 {
                   "word": "nella",
                   "lemma": "nella",
-                  "pos": "noun",
-                  "meaning": "in-the"
+                  "pos": "preposition",
+                  "meaning": "in the"
                 },
                 {
                   "word": "reggia",
                   "lemma": "reggia",
                   "pos": "noun",
-                  "meaning": "royal palace / the home of a god"
+                  "meaning": "palace"
                 },
                 {
                   "word": "m",
                   "lemma": "m",
-                  "pos": "noun",
-                  "meaning": "me"
+                  "pos": "pronoun",
+                  "meaning": "at me"
                 },
                 {
                   "word": "hai",
                   "lemma": "hai",
-                  "pos": "noun",
-                  "meaning": "hast"
+                  "pos": "verb",
+                  "meaning": "have"
                 },
                 {
                   "word": "sorriso",
                   "lemma": "sorriso",
-                  "pos": "noun",
-                  "meaning": "smile"
+                  "pos": "verb",
+                  "meaning": "smiled"
                 }
               ]
             }
@@ -2553,7 +2553,7 @@ export const turandotAct1: Act = {
                   "word": "cote",
                   "lemma": "cote",
                   "pos": "noun",
-                  "meaning": "sharpening stone / hone"
+                  "meaning": "whetstone"
                 },
                 {
                   "word": "gira",
@@ -2613,14 +2613,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "so that"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "lama",
@@ -2645,7 +2645,7 @@ export const turandotAct1: Act = {
                   "word": "sprizzi",
                   "lemma": "sprizzare",
                   "pos": "verb",
-                  "meaning": "you spurt"
+                  "meaning": "sprays"
                 },
                 {
                   "word": "fuoco",
@@ -2656,13 +2656,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
                   "word": "sangue",
                   "lemma": "sangue",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "blood"
                 }
               ]
@@ -2682,18 +2682,18 @@ export const turandotAct1: Act = {
                   "word": "lavoro",
                   "lemma": "lavoro",
                   "pos": "noun",
-                  "meaning": "work / labour/labor"
+                  "meaning": "work"
                 },
                 {
                   "word": "mai",
                   "lemma": "mai",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "never"
                 },
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -2705,13 +2705,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "mai",
                   "lemma": "mai",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "never"
                 },
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -2736,13 +2736,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "mai",
                   "lemma": "mai",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "never"
                 },
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -2767,7 +2767,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "dove",
                   "lemma": "dove",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "where"
                 },
                 {
@@ -2798,7 +2798,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "dove",
                   "lemma": "dove",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "where"
                 },
                 {
@@ -2829,8 +2829,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ungi",
                   "lemma": "ungere",
-                  "pos": "noun",
-                  "meaning": "grease! / oil!"
+                  "pos": "verb",
+                  "meaning": "oil it"
                 },
                 {
                   "word": "Arrota",
@@ -2860,13 +2860,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
                   "word": "sangue",
                   "lemma": "sangue",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "blood"
                 }
               ]
@@ -2880,12 +2880,12 @@ export const turandotAct1: Act = {
             {
               "id": "a1_s1_c44_l1",
               "original": "Dolci amanti, avanti, avanti!",
-              "literal": "Oil it! Sharpen it!",
+              "literal": "Sweet lovers, come forward, come forward!",
               "tokens": [
                 {
                   "word": "Dolci",
                   "lemma": "dolci",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "sweet"
                 },
                 {
@@ -2897,14 +2897,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "avanti",
                   "lemma": "avanti",
-                  "pos": "noun",
-                  "meaning": "forward / before"
+                  "pos": "adverb",
+                  "meaning": "come forward"
                 },
                 {
                   "word": "avanti",
                   "lemma": "avanti",
-                  "pos": "noun",
-                  "meaning": "forward / before"
+                  "pos": "adverb",
+                  "meaning": "come forward"
                 }
               ]
             }
@@ -2917,31 +2917,31 @@ export const turandotAct1: Act = {
             {
               "id": "a1_s1_c45_l1",
               "original": "Cogli uncini e coi coltelli…",
-              "literal": "Come on, come on! Sweet lovers, come forward!",
+              "literal": "With hooks and with knives...",
               "tokens": [
                 {
                   "word": "Cogli",
                   "lemma": "cogli",
-                  "pos": "particle",
-                  "meaning": "Seize"
+                  "pos": "preposition",
+                  "meaning": "with the"
                 },
                 {
                   "word": "uncini",
                   "lemma": "uncinare",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "hooks"
                 },
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
                   "word": "coi",
                   "lemma": "coi",
-                  "pos": "noun",
-                  "meaning": "with-the"
+                  "pos": "preposition",
+                  "meaning": "with the"
                 },
                 {
                   "word": "coltelli",
@@ -2971,13 +2971,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "siam",
                   "lemma": "siam",
-                  "pos": "noun",
-                  "meaning": "we are"
+                  "pos": "verb",
+                  "meaning": "are"
                 },
                 {
                   "word": "pronti",
                   "lemma": "pronti",
-                  "pos": "verb",
+                  "pos": "adjective",
                   "meaning": "ready"
                 },
                 {
@@ -2990,7 +2990,7 @@ export const turandotAct1: Act = {
                   "word": "ricamar",
                   "lemma": "ricamar",
                   "pos": "verb",
-                  "meaning": "embroider"
+                  "meaning": "carve (lit. embroider)"
                 },
                 {
                   "word": "le",
@@ -3001,7 +3001,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "vostre",
                   "lemma": "vostre",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "your"
                 },
                 {
@@ -3026,7 +3026,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "Dolci",
                   "lemma": "dolci",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "sweet"
                 },
                 {
@@ -3038,14 +3038,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "avanti",
                   "lemma": "avanti",
-                  "pos": "noun",
-                  "meaning": "forward / before"
+                  "pos": "adverb",
+                  "meaning": "come forward"
                 },
                 {
                   "word": "avanti",
                   "lemma": "avanti",
-                  "pos": "noun",
-                  "meaning": "forward / before"
+                  "pos": "adverb",
+                  "meaning": "come forward"
                 }
               ]
             }
@@ -3063,13 +3063,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "siamo",
                   "lemma": "siamo",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "are"
                 },
                 {
                   "word": "pronti",
                   "lemma": "pronti",
-                  "pos": "verb",
+                  "pos": "adjective",
                   "meaning": "ready"
                 },
                 {
@@ -3082,7 +3082,7 @@ export const turandotAct1: Act = {
                   "word": "ricamar",
                   "lemma": "ricamar",
                   "pos": "verb",
-                  "meaning": "embroider"
+                  "meaning": "carve (lit. embroider)"
                 }
               ]
             }
@@ -3107,7 +3107,7 @@ export const turandotAct1: Act = {
                   "word": "folla",
                   "lemma": "folla",
                   "pos": "noun",
-                  "meaning": "crowd / throng"
+                  "meaning": "crowd"
                 },
                 {
                   "word": "i",
@@ -3155,13 +3155,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "Chi",
                   "lemma": "chi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "whoever"
                 },
                 {
                   "word": "quel",
                   "lemma": "quel",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "that"
                 },
                 {
@@ -3180,7 +3180,7 @@ export const turandotAct1: Act = {
                   "word": "apparire",
                   "lemma": "apparire",
                   "pos": "verb",
-                  "meaning": "to appear / to seem, to look"
+                  "meaning": "appear"
                 },
                 {
                   "word": "la",
@@ -3191,7 +3191,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "vedrà",
                   "lemma": "vedrà",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "will see"
                 }
               ]
@@ -3204,26 +3204,26 @@ export const turandotAct1: Act = {
                 {
                   "word": "Bianca",
                   "lemma": "bianca",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "white"
                 },
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
-                  "meaning": "to-the"
+                  "pos": "preposition",
+                  "meaning": "as"
                 },
                 {
                   "word": "pari",
                   "lemma": "pari",
-                  "pos": "verb",
-                  "meaning": "even"
+                  "pos": "adjective",
+                  "meaning": "equal"
                 },
                 {
                   "word": "della",
                   "lemma": "della",
-                  "pos": "noun",
-                  "meaning": "of-the"
+                  "pos": "preposition",
+                  "meaning": "to"
                 },
                 {
                   "word": "giada",
@@ -3247,13 +3247,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "come",
                   "lemma": "come",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "as"
                 },
                 {
                   "word": "quella",
                   "lemma": "quella",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "that"
                 },
                 {
@@ -3265,7 +3265,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -3345,7 +3345,7 @@ export const turandotAct1: Act = {
                   "word": "folla",
                   "lemma": "folla",
                   "pos": "noun",
-                  "meaning": "crowd / throng"
+                  "meaning": "crowd"
                 }
               ]
             },
@@ -3357,7 +3357,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "Dolci",
                   "lemma": "dolci",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "sweet"
                 },
                 {
@@ -3369,14 +3369,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "avanti",
                   "lemma": "avanti",
-                  "pos": "noun",
-                  "meaning": "forward / before"
+                  "pos": "adverb",
+                  "meaning": "come forward"
                 },
                 {
                   "word": "avanti",
                   "lemma": "avanti",
-                  "pos": "noun",
-                  "meaning": "forward / before"
+                  "pos": "adverb",
+                  "meaning": "come forward"
                 }
               ]
             },
@@ -3388,14 +3388,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "Quando",
                   "lemma": "quando",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "when"
                 },
                 {
                   "word": "rangola",
                   "lemma": "rangola",
-                  "pos": "noun",
-                  "meaning": "breathlessness / anxiety, worry"
+                  "pos": "verb",
+                  "meaning": "rattles"
                 },
                 {
                   "word": "il",
@@ -3412,8 +3412,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "gongola",
                   "lemma": "gongola",
-                  "pos": "noun",
-                  "meaning": "clam"
+                  "pos": "verb",
+                  "meaning": "gloats"
                 },
                 {
                   "word": "il",
@@ -3437,19 +3437,19 @@ export const turandotAct1: Act = {
                 {
                   "word": "Vano",
                   "lemma": "vano",
-                  "pos": "noun",
-                  "meaning": "vain / futile / opening"
+                  "pos": "adjective",
+                  "meaning": "vain"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
                   "word": "l",
                   "lemma": "l",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -3461,32 +3461,32 @@ export const turandotAct1: Act = {
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "pronoun",
+                  "pos": "conjunction",
                   "meaning": "if"
                 },
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "c",
                   "lemma": "c",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "there"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
                   "word": "fortuna",
                   "lemma": "fortuna",
                   "pos": "noun",
-                  "meaning": "fortune / luck"
+                  "meaning": "luck"
                 }
               ]
             },
@@ -3505,12 +3505,12 @@ export const turandotAct1: Act = {
                   "word": "enigmi",
                   "lemma": "enigma",
                   "pos": "noun",
-                  "meaning": "puzzles"
+                  "meaning": "riddles"
                 },
                 {
                   "word": "sono",
                   "lemma": "sono",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "are"
                 },
                 {
@@ -3534,14 +3534,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "particle",
-                  "meaning": "a / an"
+                  "pos": "adjective",
+                  "meaning": "one"
                 }
               ],
               "grammarNote": "'The riddles are three, death is one!' Turandot challenges Calaf; he retorts: 'No, no! The riddles are three, life is one!'"
@@ -3555,7 +3555,7 @@ export const turandotAct1: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "it"
+                  "meaning": "the"
                 },
                 {
                   "word": "morte",
@@ -3566,20 +3566,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "particle",
-                  "meaning": "a / an"
+                  "pos": "adjective",
+                  "meaning": "one"
                 },
                 {
                   "word": "Ungi",
                   "lemma": "ungere",
                   "pos": "verb",
-                  "meaning": "Grease"
+                  "meaning": "oil it"
                 },
                 {
                   "word": "arrota",
@@ -3610,12 +3610,12 @@ export const turandotAct1: Act = {
                   "word": "enigmi",
                   "lemma": "enigma",
                   "pos": "noun",
-                  "meaning": "puzzles"
+                  "meaning": "riddles"
                 },
                 {
                   "word": "sono",
                   "lemma": "sono",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "are"
                 },
                 {
@@ -3639,14 +3639,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "particle",
-                  "meaning": "a / an"
+                  "pos": "adjective",
+                  "meaning": "one"
                 }
               ],
               "grammarNote": "'The riddles are three, death is one!' Turandot challenges Calaf; he retorts: 'No, no! The riddles are three, life is one!'"
@@ -3659,8 +3659,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "let"
                 },
                 {
                   "word": "la",
@@ -3684,12 +3684,12 @@ export const turandotAct1: Act = {
                   "word": "sprizzi",
                   "lemma": "sprizzare",
                   "pos": "verb",
-                  "meaning": "you spurt"
+                  "meaning": "spray"
                 },
                 {
                   "word": "sangue",
                   "lemma": "sangue",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "blood"
                 }
               ]
@@ -3702,13 +3702,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "Chi",
                   "lemma": "chi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "who"
                 },
                 {
                   "word": "quel",
                   "lemma": "quel",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "that"
                 },
                 {
@@ -3764,25 +3764,25 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ah",
                   "lemma": "ah",
-                  "pos": "noun",
-                  "meaning": "Oh"
+                  "pos": "interjection",
+                  "meaning": "ah"
                 },
                 {
                   "word": "ah",
                   "lemma": "ah",
-                  "pos": "noun",
+                  "pos": "interjection",
                   "meaning": "ah"
                 },
                 {
                   "word": "Ah",
                   "lemma": "ah",
-                  "pos": "noun",
-                  "meaning": "Oh"
+                  "pos": "interjection",
+                  "meaning": "ah"
                 },
                 {
                   "word": "ah",
                   "lemma": "ah",
-                  "pos": "noun",
+                  "pos": "interjection",
                   "meaning": "ah"
                 }
               ]
@@ -3801,7 +3801,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "dove",
                   "lemma": "dove",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "where"
                 },
                 {
@@ -3832,8 +3832,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "Perché",
                   "lemma": "perché",
-                  "pos": "noun",
-                  "meaning": "why / because"
+                  "pos": "adverb",
+                  "meaning": "why"
                 },
                 {
                   "word": "tarda",
@@ -3888,13 +3888,13 @@ export const turandotAct1: Act = {
                   "word": "cielo",
                   "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "heaven / sky"
+                  "meaning": "sky"
                 },
                 {
                   "word": "Presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quickly"
                 },
                 {
                   "word": "vieni",
@@ -3912,14 +3912,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "Spunta",
                   "lemma": "spunta",
-                  "pos": "noun",
-                  "meaning": "dawns / crops up"
+                  "pos": "verb",
+                  "meaning": "rise"
                 },
                 {
                   "word": "O",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "testa",
@@ -3930,20 +3930,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "mozza",
                   "lemma": "mozza",
-                  "pos": "noun",
-                  "meaning": "a kind of cheese / synonym of mozzicone"
+                  "pos": "adjective",
+                  "meaning": "severed"
                 },
                 {
                   "word": "O",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "squallida",
                   "lemma": "squallida",
-                  "pos": "verb",
-                  "meaning": "squalid"
+                  "pos": "adjective",
+                  "meaning": "ghastly"
                 }
               ]
             },
@@ -3961,8 +3961,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "Spunta",
                   "lemma": "spunta",
-                  "pos": "noun",
-                  "meaning": "dawns / crops up"
+                  "pos": "verb",
+                  "meaning": "rise"
                 },
                 {
                   "word": "Mostrati",
@@ -3980,7 +3980,7 @@ export const turandotAct1: Act = {
                   "word": "cielo",
                   "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "heaven / sky"
+                  "meaning": "sky"
                 }
               ]
             },
@@ -3992,8 +3992,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "O",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "testa",
@@ -4004,14 +4004,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "mozza",
                   "lemma": "mozza",
-                  "pos": "noun",
-                  "meaning": "a kind of cheese / synonym of mozzicone"
+                  "pos": "adjective",
+                  "meaning": "severed"
                 },
                 {
                   "word": "O",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "esangue",
@@ -4029,8 +4029,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "O",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "esangue",
@@ -4041,14 +4041,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "o",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "squallida",
                   "lemma": "squallida",
-                  "pos": "verb",
-                  "meaning": "squalid"
+                  "pos": "adjective",
+                  "meaning": "ghastly"
                 }
               ]
             },
@@ -4060,8 +4060,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "O",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "taciturna",
@@ -4072,8 +4072,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "O",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "amante",
@@ -4084,14 +4084,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "smunta",
                   "lemma": "smunto",
-                  "pos": "verb",
-                  "meaning": "haggard"
+                  "pos": "adjective",
+                  "meaning": "wan"
                 },
                 {
                   "word": "dei",
                   "lemma": "dei",
-                  "pos": "noun",
-                  "meaning": "of-the"
+                  "pos": "preposition",
+                  "meaning": "of the"
                 },
                 {
                   "word": "morti",
@@ -4109,8 +4109,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "O",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "taciturna",
@@ -4134,7 +4134,7 @@ export const turandotAct1: Act = {
                   "word": "cielo",
                   "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "heaven / sky"
+                  "meaning": "sky"
                 }
               ]
             },
@@ -4146,20 +4146,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "Come",
                   "lemma": "come",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "how"
                 },
                 {
                   "word": "aspettano",
                   "lemma": "aspettano",
                   "pos": "verb",
-                  "meaning": "they wait"
+                  "meaning": "wait"
                 },
                 {
                   "word": "o",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "taciturna",
@@ -4183,20 +4183,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "tuo",
                   "lemma": "tuo",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "your"
                 },
                 {
                   "word": "funereo",
                   "lemma": "funereo",
                   "pos": "adjective",
-                  "meaning": "funereal, mournful / funeral"
+                  "meaning": "funereal"
                 },
                 {
                   "word": "lume",
                   "lemma": "lume",
                   "pos": "noun",
-                  "meaning": "light / candle flame"
+                  "meaning": "light"
                 },
                 {
                   "word": "i",
@@ -4220,8 +4220,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "O",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "esangue",
@@ -4232,14 +4232,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "squallida",
                   "lemma": "squallida",
-                  "pos": "verb",
-                  "meaning": "squalid"
+                  "pos": "adjective",
+                  "meaning": "ghastly"
                 },
                 {
                   "word": "O",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "testa",
@@ -4250,8 +4250,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "mozza",
                   "lemma": "mozza",
-                  "pos": "noun",
-                  "meaning": "a kind of cheese / synonym of mozzicone"
+                  "pos": "adjective",
+                  "meaning": "severed"
                 }
               ]
             },
@@ -4263,13 +4263,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "particle",
+                  "meaning": "look"
                 },
                 {
                   "word": "laggiù",
                   "lemma": "laggiù",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "over there"
                 },
                 {
@@ -4300,20 +4300,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quickly"
                 },
                 {
                   "word": "spunta",
                   "lemma": "spunta",
-                  "pos": "noun",
-                  "meaning": "dawns / crops up"
+                  "pos": "verb",
+                  "meaning": "rise"
                 },
                 {
                   "word": "O",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "testa",
@@ -4324,14 +4324,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "mozza",
                   "lemma": "mozza",
-                  "pos": "noun",
-                  "meaning": "a kind of cheese / synonym of mozzicone"
+                  "pos": "adjective",
+                  "meaning": "severed"
                 },
                 {
                   "word": "spunta",
                   "lemma": "spunta",
-                  "pos": "noun",
-                  "meaning": "dawns / crops up"
+                  "pos": "verb",
+                  "meaning": "rise"
                 }
               ]
             },
@@ -4349,8 +4349,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "O",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "testa",
@@ -4361,8 +4361,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "mozza",
                   "lemma": "mozza",
-                  "pos": "noun",
-                  "meaning": "a kind of cheese / synonym of mozzicone"
+                  "pos": "adjective",
+                  "meaning": "severed"
                 },
                 {
                   "word": "vieni",
@@ -4386,8 +4386,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "o",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "faccia",
@@ -4411,8 +4411,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "O",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "faccia",
@@ -4429,8 +4429,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "O",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "esangue",
@@ -4466,14 +4466,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "smunta",
                   "lemma": "smunto",
-                  "pos": "verb",
-                  "meaning": "haggard"
+                  "pos": "adjective",
+                  "meaning": "wan"
                 },
                 {
                   "word": "dei",
                   "lemma": "dei",
-                  "pos": "noun",
-                  "meaning": "of-the"
+                  "pos": "preposition",
+                  "meaning": "of the"
                 },
                 {
                   "word": "morti",
@@ -4491,8 +4491,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "O",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "amante",
@@ -4503,14 +4503,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "smunta",
                   "lemma": "smunto",
-                  "pos": "verb",
-                  "meaning": "haggard"
+                  "pos": "adjective",
+                  "meaning": "wan"
                 },
                 {
                   "word": "dei",
                   "lemma": "dei",
-                  "pos": "noun",
-                  "meaning": "of-the"
+                  "pos": "preposition",
+                  "meaning": "of the"
                 },
                 {
                   "word": "morti",
@@ -4533,8 +4533,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "spunta",
                   "lemma": "spunta",
-                  "pos": "noun",
-                  "meaning": "dawns / crops up"
+                  "pos": "verb",
+                  "meaning": "rise"
                 }
               ]
             },
@@ -4546,13 +4546,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "particle",
+                  "meaning": "look"
                 },
                 {
                   "word": "laggiù",
                   "lemma": "laggiù",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "over there"
                 },
                 {
@@ -4577,13 +4577,13 @@ export const turandotAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "across"
                 },
                 {
                   "word": "cielo",
                   "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "heaven / sky"
+                  "meaning": "sky"
                 }
               ]
             },
@@ -4601,8 +4601,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "sua",
                   "lemma": "sua",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "its"
                 },
                 {
                   "word": "luce",
@@ -4614,7 +4614,7 @@ export const turandotAct1: Act = {
                   "word": "smorta",
                   "lemma": "smorto",
                   "pos": "adjective",
-                  "meaning": "dull"
+                  "meaning": "wan"
                 }
               ]
             }
@@ -4650,14 +4650,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
                   "word": "smorta",
                   "lemma": "smorto",
                   "pos": "adjective",
-                  "meaning": "dull"
+                  "meaning": "wan"
                 }
               ]
             }
@@ -4675,14 +4675,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "Là",
                   "lemma": "là",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "there"
                 },
                 {
                   "word": "sui",
                   "lemma": "sui",
-                  "pos": "noun",
-                  "meaning": "on-the"
+                  "pos": "preposition",
+                  "meaning": "on the"
                 },
                 {
                   "word": "monti",
@@ -4693,8 +4693,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "dell",
                   "lemma": "dell",
-                  "pos": "noun",
-                  "meaning": "of-the"
+                  "pos": "preposition",
+                  "meaning": "of the"
                 },
                 {
                   "word": "Est",
@@ -4718,7 +4718,7 @@ export const turandotAct1: Act = {
                   "word": "cantò",
                   "lemma": "cantare",
                   "pos": "verb",
-                  "meaning": "he sang"
+                  "meaning": "sang"
                 }
               ]
             },
@@ -4730,13 +4730,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
                   "word": "l",
                   "lemma": "l",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -4748,7 +4748,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -4760,7 +4760,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
@@ -4778,7 +4778,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -4797,20 +4797,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "Dal",
                   "lemma": "dal",
-                  "pos": "noun",
-                  "meaning": "from-the"
+                  "pos": "preposition",
+                  "meaning": "from the"
                 },
                 {
                   "word": "deserto",
                   "lemma": "deserto",
-                  "pos": "adjective",
-                  "meaning": "deserted, desert"
+                  "pos": "noun",
+                  "meaning": "desert"
                 },
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
-                  "meaning": "to-the"
+                  "pos": "preposition",
+                  "meaning": "to the"
                 },
                 {
                   "word": "mar",
@@ -4821,14 +4821,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "odi",
                   "lemma": "odi",
-                  "pos": "noun",
-                  "meaning": "hearest"
+                  "pos": "verb",
+                  "meaning": "do you hear"
                 },
                 {
                   "word": "tu",
@@ -4845,7 +4845,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "voci",
                   "lemma": "voci",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "voices"
                 },
                 {
@@ -4871,7 +4871,7 @@ export const turandotAct1: Act = {
                   "word": "scendi",
                   "lemma": "scendere",
                   "pos": "verb",
-                  "meaning": "descend / come down"
+                  "meaning": "come down"
                 },
                 {
                   "word": "a",
@@ -4895,32 +4895,32 @@ export const turandotAct1: Act = {
                 {
                   "word": "Tutto",
                   "lemma": "tutto",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "everything"
                 },
                 {
                   "word": "fiorirà",
                   "lemma": "fiorire",
                   "pos": "verb",
-                  "meaning": "will bloom / blossom"
+                  "meaning": "will bloom"
                 },
                 {
                   "word": "tutto",
                   "lemma": "tutto",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "everything"
                 },
                 {
                   "word": "splenderà",
                   "lemma": "splendere",
                   "pos": "verb",
-                  "meaning": "will shine / glow"
+                  "meaning": "will shine"
                 },
                 {
                   "word": "Ah",
                   "lemma": "ah",
-                  "pos": "noun",
-                  "meaning": "Oh"
+                  "pos": "interjection",
+                  "meaning": "ah"
                 }
               ]
             }
@@ -4947,14 +4947,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "Com'è",
                   "lemma": "com'è",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "how is"
                 },
                 {
                   "word": "fermo",
                   "lemma": "fermo",
                   "pos": "adjective",
-                  "meaning": "still / firm"
+                  "meaning": "steady"
                 },
                 {
                   "word": "il",
@@ -4965,20 +4965,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "suo",
                   "lemma": "suo",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "his"
                 },
                 {
                   "word": "passo",
                   "lemma": "passo",
                   "pos": "noun",
-                  "meaning": "step / pace"
+                  "meaning": "step"
                 },
                 {
                   "word": "Grazia",
                   "lemma": "grazia",
                   "pos": "noun",
-                  "meaning": "favor / grace"
+                  "meaning": "mercy"
                 }
               ]
             },
@@ -4990,20 +4990,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "Com'è",
                   "lemma": "com'è",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "how is"
                 },
                 {
                   "word": "dolce",
                   "lemma": "dolce",
                   "pos": "adjective",
-                  "meaning": "sweet / tender"
+                  "meaning": "gentle"
                 },
                 {
                   "word": "dolce",
                   "lemma": "dolce",
                   "pos": "adjective",
-                  "meaning": "sweet / tender"
+                  "meaning": "gentle"
                 },
                 {
                   "word": "il",
@@ -5014,14 +5014,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "suo",
                   "lemma": "suo",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "his"
                 },
                 {
                   "word": "volto",
                   "lemma": "volto",
                   "pos": "noun",
-                  "meaning": "face / visage"
+                  "meaning": "face"
                 }
               ]
             },
@@ -5033,14 +5033,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ha",
                   "lemma": "ha",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "has"
                 },
                 {
                   "word": "negli",
                   "lemma": "negli",
-                  "pos": "noun",
-                  "meaning": "in-the"
+                  "pos": "preposition",
+                  "meaning": "in the"
                 },
                 {
                   "word": "occhi",
@@ -5051,14 +5051,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "l",
                   "lemma": "l",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
                   "word": "ebbrezza",
                   "lemma": "ebbrezza",
                   "pos": "noun",
-                  "meaning": "intoxication, inebriation / thrill"
+                  "meaning": "rapture"
                 },
                 {
                   "word": "Pietà",
@@ -5076,14 +5076,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "Com'è",
                   "lemma": "com'è",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "how is"
                 },
                 {
                   "word": "fermo",
                   "lemma": "fermo",
                   "pos": "adjective",
-                  "meaning": "still / firm"
+                  "meaning": "steady"
                 },
                 {
                   "word": "il",
@@ -5094,14 +5094,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "suo",
                   "lemma": "suo",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "his"
                 },
                 {
                   "word": "passo",
                   "lemma": "passo",
                   "pos": "noun",
-                  "meaning": "step / pace"
+                  "meaning": "step"
                 }
               ]
             },
@@ -5113,14 +5113,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ha",
                   "lemma": "ha",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "has"
                 },
                 {
                   "word": "negli",
                   "lemma": "negli",
-                  "pos": "noun",
-                  "meaning": "in-the"
+                  "pos": "preposition",
+                  "meaning": "in the"
                 },
                 {
                   "word": "occhi",
@@ -5132,7 +5132,7 @@ export const turandotAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "gioia",
@@ -5168,20 +5168,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ah",
                   "lemma": "ah",
-                  "pos": "noun",
-                  "meaning": "Oh"
+                  "pos": "interjection",
+                  "meaning": "ah"
                 },
                 {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "grazia",
                   "lemma": "grazia",
                   "pos": "noun",
-                  "meaning": "favor / grace"
+                  "meaning": "mercy"
                 }
               ]
             }
@@ -5206,7 +5206,7 @@ export const turandotAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "on"
                 },
                 {
                   "word": "lui",
@@ -5243,7 +5243,7 @@ export const turandotAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "on"
                 },
                 {
                   "word": "lui",
@@ -5274,13 +5274,13 @@ export const turandotAct1: Act = {
                   "word": "Grazia",
                   "lemma": "grazia",
                   "pos": "noun",
-                  "meaning": "favor / grace"
+                  "meaning": "mercy"
                 },
                 {
                   "word": "Grazia",
                   "lemma": "grazia",
                   "pos": "noun",
-                  "meaning": "favor / grace"
+                  "meaning": "mercy"
                 }
               ]
             },
@@ -5299,7 +5299,7 @@ export const turandotAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "on"
                 },
                 {
                   "word": "lui",
@@ -5335,8 +5335,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ch",
                   "lemma": "ch",
-                  "pos": "noun",
-                  "meaning": "that / which"
+                  "pos": "conjunction",
+                  "meaning": "let"
                 },
                 {
                   "word": "io",
@@ -5353,20 +5353,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "veda",
                   "lemma": "veda",
-                  "pos": "noun",
-                  "meaning": "may see / let him see"
+                  "pos": "verb",
+                  "meaning": "see"
                 },
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
                   "word": "ch",
                   "lemma": "ch",
-                  "pos": "noun",
-                  "meaning": "that / which"
+                  "pos": "conjunction",
+                  "meaning": "let"
                 },
                 {
                   "word": "io",
@@ -5383,7 +5383,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "maledica",
                   "lemma": "maledico",
-                  "pos": "adjective",
+                  "pos": "verb",
                   "meaning": "curse"
                 }
               ]
@@ -5396,14 +5396,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "Crudele",
                   "lemma": "crudele",
-                  "pos": "noun",
-                  "meaning": "cruel"
+                  "pos": "adjective",
+                  "meaning": "cruel one"
                 },
                 {
                   "word": "ch",
                   "lemma": "ch",
-                  "pos": "noun",
-                  "meaning": "that / which"
+                  "pos": "conjunction",
+                  "meaning": "let"
                 },
                 {
                   "word": "io",
@@ -5420,7 +5420,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "maledica",
                   "lemma": "maledico",
-                  "pos": "adjective",
+                  "pos": "verb",
                   "meaning": "curse"
                 }
               ]
@@ -5452,7 +5452,7 @@ export const turandotAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "on"
                 },
                 {
                   "word": "lui",
@@ -5508,7 +5508,7 @@ export const turandotAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "on"
                 },
                 {
                   "word": "lui",
@@ -5526,7 +5526,7 @@ export const turandotAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "on"
                 },
                 {
                   "word": "lui",
@@ -5545,25 +5545,25 @@ export const turandotAct1: Act = {
                   "word": "Pietà",
                   "lemma": "pietà",
                   "pos": "noun",
-                  "meaning": "pity / mercy / piety"
+                  "meaning": "pity"
                 },
                 {
                   "word": "Pietà",
                   "lemma": "pietà",
                   "pos": "noun",
-                  "meaning": "pity / mercy / piety"
+                  "meaning": "pity"
                 },
                 {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "grazia",
                   "lemma": "grazia",
                   "pos": "noun",
-                  "meaning": "favor / grace"
+                  "meaning": "mercy"
                 },
                 {
                   "word": "Principessa",
@@ -5588,25 +5588,25 @@ export const turandotAct1: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "grazia",
                   "lemma": "grazia",
                   "pos": "noun",
-                  "meaning": "favor / grace"
+                  "meaning": "mercy"
                 },
                 {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "grazia",
                   "lemma": "grazia",
                   "pos": "noun",
-                  "meaning": "favor / grace"
+                  "meaning": "mercy"
                 }
               ]
             }
@@ -5624,13 +5624,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "O",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "divina",
                   "lemma": "divina",
-                  "pos": "verb",
+                  "pos": "adjective",
                   "meaning": "divine"
                 },
                 {
@@ -5649,20 +5649,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "O",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "meraviglia",
                   "lemma": "meraviglia",
                   "pos": "noun",
-                  "meaning": "wonder / marvel"
+                  "meaning": "marvel"
                 },
                 {
                   "word": "O",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "sogno",
@@ -5686,14 +5686,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "O",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "gran",
                   "lemma": "gran",
-                  "pos": "noun",
-                  "meaning": "great / big"
+                  "pos": "adjective",
+                  "meaning": "great"
                 },
                 {
                   "word": "Koung-tzè",
@@ -5711,8 +5711,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "may"
                 },
                 {
                   "word": "lo",
@@ -5729,8 +5729,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
-                  "meaning": "of-the"
+                  "pos": "preposition",
+                  "meaning": "of the"
                 },
                 {
                   "word": "morente",
@@ -5742,7 +5742,7 @@ export const turandotAct1: Act = {
                   "word": "giunga",
                   "lemma": "giungere",
                   "pos": "verb",
-                  "meaning": "come"
+                  "meaning": "reach"
                 },
                 {
                   "word": "fino",
@@ -5784,14 +5784,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
                   "word": "fai",
                   "lemma": "fai",
-                  "pos": "noun",
-                  "meaning": "doest / makest"
+                  "pos": "verb",
+                  "meaning": "are you doing"
                 }
               ]
             }
@@ -5809,14 +5809,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "senti",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "listen! / feel! / you hear"
+                  "meaning": "do you feel"
                 },
                 {
                   "word": "Il",
@@ -5827,32 +5827,32 @@ export const turandotAct1: Act = {
                 {
                   "word": "suo",
                   "lemma": "suo",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "her"
                 },
                 {
                   "word": "profumo",
                   "lemma": "profumo",
-                  "pos": "verb",
-                  "meaning": "perfume"
+                  "pos": "noun",
+                  "meaning": "fragrance"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
                   "word": "nell",
                   "lemma": "nell",
-                  "pos": "noun",
-                  "meaning": "in-the"
+                  "pos": "preposition",
+                  "meaning": "in the"
                 },
                 {
                   "word": "aria",
                   "lemma": "aria",
                   "pos": "noun",
-                  "meaning": "air / tune"
+                  "meaning": "air"
                 }
               ]
             },
@@ -5864,14 +5864,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
                   "word": "nell",
                   "lemma": "nell",
-                  "pos": "noun",
-                  "meaning": "in-the"
+                  "pos": "preposition",
+                  "meaning": "in the"
                 },
                 {
                   "word": "anima",
@@ -5901,8 +5901,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "perdi",
                   "lemma": "perdi",
-                  "pos": "noun",
-                  "meaning": "losest"
+                  "pos": "verb",
+                  "meaning": "are ruining"
                 }
               ]
             }
@@ -5920,13 +5920,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "O",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "divina",
                   "lemma": "divina",
-                  "pos": "verb",
+                  "pos": "adjective",
                   "meaning": "divine"
                 },
                 {
@@ -5939,7 +5939,7 @@ export const turandotAct1: Act = {
                   "word": "meraviglia",
                   "lemma": "meraviglia",
                   "pos": "noun",
-                  "meaning": "wonder / marvel"
+                  "meaning": "marvel"
                 }
               ]
             },
@@ -6043,7 +6043,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "Qui",
                   "lemma": "qui",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "here"
                 },
                 {
@@ -6055,19 +6055,19 @@ export const turandotAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "c",
                   "lemma": "c",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "there"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 }
               ]
@@ -6080,19 +6080,19 @@ export const turandotAct1: Act = {
                 {
                   "word": "Prendi",
                   "lemma": "prendi",
-                  "pos": "noun",
-                  "meaning": "takest"
+                  "pos": "verb",
+                  "meaning": "take"
                 },
                 {
                   "word": "nella",
                   "lemma": "nella",
-                  "pos": "noun",
-                  "meaning": "in-the"
+                  "pos": "preposition",
+                  "meaning": "in the"
                 },
                 {
                   "word": "tua",
                   "lemma": "tua",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "your"
                 },
                 {
@@ -6110,8 +6110,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "sua",
                   "lemma": "sua",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "his"
                 },
                 {
                   "word": "mano",
@@ -6136,19 +6136,19 @@ export const turandotAct1: Act = {
                   "word": "Signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "lord"
                 },
                 {
                   "word": "andiam",
                   "lemma": "andiam",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "let us go"
                 },
                 {
                   "word": "lontano",
                   "lemma": "lontano",
-                  "pos": "noun",
-                  "meaning": "far / distant"
+                  "pos": "adverb",
+                  "meaning": "far away"
                 }
               ]
             }
@@ -6167,7 +6167,7 @@ export const turandotAct1: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "vita",
@@ -6178,20 +6178,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "c",
                   "lemma": "c",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "there"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
                   "word": "laggiù",
                   "lemma": "laggiù",
-                  "pos": "noun",
-                  "meaning": "over there"
+                  "pos": "adverb",
+                  "meaning": "out there"
                 }
               ]
             }
@@ -6209,20 +6209,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "Quest",
                   "lemma": "quest",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "this"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "vita",
@@ -6253,7 +6253,7 @@ export const turandotAct1: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "vita",
@@ -6264,20 +6264,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "c",
                   "lemma": "c",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "there"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
                   "word": "laggiù",
                   "lemma": "laggiù",
-                  "pos": "noun",
-                  "meaning": "over there"
+                  "pos": "adverb",
+                  "meaning": "out there"
                 }
               ]
             }
@@ -6332,7 +6332,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "Qui",
                   "lemma": "qui",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "here"
                 },
                 {
@@ -6344,19 +6344,19 @@ export const turandotAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "c",
                   "lemma": "c",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "there"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 }
               ]
@@ -6376,7 +6376,7 @@ export const turandotAct1: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "vita",
@@ -6393,13 +6393,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
                   "word": "qui",
                   "lemma": "qui",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "here"
                 }
               ]
@@ -6462,8 +6462,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ah",
                   "lemma": "ah",
-                  "pos": "noun",
-                  "meaning": "Oh"
+                  "pos": "interjection",
+                  "meaning": "ah"
                 }
               ]
             }
@@ -6481,8 +6481,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "Vuoi",
                   "lemma": "vuoi",
-                  "pos": "noun",
-                  "meaning": "wantest"
+                  "pos": "verb",
+                  "meaning": "do you want"
                 },
                 {
                   "word": "morire",
@@ -6493,8 +6493,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "così",
                   "lemma": "così",
-                  "pos": "noun",
-                  "meaning": "so / thus"
+                  "pos": "adverb",
+                  "meaning": "like this"
                 }
               ]
             }
@@ -6513,7 +6513,7 @@ export const turandotAct1: Act = {
                   "word": "Vincere",
                   "lemma": "vincere",
                   "pos": "verb",
-                  "meaning": "to win / to vanquish, to conquer, to defeat"
+                  "meaning": "to conquer"
                 },
                 {
                   "word": "padre",
@@ -6524,14 +6524,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "nella",
                   "lemma": "nella",
-                  "pos": "noun",
-                  "meaning": "in-the"
+                  "pos": "preposition",
+                  "meaning": "in the"
                 },
                 {
                   "word": "sua",
                   "lemma": "sua",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "her"
                 },
                 {
                   "word": "bellezza",
@@ -6555,8 +6555,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "Vuoi",
                   "lemma": "vuoi",
-                  "pos": "noun",
-                  "meaning": "wantest"
+                  "pos": "verb",
+                  "meaning": "do you want"
                 },
                 {
                   "word": "finire",
@@ -6567,8 +6567,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "così",
                   "lemma": "così",
-                  "pos": "noun",
-                  "meaning": "so / thus"
+                  "pos": "adverb",
+                  "meaning": "like this"
                 }
               ]
             }
@@ -6587,7 +6587,7 @@ export const turandotAct1: Act = {
                   "word": "Vincere",
                   "lemma": "vincere",
                   "pos": "verb",
-                  "meaning": "to win / to vanquish, to conquer, to defeat"
+                  "meaning": "to conquer"
                 },
                 {
                   "word": "gloriosamente",
@@ -6598,19 +6598,19 @@ export const turandotAct1: Act = {
                 {
                   "word": "nella",
                   "lemma": "nella",
-                  "pos": "noun",
-                  "meaning": "in-the"
+                  "pos": "preposition",
+                  "meaning": "in the"
                 },
                 {
                   "word": "sua",
                   "lemma": "sua",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "her"
                 },
                 {
                   "word": "bellezza",
                   "lemma": "bellezza",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "beauty"
                 }
               ]
@@ -6639,31 +6639,31 @@ export const turandotAct1: Act = {
                   "word": "Fermo",
                   "lemma": "fermo",
                   "pos": "adjective",
-                  "meaning": "still / firm"
+                  "meaning": "stop"
                 },
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
                   "word": "fai",
                   "lemma": "fai",
-                  "pos": "noun",
-                  "meaning": "doest / makest"
+                  "pos": "verb",
+                  "meaning": "are you doing"
                 },
                 {
                   "word": "T",
                   "lemma": "t",
-                  "pos": "noun",
-                  "meaning": "you"
+                  "pos": "pronoun",
+                  "meaning": "yourself"
                 },
                 {
                   "word": "arresta",
                   "lemma": "arrestare",
                   "pos": "verb",
-                  "meaning": "arrest"
+                  "meaning": "halt"
                 }
               ]
             },
@@ -6675,7 +6675,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "Chi",
                   "lemma": "chi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "who"
                 },
                 {
@@ -6687,26 +6687,26 @@ export const turandotAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
                   "word": "fai",
                   "lemma": "fai",
-                  "pos": "noun",
-                  "meaning": "doest / makest"
+                  "pos": "verb",
+                  "meaning": "are you doing"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
                   "word": "vuoi",
                   "lemma": "vuoi",
-                  "pos": "noun",
-                  "meaning": "wantest"
+                  "pos": "verb",
+                  "meaning": "do you want"
                 },
                 {
                   "word": "Va",
@@ -6717,7 +6717,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "away"
                 }
               ]
@@ -6743,31 +6743,31 @@ export const turandotAct1: Act = {
                   "word": "porta",
                   "lemma": "porta",
                   "pos": "noun",
-                  "meaning": "door / gate"
+                  "meaning": "gate"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
                   "word": "questa",
                   "lemma": "questa",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "this"
                 },
                 {
                   "word": "della",
                   "lemma": "della",
-                  "pos": "noun",
-                  "meaning": "of-the"
+                  "pos": "preposition",
+                  "meaning": "of the"
                 },
                 {
                   "word": "gran",
                   "lemma": "gran",
-                  "pos": "noun",
-                  "meaning": "great / big"
+                  "pos": "adjective",
+                  "meaning": "great"
                 },
                 {
                   "word": "beccheria",
@@ -6786,7 +6786,7 @@ export const turandotAct1: Act = {
                   "word": "Pazzo",
                   "lemma": "pazzo",
                   "pos": "noun",
-                  "meaning": "madman / crazy"
+                  "meaning": "madman"
                 },
                 {
                   "word": "va",
@@ -6797,7 +6797,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "away"
                 }
               ]
@@ -6810,44 +6810,44 @@ export const turandotAct1: Act = {
                 {
                   "word": "Qui",
                   "lemma": "qui",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "here"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one (impersonal)"
                 },
                 {
                   "word": "strozza",
                   "lemma": "strozza",
-                  "pos": "noun",
-                  "meaning": "throat"
+                  "pos": "verb",
+                  "meaning": "strangles"
                 },
                 {
                   "word": "Si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one (impersonal)"
                 },
                 {
                   "word": "trivella",
                   "lemma": "trivella",
-                  "pos": "noun",
-                  "meaning": "auger / drill"
+                  "pos": "verb",
+                  "meaning": "drills"
                 },
                 {
                   "word": "Si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one (impersonal)"
                 },
                 {
                   "word": "sgozza",
                   "lemma": "sgozzare",
                   "pos": "verb",
-                  "meaning": "slaughters"
+                  "meaning": "slits throats"
                 }
               ]
             },
@@ -6860,37 +6860,37 @@ export const turandotAct1: Act = {
                   "word": "Si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one (impersonal)"
                 },
                 {
                   "word": "spella",
                   "lemma": "spellare",
                   "pos": "verb",
-                  "meaning": "peel"
+                  "meaning": "flays"
                 },
                 {
                   "word": "Si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one (impersonal)"
                 },
                 {
                   "word": "uncina",
                   "lemma": "uncinare",
                   "pos": "verb",
-                  "meaning": "hook"
+                  "meaning": "hooks"
                 },
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
                   "word": "scapitozza",
                   "lemma": "scapitozzare",
                   "pos": "verb",
-                  "meaning": "unlucky"
+                  "meaning": "beheads"
                 }
               ]
             },
@@ -6908,38 +6908,38 @@ export const turandotAct1: Act = {
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "away"
                 },
                 {
                   "word": "Si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one (impersonal)"
                 },
                 {
                   "word": "sega",
                   "lemma": "sega",
-                  "pos": "noun",
-                  "meaning": "saw / wank, hand job"
+                  "pos": "verb",
+                  "meaning": "saws"
                 },
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one (impersonal)"
                 },
                 {
                   "word": "sbudella",
                   "lemma": "sbudella",
                   "pos": "verb",
-                  "meaning": "guts"
+                  "meaning": "disembowels"
                 },
                 {
                   "word": "Va",
@@ -6950,7 +6950,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "away"
                 }
               ]
@@ -6964,18 +6964,18 @@ export const turandotAct1: Act = {
                   "word": "Sollecito",
                   "lemma": "sollecito",
                   "pos": "adjective",
-                  "meaning": "prompt, quick, speedy / solicitous, attentive, careful"
+                  "meaning": "quick"
                 },
                 {
                   "word": "precipite…Va",
                   "lemma": "precipite…va",
-                  "pos": "noun",
-                  "meaning": "rushes…Go"
+                  "pos": "adjective",
+                  "meaning": "headlong... go"
                 },
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "away"
                 }
               ]
@@ -6988,26 +6988,26 @@ export const turandotAct1: Act = {
                 {
                   "word": "Al",
                   "lemma": "al",
-                  "pos": "noun",
-                  "meaning": "to-the"
+                  "pos": "preposition",
+                  "meaning": "to the"
                 },
                 {
                   "word": "tuo",
                   "lemma": "tuo",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "your"
                 },
                 {
                   "word": "paese",
                   "lemma": "paese",
                   "pos": "noun",
-                  "meaning": "town / country"
+                  "meaning": "country"
                 },
                 {
                   "word": "torna",
                   "lemma": "torna",
-                  "pos": "noun",
-                  "meaning": "returns"
+                  "pos": "verb",
+                  "meaning": "return"
                 },
                 {
                   "word": "in",
@@ -7019,25 +7019,25 @@ export const turandotAct1: Act = {
                   "word": "cerco",
                   "lemma": "cerco",
                   "pos": "noun",
-                  "meaning": "seek"
+                  "meaning": "search (cerca)"
                 },
                 {
                   "word": "d",
                   "lemma": "d",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of"
                 },
                 {
                   "word": "uno",
                   "lemma": "uno",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "stipite",
                   "lemma": "stipite",
                   "pos": "noun",
-                  "meaning": "jamb / stem"
+                  "meaning": "doorpost"
                 }
               ]
             },
@@ -7049,19 +7049,19 @@ export const turandotAct1: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
                   "word": "vuoi",
                   "lemma": "vuoi",
-                  "pos": "noun",
-                  "meaning": "wantest"
+                  "pos": "verb",
+                  "meaning": "do you want"
                 },
                 {
                   "word": "chi",
                   "lemma": "chi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "who"
                 },
                 {
@@ -7081,7 +7081,7 @@ export const turandotAct1: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "romperti",
@@ -7093,7 +7093,7 @@ export const turandotAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "your (lit. the)"
                 },
                 {
                   "word": "corona",
@@ -7117,7 +7117,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "away"
                 },
                 {
@@ -7129,7 +7129,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "away"
                 }
               ]
@@ -7142,19 +7142,19 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
                   "word": "qui",
                   "lemma": "qui",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "here"
                 },
                 {
                   "word": "no",
                   "lemma": "no",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "no"
                 }
               ]
@@ -7168,7 +7168,7 @@ export const turandotAct1: Act = {
                   "word": "Pazzo",
                   "lemma": "pazzo",
                   "pos": "noun",
-                  "meaning": "madman / crazy"
+                  "meaning": "madman"
                 },
                 {
                   "word": "va",
@@ -7179,7 +7179,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "away"
                 },
                 {
@@ -7191,7 +7191,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "away"
                 }
               ]
@@ -7216,8 +7216,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "passare",
                   "lemma": "passare",
-                  "pos": "noun",
-                  "meaning": "to pass"
+                  "pos": "verb",
+                  "meaning": "pass"
                 }
               ]
             }
@@ -7235,13 +7235,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "Qui",
                   "lemma": "qui",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "here"
                 },
                 {
                   "word": "tutti",
                   "lemma": "tutti",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "all"
                 },
                 {
@@ -7259,14 +7259,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "sono",
                   "lemma": "sono",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "are"
                 },
                 {
                   "word": "occupati",
                   "lemma": "occupato",
-                  "pos": "verb",
-                  "meaning": "busy"
+                  "pos": "adjective",
+                  "meaning": "full (occupied)"
                 }
               ]
             },
@@ -7278,7 +7278,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "Qui",
                   "lemma": "qui",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "here"
                 },
                 {
@@ -7297,7 +7297,7 @@ export const turandotAct1: Act = {
                   "word": "pazzi",
                   "lemma": "pazzi",
                   "pos": "noun",
-                  "meaning": "mad / crazy"
+                  "meaning": "madmen"
                 },
                 {
                   "word": "indigeni",
@@ -7315,32 +7315,32 @@ export const turandotAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "vogliam",
                   "lemma": "vogliam",
                   "pos": "verb",
-                  "meaning": "I want"
+                  "meaning": "we want"
                 },
                 {
                   "word": "più",
                   "lemma": "più",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "more"
                 },
                 {
                   "word": "pazzi",
                   "lemma": "pazzi",
                   "pos": "noun",
-                  "meaning": "mad / crazy"
+                  "meaning": "madmen"
                 },
                 {
                   "word": "forestieri",
                   "lemma": "forestiero",
                   "pos": "adjective",
-                  "meaning": "foreigners"
+                  "meaning": "foreign"
                 }
               ]
             },
@@ -7352,8 +7352,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "O",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "conjunction",
+                  "meaning": "either"
                 },
                 {
                   "word": "scappi",
@@ -7364,7 +7364,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "o",
                   "lemma": "o",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "or"
                 },
                 {
@@ -7376,14 +7376,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "funeral",
                   "lemma": "funerale",
-                  "pos": "adjective",
-                  "meaning": "of or pertaining to a deceased and his/her funeral; funeral, funereal"
+                  "pos": "noun",
+                  "meaning": "funeral"
                 },
                 {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "for"
                 },
                 {
                   "word": "te",
@@ -7394,14 +7394,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "s",
                   "lemma": "s",
-                  "pos": "noun",
-                  "meaning": "oneself"
+                  "pos": "pronoun",
+                  "meaning": "itself"
                 },
                 {
                   "word": "appressa",
                   "lemma": "appressare",
                   "pos": "verb",
-                  "meaning": "approaching"
+                  "meaning": "draws near"
                 }
               ]
             }
@@ -7425,8 +7425,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "passare",
                   "lemma": "passare",
-                  "pos": "noun",
-                  "meaning": "to pass"
+                  "pos": "verb",
+                  "meaning": "pass"
                 }
               ]
             }
@@ -7462,19 +7462,19 @@ export const turandotAct1: Act = {
                 {
                   "word": "Peuh",
                   "lemma": "Peuh",
-                  "pos": "noun",
-                  "meaning": "Whoa"
+                  "pos": "interjection",
+                  "meaning": "pah"
                 },
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
                   "word": "cos'è",
                   "lemma": "cos'è",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what is it"
                 }
               ]
@@ -7499,8 +7499,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "colla",
                   "lemma": "colla",
-                  "pos": "noun",
-                  "meaning": "with-the"
+                  "pos": "preposition",
+                  "meaning": "with a"
                 },
                 {
                   "word": "corona",
@@ -7512,7 +7512,7 @@ export const turandotAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "on"
                 },
                 {
                   "word": "testa",
@@ -7530,7 +7530,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -7543,19 +7543,19 @@ export const turandotAct1: Act = {
                   "word": "manto",
                   "lemma": "manto",
                   "pos": "noun",
-                  "meaning": "mantle / cloak"
+                  "meaning": "cloak"
                 },
                 {
                   "word": "colla",
                   "lemma": "colla",
-                  "pos": "noun",
-                  "meaning": "with-the"
+                  "pos": "preposition",
+                  "meaning": "with the"
                 },
                 {
                   "word": "frangia",
                   "lemma": "frangia",
                   "pos": "noun",
-                  "meaning": "fringe, forelock, bang / ruche, ruching, ruffle"
+                  "meaning": "fringe"
                 }
               ]
             },
@@ -7567,26 +7567,26 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "pronoun",
+                  "pos": "conjunction",
                   "meaning": "if"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "particle",
+                  "pos": "pronoun",
                   "meaning": "her"
                 },
                 {
                   "word": "spogli",
                   "lemma": "spogliare",
                   "pos": "verb",
-                  "meaning": "bare"
+                  "meaning": "you strip"
                 },
                 {
                   "word": "nuda",
@@ -7597,7 +7597,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -7616,7 +7616,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -7634,32 +7634,32 @@ export const turandotAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
                   "word": "roba",
                   "lemma": "roba",
                   "pos": "noun",
-                  "meaning": "things, stuff / goods, property, belongings"
+                  "meaning": "stuff"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "pronoun",
+                  "meaning": "that"
                 },
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one (impersonal)"
                 },
                 {
                   "word": "mangia",
@@ -7689,8 +7689,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "passare",
                   "lemma": "passare",
-                  "pos": "noun",
-                  "meaning": "to pass"
+                  "pos": "verb",
+                  "meaning": "pass"
                 },
                 {
                   "word": "lasciatemi",
@@ -7714,19 +7714,19 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ah",
                   "lemma": "ah",
-                  "pos": "noun",
-                  "meaning": "Oh"
-                },
-                {
-                  "word": "ah",
-                  "lemma": "ah",
-                  "pos": "noun",
+                  "pos": "interjection",
                   "meaning": "ah"
                 },
                 {
                   "word": "ah",
                   "lemma": "ah",
-                  "pos": "noun",
+                  "pos": "interjection",
+                  "meaning": "ah"
+                },
+                {
+                  "word": "ah",
+                  "lemma": "ah",
+                  "pos": "interjection",
                   "meaning": "ah"
                 }
               ]
@@ -7746,7 +7746,7 @@ export const turandotAct1: Act = {
                   "word": "Lascia",
                   "lemma": "lasciare",
                   "pos": "verb",
-                  "meaning": "leaves / lets"
+                  "meaning": "leave (forget)"
                 },
                 {
                   "word": "le",
@@ -7763,14 +7763,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "O",
                   "lemma": "o",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "or"
                 },
                 {
                   "word": "prendi",
                   "lemma": "prendi",
-                  "pos": "noun",
-                  "meaning": "takest"
+                  "pos": "verb",
+                  "meaning": "take"
                 },
                 {
                   "word": "cento",
@@ -7787,20 +7787,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "for"
                 },
                 {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "fondo",
                   "lemma": "fondo",
                   "pos": "noun",
-                  "meaning": "bottom / deep"
+                  "meaning": "end (after all)"
                 }
               ]
             },
@@ -7818,8 +7818,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "più",
                   "lemma": "più",
-                  "pos": "noun",
-                  "meaning": "more"
+                  "pos": "adverb",
+                  "meaning": "most"
                 },
                 {
                   "word": "sublime",
@@ -7836,8 +7836,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
-                  "meaning": "of-the"
+                  "pos": "preposition",
+                  "meaning": "in the"
                 },
                 {
                   "word": "mondo",
@@ -7848,14 +7848,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "ha",
                   "lemma": "ha",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "has"
                 },
                 {
                   "word": "una",
                   "lemma": "una",
-                  "pos": "particle",
-                  "meaning": "a / an"
+                  "pos": "adjective",
+                  "meaning": "one"
                 },
                 {
                   "word": "faccia",
@@ -7873,7 +7873,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "due",
                   "lemma": "due",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "two"
                 },
                 {
@@ -7885,13 +7885,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
                   "word": "due",
                   "lemma": "due",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "two"
                 },
                 {
@@ -7910,8 +7910,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "sì",
                   "lemma": "sì",
-                  "pos": "noun",
-                  "meaning": "yes"
+                  "pos": "adverb",
+                  "meaning": "so"
                 },
                 {
                   "word": "belle",
@@ -7928,14 +7928,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "sì",
                   "lemma": "sì",
-                  "pos": "noun",
-                  "meaning": "yes"
+                  "pos": "adverb",
+                  "meaning": "so"
                 },
                 {
                   "word": "sì",
                   "lemma": "sì",
-                  "pos": "noun",
-                  "meaning": "yes"
+                  "pos": "adverb",
+                  "meaning": "so"
                 }
               ]
             },
@@ -7953,20 +7953,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
                   "word": "sempre",
                   "lemma": "sempre",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "always"
                 },
                 {
                   "word": "quelle",
                   "lemma": "quelle",
-                  "pos": "noun",
-                  "meaning": "those"
+                  "pos": "pronoun",
+                  "meaning": "the same"
                 }
               ]
             },
@@ -7996,14 +7996,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "o",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "sciocco",
                   "lemma": "sciocco",
                   "pos": "noun",
-                  "meaning": "fool / silly"
+                  "meaning": "fool"
                 }
               ]
             },
@@ -8015,8 +8015,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "avrai",
                   "lemma": "avrai",
-                  "pos": "noun",
-                  "meaning": "wilt have"
+                  "pos": "verb",
+                  "meaning": "you will have"
                 },
                 {
                   "word": "gambe",
@@ -8028,13 +8028,13 @@ export const turandotAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "to (in)"
                 },
                 {
                   "word": "ribocco",
                   "lemma": "riboccare",
-                  "pos": "verb",
-                  "meaning": "ricco"
+                  "pos": "noun",
+                  "meaning": "abundance (to spare)"
                 }
               ]
             },
@@ -8058,7 +8058,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "e",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
@@ -8070,7 +8070,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "dolci",
                   "lemma": "dolci",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "sweet"
                 },
                 {
@@ -8107,14 +8107,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "sparsi",
                   "lemma": "spargere",
-                  "pos": "verb",
+                  "pos": "adjective",
                   "meaning": "scattered"
                 },
                 {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "across"
                 },
                 {
                   "word": "cento",
@@ -8138,19 +8138,19 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ah",
                   "lemma": "ah",
-                  "pos": "noun",
-                  "meaning": "Oh"
-                },
-                {
-                  "word": "ah",
-                  "lemma": "ah",
-                  "pos": "noun",
+                  "pos": "interjection",
                   "meaning": "ah"
                 },
                 {
                   "word": "ah",
                   "lemma": "ah",
-                  "pos": "noun",
+                  "pos": "interjection",
+                  "meaning": "ah"
+                },
+                {
+                  "word": "ah",
+                  "lemma": "ah",
+                  "pos": "interjection",
                   "meaning": "ah"
                 }
               ]
@@ -8176,7 +8176,7 @@ export const turandotAct1: Act = {
                   "word": "passar",
                   "lemma": "passare",
                   "pos": "verb",
-                  "meaning": "they passed / to pass",
+                  "meaning": "to pass",
                   "notes": "Poetic shortened form of past tense 'passarono'."
                 }
               ]
@@ -8196,7 +8196,7 @@ export const turandotAct1: Act = {
                   "word": "Pazzo",
                   "lemma": "pazzo",
                   "pos": "noun",
-                  "meaning": "madman / crazy"
+                  "meaning": "madman"
                 },
                 {
                   "word": "va",
@@ -8207,7 +8207,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "away"
                 },
                 {
@@ -8219,7 +8219,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "away"
                 }
               ]
@@ -8245,25 +8245,25 @@ export const turandotAct1: Act = {
                   "word": "olà",
                   "lemma": "olà",
                   "pos": "interjection",
-                  "meaning": "hallo! / hey!"
+                  "meaning": "there!"
                 },
                 {
                   "word": "Laggiù",
                   "lemma": "laggiù",
-                  "pos": "noun",
-                  "meaning": "Over there"
+                  "pos": "adverb",
+                  "meaning": "down there"
                 },
                 {
                   "word": "chi",
                   "lemma": "chi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "who"
                 },
                 {
                   "word": "parla",
                   "lemma": "parla",
-                  "pos": "noun",
-                  "meaning": "speaks"
+                  "pos": "verb",
+                  "meaning": "is speaking"
                 },
                 {
                   "word": "Silenzio",
@@ -8287,13 +8287,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
                   "word": "l",
                   "lemma": "l",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8311,14 +8311,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
-                  "meaning": "of-the"
+                  "pos": "preposition",
+                  "meaning": "of"
                 },
                 {
                   "word": "sonno",
                   "lemma": "sonno",
                   "pos": "noun",
-                  "meaning": "the state of being asleep; sleep, slumber"
+                  "meaning": "sleep"
                 }
               ]
             },
@@ -8362,13 +8362,13 @@ export const turandotAct1: Act = {
                   "word": "sonno",
                   "lemma": "sonno",
                   "pos": "noun",
-                  "meaning": "the state of being asleep; sleep, slumber"
+                  "meaning": "sleep"
                 },
                 {
                   "word": "sfiora",
                   "lemma": "sfiorare",
                   "pos": "verb",
-                  "meaning": "touch"
+                  "meaning": "brushes"
                 },
                 {
                   "word": "gli",
@@ -8405,19 +8405,19 @@ export const turandotAct1: Act = {
                   "word": "Si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself (passive)"
                 },
                 {
                   "word": "profuma",
                   "lemma": "profumare",
                   "pos": "verb",
-                  "meaning": "it smells"
+                  "meaning": "is perfumed"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "with"
                 },
                 {
                   "word": "Lei",
@@ -8428,14 +8428,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "l",
                   "lemma": "l",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
                   "word": "oscurità",
                   "lemma": "oscurità",
                   "pos": "noun",
-                  "meaning": "darkness / gloominess"
+                  "meaning": "darkness"
                 }
               ]
             }
@@ -8453,8 +8453,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "Via",
                   "lemma": "via",
-                  "pos": "noun",
-                  "meaning": "away / path"
+                  "pos": "adverb",
+                  "meaning": "away"
                 },
                 {
                   "word": "di",
@@ -8465,14 +8465,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "là",
                   "lemma": "là",
-                  "pos": "noun",
-                  "meaning": "there"
+                  "pos": "adverb",
+                  "meaning": "here"
                 },
                 {
                   "word": "femmine",
                   "lemma": "femmine",
                   "pos": "noun",
-                  "meaning": "women / females"
+                  "meaning": "women"
                 },
                 {
                   "word": "ciarliere",
@@ -8496,14 +8496,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "Attenti",
                   "lemma": "attenti",
-                  "pos": "noun",
-                  "meaning": "attentive / watch out"
+                  "pos": "interjection",
+                  "meaning": "watch out"
                 },
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
-                  "meaning": "to-the"
+                  "pos": "preposition",
+                  "meaning": "for the"
                 },
                 {
                   "word": "gong",
@@ -8514,14 +8514,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "Attenti",
                   "lemma": "attenti",
-                  "pos": "noun",
-                  "meaning": "attentive / watch out"
+                  "pos": "interjection",
+                  "meaning": "watch out"
                 },
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
-                  "meaning": "to-the"
+                  "pos": "preposition",
+                  "meaning": "for the"
                 },
                 {
                   "word": "gong",
@@ -8546,19 +8546,19 @@ export const turandotAct1: Act = {
                   "word": "Si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself (passive)"
                 },
                 {
                   "word": "profuma",
                   "lemma": "profumare",
                   "pos": "verb",
-                  "meaning": "it smells"
+                  "meaning": "is perfumed"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "with"
                 },
                 {
                   "word": "Lei",
@@ -8569,14 +8569,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "l",
                   "lemma": "l",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
                   "word": "oscurità",
                   "lemma": "oscurità",
                   "pos": "noun",
-                  "meaning": "darkness / gloominess"
+                  "meaning": "darkness"
                 }
               ]
             }
@@ -8625,26 +8625,26 @@ export const turandotAct1: Act = {
                 {
                   "word": "È",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
                   "word": "insordito",
                   "lemma": "insordire",
-                  "pos": "verb",
+                  "pos": "adjective",
                   "meaning": "deafened"
                 },
                 {
                   "word": "Intontito",
                   "lemma": "intontire",
-                  "pos": "verb",
-                  "meaning": "Groggy"
+                  "pos": "adjective",
+                  "meaning": "dazed"
                 },
                 {
                   "word": "Allucinato",
                   "lemma": "allucinato",
                   "pos": "adjective",
-                  "meaning": "terrified / confused, bewildered"
+                  "meaning": "hallucinating"
                 }
               ]
             }
@@ -8662,31 +8662,31 @@ export const turandotAct1: Act = {
                 {
                   "word": "Più",
                   "lemma": "più",
-                  "pos": "noun",
-                  "meaning": "more"
+                  "pos": "adverb",
+                  "meaning": "no longer"
                 },
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "li",
                   "lemma": "li",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "them"
                 },
                 {
                   "word": "ascolta",
                   "lemma": "ascoltare",
                   "pos": "verb",
-                  "meaning": "listen! / hears"
+                  "meaning": "listens to"
                 },
                 {
                   "word": "ahimè",
                   "lemma": "ahimè",
-                  "pos": "noun",
+                  "pos": "interjection",
                   "meaning": "alas"
                 }
               ]
@@ -8705,8 +8705,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "Su",
                   "lemma": "su",
-                  "pos": "preposition",
-                  "meaning": "on"
+                  "pos": "interjection",
+                  "meaning": "come on"
                 },
                 {
                   "word": "Parliamogli",
@@ -8718,7 +8718,7 @@ export const turandotAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "as"
                 },
                 {
                   "word": "tre",
@@ -8742,14 +8742,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "senza",
                   "lemma": "senza",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "without"
                 },
                 {
                   "word": "lumicino",
                   "lemma": "lumicino",
                   "pos": "noun",
-                  "meaning": "a faint, distant light / a funereal candle"
+                  "meaning": "glimmer of light"
                 }
               ]
             },
@@ -8767,13 +8767,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "nero",
                   "lemma": "nero",
-                  "pos": "noun",
-                  "meaning": "black / dark"
+                  "pos": "adjective",
+                  "meaning": "black"
                 },
                 {
                   "word": "d",
                   "lemma": "d",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of"
                 },
                 {
@@ -8786,7 +8786,7 @@ export const turandotAct1: Act = {
                   "word": "cammino",
                   "lemma": "cammino",
                   "pos": "noun",
-                  "meaning": "walk, way, path"
+                  "meaning": "chimney (poetic for camino)"
                 }
               ]
             },
@@ -8798,13 +8798,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "son",
                   "lemma": "son",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "are"
                 },
                 {
                   "word": "più",
                   "lemma": "più",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "more"
                 },
                 {
@@ -8816,14 +8816,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "degli",
                   "lemma": "degli",
-                  "pos": "noun",
-                  "meaning": "of-the"
+                  "pos": "preposition",
+                  "meaning": "than the"
                 },
                 {
                   "word": "enigmi",
                   "lemma": "enigma",
                   "pos": "noun",
-                  "meaning": "puzzles"
+                  "meaning": "riddles"
                 },
                 {
                   "word": "di",
@@ -8847,14 +8847,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ferro",
                   "lemma": "ferro",
-                  "pos": "verb",
-                  "meaning": "Iron"
+                  "pos": "noun",
+                  "meaning": "iron"
                 },
                 {
                   "word": "bronzo",
                   "lemma": "bronzo",
                   "pos": "noun",
-                  "meaning": "bronze / bell, especially church bell"
+                  "meaning": "bronze"
                 },
                 {
                   "word": "muro",
@@ -8866,7 +8866,7 @@ export const turandotAct1: Act = {
                   "word": "roccia",
                   "lemma": "roccia",
                   "pos": "noun",
-                  "meaning": "rock, crag / rock climbing"
+                  "meaning": "rock"
                 }
               ]
             },
@@ -8878,7 +8878,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "l",
                   "lemma": "l",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -8890,14 +8890,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "tua",
                   "lemma": "tua",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "your"
                 },
                 {
                   "word": "capoccia",
                   "lemma": "capoccia",
                   "pos": "noun",
-                  "meaning": "head of the family, especially a farmhouse family"
+                  "meaning": "thick skull"
                 }
               ]
             },
@@ -8909,13 +8909,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "son",
                   "lemma": "son",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "are"
                 },
                 {
                   "word": "men",
                   "lemma": "men",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "less"
                 },
                 {
@@ -8927,14 +8927,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "degli",
                   "lemma": "degli",
-                  "pos": "noun",
-                  "meaning": "of-the"
+                  "pos": "preposition",
+                  "meaning": "than the"
                 },
                 {
                   "word": "enigmi",
                   "lemma": "enigma",
                   "pos": "noun",
-                  "meaning": "puzzles"
+                  "meaning": "riddles"
                 },
                 {
                   "word": "di",
@@ -8958,8 +8958,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "Dunque",
                   "lemma": "dunque",
-                  "pos": "noun",
-                  "meaning": "therefore / then"
+                  "pos": "adverb",
+                  "meaning": "so"
                 },
                 {
                   "word": "va",
@@ -8970,13 +8970,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "saluta",
                   "lemma": "saluta",
-                  "pos": "noun",
-                  "meaning": "greets / salutes"
+                  "pos": "verb",
+                  "meaning": "say goodbye to"
                 },
                 {
                   "word": "tutti",
                   "lemma": "tutti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "everyone"
                 }
               ]
@@ -9008,7 +9008,7 @@ export const turandotAct1: Act = {
                   "word": "taglia",
                   "lemma": "taglia",
                   "pos": "verb",
-                  "meaning": "size"
+                  "meaning": "cleave"
                 },
                 {
                   "word": "i",
@@ -9032,32 +9032,32 @@ export const turandotAct1: Act = {
                 {
                   "word": "Sta",
                   "lemma": "sta",
-                  "pos": "noun",
-                  "meaning": "stands / stays"
+                  "pos": "verb",
+                  "meaning": "stay"
                 },
                 {
                   "word": "alla",
                   "lemma": "alla",
-                  "pos": "noun",
-                  "meaning": "to-the"
+                  "pos": "preposition",
+                  "meaning": "at a"
                 },
                 {
                   "word": "larga",
                   "lemma": "largo",
-                  "pos": "adjective",
-                  "meaning": "wide"
+                  "pos": "adverb",
+                  "meaning": "far away"
                 },
                 {
                   "word": "dagli",
                   "lemma": "dagli",
-                  "pos": "noun",
-                  "meaning": "from-the"
+                  "pos": "preposition",
+                  "meaning": "from the"
                 },
                 {
                   "word": "enigmi",
                   "lemma": "enigma",
                   "pos": "noun",
-                  "meaning": "puzzles"
+                  "meaning": "riddles"
                 },
                 {
                   "word": "di",
@@ -9087,14 +9087,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "indugiare",
                   "lemma": "indugiare",
                   "pos": "verb",
-                  "meaning": "to delay; to postpone / to linger"
+                  "meaning": "to delay"
                 }
               ]
             },
@@ -9106,14 +9106,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "pronoun",
+                  "pos": "conjunction",
                   "meaning": "if"
                 },
                 {
                   "word": "chiami",
                   "lemma": "chiami",
-                  "pos": "noun",
-                  "meaning": "callest"
+                  "pos": "verb",
+                  "meaning": "you call"
                 },
                 {
                   "word": "appare",
@@ -9124,20 +9124,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "quella",
                   "lemma": "quella",
-                  "pos": "noun",
-                  "meaning": "that"
+                  "pos": "pronoun",
+                  "meaning": "she"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "who"
                 },
                 {
                   "word": "estinti",
                   "lemma": "estinto",
                   "pos": "adjective",
-                  "meaning": "extinct"
+                  "meaning": "dead"
                 },
                 {
                   "word": "ci",
@@ -9155,7 +9155,7 @@ export const turandotAct1: Act = {
                   "word": "sognare",
                   "lemma": "sognare",
                   "pos": "verb",
-                  "meaning": "to dream / to stargaze"
+                  "meaning": "to dream"
                 }
               ]
             },
@@ -9173,8 +9173,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "ch",
                   "lemma": "ch",
-                  "pos": "noun",
-                  "meaning": "that / which"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "ella",
@@ -9185,8 +9185,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "parli",
                   "lemma": "parli",
-                  "pos": "noun",
-                  "meaning": "speakest / speak"
+                  "pos": "verb",
+                  "meaning": "speaks"
                 }
               ]
             },
@@ -9199,19 +9199,19 @@ export const turandotAct1: Act = {
                   "word": "Fa",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "does / makes"
+                  "meaning": "let"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "l",
                   "lemma": "l",
-                  "pos": "noun",
-                  "meaning": "the"
+                  "pos": "pronoun",
+                  "meaning": "her"
                 },
                 {
                   "word": "udiamo",
@@ -9228,8 +9228,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "l",
                   "lemma": "l",
-                  "pos": "noun",
-                  "meaning": "the"
+                  "pos": "pronoun",
+                  "meaning": "her"
                 },
                 {
                   "word": "amo",
@@ -9253,8 +9253,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "l",
                   "lemma": "l",
-                  "pos": "noun",
-                  "meaning": "the"
+                  "pos": "pronoun",
+                  "meaning": "her"
                 },
                 {
                   "word": "amo",
@@ -9271,8 +9271,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "l",
                   "lemma": "l",
-                  "pos": "noun",
-                  "meaning": "the"
+                  "pos": "pronoun",
+                  "meaning": "her"
                 },
                 {
                   "word": "amo",
@@ -9296,13 +9296,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "No",
                   "lemma": "no",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "no"
                 },
                 {
                   "word": "no",
                   "lemma": "no",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "no"
                 },
                 {
@@ -9315,13 +9315,13 @@ export const turandotAct1: Act = {
                   "word": "solo",
                   "lemma": "solo",
                   "pos": "adverb",
-                  "meaning": "only / alone"
+                  "meaning": "alone"
                 },
                 {
                   "word": "l",
                   "lemma": "l",
-                  "pos": "noun",
-                  "meaning": "the"
+                  "pos": "pronoun",
+                  "meaning": "her"
                 },
                 {
                   "word": "amo",
@@ -9345,31 +9345,31 @@ export const turandotAct1: Act = {
                 {
                   "word": "L",
                   "lemma": "l",
-                  "pos": "noun",
-                  "meaning": "the"
+                  "pos": "pronoun",
+                  "meaning": "her"
                 },
                 {
                   "word": "ami",
                   "lemma": "ami",
-                  "pos": "noun",
-                  "meaning": "lovest"
+                  "pos": "verb",
+                  "meaning": "you love"
                 },
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "what"
                 },
                 {
                   "word": "cosa",
                   "lemma": "cosa",
-                  "pos": "noun",
-                  "meaning": "what"
+                  "pos": "pronoun",
+                  "meaning": "thing"
                 },
                 {
                   "word": "Chi",
                   "lemma": "chi",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "who"
                 },
                 {
@@ -9388,19 +9388,19 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ah",
                   "lemma": "ah",
-                  "pos": "noun",
-                  "meaning": "Oh"
-                },
-                {
-                  "word": "ah",
-                  "lemma": "ah",
-                  "pos": "noun",
+                  "pos": "interjection",
                   "meaning": "ah"
                 },
                 {
                   "word": "ah",
                   "lemma": "ah",
-                  "pos": "noun",
+                  "pos": "interjection",
+                  "meaning": "ah"
+                },
+                {
+                  "word": "ah",
+                  "lemma": "ah",
+                  "pos": "interjection",
                   "meaning": "ah"
                 },
                 {
@@ -9419,8 +9419,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "O",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "ragazzo",
@@ -9450,7 +9450,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -9469,7 +9469,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -9481,8 +9481,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "which"
+                  "pos": "conjunction",
+                  "meaning": "except"
                 },
                 {
                   "word": "il",
@@ -9493,20 +9493,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "niente",
                   "lemma": "niente",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "nothing"
                 },
                 {
                   "word": "nel",
                   "lemma": "nel",
-                  "pos": "noun",
-                  "meaning": "in-the"
+                  "pos": "preposition",
+                  "meaning": "into"
                 },
                 {
                   "word": "quale",
                   "lemma": "quale",
-                  "pos": "noun",
-                  "meaning": "which / what"
+                  "pos": "pronoun",
+                  "meaning": "which"
                 },
                 {
                   "word": "ti",
@@ -9517,8 +9517,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "annulli",
                   "lemma": "annullo",
-                  "pos": "noun",
-                  "meaning": "you cancel"
+                  "pos": "verb",
+                  "meaning": "annihilate"
                 }
               ]
             },
@@ -9536,7 +9536,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -9548,7 +9548,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -9580,38 +9580,38 @@ export const turandotAct1: Act = {
                 {
                   "word": "Come",
                   "lemma": "come",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "like"
                 },
                 {
                   "word": "tutti",
                   "lemma": "tutti",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "all"
                 },
                 {
                   "word": "quei",
                   "lemma": "quei",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "those"
                 },
                 {
                   "word": "citrulli",
                   "lemma": "citrullo",
-                  "pos": "adjective",
-                  "meaning": "fools / idiots"
+                  "pos": "noun",
+                  "meaning": "nincompoops"
                 },
                 {
                   "word": "tuoi",
                   "lemma": "tuoi",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "your"
                 },
                 {
                   "word": "pari",
                   "lemma": "pari",
-                  "pos": "verb",
-                  "meaning": "even"
+                  "pos": "adjective",
+                  "meaning": "equal"
                 }
               ]
             },
@@ -9623,7 +9623,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "L",
                   "lemma": "l",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -9671,7 +9671,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "sovrani",
                   "lemma": "sovrano",
-                  "pos": "adjective",
+                  "pos": "noun",
                   "meaning": "sovereigns"
                 }
               ]
@@ -9690,7 +9690,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -9702,8 +9702,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "but"
                 },
                 {
                   "word": "il",
@@ -9739,38 +9739,38 @@ export const turandotAct1: Act = {
                 {
                   "word": "annulli",
                   "lemma": "annullo",
-                  "pos": "noun",
-                  "meaning": "you cancel"
+                  "pos": "verb",
+                  "meaning": "annihilate"
                 },
                 {
                   "word": "come",
                   "lemma": "come",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "like"
                 },
                 {
                   "word": "quei",
                   "lemma": "quei",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "those"
                 },
                 {
                   "word": "citrulli",
                   "lemma": "citrullo",
-                  "pos": "adjective",
-                  "meaning": "fools / idiots"
+                  "pos": "noun",
+                  "meaning": "nincompoops"
                 },
                 {
                   "word": "tuoi",
                   "lemma": "tuoi",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "your"
                 },
                 {
                   "word": "pari",
                   "lemma": "pari",
-                  "pos": "verb",
-                  "meaning": "even"
+                  "pos": "adjective",
+                  "meaning": "equal"
                 }
               ]
             },
@@ -9794,8 +9794,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "annulli",
                   "lemma": "annullo",
-                  "pos": "noun",
-                  "meaning": "you cancel"
+                  "pos": "verb",
+                  "meaning": "annihilate"
                 }
               ]
             },
@@ -9807,38 +9807,38 @@ export const turandotAct1: Act = {
                 {
                   "word": "Come",
                   "lemma": "come",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "like"
                 },
                 {
                   "word": "tutti",
                   "lemma": "tutti",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "all"
                 },
                 {
                   "word": "quei",
                   "lemma": "quei",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "those"
                 },
                 {
                   "word": "citrulli",
                   "lemma": "citrullo",
-                  "pos": "adjective",
-                  "meaning": "fools / idiots"
+                  "pos": "noun",
+                  "meaning": "nincompoops"
                 },
                 {
                   "word": "tuoi",
                   "lemma": "tuoi",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "your"
                 },
                 {
                   "word": "pari",
                   "lemma": "pari",
-                  "pos": "verb",
-                  "meaning": "even"
+                  "pos": "adjective",
+                  "meaning": "equal"
                 }
               ]
             },
@@ -9850,7 +9850,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -9862,8 +9862,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "but"
                 },
                 {
                   "word": "il",
@@ -9894,7 +9894,7 @@ export const turandotAct1: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "me",
@@ -9918,7 +9918,7 @@ export const turandotAct1: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "me",
@@ -9929,7 +9929,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "l",
                   "lemma": "l",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -9955,18 +9955,18 @@ export const turandotAct1: Act = {
                   "word": "Stolto",
                   "lemma": "stolto",
                   "pos": "noun",
-                  "meaning": "fool / foolish"
+                  "meaning": "fool"
                 },
                 {
                   "word": "ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "particle",
+                  "meaning": "behold"
                 },
                 {
                   "word": "l",
                   "lemma": "l",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -9985,7 +9985,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "Così",
                   "lemma": "così",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "so"
                 },
                 {
@@ -10004,7 +10004,7 @@ export const turandotAct1: Act = {
                   "word": "bacerà",
                   "lemma": "baciare",
                   "pos": "verb",
-                  "meaning": "he will kiss"
+                  "meaning": "will kiss"
                 },
                 {
                   "word": "il",
@@ -10015,14 +10015,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "tuo",
                   "lemma": "tuo",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "your"
                 },
                 {
                   "word": "volto",
                   "lemma": "volto",
                   "pos": "noun",
-                  "meaning": "face / visage"
+                  "meaning": "face"
                 }
               ]
             }
@@ -10040,8 +10040,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "O",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "figlio",
@@ -10052,20 +10052,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "vuoi",
                   "lemma": "vuoi",
-                  "pos": "noun",
-                  "meaning": "wantest"
+                  "pos": "verb",
+                  "meaning": "do you want"
                 },
                 {
                   "word": "dunque",
                   "lemma": "dunque",
-                  "pos": "noun",
-                  "meaning": "therefore / then"
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "ch",
                   "lemma": "ch",
-                  "pos": "noun",
-                  "meaning": "that / which"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "io",
@@ -10077,7 +10077,7 @@ export const turandotAct1: Act = {
                   "word": "solo",
                   "lemma": "solo",
                   "pos": "adverb",
-                  "meaning": "only / alone"
+                  "meaning": "alone"
                 },
                 {
                   "word": "trascini",
@@ -10095,8 +10095,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "pel",
                   "lemma": "pel",
-                  "pos": "noun",
-                  "meaning": "hair / skin"
+                  "pos": "preposition",
+                  "meaning": "through the (per il)"
                 },
                 {
                   "word": "mondo",
@@ -10113,13 +10113,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "mia",
                   "lemma": "mia",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "my"
                 },
                 {
                   "word": "torturata",
                   "lemma": "torturato",
-                  "pos": "verb",
+                  "pos": "adjective",
                   "meaning": "tortured"
                 },
                 {
@@ -10144,19 +10144,19 @@ export const turandotAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "c",
                   "lemma": "c",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "there"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -10181,7 +10181,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "that"
                 },
                 {
@@ -10199,7 +10199,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "tuo",
                   "lemma": "tuo",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "your"
                 },
                 {
@@ -10211,8 +10211,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "feroce",
                   "lemma": "feroce",
-                  "pos": "noun",
-                  "meaning": "ferocious / fierce"
+                  "pos": "adjective",
+                  "meaning": "fierce"
                 }
               ]
             }
@@ -10234,37 +10234,37 @@ export const turandotAct1: Act = {
             {
               "id": "a1_s4_c1_l1",
               "original": "Signore, ascolta! Ah, signore, ascolta!",
-              "literal": "My lord! Ah! My lord!",
+              "literal": "My lord, listen! Ah, my lord, listen!",
               "tokens": [
                 {
                   "word": "Signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "lord"
                 },
                 {
                   "word": "ascolta",
                   "lemma": "ascoltare",
                   "pos": "verb",
-                  "meaning": "listen! / hears"
+                  "meaning": "listen"
                 },
                 {
                   "word": "Ah",
                   "lemma": "ah",
-                  "pos": "noun",
-                  "meaning": "Oh"
+                  "pos": "interjection",
+                  "meaning": "ah"
                 },
                 {
                   "word": "signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "lord"
                 },
                 {
                   "word": "ascolta",
                   "lemma": "ascoltare",
                   "pos": "verb",
-                  "meaning": "listen! / hears"
+                  "meaning": "listen"
                 }
               ],
               "grammarNote": "'My lord, listen! Ah, listen! Liù can bear no more!' The devoted slave girl's heartbreaking plea begging Calaf not to risk his life."
@@ -10272,7 +10272,7 @@ export const turandotAct1: Act = {
             {
               "id": "a1_s4_c1_l2",
               "original": "Liù non regge più, si spezza il cuor!",
-              "literal": "Everything is lost! Everything is lost!",
+              "literal": "Liù can bear it no longer, her heart is breaking!",
               "tokens": [
                 {
                   "word": "Liù",
@@ -10283,32 +10283,32 @@ export const turandotAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "regge",
                   "lemma": "reggia",
-                  "pos": "noun",
-                  "meaning": "holds"
+                  "pos": "verb",
+                  "meaning": "can bear"
                 },
                 {
                   "word": "più",
                   "lemma": "più",
-                  "pos": "noun",
-                  "meaning": "more"
+                  "pos": "adverb",
+                  "meaning": "anymore"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself"
                 },
                 {
                   "word": "spezza",
                   "lemma": "spezzare",
                   "pos": "verb",
-                  "meaning": "break"
+                  "meaning": "breaks"
                 },
                 {
                   "word": "il",
@@ -10327,36 +10327,36 @@ export const turandotAct1: Act = {
             {
               "id": "a1_s4_c1_l3",
               "original": "Ahimè, quanto cammino col tuo nome nell'anima,",
-              "literal": "Listen to me! Listen to me!",
+              "literal": "Oh, how far I have walked with your name in my soul,",
               "tokens": [
                 {
                   "word": "Ahimè",
                   "lemma": "ahimè",
-                  "pos": "noun",
+                  "pos": "interjection",
                   "meaning": "alas"
                 },
                 {
                   "word": "quanto",
                   "lemma": "quanto",
-                  "pos": "verb",
+                  "pos": "adverb",
                   "meaning": "how much"
                 },
                 {
                   "word": "cammino",
                   "lemma": "cammino",
                   "pos": "noun",
-                  "meaning": "walk, way, path"
+                  "meaning": "journey"
                 },
                 {
                   "word": "col",
                   "lemma": "col",
-                  "pos": "noun",
-                  "meaning": "with-the"
+                  "pos": "preposition",
+                  "meaning": "with"
                 },
                 {
                   "word": "tuo",
                   "lemma": "tuo",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "your"
                 },
                 {
@@ -10368,8 +10368,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "nell",
                   "lemma": "nell",
-                  "pos": "noun",
-                  "meaning": "in-the"
+                  "pos": "preposition",
+                  "meaning": "in the"
                 },
                 {
                   "word": "anima",
@@ -10382,13 +10382,13 @@ export const turandotAct1: Act = {
             {
               "id": "a1_s4_c1_l4",
               "original": "col nome tuo sulle labbra!",
-              "literal": "Ah! Have pity on me!",
+              "literal": "with your name on my lips!",
               "tokens": [
                 {
                   "word": "col",
                   "lemma": "col",
-                  "pos": "noun",
-                  "meaning": "with-the"
+                  "pos": "preposition",
+                  "meaning": "with"
                 },
                 {
                   "word": "nome",
@@ -10399,14 +10399,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "tuo",
                   "lemma": "tuo",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "your"
                 },
                 {
                   "word": "sulle",
                   "lemma": "sulle",
-                  "pos": "noun",
-                  "meaning": "on-the"
+                  "pos": "preposition",
+                  "meaning": "on the"
                 },
                 {
                   "word": "labbra",
@@ -10419,18 +10419,18 @@ export const turandotAct1: Act = {
             {
               "id": "a1_s4_c1_l5",
               "original": "Ma se il tuo destino doman sarà deciso,",
-              "literal": "I cannot go on, my heart is breaking!",
+              "literal": "But if your fate is decided tomorrow,",
               "tokens": [
                 {
                   "word": "Ma",
                   "lemma": "ma",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "but"
                 },
                 {
                   "word": "se",
                   "lemma": "se",
-                  "pos": "pronoun",
+                  "pos": "conjunction",
                   "meaning": "if"
                 },
                 {
@@ -10442,25 +10442,25 @@ export const turandotAct1: Act = {
                 {
                   "word": "tuo",
                   "lemma": "tuo",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "your"
                 },
                 {
                   "word": "destino",
                   "lemma": "destino",
-                  "pos": "verb",
-                  "meaning": "destiny"
+                  "pos": "noun",
+                  "meaning": "fate"
                 },
                 {
                   "word": "doman",
                   "lemma": "domare",
-                  "pos": "verb",
+                  "pos": "adverb",
                   "meaning": "tomorrow"
                 },
                 {
                   "word": "sarà",
                   "lemma": "sarà",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "will be"
                 },
                 {
@@ -10474,7 +10474,7 @@ export const turandotAct1: Act = {
             {
               "id": "a1_s4_c1_l6",
               "original": "noi morrem sulla strada dell'esilio.",
-              "literal": "Oh no! What will become of us along the road of exile?",
+              "literal": "we shall die on the road of exile.",
               "tokens": [
                 {
                   "word": "noi",
@@ -10491,20 +10491,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "sulla",
                   "lemma": "sulla",
-                  "pos": "noun",
-                  "meaning": "on-the"
+                  "pos": "preposition",
+                  "meaning": "on the"
                 },
                 {
                   "word": "strada",
                   "lemma": "strada",
                   "pos": "noun",
-                  "meaning": "road / street"
+                  "meaning": "road"
                 },
                 {
                   "word": "dell",
                   "lemma": "dell",
-                  "pos": "noun",
-                  "meaning": "of-the"
+                  "pos": "preposition",
+                  "meaning": "of"
                 },
                 {
                   "word": "esilio",
@@ -10522,7 +10522,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ei",
                   "lemma": "ei",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "he"
                 },
                 {
@@ -10534,7 +10534,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "suo",
                   "lemma": "suo",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "his"
                 },
                 {
@@ -10552,19 +10552,19 @@ export const turandotAct1: Act = {
                 {
                   "word": "l",
                   "lemma": "l",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
                   "word": "ombra",
                   "lemma": "ombra",
                   "pos": "noun",
-                  "meaning": "shadow / shade"
+                  "meaning": "shadow"
                 },
                 {
                   "word": "d",
                   "lemma": "d",
-                  "pos": "noun",
+                  "pos": "preposition",
                   "meaning": "of"
                 },
                 {
@@ -10595,26 +10595,26 @@ export const turandotAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "regge",
                   "lemma": "reggia",
-                  "pos": "noun",
-                  "meaning": "holds"
+                  "pos": "verb",
+                  "meaning": "can bear"
                 },
                 {
                   "word": "più",
                   "lemma": "più",
-                  "pos": "noun",
-                  "meaning": "more"
+                  "pos": "adverb",
+                  "meaning": "anymore"
                 },
                 {
                   "word": "Ah",
                   "lemma": "ah",
-                  "pos": "noun",
-                  "meaning": "Oh"
+                  "pos": "interjection",
+                  "meaning": "ah"
                 }
               ]
             }
@@ -10632,14 +10632,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "piangere",
                   "lemma": "piangere",
-                  "pos": "noun",
-                  "meaning": "to weep"
+                  "pos": "verb",
+                  "meaning": "cry"
                 },
                 {
                   "word": "Liù",
@@ -10658,14 +10658,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "pronoun",
+                  "pos": "conjunction",
                   "meaning": "if"
                 },
                 {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "on"
                 },
                 {
                   "word": "un",
@@ -10676,8 +10676,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "lontano",
                   "lemma": "lontano",
-                  "pos": "noun",
-                  "meaning": "far / distant"
+                  "pos": "adjective",
+                  "meaning": "distant"
                 },
                 {
                   "word": "giorno",
@@ -10694,13 +10694,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "t",
                   "lemma": "t",
-                  "pos": "noun",
-                  "meaning": "you"
+                  "pos": "pronoun",
+                  "meaning": "at you"
                 },
                 {
                   "word": "ho",
                   "lemma": "ho",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "have"
                 },
                 {
@@ -10725,7 +10725,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "quel",
                   "lemma": "quel",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "that"
                 },
                 {
@@ -10738,31 +10738,31 @@ export const turandotAct1: Act = {
                   "word": "dolce",
                   "lemma": "dolce",
                   "pos": "adjective",
-                  "meaning": "sweet / tender"
+                  "meaning": "sweet"
                 },
                 {
                   "word": "mia",
                   "lemma": "mia",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "my"
                 },
                 {
                   "word": "fanciulla",
                   "lemma": "fanciulla",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "girl"
                 },
                 {
                   "word": "m",
                   "lemma": "m",
-                  "pos": "noun",
-                  "meaning": "me"
+                  "pos": "pronoun",
+                  "meaning": "to me"
                 },
                 {
                   "word": "ascolta",
                   "lemma": "ascoltare",
                   "pos": "verb",
-                  "meaning": "listen! / hears"
+                  "meaning": "listen"
                 }
               ]
             },
@@ -10780,44 +10780,44 @@ export const turandotAct1: Act = {
                 {
                   "word": "tuo",
                   "lemma": "tuo",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "your"
                 },
                 {
                   "word": "signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "lord"
                 },
                 {
                   "word": "sarà",
                   "lemma": "sarà",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "will be"
                 },
                 {
                   "word": "domani",
                   "lemma": "domani",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "tomorrow"
                 },
                 {
                   "word": "forse",
                   "lemma": "forse",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "perhaps"
                 },
                 {
                   "word": "solo",
                   "lemma": "solo",
-                  "pos": "adverb",
-                  "meaning": "only / alone"
+                  "pos": "adjective",
+                  "meaning": "alone"
                 },
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
-                  "meaning": "to-the"
+                  "pos": "preposition",
+                  "meaning": "in the"
                 },
                 {
                   "word": "mondo",
@@ -10835,7 +10835,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -10847,19 +10847,19 @@ export const turandotAct1: Act = {
                 {
                   "word": "lasciare",
                   "lemma": "lasciare",
-                  "pos": "noun",
-                  "meaning": "to leave / let"
+                  "pos": "verb",
+                  "meaning": "leave"
                 },
                 {
                   "word": "portalo",
                   "lemma": "portalo",
                   "pos": "verb",
-                  "meaning": "bring it"
+                  "meaning": "take him"
                 },
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "away"
                 },
                 {
@@ -10902,20 +10902,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "sulla",
                   "lemma": "sulla",
-                  "pos": "noun",
-                  "meaning": "on-the"
+                  "pos": "preposition",
+                  "meaning": "on the"
                 },
                 {
                   "word": "strada",
                   "lemma": "strada",
                   "pos": "noun",
-                  "meaning": "road / street"
+                  "meaning": "road"
                 },
                 {
                   "word": "dell",
                   "lemma": "dell",
-                  "pos": "noun",
-                  "meaning": "of-the"
+                  "pos": "preposition",
+                  "meaning": "of"
                 },
                 {
                   "word": "esilio",
@@ -10964,8 +10964,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "Dell",
                   "lemma": "dell",
-                  "pos": "noun",
-                  "meaning": "of-the"
+                  "pos": "preposition",
+                  "meaning": "of"
                 },
                 {
                   "word": "esilio",
@@ -10983,7 +10983,7 @@ export const turandotAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "for"
                 },
                 {
                   "word": "lui",
@@ -11000,8 +11000,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "strade",
                   "lemma": "strade",
-                  "pos": "verb",
-                  "meaning": "streets"
+                  "pos": "noun",
+                  "meaning": "roads"
                 }
               ]
             },
@@ -11013,19 +11013,19 @@ export const turandotAct1: Act = {
                 {
                   "word": "Questo",
                   "lemma": "questo",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "this"
                 },
                 {
                   "word": "o",
                   "lemma": "o",
-                  "pos": "noun",
-                  "meaning": "or"
+                  "pos": "interjection",
+                  "meaning": "O"
                 },
                 {
                   "word": "mia",
                   "lemma": "mia",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "my"
                 },
                 {
@@ -11050,20 +11050,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "al",
                   "lemma": "al",
-                  "pos": "noun",
-                  "meaning": "to-the"
+                  "pos": "preposition",
+                  "meaning": "of"
                 },
                 {
                   "word": "tuo",
                   "lemma": "tuo",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "your"
                 },
                 {
                   "word": "piccolo",
                   "lemma": "piccolo",
                   "pos": "adjective",
-                  "meaning": "little / small"
+                  "meaning": "little"
                 },
                 {
                   "word": "cuore",
@@ -11074,20 +11074,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "that"
                 },
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "cade",
                   "lemma": "cade",
-                  "pos": "noun",
-                  "meaning": "falls"
+                  "pos": "verb",
+                  "meaning": "falters"
                 }
               ]
             },
@@ -11099,37 +11099,37 @@ export const turandotAct1: Act = {
                 {
                   "word": "chiede",
                   "lemma": "chiede",
-                  "pos": "noun",
-                  "meaning": "asks / requests"
+                  "pos": "verb",
+                  "meaning": "asks"
                 },
                 {
                   "word": "colui",
                   "lemma": "colui",
-                  "pos": "noun",
-                  "meaning": "he / that man"
+                  "pos": "pronoun",
+                  "meaning": "he (the one)"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "who"
                 },
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "sorride",
                   "lemma": "sorride",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "smiles"
                 },
                 {
                   "word": "più",
                   "lemma": "più",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "more"
                 }
               ]
@@ -11148,8 +11148,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ah",
                   "lemma": "ah",
-                  "pos": "noun",
-                  "meaning": "Oh"
+                  "pos": "interjection",
+                  "meaning": "ah"
                 },
                 {
                   "word": "per",
@@ -11160,13 +11160,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "l",
                   "lemma": "l",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
                   "word": "ultima",
                   "lemma": "ultima",
-                  "pos": "verb",
+                  "pos": "adjective",
                   "meaning": "last"
                 },
                 {
@@ -11192,7 +11192,7 @@ export const turandotAct1: Act = {
                   "word": "Vinci",
                   "lemma": "vincere",
                   "pos": "verb",
-                  "meaning": "Win"
+                  "meaning": "overcome"
                 },
                 {
                   "word": "il",
@@ -11204,13 +11204,13 @@ export const turandotAct1: Act = {
                   "word": "fascino",
                   "lemma": "fascino",
                   "pos": "noun",
-                  "meaning": "charm / fascination"
+                  "meaning": "spell"
                 },
                 {
                   "word": "orribile",
                   "lemma": "orribile",
                   "pos": "adjective",
-                  "meaning": "horrible, loathsome / awful, dreadful"
+                  "meaning": "dreadful"
                 }
               ]
             }
@@ -11229,7 +11229,7 @@ export const turandotAct1: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "vita",
@@ -11240,13 +11240,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
                   "word": "così",
                   "lemma": "così",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "so"
                 },
                 {
@@ -11271,14 +11271,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "Abbi",
                   "lemma": "abbi",
-                  "pos": "noun",
-                  "meaning": "have! (imperative)"
+                  "pos": "verb",
+                  "meaning": "have"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "on"
                 },
                 {
                   "word": "me",
@@ -11308,14 +11308,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "Abbi",
                   "lemma": "abbi",
-                  "pos": "noun",
-                  "meaning": "have! (imperative)"
+                  "pos": "verb",
+                  "meaning": "have"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "on"
                 },
                 {
                   "word": "Liù",
@@ -11345,14 +11345,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "Abbi",
                   "lemma": "abbi",
-                  "pos": "noun",
-                  "meaning": "have! (imperative)"
+                  "pos": "verb",
+                  "meaning": "have"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "on"
                 },
                 {
                   "word": "me",
@@ -11364,7 +11364,7 @@ export const turandotAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "on"
                 },
                 {
                   "word": "me",
@@ -11400,7 +11400,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -11412,8 +11412,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "così",
                   "lemma": "così",
-                  "pos": "noun",
-                  "meaning": "so / thus"
+                  "pos": "adverb",
+                  "meaning": "like this"
                 }
               ]
             }
@@ -11431,8 +11431,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "Son",
                   "lemma": "son",
-                  "pos": "noun",
-                  "meaning": "am / are"
+                  "pos": "verb",
+                  "meaning": "am"
                 },
                 {
                   "word": "io",
@@ -11443,7 +11443,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "who"
                 },
                 {
@@ -11475,7 +11475,7 @@ export const turandotAct1: Act = {
                   "word": "Signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "lord"
                 },
                 {
                   "word": "pietà",
@@ -11499,7 +11499,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -11542,38 +11542,38 @@ export const turandotAct1: Act = {
                 {
                   "word": "Nessuno",
                   "lemma": "nessuno",
-                  "pos": "noun",
-                  "meaning": "nobody / no one"
+                  "pos": "pronoun",
+                  "meaning": "no one"
                 },
                 {
                   "word": "più",
                   "lemma": "più",
-                  "pos": "noun",
-                  "meaning": "more"
+                  "pos": "adverb",
+                  "meaning": "anymore"
                 },
                 {
                   "word": "ascolto",
                   "lemma": "ascolto",
-                  "pos": "noun",
-                  "meaning": "listening / reception"
+                  "pos": "verb",
+                  "meaning": "I listen to"
                 },
                 {
                   "word": "Nessuno",
                   "lemma": "nessuno",
-                  "pos": "noun",
-                  "meaning": "nobody / no one"
+                  "pos": "pronoun",
+                  "meaning": "no one"
                 },
                 {
                   "word": "più",
                   "lemma": "più",
-                  "pos": "noun",
-                  "meaning": "more"
+                  "pos": "adverb",
+                  "meaning": "anymore"
                 },
                 {
                   "word": "ascolto",
                   "lemma": "ascolto",
-                  "pos": "noun",
-                  "meaning": "listening / reception"
+                  "pos": "verb",
+                  "meaning": "I listen to"
                 }
               ]
             }
@@ -11598,7 +11598,7 @@ export const turandotAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "on"
                 },
                 {
                   "word": "lui",
@@ -11623,18 +11623,18 @@ export const turandotAct1: Act = {
                   "word": "Afferralo",
                   "lemma": "afferralo",
                   "pos": "verb",
-                  "meaning": "Grab it"
+                  "meaning": "grab him"
                 },
                 {
                   "word": "portalo",
                   "lemma": "portalo",
                   "pos": "verb",
-                  "meaning": "bring it"
+                  "meaning": "drag him"
                 },
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "away"
                 },
                 {
@@ -11646,7 +11646,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "away"
                 }
               ]
@@ -11659,32 +11659,32 @@ export const turandotAct1: Act = {
                 {
                   "word": "Su",
                   "lemma": "su",
-                  "pos": "preposition",
-                  "meaning": "on"
+                  "pos": "interjection",
+                  "meaning": "come on"
                 },
                 {
                   "word": "Porta",
                   "lemma": "porta",
-                  "pos": "noun",
-                  "meaning": "door / gate"
+                  "pos": "verb",
+                  "meaning": "take"
                 },
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "away"
                 },
                 {
                   "word": "quel",
                   "lemma": "quel",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "that"
                 },
                 {
                   "word": "pazzo",
                   "lemma": "pazzo",
                   "pos": "noun",
-                  "meaning": "madman / crazy"
+                  "meaning": "madman"
                 }
               ]
             }
@@ -11708,8 +11708,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "vedo",
                   "lemma": "vedo",
-                  "pos": "noun",
-                  "meaning": "see"
+                  "pos": "verb",
+                  "meaning": "I see"
                 },
                 {
                   "word": "il",
@@ -11720,7 +11720,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "suo",
                   "lemma": "suo",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "her"
                 },
                 {
@@ -11733,7 +11733,7 @@ export const turandotAct1: Act = {
                   "word": "volto",
                   "lemma": "volto",
                   "pos": "noun",
-                  "meaning": "face / visage"
+                  "meaning": "face"
                 }
               ]
             },
@@ -11751,8 +11751,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "vedo",
                   "lemma": "vedo",
-                  "pos": "noun",
-                  "meaning": "see"
+                  "pos": "verb",
+                  "meaning": "I see"
                 },
                 {
                   "word": "Mi",
@@ -11769,19 +11769,19 @@ export const turandotAct1: Act = {
                 {
                   "word": "Essa",
                   "lemma": "essa",
-                  "pos": "noun",
-                  "meaning": "she / it"
+                  "pos": "pronoun",
+                  "meaning": "she"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
                   "word": "là",
                   "lemma": "là",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "there"
                 }
               ]
@@ -11800,49 +11800,49 @@ export const turandotAct1: Act = {
                 {
                   "word": "tuo",
                   "lemma": "tuo",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "your"
                 },
                 {
                   "word": "perdono",
                   "lemma": "perdono",
                   "pos": "noun",
-                  "meaning": "lose"
+                  "meaning": "forgiveness"
                 },
                 {
                   "word": "chiede",
                   "lemma": "chiede",
-                  "pos": "noun",
-                  "meaning": "asks / requests"
+                  "pos": "verb",
+                  "meaning": "asks"
                 },
                 {
                   "word": "colui",
                   "lemma": "colui",
-                  "pos": "noun",
-                  "meaning": "he / that man"
+                  "pos": "pronoun",
+                  "meaning": "he (the one)"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "who"
                 },
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "sorride",
                   "lemma": "sorride",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "smiles"
                 },
                 {
                   "word": "più",
                   "lemma": "più",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "more"
                 }
               ]
@@ -11861,7 +11861,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
@@ -11916,19 +11916,19 @@ export const turandotAct1: Act = {
                 {
                   "word": "getto",
                   "lemma": "getto",
-                  "pos": "noun",
-                  "meaning": "throw"
+                  "pos": "verb",
+                  "meaning": "I throw"
                 },
                 {
                   "word": "ai",
                   "lemma": "ai",
-                  "pos": "noun",
-                  "meaning": "to-the"
+                  "pos": "preposition",
+                  "meaning": "at"
                 },
                 {
                   "word": "tuoi",
                   "lemma": "tuoi",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "your"
                 },
                 {
@@ -11940,8 +11940,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "gemente",
                   "lemma": "gemere",
-                  "pos": "verb",
-                  "meaning": "moaning"
+                  "pos": "adjective",
+                  "meaning": "weeping"
                 }
               ]
             },
@@ -11953,8 +11953,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "Abbi",
                   "lemma": "abbi",
-                  "pos": "noun",
-                  "meaning": "have! (imperative)"
+                  "pos": "verb",
+                  "meaning": "have"
                 },
                 {
                   "word": "pietà",
@@ -11965,14 +11965,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "Non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "voler",
                   "lemma": "volere",
-                  "pos": "noun",
-                  "meaning": "to want"
+                  "pos": "verb",
+                  "meaning": "wish for"
                 },
                 {
                   "word": "la",
@@ -11983,7 +11983,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "mia",
                   "lemma": "mia",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "my"
                 },
                 {
@@ -12008,32 +12008,32 @@ export const turandotAct1: Act = {
                 {
                   "word": "Su",
                   "lemma": "su",
-                  "pos": "preposition",
-                  "meaning": "on"
+                  "pos": "interjection",
+                  "meaning": "come on"
                 },
                 {
                   "word": "portalo",
                   "lemma": "portalo",
                   "pos": "verb",
-                  "meaning": "bring it"
+                  "meaning": "drag him"
                 },
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "away"
                 },
                 {
                   "word": "quel",
                   "lemma": "quel",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "that"
                 },
                 {
                   "word": "pazzo",
                   "lemma": "pazzo",
                   "pos": "noun",
-                  "meaning": "madman / crazy"
+                  "meaning": "madman"
                 }
               ]
             },
@@ -12045,20 +12045,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "Trattieni",
                   "lemma": "trattieni",
-                  "pos": "noun",
-                  "meaning": "hold back! / restrain"
+                  "pos": "verb",
+                  "meaning": "hold back"
                 },
                 {
                   "word": "quel",
                   "lemma": "quel",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "that"
                 },
                 {
                   "word": "pazzo",
                   "lemma": "pazzo",
                   "pos": "noun",
-                  "meaning": "madman / crazy"
+                  "meaning": "madman"
                 },
                 {
                   "word": "furente",
@@ -12076,8 +12076,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "Folle",
                   "lemma": "folle",
-                  "pos": "noun",
-                  "meaning": "bellows"
+                  "pos": "adjective",
+                  "meaning": "insane"
                 },
                 {
                   "word": "tu",
@@ -12095,7 +12095,7 @@ export const turandotAct1: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "vita",
@@ -12106,7 +12106,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -12138,7 +12138,7 @@ export const turandotAct1: Act = {
                   "word": "Signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "lord"
                 },
                 {
                   "word": "pietà",
@@ -12168,37 +12168,37 @@ export const turandotAct1: Act = {
                 {
                   "word": "Su",
                   "lemma": "su",
-                  "pos": "preposition",
-                  "meaning": "on"
+                  "pos": "interjection",
+                  "meaning": "come on"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "particle",
-                  "meaning": "a / an"
+                  "pos": "adjective",
+                  "meaning": "one"
                 },
                 {
                   "word": "ultimo",
                   "lemma": "ultimo",
-                  "pos": "verb",
+                  "pos": "adjective",
                   "meaning": "last"
                 },
                 {
                   "word": "sforzo",
                   "lemma": "sforzo",
                   "pos": "noun",
-                  "meaning": "effort, endeavour/endeavor / stress, strain"
+                  "meaning": "effort"
                 },
                 {
                   "word": "portiamolo",
                   "lemma": "portiamolo",
                   "pos": "verb",
-                  "meaning": "let's bring it"
+                  "meaning": "let's drag him"
                 },
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "away"
                 }
               ]
@@ -12212,12 +12212,12 @@ export const turandotAct1: Act = {
                   "word": "Portiamolo",
                   "lemma": "portiamolo",
                   "pos": "verb",
-                  "meaning": "Let's bring it"
+                  "meaning": "let's drag him"
                 },
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "away"
                 },
                 {
@@ -12229,7 +12229,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "away"
                 }
               ]
@@ -12254,13 +12254,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ho",
                   "lemma": "ho",
-                  "pos": "noun",
-                  "meaning": "have"
+                  "pos": "verb",
+                  "meaning": "I have"
                 },
                 {
                   "word": "troppo",
                   "lemma": "troppo",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "too much"
                 },
                 {
@@ -12280,7 +12280,7 @@ export const turandotAct1: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "gloria",
@@ -12291,20 +12291,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "m",
                   "lemma": "m",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "me"
                 },
                 {
                   "word": "aspetta",
                   "lemma": "aspetta",
-                  "pos": "noun",
-                  "meaning": "waits"
+                  "pos": "verb",
+                  "meaning": "awaits"
                 },
                 {
                   "word": "laggiù",
                   "lemma": "laggiù",
-                  "pos": "noun",
-                  "meaning": "over there"
+                  "pos": "adverb",
+                  "meaning": "down there"
                 }
               ]
             },
@@ -12317,7 +12317,7 @@ export const turandotAct1: Act = {
                   "word": "Forza",
                   "lemma": "forza",
                   "pos": "noun",
-                  "meaning": "force / strength"
+                  "meaning": "force"
                 },
                 {
                   "word": "umana",
@@ -12328,25 +12328,25 @@ export const turandotAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "c",
                   "lemma": "c",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "there"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "that"
                 },
                 {
@@ -12389,14 +12389,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "mia",
                   "lemma": "mia",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "my"
                 },
                 {
                   "word": "sorte",
                   "lemma": "sorte",
                   "pos": "noun",
-                  "meaning": "fate / lot"
+                  "meaning": "destiny"
                 }
               ]
             },
@@ -12408,13 +12408,13 @@ export const turandotAct1: Act = {
                 {
                   "word": "Son",
                   "lemma": "son",
-                  "pos": "noun",
-                  "meaning": "am"
+                  "pos": "verb",
+                  "meaning": "I am"
                 },
                 {
                   "word": "tutto",
                   "lemma": "tutto",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "all"
                 },
                 {
@@ -12438,7 +12438,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "tutto",
                   "lemma": "tutto",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "all"
                 },
                 {
@@ -12451,7 +12451,7 @@ export const turandotAct1: Act = {
                   "word": "delirio",
                   "lemma": "delirio",
                   "pos": "noun",
-                  "meaning": "delirium / frenzy"
+                  "meaning": "delirium"
                 }
               ]
             },
@@ -12463,19 +12463,19 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ogni",
                   "lemma": "ogni",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "every"
                 },
                 {
                   "word": "senso",
                   "lemma": "senso",
                   "pos": "noun",
-                  "meaning": "sense / sense"
+                  "meaning": "sense"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -12488,13 +12488,13 @@ export const turandotAct1: Act = {
                   "word": "martirio",
                   "lemma": "martirio",
                   "pos": "noun",
-                  "meaning": "martyrdom / agony, suffering, torture"
+                  "meaning": "martyrdom"
                 },
                 {
                   "word": "feroce",
                   "lemma": "feroce",
-                  "pos": "noun",
-                  "meaning": "ferocious / fierce"
+                  "pos": "adjective",
+                  "meaning": "fierce"
                 }
               ]
             },
@@ -12506,20 +12506,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ogni",
                   "lemma": "ogni",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "every"
                 },
                 {
                   "word": "fibra",
                   "lemma": "fibra",
                   "pos": "noun",
-                  "meaning": "fiber / sinew"
+                  "meaning": "fiber"
                 },
                 {
                   "word": "dell",
                   "lemma": "dell",
-                  "pos": "noun",
-                  "meaning": "of-the"
+                  "pos": "preposition",
+                  "meaning": "of"
                 },
                 {
                   "word": "anima",
@@ -12530,7 +12530,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "ha",
                   "lemma": "ha",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "has"
                 },
                 {
@@ -12548,14 +12548,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "that"
                 },
                 {
                   "word": "grida",
                   "lemma": "grida",
                   "pos": "verb",
-                  "meaning": "he shouts"
+                  "meaning": "cries out"
                 }
               ]
             }
@@ -12579,8 +12579,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "passi",
                   "lemma": "passi",
-                  "pos": "noun",
-                  "meaning": "steps / paces / you pass"
+                  "pos": "verb",
+                  "meaning": "trample (pass)"
                 },
                 {
                   "word": "su",
@@ -12616,19 +12616,19 @@ export const turandotAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "that"
                 },
                 {
                   "word": "sanguina",
                   "lemma": "sanguina",
-                  "pos": "noun",
-                  "meaning": "it bleeds"
+                  "pos": "verb",
+                  "meaning": "bleeds"
                 },
                 {
                   "word": "invano",
                   "lemma": "invano",
-                  "pos": "verb",
+                  "pos": "adverb",
                   "meaning": "in vain"
                 },
                 {
@@ -12653,32 +12653,32 @@ export const turandotAct1: Act = {
                 {
                   "word": "Nessuno",
                   "lemma": "nessuno",
-                  "pos": "noun",
-                  "meaning": "nobody / no one"
+                  "pos": "pronoun",
+                  "meaning": "no one"
                 },
                 {
                   "word": "ha",
                   "lemma": "ha",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "has"
                 },
                 {
                   "word": "mai",
                   "lemma": "mai",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "ever"
                 },
                 {
                   "word": "vinto",
                   "lemma": "vinto",
-                  "pos": "noun",
-                  "meaning": "vanquished / defeated"
+                  "pos": "verb",
+                  "meaning": "won"
                 },
                 {
                   "word": "nessuno",
                   "lemma": "nessuno",
-                  "pos": "noun",
-                  "meaning": "nobody / no one"
+                  "pos": "pronoun",
+                  "meaning": "no one"
                 }
               ]
             },
@@ -12696,7 +12696,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "tutti",
                   "lemma": "tutti",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "all"
                 },
                 {
@@ -12714,8 +12714,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "piombò",
                   "lemma": "piombò",
-                  "pos": "noun",
-                  "meaning": "plummeted / fell like lead"
+                  "pos": "verb",
+                  "meaning": "fell"
                 }
               ]
             },
@@ -12733,19 +12733,19 @@ export const turandotAct1: Act = {
                 {
                   "word": "getto",
                   "lemma": "getto",
-                  "pos": "noun",
-                  "meaning": "throw"
+                  "pos": "verb",
+                  "meaning": "I throw"
                 },
                 {
                   "word": "ai",
                   "lemma": "ai",
-                  "pos": "noun",
-                  "meaning": "to-the"
+                  "pos": "preposition",
+                  "meaning": "at"
                 },
                 {
                   "word": "tuoi",
                   "lemma": "tuoi",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "your"
                 },
                 {
@@ -12757,14 +12757,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "voler",
                   "lemma": "volere",
-                  "pos": "noun",
-                  "meaning": "to want"
+                  "pos": "verb",
+                  "meaning": "wish for"
                 },
                 {
                   "word": "la",
@@ -12775,7 +12775,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "mia",
                   "lemma": "mia",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "my"
                 },
                 {
@@ -12807,24 +12807,24 @@ export const turandotAct1: Act = {
                   "word": "volto",
                   "lemma": "volto",
                   "pos": "noun",
-                  "meaning": "face / visage"
+                  "meaning": "face"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "pronoun",
+                  "meaning": "that"
                 },
                 {
                   "word": "vedi",
                   "lemma": "vedi",
-                  "pos": "noun",
-                  "meaning": "seest"
+                  "pos": "verb",
+                  "meaning": "you see"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -12855,7 +12855,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "that"
                 },
                 {
@@ -12867,7 +12867,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
@@ -12892,8 +12892,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "giochi",
                   "lemma": "gioco",
-                  "pos": "noun",
-                  "meaning": "games"
+                  "pos": "verb",
+                  "meaning": "you gamble"
                 },
                 {
                   "word": "la",
@@ -12904,7 +12904,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "tua",
                   "lemma": "tua",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "your"
                 },
                 {
@@ -12922,8 +12922,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "giochi",
                   "lemma": "gioco",
-                  "pos": "noun",
-                  "meaning": "games"
+                  "pos": "verb",
+                  "meaning": "you gamble"
                 },
                 {
                   "word": "la",
@@ -12959,32 +12959,32 @@ export const turandotAct1: Act = {
                 {
                   "word": "c",
                   "lemma": "c",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "there"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
                   "word": "l",
                   "lemma": "l",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
                   "word": "ombra",
                   "lemma": "ombra",
                   "pos": "noun",
-                  "meaning": "shadow / shade"
+                  "meaning": "shadow"
                 },
                 {
                   "word": "del",
                   "lemma": "del",
-                  "pos": "noun",
-                  "meaning": "of-the"
+                  "pos": "preposition",
+                  "meaning": "of the"
                 },
                 {
                   "word": "boia",
@@ -12995,8 +12995,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "laggiù",
                   "lemma": "laggiù",
-                  "pos": "noun",
-                  "meaning": "over there"
+                  "pos": "adverb",
+                  "meaning": "down there"
                 }
               ]
             },
@@ -13014,14 +13014,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "corri",
                   "lemma": "corri",
-                  "pos": "noun",
-                  "meaning": "run!"
+                  "pos": "verb",
+                  "meaning": "are rushing"
                 },
                 {
                   "word": "alla",
                   "lemma": "alla",
-                  "pos": "noun",
-                  "meaning": "to-the"
+                  "pos": "preposition",
+                  "meaning": "to the"
                 },
                 {
                   "word": "rovina",
@@ -13040,7 +13040,7 @@ export const turandotAct1: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "vita",
@@ -13051,14 +13051,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "giocar",
                   "lemma": "giocar",
                   "pos": "verb",
-                  "meaning": "play"
+                  "meaning": "gamble"
                 }
               ]
             }
@@ -13089,7 +13089,7 @@ export const turandotAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "on"
                 },
                 {
                   "word": "noi",
@@ -13107,38 +13107,38 @@ export const turandotAct1: Act = {
                 {
                   "word": "Se",
                   "lemma": "se",
-                  "pos": "pronoun",
+                  "pos": "conjunction",
                   "meaning": "if"
                 },
                 {
                   "word": "questo",
                   "lemma": "questo",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "this"
                 },
                 {
                   "word": "suo",
                   "lemma": "suo",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "his"
                 },
                 {
                   "word": "strazio",
                   "lemma": "strazio",
                   "pos": "noun",
-                  "meaning": "slaughter / torture"
+                  "meaning": "torment"
                 },
                 {
                   "word": "non",
                   "lemma": "non",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "not"
                 },
                 {
                   "word": "basta",
                   "lemma": "basta",
-                  "pos": "noun",
-                  "meaning": "enough / it suffices"
+                  "pos": "verb",
+                  "meaning": "suffices"
                 }
               ]
             },
@@ -13151,7 +13151,7 @@ export const turandotAct1: Act = {
                   "word": "signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "lord"
                 },
                 {
                   "word": "noi",
@@ -13162,7 +13162,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "siamo",
                   "lemma": "siamo",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "are"
                 },
                 {
@@ -13193,25 +13193,25 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ah",
                   "lemma": "ah",
-                  "pos": "noun",
-                  "meaning": "Oh"
+                  "pos": "interjection",
+                  "meaning": "ah"
                 },
                 {
                   "word": "fuggiamo",
                   "lemma": "fuggiamo",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "let us flee"
                 },
                 {
                   "word": "signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "lord"
                 },
                 {
                   "word": "ah",
                   "lemma": "ah",
-                  "pos": "noun",
+                  "pos": "interjection",
                   "meaning": "ah"
                 },
                 {
@@ -13243,12 +13243,12 @@ export const turandotAct1: Act = {
                   "word": "fossa",
                   "lemma": "fossa",
                   "pos": "noun",
-                  "meaning": "pit, hole / grave"
+                  "meaning": "grave"
                 },
                 {
                   "word": "già",
                   "lemma": "già",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "already"
                 },
                 {
@@ -13272,14 +13272,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "pronoun",
                   "meaning": "who"
                 },
                 {
                   "word": "vuoi",
                   "lemma": "vuoi",
-                  "pos": "noun",
-                  "meaning": "wantest"
+                  "pos": "verb",
+                  "meaning": "want"
                 },
                 {
                   "word": "sfidar",
@@ -13290,7 +13290,7 @@ export const turandotAct1: Act = {
                 {
                   "word": "l",
                   "lemma": "l",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "the"
                 },
                 {
@@ -13309,37 +13309,37 @@ export const turandotAct1: Act = {
                 {
                   "word": "Nel",
                   "lemma": "nel",
-                  "pos": "noun",
-                  "meaning": "in-the"
+                  "pos": "preposition",
+                  "meaning": "in the"
                 },
                 {
                   "word": "buio",
                   "lemma": "buio",
                   "pos": "noun",
-                  "meaning": "dark / darkness"
+                  "meaning": "darkness"
                 },
                 {
                   "word": "c",
                   "lemma": "c",
-                  "pos": "noun",
+                  "pos": "adverb",
                   "meaning": "there"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
                   "word": "segnato",
                   "lemma": "segnato",
                   "pos": "adjective",
-                  "meaning": "showing signs of injury"
+                  "meaning": "sealed"
                 },
                 {
                   "word": "ahimè",
                   "lemma": "ahimè",
-                  "pos": "noun",
+                  "pos": "interjection",
                   "meaning": "alas"
                 },
                 {
@@ -13351,20 +13351,20 @@ export const turandotAct1: Act = {
                 {
                   "word": "tuo",
                   "lemma": "tuo",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "your"
                 },
                 {
                   "word": "crudel",
                   "lemma": "crudel",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "cruel"
                 },
                 {
                   "word": "destin",
                   "lemma": "destin",
                   "pos": "noun",
-                  "meaning": "destiny / fate"
+                  "meaning": "fate"
                 }
               ]
             }
@@ -13402,7 +13402,7 @@ export const turandotAct1: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "morte",
@@ -13445,38 +13445,38 @@ export const turandotAct1: Act = {
                 {
                   "word": "E",
                   "lemma": "e",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "and"
                 },
                 {
                   "word": "lasciamolo",
                   "lemma": "lasciamolo",
                   "pos": "verb",
-                  "meaning": "let's leave it"
+                  "meaning": "let him"
                 },
                 {
                   "word": "andar",
                   "lemma": "andare",
-                  "pos": "noun",
-                  "meaning": "to go"
+                  "pos": "verb",
+                  "meaning": "go"
                 },
                 {
                   "word": "Inutile",
                   "lemma": "inutile",
                   "pos": "adjective",
-                  "meaning": "useless, unnecessary, needless / ineffective"
+                  "meaning": "useless"
                 },
                 {
                   "word": "è",
                   "lemma": "è",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "is"
                 },
                 {
                   "word": "gridar",
                   "lemma": "gridar",
-                  "pos": "noun",
-                  "meaning": "shout"
+                  "pos": "verb",
+                  "meaning": "to shout"
                 },
                 {
                   "word": "in",
@@ -13524,8 +13524,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "mongola",
                   "lemma": "mongolo",
-                  "pos": "noun",
-                  "meaning": "female equivalent of mongolo"
+                  "pos": "adjective",
+                  "meaning": "Mongol"
                 }
               ]
             },
@@ -13537,14 +13537,14 @@ export const turandotAct1: Act = {
                 {
                   "word": "Quando",
                   "lemma": "quando",
-                  "pos": "noun",
+                  "pos": "conjunction",
                   "meaning": "when"
                 },
                 {
                   "word": "rangola",
                   "lemma": "rangola",
-                  "pos": "noun",
-                  "meaning": "breathlessness / anxiety, worry"
+                  "pos": "verb",
+                  "meaning": "rattles"
                 },
                 {
                   "word": "il",
@@ -13573,8 +13573,8 @@ export const turandotAct1: Act = {
                 {
                   "word": "gangola",
                   "lemma": "gangola",
-                  "pos": "noun",
-                  "meaning": "gangula"
+                  "pos": "verb",
+                  "meaning": "gloats (variant of gongola)"
                 }
               ]
             },
@@ -13586,25 +13586,25 @@ export const turandotAct1: Act = {
                 {
                   "word": "Ah",
                   "lemma": "ah",
-                  "pos": "noun",
-                  "meaning": "Oh"
-                },
-                {
-                  "word": "ah",
-                  "lemma": "ah",
-                  "pos": "noun",
+                  "pos": "interjection",
                   "meaning": "ah"
                 },
                 {
                   "word": "ah",
                   "lemma": "ah",
-                  "pos": "noun",
+                  "pos": "interjection",
                   "meaning": "ah"
                 },
                 {
                   "word": "ah",
                   "lemma": "ah",
-                  "pos": "noun",
+                  "pos": "interjection",
+                  "meaning": "ah"
+                },
+                {
+                  "word": "ah",
+                  "lemma": "ah",
+                  "pos": "interjection",
                   "meaning": "ah"
                 }
               ]
