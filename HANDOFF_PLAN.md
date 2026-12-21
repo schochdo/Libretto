@@ -517,3 +517,21 @@ Update this section whenever a new systematic failure mode is discovered in Phas
   - Archaic words in `literal` (e.g. `"Alas"` — replace with `"Ah"` / `"Oh"`).
   - Closed-class words tagged as `noun` (e.g. unaccented `di` used for poetic `dì`).
 - **Automated validators do NOT catch semantic hallucinations or shifted `literal` blocks.** Every act must be read line by line in full context (no `--slash-only`).
+
+---
+
+## 7. Post-Completion Polish Backlog (Recorded for Future Sessions)
+
+All 21 operas are complete (`0 | 0` slashes, Tier 1 boilerplate stripped, catalog-wide QC done). The items below are **deferred polish / editorial ideas** to revisit after real opera-watching use:
+
+1. **Static French idiom parentheticals (`151` tokens in `carmen` & `faust`):**
+   - Wiktionary/dictionary scraper left static `(phrase: meaning)` hints on common French words even when that phrase does not appear in the line (e.g. `fois → time (une fois: once)` inside `la première fois`; `parce → because (parce que: because)`; `peur → fear (avoir peur: to be afraid)`; `plaît → pleases (s'il vous plaît: please)`).
+   - **Action:** Strip irrelevant static `(phrase: meaning)` hints where the phrase isn't present or is already obvious from the line.
+2. **Complete-thought translation vs. arbitrary verse line breaks (larger architectural/editorial question):**
+   - Libretto verse frequently splits a single clause across 2–4 short sung lines (enjambment), making line-by-line literal English feel choppy or fragmented when lines don't align cleanly.
+   - **User preference:** Fewer mid-clause line breaks and translations that cover the entire thought cleanly rather than arbitrarily chopping at a comma or libretto line break.
+   - **Action:** Evaluate after watching a full opera with the app — decide whether to merge/group clauses in display or add a phrase-grouped translation mode without breaking sung-line tracking.
+3. **Unified "explain the wordplay" standard across all 21 operas (plus optional grammar-note toggle):**
+   - Right now *Falstaff* and the 3 German operas have rich dramatic/wordplay notes (puns, double entendres, modal particle tone), while most Wiktionary-sourced Italian and French operas have clean literal + token glosses with far fewer dramatic/wordplay notes.
+   - Also normalize `2,021` hyphenated Italian prepositions (`to-the`, `of-the`, `in-the`, `from-the`, `with-the`, `on-the` → `to the`, `of the`, etc.) so all 21 operas share one consistent gloss style.
+   - Consider adding a UI toggle for grammar/case notes (`(dat.)`, `(acc.)`, `(gen.)`, `(partitive)`, etc.) so scholarship stays accessible without getting in the way of enjoying the opera.

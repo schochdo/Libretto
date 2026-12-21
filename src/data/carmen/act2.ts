@@ -6947,7 +6947,7 @@ export const carmenAct2: Act = {
                   "word": "appelle",
                   "lemma": "appeler",
                   "pos": "verb",
-                  "meaning": "calls"
+                  "meaning": "am called"
                 },
                 {
                   "word": "la",
@@ -19850,7 +19850,7 @@ export const carmenAct2: Act = {
                   "word": "commence",
                   "lemma": "commencer",
                   "pos": "verb",
-                  "meaning": "begins"
+                  "meaning": "begin"
                 }
               ]
             }

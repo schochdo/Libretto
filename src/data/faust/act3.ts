@@ -11671,7 +11671,7 @@ export const faustAct3: Act = {
                   "word": "chancelle",
                   "lemma": "chanceler",
                   "pos": "verb",
-                  "meaning": "staggers"
+                  "meaning": "stagger"
                 }
               ]
             }

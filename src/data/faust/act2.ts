@@ -6765,7 +6765,7 @@ export const faustAct2: Act = {
                   "word": "sépare",
                   "lemma": "séparer",
                   "pos": "verb",
-                  "meaning": "separates"
+                  "meaning": "part"
                 },
                 {
                   "word": "de",

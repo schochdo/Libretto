@@ -14878,7 +14878,7 @@ export const cosiFanTutteAct2: Act = {
                   "word": "abbracci",
                   "lemma": "abbracciare",
                   "pos": "verb",
-                  "meaning": "hugs"
+                  "meaning": "embrace"
                 }
               ]
             },

@@ -1375,7 +1375,7 @@ export const carmenAct3: Act = {
                   "word": "trouve",
                   "lemma": "trouver",
                   "pos": "verb",
-                  "meaning": "finds"
+                  "meaning": "think"
                 },
                 {
                   "word": "pas",
@@ -4718,7 +4718,7 @@ export const carmenAct3: Act = {
                   "word": "hérite",
                   "lemma": "hériter",
                   "pos": "verb",
-                  "meaning": "inherits"
+                  "meaning": "inherit"
                 }
               ]
             }

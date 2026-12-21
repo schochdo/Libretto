@@ -1439,7 +1439,7 @@ export const faustAct4: Act = {
                   "word": "afflige",
                   "lemma": "affliger",
                   "pos": "verb",
-                  "meaning": "afflicts"
+                  "meaning": "grieve"
                 }
               ]
             },
@@ -2280,7 +2280,7 @@ export const faustAct4: Act = {
                   "word": "chancelle",
                   "lemma": "chanceler",
                   "pos": "verb",
-                  "meaning": "staggers"
+                  "meaning": "stagger"
                 },
                 {
                   "word": "Je",

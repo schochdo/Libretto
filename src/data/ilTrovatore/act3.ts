@@ -5501,7 +5501,7 @@ export const trovatoreAct3: Act = {
                   "word": "resti",
                   "lemma": "resti",
                   "pos": "verb",
-                  "meaning": "remains"
+                  "meaning": "remain"
                 },
                 {
                   "word": "fra",
