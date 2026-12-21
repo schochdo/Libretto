@@ -27,8 +27,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Piano",
                   "lemma": "piano",
-                  "pos": "noun",
-                  "meaning": "gently / softly / plane"
+                  "pos": "adverb",
+                  "meaning": "softly"
                 },
                 {
                   "word": "pianissimo",
@@ -115,8 +115,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Piano",
                   "lemma": "piano",
-                  "pos": "noun",
-                  "meaning": "gently / softly / plane"
+                  "pos": "adverb",
+                  "meaning": "softly"
                 },
                 {
                   "word": "pianissimo",
@@ -184,8 +184,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "nessun",
                   "lemma": "nessun",
-                  "pos": "noun",
-                  "meaning": "no / none / nobody"
+                  "pos": "pronoun",
+                  "meaning": "no one"
                 },
                 {
                   "word": "qui",
@@ -196,8 +196,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "sta",
                   "lemma": "sta",
-                  "pos": "noun",
-                  "meaning": "stands / stays"
+                  "pos": "verb",
+                  "meaning": "is (stays)"
                 }
               ]
             },
@@ -210,7 +210,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "che",
                   "lemma": "che",
                   "pos": "pronoun",
-                  "meaning": "who / that"
+                  "meaning": "who"
                 },
                 {
                   "word": "i",
@@ -240,8 +240,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "possa",
                   "lemma": "possa",
-                  "pos": "noun",
-                  "meaning": "may / power / might"
+                  "pos": "verb",
+                  "meaning": "could (may)"
                 },
                 {
                   "word": "turbar",
@@ -268,13 +268,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Fiorello",
                   "lemma": "Fiorello",
                   "pos": "noun",
-                  "meaning": "Fiorello (Almaviva's servant)"
+                  "meaning": "Fiorello"
                 },
                 {
                   "word": "Olà",
                   "lemma": "olà",
                   "pos": "interjection",
-                  "meaning": "hallo! / hey!"
+                  "meaning": "hey there"
                 }
               ]
             }
@@ -330,7 +330,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "gli",
                   "lemma": "gli",
                   "pos": "particle",
-                  "meaning": "to-him / the"
+                  "meaning": "the"
                 },
                 {
                   "word": "amici",
@@ -405,7 +405,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fate",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "you do / make"
+                  "meaning": "keep (make)"
                 },
                 {
                   "word": "silenzio",
@@ -423,8 +423,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "piano",
                   "lemma": "piano",
-                  "pos": "noun",
-                  "meaning": "gently / softly / plane"
+                  "pos": "adverb",
+                  "meaning": "softly"
                 },
                 {
                   "word": "pianissimo",
@@ -469,8 +469,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Piano",
                   "lemma": "piano",
-                  "pos": "noun",
-                  "meaning": "gently / softly / plane"
+                  "pos": "adverb",
+                  "meaning": "softly"
                 },
                 {
                   "word": "pianissimo",
@@ -515,14 +515,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "interjection",
+                  "meaning": "look (behold)"
                 },
                 {
                   "word": "ridente",
                   "lemma": "ridente",
-                  "pos": "noun",
-                  "meaning": "smiling / laughing"
+                  "pos": "adjective",
+                  "meaning": "smiling"
                 },
                 {
                   "word": "in",
@@ -534,7 +534,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "cielo",
                   "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "heaven / sky"
+                  "meaning": "sky"
                 }
               ]
             },
@@ -546,8 +546,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "spunta",
                   "lemma": "spunta",
-                  "pos": "noun",
-                  "meaning": "dawns / crops up"
+                  "pos": "verb",
+                  "meaning": "breaks (dawns)"
                 },
                 {
                   "word": "la",
@@ -601,8 +601,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "ancora",
                   "lemma": "ancora",
-                  "pos": "noun",
-                  "meaning": "still / again / yet"
+                  "pos": "adverb",
+                  "meaning": "still"
                 }
               ]
             },
@@ -620,8 +620,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "puoi",
                   "lemma": "puoi",
-                  "pos": "noun",
-                  "meaning": "canst"
+                  "pos": "verb",
+                  "meaning": "can you"
                 },
                 {
                   "word": "dormir",
@@ -632,8 +632,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "così",
                   "lemma": "così",
-                  "pos": "noun",
-                  "meaning": "so / thus"
+                  "pos": "adverb",
+                  "meaning": "like this"
                 }
               ]
             },
@@ -658,7 +658,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "dolce",
                   "lemma": "dolce",
                   "pos": "adjective",
-                  "meaning": "sweet / tender"
+                  "meaning": "sweet"
                 },
                 {
                   "word": "speme",
@@ -714,7 +714,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "crudo",
                   "lemma": "crudo",
                   "pos": "adjective",
-                  "meaning": "raw, uncooked / hard"
+                  "meaning": "cruel (harsh)"
                 },
                 {
                   "word": "oh",
@@ -745,7 +745,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "stral",
                   "lemma": "strale",
                   "pos": "noun",
-                  "meaning": "arrow, dart, thunderbolt / strike, blow"
+                  "meaning": "arrow"
                 },
                 {
                   "word": "che",
@@ -782,7 +782,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sorte",
                   "lemma": "sorte",
                   "pos": "noun",
-                  "meaning": "fate / lot"
+                  "meaning": "luck (fate)"
                 },
                 {
                   "word": "già",
@@ -818,8 +818,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "sembiante",
                   "lemma": "sembiante",
-                  "pos": "adjective",
-                  "meaning": "similar, alike"
+                  "pos": "noun",
+                  "meaning": "face"
                 }
               ]
             },
@@ -856,8 +856,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "ottenne",
                   "lemma": "ottenne",
-                  "pos": "adjective",
-                  "meaning": "eight-year-old"
+                  "pos": "verb",
+                  "meaning": "won (obtained)"
                 },
                 {
                   "word": "pietà",
@@ -913,13 +913,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "dolce",
                   "lemma": "dolce",
                   "pos": "adjective",
-                  "meaning": "sweet / tender"
+                  "meaning": "sweet"
                 },
                 {
                   "word": "contento",
                   "lemma": "contento",
                   "pos": "noun",
-                  "meaning": "glad / contented"
+                  "meaning": "contentment"
                 }
               ]
             },
@@ -988,7 +988,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Fiorello",
                   "lemma": "Fiorello",
                   "pos": "noun",
-                  "meaning": "Fiorello (Almaviva's servant)"
+                  "meaning": "Fiorello"
                 }
               ]
             }
@@ -1013,7 +1013,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "lord"
                 }
               ]
             }
@@ -1031,8 +1031,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Di",
                   "lemma": "di",
-                  "pos": "preposition",
-                  "meaning": "of / by"
+                  "pos": "verb",
+                  "meaning": "tell (di')"
                 },
                 {
                   "word": "la",
@@ -1043,8 +1043,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "vedi",
                   "lemma": "vedi",
-                  "pos": "noun",
-                  "meaning": "seest"
+                  "pos": "verb",
+                  "meaning": "do you see"
                 }
               ]
             }
@@ -1093,8 +1093,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "ch",
                   "lemma": "ch",
-                  "pos": "noun",
-                  "meaning": "that / which"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "è",
@@ -1143,7 +1143,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Conte",
                   "lemma": "conte",
                   "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
+                  "meaning": "Count"
                 },
                 {
                   "word": "il",
@@ -1203,8 +1203,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "farò",
                   "lemma": "farò",
-                  "pos": "noun",
-                  "meaning": "I will do / make"
+                  "pos": "verb",
+                  "meaning": "shall I do"
                 }
               ]
             },
@@ -1228,8 +1228,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "vano",
                   "lemma": "vano",
-                  "pos": "noun",
-                  "meaning": "vain / futile / opening"
+                  "pos": "adjective",
+                  "meaning": "in vain"
                 },
                 {
                   "word": "buona",
@@ -1241,7 +1241,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "gente",
                   "lemma": "gente",
                   "pos": "noun",
-                  "meaning": "people / folk"
+                  "meaning": "people"
                 }
               ]
             }
@@ -1288,14 +1288,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Avanti",
                   "lemma": "avanti",
-                  "pos": "noun",
-                  "meaning": "forward / before"
+                  "pos": "interjection",
+                  "meaning": "come forward"
                 },
                 {
                   "word": "avanti",
                   "lemma": "avanti",
-                  "pos": "noun",
-                  "meaning": "forward / before"
+                  "pos": "interjection",
+                  "meaning": "come forward"
                 }
               ]
             },
@@ -1314,7 +1314,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "suoni",
@@ -1332,7 +1332,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "canti",
@@ -1357,13 +1357,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "bisogno",
                   "lemma": "bisogno",
                   "pos": "noun",
-                  "meaning": "need / excrement, faeces"
+                  "meaning": "need"
                 },
                 {
                   "word": "ormai",
                   "lemma": "ormai",
                   "pos": "adverb",
-                  "meaning": "by now, by this time, now, at this point, by then"
+                  "meaning": "anymore"
                 },
                 {
                   "word": "non",
@@ -1439,7 +1439,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "with"
                 },
                 {
                   "word": "voi",
@@ -1450,8 +1450,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "pronoun",
+                  "meaning": "what"
                 },
                 {
                   "word": "far",
@@ -1525,7 +1525,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "with"
                 },
                 {
                   "word": "voi",
@@ -1536,8 +1536,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "pronoun",
+                  "meaning": "what"
                 },
                 {
                   "word": "far",
@@ -1580,7 +1580,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "grazie",
                   "lemma": "grazie",
                   "pos": "noun",
-                  "meaning": "thanks / thank you"
+                  "meaning": "thanks"
                 },
                 {
                   "word": "mio",
@@ -1592,7 +1592,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "lord"
                 }
               ]
             },
@@ -1642,7 +1642,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "for"
                 },
                 {
                   "word": "tanta",
@@ -1673,7 +1673,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "verità",
@@ -1735,7 +1735,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "signor",
                   "lemma": "signor",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "gentleman"
                 },
                 {
                   "word": "di",
@@ -1747,7 +1747,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "qualità",
                   "lemma": "qualità",
                   "pos": "noun",
-                  "meaning": "quality / rank"
+                  "meaning": "quality"
                 }
               ]
             },
@@ -1759,20 +1759,20 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Si",
                   "lemma": "si",
-                  "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "pos": "particle",
+                  "meaning": "yes (sì)"
                 },
                 {
                   "word": "grazie",
                   "lemma": "grazie",
-                  "pos": "noun",
-                  "meaning": "thanks / thank you"
+                  "pos": "interjection",
+                  "meaning": "thank you"
                 },
                 {
                   "word": "grazie",
                   "lemma": "grazie",
-                  "pos": "noun",
-                  "meaning": "thanks / thank you"
+                  "pos": "interjection",
+                  "meaning": "thank you"
                 },
                 {
                   "word": "del",
@@ -1784,7 +1784,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "favor",
                   "lemma": "favore",
                   "pos": "noun",
-                  "meaning": "favour/favor"
+                  "meaning": "favor"
                 }
               ]
             }
@@ -1802,14 +1802,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Basta",
                   "lemma": "basta",
-                  "pos": "noun",
-                  "meaning": "enough / it suffices"
+                  "pos": "interjection",
+                  "meaning": "enough"
                 },
                 {
                   "word": "basta",
                   "lemma": "basta",
-                  "pos": "noun",
-                  "meaning": "enough / it suffices"
+                  "pos": "interjection",
+                  "meaning": "enough"
                 },
                 {
                   "word": "non",
@@ -1845,8 +1845,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "serve",
                   "lemma": "serve",
-                  "pos": "noun",
-                  "meaning": "serves / maids"
+                  "pos": "verb",
+                  "meaning": "helps (is any use)"
                 },
                 {
                   "word": "non",
@@ -1902,13 +1902,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "canaglia",
                   "lemma": "canaglia",
                   "pos": "noun",
-                  "meaning": "scoundrel, rogue / canaille"
+                  "meaning": "rabble"
                 },
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
-                  "meaning": "away / path"
+                  "pos": "adverb",
+                  "meaning": "out (away)"
                 },
                 {
                   "word": "di",
@@ -1970,7 +1970,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "chiasso",
                   "lemma": "chiasso",
                   "pos": "noun",
-                  "meaning": "racket / uproar / noise"
+                  "meaning": "racket"
                 },
                 {
                   "word": "sveglierà",
@@ -1988,20 +1988,20 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "preposition",
-                  "meaning": "to / at"
+                  "pos": "interjection",
+                  "meaning": "ah"
                 },
                 {
                   "word": "canaglia",
                   "lemma": "canaglia",
                   "pos": "noun",
-                  "meaning": "scoundrel, rogue / canaille"
+                  "meaning": "rabble"
                 },
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
-                  "meaning": "away / path"
+                  "pos": "adverb",
+                  "meaning": "out (away)"
                 },
                 {
                   "word": "di",
@@ -2063,7 +2063,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "chiasso",
                   "lemma": "chiasso",
                   "pos": "noun",
-                  "meaning": "racket / uproar / noise"
+                  "meaning": "racket"
                 },
                 {
                   "word": "sveglierà",
@@ -2081,26 +2081,26 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Basta",
                   "lemma": "basta",
-                  "pos": "noun",
-                  "meaning": "enough / it suffices"
+                  "pos": "interjection",
+                  "meaning": "enough"
                 },
                 {
                   "word": "Basta",
                   "lemma": "basta",
-                  "pos": "noun",
-                  "meaning": "enough / it suffices"
+                  "pos": "interjection",
+                  "meaning": "enough"
                 },
                 {
                   "word": "Basta",
                   "lemma": "basta",
-                  "pos": "noun",
-                  "meaning": "enough / it suffices"
+                  "pos": "interjection",
+                  "meaning": "enough"
                 },
                 {
                   "word": "Basta",
                   "lemma": "basta",
-                  "pos": "noun",
-                  "meaning": "enough / it suffices"
+                  "pos": "interjection",
+                  "meaning": "enough"
                 }
               ]
             },
@@ -2112,8 +2112,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "A",
                   "lemma": "a",
-                  "pos": "preposition",
-                  "meaning": "to / at"
+                  "pos": "interjection",
+                  "meaning": "ah"
                 },
                 {
                   "word": "maledetti",
@@ -2181,7 +2181,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "chiasso",
                   "lemma": "chiasso",
                   "pos": "noun",
-                  "meaning": "racket / uproar / noise"
+                  "meaning": "racket"
                 },
                 {
                   "word": "sveglierà",
@@ -2205,8 +2205,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
-                  "meaning": "away / path"
+                  "pos": "adverb",
+                  "meaning": "out (away)"
                 },
                 {
                   "word": "di",
@@ -2230,8 +2230,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
-                  "meaning": "away / path"
+                  "pos": "adverb",
+                  "meaning": "out (away)"
                 },
                 {
                   "word": "di",
@@ -2326,13 +2326,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "canaglia",
                   "lemma": "canaglia",
                   "pos": "noun",
-                  "meaning": "scoundrel, rogue / canaille"
+                  "meaning": "rabble"
                 },
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
-                  "meaning": "away / path"
+                  "pos": "adverb",
+                  "meaning": "out (away)"
                 },
                 {
                   "word": "di",
@@ -2356,8 +2356,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Ve",
                   "lemma": "ve",
-                  "pos": "noun",
-                  "meaning": "you / there / of it"
+                  "pos": "verb",
+                  "meaning": "look (vedi)"
                 },
                 {
                   "word": "che",
@@ -2369,13 +2369,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "chiasso",
                   "lemma": "chiasso",
                   "pos": "noun",
-                  "meaning": "racket / uproar / noise"
+                  "meaning": "racket"
                 },
                 {
                   "word": "indiavolato",
                   "lemma": "indiavolato",
                   "pos": "adjective",
-                  "meaning": "furious / high-spirited, wild"
+                  "meaning": "devilish"
                 }
               ]
             },
@@ -2400,7 +2400,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "rabbia",
                   "lemma": "rabbia",
                   "pos": "noun",
-                  "meaning": "anger, chafe / rabies"
+                  "meaning": "fury (anger)"
                 },
                 {
                   "word": "che",
@@ -2462,13 +2462,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "canaglia",
                   "lemma": "canaglia",
                   "pos": "noun",
-                  "meaning": "rabble / scoundrels"
+                  "meaning": "rabble"
                 },
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
-                  "meaning": "away / path"
+                  "pos": "adverb",
+                  "meaning": "out (away)"
                 },
                 {
                   "word": "di",
@@ -2492,8 +2492,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
-                  "meaning": "away / path"
+                  "pos": "adverb",
+                  "meaning": "out (away)"
                 },
                 {
                   "word": "di",
@@ -2524,7 +2524,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Gente",
                   "lemma": "gente",
                   "pos": "noun",
-                  "meaning": "people / folk"
+                  "meaning": "people"
                 },
                 {
                   "word": "indiscreta",
@@ -2580,13 +2580,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "chiasso",
                   "lemma": "chiasso",
                   "pos": "noun",
-                  "meaning": "racket / uproar / noise"
+                  "meaning": "racket"
                 },
                 {
                   "word": "importuno",
                   "lemma": "importuno",
                   "pos": "adjective",
-                  "meaning": "annoying, troublesome, tiresome / inopportune"
+                  "meaning": "annoying"
                 }
               ]
             },
@@ -2598,8 +2598,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "tutto",
                   "lemma": "tutto",
-                  "pos": "noun",
-                  "meaning": "all / whole"
+                  "pos": "adjective",
+                  "meaning": "whole"
                 },
                 {
                   "word": "quanto",
@@ -2641,8 +2641,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Alfin",
                   "lemma": "alfin",
-                  "pos": "noun",
-                  "meaning": "at last / finally"
+                  "pos": "adverb",
+                  "meaning": "at last"
                 },
                 {
                   "word": "sono",
@@ -2653,8 +2653,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "partiti",
                   "lemma": "partito",
-                  "pos": "adjective",
-                  "meaning": "parties"
+                  "pos": "verb",
+                  "meaning": "gone (left)"
                 }
               ]
             }
@@ -2686,8 +2686,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "mai",
                   "lemma": "mai",
-                  "pos": "noun",
-                  "meaning": "never / ever"
+                  "pos": "adverb",
+                  "meaning": "ever (on earth)"
                 },
                 {
                   "word": "quest",
@@ -2698,8 +2698,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "importuno",
                   "lemma": "importuno",
-                  "pos": "adjective",
-                  "meaning": "annoying, troublesome, tiresome / inopportune"
+                  "pos": "noun",
+                  "meaning": "nuisance"
                 }
               ]
             },
@@ -2718,7 +2718,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "passar",
                   "lemma": "passare",
                   "pos": "verb",
-                  "meaning": "they passed / to pass",
+                  "meaning": "pass",
                   "notes": "Poetic shortened form of past tense 'passarono'."
                 },
                 {
@@ -2773,8 +2773,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "bisogna",
                   "lemma": "bisogna",
-                  "pos": "noun",
-                  "meaning": "it is necessary / need"
+                  "pos": "verb",
+                  "meaning": "is needed"
                 }
               ]
             },
@@ -2799,7 +2799,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "alba",
                   "lemma": "alba",
                   "pos": "noun",
-                  "meaning": "dawn / daybreak"
+                  "meaning": "dawn"
                 },
                 {
                   "word": "è",
@@ -2810,8 +2810,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "appena",
                   "lemma": "appena",
-                  "pos": "noun",
-                  "meaning": "as soon as / hardly"
+                  "pos": "adverb",
+                  "meaning": "barely"
                 },
                 {
                   "word": "e",
@@ -2835,13 +2835,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself"
                 },
                 {
                   "word": "vergogna",
                   "lemma": "vergogna",
-                  "pos": "noun",
-                  "meaning": "shame, disgrace, discredit, scandal / embarrassment, shyness"
+                  "pos": "verb",
+                  "meaning": "feels shame"
                 }
               ]
             }
@@ -2870,8 +2870,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Largo",
                   "lemma": "largo",
-                  "pos": "verb",
-                  "meaning": "Wide"
+                  "pos": "interjection",
+                  "meaning": "make way"
                 },
                 {
                   "word": "al",
@@ -2883,7 +2883,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "factotum",
                   "lemma": "factotum",
                   "pos": "noun",
-                  "meaning": "an individual employed to do all sorts of duties"
+                  "meaning": "handyman (factotum)"
                 }
               ]
             },
@@ -2914,8 +2914,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quickly"
                 },
                 {
                   "word": "a",
@@ -2940,8 +2940,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "ché",
                   "lemma": "ché",
-                  "pos": "noun",
-                  "meaning": "because / for / that"
+                  "pos": "conjunction",
+                  "meaning": "for (because)"
                 },
                 {
                   "word": "l",
@@ -2953,7 +2953,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "alba",
                   "lemma": "alba",
                   "pos": "noun",
-                  "meaning": "dawn / daybreak"
+                  "meaning": "dawn"
                 },
                 {
                   "word": "è",
@@ -2989,8 +2989,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "bel",
                   "lemma": "bel",
-                  "pos": "noun",
-                  "meaning": "beautiful / fair"
+                  "pos": "adjective",
+                  "meaning": "fine"
                 },
                 {
                   "word": "vivere",
@@ -3015,8 +3015,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "bel",
                   "lemma": "bel",
-                  "pos": "noun",
-                  "meaning": "beautiful / fair"
+                  "pos": "adjective",
+                  "meaning": "fine"
                 },
                 {
                   "word": "piacere",
@@ -3084,14 +3084,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "bravo",
                   "lemma": "bravo",
-                  "pos": "noun",
-                  "meaning": "brave / good"
+                  "pos": "interjection",
+                  "meaning": "bravo"
                 },
                 {
                   "word": "Figaro",
                   "lemma": "Figaro",
                   "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
+                  "meaning": "Figaro"
                 }
               ]
             },
@@ -3103,14 +3103,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Bravo",
                   "lemma": "bravo",
-                  "pos": "noun",
-                  "meaning": "brave / good"
+                  "pos": "interjection",
+                  "meaning": "bravo"
                 },
                 {
                   "word": "bravissimo",
                   "lemma": "bravo",
-                  "pos": "adjective",
-                  "meaning": "bravissimo / superlatively fine"
+                  "pos": "interjection",
+                  "meaning": "bravissimo"
                 }
               ]
             },
@@ -3136,7 +3136,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "in"
                 },
                 {
                   "word": "verità",
@@ -3154,8 +3154,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Pronto",
                   "lemma": "pronto",
-                  "pos": "noun",
-                  "meaning": "ready / prompt"
+                  "pos": "adjective",
+                  "meaning": "ready"
                 },
                 {
                   "word": "a",
@@ -3186,7 +3186,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "notte",
@@ -3234,8 +3234,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "intorno",
                   "lemma": "intorno",
-                  "pos": "noun",
-                  "meaning": "around / about"
+                  "pos": "adverb",
+                  "meaning": "around"
                 }
               ]
             },
@@ -3248,19 +3248,19 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "on"
                 },
                 {
                   "word": "giro",
                   "lemma": "giro",
                   "pos": "noun",
-                  "meaning": "turn, twist, rotation, revolution / detour"
+                  "meaning": "rounds (tour)"
                 },
                 {
                   "word": "sta",
                   "lemma": "sta",
-                  "pos": "noun",
-                  "meaning": "stands / stays"
+                  "pos": "verb",
+                  "meaning": "is (stays)"
                 }
               ]
             },
@@ -3272,14 +3272,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Miglior",
                   "lemma": "miglior",
-                  "pos": "noun",
-                  "meaning": "better / best"
+                  "pos": "adjective",
+                  "meaning": "better"
                 },
                 {
                   "word": "cuccagna",
                   "lemma": "cuccagna",
                   "pos": "noun",
-                  "meaning": "life of plenty / bonanza"
+                  "meaning": "life of plenty"
                 }
               ]
             },
@@ -3354,7 +3354,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "exists (impersonal si dà)"
                 },
                 {
                   "word": "dà",
@@ -3398,7 +3398,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "lancette",
                   "lemma": "lancetta",
                   "pos": "noun",
-                  "meaning": "hands"
+                  "meaning": "lancets"
                 },
                 {
                   "word": "e",
@@ -3410,7 +3410,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "forbici",
                   "lemma": "forbici",
                   "pos": "noun",
-                  "meaning": "scissors / shears"
+                  "meaning": "scissors"
                 }
               ]
             },
@@ -3459,8 +3459,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "sta",
                   "lemma": "sta",
-                  "pos": "noun",
-                  "meaning": "stands / stays"
+                  "pos": "verb",
+                  "meaning": "is (stays)"
                 }
               ]
             },
@@ -3491,7 +3491,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "risorsa",
                   "lemma": "risorsa",
                   "pos": "noun",
-                  "meaning": "resource / asset"
+                  "meaning": "bonus (perk)"
                 }
               ]
             },
@@ -3503,8 +3503,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "poi",
                   "lemma": "poi",
-                  "pos": "noun",
-                  "meaning": "then / later"
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "del",
@@ -3578,8 +3578,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "bel",
                   "lemma": "bel",
-                  "pos": "noun",
-                  "meaning": "beautiful / fair"
+                  "pos": "adjective",
+                  "meaning": "fine"
                 },
                 {
                   "word": "vivere",
@@ -3604,8 +3604,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "bel",
                   "lemma": "bel",
-                  "pos": "noun",
-                  "meaning": "beautiful / fair"
+                  "pos": "adjective",
+                  "meaning": "fine"
                 },
                 {
                   "word": "piacere",
@@ -3725,7 +3725,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "ragazzi",
                   "lemma": "ragazzo",
                   "pos": "noun",
-                  "meaning": "boys / young people / children"
+                  "meaning": "boys"
                 }
               ]
             },
@@ -3738,7 +3738,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "vecchi",
                   "lemma": "vecchi",
                   "pos": "noun",
-                  "meaning": "old men / old"
+                  "meaning": "old men"
                 },
                 {
                   "word": "fanciulle",
@@ -3781,8 +3781,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quick"
                 },
                 {
                   "word": "la",
@@ -3831,8 +3831,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quick"
                 },
                 {
                   "word": "il",
@@ -3844,7 +3844,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "biglietto",
                   "lemma": "biglietto",
                   "pos": "noun",
-                  "meaning": "note / letter"
+                  "meaning": "note"
                 }
               ]
             },
@@ -3857,13 +3857,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Figaro",
                   "lemma": "Figaro",
                   "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
+                  "meaning": "Figaro"
                 },
                 {
                   "word": "Figaro",
                   "lemma": "Figaro",
                   "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
+                  "meaning": "Figaro"
                 }
               ]
             },
@@ -3907,13 +3907,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Figaro",
                   "lemma": "Figaro",
                   "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
+                  "meaning": "Figaro"
                 },
                 {
                   "word": "Figaro",
                   "lemma": "Figaro",
                   "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
+                  "meaning": "Figaro"
                 }
               ]
             },
@@ -3957,7 +3957,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "furia",
                   "lemma": "furia",
                   "pos": "noun",
-                  "meaning": "fury, anger, rage / hurry, rush"
+                  "meaning": "rush (hurry)"
                 }
               ]
             },
@@ -3982,7 +3982,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "folla",
                   "lemma": "folla",
                   "pos": "noun",
-                  "meaning": "crowd / throng"
+                  "meaning": "crowd"
                 }
               ]
             },
@@ -4039,25 +4039,25 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Figaro",
                   "lemma": "Figaro",
                   "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
+                  "meaning": "Figaro"
                 },
                 {
                   "word": "su",
                   "lemma": "su",
-                  "pos": "preposition",
-                  "meaning": "on / upon"
+                  "pos": "adverb",
+                  "meaning": "up"
                 },
                 {
                   "word": "Figaro",
                   "lemma": "Figaro",
                   "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
+                  "meaning": "Figaro"
                 },
                 {
                   "word": "giù",
                   "lemma": "giù",
-                  "pos": "noun",
-                  "meaning": "down / below"
+                  "pos": "adverb",
+                  "meaning": "down"
                 }
               ]
             },
@@ -4069,8 +4069,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Pronto",
                   "lemma": "pronto",
-                  "pos": "noun",
-                  "meaning": "ready / prompt"
+                  "pos": "adjective",
+                  "meaning": "ready"
                 },
                 {
                   "word": "prontissimo",
@@ -4169,14 +4169,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "bravo",
                   "lemma": "bravo",
-                  "pos": "noun",
-                  "meaning": "brave / good"
+                  "pos": "interjection",
+                  "meaning": "bravo"
                 },
                 {
                   "word": "Figaro",
                   "lemma": "Figaro",
                   "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
+                  "meaning": "Figaro"
                 }
               ]
             },
@@ -4188,8 +4188,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Bravo",
                   "lemma": "bravo",
-                  "pos": "noun",
-                  "meaning": "brave / good"
+                  "pos": "interjection",
+                  "meaning": "bravo"
                 },
                 {
                   "word": "bravissimo",
@@ -4208,7 +4208,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "te",
@@ -4220,7 +4220,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fortuna",
                   "lemma": "fortuna",
                   "pos": "noun",
-                  "meaning": "fortune / luck"
+                  "meaning": "fortune"
                 },
                 {
                   "word": "non",
@@ -4295,13 +4295,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Faticar",
                   "lemma": "faticare",
                   "pos": "verb",
-                  "meaning": "to work hard; to toil / to struggle"
+                  "meaning": "working"
                 },
                 {
                   "word": "poco",
                   "lemma": "poco",
-                  "pos": "noun",
-                  "meaning": "little / few"
+                  "pos": "adverb",
+                  "meaning": "little"
                 },
                 {
                   "word": "divertirsi",
@@ -4312,8 +4312,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "assai",
                   "lemma": "assai",
-                  "pos": "noun",
-                  "meaning": "very / much / enough"
+                  "pos": "adverb",
+                  "meaning": "a lot"
                 }
               ]
             },
@@ -4374,14 +4374,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "gran",
                   "lemma": "gran",
-                  "pos": "noun",
-                  "meaning": "great / big"
+                  "pos": "adjective",
+                  "meaning": "grand"
                 },
                 {
                   "word": "frutto",
                   "lemma": "frutto",
                   "pos": "noun",
-                  "meaning": "fruit / fruit"
+                  "meaning": "fruit"
                 },
                 {
                   "word": "della",
@@ -4411,8 +4411,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "interjection",
+                  "meaning": "look here"
                 },
                 {
                   "word": "qua",
@@ -4430,7 +4430,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Figaro",
                   "lemma": "Figaro",
                   "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
+                  "meaning": "Figaro"
                 }
               ]
             },
@@ -4449,7 +4449,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "gets (si accasa)"
                 },
                 {
                   "word": "accasa",
@@ -4467,7 +4467,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Siviglia",
                   "lemma": "siviglia",
                   "pos": "noun",
-                  "meaning": "Seville / Seville"
+                  "meaning": "Seville"
                 },
                 {
                   "word": "una",
@@ -4510,7 +4510,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "vedovella",
                   "lemma": "vedovella",
                   "pos": "noun",
-                  "meaning": "young widow / sweet scabious, mourning bride"
+                  "meaning": "young widow"
                 }
               ]
             },
@@ -4553,7 +4553,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "scusa",
                   "lemma": "scusa",
                   "pos": "noun",
-                  "meaning": "apology, excuse / excuse, justification, pretext"
+                  "meaning": "pretext"
                 }
               ]
             },
@@ -4572,7 +4572,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "pettine",
                   "lemma": "pettine",
                   "pos": "noun",
-                  "meaning": "comb / reed"
+                  "meaning": "comb"
                 },
                 {
                   "word": "di",
@@ -4615,7 +4615,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "favor",
                   "lemma": "favore",
                   "pos": "noun",
-                  "meaning": "favour/favor"
+                  "meaning": "help (favor)"
                 },
                 {
                   "word": "la",
@@ -4652,7 +4652,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "onestamente",
                   "lemma": "onestamente",
                   "pos": "adverb",
-                  "meaning": "honestly / fairly, virtuously"
+                  "meaning": "honestly"
                 }
               ]
             },
@@ -4677,7 +4677,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "to / for"
+                  "meaning": "to"
                 },
                 {
                   "word": "dir",
@@ -4786,8 +4786,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quickly"
                 },
                 {
                   "word": "a",
@@ -4833,7 +4833,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "desso",
                   "lemma": "desso",
                   "pos": "pronoun",
-                  "meaning": "now"
+                  "meaning": "he (the very one)"
                 },
                 {
                   "word": "o",
@@ -4844,8 +4844,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "pur",
                   "lemma": "pur",
-                  "pos": "noun",
-                  "meaning": "even / yet / alas"
+                  "pos": "adverb",
+                  "meaning": "or else"
                 },
                 {
                   "word": "m",
@@ -4856,8 +4856,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "inganno",
                   "lemma": "inganno",
-                  "pos": "noun",
-                  "meaning": "deceit / trick"
+                  "pos": "verb",
+                  "meaning": "I am mistaken"
                 }
               ]
             }
@@ -4889,14 +4889,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "mai",
                   "lemma": "mai",
-                  "pos": "noun",
-                  "meaning": "never / ever"
+                  "pos": "adverb",
+                  "meaning": "ever (on earth)"
                 },
                 {
                   "word": "costui",
                   "lemma": "costui",
-                  "pos": "noun",
-                  "meaning": "this fellow / this man"
+                  "pos": "pronoun",
+                  "meaning": "this man"
                 }
               ]
             }
@@ -4948,7 +4948,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Figaro",
                   "lemma": "Figaro",
                   "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
+                  "meaning": "Figaro"
                 }
               ]
             }
@@ -4993,8 +4993,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "chi",
                   "lemma": "chi",
-                  "pos": "noun",
-                  "meaning": "who / whoever"
+                  "pos": "pronoun",
+                  "meaning": "whom"
                 },
                 {
                   "word": "veggo",
@@ -5006,7 +5006,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Eccellenza",
                   "lemma": "eccellenza",
                   "pos": "noun",
-                  "meaning": "excellence, greatness, pre-eminence / Excellence"
+                  "meaning": "Excellency"
                 }
               ]
             }
@@ -5025,13 +5025,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Zitto",
                   "lemma": "zitto",
                   "pos": "interjection",
-                  "meaning": "quiet! / hush!"
+                  "meaning": "hush"
                 },
                 {
                   "word": "zitto",
                   "lemma": "zitto",
                   "pos": "interjection",
-                  "meaning": "quiet! / hush!"
+                  "meaning": "hush"
                 },
                 {
                   "word": "prudenza",
@@ -5080,8 +5080,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "né",
                   "lemma": "né",
-                  "pos": "noun",
-                  "meaning": "nor / neither"
+                  "pos": "conjunction",
+                  "meaning": "nor"
                 },
                 {
                   "word": "vo",
@@ -5092,8 +5092,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "farmi",
                   "lemma": "farmi",
-                  "pos": "noun",
-                  "meaning": "to make me / do to me"
+                  "pos": "verb",
+                  "meaning": "make myself"
                 },
                 {
                   "word": "conoscere",
@@ -5141,8 +5141,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "gran",
                   "lemma": "gran",
-                  "pos": "noun",
-                  "meaning": "great / big"
+                  "pos": "adjective",
+                  "meaning": "good (great)"
                 },
                 {
                   "word": "ragioni",
@@ -5166,14 +5166,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Intendo",
                   "lemma": "intendo",
-                  "pos": "noun",
-                  "meaning": "I understand / intend"
+                  "pos": "verb",
+                  "meaning": "I understand"
                 },
                 {
                   "word": "intendo",
                   "lemma": "intendo",
-                  "pos": "noun",
-                  "meaning": "I understand / intend"
+                  "pos": "verb",
+                  "meaning": "I understand"
                 }
               ]
             },
@@ -5185,8 +5185,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
+                  "pos": "pronoun",
+                  "meaning": "you (formal)"
                 },
                 {
                   "word": "lascio",
@@ -5247,8 +5247,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "serve",
                   "lemma": "serve",
-                  "pos": "noun",
-                  "meaning": "serves / maids"
+                  "pos": "verb",
+                  "meaning": "is the use"
                 }
               ]
             }
@@ -5278,8 +5278,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "resta",
                   "lemma": "resta",
-                  "pos": "noun",
-                  "meaning": "remains / stays"
+                  "pos": "verb",
+                  "meaning": "stay"
                 },
                 {
                   "word": "qua",
@@ -5310,7 +5310,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "disegni",
                   "lemma": "disegno",
                   "pos": "noun",
-                  "meaning": "drawings"
+                  "meaning": "plans (designs)"
                 },
                 {
                   "word": "miei",
@@ -5334,14 +5334,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "giungi",
                   "lemma": "giungi",
-                  "pos": "noun",
-                  "meaning": "you arrive / join"
+                  "pos": "verb",
+                  "meaning": "you arrive"
                 },
                 {
                   "word": "inopportuno",
                   "lemma": "inopportuno",
                   "pos": "adjective",
-                  "meaning": "inopportune, untimely / inappropriate, inconvenient"
+                  "meaning": "untimely"
                 },
                 {
                   "word": "Ma",
@@ -5427,7 +5427,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "poter",
                   "lemma": "potere",
                   "pos": "noun",
-                  "meaning": "can / to be able"
+                  "meaning": "power (good heavens)"
                 },
                 {
                   "word": "del",
@@ -5495,7 +5495,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "miseria",
@@ -5507,7 +5507,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "lord"
                 }
               ]
             }
@@ -5550,8 +5550,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Grazie",
                   "lemma": "grazie",
-                  "pos": "noun",
-                  "meaning": "thanks / thank you"
+                  "pos": "interjection",
+                  "meaning": "thank you"
                 }
               ]
             }
@@ -5656,7 +5656,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Siviglia",
                   "lemma": "siviglia",
                   "pos": "noun",
-                  "meaning": "Seville / Seville"
+                  "meaning": "Seville"
                 }
               ]
             }
@@ -5686,14 +5686,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "spiego",
                   "lemma": "spiego",
-                  "pos": "noun",
-                  "meaning": "I explain / unfold"
+                  "pos": "verb",
+                  "meaning": "I explain"
                 },
                 {
                   "word": "Al",
@@ -5730,7 +5730,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fior",
                   "lemma": "fior",
                   "pos": "noun",
-                  "meaning": "flower / bloom"
+                  "meaning": "flower"
                 },
                 {
                   "word": "di",
@@ -5784,8 +5784,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "certo",
                   "lemma": "certo",
-                  "pos": "noun",
-                  "meaning": "certain / sure"
+                  "pos": "adjective",
+                  "meaning": "certain"
                 },
                 {
                   "word": "medico",
@@ -5797,7 +5797,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "barbogio",
                   "lemma": "barbogio",
                   "pos": "adjective",
-                  "meaning": "senile / decrepit"
+                  "meaning": "doting (senile)"
                 }
               ]
             },
@@ -5822,7 +5822,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "ago (da pochi dì)"
                 },
                 {
                   "word": "pochi",
@@ -5834,7 +5834,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "dì",
                   "lemma": "dì",
                   "pos": "noun",
-                  "meaning": "day / say!"
+                  "meaning": "days"
                 },
                 {
                   "word": "s",
@@ -5871,7 +5871,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "with"
                 },
                 {
                   "word": "questa",
@@ -5931,8 +5931,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "men",
                   "lemma": "men",
-                  "pos": "noun",
-                  "meaning": "less"
+                  "pos": "pronoun",
+                  "meaning": "here (me ne)"
                 },
                 {
                   "word": "venni",
@@ -5963,7 +5963,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "notte",
@@ -5999,8 +5999,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "passo",
                   "lemma": "passo",
-                  "pos": "noun",
-                  "meaning": "step / pace"
+                  "pos": "verb",
+                  "meaning": "I spend"
                 },
                 {
                   "word": "girando",
@@ -6012,7 +6012,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "around"
                 },
                 {
                   "word": "que'",
@@ -6029,8 +6029,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "intorno",
                   "lemma": "intorno",
-                  "pos": "noun",
-                  "meaning": "around / about"
+                  "pos": "adverb",
+                  "meaning": "around"
                 }
               ]
             }
@@ -6049,7 +6049,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "at (those)"
                 },
                 {
                   "word": "que'",
@@ -6103,8 +6103,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "ben",
                   "lemma": "ben",
-                  "pos": "noun",
-                  "meaning": "well / good"
+                  "pos": "adverb",
+                  "meaning": "very"
                 },
                 {
                   "word": "fortunato",
@@ -6196,8 +6196,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Certo",
                   "lemma": "certo",
-                  "pos": "noun",
-                  "meaning": "certain / sure"
+                  "pos": "adverb",
+                  "meaning": "certainly"
                 },
                 {
                   "word": "Là",
@@ -6240,7 +6240,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "parrucchier",
                   "lemma": "parrucchiere",
                   "pos": "noun",
-                  "meaning": "barber / hairdresser"
+                  "meaning": "hairdresser"
                 },
                 {
                   "word": "chirurgo",
@@ -6264,8 +6264,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "spezial",
                   "lemma": "speziale",
-                  "pos": "adjective",
-                  "meaning": "special"
+                  "pos": "noun",
+                  "meaning": "apothecary (speziale)"
                 },
                 {
                   "word": "veterinario",
@@ -6333,7 +6333,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sorte",
                   "lemma": "sorte",
                   "pos": "noun",
-                  "meaning": "fate / lot"
+                  "meaning": "luck"
                 }
               ]
             }
@@ -6357,8 +6357,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "basta",
                   "lemma": "basta",
-                  "pos": "noun",
-                  "meaning": "enough / it suffices"
+                  "pos": "verb",
+                  "meaning": "is all (enough)"
                 },
                 {
                   "word": "La",
@@ -6437,14 +6437,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "sua",
                   "lemma": "sua",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "his"
                 },
                 {
                   "word": "pupilla",
                   "lemma": "pupilla",
                   "pos": "noun",
-                  "meaning": "pupil / ward / maiden"
+                  "meaning": "ward"
                 }
               ]
             }
@@ -6475,7 +6475,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "consolazione",
                   "lemma": "consolazione",
                   "pos": "noun",
-                  "meaning": "consolation / comfort"
+                  "meaning": "relief (consolation)"
                 }
               ]
             }
@@ -6500,7 +6500,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Zitto",
                   "lemma": "zitto",
                   "pos": "interjection",
-                  "meaning": "quiet! / hush!"
+                  "meaning": "hush"
                 }
               ]
             }
@@ -6605,8 +6605,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "ancora",
                   "lemma": "ancora",
-                  "pos": "noun",
-                  "meaning": "still / again / yet"
+                  "pos": "adverb",
+                  "meaning": "yet"
                 },
                 {
                   "word": "Forse",
@@ -6664,7 +6664,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "nume",
                   "lemma": "nume",
                   "pos": "noun",
-                  "meaning": "a god, particularly that of Greco-Roman mythology"
+                  "meaning": "goddess (deity)"
                 },
                 {
                   "word": "mio",
@@ -6740,7 +6740,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "vergogna",
                   "lemma": "vergogna",
                   "pos": "noun",
-                  "meaning": "shame, disgrace, discredit, scandal / embarrassment, shyness"
+                  "meaning": "embarrassment"
                 }
               ]
             },
@@ -6771,7 +6771,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "biglietto",
                   "lemma": "biglietto",
                   "pos": "noun",
-                  "meaning": "note / letter"
+                  "meaning": "note"
                 }
               ]
             }
@@ -6883,8 +6883,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "son",
                   "lemma": "son",
-                  "pos": "noun",
-                  "meaning": "am / are"
+                  "pos": "verb",
+                  "meaning": "are"
                 },
                 {
                   "word": "le",
@@ -6915,7 +6915,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "aria",
                   "lemma": "aria",
                   "pos": "noun",
-                  "meaning": "air / tune"
+                  "meaning": "aria"
                 },
                 {
                   "word": "dell",
@@ -6927,13 +6927,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Inuti",
                   "lemma": "inutile",
                   "pos": "adjective",
-                  "meaning": "useless / vain / futile"
+                  "meaning": "useless"
                 },
                 {
                   "word": "precauzione",
                   "lemma": "precauzione",
                   "pos": "noun",
-                  "meaning": "precaution / care"
+                  "meaning": "precaution"
                 }
               ]
             }
@@ -6959,14 +6959,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "brava",
                   "lemma": "brava",
-                  "pos": "noun",
-                  "meaning": "clever / brave / good"
+                  "pos": "interjection",
+                  "meaning": "well done"
                 },
                 {
                   "word": "dell'",
                   "lemma": "di + l'",
                   "pos": "preposition",
-                  "meaning": "of the / from the"
+                  "meaning": "of the"
                 },
                 {
                   "word": "Inutil",
@@ -6978,7 +6978,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "precauzione",
                   "lemma": "precauzione",
                   "pos": "noun",
-                  "meaning": "precaution / care, prudence, caution"
+                  "meaning": "precaution"
                 }
               ]
             },
@@ -6991,7 +6991,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Figaro",
                   "lemma": "Figaro",
                   "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
+                  "meaning": "Figaro"
                 }
               ]
             },
@@ -7054,7 +7054,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "precauzione",
                   "lemma": "precauzione",
                   "pos": "noun",
-                  "meaning": "precaution / care, prudence, caution"
+                  "meaning": "precaution"
                 }
               ]
             }
@@ -7097,7 +7097,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "titolo",
                   "lemma": "titolo",
                   "pos": "noun",
-                  "meaning": "title , headline , heading / title, appellation"
+                  "meaning": "title"
                 }
               ]
             },
@@ -7122,13 +7122,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "dramma",
                   "lemma": "dramma",
                   "pos": "noun",
-                  "meaning": "play / drama"
+                  "meaning": "drama (opera)"
                 },
                 {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "musica",
@@ -7153,13 +7153,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "an"
                 },
                 {
                   "word": "dramma",
                   "lemma": "dramma",
                   "pos": "noun",
-                  "meaning": "play / drama"
+                  "meaning": "drama (opera)"
                 },
                 {
                   "word": "Bella",
@@ -7216,7 +7216,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "aria",
                   "lemma": "aria",
                   "pos": "noun",
-                  "meaning": "air / tune"
+                  "meaning": "aria"
                 },
                 {
                   "word": "m",
@@ -7233,8 +7233,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "caduta",
                   "lemma": "caduta",
-                  "pos": "noun",
-                  "meaning": "fall / drop"
+                  "pos": "verb",
+                  "meaning": "fell"
                 }
               ]
             },
@@ -7252,8 +7252,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quickly"
                 }
               ]
             }
@@ -7300,14 +7300,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Ps",
                   "lemma": "ps",
-                  "pos": "noun",
-                  "meaning": "abbreviation of Pesaro: a city in the Marche region, Italy"
+                  "pos": "interjection",
+                  "meaning": "psst"
                 },
                 {
                   "word": "Ps",
                   "lemma": "ps",
-                  "pos": "noun",
-                  "meaning": "abbreviation of Pesaro: a city in the Marche region, Italy"
+                  "pos": "interjection",
+                  "meaning": "psst"
                 }
               ]
             }
@@ -7333,8 +7333,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "inteso",
                   "lemma": "inteso",
-                  "pos": "noun",
-                  "meaning": "understood / heard"
+                  "pos": "verb",
+                  "meaning": "heard (understood)"
                 }
               ]
             }
@@ -7352,8 +7352,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quickly"
                 }
               ]
             }
@@ -7471,7 +7471,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "portata",
                   "lemma": "portare",
                   "pos": "verb",
-                  "meaning": "scope"
+                  "meaning": "carried (blew)"
                 },
                 {
                   "word": "via",
@@ -7617,7 +7617,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "In",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "inside"
                 },
                 {
                   "word": "casa",
@@ -7629,7 +7629,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "inside"
                 },
                 {
                   "word": "casa",
@@ -7647,8 +7647,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "animo",
                   "lemma": "animo",
-                  "pos": "noun",
-                  "meaning": "mind / spirit, courage"
+                  "pos": "interjection",
+                  "meaning": "come on"
                 },
                 {
                   "word": "su",
@@ -7678,7 +7678,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "In",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "inside"
                 },
                 {
                   "word": "casa",
@@ -7689,8 +7689,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quickly"
                 }
               ]
             }
@@ -7727,7 +7727,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "furia",
                   "lemma": "furia",
                   "pos": "noun",
-                  "meaning": "fury, anger, rage / hurry, rush"
+                  "meaning": "temper (fury)"
                 }
               ]
             }
@@ -7776,14 +7776,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "far",
                   "lemma": "far",
-                  "pos": "noun",
-                  "meaning": "to do / make"
+                  "pos": "verb",
+                  "meaning": "have (make)"
                 },
                 {
                   "word": "murare",
                   "lemma": "murare",
                   "pos": "verb",
-                  "meaning": "to wall up / to embed into a wall"
+                  "meaning": "brick up"
                 }
               ]
             },
@@ -7841,7 +7841,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "crepare",
@@ -7925,7 +7925,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sempre",
                   "lemma": "sempre",
                   "pos": "adverb",
-                  "meaning": "always / ever"
+                  "meaning": "more (ever)"
                 },
                 {
                   "word": "più",
@@ -7961,14 +7961,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quick"
                 },
                 {
                   "word": "presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quick"
                 }
               ]
             },
@@ -8011,14 +8011,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Appunto",
                   "lemma": "appunto",
-                  "pos": "noun",
-                  "meaning": "precisely / exactly"
+                  "pos": "adverb",
+                  "meaning": "indeed (precisely)"
                 },
                 {
                   "word": "Leggi",
                   "lemma": "leggi",
-                  "pos": "noun",
-                  "meaning": "laws / you read"
+                  "pos": "verb",
+                  "meaning": "read"
                 }
               ]
             }
@@ -8105,7 +8105,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "tutore",
                   "lemma": "tutore",
                   "pos": "noun",
-                  "meaning": "guardian / protector, defender"
+                  "meaning": "guardian"
                 },
                 {
                   "word": "è",
@@ -8117,13 +8117,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "uscir",
                   "lemma": "uscire",
                   "pos": "verb",
-                  "meaning": "to go out / exit"
+                  "meaning": "leave"
                 },
                 {
                   "word": "di",
@@ -8140,14 +8140,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "appena",
                   "lemma": "appena",
-                  "pos": "noun",
-                  "meaning": "as soon as / hardly"
+                  "pos": "conjunction",
+                  "meaning": "as soon as"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "himself"
                 },
                 {
                   "word": "sarà",
@@ -8261,7 +8261,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "comparire",
                   "lemma": "comparire",
                   "pos": "verb",
-                  "meaning": "to appear, to seem to be / to be revealed"
+                  "meaning": "appear"
                 },
                 {
                   "word": "al",
@@ -8326,14 +8326,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "pero",
                   "lemma": "pero",
-                  "pos": "noun",
-                  "meaning": "pear tree"
+                  "pos": "conjunction",
+                  "meaning": "however (però)"
                 },
                 {
                   "word": "certo",
                   "lemma": "certo",
-                  "pos": "noun",
-                  "meaning": "certain / sure"
+                  "pos": "adjective",
+                  "meaning": "assured (certain)"
                 },
                 {
                   "word": "che",
@@ -8344,8 +8344,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "tutto",
                   "lemma": "tutto",
-                  "pos": "noun",
-                  "meaning": "all / whole"
+                  "pos": "pronoun",
+                  "meaning": "anything"
                 },
                 {
                   "word": "è",
@@ -8363,25 +8363,25 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "fare",
                   "lemma": "fare",
-                  "pos": "noun",
-                  "meaning": "to do / make"
+                  "pos": "verb",
+                  "meaning": "do"
                 },
                 {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "rompere",
                   "lemma": "rompere",
                   "pos": "verb",
-                  "meaning": "to break / to screw with, to be a pain in the ass"
+                  "meaning": "break"
                 },
                 {
                   "word": "le",
@@ -8392,8 +8392,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "sue",
                   "lemma": "sue",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "her"
                 },
                 {
                   "word": "catene",
@@ -8417,7 +8417,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Rosina",
                   "lemma": "Rosina",
                   "pos": "noun",
-                  "meaning": "Rosina (ward of Bartolo)"
+                  "meaning": "Rosina"
                 }
               ]
             }
@@ -8531,7 +8531,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "porta",
                   "lemma": "porta",
                   "pos": "noun",
-                  "meaning": "door / gate"
+                  "meaning": "door"
                 }
               ]
             }
@@ -8552,7 +8552,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Fra",
                   "lemma": "fra",
                   "pos": "preposition",
-                  "meaning": "between / among"
+                  "meaning": "in"
                 },
                 {
                   "word": "momenti",
@@ -8569,8 +8569,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "torno",
                   "lemma": "torno",
-                  "pos": "noun",
-                  "meaning": "I return / around"
+                  "pos": "verb",
+                  "meaning": "I return"
                 }
               ]
             },
@@ -8600,8 +8600,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "nessun",
                   "lemma": "nessun",
-                  "pos": "noun",
-                  "meaning": "no / none / nobody"
+                  "pos": "pronoun",
+                  "meaning": "anyone"
                 },
                 {
                   "word": "Se",
@@ -8613,13 +8613,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Don",
                   "lemma": "don",
                   "pos": "noun",
-                  "meaning": "Father / A title of respect to a man : sir"
+                  "meaning": "Don"
                 },
                 {
                   "word": "Basilio",
                   "lemma": "Basilio",
                   "pos": "noun",
-                  "meaning": "Don Basilio (music teacher)"
+                  "meaning": "Basilio"
                 }
               ]
             },
@@ -8638,7 +8638,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "ricercarmi",
@@ -8649,8 +8649,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "let"
                 },
                 {
                   "word": "m",
@@ -8741,8 +8741,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "finir",
                   "lemma": "finir",
-                  "pos": "noun",
-                  "meaning": "to finish / end"
+                  "pos": "verb",
+                  "meaning": "finish"
                 },
                 {
                   "word": "vo",
@@ -8760,7 +8760,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "affare",
                   "lemma": "affare",
                   "pos": "noun",
-                  "meaning": "affair / business"
+                  "meaning": "affair"
                 }
               ]
             }
@@ -8792,8 +8792,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "sue",
                   "lemma": "sue",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "his"
                 },
                 {
                   "word": "nozze",
@@ -8811,7 +8811,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Rosina",
                   "lemma": "Rosina",
                   "pos": "noun",
-                  "meaning": "Rosina (ward of Bartolo)"
+                  "meaning": "Rosina"
                 }
               ]
             },
@@ -8830,7 +8830,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "vecchio",
                   "lemma": "vecchio",
                   "pos": "noun",
-                  "meaning": "old man / old"
+                  "meaning": "old fool"
                 },
                 {
                   "word": "rimbambito",
@@ -8891,13 +8891,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Don",
                   "lemma": "don",
                   "pos": "noun",
-                  "meaning": "Father / A title of respect to a man : sir"
+                  "meaning": "Don"
                 },
                 {
                   "word": "Basilio",
                   "lemma": "Basilio",
                   "pos": "noun",
-                  "meaning": "Don Basilio (music teacher)"
+                  "meaning": "Basilio"
                 }
               ]
             }
@@ -8928,7 +8928,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "solenne",
                   "lemma": "solenne",
                   "pos": "adjective",
-                  "meaning": "solemn, high / solemn, grave"
+                  "meaning": "solemn"
                 },
                 {
                   "word": "imbroglion",
@@ -8940,7 +8940,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "matrimoni",
@@ -8970,8 +8970,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "torto",
                   "lemma": "torto",
-                  "pos": "noun",
-                  "meaning": "wrong / twisted"
+                  "pos": "adjective",
+                  "meaning": "twisted (crooked)"
                 },
                 {
                   "word": "un",
@@ -9045,13 +9045,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "maestro",
                   "lemma": "maestro",
                   "pos": "noun",
-                  "meaning": "teacher / master"
+                  "meaning": "teacher"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "musica",
@@ -9100,14 +9100,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Bene",
                   "lemma": "bene",
-                  "pos": "noun",
-                  "meaning": "well / good"
+                  "pos": "interjection",
+                  "meaning": "good"
                 },
                 {
                   "word": "bene",
                   "lemma": "bene",
-                  "pos": "noun",
-                  "meaning": "well / good"
+                  "pos": "interjection",
+                  "meaning": "good"
                 }
               ]
             },
@@ -9182,7 +9182,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Rosina",
                   "lemma": "Rosina",
                   "pos": "noun",
-                  "meaning": "Rosina (ward of Bartolo)"
+                  "meaning": "Rosina"
                 }
               ]
             },
@@ -9195,7 +9195,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "soddisfar",
@@ -9213,7 +9213,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "brame",
                   "lemma": "brame",
                   "pos": "noun",
-                  "meaning": "cravings / longings"
+                  "meaning": "wishes (longings)"
                 }
               ]
             }
@@ -9280,8 +9280,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "né",
                   "lemma": "né",
-                  "pos": "noun",
-                  "meaning": "nor / neither"
+                  "pos": "conjunction",
+                  "meaning": "nor"
                 },
                 {
                   "word": "il",
@@ -9293,7 +9293,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "grado",
                   "lemma": "grado",
                   "pos": "noun",
-                  "meaning": "pleasure / rank / degree"
+                  "meaning": "rank"
                 },
                 {
                   "word": "assicurarmi",
@@ -9317,8 +9317,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "pria",
                   "lemma": "pria",
-                  "pos": "noun",
-                  "meaning": "before / first"
+                  "pos": "adverb",
+                  "meaning": "first"
                 },
                 {
                   "word": "ch",
@@ -9354,7 +9354,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "solo",
                   "lemma": "solo",
                   "pos": "adverb",
-                  "meaning": "only / alone"
+                  "meaning": "alone"
                 },
                 {
                   "word": "al",
@@ -9428,7 +9428,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "conte",
                   "lemma": "conte",
                   "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
+                  "meaning": "Count"
                 },
                 {
                   "word": "d",
@@ -9440,7 +9440,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Almaviva",
                   "lemma": "Almaviva",
                   "pos": "noun",
-                  "meaning": "Count Almaviva"
+                  "meaning": "Almaviva"
                 },
                 {
                   "word": "Ah",
@@ -9491,7 +9491,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "lord"
                 },
                 {
                   "word": "voi",
@@ -9502,8 +9502,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "stesso",
                   "lemma": "stesso",
-                  "pos": "noun",
-                  "meaning": "same / self"
+                  "pos": "adjective",
+                  "meaning": "yourself"
                 },
                 {
                   "word": "dovete",
@@ -9546,8 +9546,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "così",
                   "lemma": "così",
-                  "pos": "noun",
-                  "meaning": "so / thus"
+                  "pos": "adverb",
+                  "meaning": "like that"
                 },
                 {
                   "word": "alla",
@@ -9633,14 +9633,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Certo",
                   "lemma": "certo",
-                  "pos": "noun",
-                  "meaning": "certain / sure"
+                  "pos": "adverb",
+                  "meaning": "certainly"
                 },
                 {
                   "word": "Ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "interjection",
+                  "meaning": "here is"
                 },
                 {
                   "word": "la",
@@ -9657,8 +9657,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quick"
                 },
                 {
                   "word": "andiamo",
@@ -9720,7 +9720,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "pazienza",
                   "lemma": "pazienza",
                   "pos": "noun",
-                  "meaning": "patience, endurance, forbearance / suffering"
+                  "meaning": "patience"
                 }
               ]
             }
@@ -9919,7 +9919,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sposa",
                   "lemma": "sposa",
                   "pos": "noun",
-                  "meaning": "bride / wife"
+                  "meaning": "bride"
                 },
                 {
                   "word": "vi",
@@ -9950,7 +9950,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "by"
                 },
                 {
                   "word": "nome",
@@ -9998,14 +9998,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "parlando",
                   "lemma": "parlando",
-                  "pos": "noun",
-                  "meaning": "speaking / talking"
+                  "pos": "verb",
+                  "meaning": "speaking"
                 },
                 {
                   "word": "così",
                   "lemma": "così",
-                  "pos": "noun",
-                  "meaning": "so / thus"
+                  "pos": "adverb",
+                  "meaning": "like this"
                 }
               ]
             },
@@ -10048,7 +10048,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "dì",
                   "lemma": "dì",
                   "pos": "noun",
-                  "meaning": "day / say!"
+                  "meaning": "day"
                 }
               ]
             }
@@ -10087,7 +10087,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "deh",
                   "lemma": "deh",
                   "pos": "interjection",
-                  "meaning": "pray! / ah! / alas!"
+                  "meaning": "please (pray)"
                 },
                 {
                   "word": "segui",
@@ -10098,8 +10098,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "così",
                   "lemma": "così",
-                  "pos": "noun",
-                  "meaning": "so / thus"
+                  "pos": "adverb",
+                  "meaning": "like this"
                 }
               ]
             }
@@ -10141,8 +10141,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "pare",
                   "lemma": "pare",
-                  "pos": "noun",
-                  "meaning": "seems / appears"
+                  "pos": "verb",
+                  "meaning": "seems"
                 }
               ]
             }
@@ -10192,19 +10192,19 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "like a"
                 },
                 {
                   "word": "bravo",
                   "lemma": "bravo",
-                  "pos": "noun",
-                  "meaning": "brave / good"
+                  "pos": "adjective",
+                  "meaning": "good (bravo)"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "voi",
@@ -10253,7 +10253,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sincero",
                   "lemma": "sincero",
                   "pos": "adjective",
-                  "meaning": "sound, genuine / sincere, honest"
+                  "meaning": "sincere"
                 },
                 {
                   "word": "Lindoro",
@@ -10278,7 +10278,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 },
                 {
                   "word": "darvi",
@@ -10320,8 +10320,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Ricco",
                   "lemma": "ricco",
-                  "pos": "noun",
-                  "meaning": "rich / wealthy"
+                  "pos": "adjective",
+                  "meaning": "rich"
                 },
                 {
                   "word": "non",
@@ -10413,8 +10413,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "fida",
                   "lemma": "fida",
-                  "pos": "noun",
-                  "meaning": "a tax on cultivated land / synonym of affida"
+                  "pos": "adjective",
+                  "meaning": "faithful"
                 },
                 {
                   "word": "e",
@@ -10426,7 +10426,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "costante",
                   "lemma": "costante",
                   "pos": "adjective",
-                  "meaning": "constant, persistent, consistent / uniform, even"
+                  "meaning": "constant"
                 }
               ]
             },
@@ -10462,8 +10462,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "così",
                   "lemma": "così",
-                  "pos": "noun",
-                  "meaning": "so / thus"
+                  "pos": "adverb",
+                  "meaning": "like this"
                 }
               ]
             },
@@ -10506,7 +10506,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "dì",
                   "lemma": "dì",
                   "pos": "noun",
-                  "meaning": "day / say!"
+                  "meaning": "day"
                 }
               ]
             }
@@ -10551,7 +10551,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Rosina",
                   "lemma": "Rosina",
                   "pos": "noun",
-                  "meaning": "Rosina (ward of Bartolo)"
+                  "meaning": "Rosina"
                 }
               ]
             },
@@ -10581,8 +10581,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Lindo",
                   "lemma": "lindo",
-                  "pos": "adjective",
-                  "meaning": "neat / clean"
+                  "pos": "noun",
+                  "meaning": "Lindo... (Lindoro)"
                 }
               ]
             }
@@ -10607,7 +10607,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "cielo",
                   "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "heaven / sky"
+                  "meaning": "heavens"
                 }
               ]
             }
@@ -10644,8 +10644,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "convien",
                   "lemma": "convien",
-                  "pos": "noun",
-                  "meaning": "it is fitting / must"
+                  "pos": "verb",
+                  "meaning": "it seems (conviene)"
                 },
                 {
                   "word": "dir",
@@ -10656,8 +10656,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "qualcuno",
@@ -10694,7 +10694,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "herself"
                 },
                 {
                   "word": "è",
@@ -10705,8 +10705,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "ritirata",
                   "lemma": "ritirata",
-                  "pos": "noun",
-                  "meaning": "military tattoo / retreat patrol"
+                  "pos": "verb",
+                  "meaning": "withdrawn"
                 }
               ]
             }
@@ -10732,8 +10732,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "cospettone",
                   "lemma": "cospetto",
-                  "pos": "verb",
-                  "meaning": "presence (ne: of it / of them)"
+                  "pos": "interjection",
+                  "meaning": "confound it (cospetto)"
                 }
               ]
             },
@@ -10775,8 +10775,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "ad",
                   "lemma": "ad",
-                  "pos": "noun",
-                  "meaning": "to / at"
+                  "pos": "preposition",
+                  "meaning": "at"
                 },
                 {
                   "word": "ogni",
@@ -10898,14 +10898,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "adjective",
+                  "meaning": "what a"
                 },
                 {
                   "word": "furia",
                   "lemma": "furia",
                   "pos": "noun",
-                  "meaning": "fury, anger, rage / hurry, rush"
+                  "meaning": "rush (fury)"
                 }
               ]
             },
@@ -10955,13 +10955,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "like a"
                 },
                 {
                   "word": "bravo",
                   "lemma": "bravo",
-                  "pos": "noun",
-                  "meaning": "brave / good"
+                  "pos": "adjective",
+                  "meaning": "good (bravo)"
                 },
                 {
                   "word": "entr'oggi",
@@ -11046,8 +11046,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "farai",
                   "lemma": "farai",
-                  "pos": "noun",
-                  "meaning": "you will do / make"
+                  "pos": "verb",
+                  "meaning": "will you do"
                 },
                 {
                   "word": "via",
@@ -11097,7 +11097,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "prodezza",
                   "lemma": "prodezza",
                   "pos": "noun",
-                  "meaning": "prowess / valour/valor, bravery"
+                  "meaning": "feat"
                 }
               ]
             }
@@ -11140,8 +11140,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Bene",
                   "lemma": "bene",
-                  "pos": "noun",
-                  "meaning": "well / good"
+                  "pos": "interjection",
+                  "meaning": "well"
                 },
                 {
                   "word": "vedrò",
@@ -11159,7 +11159,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "today (in oggi)"
                 },
                 {
                   "word": "oggi",
@@ -11189,8 +11189,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
-                  "meaning": "away / path"
+                  "pos": "interjection",
+                  "meaning": "come now"
                 },
                 {
                   "word": "t",
@@ -11201,8 +11201,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "intendo",
                   "lemma": "intendo",
-                  "pos": "noun",
-                  "meaning": "I understand / intend"
+                  "pos": "verb",
+                  "meaning": "I understand"
                 }
               ]
             },
@@ -11239,7 +11239,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "for"
                 },
                 {
                   "word": "tue",
@@ -11270,7 +11270,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "compenso",
                   "lemma": "compenso",
                   "pos": "noun",
-                  "meaning": "remuneration / fee"
+                  "meaning": "reward"
                 },
                 {
                   "word": "avrai",
@@ -11295,7 +11295,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Davver",
                   "lemma": "davvero",
                   "pos": "adverb",
-                  "meaning": "truly / really (shortened poetic form)"
+                  "meaning": "really"
                 }
               ]
             }
@@ -11332,8 +11332,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Dunque",
                   "lemma": "dunque",
-                  "pos": "noun",
-                  "meaning": "therefore / then"
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "oro",
@@ -11376,7 +11376,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "in (a bizzeffe: aplenty)"
                 },
                 {
                   "word": "bizzeffe",
@@ -11394,8 +11394,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Animo",
                   "lemma": "animo",
-                  "pos": "noun",
-                  "meaning": "mind / spirit, courage"
+                  "pos": "interjection",
+                  "meaning": "come on"
                 },
                 {
                   "word": "via",
@@ -11425,8 +11425,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "pronto",
                   "lemma": "pronto",
-                  "pos": "noun",
-                  "meaning": "ready / prompt"
+                  "pos": "adjective",
+                  "meaning": "ready"
                 },
                 {
                   "word": "Ah",
@@ -11493,14 +11493,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "ad",
                   "lemma": "ad",
-                  "pos": "noun",
-                  "meaning": "to / at"
+                  "pos": "preposition",
+                  "meaning": "to"
                 },
                 {
                   "word": "appagare",
                   "lemma": "appagare",
                   "pos": "verb",
-                  "meaning": "to satisfy / to fulfil/fulfill"
+                  "meaning": "please (satisfy)"
                 },
                 {
                   "word": "il",
@@ -11561,13 +11561,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "dolce",
                   "lemma": "dolce",
                   "pos": "adjective",
-                  "meaning": "sweet / tender"
+                  "meaning": "sweet"
                 },
                 {
                   "word": "idea",
                   "lemma": "idea",
                   "pos": "noun",
-                  "meaning": "thought / idea"
+                  "meaning": "idea"
                 },
                 {
                   "word": "dell",
@@ -11604,7 +11604,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "idea",
                   "lemma": "idea",
                   "pos": "noun",
-                  "meaning": "thought / idea"
+                  "meaning": "thought (idea)"
                 },
                 {
                   "word": "di",
@@ -11622,7 +11622,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "metallo",
                   "lemma": "metallo",
                   "pos": "noun",
-                  "meaning": "metal / metal"
+                  "meaning": "metal"
                 }
               ],
               "grammarNote": "'At the idea of that metal (gold).' Figaro's inventive wits are instantly set into motion by Almaviva's purse of gold coins."
@@ -11722,8 +11722,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Su",
                   "lemma": "su",
-                  "pos": "preposition",
-                  "meaning": "on / upon"
+                  "pos": "interjection",
+                  "meaning": "come"
                 },
                 {
                   "word": "vediam",
@@ -11736,7 +11736,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / from"
+                  "meaning": "from"
                 },
                 {
                   "word": "quel",
@@ -11748,7 +11748,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "metallo",
                   "lemma": "metallo",
                   "pos": "noun",
-                  "meaning": "metal / metal"
+                  "meaning": "metal"
                 }
               ]
             },
@@ -11767,7 +11767,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "effetto",
                   "lemma": "effetto",
                   "pos": "noun",
-                  "meaning": "effect / appearance, show"
+                  "meaning": "effect"
                 },
                 {
                   "word": "sorprendente",
@@ -11829,7 +11829,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "mostro",
                   "lemma": "mostro",
                   "pos": "noun",
-                  "meaning": "monster / I show"
+                  "meaning": "marvel (monster)"
                 },
                 {
                   "word": "singolar",
@@ -11866,7 +11866,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "travestirvi",
                   "lemma": "travestire",
                   "pos": "verb",
-                  "meaning": "to disguise / to dress up (vi: you)"
+                  "meaning": "disguise yourself"
                 }
               ]
             },
@@ -11891,7 +11891,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "as a"
                 },
                 {
                   "word": "soldato",
@@ -11916,7 +11916,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "as a"
                 },
                 {
                   "word": "soldato",
@@ -11940,14 +11940,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Si",
                   "lemma": "si",
-                  "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "pos": "particle",
+                  "meaning": "yes (sì)"
                 },
                 {
                   "word": "signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "lord"
                 }
               ]
             }
@@ -11966,7 +11966,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "as a"
                 },
                 {
                   "word": "soldato",
@@ -11990,7 +11990,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "do we (impersonal)"
                 },
                 {
                   "word": "fa",
@@ -12126,7 +12126,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Eppoi",
                   "lemma": "eppoi",
                   "pos": "conjunction",
-                  "meaning": "and then / and in addition"
+                  "meaning": "and then"
                 }
               ]
             }
@@ -12164,7 +12164,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "alloggio",
                   "lemma": "alloggio",
                   "pos": "noun",
-                  "meaning": "lodging, accommodation / flat, apartment"
+                  "meaning": "billeting (lodging)"
                 },
                 {
                   "word": "col",
@@ -12176,7 +12176,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "biglietto",
                   "lemma": "biglietto",
                   "pos": "noun",
-                  "meaning": "note / letter"
+                  "meaning": "order (ticket)"
                 }
               ]
             },
@@ -12195,7 +12195,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "porta",
                   "lemma": "porta",
                   "pos": "noun",
-                  "meaning": "door / gate"
+                  "meaning": "door"
                 },
                 {
                   "word": "s",
@@ -12225,8 +12225,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "ne",
                   "lemma": "ne",
-                  "pos": "noun",
-                  "meaning": "of-it / of-them"
+                  "pos": "pronoun",
+                  "meaning": "of it"
                 },
                 {
                   "word": "dite",
@@ -12244,7 +12244,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "lord"
                 }
               ]
             },
@@ -12268,8 +12268,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "par",
                   "lemma": "par",
-                  "pos": "preposition",
-                  "meaning": "seems / appears / equal"
+                  "pos": "verb",
+                  "meaning": "seems (pare)"
                 },
                 {
                   "word": "Non",
@@ -12336,14 +12336,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Bravo",
                   "lemma": "bravo",
-                  "pos": "noun",
-                  "meaning": "brave / good"
+                  "pos": "interjection",
+                  "meaning": "bravo"
                 },
                 {
                   "word": "bravo",
                   "lemma": "bravo",
-                  "pos": "noun",
-                  "meaning": "brave / good"
+                  "pos": "interjection",
+                  "meaning": "bravo"
                 }
               ]
             },
@@ -12399,20 +12399,20 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Piano",
                   "lemma": "piano",
-                  "pos": "noun",
-                  "meaning": "gently / softly / plane"
+                  "pos": "interjection",
+                  "meaning": "wait (softly)"
                 },
                 {
                   "word": "piano",
                   "lemma": "piano",
-                  "pos": "noun",
-                  "meaning": "gently / softly / plane"
+                  "pos": "interjection",
+                  "meaning": "wait (softly)"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "an"
                 },
                 {
                   "word": "altra",
@@ -12424,7 +12424,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "idea",
                   "lemma": "idea",
                   "pos": "noun",
-                  "meaning": "thought / idea"
+                  "meaning": "idea"
                 }
               ]
             },
@@ -12436,8 +12436,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Veda",
                   "lemma": "veda",
-                  "pos": "noun",
-                  "meaning": "may see / let him see"
+                  "pos": "verb",
+                  "meaning": "see"
                 },
                 {
                   "word": "l",
@@ -12473,8 +12473,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Ubriaco",
                   "lemma": "ubriaco",
-                  "pos": "noun",
-                  "meaning": "drunkard / drunk"
+                  "pos": "adjective",
+                  "meaning": "drunk"
                 },
                 {
                   "word": "sì",
@@ -12485,8 +12485,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "ubriaco",
                   "lemma": "ubriaco",
-                  "pos": "noun",
-                  "meaning": "drunkard / drunk"
+                  "pos": "adjective",
+                  "meaning": "drunk"
                 }
               ]
             },
@@ -12511,7 +12511,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "yourself"
                 },
                 {
                   "word": "fingerà",
@@ -12535,8 +12535,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Ubriaco",
                   "lemma": "ubriaco",
-                  "pos": "noun",
-                  "meaning": "drunkard / drunk"
+                  "pos": "adjective",
+                  "meaning": "drunk"
                 }
               ]
             }
@@ -12561,7 +12561,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "lord"
                 }
               ]
             }
@@ -12579,8 +12579,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Ubriaco",
                   "lemma": "ubriaco",
-                  "pos": "noun",
-                  "meaning": "drunkard / drunk"
+                  "pos": "adjective",
+                  "meaning": "drunk"
                 },
                 {
                   "word": "Ma",
@@ -12591,8 +12591,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "perché",
                   "lemma": "perché",
-                  "pos": "noun",
-                  "meaning": "why / because"
+                  "pos": "adverb",
+                  "meaning": "why"
                 }
               ]
             }
@@ -12610,8 +12610,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Perché",
                   "lemma": "perché",
-                  "pos": "noun",
-                  "meaning": "why / because"
+                  "pos": "conjunction",
+                  "meaning": "because"
                 },
                 {
                   "word": "d",
@@ -12622,8 +12622,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "particle",
-                  "meaning": "a / an"
+                  "pos": "pronoun",
+                  "meaning": "someone"
                 },
                 {
                   "word": "ch",
@@ -12640,8 +12640,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "poco",
                   "lemma": "poco",
-                  "pos": "noun",
-                  "meaning": "little / few"
+                  "pos": "adverb",
+                  "meaning": "scarcely (little)"
                 },
                 {
                   "word": "in",
@@ -12653,7 +12653,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sé",
                   "lemma": "sé",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself"
+                  "meaning": "himself (right mind)"
                 }
               ]
             },
@@ -12709,7 +12709,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "tutor",
                   "lemma": "tutore",
                   "pos": "noun",
-                  "meaning": "guardian / protector, defender"
+                  "meaning": "guardian"
                 },
                 {
                   "word": "credete",
@@ -12721,7 +12721,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "me",
@@ -12746,13 +12746,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "tutor",
                   "lemma": "tutore",
                   "pos": "noun",
-                  "meaning": "guardian / protector, defender"
+                  "meaning": "guardian"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "himself"
                 },
                 {
                   "word": "fiderà",
@@ -12810,14 +12810,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Bravo",
                   "lemma": "bravo",
-                  "pos": "noun",
-                  "meaning": "brave / good"
+                  "pos": "interjection",
+                  "meaning": "bravo"
                 },
                 {
                   "word": "bravo",
                   "lemma": "bravo",
-                  "pos": "noun",
-                  "meaning": "brave / good"
+                  "pos": "interjection",
+                  "meaning": "bravo"
                 }
               ]
             },
@@ -12873,8 +12873,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Dunque",
                   "lemma": "dunque",
-                  "pos": "noun",
-                  "meaning": "therefore / then"
+                  "pos": "adverb",
+                  "meaning": "then"
                 }
               ]
             }
@@ -12898,8 +12898,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "opra",
                   "lemma": "oprare",
-                  "pos": "verb",
-                  "meaning": "op"
+                  "pos": "noun",
+                  "meaning": "work (opera)"
                 }
               ]
             }
@@ -12937,13 +12937,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "like a"
                 },
                 {
                   "word": "bravo",
                   "lemma": "bravo",
-                  "pos": "noun",
-                  "meaning": "brave / good"
+                  "pos": "adjective",
+                  "meaning": "good (bravo)"
                 }
               ]
             }
@@ -12980,7 +12980,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "myself"
                 },
                 {
                   "word": "scordavo",
@@ -13005,7 +13005,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "po",
@@ -13042,7 +13042,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "trovarti",
@@ -13059,8 +13059,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "sta",
                   "lemma": "sta",
-                  "pos": "noun",
-                  "meaning": "stands / stays"
+                  "pos": "verb",
+                  "meaning": "is (stands)"
                 }
               ]
             }
@@ -13081,7 +13081,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "bottega",
@@ -13099,7 +13099,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one (impersonal)"
                 },
                 {
                   "word": "sbaglia",
@@ -13117,20 +13117,20 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "guardi",
                   "lemma": "guardi",
-                  "pos": "noun",
-                  "meaning": "lookest"
+                  "pos": "verb",
+                  "meaning": "look"
                 },
                 {
                   "word": "bene",
                   "lemma": "bene",
-                  "pos": "noun",
-                  "meaning": "well / good"
+                  "pos": "adverb",
+                  "meaning": "closely"
                 },
                 {
                   "word": "eccola",
                   "lemma": "eccola",
-                  "pos": "noun",
-                  "meaning": "here she is / behold her"
+                  "pos": "interjection",
+                  "meaning": "there it is"
                 },
                 {
                   "word": "là",
@@ -13149,7 +13149,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Numero",
                   "lemma": "numero",
                   "pos": "noun",
-                  "meaning": "number / numeral, figure, digit"
+                  "meaning": "number"
                 },
                 {
                   "word": "quindici",
@@ -13161,7 +13161,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "on the"
                 },
                 {
                   "word": "mano",
@@ -13172,8 +13172,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "manca",
                   "lemma": "manca",
-                  "pos": "noun",
-                  "meaning": "left hand / left"
+                  "pos": "adjective",
+                  "meaning": "left"
                 }
               ]
             },
@@ -13247,8 +13247,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "sopra",
                   "lemma": "sopra",
-                  "pos": "noun",
-                  "meaning": "above / upon"
+                  "pos": "adverb",
+                  "meaning": "above"
                 },
                 {
                   "word": "un",
@@ -13260,7 +13260,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "cartello",
                   "lemma": "cartello",
                   "pos": "noun",
-                  "meaning": "sign, notice, placard, signboard / signpost, road sign"
+                  "meaning": "sign"
                 },
                 {
                   "word": "Pomata",
@@ -13291,13 +13291,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "azzurro",
                   "lemma": "azzurro",
                   "pos": "noun",
-                  "meaning": "blue / azure"
+                  "meaning": "blue"
                 },
                 {
                   "word": "alla",
@@ -13334,13 +13334,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "as"
                 },
                 {
                   "word": "insegna",
                   "lemma": "insegna",
-                  "pos": "verb",
-                  "meaning": "teaches"
+                  "pos": "noun",
+                  "meaning": "emblem (sign)"
                 },
                 {
                   "word": "una",
@@ -13377,7 +13377,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fallo",
                   "lemma": "fallo",
                   "pos": "noun",
-                  "meaning": "fault / sin / do it"
+                  "meaning": "fail (fault)"
                 },
                 {
                   "word": "mi",
@@ -13444,14 +13444,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "vada",
                   "lemma": "vada",
-                  "pos": "noun",
-                  "meaning": "may go / let him go"
+                  "pos": "verb",
+                  "meaning": "go"
                 },
                 {
                   "word": "presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quickly"
                 }
               ]
             }
@@ -13476,13 +13476,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "guarda",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "look! / he looks"
+                  "meaning": "watch out"
                 },
                 {
                   "word": "bene",
                   "lemma": "bene",
-                  "pos": "noun",
-                  "meaning": "well / good"
+                  "pos": "adverb",
+                  "meaning": "carefully (well)"
                 }
               ]
             }
@@ -13519,7 +13519,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "resto",
                   "lemma": "resto",
                   "pos": "noun",
-                  "meaning": "rest / remainder"
+                  "meaning": "rest"
                 }
               ]
             }
@@ -13538,7 +13538,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "in"
                 },
                 {
                   "word": "te",
@@ -13550,7 +13550,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "myself"
                 },
                 {
                   "word": "fido",
@@ -13618,7 +13618,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Figaro",
                   "lemma": "Figaro",
                   "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
+                  "meaning": "Figaro"
                 }
               ]
             }
@@ -13636,14 +13636,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Intendo",
                   "lemma": "intendo",
-                  "pos": "noun",
-                  "meaning": "I understand / intend"
+                  "pos": "verb",
+                  "meaning": "I understand"
                 },
                 {
                   "word": "intendo",
                   "lemma": "intendo",
-                  "pos": "noun",
-                  "meaning": "I understand / intend"
+                  "pos": "verb",
+                  "meaning": "I understand"
                 }
               ]
             }
@@ -13687,7 +13687,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "borsa",
@@ -13729,14 +13729,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "pronoun",
+                  "meaning": "that (quel che: whatever)"
                 },
                 {
                   "word": "vuoi",
                   "lemma": "vuoi",
-                  "pos": "noun",
-                  "meaning": "wantest"
+                  "pos": "verb",
+                  "meaning": "you want"
                 },
                 {
                   "word": "ma",
@@ -13754,13 +13754,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "resto",
                   "lemma": "resto",
                   "pos": "noun",
-                  "meaning": "rest / remainder"
+                  "meaning": "rest"
                 },
                 {
                   "word": "poi",
                   "lemma": "poi",
-                  "pos": "noun",
-                  "meaning": "then / later"
+                  "pos": "adverb",
+                  "meaning": "then"
                 }
               ]
             }
@@ -13791,7 +13791,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "do (impersonal)"
                 },
                 {
                   "word": "dubiti",
@@ -13815,8 +13815,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "bene",
                   "lemma": "bene",
-                  "pos": "noun",
-                  "meaning": "well / good"
+                  "pos": "adverb",
+                  "meaning": "well"
                 },
                 {
                   "word": "andrà",
@@ -13872,7 +13872,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "fiamma",
@@ -13890,7 +13890,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sento",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "I feel / hear"
+                  "meaning": "I feel"
                 }
               ]
             },
@@ -13903,7 +13903,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "nunzia",
                   "lemma": "nunzio",
                   "pos": "noun",
-                  "meaning": "female equivalent of nunzio"
+                  "meaning": "herald (messenger)"
                 },
                 {
                   "word": "di",
@@ -13915,7 +13915,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "giubilo",
                   "lemma": "giubilo",
                   "pos": "noun",
-                  "meaning": "rejoicing / shout of joy"
+                  "meaning": "joy"
                 }
               ]
             },
@@ -13940,7 +13940,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "contento",
                   "lemma": "contento",
                   "pos": "noun",
-                  "meaning": "glad / contented"
+                  "meaning": "contentment"
                 }
               ]
             },
@@ -13959,13 +13959,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "ardore",
                   "lemma": "ardore",
                   "pos": "noun",
-                  "meaning": "ardor / passion"
+                  "meaning": "ardor"
                 },
                 {
                   "word": "insolito",
                   "lemma": "insolito",
                   "pos": "adjective",
-                  "meaning": "unusual, uncommon, strange / uncharacteristic, unwonted"
+                  "meaning": "unaccustomed"
                 }
               ]
             },
@@ -13984,13 +13984,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "alma",
                   "lemma": "anima",
                   "pos": "noun",
-                  "meaning": "soul / spirit (poetic for anima)"
+                  "meaning": "soul (poetic 'anima')"
                 },
                 {
                   "word": "accende",
                   "lemma": "accende",
-                  "pos": "noun",
-                  "meaning": "kindles / ignites"
+                  "pos": "verb",
+                  "meaning": "kindles"
                 }
               ]
             },
@@ -14009,7 +14009,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "than"
                 },
                 {
                   "word": "me",
@@ -14020,8 +14020,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "stesso",
                   "lemma": "stesso",
-                  "pos": "noun",
-                  "meaning": "same / self"
+                  "pos": "adjective",
+                  "meaning": "myself"
                 }
               ]
             },
@@ -14033,8 +14033,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "maggior",
                   "lemma": "maggior",
-                  "pos": "noun",
-                  "meaning": "major"
+                  "pos": "adjective",
+                  "meaning": "greater"
                 },
                 {
                   "word": "mi",
@@ -14046,7 +14046,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fa",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "does / makes"
+                  "meaning": "makes"
                 }
               ]
             },
@@ -14090,7 +14090,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "fiamma",
@@ -14102,7 +14102,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sento",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "I feel / hear"
+                  "meaning": "I feel"
                 }
               ]
             },
@@ -14114,8 +14114,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "interjection",
+                  "meaning": "here"
                 },
                 {
                   "word": "propizia",
@@ -14134,7 +14134,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "che",
                   "lemma": "che",
                   "pos": "pronoun",
-                  "meaning": "which / that"
+                  "meaning": "that"
                 },
                 {
                   "word": "in",
@@ -14146,19 +14146,19 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sen",
                   "lemma": "sen",
                   "pos": "noun",
-                  "meaning": "breast / bosom (or se ne)"
+                  "meaning": "breast (bosom)"
                 },
                 {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "scende",
                   "lemma": "scende",
-                  "pos": "noun",
-                  "meaning": "descends / comes down"
+                  "pos": "verb",
+                  "meaning": "descends"
                 }
               ]
             }
@@ -14185,7 +14185,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "monete",
                   "lemma": "monete",
                   "pos": "noun",
-                  "meaning": "coins / money"
+                  "meaning": "coins"
                 }
               ]
             },
@@ -14216,7 +14216,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sento",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "I feel / hear"
+                  "meaning": "I hear"
                 }
               ]
             },
@@ -14284,14 +14284,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "eccolo",
                   "lemma": "eccolo",
-                  "pos": "noun",
-                  "meaning": "here he is / behold him"
+                  "pos": "interjection",
+                  "meaning": "here it is"
                 },
                 {
                   "word": "eccolo",
                   "lemma": "eccolo",
-                  "pos": "noun",
-                  "meaning": "here he is / behold him"
+                  "pos": "interjection",
+                  "meaning": "here it is"
                 }
               ]
             },
@@ -14304,7 +14304,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "che",
                   "lemma": "che",
                   "pos": "pronoun",
-                  "meaning": "which / that"
+                  "meaning": "that"
                 },
                 {
                   "word": "in",
@@ -14321,8 +14321,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "scende",
                   "lemma": "scende",
-                  "pos": "noun",
-                  "meaning": "descends / comes down"
+                  "pos": "verb",
+                  "meaning": "drops (descends)"
                 }
               ]
             },
@@ -14341,7 +14341,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "monete",
                   "lemma": "monete",
                   "pos": "noun",
-                  "meaning": "coins / money"
+                  "meaning": "coins"
                 }
               ]
             },
@@ -14372,7 +14372,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sento",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "I feel / hear"
+                  "meaning": "I hear"
                 }
               ]
             },
@@ -14391,13 +14391,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "ardore",
                   "lemma": "ardore",
                   "pos": "noun",
-                  "meaning": "ardor / passion"
+                  "meaning": "ardor"
                 },
                 {
                   "word": "insolito",
                   "lemma": "insolito",
                   "pos": "adjective",
-                  "meaning": "unusual, uncommon, strange / uncharacteristic, unwonted"
+                  "meaning": "unaccustomed"
                 }
               ]
             },
@@ -14416,13 +14416,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "alma",
                   "lemma": "anima",
                   "pos": "noun",
-                  "meaning": "soul / spirit (poetic for anima)"
+                  "meaning": "soul (poetic 'anima')"
                 },
                 {
                   "word": "accende",
                   "lemma": "accende",
-                  "pos": "noun",
-                  "meaning": "kindles / ignites"
+                  "pos": "verb",
+                  "meaning": "kindles"
                 }
               ]
             },
@@ -14441,7 +14441,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "than"
                 },
                 {
                   "word": "me",
@@ -14452,8 +14452,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "stesso",
                   "lemma": "stesso",
-                  "pos": "noun",
-                  "meaning": "same / self"
+                  "pos": "adjective",
+                  "meaning": "myself"
                 }
               ]
             },
@@ -14465,8 +14465,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "maggior",
                   "lemma": "maggior",
-                  "pos": "noun",
-                  "meaning": "major"
+                  "pos": "adjective",
+                  "meaning": "greater"
                 },
                 {
                   "word": "mi",
@@ -14478,7 +14478,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fa",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "does / makes"
+                  "meaning": "makes"
                 }
               ]
             }
@@ -14519,14 +14519,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "poco",
                   "lemma": "poco",
-                  "pos": "noun",
-                  "meaning": "little / few"
+                  "pos": "adverb",
+                  "meaning": "just (poco fa: just now)"
                 },
                 {
                   "word": "fa",
                   "lemma": "fare",
-                  "pos": "verb",
-                  "meaning": "does / makes"
+                  "pos": "adverb",
+                  "meaning": "ago (poco fa)"
                 }
               ],
               "grammarNote": "'A voice a short while ago echoed here in my heart.' Rosina's celebrated bel canto cavatina revealing her passion for Lindoro."
@@ -14558,7 +14558,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "risuonò",
@@ -14626,7 +14626,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Lindor",
                   "lemma": "lindore",
                   "pos": "noun",
-                  "meaning": "synonym of lindura"
+                  "meaning": "Lindoro"
                 },
                 {
                   "word": "fu",
@@ -14650,7 +14650,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "piagò",
                   "lemma": "piagare",
                   "pos": "verb",
-                  "meaning": "he cried"
+                  "meaning": "wounded (struck)"
                 }
               ]
             },
@@ -14731,7 +14731,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "tutor",
                   "lemma": "tutore",
                   "pos": "noun",
-                  "meaning": "guardian / protector, defender"
+                  "meaning": "guardian"
                 },
                 {
                   "word": "ricuserà",
@@ -14799,7 +14799,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "accheterà",
                   "lemma": "acchetare",
                   "pos": "verb",
-                  "meaning": "it will stick"
+                  "meaning": "will calm down"
                 }
               ]
             },
@@ -14954,7 +14954,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "dolce",
                   "lemma": "dolce",
                   "pos": "adjective",
-                  "meaning": "sweet / tender"
+                  "meaning": "sweet"
                 },
                 {
                   "word": "amorosa",
@@ -15113,26 +15113,26 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "prima",
                   "lemma": "prima",
-                  "pos": "noun",
-                  "meaning": "before / first"
+                  "pos": "adverb",
+                  "meaning": "before"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "cedere",
                   "lemma": "cedere",
                   "pos": "verb",
-                  "meaning": "to yield / to give in / to surrender"
+                  "meaning": "giving in"
                 },
                 {
                   "word": "farò",
                   "lemma": "farò",
-                  "pos": "noun",
-                  "meaning": "I will do / make"
+                  "pos": "verb",
+                  "meaning": "I will make"
                 },
                 {
                   "word": "giocar",
@@ -15162,8 +15162,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
+                  "pos": "pronoun",
+                  "meaning": "it (la vincerò: I'll win)"
                 },
                 {
                   "word": "vincerò",
@@ -15231,13 +15231,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "in"
                 },
                 {
                   "word": "nessun",
                   "lemma": "nessun",
-                  "pos": "noun",
-                  "meaning": "no / none / nobody"
+                  "pos": "pronoun",
+                  "meaning": "no one"
                 },
                 {
                   "word": "qui",
@@ -15249,7 +15249,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "myself"
                 },
                 {
                   "word": "fido",
@@ -15274,7 +15274,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "tutore",
                   "lemma": "tutore",
                   "pos": "noun",
-                  "meaning": "guardian / protector, defender"
+                  "meaning": "guardian"
                 },
                 {
                   "word": "ha",
@@ -15291,14 +15291,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "basta",
                   "lemma": "basta",
-                  "pos": "noun",
-                  "meaning": "enough / it suffices"
+                  "pos": "interjection",
+                  "meaning": "enough"
                 },
                 {
                   "word": "basta",
                   "lemma": "basta",
-                  "pos": "noun",
-                  "meaning": "enough / it suffices"
+                  "pos": "interjection",
+                  "meaning": "enough"
                 }
               ]
             },
@@ -15317,7 +15317,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "intanto",
                   "lemma": "intanto",
                   "pos": "adverb",
-                  "meaning": "meanwhile / in the meantime"
+                  "meaning": "meanwhile"
                 }
               ]
             },
@@ -15336,7 +15336,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Figaro",
                   "lemma": "Figaro",
                   "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
+                  "meaning": "Figaro"
                 },
                 {
                   "word": "il",
@@ -15373,7 +15373,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "discorrer",
                   "lemma": "discorrere",
                   "pos": "verb",
-                  "meaning": "to discuss [with di ‘about’]"
+                  "meaning": "chatting"
                 },
                 {
                   "word": "l",
@@ -15428,7 +15428,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Figaro",
                   "lemma": "Figaro",
                   "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
+                  "meaning": "Figaro"
                 },
                 {
                   "word": "è",
@@ -15584,7 +15584,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "dì",
                   "lemma": "dì",
                   "pos": "noun",
-                  "meaning": "day / say!"
+                  "meaning": "day"
                 },
                 {
                   "word": "signorina",
@@ -15621,13 +15621,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "signor",
                   "lemma": "signor",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "Signor"
                 },
                 {
                   "word": "Figaro",
                   "lemma": "Figaro",
                   "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
+                  "meaning": "Figaro"
                 }
               ]
             }
@@ -15658,13 +15658,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "are you (impersonal)"
                 },
                 {
                   "word": "fa",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "does / makes"
+                  "meaning": "doing"
                 }
               ]
             }
@@ -15683,7 +15683,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "I am (impersonal)"
                 },
                 {
                   "word": "muor",
@@ -15701,7 +15701,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "noia",
                   "lemma": "noia",
                   "pos": "noun",
-                  "meaning": "boredom / trouble"
+                  "meaning": "boredom"
                 }
               ]
             }
@@ -15806,7 +15806,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fate",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "you do / make"
+                  "meaning": "you make"
                 },
                 {
                   "word": "ridere",
@@ -15836,14 +15836,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "serve",
                   "lemma": "serve",
-                  "pos": "noun",
-                  "meaning": "serves / maids"
+                  "pos": "verb",
+                  "meaning": "is the good of"
                 },
                 {
                   "word": "lo",
                   "lemma": "lo",
                   "pos": "particle",
-                  "meaning": "the / him / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "spirito",
@@ -15874,7 +15874,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "bellezza",
@@ -15898,8 +15898,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "chiusa",
                   "lemma": "chiusa",
-                  "pos": "noun",
-                  "meaning": "enclosure / closed / shut"
+                  "pos": "adjective",
+                  "meaning": "shut up (closed)"
                 },
                 {
                   "word": "io",
@@ -15923,14 +15923,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "sto",
                   "lemma": "sto",
-                  "pos": "noun",
-                  "meaning": "stand / am"
+                  "pos": "verb",
+                  "meaning": "I stay"
                 },
                 {
                   "word": "fra",
                   "lemma": "fra",
                   "pos": "preposition",
-                  "meaning": "between / among"
+                  "meaning": "within"
                 },
                 {
                   "word": "quattro",
@@ -15961,13 +15961,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "par",
                   "lemma": "par",
-                  "pos": "preposition",
-                  "meaning": "seems / appears / equal"
+                  "pos": "verb",
+                  "meaning": "seems (pare)"
                 },
                 {
                   "word": "d",
@@ -16004,7 +16004,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sepoltura",
                   "lemma": "sepoltura",
                   "pos": "noun",
-                  "meaning": "burial / grave"
+                  "meaning": "tomb"
                 }
               ]
             }
@@ -16031,13 +16031,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sepoltura",
                   "lemma": "sepoltura",
                   "pos": "noun",
-                  "meaning": "burial / grave"
+                  "meaning": "tomb"
                 },
                 {
                   "word": "ohibò",
                   "lemma": "ohibò",
                   "pos": "interjection",
-                  "meaning": "tut-tut!; tsk tsk!; phew!"
+                  "meaning": "ugh"
                 }
               ]
             },
@@ -16080,8 +16080,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "interjection",
+                  "meaning": "here comes"
                 },
                 {
                   "word": "il",
@@ -16093,7 +16093,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "tutor",
                   "lemma": "tutore",
                   "pos": "noun",
-                  "meaning": "guardian / protector, defender"
+                  "meaning": "guardian"
                 }
               ]
             }
@@ -16112,7 +16112,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Davvero",
                   "lemma": "davvero",
                   "pos": "adverb",
-                  "meaning": "truly / really"
+                  "meaning": "really"
                 }
               ]
             }
@@ -16130,14 +16130,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Certo",
                   "lemma": "certo",
-                  "pos": "noun",
-                  "meaning": "certain / sure"
+                  "pos": "adverb",
+                  "meaning": "certainly"
                 },
                 {
                   "word": "certo",
                   "lemma": "certo",
-                  "pos": "noun",
-                  "meaning": "certain / sure"
+                  "pos": "adverb",
+                  "meaning": "certainly"
                 },
                 {
                   "word": "è",
@@ -16161,7 +16161,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "passo",
                   "lemma": "passo",
                   "pos": "noun",
-                  "meaning": "step / pace"
+                  "meaning": "step"
                 }
               ]
             }
@@ -16179,26 +16179,26 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Salva",
                   "lemma": "salva",
-                  "pos": "noun",
-                  "meaning": "discharge of an unloaded gun, often for celebratory purposes; volley, salvo"
+                  "pos": "interjection",
+                  "meaning": "save yourself"
                 },
                 {
                   "word": "salva",
                   "lemma": "salva",
-                  "pos": "noun",
-                  "meaning": "discharge of an unloaded gun, often for celebratory purposes; volley, salvo"
+                  "pos": "interjection",
+                  "meaning": "save yourself"
                 },
                 {
                   "word": "fra",
                   "lemma": "fra",
                   "pos": "preposition",
-                  "meaning": "between / among"
+                  "meaning": "in"
                 },
                 {
                   "word": "poco",
                   "lemma": "poco",
-                  "pos": "noun",
-                  "meaning": "little / few"
+                  "pos": "adverb",
+                  "meaning": "a little while"
                 }
               ]
             },
@@ -16211,7 +16211,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "ci",
                   "lemma": "ci",
                   "pos": "pronoun",
-                  "meaning": "us / to-us / there"
+                  "meaning": "each other"
                 },
                 {
                   "word": "rivedremo",
@@ -16247,7 +16247,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "cosa",
                   "lemma": "cosa",
                   "pos": "noun",
-                  "meaning": "thing / what"
+                  "meaning": "thing (qualche cosa: something)"
                 }
               ]
             }
@@ -16271,8 +16271,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "ancor",
                   "lemma": "ancor",
-                  "pos": "noun",
-                  "meaning": "still / again"
+                  "pos": "adverb",
+                  "meaning": "also (as well)"
                 },
                 {
                   "word": "io",
@@ -16284,13 +16284,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "signor",
                   "lemma": "signor",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "Signor"
                 },
                 {
                   "word": "Figaro",
                   "lemma": "Figaro",
                   "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
+                  "meaning": "Figaro"
                 }
               ]
             }
@@ -16357,7 +16357,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "garbato",
                   "lemma": "garbato",
                   "pos": "adjective",
-                  "meaning": "courteous, polite / kind"
+                  "meaning": "polite"
                 }
               ]
             }
@@ -16391,13 +16391,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "disgraziato",
                   "lemma": "disgraziato",
                   "pos": "adjective",
-                  "meaning": "poor, wretched / unfortunate, unlucky"
+                  "meaning": "wretched"
                 },
                 {
                   "word": "Figaro",
                   "lemma": "Figaro",
                   "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
+                  "meaning": "Figaro"
                 }
               ]
             },
@@ -16416,7 +16416,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "indegno",
                   "lemma": "indegno",
                   "pos": "adjective",
-                  "meaning": "unworthy, undeserving / disgusting, despicable"
+                  "meaning": "unworthy"
                 },
                 {
                   "word": "ah",
@@ -16440,7 +16440,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "scellerato",
                   "lemma": "scellerato",
                   "pos": "noun",
-                  "meaning": "villain / wretch"
+                  "meaning": "scoundrel"
                 }
               ]
             }
@@ -16460,8 +16460,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "interjection",
+                  "meaning": "here we go"
                 },
                 {
                   "word": "qua",
@@ -16504,13 +16504,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "can (impersonal)"
                 },
                 {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 },
                 {
                   "word": "dar",
@@ -16522,13 +16522,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "anything"
                 },
                 {
                   "word": "peggio",
                   "lemma": "peggio",
                   "pos": "adjective",
-                  "meaning": "worse / worst"
+                  "meaning": "worse"
                 }
               ]
             },
@@ -16541,7 +16541,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Uno",
                   "lemma": "uno",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "spedale",
@@ -16559,7 +16559,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fatto",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "done / made"
+                  "meaning": "made"
                 }
               ]
             },
@@ -16590,7 +16590,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "famiglia",
                   "lemma": "famiglia",
                   "pos": "noun",
-                  "meaning": "family / household"
+                  "meaning": "household"
                 }
               ]
             },
@@ -16603,13 +16603,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "by"
                 },
                 {
                   "word": "forza",
                   "lemma": "forza",
                   "pos": "noun",
-                  "meaning": "force / strength"
+                  "meaning": "dint (a forza di: with)"
                 },
                 {
                   "word": "d",
@@ -16639,7 +16639,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "stranutiglia",
                   "lemma": "stranutiglia",
                   "pos": "noun",
-                  "meaning": "weirdo"
+                  "meaning": "sneezing powder"
                 }
               ]
             },
@@ -16701,8 +16701,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Perché",
                   "lemma": "perché",
-                  "pos": "noun",
-                  "meaning": "why / because"
+                  "pos": "adverb",
+                  "meaning": "why"
                 }
               ]
             }
@@ -16720,14 +16720,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Perché",
                   "lemma": "perché",
-                  "pos": "noun",
-                  "meaning": "why / because"
+                  "pos": "conjunction",
+                  "meaning": "because"
                 },
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "vo",
@@ -16807,8 +16807,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "perché",
                   "lemma": "perché",
-                  "pos": "noun",
-                  "meaning": "why / because"
+                  "pos": "adverb",
+                  "meaning": "why"
                 },
                 {
                   "word": "no",
@@ -16840,8 +16840,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "ve",
                   "lemma": "ve",
-                  "pos": "noun",
-                  "meaning": "you / there / of it"
+                  "pos": "pronoun",
+                  "meaning": "to you"
                 },
                 {
                   "word": "lo",
@@ -16908,7 +16908,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "piace",
@@ -16932,7 +16932,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "simpatico",
                   "lemma": "simpatico",
                   "pos": "adjective",
-                  "meaning": "nice, pleasing, popular, cute, amusing, funny"
+                  "meaning": "charming (likable)"
                 }
               ]
             },
@@ -16981,7 +16981,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "aspetto",
                   "lemma": "aspetto",
                   "pos": "noun",
-                  "meaning": "aspect / appearance"
+                  "meaning": "manner (appearance)"
                 }
               ]
             },
@@ -16993,26 +16993,26 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Crepa",
                   "lemma": "crepa",
-                  "pos": "noun",
-                  "meaning": "bursts / dies"
+                  "pos": "verb",
+                  "meaning": "burst"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "with"
                 },
                 {
                   "word": "rabbia",
                   "lemma": "rabbia",
                   "pos": "noun",
-                  "meaning": "anger, chafe / rabies"
+                  "meaning": "rage"
                 },
                 {
                   "word": "vecchio",
                   "lemma": "vecchio",
                   "pos": "noun",
-                  "meaning": "old man / old"
+                  "meaning": "old man"
                 },
                 {
                   "word": "maledetto",
@@ -17049,7 +17049,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "grazietta",
                   "lemma": "grazietta",
                   "pos": "noun",
-                  "meaning": "thank you"
+                  "meaning": "little grace"
                 }
               ]
             },
@@ -17104,7 +17104,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "briccona",
@@ -17122,14 +17122,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Certo",
                   "lemma": "certo",
-                  "pos": "noun",
-                  "meaning": "certain / sure"
+                  "pos": "adverb",
+                  "meaning": "surely"
                 },
                 {
                   "word": "certo",
                   "lemma": "certo",
-                  "pos": "noun",
-                  "meaning": "certain / sure"
+                  "pos": "adverb",
+                  "meaning": "surely"
                 },
                 {
                   "word": "è",
@@ -17178,13 +17178,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "up to"
                 },
                 {
                   "word": "malizia",
                   "lemma": "malizia",
                   "pos": "noun",
-                  "meaning": "malice, spite / mischievousness"
+                  "meaning": "mischief"
                 }
               ]
             }
@@ -17254,8 +17254,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
+                  "pos": "pronoun",
+                  "meaning": "for it"
                 },
                 {
                   "word": "pagherai",
@@ -17273,13 +17273,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Don",
                   "lemma": "don",
                   "pos": "noun",
-                  "meaning": "Father / A title of respect to a man : sir"
+                  "meaning": "Don"
                 },
                 {
                   "word": "Basilio",
                   "lemma": "Basilio",
                   "pos": "noun",
-                  "meaning": "Don Basilio (music teacher)"
+                  "meaning": "Basilio"
                 }
               ]
             },
@@ -17298,7 +17298,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "in"
                 },
                 {
                   "word": "tempo",
@@ -17335,13 +17335,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "by"
                 },
                 {
                   "word": "forza",
                   "lemma": "forza",
                   "pos": "noun",
-                  "meaning": "force / strength"
+                  "meaning": "force"
                 },
                 {
                   "word": "o",
@@ -17353,7 +17353,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "by"
                 },
                 {
                   "word": "amor",
@@ -17384,7 +17384,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sposar",
                   "lemma": "sposare",
                   "pos": "verb",
-                  "meaning": "to cause  to get married, to give a spouse to, to marry"
+                  "meaning": "marry"
                 },
                 {
                   "word": "la",
@@ -17402,7 +17402,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Rosina",
                   "lemma": "Rosina",
                   "pos": "noun",
-                  "meaning": "Rosina (ward of Bartolo)"
+                  "meaning": "Rosina"
                 },
                 {
                   "word": "Avete",
@@ -17413,8 +17413,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "inteso",
                   "lemma": "inteso",
-                  "pos": "noun",
-                  "meaning": "understood / heard"
+                  "pos": "verb",
+                  "meaning": "understood"
                 }
               ]
             }
@@ -17471,8 +17471,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "appunto",
                   "lemma": "appunto",
-                  "pos": "noun",
-                  "meaning": "precisely / exactly"
+                  "pos": "adverb",
+                  "meaning": "indeed"
                 },
                 {
                   "word": "io",
@@ -17495,8 +17495,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "ad",
                   "lemma": "ad",
-                  "pos": "noun",
-                  "meaning": "to / at"
+                  "pos": "preposition",
+                  "meaning": "to"
                 },
                 {
                   "word": "avvisarvi",
@@ -17521,7 +17521,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "segretezza",
                   "lemma": "segretezza",
                   "pos": "noun",
-                  "meaning": "secrecy, privacy, confidentiality"
+                  "meaning": "secrecy"
                 },
                 {
                   "word": "È",
@@ -17532,8 +17532,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "giunto",
                   "lemma": "giunto",
-                  "pos": "noun",
-                  "meaning": "joint, link, connection"
+                  "pos": "verb",
+                  "meaning": "arrived"
                 }
               ]
             },
@@ -17552,7 +17552,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Conte",
                   "lemma": "conte",
                   "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
+                  "meaning": "Count"
                 },
                 {
                   "word": "d",
@@ -17564,7 +17564,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Almaviva",
                   "lemma": "Almaviva",
                   "pos": "noun",
-                  "meaning": "Count Almaviva"
+                  "meaning": "Almaviva"
                 }
               ]
             }
@@ -17595,7 +17595,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "incognito",
                   "lemma": "incognito",
                   "pos": "adjective",
-                  "meaning": "unknown / unaware; ignorant"
+                  "meaning": "unknown"
                 },
                 {
                   "word": "amante",
@@ -17620,7 +17620,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Rosina",
                   "lemma": "Rosina",
                   "pos": "noun",
-                  "meaning": "Rosina (ward of Bartolo)"
+                  "meaning": "Rosina"
                 }
               ]
             }
@@ -17638,8 +17638,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Appunto",
                   "lemma": "appunto",
-                  "pos": "noun",
-                  "meaning": "precisely / exactly"
+                  "pos": "adverb",
+                  "meaning": "precisely (that very)"
                 },
                 {
                   "word": "quello",
@@ -17695,7 +17695,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "vi",
                   "lemma": "vi",
                   "pos": "pronoun",
-                  "meaning": "you / to-you / there"
+                  "meaning": "here (vi vuol: is needed)"
                 },
                 {
                   "word": "vuol",
@@ -17707,7 +17707,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "rimedio",
                   "lemma": "rimedio",
                   "pos": "noun",
-                  "meaning": "remedy; cure / medicine; drug"
+                  "meaning": "remedy"
                 }
               ]
             }
@@ -17725,8 +17725,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Certo",
                   "lemma": "certo",
-                  "pos": "noun",
-                  "meaning": "certain / sure"
+                  "pos": "adverb",
+                  "meaning": "certainly"
                 },
                 {
                   "word": "ma",
@@ -17744,7 +17744,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sordina",
                   "lemma": "sordina",
                   "pos": "noun",
-                  "meaning": "sordine"
+                  "meaning": "quietly (alla sordina)"
                 }
               ]
             }
@@ -17769,7 +17769,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "dir",
@@ -17793,8 +17793,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Così",
                   "lemma": "così",
-                  "pos": "noun",
-                  "meaning": "so / thus"
+                  "pos": "adverb",
+                  "meaning": "like this"
                 },
                 {
                   "word": "con",
@@ -17812,7 +17812,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "grazia",
                   "lemma": "grazia",
                   "pos": "noun",
-                  "meaning": "favor / grace"
+                  "meaning": "grace"
                 }
               ]
             },
@@ -17824,14 +17824,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "bisogna",
                   "lemma": "bisogna",
-                  "pos": "noun",
-                  "meaning": "it is necessary / need"
+                  "pos": "verb",
+                  "meaning": "it is necessary"
                 },
                 {
                   "word": "principiare",
                   "lemma": "principiare",
                   "pos": "verb",
-                  "meaning": "to begin, start, commence"
+                  "meaning": "begin"
                 }
               ]
             },
@@ -17850,7 +17850,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "inventar",
                   "lemma": "inventare",
                   "pos": "verb",
-                  "meaning": "to invent / to fabricate, make up"
+                  "meaning": "make up (invent)"
                 },
                 {
                   "word": "qualche",
@@ -17862,7 +17862,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "favola",
                   "lemma": "favola",
                   "pos": "noun",
-                  "meaning": "fable / tale / fairy tale"
+                  "meaning": "story (fable)"
                 }
               ]
             },
@@ -17892,8 +17892,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "pos": "pronoun",
+                  "meaning": "him"
                 },
                 {
                   "word": "metta",
@@ -17910,8 +17910,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "mala",
                   "lemma": "mala",
-                  "pos": "noun",
-                  "meaning": "underworld, gangland"
+                  "pos": "adjective",
+                  "meaning": "bad"
                 },
                 {
                   "word": "vista",
@@ -17930,13 +17930,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "che",
                   "lemma": "che",
                   "pos": "pronoun",
-                  "meaning": "that / which"
+                  "meaning": "that"
                 },
                 {
                   "word": "comparir",
                   "lemma": "comparire",
                   "pos": "verb",
-                  "meaning": "to appear, to seem to be / to be revealed"
+                  "meaning": "appear"
                 },
                 {
                   "word": "lo",
@@ -17961,7 +17961,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "an"
                 },
                 {
                   "word": "uomo",
@@ -17973,13 +17973,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "infame",
                   "lemma": "infame",
                   "pos": "adjective",
-                  "meaning": "wretched / infamous / abominable"
+                  "meaning": "infamous"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "an"
                 },
                 {
                   "word": "anima",
@@ -18028,7 +18028,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fra",
                   "lemma": "fra",
                   "pos": "preposition",
-                  "meaning": "between / among"
+                  "meaning": "within"
                 },
                 {
                   "word": "quattro",
@@ -18071,13 +18071,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Basilio",
                   "lemma": "Basilio",
                   "pos": "noun",
-                  "meaning": "Don Basilio (music teacher)"
+                  "meaning": "Basilio"
                 },
                 {
                   "word": "ve",
                   "lemma": "ve",
-                  "pos": "noun",
-                  "meaning": "you / there / of it"
+                  "pos": "pronoun",
+                  "meaning": "to you"
                 },
                 {
                   "word": "lo",
@@ -18088,8 +18088,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "giura",
                   "lemma": "giura",
-                  "pos": "noun",
-                  "meaning": "guild"
+                  "pos": "verb",
+                  "meaning": "swears"
                 }
               ]
             },
@@ -18113,20 +18113,20 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "farem",
                   "lemma": "farem",
-                  "pos": "noun",
-                  "meaning": "we will do / make"
+                  "pos": "verb",
+                  "meaning": "we will make"
                 },
                 {
                   "word": "sloggiar",
                   "lemma": "sloggiare",
                   "pos": "verb",
-                  "meaning": "to dislodge, to evict / to move out, to vacate"
+                  "meaning": "clear out"
                 },
                 {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "from"
                 },
                 {
                   "word": "queste",
@@ -18193,8 +18193,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "certo",
                   "lemma": "certo",
-                  "pos": "noun",
-                  "meaning": "certain / sure"
+                  "pos": "adverb",
+                  "meaning": "certainly"
                 },
                 {
                   "word": "È",
@@ -18218,7 +18218,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sistema",
                   "lemma": "sistema",
                   "pos": "noun",
-                  "meaning": "system / method, process"
+                  "meaning": "system"
                 }
               ]
             },
@@ -18293,7 +18293,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "calunnia",
                   "lemma": "calunnia",
                   "pos": "noun",
-                  "meaning": "calumny / slander"
+                  "meaning": "slander"
                 }
               ]
             }
@@ -18317,8 +18317,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "dunque",
                   "lemma": "dunque",
-                  "pos": "noun",
-                  "meaning": "therefore / then"
+                  "pos": "adverb",
+                  "meaning": "then"
                 }
               ]
             },
@@ -18331,13 +18331,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "calunnia",
                   "lemma": "calunnia",
                   "pos": "noun",
-                  "meaning": "calumny / slander"
+                  "meaning": "slander"
                 },
                 {
                   "word": "cos'è",
@@ -18386,7 +18386,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "davvero",
                   "lemma": "davvero",
                   "pos": "adverb",
-                  "meaning": "truly / really"
+                  "meaning": "really"
                 }
               ]
             }
@@ -18442,13 +18442,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "calunnia",
                   "lemma": "calunnia",
                   "pos": "noun",
-                  "meaning": "calumny / slander"
+                  "meaning": "slander"
                 },
                 {
                   "word": "è",
@@ -18486,19 +18486,19 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "auretta",
                   "lemma": "auretta",
                   "pos": "noun",
-                  "meaning": "aurette"
+                  "meaning": "gentle breeze (zephyr)"
                 },
                 {
                   "word": "assai",
                   "lemma": "assai",
-                  "pos": "noun",
-                  "meaning": "very / much / enough"
+                  "pos": "adverb",
+                  "meaning": "very"
                 },
                 {
                   "word": "gentile",
                   "lemma": "gentile",
-                  "pos": "noun",
-                  "meaning": "gentle / courteous"
+                  "pos": "adjective",
+                  "meaning": "gentle"
                 }
               ]
             },
@@ -18522,8 +18522,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "sottile",
                   "lemma": "sottile",
-                  "pos": "noun",
-                  "meaning": "slender / thin"
+                  "pos": "adjective",
+                  "meaning": "subtle"
                 }
               ]
             },
@@ -18536,13 +18536,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "leggermente",
                   "lemma": "leggermente",
                   "pos": "adverb",
-                  "meaning": "mildly, gently / slightly"
+                  "meaning": "lightly"
                 },
                 {
                   "word": "dolcemente",
                   "lemma": "dolcemente",
                   "pos": "adverb",
-                  "meaning": "sweetly / mildly"
+                  "meaning": "softly"
                 }
               ]
             },
@@ -18567,7 +18567,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sussurrar",
                   "lemma": "sussurrare",
                   "pos": "verb",
-                  "meaning": "to whisper / to rustle, to murmur"
+                  "meaning": "whisper"
                 }
               ]
             },
@@ -18579,26 +18579,26 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Piano",
                   "lemma": "piano",
-                  "pos": "noun",
-                  "meaning": "gently / softly / plane"
+                  "pos": "adverb",
+                  "meaning": "softly"
                 },
                 {
                   "word": "piano",
                   "lemma": "piano",
-                  "pos": "noun",
-                  "meaning": "gently / softly / plane"
+                  "pos": "adverb",
+                  "meaning": "softly"
                 },
                 {
                   "word": "terra",
                   "lemma": "terra",
                   "pos": "noun",
-                  "meaning": "earth / ground"
+                  "meaning": "ground"
                 },
                 {
                   "word": "terra",
                   "lemma": "terra",
                   "pos": "noun",
-                  "meaning": "earth / ground"
+                  "meaning": "ground"
                 }
               ]
             },
@@ -18610,8 +18610,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "sottovoce",
                   "lemma": "sottovoce",
-                  "pos": "noun",
-                  "meaning": "in an undertone / quietly"
+                  "pos": "adverb",
+                  "meaning": "in an undertone"
                 },
                 {
                   "word": "sibilando",
@@ -18636,7 +18636,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "scorrendo",
                   "lemma": "scorrere",
                   "pos": "verb",
-                  "meaning": "scrolling"
+                  "meaning": "gliding"
                 },
                 {
                   "word": "va",
@@ -18679,7 +18679,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "gente",
                   "lemma": "gente",
                   "pos": "noun",
-                  "meaning": "people / folk"
+                  "meaning": "people"
                 }
               ]
             },
@@ -18729,7 +18729,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "teste",
                   "lemma": "teste",
                   "pos": "noun",
-                  "meaning": "witness"
+                  "meaning": "heads"
                 },
                 {
                   "word": "ed",
@@ -18760,13 +18760,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fa",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "does / makes"
+                  "meaning": "makes"
                 },
                 {
                   "word": "stordire",
                   "lemma": "stordire",
                   "pos": "verb",
-                  "meaning": "to stun, to daze / to be stunned, to be dazed"
+                  "meaning": "grow dizzy"
                 },
                 {
                   "word": "e",
@@ -18778,7 +18778,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fa",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "does / makes"
+                  "meaning": "makes"
                 },
                 {
                   "word": "gonfiar",
@@ -18803,7 +18803,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "bocca",
                   "lemma": "bocca",
                   "pos": "noun",
-                  "meaning": "mouth / lips"
+                  "meaning": "mouth"
                 },
                 {
                   "word": "fuori",
@@ -18840,7 +18840,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "va",
                   "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "goes / go!"
+                  "meaning": "goes"
                 },
                 {
                   "word": "crescendo",
@@ -18865,7 +18865,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "forza",
                   "lemma": "forza",
                   "pos": "noun",
-                  "meaning": "force / strength"
+                  "meaning": "strength"
                 }
               ]
             },
@@ -18878,25 +18878,25 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "by"
                 },
                 {
                   "word": "poco",
                   "lemma": "poco",
-                  "pos": "noun",
-                  "meaning": "little / few"
+                  "pos": "adverb",
+                  "meaning": "little"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "by"
                 },
                 {
                   "word": "poco",
                   "lemma": "poco",
-                  "pos": "noun",
-                  "meaning": "little / few"
+                  "pos": "adverb",
+                  "meaning": "little"
                 }
               ]
             },
@@ -18921,7 +18921,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / from"
+                  "meaning": "from"
                 },
                 {
                   "word": "loco",
@@ -18933,7 +18933,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "to"
                 },
                 {
                   "word": "loco",
@@ -18964,19 +18964,19 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "tuono",
                   "lemma": "tuono",
                   "pos": "noun",
-                  "meaning": "thunder / a loud roaring noise; thunder, rumble"
+                  "meaning": "thunder"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "tempesta",
                   "lemma": "tempesta",
                   "pos": "noun",
-                  "meaning": "storm / tempest"
+                  "meaning": "tempest (storm)"
                 }
               ]
             },
@@ -19001,7 +19001,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sen",
                   "lemma": "sen",
                   "pos": "noun",
-                  "meaning": "breast / bosom (or se ne)"
+                  "meaning": "heart (bosom)"
                 },
                 {
                   "word": "della",
@@ -19037,8 +19037,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "brontolando",
                   "lemma": "brontolando",
-                  "pos": "noun",
-                  "meaning": "grumbling / muttering"
+                  "pos": "verb",
+                  "meaning": "rumbling"
                 }
               ]
             },
@@ -19081,7 +19081,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "gelar",
                   "lemma": "gelare",
                   "pos": "verb",
-                  "meaning": "to freeze, to chill, to frost / to freeze"
+                  "meaning": "freeze"
                 }
               ]
             },
@@ -19100,7 +19100,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fin",
                   "lemma": "fine",
                   "pos": "noun",
-                  "meaning": "end / last"
+                  "meaning": "last (alla fin: at last)"
                 },
                 {
                   "word": "trabocca",
@@ -19117,8 +19117,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "scoppia",
                   "lemma": "scoppia",
-                  "pos": "noun",
-                  "meaning": "bursts / explodes"
+                  "pos": "verb",
+                  "meaning": "bursts"
                 }
               ]
             },
@@ -19131,7 +19131,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself"
                 },
                 {
                   "word": "propaga",
@@ -19143,7 +19143,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself"
                 },
                 {
                   "word": "raddoppia",
@@ -19180,7 +19180,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "esplosione",
                   "lemma": "esplosione",
                   "pos": "noun",
-                  "meaning": "explosion, blast, burst / explosion"
+                  "meaning": "explosion"
                 }
               ]
             },
@@ -19205,13 +19205,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "colpo",
                   "lemma": "colpo",
                   "pos": "noun",
-                  "meaning": "blow / shot"
+                  "meaning": "shot"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "cannone",
@@ -19230,7 +19230,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "an"
                 },
                 {
                   "word": "tremuoto",
@@ -19242,13 +19242,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "an"
                 },
                 {
                   "word": "temporale",
                   "lemma": "temporale",
-                  "pos": "adjective",
-                  "meaning": "time; temporal / worldly, temporal, secular"
+                  "pos": "noun",
+                  "meaning": "storm"
                 }
               ]
             },
@@ -19267,7 +19267,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "tumulto",
                   "lemma": "tumulto",
                   "pos": "noun",
-                  "meaning": "commotion, uproar / turmoil, tumult"
+                  "meaning": "uproar"
                 },
                 {
                   "word": "generale",
@@ -19304,7 +19304,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "aria",
                   "lemma": "aria",
                   "pos": "noun",
-                  "meaning": "air / tune"
+                  "meaning": "air"
                 },
                 {
                   "word": "rimbombar",
@@ -19334,8 +19334,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "meschino",
                   "lemma": "meschino",
-                  "pos": "adjective",
-                  "meaning": "unfortunate, unlucky / servile, servantlike"
+                  "pos": "noun",
+                  "meaning": "poor wretch"
                 },
                 {
                   "word": "calunniato",
@@ -19391,7 +19391,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "flagello",
                   "lemma": "flagello",
                   "pos": "noun",
-                  "meaning": "scourge / bane"
+                  "meaning": "scourge"
                 }
               ]
             },
@@ -19404,25 +19404,25 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "by"
                 },
                 {
                   "word": "gran",
                   "lemma": "gran",
-                  "pos": "noun",
-                  "meaning": "great / big"
+                  "pos": "adjective",
+                  "meaning": "great"
                 },
                 {
                   "word": "sorte",
                   "lemma": "sorte",
                   "pos": "noun",
-                  "meaning": "fate / lot"
+                  "meaning": "luck"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "crepar",
@@ -19452,14 +19452,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "pronoun",
+                  "meaning": "what"
                 },
                 {
                   "word": "ne",
                   "lemma": "ne",
-                  "pos": "noun",
-                  "meaning": "of-it / of-them"
+                  "pos": "pronoun",
+                  "meaning": "of it"
                 },
                 {
                   "word": "dite",
@@ -19508,7 +19508,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "intanto",
                   "lemma": "intanto",
                   "pos": "adverb",
-                  "meaning": "meanwhile / in the meantime"
+                  "meaning": "meanwhile"
                 }
               ]
             },
@@ -19521,7 +19521,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "is (impersonal)"
                 },
                 {
                   "word": "perde",
@@ -19550,8 +19550,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "stringe",
                   "lemma": "stringe",
-                  "pos": "noun",
-                  "meaning": "clasps / tightens"
+                  "pos": "verb",
+                  "meaning": "presses"
                 },
                 {
                   "word": "il",
@@ -19563,7 +19563,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "bisogno",
                   "lemma": "bisogno",
                   "pos": "noun",
-                  "meaning": "need / excrement, faeces"
+                  "meaning": "need"
                 }
               ]
             },
@@ -19587,8 +19587,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "fare",
                   "lemma": "fare",
-                  "pos": "noun",
-                  "meaning": "to do / make"
+                  "pos": "verb",
+                  "meaning": "do"
                 },
                 {
                   "word": "a",
@@ -19606,7 +19606,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "modo",
                   "lemma": "modo",
                   "pos": "noun",
-                  "meaning": "way / manner"
+                  "meaning": "way"
                 }
               ]
             },
@@ -19619,7 +19619,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "to"
                 },
                 {
                   "word": "mia",
@@ -19631,7 +19631,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "camera",
                   "lemma": "camera",
                   "pos": "noun",
-                  "meaning": "room / chamber"
+                  "meaning": "room"
                 },
                 {
                   "word": "andiam",
@@ -19648,8 +19648,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "insieme",
@@ -19680,7 +19680,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "nozze",
@@ -19754,7 +19754,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "zerbinotti",
                   "lemma": "zerbinotto",
                   "pos": "noun",
-                  "meaning": "doormats"
+                  "meaning": "dandies"
                 },
                 {
                   "word": "innamorati",
@@ -19779,13 +19779,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "into"
                 },
                 {
                   "word": "salvo",
                   "lemma": "salvo",
                   "pos": "noun",
-                  "meaning": "safe / except"
+                  "meaning": "safety (in salvo: safe)"
                 },
                 {
                   "word": "sarà",
@@ -19842,7 +19842,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "resto",
                   "lemma": "resto",
                   "pos": "noun",
-                  "meaning": "rest / remainder"
+                  "meaning": "rest"
                 },
                 {
                   "word": "son",
@@ -19924,8 +19924,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "inteso",
                   "lemma": "inteso",
-                  "pos": "noun",
-                  "meaning": "understood / heard"
+                  "pos": "verb",
+                  "meaning": "heard"
                 },
                 {
                   "word": "tutto",
@@ -19937,7 +19937,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Evviva",
                   "lemma": "evviva",
                   "pos": "interjection",
-                  "meaning": "hurrah! / long live!"
+                  "meaning": "hurrah"
                 },
                 {
                   "word": "il",
@@ -19993,7 +19993,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sposa",
                   "lemma": "sposa",
                   "pos": "noun",
-                  "meaning": "bride / wife"
+                  "meaning": "bride"
                 },
                 {
                   "word": "Eh",
@@ -20023,7 +20023,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "bocchino",
                   "lemma": "bocchino",
                   "pos": "noun",
-                  "meaning": "a small and pleasantly shaped mouth / blowjob"
+                  "meaning": "little mouth"
                 }
               ]
             },
@@ -20048,7 +20048,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "stan",
                   "lemma": "stare",
                   "pos": "verb",
-                  "meaning": "they are / stay"
+                  "meaning": "they are (stanno)"
                 },
                 {
                   "word": "là",
@@ -20073,13 +20073,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "procuriam",
                   "lemma": "procurare",
                   "pos": "verb",
-                  "meaning": "let us try / manage"
+                  "meaning": "let us try"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "parlare",
@@ -20109,14 +20109,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Eccola",
                   "lemma": "eccola",
-                  "pos": "noun",
-                  "meaning": "here she is / behold her"
+                  "pos": "interjection",
+                  "meaning": "here she is"
                 },
                 {
                   "word": "appunto",
                   "lemma": "appunto",
-                  "pos": "noun",
-                  "meaning": "precisely / exactly"
+                  "pos": "adverb",
+                  "meaning": "right now"
                 }
               ]
             }
@@ -20143,13 +20143,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "signor",
                   "lemma": "signor",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "Signor"
                 },
                 {
                   "word": "Figaro",
                   "lemma": "Figaro",
                   "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
+                  "meaning": "Figaro"
                 }
               ]
             }
@@ -20167,8 +20167,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Gran",
                   "lemma": "gran",
-                  "pos": "noun",
-                  "meaning": "great / big"
+                  "pos": "adjective",
+                  "meaning": "big (great)"
                 },
                 {
                   "word": "cose",
@@ -20205,7 +20205,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "davvero",
                   "lemma": "davvero",
                   "pos": "adverb",
-                  "meaning": "truly / really"
+                  "meaning": "really"
                 }
               ]
             }
@@ -20236,7 +20236,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "confetti",
                   "lemma": "confetto",
                   "pos": "noun",
-                  "meaning": "wedding sweets / sugared almonds"
+                  "meaning": "wedding sweets"
                 }
               ]
             }
@@ -20254,8 +20254,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Come",
                   "lemma": "come",
-                  "pos": "noun",
-                  "meaning": "as / how / like"
+                  "pos": "adverb",
+                  "meaning": "what"
                 },
                 {
                   "word": "sarebbe",
@@ -20267,7 +20267,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "dir",
@@ -20298,7 +20298,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "dire",
@@ -20334,14 +20334,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "bel",
                   "lemma": "bel",
-                  "pos": "noun",
-                  "meaning": "beautiful / fair"
+                  "pos": "adjective",
+                  "meaning": "fine"
                 },
                 {
                   "word": "tutore",
                   "lemma": "tutore",
                   "pos": "noun",
-                  "meaning": "guardian / protector, defender"
+                  "meaning": "guardian"
                 },
                 {
                   "word": "ha",
@@ -20414,8 +20414,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
-                  "meaning": "away / path"
+                  "pos": "interjection",
+                  "meaning": "come now"
                 }
               ]
             }
@@ -20439,8 +20439,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "ve",
                   "lemma": "ve",
-                  "pos": "noun",
-                  "meaning": "you / there / of it"
+                  "pos": "pronoun",
+                  "meaning": "to you"
                 },
                 {
                   "word": "lo",
@@ -20502,13 +20502,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "maestro",
                   "lemma": "maestro",
                   "pos": "noun",
-                  "meaning": "teacher / master"
+                  "meaning": "teacher"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "musica",
@@ -20605,8 +20605,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "affè",
                   "lemma": "affè",
-                  "pos": "noun",
-                  "meaning": "ah"
+                  "pos": "interjection",
+                  "meaning": "by my faith"
                 }
               ]
             },
@@ -20625,7 +20625,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sciocco",
                   "lemma": "sciocco",
                   "pos": "noun",
-                  "meaning": "fool / silly"
+                  "meaning": "fool"
                 },
                 {
                   "word": "L",
@@ -20648,8 +20648,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "far",
                   "lemma": "far",
-                  "pos": "noun",
-                  "meaning": "to do / make"
+                  "pos": "verb",
+                  "meaning": "deal with"
                 },
                 {
                   "word": "con",
@@ -20686,13 +20686,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "signor",
                   "lemma": "signor",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "Signor"
                 },
                 {
                   "word": "Figaro",
                   "lemma": "Figaro",
                   "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
+                  "meaning": "Figaro"
                 }
               ]
             },
@@ -20710,14 +20710,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "poco",
                   "lemma": "poco",
-                  "pos": "noun",
-                  "meaning": "little / few"
+                  "pos": "adverb",
+                  "meaning": "just (poco fa)"
                 },
                 {
                   "word": "fa",
                   "lemma": "fare",
-                  "pos": "verb",
-                  "meaning": "does / makes"
+                  "pos": "adverb",
+                  "meaning": "ago (poco fa)"
                 },
                 {
                   "word": "sotto",
@@ -20772,7 +20772,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "gentleman"
                 }
               ]
             }
@@ -20809,7 +20809,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "cugino",
                   "lemma": "cugino",
                   "pos": "noun",
-                  "meaning": "a male cousin"
+                  "meaning": "cousin"
                 }
               ]
             },
@@ -20827,8 +20827,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "bravo",
                   "lemma": "bravo",
-                  "pos": "noun",
-                  "meaning": "brave / good"
+                  "pos": "adjective",
+                  "meaning": "fine (good)"
                 },
                 {
                   "word": "giovinotto",
@@ -20859,7 +20859,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "ottimo",
                   "lemma": "ottimo",
                   "pos": "adjective",
-                  "meaning": "very good, very fine, excellent, perfect, splendid"
+                  "meaning": "excellent"
                 },
                 {
                   "word": "cuor",
@@ -20895,8 +20895,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "suoi",
                   "lemma": "suoi",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "his"
                 },
                 {
                   "word": "studi",
@@ -20951,7 +20951,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "far",
@@ -20963,7 +20963,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fortuna",
                   "lemma": "fortuna",
                   "pos": "noun",
-                  "meaning": "fortune / luck"
+                  "meaning": "fortune"
                 }
               ]
             }
@@ -20982,7 +20982,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Fortuna",
                   "lemma": "fortuna",
                   "pos": "noun",
-                  "meaning": "fortune / luck"
+                  "meaning": "fortune"
                 },
                 {
                   "word": "oh",
@@ -20999,8 +20999,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "farà",
                   "lemma": "farà",
-                  "pos": "noun",
-                  "meaning": "will do / make"
+                  "pos": "verb",
+                  "meaning": "will make"
                 }
               ]
             }
@@ -21024,8 +21024,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "ne",
                   "lemma": "ne",
-                  "pos": "noun",
-                  "meaning": "of-it / of-them"
+                  "pos": "pronoun",
+                  "meaning": "of it"
                 },
                 {
                   "word": "dubito",
@@ -21036,8 +21036,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "assai",
                   "lemma": "assai",
-                  "pos": "noun",
-                  "meaning": "very / much / enough"
+                  "pos": "adverb",
+                  "meaning": "very much"
                 },
                 {
                   "word": "in",
@@ -21049,7 +21049,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "confidenza",
                   "lemma": "confidenza",
                   "pos": "noun",
-                  "meaning": "confidence / trust"
+                  "meaning": "confidence"
                 }
               ]
             },
@@ -21073,14 +21073,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "gran",
                   "lemma": "gran",
-                  "pos": "noun",
-                  "meaning": "great / big"
+                  "pos": "adjective",
+                  "meaning": "great"
                 },
                 {
                   "word": "difetto",
                   "lemma": "difetto",
                   "pos": "noun",
-                  "meaning": "defect, fault, blemish, flaw / deficiency, lack, shortage"
+                  "meaning": "flaw"
                 },
                 {
                   "word": "addosso",
@@ -21110,14 +21110,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "gran",
                   "lemma": "gran",
-                  "pos": "noun",
-                  "meaning": "great / big"
+                  "pos": "adjective",
+                  "meaning": "great"
                 },
                 {
                   "word": "difetto",
                   "lemma": "difetto",
                   "pos": "noun",
-                  "meaning": "defect, fault, blemish, flaw / deficiency, lack, shortage"
+                  "meaning": "flaw"
                 }
               ]
             }
@@ -21141,8 +21141,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "grande",
                   "lemma": "grande",
-                  "pos": "noun",
-                  "meaning": "great / big"
+                  "pos": "adjective",
+                  "meaning": "huge (great)"
                 },
                 {
                   "word": "è",
@@ -21153,8 +21153,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "innamorato",
                   "lemma": "innamorato",
-                  "pos": "noun",
-                  "meaning": "in love / sweetheart"
+                  "pos": "adjective",
+                  "meaning": "in love"
                 },
                 {
                   "word": "morto",
@@ -21185,7 +21185,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "davvero",
                   "lemma": "davvero",
                   "pos": "adverb",
-                  "meaning": "truly / really"
+                  "meaning": "really"
                 }
               ]
             },
@@ -21203,8 +21203,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "giovane",
                   "lemma": "giovane",
-                  "pos": "adjective",
-                  "meaning": "young / youthful"
+                  "pos": "noun",
+                  "meaning": "young man"
                 },
                 {
                   "word": "vedete",
@@ -21254,13 +21254,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "by"
                 },
                 {
                   "word": "bacco",
                   "lemma": "bacco",
-                  "pos": "noun",
-                  "meaning": "wine / drunkenness"
+                  "pos": "interjection",
+                  "meaning": "by Bacchus (good grief)"
                 }
               ]
             }
@@ -21285,7 +21285,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "ci",
                   "lemma": "ci",
                   "pos": "pronoun",
-                  "meaning": "us / to-us / there"
+                  "meaning": "it (credere a)"
                 },
                 {
                   "word": "credete",
@@ -21346,8 +21346,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "sua",
                   "lemma": "sua",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "his"
                 },
                 {
                   "word": "bella",
@@ -21377,8 +21377,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "lontano",
                   "lemma": "lontano",
-                  "pos": "noun",
-                  "meaning": "far / distant"
+                  "pos": "adverb",
+                  "meaning": "far away"
                 }
               ]
             }
@@ -21408,8 +21408,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "cioè",
                   "lemma": "cioè",
-                  "pos": "noun",
-                  "meaning": "that is / namely"
+                  "pos": "adverb",
+                  "meaning": "that is"
                 }
               ]
             },
@@ -21434,7 +21434,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "passi",
                   "lemma": "passi",
                   "pos": "noun",
-                  "meaning": "steps / paces / you pass"
+                  "meaning": "steps"
                 }
               ]
             }
@@ -21495,8 +21495,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "assai",
                   "lemma": "assai",
-                  "pos": "noun",
-                  "meaning": "very / much / enough"
+                  "pos": "adverb",
+                  "meaning": "very"
                 }
               ]
             },
@@ -21526,8 +21526,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "ritratto",
                   "lemma": "ritratto",
-                  "pos": "adjective",
-                  "meaning": "drawn back, withdrawn / portrayed, drawn, depicted"
+                  "pos": "noun",
+                  "meaning": "portrait"
                 },
                 {
                   "word": "in",
@@ -21563,8 +21563,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "genialotta",
                   "lemma": "genialotta",
-                  "pos": "noun",
-                  "meaning": "brilliant genius"
+                  "pos": "adjective",
+                  "meaning": "good-natured"
                 }
               ]
             },
@@ -21582,8 +21582,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "nero",
                   "lemma": "nero",
-                  "pos": "noun",
-                  "meaning": "black / dark"
+                  "pos": "adjective",
+                  "meaning": "black"
                 },
                 {
                   "word": "guancia",
@@ -21705,8 +21705,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "ancora",
                   "lemma": "ancora",
-                  "pos": "noun",
-                  "meaning": "still / again / yet"
+                  "pos": "adverb",
+                  "meaning": "too (also)"
                 }
               ]
             },
@@ -21742,8 +21742,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "bel",
                   "lemma": "bel",
-                  "pos": "noun",
-                  "meaning": "beautiful / fair"
+                  "pos": "adjective",
+                  "meaning": "lovely"
                 },
                 {
                   "word": "nome",
@@ -21762,7 +21762,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "herself"
                 },
                 {
                   "word": "chiama",
@@ -21793,7 +21793,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "herself"
                 },
                 {
                   "word": "chiama",
@@ -21818,7 +21818,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Poverina",
                   "lemma": "poverino",
                   "pos": "noun",
-                  "meaning": "female equivalent of poverino"
+                  "meaning": "poor thing"
                 }
               ]
             },
@@ -21831,7 +21831,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "herself"
                 },
                 {
                   "word": "chiama",
@@ -21843,7 +21843,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "erre",
                   "lemma": "erre",
                   "pos": "noun",
-                  "meaning": "The name of the Latin script letter R/r."
+                  "meaning": "R (letter)"
                 },
                 {
                   "word": "o",
@@ -21854,20 +21854,20 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "ro",
                   "lemma": "ro",
-                  "pos": "noun",
-                  "meaning": "alternative spelling of rho"
+                  "pos": "particle",
+                  "meaning": "ro... (syllable)"
                 },
                 {
                   "word": "rosi",
                   "lemma": "rodere",
-                  "pos": "verb",
-                  "meaning": "roses"
+                  "pos": "particle",
+                  "meaning": "rosi... (syllable)"
                 },
                 {
                   "word": "Rosina",
                   "lemma": "Rosina",
                   "pos": "noun",
-                  "meaning": "Rosina (ward of Bartolo)"
+                  "meaning": "Rosina"
                 }
               ]
             }
@@ -21887,8 +21887,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Dunque",
                   "lemma": "dunque",
-                  "pos": "noun",
-                  "meaning": "therefore / then"
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "io",
@@ -21923,8 +21923,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "inganni",
                   "lemma": "inganni",
-                  "pos": "noun",
-                  "meaning": "deceptions / tricks"
+                  "pos": "verb",
+                  "meaning": "you deceive"
                 }
               ]
             },
@@ -21936,8 +21936,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Dunque",
                   "lemma": "dunque",
-                  "pos": "noun",
-                  "meaning": "therefore / then"
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "io",
@@ -22022,14 +22022,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "pria",
                   "lemma": "pria",
-                  "pos": "noun",
-                  "meaning": "before / first"
+                  "pos": "adverb",
+                  "meaning": "before"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "than"
                 },
                 {
                   "word": "te",
@@ -22073,8 +22073,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "vago",
                   "lemma": "vago",
-                  "pos": "noun",
-                  "meaning": "lovely / vague / wandering"
+                  "pos": "adjective",
+                  "meaning": "lovely"
                 },
                 {
                   "word": "oggetto",
@@ -22111,7 +22111,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Rosina",
                   "lemma": "Rosina",
                   "pos": "noun",
-                  "meaning": "Rosina (ward of Bartolo)"
+                  "meaning": "Rosina"
                 }
               ]
             },
@@ -22136,7 +22136,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "volpe",
                   "lemma": "volpe",
                   "pos": "noun",
-                  "meaning": "fox, vixen / a crafty person"
+                  "meaning": "fox"
                 },
                 {
                   "word": "sopraffina",
@@ -22173,13 +22173,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "far",
                   "lemma": "far",
-                  "pos": "noun",
-                  "meaning": "to do / make"
+                  "pos": "verb",
+                  "meaning": "deal with"
                 },
                 {
                   "word": "con",
@@ -22210,13 +22210,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Senti",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "listen! / feel! / you hear"
+                  "meaning": "listen"
                 },
                 {
                   "word": "senti",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "listen! / feel! / you hear"
+                  "meaning": "listen"
                 },
                 {
                   "word": "ma",
@@ -22247,7 +22247,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "parlar",
@@ -22265,13 +22265,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "we (impersonal)"
                 },
                 {
                   "word": "fa",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "does / makes"
+                  "meaning": "do"
                 }
               ]
             }
@@ -22290,13 +22290,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Zitto",
                   "lemma": "zitto",
                   "pos": "interjection",
-                  "meaning": "quiet! / hush!"
+                  "meaning": "hush"
                 },
                 {
                   "word": "zitto",
                   "lemma": "zitto",
                   "pos": "interjection",
-                  "meaning": "quiet! / hush!"
+                  "meaning": "hush"
                 },
                 {
                   "word": "qui",
@@ -22321,7 +22321,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "parlarvi",
@@ -22364,7 +22364,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "parlarmi",
@@ -22375,14 +22375,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Bravo",
                   "lemma": "bravo",
-                  "pos": "noun",
-                  "meaning": "brave / good"
+                  "pos": "interjection",
+                  "meaning": "bravo"
                 },
                 {
                   "word": "bravo",
                   "lemma": "bravo",
-                  "pos": "noun",
-                  "meaning": "brave / good"
+                  "pos": "interjection",
+                  "meaning": "bravo"
                 }
               ]
             },
@@ -22394,14 +22394,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Venga",
                   "lemma": "venga",
-                  "pos": "noun",
-                  "meaning": "may come / let him come"
+                  "pos": "verb",
+                  "meaning": "let him come"
                 },
                 {
                   "word": "pur",
                   "lemma": "pur",
-                  "pos": "noun",
-                  "meaning": "even / yet / alas"
+                  "pos": "adverb",
+                  "meaning": "by all means"
                 },
                 {
                   "word": "ma",
@@ -22443,8 +22443,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "moro",
                   "lemma": "moro",
-                  "pos": "noun",
-                  "meaning": "mulberry tree"
+                  "pos": "verb",
+                  "meaning": "I am dying (muoio)"
                 },
                 {
                   "word": "d",
@@ -22499,7 +22499,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fa",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "does / makes"
+                  "meaning": "is he doing"
                 }
               ]
             }
@@ -22536,7 +22536,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "segno",
                   "lemma": "segno",
                   "pos": "noun",
-                  "meaning": "sign / trace"
+                  "meaning": "sign"
                 }
               ]
             },
@@ -22566,8 +22566,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "affetto",
                   "lemma": "affetto",
-                  "pos": "adjective",
-                  "meaning": "affected"
+                  "pos": "noun",
+                  "meaning": "affection"
                 }
               ]
             },
@@ -22579,8 +22579,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "sol",
                   "lemma": "sol",
-                  "pos": "noun",
-                  "meaning": "only / sun"
+                  "pos": "adverb",
+                  "meaning": "just (only)"
                 },
                 {
                   "word": "due",
@@ -22598,13 +22598,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "in"
                 },
                 {
                   "word": "biglietto",
                   "lemma": "biglietto",
                   "pos": "noun",
-                  "meaning": "note / letter"
+                  "meaning": "note"
                 }
               ]
             },
@@ -22616,8 +22616,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "particle",
-                  "meaning": "to-him / the"
+                  "pos": "pronoun",
+                  "meaning": "to him"
                 },
                 {
                   "word": "mandate",
@@ -22659,8 +22659,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "ne",
                   "lemma": "ne",
-                  "pos": "noun",
-                  "meaning": "of-it / of-them"
+                  "pos": "pronoun",
+                  "meaning": "of it"
                 },
                 {
                   "word": "dite",
@@ -22759,8 +22759,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Sol",
                   "lemma": "sol",
-                  "pos": "noun",
-                  "meaning": "only / sun"
+                  "pos": "adverb",
+                  "meaning": "just (only)"
                 },
                 {
                   "word": "due",
@@ -22791,7 +22791,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "myself"
                 },
                 {
                   "word": "vergogno",
@@ -22824,7 +22824,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "about"
                 },
                 {
                   "word": "che",
@@ -22842,7 +22842,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "about"
                 },
                 {
                   "word": "che",
@@ -22854,7 +22854,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one (impersonal)"
                 },
                 {
                   "word": "sa",
@@ -22872,14 +22872,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quick"
                 },
                 {
                   "word": "presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quick"
                 },
                 {
                   "word": "qua",
@@ -22897,7 +22897,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "biglietto",
                   "lemma": "biglietto",
                   "pos": "noun",
-                  "meaning": "note / letter"
+                  "meaning": "note"
                 }
               ]
             }
@@ -22924,13 +22924,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "biglietto",
                   "lemma": "biglietto",
                   "pos": "noun",
-                  "meaning": "note / letter"
+                  "meaning": "note"
                 },
                 {
                   "word": "eccolo",
                   "lemma": "eccolo",
-                  "pos": "noun",
-                  "meaning": "here he is / behold him"
+                  "pos": "interjection",
+                  "meaning": "here it is"
                 },
                 {
                   "word": "qua",
@@ -22974,8 +22974,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Ve",
                   "lemma": "ve",
-                  "pos": "noun",
-                  "meaning": "you / there / of it"
+                  "pos": "verb",
+                  "meaning": "look (vedi)"
                 },
                 {
                   "word": "che",
@@ -22987,7 +22987,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "bestia",
                   "lemma": "bestia",
                   "pos": "noun",
-                  "meaning": "beast / brute"
+                  "meaning": "creature (beast)"
                 }
               ]
             },
@@ -23006,13 +23006,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "maestro",
                   "lemma": "maestro",
                   "pos": "noun",
-                  "meaning": "teacher / master"
+                  "meaning": "teacher"
                 },
                 {
                   "word": "faccio",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "I do / make"
+                  "meaning": "I play (make)"
                 },
                 {
                   "word": "a",
@@ -23042,20 +23042,20 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "at"
                 },
                 {
                   "word": "cattedra",
                   "lemma": "cattedra",
                   "pos": "noun",
-                  "meaning": "desk / throne"
+                  "meaning": "lectern (professorship)"
                 },
                 {
                   "word": "costei",
@@ -23074,25 +23074,25 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "malizia",
                   "lemma": "malizia",
                   "pos": "noun",
-                  "meaning": "malice, spite / mischievousness"
+                  "meaning": "cleverness (guile)"
                 },
                 {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 },
                 {
                   "word": "dettar",
                   "lemma": "dettare",
                   "pos": "verb",
-                  "meaning": "to dictate / to dictate, to impose, to prescribe"
+                  "meaning": "dictate (teach)"
                 }
               ]
             },
@@ -23123,7 +23123,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Dei",
                   "lemma": "dei",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "gods"
                 }
               ]
             },
@@ -23154,13 +23154,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "indovinar",
                   "lemma": "indovinare",
                   "pos": "verb",
-                  "meaning": "to guess / to predict"
+                  "meaning": "figure out (guess)"
                 }
               ]
             },
@@ -23185,7 +23185,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "in"
                 },
                 {
                   "word": "momenti",
@@ -23204,7 +23204,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "parlar",
@@ -23309,7 +23309,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "solo",
                   "lemma": "solo",
                   "pos": "adverb",
-                  "meaning": "only / alone"
+                  "meaning": "alone"
                 },
                 {
                   "word": "amor",
@@ -23357,8 +23357,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "consolar",
                   "lemma": "consolare",
-                  "pos": "adjective",
-                  "meaning": "consular"
+                  "pos": "verb",
+                  "meaning": "console"
                 }
               ]
             }
@@ -23392,13 +23392,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "myself"
                 },
                 {
                   "word": "sento",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "I feel / hear"
+                  "meaning": "I feel"
                 },
                 {
                   "word": "meglio",
@@ -23416,7 +23416,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Figaro",
                   "lemma": "Figaro",
                   "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
+                  "meaning": "Figaro"
                 }
               ]
             },
@@ -23434,8 +23434,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "bravo",
                   "lemma": "bravo",
-                  "pos": "noun",
-                  "meaning": "brave / good"
+                  "pos": "adjective",
+                  "meaning": "fine"
                 },
                 {
                   "word": "giovinotto",
@@ -23511,7 +23511,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Rosina",
                   "lemma": "Rosina",
                   "pos": "noun",
-                  "meaning": "Rosina (ward of Bartolo)"
+                  "meaning": "Rosina"
                 }
               ]
             },
@@ -23523,8 +23523,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "pronoun",
+                  "meaning": "what"
                 },
                 {
                   "word": "venne",
@@ -23547,8 +23547,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "colui",
                   "lemma": "colui",
-                  "pos": "noun",
-                  "meaning": "he / that man"
+                  "pos": "pronoun",
+                  "meaning": "that fellow"
                 },
                 {
                   "word": "questa",
@@ -23579,7 +23579,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Figaro",
                   "lemma": "Figaro",
                   "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
+                  "meaning": "Figaro"
                 },
                 {
                   "word": "Non",
@@ -23777,7 +23777,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "mal",
                   "lemma": "mal",
                   "pos": "noun",
-                  "meaning": "badly / ill"
+                  "meaning": "illness"
                 },
                 {
                   "word": "della",
@@ -23788,8 +23788,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "sua",
                   "lemma": "sua",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "his"
                 },
                 {
                   "word": "figlia",
@@ -23801,7 +23801,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Marcellina",
                   "lemma": "Marcellina",
                   "pos": "noun",
-                  "meaning": "Marcellina (housekeeper)"
+                  "meaning": "Marcellina"
                 }
               ]
             }
@@ -23822,7 +23822,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Davvero",
                   "lemma": "davvero",
                   "pos": "adverb",
-                  "meaning": "truly / really"
+                  "meaning": "really"
                 },
                 {
                   "word": "Ed",
@@ -24169,20 +24169,20 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "uno",
                   "lemma": "uno",
-                  "pos": "particle",
-                  "meaning": "a / an"
+                  "pos": "pronoun",
+                  "meaning": "one"
                 },
                 {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "myself"
                 },
                 {
                   "word": "son",
                   "lemma": "son",
-                  "pos": "noun",
-                  "meaning": "am / are"
+                  "pos": "verb",
+                  "meaning": "I have"
                 },
                 {
                   "word": "servita",
@@ -24219,7 +24219,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "confetti",
                   "lemma": "confetto",
                   "pos": "noun",
-                  "meaning": "sweets / sugared almonds"
+                  "meaning": "sweets"
                 },
                 {
                   "word": "a",
@@ -24231,7 +24231,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Marcellina",
                   "lemma": "Marcellina",
                   "pos": "noun",
-                  "meaning": "Marcellina (housekeeper)"
+                  "meaning": "Marcellina"
                 }
               ]
             }
@@ -24268,7 +24268,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "penna",
                   "lemma": "penna",
                   "pos": "noun",
-                  "meaning": "pen / quill"
+                  "meaning": "quill"
                 }
               ]
             },
@@ -24280,8 +24280,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "perché",
                   "lemma": "perché",
-                  "pos": "noun",
-                  "meaning": "why / because"
+                  "pos": "adverb",
+                  "meaning": "why"
                 },
                 {
                   "word": "fu",
@@ -24293,7 +24293,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "temperata",
                   "lemma": "temperato",
                   "pos": "verb",
-                  "meaning": "temperate"
+                  "meaning": "sharpened"
                 }
               ]
             }
@@ -24333,7 +24333,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "penna",
                   "lemma": "penna",
                   "pos": "noun",
-                  "meaning": "pen / quill"
+                  "meaning": "quill"
                 }
               ]
             },
@@ -24346,13 +24346,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "disegnare",
                   "lemma": "disegnare",
                   "pos": "verb",
-                  "meaning": "to draw, outline, trace / to design, style"
+                  "meaning": "draw"
                 },
                 {
                   "word": "un",
@@ -24376,7 +24376,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "tamburo",
                   "lemma": "tamburo",
                   "pos": "noun",
-                  "meaning": "drum"
+                  "meaning": "embroidery frame"
                 }
               ]
             }
@@ -24470,7 +24470,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fraschetta",
                   "lemma": "fraschetta",
                   "pos": "noun",
-                  "meaning": "little minx / flirt"
+                  "meaning": "little minx"
                 }
               ]
             }
@@ -24489,7 +24489,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Davver",
                   "lemma": "davvero",
                   "pos": "adverb",
-                  "meaning": "truly / really (shortened poetic form)"
+                  "meaning": "really"
                 }
               ]
             }
@@ -24508,7 +24508,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Zitto",
                   "lemma": "zitto",
                   "pos": "interjection",
-                  "meaning": "quiet! / hush!"
+                  "meaning": "quiet"
                 }
               ]
             }
@@ -24545,14 +24545,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Basta",
                   "lemma": "basta",
-                  "pos": "noun",
-                  "meaning": "enough / it suffices"
+                  "pos": "interjection",
+                  "meaning": "enough"
                 },
                 {
                   "word": "così",
                   "lemma": "così",
-                  "pos": "noun",
-                  "meaning": "so / thus"
+                  "pos": "adverb",
+                  "meaning": "like that"
                 }
               ]
             }
@@ -24651,7 +24651,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sorte",
                   "lemma": "sorte",
                   "pos": "noun",
-                  "meaning": "fate / lot"
+                  "meaning": "standing (sort)"
                 }
               ],
               "grammarNote": "'To a doctor of my standing, such excuses, young lady?' Bartolo's blistering buffo patter chastising Rosina for ink on her finger."
@@ -24695,8 +24695,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "consiglio",
                   "lemma": "consiglio",
-                  "pos": "noun",
-                  "meaning": "counsel / council"
+                  "pos": "verb",
+                  "meaning": "I advise"
                 },
                 {
                   "word": "mia",
@@ -24764,7 +24764,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "confetti",
                   "lemma": "confetto",
                   "pos": "noun",
-                  "meaning": "sweets / sugared almonds"
+                  "meaning": "sweets"
                 },
                 {
                   "word": "alla",
@@ -24807,7 +24807,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "tamburo",
                   "lemma": "tamburo",
                   "pos": "noun",
-                  "meaning": "drum"
+                  "meaning": "embroidery frame"
                 }
               ]
             },
@@ -24837,8 +24837,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
-                  "meaning": "away / path"
+                  "pos": "interjection",
+                  "meaning": "come now"
                 }
               ]
             },
@@ -24851,7 +24851,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ci",
                   "lemma": "ci",
                   "pos": "pronoun",
-                  "meaning": "us / to-us / there"
+                  "meaning": "it (ci vuol: it takes)"
                 },
                 {
                   "word": "vuol",
@@ -24888,7 +24888,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "potermi",
@@ -24912,14 +24912,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Perché",
                   "lemma": "perché",
-                  "pos": "noun",
-                  "meaning": "why / because"
+                  "pos": "adverb",
+                  "meaning": "why"
                 },
                 {
                   "word": "manca",
                   "lemma": "manca",
-                  "pos": "noun",
-                  "meaning": "left hand / left"
+                  "pos": "verb",
+                  "meaning": "is missing"
                 },
                 {
                   "word": "là",
@@ -24937,7 +24937,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "foglio",
                   "lemma": "foglio",
                   "pos": "noun",
-                  "meaning": "sheet / paper"
+                  "meaning": "sheet"
                 }
               ]
             },
@@ -25011,8 +25011,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "ferma",
                   "lemma": "ferma",
-                  "pos": "noun",
-                  "meaning": "stops / firm"
+                  "pos": "adjective",
+                  "meaning": "still (stay there)"
                 },
                 {
                   "word": "là",
@@ -25073,8 +25073,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "sperate",
@@ -25111,13 +25111,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "lasci",
                   "lemma": "lasciare",
                   "pos": "verb",
-                  "meaning": "you let / leave"
+                  "meaning": "let"
                 },
                 {
                   "word": "infinocchiar",
                   "lemma": "infinocchiare",
                   "pos": "verb",
-                  "meaning": "to hoodwink, to bamboozle / to season with fennel"
+                  "meaning": "hoodwink"
                 }
               ]
             },
@@ -25129,8 +25129,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Via",
                   "lemma": "via",
-                  "pos": "noun",
-                  "meaning": "away / path"
+                  "pos": "interjection",
+                  "meaning": "come"
                 },
                 {
                   "word": "carina",
@@ -25173,7 +25173,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "perdonar",
                   "lemma": "perdonare",
                   "pos": "verb",
-                  "meaning": "to forgive, pardon, excuse / to forgive, pardon"
+                  "meaning": "forgive"
                 }
               ]
             },
@@ -25253,7 +25253,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "far",
@@ -25278,7 +25278,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "an"
                 },
                 {
                   "word": "altra",
@@ -25309,7 +25309,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Bartolo",
                   "lemma": "Bartolo",
                   "pos": "noun",
-                  "meaning": "Doctor Bartolo"
+                  "meaning": "Bartolo"
                 },
                 {
                   "word": "andrà",
@@ -25334,13 +25334,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "consegna",
                   "lemma": "consegna",
                   "pos": "noun",
-                  "meaning": "delivers / consigns"
+                  "meaning": "orders"
                 },
                 {
                   "word": "ai",
@@ -25377,13 +25377,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "modo",
                   "lemma": "modo",
                   "pos": "noun",
-                  "meaning": "way / manner"
+                  "meaning": "way"
                 },
                 {
                   "word": "far",
                   "lemma": "far",
-                  "pos": "noun",
-                  "meaning": "to do / make"
+                  "pos": "verb",
+                  "meaning": "give (make)"
                 },
                 {
                   "word": "saprà",
@@ -25444,8 +25444,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "pur",
                   "lemma": "pur",
-                  "pos": "noun",
-                  "meaning": "even / yet / alas"
+                  "pos": "adverb",
+                  "meaning": "all you like"
                 },
                 {
                   "word": "la",
@@ -25475,8 +25475,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Cospetton",
                   "lemma": "Cospetton",
-                  "pos": "noun",
-                  "meaning": "Copetton"
+                  "pos": "interjection",
+                  "meaning": "by Jove (cospettone)"
                 },
                 {
                   "word": "per",
@@ -25494,7 +25494,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "porta",
                   "lemma": "porta",
                   "pos": "noun",
-                  "meaning": "door / gate"
+                  "meaning": "door"
                 }
               ]
             },
@@ -25507,7 +25507,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "nemmen",
                   "lemma": "nemmeno",
                   "pos": "adverb",
-                  "meaning": "not even / not … either"
+                  "meaning": "not even"
                 },
                 {
                   "word": "l",
@@ -25519,7 +25519,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "aria",
                   "lemma": "aria",
                   "pos": "noun",
-                  "meaning": "air / tune"
+                  "meaning": "air"
                 },
                 {
                   "word": "entrar",
@@ -25550,7 +25550,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Rosina",
                   "lemma": "Rosina",
                   "pos": "noun",
-                  "meaning": "Rosina (ward of Bartolo)"
+                  "meaning": "Rosina"
                 },
                 {
                   "word": "innocentina",
@@ -25593,14 +25593,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "sua",
                   "lemma": "sua",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "her"
                 },
                 {
                   "word": "camera",
                   "lemma": "camera",
                   "pos": "noun",
-                  "meaning": "room / chamber"
+                  "meaning": "room"
                 },
                 {
                   "word": "serrata",
@@ -25619,13 +25619,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fin",
                   "lemma": "fino",
                   "pos": "conjunction",
-                  "meaning": "as long as / until"
+                  "meaning": "as long as"
                 },
                 {
                   "word": "ch",
                   "lemma": "ch",
-                  "pos": "noun",
-                  "meaning": "that / which"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "io",
@@ -25642,8 +25642,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "star",
                   "lemma": "star",
-                  "pos": "noun",
-                  "meaning": "to stand / stay"
+                  "pos": "verb",
+                  "meaning": "stay"
                 },
                 {
                   "word": "dovrà",
@@ -25697,7 +25697,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "camera",
                   "lemma": "camera",
                   "pos": "noun",
-                  "meaning": "room / chamber"
+                  "meaning": "room"
                 }
               ]
             },
@@ -25710,7 +25710,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "parve",
@@ -25722,13 +25722,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "sentir",
                   "lemma": "sentire",
-                  "pos": "noun",
-                  "meaning": "to feel / hear"
+                  "pos": "verb",
+                  "meaning": "hear"
                 },
                 {
                   "word": "un",
@@ -25740,7 +25740,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "mormorio",
                   "lemma": "mormorio",
                   "pos": "noun",
-                  "meaning": "murmur / rustling"
+                  "meaning": "murmur"
                 }
               ]
             },
@@ -25771,7 +25771,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "tutor",
                   "lemma": "tutore",
                   "pos": "noun",
-                  "meaning": "guardian / protector, defender"
+                  "meaning": "guardian"
                 },
                 {
                   "word": "colla",
@@ -25783,7 +25783,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "pupilla",
                   "lemma": "pupilla",
                   "pos": "noun",
-                  "meaning": "pupil / ward / maiden"
+                  "meaning": "ward"
                 }
               ]
             },
@@ -25820,13 +25820,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "ben",
                   "lemma": "ben",
                   "pos": "noun",
-                  "meaning": "well / good"
+                  "meaning": "peace (good)"
                 },
                 {
                   "word": "Queste",
@@ -25856,8 +25856,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "voglion",
@@ -25924,7 +25924,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Vengo",
                   "lemma": "venire",
                   "pos": "verb",
-                  "meaning": "I come / coming!"
+                  "meaning": "I am coming"
                 },
                 {
                   "word": "Eccì",
@@ -25935,14 +25935,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "ancora",
                   "lemma": "ancora",
-                  "pos": "noun",
-                  "meaning": "still / again / yet"
+                  "pos": "adverb",
+                  "meaning": "still"
                 },
                 {
                   "word": "dura",
                   "lemma": "dura",
-                  "pos": "noun",
-                  "meaning": "hard / harsh / lasts"
+                  "pos": "verb",
+                  "meaning": "lasts"
                 }
               ]
             },
@@ -25961,7 +25961,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "tabacco",
                   "lemma": "tabacco",
                   "pos": "noun",
-                  "meaning": "tobacco / snuff"
+                  "meaning": "snuff"
                 },
                 {
                   "word": "m",
@@ -25978,8 +25978,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "posta",
                   "lemma": "posta",
-                  "pos": "noun",
-                  "meaning": "mail, post / post office"
+                  "pos": "verb",
+                  "meaning": "put (porre)"
                 },
                 {
                   "word": "in",
@@ -25991,7 +25991,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sepoltura",
                   "lemma": "sepoltura",
                   "pos": "noun",
-                  "meaning": "burial / grave"
+                  "meaning": "grave"
                 }
               ]
             }
@@ -26025,7 +26025,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "inside"
                 },
                 {
                   "word": "casa",
@@ -26043,7 +26043,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "gente",
                   "lemma": "gente",
                   "pos": "noun",
-                  "meaning": "people / folk"
+                  "meaning": "people"
                 }
               ]
             },
@@ -26062,7 +26062,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "inside"
                 },
                 {
                   "word": "casa",
@@ -26086,7 +26086,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sente",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "feels / hears"
+                  "meaning": "hears"
                 }
               ]
             }
@@ -26118,8 +26118,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "costui",
                   "lemma": "costui",
-                  "pos": "noun",
-                  "meaning": "this fellow / this man"
+                  "pos": "pronoun",
+                  "meaning": "this fellow"
                 },
                 {
                   "word": "che",
@@ -26130,8 +26130,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "brutta",
                   "lemma": "brutta",
-                  "pos": "noun",
-                  "meaning": "ugly / bad"
+                  "pos": "adjective",
+                  "meaning": "ugly"
                 },
                 {
                   "word": "faccia",
@@ -26155,8 +26155,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "ubriaco",
                   "lemma": "ubriaco",
-                  "pos": "noun",
-                  "meaning": "drunkard / drunk"
+                  "pos": "adjective",
+                  "meaning": "drunk"
                 },
                 {
                   "word": "chi",
@@ -26193,7 +26193,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "inside"
                 },
                 {
                   "word": "casa",
@@ -26268,8 +26268,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "si",
                   "lemma": "si",
-                  "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "pos": "particle",
+                  "meaning": "yes (sì)"
                 },
                 {
                   "word": "sì",
@@ -26280,8 +26280,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "bene",
                   "lemma": "bene",
-                  "pos": "noun",
-                  "meaning": "well / good"
+                  "pos": "adverb",
+                  "meaning": "much (well)"
                 },
                 {
                   "word": "obbligato",
@@ -26306,13 +26306,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "tra",
                   "lemma": "tra",
                   "pos": "preposition",
-                  "meaning": "between / among"
+                  "meaning": "to"
                 },
                 {
                   "word": "sé",
                   "lemma": "sé",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself"
+                  "meaning": "himself"
                 }
               ]
             },
@@ -26330,8 +26330,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "costui",
                   "lemma": "costui",
-                  "pos": "noun",
-                  "meaning": "this fellow / this man"
+                  "pos": "pronoun",
+                  "meaning": "this fellow"
                 },
                 {
                   "word": "che",
@@ -26342,8 +26342,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "mai",
                   "lemma": "mai",
-                  "pos": "noun",
-                  "meaning": "never / ever"
+                  "pos": "adverb",
+                  "meaning": "ever (on earth)"
                 },
                 {
                   "word": "vorrà",
@@ -26391,8 +26391,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "poco",
                   "lemma": "poco",
-                  "pos": "noun",
-                  "meaning": "little / few"
+                  "pos": "adverb",
+                  "meaning": "moment (a little)"
                 }
               ]
             },
@@ -26422,8 +26422,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Balordo",
                   "lemma": "balordo",
-                  "pos": "adjective",
-                  "meaning": "silly, foolish, daft / unreliable"
+                  "pos": "noun",
+                  "meaning": "Blockhead"
                 }
               ]
             }
@@ -26447,8 +26447,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "balordo",
                   "lemma": "balordo",
-                  "pos": "adjective",
-                  "meaning": "silly, foolish, daft / unreliable"
+                  "pos": "noun",
+                  "meaning": "blockhead"
                 }
               ]
             }
@@ -26481,7 +26481,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Bertoldo",
                   "lemma": "bertoldo",
                   "pos": "noun",
-                  "meaning": "wily peasant / simpleton"
+                  "meaning": "Bertoldo"
                 }
               ]
             }
@@ -26506,7 +26506,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Bertoldo",
                   "lemma": "bertoldo",
                   "pos": "noun",
-                  "meaning": "wily peasant / simpleton"
+                  "meaning": "Bertoldo"
                 },
                 {
                   "word": "Eh",
@@ -26549,7 +26549,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Bartolo",
                   "lemma": "Bartolo",
                   "pos": "noun",
-                  "meaning": "Doctor Bartolo"
+                  "meaning": "Bartolo"
                 }
               ]
             }
@@ -26594,8 +26594,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "barbaro",
                   "lemma": "barbaro",
-                  "pos": "noun",
-                  "meaning": "barbarian / cruel"
+                  "pos": "adjective",
+                  "meaning": "barbarous"
                 },
                 {
                   "word": "benissimo",
@@ -26657,7 +26657,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "is (impersonal)"
                 },
                 {
                   "word": "vede",
@@ -26705,8 +26705,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "sta",
                   "lemma": "sta",
-                  "pos": "noun",
-                  "meaning": "stands / stays"
+                  "pos": "verb",
+                  "meaning": "is (stays)"
                 }
               ]
             }
@@ -26745,13 +26745,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "my (the)"
                 },
                 {
                   "word": "pazienza",
                   "lemma": "pazienza",
                   "pos": "noun",
-                  "meaning": "patience, endurance, forbearance / suffering"
+                  "meaning": "patience"
                 }
               ]
             },
@@ -26776,7 +26776,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "ci",
                   "lemma": "ci",
                   "pos": "pronoun",
-                  "meaning": "us / to-us / there"
+                  "meaning": "there (ci vorrà: will be needed)"
                 },
                 {
                   "word": "vorrà",
@@ -26800,8 +26800,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Dunque",
                   "lemma": "dunque",
-                  "pos": "noun",
-                  "meaning": "therefore / then"
+                  "pos": "adverb",
+                  "meaning": "so (then)"
                 },
                 {
                   "word": "voi",
@@ -26856,7 +26856,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "sir"
                 }
               ]
             }
@@ -26893,7 +26893,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "abbraccio",
                   "lemma": "abbraccio",
                   "pos": "noun",
-                  "meaning": "embrace, hug / brace"
+                  "meaning": "embrace"
                 }
               ]
             },
@@ -26957,14 +26957,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Sono",
                   "lemma": "sono",
-                  "pos": "noun",
-                  "meaning": "am / are"
+                  "pos": "verb",
+                  "meaning": "I am"
                 },
                 {
                   "word": "anch'io",
                   "lemma": "anch'io",
-                  "pos": "noun",
-                  "meaning": "I too / even I"
+                  "pos": "idiom",
+                  "meaning": "I too"
                 },
                 {
                   "word": "dottor",
@@ -27026,7 +27026,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "alloggio",
                   "lemma": "alloggio",
                   "pos": "noun",
-                  "meaning": "lodging, accommodation / flat, apartment"
+                  "meaning": "billeting (lodging)"
                 },
                 {
                   "word": "sul",
@@ -27038,7 +27038,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "biglietto",
                   "lemma": "biglietto",
                   "pos": "noun",
-                  "meaning": "note / letter"
+                  "meaning": "order (ticket)"
                 }
               ]
             },
@@ -27056,8 +27056,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "eccolo",
                   "lemma": "eccolo",
-                  "pos": "noun",
-                  "meaning": "here he is / behold him"
+                  "pos": "interjection",
+                  "meaning": "here it is"
                 },
                 {
                   "word": "qua",
@@ -27090,7 +27090,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "rabbia",
                   "lemma": "rabbia",
                   "pos": "noun",
-                  "meaning": "anger, chafe / rabies"
+                  "meaning": "rage"
                 },
                 {
                   "word": "e",
@@ -27156,8 +27156,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "ch",
                   "lemma": "ch",
-                  "pos": "noun",
-                  "meaning": "that / which"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "io",
@@ -27181,13 +27181,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "myself"
                 },
                 {
                   "word": "ci",
                   "lemma": "ci",
                   "pos": "pronoun",
-                  "meaning": "us / to-us / there"
+                  "meaning": "to it"
                 },
                 {
                   "word": "metto",
@@ -27211,14 +27211,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "gran",
                   "lemma": "gran",
-                  "pos": "noun",
-                  "meaning": "great / big"
+                  "pos": "adjective",
+                  "meaning": "huge (great)"
                 },
                 {
                   "word": "bestialità",
                   "lemma": "bestialità",
                   "pos": "noun",
-                  "meaning": "brutishness, bestiality, brutality / nonsense"
+                  "meaning": "foolishness (nonsense)"
                 }
               ]
             }
@@ -27325,7 +27325,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "diletto",
                   "lemma": "diletto",
                   "pos": "noun",
-                  "meaning": "delight / beloved"
+                  "meaning": "beloved"
                 }
               ]
             },
@@ -27422,7 +27422,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "tutore",
                   "lemma": "tutore",
                   "pos": "noun",
-                  "meaning": "guardian / protector, defender"
+                  "meaning": "guardian"
                 }
               ]
             },
@@ -27440,8 +27440,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "mai",
                   "lemma": "mai",
-                  "pos": "noun",
-                  "meaning": "never / ever"
+                  "pos": "adverb",
+                  "meaning": "ever (on earth)"
                 },
                 {
                   "word": "faranno",
@@ -27480,7 +27480,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Rosina",
                   "lemma": "Rosina",
                   "pos": "noun",
-                  "meaning": "Rosina (ward of Bartolo)"
+                  "meaning": "Rosina"
                 },
                 {
                   "word": "or",
@@ -27497,8 +27497,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "contento",
                   "lemma": "contento",
-                  "pos": "noun",
-                  "meaning": "glad / contented"
+                  "pos": "adjective",
+                  "meaning": "happy"
                 }
               ]
             }
@@ -27531,7 +27531,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "guarda",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "look! / he looks"
+                  "meaning": "looks at"
                 },
                 {
                   "word": "e",
@@ -27615,7 +27615,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sento",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "I feel / hear"
+                  "meaning": "I hear"
                 }
               ]
             },
@@ -27691,14 +27691,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quick"
                 },
                 {
                   "word": "presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quick"
                 },
                 {
                   "word": "andate",
@@ -27765,20 +27765,20 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quick"
                 },
                 {
                   "word": "presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quick"
                 },
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
-                  "meaning": "away / path"
+                  "pos": "adverb",
+                  "meaning": "out (away)"
                 },
                 {
                   "word": "di",
@@ -27821,13 +27821,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "vengo",
                   "lemma": "venire",
                   "pos": "verb",
-                  "meaning": "I come / coming!"
+                  "meaning": "I am coming"
                 },
                 {
                   "word": "anch'io",
                   "lemma": "anch'io",
-                  "pos": "noun",
-                  "meaning": "I too / even I"
+                  "pos": "idiom",
+                  "meaning": "I too"
                 }
               ]
             }
@@ -27883,7 +27883,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "In",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "to"
                 },
                 {
                   "word": "caserma",
@@ -27932,7 +27932,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "In",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "to"
                 },
                 {
                   "word": "caserma",
@@ -27944,7 +27944,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "bagattella",
                   "lemma": "bagattella",
                   "pos": "noun",
-                  "meaning": "trifle / bagatelle"
+                  "meaning": "nonsense (trifle)"
                 }
               ]
             }
@@ -28001,7 +28001,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Olà",
                   "lemma": "olà",
                   "pos": "interjection",
-                  "meaning": "hallo! / hey!"
+                  "meaning": "hey there"
                 },
                 {
                   "word": "cospetto",
@@ -28027,8 +28027,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Dunque",
                   "lemma": "dunque",
-                  "pos": "noun",
-                  "meaning": "therefore / then"
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "vado",
@@ -28067,7 +28067,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "sir"
                 }
               ]
             },
@@ -28092,7 +28092,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "alloggio",
                   "lemma": "alloggio",
                   "pos": "noun",
-                  "meaning": "lodging, accommodation / flat, apartment"
+                  "meaning": "billet (lodging)"
                 },
                 {
                   "word": "non",
@@ -28104,13 +28104,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 },
                 {
                   "word": "star",
                   "lemma": "star",
-                  "pos": "noun",
-                  "meaning": "to stand / stay"
+                  "pos": "verb",
+                  "meaning": "stay"
                 }
               ]
             }
@@ -28178,7 +28178,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "replica",
                   "lemma": "replica",
                   "pos": "noun",
-                  "meaning": "reply, answer / objection"
+                  "meaning": "arguing (objection)"
                 }
               ]
             },
@@ -28282,7 +28282,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "one"
                 },
                 {
                   "word": "momento",
@@ -28370,7 +28370,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "deh",
                   "lemma": "deh",
                   "pos": "interjection",
-                  "meaning": "pray! / ah! / alas!"
+                  "meaning": "please (pray)"
                 },
                 {
                   "word": "prendete",
@@ -28395,7 +28395,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Ohimè",
                   "lemma": "ohimè",
                   "pos": "interjection",
-                  "meaning": "oh dear! / oops!"
+                  "meaning": "oh no"
                 },
                 {
                   "word": "ci",
@@ -28407,7 +28407,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "guarda",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "look! / he looks"
+                  "meaning": "is watching"
                 }
               ]
             },
@@ -28459,7 +28459,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sento",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "I feel / hear"
+                  "meaning": "I feel"
                 },
                 {
                   "word": "addosso",
@@ -28596,8 +28596,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "interjection",
+                  "meaning": "here it is"
                 },
                 {
                   "word": "qua",
@@ -28622,13 +28622,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "these"
                 },
                 {
                   "word": "presente",
                   "lemma": "presente",
-                  "pos": "adjective",
-                  "meaning": "present / this"
+                  "pos": "noun",
+                  "meaning": "present letter (certificate)"
                 }
               ]
             },
@@ -28653,13 +28653,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Bartolo",
                   "lemma": "Bartolo",
                   "pos": "noun",
-                  "meaning": "Doctor Bartolo"
+                  "meaning": "Bartolo"
                 },
                 {
                   "word": "etcetera",
                   "lemma": "eccetera",
                   "pos": "adverb",
-                  "meaning": "et cetera / and so forth"
+                  "meaning": "et cetera"
                 }
               ]
             },
@@ -28748,13 +28748,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "seccar",
                   "lemma": "seccar",
-                  "pos": "noun",
-                  "meaning": "dry"
+                  "pos": "verb",
+                  "meaning": "bother"
                 }
               ]
             }
@@ -28779,7 +28779,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fa",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "does / makes"
+                  "meaning": "are you doing"
                 },
                 {
                   "word": "signor",
@@ -28816,7 +28816,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Zitto",
                   "lemma": "zitto",
                   "pos": "interjection",
-                  "meaning": "quiet! / hush!"
+                  "meaning": "quiet"
                 },
                 {
                   "word": "là",
@@ -28834,7 +28834,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "somaro",
                   "lemma": "somaro",
                   "pos": "noun",
-                  "meaning": "donkey / ass"
+                  "meaning": "jackass (donkey)"
                 }
               ]
             },
@@ -28859,7 +28859,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "alloggio",
                   "lemma": "alloggio",
                   "pos": "noun",
-                  "meaning": "lodging, accommodation / flat, apartment"
+                  "meaning": "billet (lodging)"
                 },
                 {
                   "word": "è",
@@ -28902,7 +28902,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "alloggio",
                   "lemma": "alloggio",
                   "pos": "noun",
-                  "meaning": "lodging, accommodation / flat, apartment"
+                  "meaning": "billet (lodging)"
                 },
                 {
                   "word": "qui",
@@ -28919,8 +28919,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "star",
                   "lemma": "star",
-                  "pos": "noun",
-                  "meaning": "to stand / stay"
+                  "pos": "verb",
+                  "meaning": "stay"
                 }
               ]
             }
@@ -28969,8 +28969,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "sicuro",
                   "lemma": "sicuro",
-                  "pos": "noun",
-                  "meaning": "sure / safe"
+                  "pos": "adverb",
+                  "meaning": "certainly"
                 }
               ]
             }
@@ -29003,7 +29003,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "stufo",
                   "lemma": "stufo",
                   "pos": "adjective",
-                  "meaning": "sick, fed up, tired / stuffed"
+                  "meaning": "fed up"
                 },
                 {
                   "word": "mio",
@@ -29027,8 +29027,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quickly"
                 },
                 {
                   "word": "fuori",
@@ -29058,7 +29058,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "bastone",
                   "lemma": "bastone",
                   "pos": "noun",
-                  "meaning": "stick / staff"
+                  "meaning": "stick"
                 }
               ]
             },
@@ -29070,14 +29070,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "pos": "pronoun",
+                  "meaning": "you (him)"
                 },
                 {
                   "word": "farà",
                   "lemma": "farà",
-                  "pos": "noun",
-                  "meaning": "will do / make"
+                  "pos": "verb",
+                  "meaning": "will make"
                 },
                 {
                   "word": "di",
@@ -29095,7 +29095,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "sloggiar",
                   "lemma": "sloggiare",
                   "pos": "verb",
-                  "meaning": "to dislodge, to evict / to move out, to vacate"
+                  "meaning": "clear out"
                 }
               ]
             }
@@ -29115,8 +29115,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Dunque",
                   "lemma": "dunque",
-                  "pos": "noun",
-                  "meaning": "therefore / then"
+                  "pos": "adverb",
+                  "meaning": "so (then)"
                 },
                 {
                   "word": "lei",
@@ -29152,8 +29152,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Ben",
                   "lemma": "ben",
-                  "pos": "noun",
-                  "meaning": "well / good"
+                  "pos": "interjection",
+                  "meaning": "fine"
                 },
                 {
                   "word": "Battaglia",
@@ -29226,8 +29226,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Ve",
                   "lemma": "ve",
-                  "pos": "noun",
-                  "meaning": "you / there / of it"
+                  "pos": "pronoun",
+                  "meaning": "to you"
                 },
                 {
                   "word": "la",
@@ -29355,8 +29355,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "giù",
                   "lemma": "giù",
-                  "pos": "noun",
-                  "meaning": "down / below"
+                  "pos": "adverb",
+                  "meaning": "down"
                 },
                 {
                   "word": "il",
@@ -29368,7 +29368,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fazzoletto",
                   "lemma": "fazzoletto",
                   "pos": "noun",
-                  "meaning": "handkerchief, square / neckerchief"
+                  "meaning": "handkerchief"
                 }
               ]
             },
@@ -29387,7 +29387,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "gli",
                   "lemma": "gli",
                   "pos": "particle",
-                  "meaning": "to-him / the"
+                  "meaning": "the"
                 },
                 {
                   "word": "amici",
@@ -29399,13 +29399,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "stan",
                   "lemma": "stare",
                   "pos": "verb",
-                  "meaning": "are / stand"
+                  "meaning": "are (stanno)"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "over"
                 },
                 {
                   "word": "qua",
@@ -29442,14 +29442,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Ferma",
                   "lemma": "ferma",
-                  "pos": "noun",
-                  "meaning": "stops / firm"
+                  "pos": "verb",
+                  "meaning": "stop"
                 },
                 {
                   "word": "ferma",
                   "lemma": "ferma",
-                  "pos": "noun",
-                  "meaning": "stops / firm"
+                  "pos": "verb",
+                  "meaning": "stop"
                 }
               ]
             }
@@ -29554,7 +29554,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "ricetta",
                   "lemma": "ricetta",
                   "pos": "noun",
-                  "meaning": "prescription, script / recipe"
+                  "meaning": "prescription"
                 }
               ]
             },
@@ -29579,7 +29579,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "biglietto",
                   "lemma": "biglietto",
                   "pos": "noun",
-                  "meaning": "note / letter"
+                  "meaning": "note"
                 },
                 {
                   "word": "è",
@@ -29597,7 +29597,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "dovere",
                   "lemma": "dovere",
                   "pos": "noun",
-                  "meaning": "must / to have to"
+                  "meaning": "duty"
                 }
               ]
             },
@@ -29622,7 +29622,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "perdonar",
                   "lemma": "perdonare",
                   "pos": "verb",
-                  "meaning": "to forgive, pardon, excuse / to forgive, pardon"
+                  "meaning": "forgive"
                 }
               ]
             }
@@ -29642,14 +29642,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Grazie",
                   "lemma": "grazie",
-                  "pos": "noun",
-                  "meaning": "thanks / thank you"
+                  "pos": "interjection",
+                  "meaning": "thank you"
                 },
                 {
                   "word": "grazie",
                   "lemma": "grazie",
-                  "pos": "noun",
-                  "meaning": "thanks / thank you"
+                  "pos": "interjection",
+                  "meaning": "thank you"
                 }
               ]
             }
@@ -29669,14 +29669,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Grazie",
                   "lemma": "grazie",
-                  "pos": "noun",
-                  "meaning": "thanks / thank you"
+                  "pos": "interjection",
+                  "meaning": "thank you"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "corno",
@@ -29707,7 +29707,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "foglio",
                   "lemma": "foglio",
                   "pos": "noun",
-                  "meaning": "sheet / paper"
+                  "meaning": "paper (sheet)"
                 },
                 {
                   "word": "impertinente",
@@ -29743,8 +29743,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quickly"
                 },
                 {
                   "word": "qua",
@@ -29783,7 +29783,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "foglio",
                   "lemma": "foglio",
                   "pos": "noun",
-                  "meaning": "sheet / paper"
+                  "meaning": "paper (sheet)"
                 },
                 {
                   "word": "che",
@@ -29808,13 +29808,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "by"
                 },
                 {
                   "word": "azzardo",
                   "lemma": "azzardo",
                   "pos": "noun",
-                  "meaning": "hazard, risk / chance"
+                  "meaning": "chance"
                 },
                 {
                   "word": "m",
@@ -29851,13 +29851,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "lista",
                   "lemma": "lista",
                   "pos": "noun",
-                  "meaning": "list, pile / strip, stripe"
+                  "meaning": "list"
                 },
                 {
                   "word": "del",
@@ -29894,13 +29894,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fraschetta",
                   "lemma": "fraschetta",
                   "pos": "noun",
-                  "meaning": "little minx / flirt"
+                  "meaning": "little minx"
                 },
                 {
                   "word": "Presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quickly"
                 },
                 {
                   "word": "qua",
@@ -29949,7 +29949,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "abbaglio",
                   "lemma": "abbaglio",
                   "pos": "noun",
-                  "meaning": "dazzle / optical illusion"
+                  "meaning": "mistake"
                 }
               ]
             },
@@ -29968,13 +29968,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "lista",
                   "lemma": "lista",
                   "pos": "noun",
-                  "meaning": "list, pile / strip, stripe"
+                  "meaning": "list"
                 },
                 {
                   "word": "son",
@@ -29986,13 +29986,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "stucco",
                   "lemma": "stucco",
                   "pos": "noun",
-                  "meaning": "stucco / putty"
+                  "meaning": "stucco (dumbfounded)"
                 }
               ]
             },
@@ -30029,7 +30029,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "mammalucco",
                   "lemma": "mammalucco",
                   "pos": "noun",
-                  "meaning": "mameluke / fool"
+                  "meaning": "blockhead"
                 }
               ]
             },
@@ -30053,14 +30053,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "gran",
                   "lemma": "gran",
-                  "pos": "noun",
-                  "meaning": "great / big"
+                  "pos": "adjective",
+                  "meaning": "huge (great)"
                 },
                 {
                   "word": "bestialità",
                   "lemma": "bestialità",
                   "pos": "noun",
-                  "meaning": "brutishness, bestiality, brutality / nonsense"
+                  "meaning": "stupidity (nonsense)"
                 }
               ]
             }
@@ -30080,14 +30080,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Bravo",
                   "lemma": "bravo",
-                  "pos": "noun",
-                  "meaning": "brave / good"
+                  "pos": "interjection",
+                  "meaning": "bravo"
                 },
                 {
                   "word": "bravo",
                   "lemma": "bravo",
-                  "pos": "noun",
-                  "meaning": "brave / good"
+                  "pos": "interjection",
+                  "meaning": "bravo"
                 },
                 {
                   "word": "il",
@@ -30099,7 +30099,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "mammalucco",
                   "lemma": "mammalucco",
                   "pos": "noun",
-                  "meaning": "mameluke / fool"
+                  "meaning": "blockhead"
                 }
               ]
             },
@@ -30181,7 +30181,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "gente",
                   "lemma": "gente",
                   "pos": "noun",
-                  "meaning": "people / folk"
+                  "meaning": "people"
                 }
               ]
             },
@@ -30212,13 +30212,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "stucco",
                   "lemma": "stucco",
                   "pos": "noun",
-                  "meaning": "stucco / putty"
+                  "meaning": "stucco (dumbfounded)"
                 }
               ]
             },
@@ -30254,8 +30254,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "sta",
                   "lemma": "sta",
-                  "pos": "noun",
-                  "meaning": "stands / stays"
+                  "pos": "verb",
+                  "meaning": "is (going on)"
                 }
               ]
             }
@@ -30275,8 +30275,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "interjection",
+                  "meaning": "here"
                 },
                 {
                   "word": "qua",
@@ -30426,13 +30426,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Rosina",
                   "lemma": "Rosina",
                   "pos": "noun",
-                  "meaning": "Rosina (ward of Bartolo)"
+                  "meaning": "Rosina"
                 },
                 {
                   "word": "poverina",
                   "lemma": "poverino",
                   "pos": "noun",
-                  "meaning": "female equivalent of poverino"
+                  "meaning": "poor girl"
                 }
               ]
             }
@@ -30489,7 +30489,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fatto",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "done / made"
+                  "meaning": "done"
                 }
               ]
             }
@@ -30553,13 +30553,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "canaglia",
                   "lemma": "canaglia",
                   "pos": "noun",
-                  "meaning": "scoundrel, rogue / canaille"
+                  "meaning": "scoundrel"
                 },
                 {
                   "word": "traditore",
                   "lemma": "traditore",
                   "pos": "noun",
-                  "meaning": "traitor / adulterer"
+                  "meaning": "traitor"
                 }
               ]
             }
@@ -30579,8 +30579,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Via",
                   "lemma": "via",
-                  "pos": "noun",
-                  "meaning": "away / path"
+                  "pos": "interjection",
+                  "meaning": "come"
                 },
                 {
                   "word": "fermatevi",
@@ -30592,7 +30592,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "sir"
                 }
               ]
             }
@@ -30650,7 +30650,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Gente",
                   "lemma": "gente",
                   "pos": "noun",
-                  "meaning": "people / folk"
+                  "meaning": "people"
                 },
                 {
                   "word": "Aiuto",
@@ -30667,8 +30667,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "pos": "pronoun",
+                  "meaning": "him"
                 }
               ]
             }
@@ -30706,7 +30706,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Gente",
                   "lemma": "gente",
                   "pos": "noun",
-                  "meaning": "people / folk"
+                  "meaning": "people"
                 },
                 {
                   "word": "Aiuto",
@@ -30753,8 +30753,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Alto",
                   "lemma": "alto",
-                  "pos": "noun",
-                  "meaning": "tall / high"
+                  "pos": "interjection",
+                  "meaning": "halt (alto là)"
                 },
                 {
                   "word": "là",
@@ -30823,7 +30823,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "chiasso",
                   "lemma": "chiasso",
                   "pos": "noun",
-                  "meaning": "racket / uproar / noise"
+                  "meaning": "racket"
                 },
                 {
                   "word": "è",
@@ -30854,7 +30854,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Dei",
                   "lemma": "dei",
                   "pos": "noun",
-                  "meaning": "of-the"
+                  "meaning": "gods"
                 }
               ]
             },
@@ -30879,7 +30879,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "strada",
                   "lemma": "strada",
                   "pos": "noun",
-                  "meaning": "road / street"
+                  "meaning": "street"
                 }
               ]
             },
@@ -30928,8 +30928,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "radunata",
                   "lemma": "radunata",
-                  "pos": "noun",
-                  "meaning": "muster"
+                  "pos": "verb",
+                  "meaning": "gathered"
                 }
               ]
             },
@@ -30941,8 +30941,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "mezza",
                   "lemma": "mezza",
-                  "pos": "noun",
-                  "meaning": "half-hour / half past , especially 12:30"
+                  "pos": "adjective",
+                  "meaning": "half"
                 },
                 {
                   "word": "città",
@@ -31088,8 +31088,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "disgraziato",
                   "lemma": "disgraziato",
-                  "pos": "adjective",
-                  "meaning": "poor, wretched / unfortunate, unlucky"
+                  "pos": "noun",
+                  "meaning": "wretch"
                 }
               ]
             }
@@ -31155,14 +31155,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "porti",
                   "lemma": "porti",
-                  "pos": "noun",
-                  "meaning": "bringest"
+                  "pos": "verb",
+                  "meaning": "show (bring)"
                 },
                 {
                   "word": "rispetto",
                   "lemma": "rispetto",
                   "pos": "noun",
-                  "meaning": "respect, deference / adherence"
+                  "meaning": "respect"
                 }
               ]
             },
@@ -31187,7 +31187,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fusto",
                   "lemma": "fusto",
                   "pos": "noun",
-                  "meaning": "trunk / stem / body"
+                  "meaning": "cudgel (stick)"
                 }
               ]
             },
@@ -31231,7 +31231,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "creanza",
@@ -31269,7 +31269,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "sir"
                 },
                 {
                   "word": "giudizio",
@@ -31321,7 +31321,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "scimmiotto",
                   "lemma": "scimmiotto",
                   "pos": "noun",
-                  "meaning": "small or young monkey / friend, pal"
+                  "meaning": "little ape"
                 }
               ]
             }
@@ -31348,7 +31348,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "malnato",
                   "lemma": "malnato",
                   "pos": "adjective",
-                  "meaning": "of low birth / wretched"
+                  "meaning": "base-born"
                 }
               ]
             }
@@ -31369,7 +31369,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Zitto",
                   "lemma": "zitto",
                   "pos": "interjection",
-                  "meaning": "quiet! / hush!"
+                  "meaning": "quiet"
                 },
                 {
                   "word": "dottore",
@@ -31400,7 +31400,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "gridare",
                   "lemma": "gridare",
                   "pos": "verb",
-                  "meaning": "to shout or cry / to scream or yell"
+                  "meaning": "shout"
                 }
               ]
             }
@@ -31421,13 +31421,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Fermo",
                   "lemma": "fermo",
                   "pos": "adjective",
-                  "meaning": "still / firm"
+                  "meaning": "stop (still)"
                 },
                 {
                   "word": "signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "sir"
                 }
               ]
             }
@@ -31471,7 +31471,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Fate",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "you do / make"
+                  "meaning": "be (keep)"
                 },
                 {
                   "word": "silenzio",
@@ -31584,8 +31584,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "someone (for)"
                 },
                 {
                   "word": "battono",
@@ -31609,8 +31609,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "mai",
                   "lemma": "mai",
-                  "pos": "noun",
-                  "meaning": "never / ever"
+                  "pos": "adverb",
+                  "meaning": "ever (on earth)"
                 },
                 {
                   "word": "sarà",
@@ -31668,7 +31668,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "forza",
                   "lemma": "forza",
                   "pos": "noun",
-                  "meaning": "force / strength"
+                  "meaning": "police (force)"
                 }
               ]
             },
@@ -31712,7 +31712,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "forza",
                   "lemma": "forza",
                   "pos": "noun",
-                  "meaning": "force / strength"
+                  "meaning": "police (force)"
                 },
                 {
                   "word": "Oh",
@@ -31870,7 +31870,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "himself"
                 },
                 {
                   "word": "mova",
@@ -31907,13 +31907,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "is (impersonal)"
                 },
                 {
                   "word": "fa",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "does / makes"
+                  "meaning": "going on"
                 }
               ]
             },
@@ -31932,7 +31932,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "chiasso",
                   "lemma": "chiasso",
                   "pos": "noun",
-                  "meaning": "racket / uproar / noise"
+                  "meaning": "racket"
                 },
                 {
                   "word": "d",
@@ -31943,8 +31943,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "onde",
                   "lemma": "onde",
-                  "pos": "noun",
-                  "meaning": "waves"
+                  "pos": "adverb",
+                  "meaning": "where (d'onde)"
                 },
                 {
                   "word": "è",
@@ -31975,13 +31975,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "cagione",
                   "lemma": "cagione",
                   "pos": "noun",
-                  "meaning": "cause, reason / guilt"
+                  "meaning": "reason (cause)"
                 },
                 {
                   "word": "presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quickly"
                 },
                 {
                   "word": "qua",
@@ -32012,7 +32012,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "bestia",
                   "lemma": "bestia",
                   "pos": "noun",
-                  "meaning": "beast / brute"
+                  "meaning": "brute (beast)"
                 },
                 {
                   "word": "di",
@@ -32104,7 +32104,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "lord"
                 }
               ]
             },
@@ -32123,19 +32123,19 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "chiasso",
                   "lemma": "chiasso",
                   "pos": "noun",
-                  "meaning": "racket / uproar / noise"
+                  "meaning": "uproar"
                 },
                 {
                   "word": "ad",
                   "lemma": "ad",
-                  "pos": "noun",
-                  "meaning": "to / at"
+                  "pos": "preposition",
+                  "meaning": "to"
                 },
                 {
                   "word": "acquetare",
                   "lemma": "acquetare",
                   "pos": "verb",
-                  "meaning": "water down"
+                  "meaning": "quiet (calm)"
                 }
               ]
             }
@@ -32154,7 +32154,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Fa",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "does / makes"
+                  "meaning": "is making"
                 },
                 {
                   "word": "un",
@@ -32172,7 +32172,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "rumore",
@@ -32228,13 +32228,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "In",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "alloggio",
                   "lemma": "alloggio",
                   "pos": "noun",
-                  "meaning": "lodging, accommodation / flat, apartment"
+                  "meaning": "billet (lodging)"
                 },
                 {
                   "word": "quel",
@@ -32283,7 +32283,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "accettare",
                   "lemma": "accettare",
                   "pos": "verb",
-                  "meaning": "to accept, to admit / to go along with"
+                  "meaning": "accept"
                 }
               ]
             }
@@ -32327,7 +32327,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "effetto",
                   "lemma": "effetto",
                   "pos": "noun",
-                  "meaning": "effect / appearance, show"
+                  "meaning": "effect"
                 },
                 {
                   "word": "fu",
@@ -32371,8 +32371,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "inteso",
                   "lemma": "inteso",
-                  "pos": "noun",
-                  "meaning": "understood / heard"
+                  "pos": "verb",
+                  "meaning": "understood"
                 }
               ]
             },
@@ -32397,13 +32397,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "under"
                 },
                 {
                   "word": "arresto",
                   "lemma": "arresto",
                   "pos": "noun",
-                  "meaning": "arrest / stop, standstill"
+                  "meaning": "arrest"
                 }
               ]
             },
@@ -32421,8 +32421,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quickly"
                 }
               ]
             },
@@ -32434,8 +32434,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
-                  "meaning": "away / path"
+                  "pos": "adverb",
+                  "meaning": "out (away)"
                 },
                 {
                   "word": "di",
@@ -32472,13 +32472,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "under"
                 },
                 {
                   "word": "arresto",
                   "lemma": "arresto",
                   "pos": "noun",
-                  "meaning": "arrest / stop, standstill"
+                  "meaning": "arrest"
                 }
               ]
             },
@@ -32497,7 +32497,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "olà",
                   "lemma": "olà",
                   "pos": "interjection",
-                  "meaning": "hallo! / hey!"
+                  "meaning": "hey there"
                 }
               ]
             },
@@ -32516,7 +32516,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "gesto",
                   "lemma": "gesto",
                   "pos": "noun",
-                  "meaning": "gesture, an act / gesture, a sign, a movement"
+                  "meaning": "gesture"
                 },
                 {
                   "word": "autorevole",
@@ -32552,7 +32552,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "themselves"
                 },
                 {
                   "word": "arrestano",
@@ -32599,8 +32599,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "particle",
-                  "meaning": "to-him / the"
+                  "pos": "pronoun",
+                  "meaning": "to him"
                 },
                 {
                   "word": "a",
@@ -32618,13 +32618,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "foglio",
                   "lemma": "foglio",
                   "pos": "noun",
-                  "meaning": "sheet / paper"
+                  "meaning": "paper"
                 },
                 {
                   "word": "l",
@@ -32641,8 +32641,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "resta",
                   "lemma": "resta",
-                  "pos": "noun",
-                  "meaning": "remains / stays"
+                  "pos": "verb",
+                  "meaning": "is (remains)"
                 },
                 {
                   "word": "sorpreso",
@@ -32654,7 +32654,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "vuol",
                   "lemma": "volere",
                   "pos": "verb",
-                  "meaning": "tries / wants"
+                  "meaning": "tries (wants)"
                 },
                 {
                   "word": "fargli",
@@ -32666,7 +32666,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "inchino",
@@ -32690,13 +32690,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Conte",
                   "lemma": "conte",
                   "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
+                  "meaning": "Count"
                 },
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "pos": "pronoun",
+                  "meaning": "him"
                 },
                 {
                   "word": "trattiene",
@@ -32733,7 +32733,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "cenno",
                   "lemma": "cenno",
                   "pos": "noun",
-                  "meaning": "nod / sign / gesture"
+                  "meaning": "signal (motion)"
                 },
                 {
                   "word": "ai",
@@ -32757,7 +32757,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "themselves"
                 },
                 {
                   "word": "ritirano",
@@ -32798,14 +32798,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "stesso",
                   "lemma": "stesso",
-                  "pos": "noun",
-                  "meaning": "same / self"
+                  "pos": "adjective",
+                  "meaning": "same"
                 },
                 {
                   "word": "Quadro",
                   "lemma": "quadro",
                   "pos": "noun",
-                  "meaning": "painting / act (tableau)"
+                  "meaning": "tableau"
                 },
                 {
                   "word": "di",
@@ -32817,7 +32817,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "stupore",
                   "lemma": "stupore",
                   "pos": "noun",
-                  "meaning": "amazement, astonishment / stupor"
+                  "meaning": "astonishment"
                 }
               ]
             }
@@ -32847,8 +32847,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "immobile",
                   "lemma": "immobile",
-                  "pos": "noun",
-                  "meaning": "motionless / still"
+                  "pos": "adjective",
+                  "meaning": "motionless"
                 }
               ]
             },
@@ -32886,7 +32886,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fiato",
                   "lemma": "fiato",
                   "pos": "noun",
-                  "meaning": "breath / wind instrument"
+                  "meaning": "breath"
                 },
                 {
                   "word": "non",
@@ -32898,7 +32898,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "restami",
                   "lemma": "resta",
                   "pos": "verb",
-                  "meaning": "awn, ear (mi: me)"
+                  "meaning": "remains to me"
                 }
               ]
             },
@@ -32911,7 +32911,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "respirar",
@@ -32947,8 +32947,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "immobile",
                   "lemma": "immobile",
-                  "pos": "noun",
-                  "meaning": "motionless / still"
+                  "pos": "adjective",
+                  "meaning": "motionless"
                 }
               ]
             },
@@ -32986,7 +32986,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fiato",
                   "lemma": "fiato",
                   "pos": "noun",
-                  "meaning": "breath / wind instrument"
+                  "meaning": "breath"
                 },
                 {
                   "word": "non",
@@ -33011,7 +33011,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "respirar",
@@ -33038,19 +33038,19 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Guarda",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "look! / he looks"
+                  "meaning": "look at"
                 },
                 {
                   "word": "Don",
                   "lemma": "don",
                   "pos": "noun",
-                  "meaning": "Father / A title of respect to a man : sir"
+                  "meaning": "Don"
                 },
                 {
                   "word": "Bartolo",
                   "lemma": "Bartolo",
                   "pos": "noun",
-                  "meaning": "Doctor Bartolo"
+                  "meaning": "Bartolo"
                 }
               ]
             },
@@ -33118,14 +33118,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "sto",
                   "lemma": "sto",
-                  "pos": "noun",
-                  "meaning": "stand / am"
+                  "pos": "verb",
+                  "meaning": "I am"
                 },
                 {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "about to"
                 },
                 {
                   "word": "crepar",
@@ -33177,7 +33177,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Zitto",
                   "lemma": "zitto",
                   "pos": "interjection",
-                  "meaning": "quiet! / hush!"
+                  "meaning": "quiet"
                 },
                 {
                   "word": "tu",
@@ -33437,8 +33437,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "poi",
                   "lemma": "poi",
-                  "pos": "noun",
-                  "meaning": "then / later"
+                  "pos": "adverb",
+                  "meaning": "then"
                 }
               ]
             }
@@ -33475,8 +33475,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "Vada",
                   "lemma": "vada",
-                  "pos": "noun",
-                  "meaning": "may go / let him go"
+                  "pos": "verb",
+                  "meaning": "let go"
                 },
                 {
                   "word": "ognun",
@@ -33494,13 +33494,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fatti",
                   "lemma": "fatti",
                   "pos": "noun",
-                  "meaning": "facts"
+                  "meaning": "business (affairs)"
                 },
                 {
                   "word": "suoi",
                   "lemma": "suoi",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "their (own)"
                 }
               ]
             },
@@ -33513,7 +33513,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "let us (impersonal)"
                 },
                 {
                   "word": "finisca",
@@ -33569,25 +33569,25 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Zitto",
                   "lemma": "zitto",
                   "pos": "interjection",
-                  "meaning": "quiet! / hush!"
+                  "meaning": "quiet"
                 },
                 {
                   "word": "su",
                   "lemma": "su",
-                  "pos": "preposition",
-                  "meaning": "on / upon"
+                  "pos": "adverb",
+                  "meaning": "up"
                 },
                 {
                   "word": "Zitto",
                   "lemma": "zitto",
                   "pos": "interjection",
-                  "meaning": "quiet! / hush!"
+                  "meaning": "quiet"
                 },
                 {
                   "word": "giù",
                   "lemma": "giù",
-                  "pos": "noun",
-                  "meaning": "down / below"
+                  "pos": "adverb",
+                  "meaning": "down"
                 }
               ]
             }
@@ -33606,13 +33606,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "par",
                   "lemma": "par",
-                  "pos": "preposition",
-                  "meaning": "seems / appears / equal"
+                  "pos": "verb",
+                  "meaning": "seems (pare)"
                 },
                 {
                   "word": "d",
@@ -33636,7 +33636,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "testa",
@@ -33673,7 +33673,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fucina",
                   "lemma": "fucina",
                   "pos": "noun",
-                  "meaning": "forge / hotbed, breeding ground"
+                  "meaning": "forge"
                 }
               ]
             },
@@ -33703,8 +33703,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "mai",
                   "lemma": "mai",
-                  "pos": "noun",
-                  "meaning": "never / ever"
+                  "pos": "adverb",
+                  "meaning": "never"
                 },
                 {
                   "word": "non",
@@ -33715,8 +33715,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "resta",
                   "lemma": "resta",
-                  "pos": "noun",
-                  "meaning": "remains / stays"
+                  "pos": "verb",
+                  "meaning": "stops (remains)"
                 }
               ]
             },
@@ -33760,7 +33760,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "importuno",
                   "lemma": "importuno",
                   "pos": "adjective",
-                  "meaning": "annoying, troublesome, tiresome / inopportune"
+                  "meaning": "annoying"
                 },
                 {
                   "word": "strepitar",
@@ -33816,7 +33816,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "martello",
                   "lemma": "martello",
                   "pos": "noun",
-                  "meaning": "hammer / hammer"
+                  "meaning": "hammer"
                 }
               ]
             },
@@ -33829,7 +33829,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "fa",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "does / makes"
+                  "meaning": "makes"
                 },
                 {
                   "word": "con",
@@ -33840,14 +33840,14 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "barbara",
                   "lemma": "barbara",
-                  "pos": "noun",
-                  "meaning": "a female given name, equivalent to English Barbara"
+                  "pos": "adjective",
+                  "meaning": "barbarous"
                 },
                 {
                   "word": "armonia",
                   "lemma": "armonia",
                   "pos": "noun",
-                  "meaning": "harmony / harmony"
+                  "meaning": "harmony"
                 }
               ]
             },
@@ -33872,7 +33872,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "volte",
                   "lemma": "volte",
                   "pos": "noun",
-                  "meaning": "times"
+                  "meaning": "vaults"
                 },
                 {
                   "word": "rimbombar",
@@ -33959,13 +33959,13 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself"
                 },
                 {
                   "word": "confonde",
                   "lemma": "confonde",
-                  "pos": "noun",
-                  "meaning": "confounds / confuses"
+                  "pos": "verb",
+                  "meaning": "gets confused"
                 }
               ]
             },
@@ -33978,7 +33978,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself"
                 },
                 {
                   "word": "riduce",
@@ -33989,8 +33989,8 @@ export const barbiereDiSivigliaAct1: Act = {
                 {
                   "word": "ad",
                   "lemma": "ad",
-                  "pos": "noun",
-                  "meaning": "to / at"
+                  "pos": "preposition",
+                  "meaning": "to"
                 },
                 {
                   "word": "impazzar",

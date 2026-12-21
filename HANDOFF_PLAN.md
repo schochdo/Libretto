@@ -126,7 +126,7 @@ Use the helper tool `scripts/opera_review_tool.py` (already in the repo):
 | [x] | 12 | `rigoletto` | 3 | 13 | 991 | 4,568 | 0 | 0 |
 | [x] | 13 | `madamaButterfly` | 3 | 18 | 1,171 | 5,429 | 0 | 0 |
 | [x] | 14 | `donPasquale` | 3 | 18 | 1,134 | 4,660 | 0 | 0 |
-| [ ] | 15 | `barbiereDiSiviglia` | 2 | 25 | 1,554 | 6,419 | 1,613 | 997 |
+| [x] | 15 | `barbiereDiSiviglia` | 2 | 25 | 1,554 | 6,419 | 0 | 0 |
 | [ ] | 16 | `cosiFanTutte` | 2 | 34 | 1,953 | 8,370 | 1,825 | 1,194 |
 | [ ] | 17 | `donGiovanni` | 2 | 42 | 1,716 | 7,642 | 1,928 | 1,132 |
 | [ ] | 18 | `nozzeDiFigaro` | 4 | 46 | 2,151 | 9,303 | 2,220 | 1,381 |
@@ -403,6 +403,18 @@ Update this section whenever a new systematic failure mode is discovered in Phas
     - **Source typos fixed in glosses:** `aprii` (for `april`), `chiece` (for `cieche`, `"dark"`), `Cose` (for `Cos'è`), `replicha` (for `replica`), `attenti` (for `accenti`), `vuoi` (for `vuol`), `a notte` (for `la notte`), `dite di si` (tagged `particle`).
     - **Trailing legal syllables in the Notary quartet** (`...eto`, `...enti`, `...na`, `...uta`, `...ori`, `...ita`) need `particle` glosses so Wiktionary doesn't substitute `"golds"`, `"entities"`, or ISO language stubs.
     - **Stripped redundant bios / Wiktionary name stubs:** `Don`, `Pasquale`, `Malatesta`, `Norina`, `Ernesto`, `Carlotto`, `Riccardo`, `Corneto`, `sposina`, `ingenua`, `bricconcella`.
+  - **New traps found in `barbiereDiSiviglia` (formatted `bad` → `fixed`):**
+    - `bocchino` (`Pulisciti il bocchino`) `"a small and pleasantly shaped mouth / blowjob"` → `"little mouth"`
+    - `ficca` (`a me non me la ficca`) `"pussy"` → `"puts over (tricks)"`
+    - `pene` (`Costò sospiri e pene`) `"penis"` → `"sorrows (pangs)"`
+    - `affida` (`A me t'affida`) `"a tax on grazing land in the Papal States"` → `"entrust (trust)"`
+    - `fida` (`fida e costante`) `"a tax on cultivated land"` → `"faithful"`
+    - `Ps` (`Ps... Ps...`) `"abbreviation of Pesaro: a city in the Marche region, Italy"` → `"psst"`
+    - `Giannina` (`l'aria dicea Giannina`) `"Ioannina / Ioannina"` → `"Giannina"`
+    - `barbara` (`barbara armonia`, `barbara giornata`) `"a female given name, equivalent to English Barbara"` → `"barbarous"`
+    - `ottenne` `"eight-year-old"` → `"won (obtained)"`; `moro` `"mulberry tree"` → `"I am dying (muoio)"`; `lancette` `"hands"` → `"lancets"`; `scolar` `"to drain"` → `"pupil"`; `balla` `"large bundle / falsehood"` → `"dances"`; `Zi` (`Zi... Zitti...`) `"Uncles"` → `"shh (zitti)"`; `stranutiglia` `"weirdo"` → `"sneezing powder"`; `genialotta` `"brilliant genius"` → `"good-natured"`; `zerbinotti` `"doormats"` → `"dandies"`; `giura` `"guild"` → `"swears"`; `acquetare` `"water down"` → `"quiet (calm)"`; `restami` `"awn, ear (mi: me)"` → `"remains to me"`; `corridor` `"running / racing"` → `"corridor (hallway)"`; `gelosia` `"jealousy"` → `"shuttered balcony"`; `cera` `"wax"` → `"look (complexion)"`; `die` (`die'`) `"day"` → `"gave (diede)"`; `sanità` `"army medical corps"` → `"health"`; `fiasco` `"wine flask"` → `"failure (fiasco)"`; `innesto` `"clutch"` → `"union (graft)"`; `palle` `"balls"` → `"bullets"`; `smorzo` `"dull"` → `"I put out (extinguish)"`; `prospetto` `"summary table / prospectus"` → `"back (background)"`; `quai` `"quay, wharf / platform"` → `"what (quali)"`; `scala` `"scale"` → `"ladder"`; `salva` `"volley, salvo"` → `"save yourself"` / `"save"`.
+    - **Source typos fixed in glosses:** `pero` (`"pear tree"` → `"however (però)"`), `Inuti` (`Inutil`), `Lindo` (`Lindoro`), `Ê` (`è`), `si` (`"yes (sì)"`, tagged `particle`).
+    - **Stripped redundant bios / Wiktionary stubs:** `Figaro`, `Rosina`, `Conte`, `Almaviva`, `Don`, `Bartolo`, `Basilio`, `Alonso`, `Fiorello`, `Marcellina`, `Ambrogio`, `Notaro`, `Caffariello`, `Andronica`, `Bombé`, `Bernardone`, `nunzia`, `Poverina`.
   - **Dialect lines** (e.g. Roman dialect in `tosca` Act 3 shepherd song: `rimanno`, `smoveno`, `foje`) and **stage directions** embedded inline as sung lines need the same token-gloss cleanup (plus Latin prayers in `tosca` Act 1/2).
 - **Poetic contractions & apocopes (keep brief parenthetical anchors for learners!):**
   - `pel` → `"for the / through the (per il)"` (often dumped as `"hair / skin"`)
