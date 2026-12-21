@@ -3485,13 +3485,13 @@ export const fidelioAct1: Act = {
                   "word": "ihr",
                   "lemma": "ihr",
                   "pos": "pronoun",
-                  "meaning": "you (plural)"
+                  "meaning": "you"
                 },
                 {
                   "word": "habt",
                   "lemma": "haben",
                   "pos": "verb",
-                  "meaning": "have (pl.)"
+                  "meaning": "have"
                 },
                 {
                   "word": "nicht",
@@ -4102,7 +4102,7 @@ export const fidelioAct1: Act = {
                   "word": "ihr",
                   "lemma": "ihr",
                   "pos": "pronoun",
-                  "meaning": "you (plural)"
+                  "meaning": "you"
                 },
                 {
                   "word": "viel",
@@ -4172,7 +4172,7 @@ export const fidelioAct1: Act = {
                   "word": "könnt",
                   "lemma": "können",
                   "pos": "verb",
-                  "meaning": "can (pl.)"
+                  "meaning": "can"
                 },
                 {
                   "word": "das",
@@ -5137,7 +5137,7 @@ export const fidelioAct1: Act = {
                   "word": "eine",
                   "lemma": "ein",
                   "pos": "verb",
-                  "meaning": "a (fem.)"
+                  "meaning": "a"
                 },
                 {
                   "word": "Licht",
@@ -5953,7 +5953,7 @@ export const fidelioAct1: Act = {
                   "word": "ihr",
                   "lemma": "ihr",
                   "pos": "pronoun",
-                  "meaning": "you (plural)"
+                  "meaning": "you"
                 },
                 {
                   "word": "glücklich",
@@ -6455,7 +6455,7 @@ export const fidelioAct1: Act = {
                   "word": "Ihr",
                   "lemma": "ihr",
                   "pos": "pronoun",
-                  "meaning": "you (plural)"
+                  "meaning": "you"
                 },
                 {
                   "word": "seid",
@@ -6479,7 +6479,7 @@ export const fidelioAct1: Act = {
                   "word": "ihr",
                   "lemma": "ihr",
                   "pos": "pronoun",
-                  "meaning": "you (plural)"
+                  "meaning": "you"
                 }
               ]
             },
@@ -11285,7 +11285,7 @@ export const fidelioAct1: Act = {
                   "word": "Sprecht",
                   "lemma": "sprechen",
                   "pos": "verb",
-                  "meaning": "speak (pl.)"
+                  "meaning": "speak"
                 },
                 {
                   "word": "leise",
@@ -11297,7 +11297,7 @@ export const fidelioAct1: Act = {
                   "word": "haltet",
                   "lemma": "halten",
                   "pos": "verb",
-                  "meaning": "hold (pl.)"
+                  "meaning": "hold"
                 },
                 {
                   "word": "euch",
@@ -11348,7 +11348,7 @@ export const fidelioAct1: Act = {
                   "word": "Sprecht",
                   "lemma": "sprechen",
                   "pos": "verb",
-                  "meaning": "speak (pl.)"
+                  "meaning": "speak"
                 },
                 {
                   "word": "leise",
@@ -11360,7 +11360,7 @@ export const fidelioAct1: Act = {
                   "word": "haltet",
                   "lemma": "halten",
                   "pos": "verb",
-                  "meaning": "hold (pl.)"
+                  "meaning": "hold"
                 },
                 {
                   "word": "euch",
@@ -11404,7 +11404,7 @@ export const fidelioAct1: Act = {
                   "word": "Sprecht",
                   "lemma": "sprechen",
                   "pos": "verb",
-                  "meaning": "speak (pl.)"
+                  "meaning": "speak"
                 },
                 {
                   "word": "leise",
@@ -11530,7 +11530,7 @@ export const fidelioAct1: Act = {
                   "word": "Sprecht",
                   "lemma": "sprechen",
                   "pos": "verb",
-                  "meaning": "speak (pl.)"
+                  "meaning": "speak"
                 },
                 {
                   "word": "leise",
@@ -11542,7 +11542,7 @@ export const fidelioAct1: Act = {
                   "word": "haltet",
                   "lemma": "halten",
                   "pos": "verb",
-                  "meaning": "hold (pl.)"
+                  "meaning": "hold"
                 },
                 {
                   "word": "euch",
@@ -11751,7 +11751,7 @@ export const fidelioAct1: Act = {
                   "word": "zur",
                   "lemma": "zu",
                   "pos": "preposition",
-                  "meaning": "to-the (fem.)"
+                  "meaning": "to-the"
                 },
                 {
                   "word": "mir",
@@ -12404,7 +12404,7 @@ export const fidelioAct1: Act = {
                   "word": "guter",
                   "lemma": "gut",
                   "pos": "adjective",
-                  "meaning": "good (masc.)"
+                  "meaning": "good"
                 },
                 {
                   "word": "nicht",
@@ -13771,7 +13771,7 @@ export const fidelioAct1: Act = {
                   "word": "Ihr",
                   "lemma": "ihr",
                   "pos": "pronoun",
-                  "meaning": "you (plural)"
+                  "meaning": "you"
                 },
                 {
                   "word": "ja",
@@ -14181,13 +14181,13 @@ export const fidelioAct1: Act = {
                   "word": "habt",
                   "lemma": "haben",
                   "pos": "verb",
-                  "meaning": "have (pl.)"
+                  "meaning": "have"
                 },
                 {
                   "word": "ihr",
                   "lemma": "ihr",
                   "pos": "pronoun",
-                  "meaning": "you (plural)"
+                  "meaning": "you"
                 },
                 {
                   "word": "wohl",
@@ -14670,7 +14670,7 @@ export const fidelioAct1: Act = {
                   "word": "Ihr",
                   "lemma": "ihr",
                   "pos": "pronoun",
-                  "meaning": "you (plural)"
+                  "meaning": "you"
                 },
                 {
                   "word": "hört",

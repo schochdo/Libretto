@@ -34,7 +34,7 @@ export const faustAct3: Act = {
                   "word": "mes",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (pl.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "aveux",
@@ -60,7 +60,7 @@ export const faustAct3: Act = {
                   "word": "mes",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (pl.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "vœux",
@@ -79,7 +79,7 @@ export const faustAct3: Act = {
                   "word": "Fleurs",
                   "lemma": "fleur",
                   "pos": "noun",
-                  "meaning": "flowers (pl.)"
+                  "meaning": "flowers"
                 },
                 {
                   "word": "écloses",
@@ -122,7 +122,7 @@ export const faustAct3: Act = {
                   "word": "qu",
                   "lemma": "que",
                   "pos": "pronoun",
-                  "meaning": "that (elided)"
+                  "meaning": "that"
                 },
                 {
                   "word": "elle",
@@ -134,13 +134,13 @@ export const faustAct3: Act = {
                   "word": "est",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "belle",
                   "lemma": "beau",
                   "pos": "adjective",
-                  "meaning": "beautiful (fem.)"
+                  "meaning": "beautiful"
                 }
               ]
             },
@@ -159,7 +159,7 @@ export const faustAct3: Act = {
                   "word": "mon",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (masc. sg.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "cœur",
@@ -252,7 +252,7 @@ export const faustAct3: Act = {
                   "word": "Le",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (masc. sg.)"
+                  "meaning": "the"
                 },
                 {
                   "word": "secret",
@@ -270,7 +270,7 @@ export const faustAct3: Act = {
                   "word": "ma",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (fem. sg.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "flamme",
@@ -407,13 +407,13 @@ export const faustAct3: Act = {
                   "word": "M",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me (elided)"
+                  "meaning": "me"
                 },
                 {
                   "word": "a",
                   "lemma": "avoir",
                   "pos": "verb",
-                  "meaning": "has (3rd sg. pres.)"
+                  "meaning": "has"
                 },
                 {
                   "word": "porté",
@@ -438,19 +438,19 @@ export const faustAct3: Act = {
                   "word": "Je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "ne",
                   "lemma": "ne",
                   "pos": "adverb",
-                  "meaning": "not (first negative particle)"
+                  "meaning": "not"
                 },
                 {
                   "word": "puis",
                   "lemma": "pouvoir",
                   "pos": "verb",
-                  "meaning": "can (1st sg. pres. formal)"
+                  "meaning": "can"
                 },
                 {
                   "word": "sans",
@@ -524,7 +524,7 @@ export const faustAct3: Act = {
                   "word": "je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "trempais",
@@ -536,13 +536,13 @@ export const faustAct3: Act = {
                   "word": "mes",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (pl.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "doigts",
                   "lemma": "doigt",
                   "pos": "noun",
-                  "meaning": "fingers (pl.)"
+                  "meaning": "fingers"
                 },
                 {
                   "word": "dans",
@@ -554,7 +554,7 @@ export const faustAct3: Act = {
                   "word": "l",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (elided)"
+                  "meaning": "the"
                 },
                 {
                   "word": "eau",
@@ -579,13 +579,13 @@ export const faustAct3: Act = {
                   "word": "C",
                   "lemma": "ce",
                   "pos": "pronoun",
-                  "meaning": "that (elided)"
+                  "meaning": "that"
                 },
                 {
                   "word": "est",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "là",
@@ -615,7 +615,7 @@ export const faustAct3: Act = {
                   "word": "vient",
                   "lemma": "venir",
                   "pos": "verb",
-                  "meaning": "comes (3rd sg. pres.)"
+                  "meaning": "comes"
                 },
                 {
                   "word": "prier",
@@ -671,7 +671,7 @@ export const faustAct3: Act = {
                   "word": "Elles",
                   "lemma": "elle",
                   "pos": "pronoun",
-                  "meaning": "they (fem.)"
+                  "meaning": "they"
                 },
                 {
                   "word": "se",
@@ -701,7 +701,7 @@ export const faustAct3: Act = {
                   "word": "je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "ris",
@@ -738,7 +738,7 @@ export const faustAct3: Act = {
                   "word": "est",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "en",
@@ -762,13 +762,13 @@ export const faustAct3: Act = {
                   "word": "j",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (elided)"
+                  "meaning": "I"
                 },
                 {
                   "word": "ai",
                   "lemma": "avoir",
                   "pos": "verb",
-                  "meaning": "have (1st sg. pres.)"
+                  "meaning": "have"
                 },
                 {
                   "word": "foi",
@@ -843,7 +843,7 @@ export const faustAct3: Act = {
                   "word": "L",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (elided)"
+                  "meaning": "the"
                 },
                 {
                   "word": "émoi",
@@ -867,7 +867,7 @@ export const faustAct3: Act = {
                   "word": "a",
                   "lemma": "avoir",
                   "pos": "verb",
-                  "meaning": "has (3rd sg. pres.)"
+                  "meaning": "has"
                 },
                 {
                   "word": "fait",
@@ -904,7 +904,7 @@ export const faustAct3: Act = {
                   "word": "mon",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (masc. sg.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "cœur",
@@ -929,13 +929,13 @@ export const faustAct3: Act = {
                   "word": "N",
                   "lemma": "ne",
                   "pos": "adverb",
-                  "meaning": "not (elided)"
+                  "meaning": "not"
                 },
                 {
                   "word": "a",
                   "lemma": "avoir",
                   "pos": "verb",
-                  "meaning": "has (3rd sg. pres.)"
+                  "meaning": "has"
                 },
                 {
                   "word": "point",
@@ -966,7 +966,7 @@ export const faustAct3: Act = {
                   "word": "l",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (elided)"
+                  "meaning": "the"
                 },
                 {
                   "word": "amour",
@@ -978,7 +978,7 @@ export const faustAct3: Act = {
                   "word": "l",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (elided)"
+                  "meaning": "the"
                 },
                 {
                   "word": "effarouche",
@@ -1102,13 +1102,13 @@ export const faustAct3: Act = {
                   "word": "C",
                   "lemma": "ce",
                   "pos": "pronoun",
-                  "meaning": "this (elided)"
+                  "meaning": "this"
                 },
                 {
                   "word": "est",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "ici",
@@ -1268,7 +1268,7 @@ export const faustAct3: Act = {
                   "word": "Mon",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (masc. sg.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "bouquet",
@@ -1280,7 +1280,7 @@ export const faustAct3: Act = {
                   "word": "n",
                   "lemma": "ne",
                   "pos": "adverb",
-                  "meaning": "not (elided)"
+                  "meaning": "not"
                 },
                 {
                   "word": "est-il",
@@ -1353,7 +1353,7 @@ export const faustAct3: Act = {
                   "word": "Je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "lui",
@@ -1383,7 +1383,7 @@ export const faustAct3: Act = {
                   "word": "l",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (elided)"
+                  "meaning": "the"
                 },
                 {
                   "word": "histoire",
@@ -1414,7 +1414,7 @@ export const faustAct3: Act = {
                   "word": "l",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (elided)"
+                  "meaning": "the"
                 },
                 {
                   "word": "on",
@@ -1426,7 +1426,7 @@ export const faustAct3: Act = {
                   "word": "veut",
                   "lemma": "vouloir",
                   "pos": "verb",
-                  "meaning": "wants (3rd sg. pres.)"
+                  "meaning": "wants"
                 },
                 {
                   "word": "savoir",
@@ -1438,7 +1438,7 @@ export const faustAct3: Act = {
                   "word": "le",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (masc. sg.)"
+                  "meaning": "the"
                 },
                 {
                   "word": "secret",
@@ -1456,7 +1456,7 @@ export const faustAct3: Act = {
                   "word": "mon",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (masc. sg.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "cœur",
@@ -1493,13 +1493,13 @@ export const faustAct3: Act = {
                   "word": "dira",
                   "lemma": "dire",
                   "pos": "verb",
-                  "meaning": "will say (3rd sg. fut.)"
+                  "meaning": "will say"
                 },
                 {
                   "word": "le",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (masc. sg.)"
+                  "meaning": "the"
                 },
                 {
                   "word": "reste",
@@ -1600,7 +1600,7 @@ export const faustAct3: Act = {
                   "word": "fleurs",
                   "lemma": "fleur",
                   "pos": "noun",
-                  "meaning": "flowers (pl.)"
+                  "meaning": "flowers"
                 },
                 {
                   "word": "de",
@@ -1631,13 +1631,13 @@ export const faustAct3: Act = {
                   "word": "Je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "vais",
                   "lemma": "aller",
                   "pos": "verb",
-                  "meaning": "go (1st sg. pres.)"
+                  "meaning": "go"
                 },
                 {
                   "word": "vous",
@@ -1741,7 +1741,7 @@ export const faustAct3: Act = {
                   "word": "voit",
                   "lemma": "voir",
                   "pos": "verb",
-                  "meaning": "sees (3rd sg. pres.)"
+                  "meaning": "sees"
                 },
                 {
                   "word": "en",
@@ -1799,7 +1799,7 @@ export const faustAct3: Act = {
                   "word": "J",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (elided)"
+                  "meaning": "I"
                 },
                 {
                   "word": "obéis",
@@ -1817,7 +1817,7 @@ export const faustAct3: Act = {
                   "word": "m",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me (elided)"
+                  "meaning": "me"
                 },
                 {
                   "word": "attendre",
@@ -1885,7 +1885,7 @@ export const faustAct3: Act = {
                   "word": "Je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "sens",
@@ -1897,7 +1897,7 @@ export const faustAct3: Act = {
                   "word": "l",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (elided)"
+                  "meaning": "the"
                 },
                 {
                   "word": "amour",
@@ -1927,7 +1927,7 @@ export const faustAct3: Act = {
                   "word": "mon",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (masc. sg.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "être",
@@ -1964,7 +1964,7 @@ export const faustAct3: Act = {
                   "word": "tes",
                   "lemma": "ton",
                   "pos": "adjective",
-                  "meaning": "your (pl.)"
+                  "meaning": "your"
                 },
                 {
                   "word": "pieds",
@@ -2036,7 +2036,7 @@ export const faustAct3: Act = {
                   "word": "le",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (masc. sg.)"
+                  "meaning": "the"
                 },
                 {
                   "word": "bouquet",
@@ -2048,7 +2048,7 @@ export const faustAct3: Act = {
                   "word": "l",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (elided)"
+                  "meaning": "the"
                 },
                 {
                   "word": "emporte",
@@ -2073,7 +2073,7 @@ export const faustAct3: Act = {
                   "word": "l",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (elided)"
+                  "meaning": "the"
                 },
                 {
                   "word": "écrin",
@@ -2085,7 +2085,7 @@ export const faustAct3: Act = {
                   "word": "je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "consens",
@@ -2109,7 +2109,7 @@ export const faustAct3: Act = {
                   "word": "mon",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (masc. sg.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "pouvoir",
@@ -2140,7 +2140,7 @@ export const faustAct3: Act = {
                   "word": "je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "veux",
@@ -2152,7 +2152,7 @@ export const faustAct3: Act = {
                   "word": "ne",
                   "lemma": "ne",
                   "pos": "adverb",
-                  "meaning": "not (first negative particle)"
+                  "meaning": "not"
                 },
                 {
                   "word": "jamais",
@@ -2209,7 +2209,7 @@ export const faustAct3: Act = {
                   "word": "prend",
                   "lemma": "prendre",
                   "pos": "verb",
-                  "meaning": "takes (3rd sg. pres.)"
+                  "meaning": "takes"
                 }
               ]
             },
@@ -2228,7 +2228,7 @@ export const faustAct3: Act = {
                   "word": "le",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (masc. sg.)"
+                  "meaning": "the"
                 },
                 {
                   "word": "seuil",
@@ -2271,7 +2271,7 @@ export const faustAct3: Act = {
                   "word": "l",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (elided)"
+                  "meaning": "the"
                 },
                 {
                   "word": "écrin",
@@ -2289,19 +2289,19 @@ export const faustAct3: Act = {
                   "word": "venez",
                   "lemma": "venir",
                   "pos": "verb",
-                  "meaning": "come (2nd pl. pres.)"
+                  "meaning": "come"
                 },
                 {
                   "word": "j",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (elided)"
+                  "meaning": "I"
                 },
                 {
                   "word": "ai",
                   "lemma": "avoir",
                   "pos": "verb",
-                  "meaning": "have (1st sg. pres.)"
+                  "meaning": "have"
                 },
                 {
                   "word": "bon",
@@ -2334,7 +2334,7 @@ export const faustAct3: Act = {
                   "word": "Je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "voudrais",
@@ -2364,7 +2364,7 @@ export const faustAct3: Act = {
                   "word": "était",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "was (3rd sg. imperf.)"
+                  "meaning": "was"
                 },
                 {
                   "word": "ce",
@@ -2407,7 +2407,7 @@ export const faustAct3: Act = {
                   "word": "est",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "un",
@@ -2480,7 +2480,7 @@ export const faustAct3: Act = {
                   "word": "était",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "was (3rd sg. imperf.)"
+                  "meaning": "was"
                 },
                 {
                   "word": "un",
@@ -2688,13 +2688,13 @@ export const faustAct3: Act = {
                   "word": "Je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "ne",
                   "lemma": "ne",
                   "pos": "adverb",
-                  "meaning": "not (first negative particle)"
+                  "meaning": "not"
                 },
                 {
                   "word": "savais",
@@ -2724,13 +2724,13 @@ export const faustAct3: Act = {
                   "word": "j",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (elided)"
+                  "meaning": "I"
                 },
                 {
                   "word": "ai",
                   "lemma": "avoir",
                   "pos": "verb",
-                  "meaning": "have (1st sg. pres.)"
+                  "meaning": "have"
                 },
                 {
                   "word": "rougi",
@@ -2779,7 +2779,7 @@ export const faustAct3: Act = {
                   "word": "l",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (elided)"
+                  "meaning": "the"
                 },
                 {
                   "word": "honneur",
@@ -2883,7 +2883,7 @@ export const faustAct3: Act = {
                   "word": "doigts",
                   "lemma": "doigt",
                   "pos": "noun",
-                  "meaning": "fingers (pl.)"
+                  "meaning": "fingers"
                 }
               ]
             },
@@ -2920,7 +2920,7 @@ export const faustAct3: Act = {
                   "word": "l",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (elided)"
+                  "meaning": "the"
                 },
                 {
                   "word": "âme",
@@ -2939,7 +2939,7 @@ export const faustAct3: Act = {
                   "word": "Les",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (pl.)"
+                  "meaning": "the"
                 },
                 {
                   "word": "grands",
@@ -2957,13 +2957,13 @@ export const faustAct3: Act = {
                   "word": "ont",
                   "lemma": "avoir",
                   "pos": "verb",
-                  "meaning": "have (3rd pl. pres.)"
+                  "meaning": "have"
                 },
                 {
                   "word": "seuls",
                   "lemma": "seul",
                   "pos": "adjective",
-                  "meaning": "alone (masc. pl.)"
+                  "meaning": "alone"
                 },
                 {
                   "word": "des",
@@ -3031,7 +3031,7 @@ export const faustAct3: Act = {
                   "word": "n",
                   "lemma": "ne",
                   "pos": "adverb",
-                  "meaning": "not (elided)"
+                  "meaning": "not"
                 },
                 {
                   "word": "y",
@@ -3043,7 +3043,7 @@ export const faustAct3: Act = {
                   "word": "pensons",
                   "lemma": "penser",
                   "pos": "verb",
-                  "meaning": "to think (1st pl. pres.)"
+                  "meaning": "to think"
                 },
                 {
                   "word": "plus",
@@ -3086,7 +3086,7 @@ export const faustAct3: Act = {
                   "word": "m",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me (elided)"
+                  "meaning": "me"
                 },
                 {
                   "word": "écoute",
@@ -3105,7 +3105,7 @@ export const faustAct3: Act = {
                   "word": "Je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "te",
@@ -3180,13 +3180,13 @@ export const faustAct3: Act = {
                   "word": "C",
                   "lemma": "ce",
                   "pos": "pronoun",
-                  "meaning": "it (elided)"
+                  "meaning": "it"
                 },
                 {
                   "word": "est",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "de",
@@ -3198,7 +3198,7 @@ export const faustAct3: Act = {
                   "word": "Siebel",
                   "lemma": "Siébel",
                   "pos": "noun",
-                  "meaning": "Siébel (youth in love with Marguerite)"
+                  "meaning": "Siébel"
                 },
                 {
                   "word": "sans",
@@ -3267,7 +3267,7 @@ export const faustAct3: Act = {
                   "word": "D",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "from (elided)"
+                  "meaning": "from"
                 },
                 {
                   "word": "où",
@@ -3309,13 +3309,13 @@ export const faustAct3: Act = {
                   "word": "Je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "n",
                   "lemma": "ne",
                   "pos": "adverb",
-                  "meaning": "not (elided)"
+                  "meaning": "not"
                 },
                 {
                   "word": "ose",
@@ -3376,7 +3376,7 @@ export const faustAct3: Act = {
                   "word": "je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "crois",
@@ -3401,13 +3401,13 @@ export const faustAct3: Act = {
                   "word": "je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "l",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (elided)"
+                  "meaning": "the"
                 },
                 {
                   "word": "ouvrais",
@@ -3419,7 +3419,7 @@ export const faustAct3: Act = {
                   "word": "ma",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (fem. sg.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "main",
@@ -3450,13 +3450,13 @@ export const faustAct3: Act = {
                   "word": "Je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "ne",
                   "lemma": "ne",
                   "pos": "adverb",
-                  "meaning": "not (first negative particle)"
+                  "meaning": "not"
                 },
                 {
                   "word": "fais",
@@ -3474,7 +3474,7 @@ export const faustAct3: Act = {
                   "word": "l",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (elided)"
+                  "meaning": "the"
                 },
                 {
                   "word": "ouvrant",
@@ -3504,7 +3504,7 @@ export const faustAct3: Act = {
                   "word": "je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "suppose",
@@ -3590,7 +3590,7 @@ export const faustAct3: Act = {
                   "word": "m",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me (elided)"
+                  "meaning": "me"
                 },
                 {
                   "word": "éblouit",
@@ -3614,7 +3614,7 @@ export const faustAct3: Act = {
                   "word": "je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "veille",
@@ -3633,7 +3633,7 @@ export const faustAct3: Act = {
                   "word": "Mes",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (pl.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "yeux",
@@ -3645,13 +3645,13 @@ export const faustAct3: Act = {
                   "word": "n",
                   "lemma": "ne",
                   "pos": "adverb",
-                  "meaning": "not (elided)"
+                  "meaning": "not"
                 },
                 {
                   "word": "ont",
                   "lemma": "avoir",
                   "pos": "verb",
-                  "meaning": "have (3rd pl. pres.)"
+                  "meaning": "have"
                 },
                 {
                   "word": "jamais",
@@ -3700,7 +3700,7 @@ export const faustAct3: Act = {
                   "word": "j",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (elided)"
+                  "meaning": "I"
                 },
                 {
                   "word": "osais",
@@ -3793,7 +3793,7 @@ export const faustAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "interjection",
-                  "meaning": "ah! (cry of emotion)"
+                  "meaning": "ah!"
                 },
                 {
                   "word": "voici",
@@ -3880,7 +3880,7 @@ export const faustAct3: Act = {
                   "word": "N",
                   "lemma": "ne",
                   "pos": "adverb",
-                  "meaning": "not (elided)"
+                  "meaning": "not"
                 },
                 {
                   "word": "être",
@@ -3911,13 +3911,13 @@ export const faustAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "interjection",
-                  "meaning": "ah! (cry of emotion)"
+                  "meaning": "ah!"
                 },
                 {
                   "word": "je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "ris",
@@ -3960,7 +3960,7 @@ export const faustAct3: Act = {
                   "word": "belle",
                   "lemma": "beau",
                   "pos": "adjective",
-                  "meaning": "beautiful (fem.)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "en",
@@ -4059,13 +4059,13 @@ export const faustAct3: Act = {
                   "word": "n",
                   "lemma": "ne",
                   "pos": "adverb",
-                  "meaning": "not (elided)"
+                  "meaning": "not"
                 },
                 {
                   "word": "est",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "plus",
@@ -4108,13 +4108,13 @@ export const faustAct3: Act = {
                   "word": "n",
                   "lemma": "ne",
                   "pos": "adverb",
-                  "meaning": "not (elided)"
+                  "meaning": "not"
                 },
                 {
                   "word": "est",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "plus",
@@ -4126,7 +4126,7 @@ export const faustAct3: Act = {
                   "word": "ton",
                   "lemma": "ton",
                   "pos": "adjective",
-                  "meaning": "your (masc. sg.)"
+                  "meaning": "your"
                 },
                 {
                   "word": "visage",
@@ -4145,13 +4145,13 @@ export const faustAct3: Act = {
                   "word": "C",
                   "lemma": "ce",
                   "pos": "pronoun",
-                  "meaning": "it (elided)"
+                  "meaning": "it"
                 },
                 {
                   "word": "est",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "la",
@@ -4194,7 +4194,7 @@ export const faustAct3: Act = {
                   "word": "Qu",
                   "lemma": "que",
                   "pos": "pronoun",
-                  "meaning": "whom (elided)"
+                  "meaning": "whom"
                 },
                 {
                   "word": "on",
@@ -4231,7 +4231,7 @@ export const faustAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "interjection",
-                  "meaning": "ah! (cry of emotion)"
+                  "meaning": "ah!"
                 },
                 {
                   "word": "s",
@@ -4249,7 +4249,7 @@ export const faustAct3: Act = {
                   "word": "était",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "was (3rd sg. imperf.)"
+                  "meaning": "was"
                 },
                 {
                   "word": "ici",
@@ -4286,7 +4286,7 @@ export const faustAct3: Act = {
                   "word": "voyait",
                   "lemma": "voir",
                   "pos": "verb",
-                  "meaning": "saw (3rd sg. imperf.)"
+                  "meaning": "saw"
                 },
                 {
                   "word": "ainsi",
@@ -4342,13 +4342,13 @@ export const faustAct3: Act = {
                   "word": "trouverait",
                   "lemma": "trouver",
                   "pos": "verb",
-                  "meaning": "to find (3rd sg. cond.)"
+                  "meaning": "to find"
                 },
                 {
                   "word": "belle",
                   "lemma": "beau",
                   "pos": "adjective",
-                  "meaning": "beautiful (fem.)"
+                  "meaning": "beautiful"
                 }
               ]
             },
@@ -4429,7 +4429,7 @@ export const faustAct3: Act = {
                   "word": "Le",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (masc. sg.)"
+                  "meaning": "the"
                 },
                 {
                   "word": "bracelet",
@@ -4447,7 +4447,7 @@ export const faustAct3: Act = {
                   "word": "le",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (masc. sg.)"
+                  "meaning": "the"
                 },
                 {
                   "word": "collier",
@@ -4527,13 +4527,13 @@ export const faustAct3: Act = {
                   "word": "c",
                   "lemma": "ce",
                   "pos": "pronoun",
-                  "meaning": "it (elided)"
+                  "meaning": "it"
                 },
                 {
                   "word": "est",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "comme",
@@ -4569,7 +4569,7 @@ export const faustAct3: Act = {
                   "word": "mon",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (masc. sg.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "bras",
@@ -4600,13 +4600,13 @@ export const faustAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "interjection",
-                  "meaning": "ah! (cry of emotion)"
+                  "meaning": "ah!"
                 },
                 {
                   "word": "je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "ris",
@@ -4649,7 +4649,7 @@ export const faustAct3: Act = {
                   "word": "belle",
                   "lemma": "beau",
                   "pos": "adjective",
-                  "meaning": "beautiful (fem.)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "en",
@@ -4730,7 +4730,7 @@ export const faustAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "interjection",
-                  "meaning": "ah! (cry of emotion)"
+                  "meaning": "ah!"
                 },
                 {
                   "word": "s",
@@ -4748,7 +4748,7 @@ export const faustAct3: Act = {
                   "word": "était",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "was (3rd sg. imperf.)"
+                  "meaning": "was"
                 },
                 {
                   "word": "ici",
@@ -4785,7 +4785,7 @@ export const faustAct3: Act = {
                   "word": "voyait",
                   "lemma": "voir",
                   "pos": "verb",
-                  "meaning": "saw (3rd sg. imperf.)"
+                  "meaning": "saw"
                 },
                 {
                   "word": "ainsi",
@@ -4841,13 +4841,13 @@ export const faustAct3: Act = {
                   "word": "trouverait",
                   "lemma": "trouver",
                   "pos": "verb",
-                  "meaning": "to find (3rd sg. cond.)"
+                  "meaning": "to find"
                 },
                 {
                   "word": "belle",
                   "lemma": "beau",
                   "pos": "adjective",
-                  "meaning": "beautiful (fem.)"
+                  "meaning": "beautiful"
                 }
               ]
             },
@@ -4872,13 +4872,13 @@ export const faustAct3: Act = {
                   "word": "n",
                   "lemma": "ne",
                   "pos": "adverb",
-                  "meaning": "not (elided)"
+                  "meaning": "not"
                 },
                 {
                   "word": "est",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "plus",
@@ -4909,13 +4909,13 @@ export const faustAct3: Act = {
                   "word": "n",
                   "lemma": "ne",
                   "pos": "adverb",
-                  "meaning": "not (elided)"
+                  "meaning": "not"
                 },
                 {
                   "word": "est",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "plus",
@@ -4927,7 +4927,7 @@ export const faustAct3: Act = {
                   "word": "ton",
                   "lemma": "ton",
                   "pos": "adjective",
-                  "meaning": "your (masc. sg.)"
+                  "meaning": "your"
                 },
                 {
                   "word": "visage",
@@ -4952,13 +4952,13 @@ export const faustAct3: Act = {
                   "word": "c",
                   "lemma": "ce",
                   "pos": "pronoun",
-                  "meaning": "it (elided)"
+                  "meaning": "it"
                 },
                 {
                   "word": "est",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "la",
@@ -5001,7 +5001,7 @@ export const faustAct3: Act = {
                   "word": "Qu",
                   "lemma": "que",
                   "pos": "pronoun",
-                  "meaning": "whom (elided)"
+                  "meaning": "whom"
                 },
                 {
                   "word": "on",
@@ -5097,7 +5097,7 @@ export const faustAct3: Act = {
                   "word": "belle",
                   "lemma": "beau",
                   "pos": "adjective",
-                  "meaning": "beautiful (fem.)"
+                  "meaning": "beautiful"
                 }
               ]
             },
@@ -5110,7 +5110,7 @@ export const faustAct3: Act = {
                   "word": "Mon",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (masc. sg.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "ange",
@@ -5122,7 +5122,7 @@ export const faustAct3: Act = {
                   "word": "D",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "from (elided)"
+                  "meaning": "from"
                 },
                 {
                   "word": "où",
@@ -5134,7 +5134,7 @@ export const faustAct3: Act = {
                   "word": "vient",
                   "lemma": "venir",
                   "pos": "verb",
-                  "meaning": "comes (3rd sg. pres.)"
+                  "meaning": "comes"
                 },
                 {
                   "word": "ce",
@@ -5185,13 +5185,13 @@ export const faustAct3: Act = {
                   "word": "l",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (elided)"
+                  "meaning": "the"
                 },
                 {
                   "word": "aura",
                   "lemma": "avoir",
                   "pos": "verb",
-                  "meaning": "will have (3rd sg. fut.)"
+                  "meaning": "will have"
                 },
                 {
                   "word": "par",
@@ -5265,7 +5265,7 @@ export const faustAct3: Act = {
                   "word": "sont",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "are (3rd pl. pres.)"
+                  "meaning": "are"
                 },
                 {
                   "word": "à",
@@ -5283,7 +5283,7 @@ export const faustAct3: Act = {
                   "word": "ma",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (fem. sg.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "chère",
@@ -5314,13 +5314,13 @@ export const faustAct3: Act = {
                   "word": "c",
                   "lemma": "ce",
                   "pos": "pronoun",
-                  "meaning": "that (elided)"
+                  "meaning": "that"
                 },
                 {
                   "word": "est",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "là",
@@ -5332,7 +5332,7 @@ export const faustAct3: Act = {
                   "word": "le",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (masc. sg.)"
+                  "meaning": "the"
                 },
                 {
                   "word": "cadeau",
@@ -5344,7 +5344,7 @@ export const faustAct3: Act = {
                   "word": "d",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of (elided)"
+                  "meaning": "of"
                 },
                 {
                   "word": "un",
@@ -5375,7 +5375,7 @@ export const faustAct3: Act = {
                   "word": "Mon",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (masc. sg.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "cher",
@@ -5399,7 +5399,7 @@ export const faustAct3: Act = {
                   "word": "était",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "was (3rd sg. imperf.)"
+                  "meaning": "was"
                 },
                 {
                   "word": "moins",
@@ -5493,7 +5493,7 @@ export const faustAct3: Act = {
                   "word": "m",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me (elided)"
+                  "meaning": "me"
                 },
                 {
                   "word": "appelle",
@@ -5587,7 +5587,7 @@ export const faustAct3: Act = {
                   "word": "qu",
                   "lemma": "que",
                   "pos": "pronoun",
-                  "meaning": "that (elided)"
+                  "meaning": "that"
                 },
                 {
                   "word": "elle",
@@ -5599,7 +5599,7 @@ export const faustAct3: Act = {
                   "word": "a",
                   "lemma": "avoir",
                   "pos": "verb",
-                  "meaning": "has (3rd sg. pres.)"
+                  "meaning": "has"
                 },
                 {
                   "word": "fait",
@@ -5723,7 +5723,7 @@ export const faustAct3: Act = {
                   "word": "j",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (elided)"
+                  "meaning": "I"
                 },
                 {
                   "word": "apporte",
@@ -5735,13 +5735,13 @@ export const faustAct3: Act = {
                   "word": "n",
                   "lemma": "ne",
                   "pos": "adverb",
-                  "meaning": "not (elided)"
+                  "meaning": "not"
                 },
                 {
                   "word": "est",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "pas",
@@ -5808,7 +5808,7 @@ export const faustAct3: Act = {
                   "word": "est",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "mort",
@@ -5851,7 +5851,7 @@ export const faustAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "interjection",
-                  "meaning": "ah! (cry of emotion)"
+                  "meaning": "ah!"
                 },
                 {
                   "word": "grand",
@@ -5882,7 +5882,7 @@ export const faustAct3: Act = {
                   "word": "Qu",
                   "lemma": "que",
                   "pos": "pronoun",
-                  "meaning": "what (elided)"
+                  "meaning": "what"
                 },
                 {
                   "word": "est-ce",
@@ -5989,7 +5989,7 @@ export const faustAct3: Act = {
                   "word": "mon",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (masc. sg.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "cœur",
@@ -6077,7 +6077,7 @@ export const faustAct3: Act = {
                   "word": "mes",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (pl.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "sens",
@@ -6152,7 +6152,7 @@ export const faustAct3: Act = {
                   "word": "est",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "mort",
@@ -6195,13 +6195,13 @@ export const faustAct3: Act = {
                   "word": "Ne",
                   "lemma": "ne",
                   "pos": "adverb",
-                  "meaning": "not (first negative particle)"
+                  "meaning": "not"
                 },
                 {
                   "word": "m",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me (elided)"
+                  "meaning": "me"
                 },
                 {
                   "word": "apportez-vous",
@@ -6262,7 +6262,7 @@ export const faustAct3: Act = {
                   "word": "le",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (masc. sg.)"
+                  "meaning": "the"
                 },
                 {
                   "word": "punir",
@@ -6330,7 +6330,7 @@ export const faustAct3: Act = {
                   "word": "le",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (masc. sg.)"
+                  "meaning": "the"
                 },
                 {
                   "word": "remplace",
@@ -6412,13 +6412,13 @@ export const faustAct3: Act = {
                   "word": "ne",
                   "lemma": "ne",
                   "pos": "adverb",
-                  "meaning": "not (first negative particle)"
+                  "meaning": "not"
                 },
                 {
                   "word": "sont",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "are (3rd pl. pres.)"
+                  "meaning": "are"
                 },
                 {
                   "word": "pas",
@@ -6488,13 +6488,13 @@ export const faustAct3: Act = {
                   "word": "ne",
                   "lemma": "ne",
                   "pos": "adverb",
-                  "meaning": "not (first negative particle)"
+                  "meaning": "not"
                 },
                 {
                   "word": "serait",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "would be (3rd sg. cond.)"
+                  "meaning": "would be"
                 },
                 {
                   "word": "heureux",
@@ -6543,7 +6543,7 @@ export const faustAct3: Act = {
                   "word": "bague",
                   "lemma": "bague",
                   "pos": "noun",
-                  "meaning": "ring (jewelry)"
+                  "meaning": "ring"
                 },
                 {
                   "word": "d",
@@ -6574,7 +6574,7 @@ export const faustAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "interjection",
-                  "meaning": "ah! (cry of emotion)"
+                  "meaning": "ah!"
                 },
                 {
                   "word": "bah",
@@ -6640,13 +6640,13 @@ export const faustAct3: Act = {
                   "word": "Prenez",
                   "lemma": "prendre",
                   "pos": "verb",
-                  "meaning": "take (2nd pl. pres.)"
+                  "meaning": "take"
                 },
                 {
                   "word": "mon",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (masc. sg.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "bras",
@@ -6691,7 +6691,7 @@ export const faustAct3: Act = {
                   "word": "Je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "vous",
@@ -6763,7 +6763,7 @@ export const faustAct3: Act = {
                   "word": "est",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "charmant",
@@ -6802,7 +6802,7 @@ export const faustAct3: Act = {
                   "word": "est",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "un",
@@ -6839,7 +6839,7 @@ export const faustAct3: Act = {
                   "word": "Je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "vous",
@@ -6950,7 +6950,7 @@ export const faustAct3: Act = {
                   "word": "est",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "un",
@@ -7080,7 +7080,7 @@ export const faustAct3: Act = {
                   "word": "ami",
                   "lemma": "ami",
                   "pos": "noun",
-                  "meaning": "friend (masc.)"
+                  "meaning": "friend"
                 },
                 {
                   "word": "sans",
@@ -7110,7 +7110,7 @@ export const faustAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "interjection",
-                  "meaning": "ah! (cry of emotion)"
+                  "meaning": "ah!"
                 }
               ]
             }
@@ -7129,7 +7129,7 @@ export const faustAct3: Act = {
                   "word": "Cela",
                   "lemma": "cela",
                   "pos": "pronoun",
-                  "meaning": "that (demonstrative pronoun)"
+                  "meaning": "that"
                 },
                 {
                   "word": "sied",
@@ -7153,13 +7153,13 @@ export const faustAct3: Act = {
                   "word": "beaux",
                   "lemma": "beau",
                   "pos": "adjective",
-                  "meaning": "beautiful (masc. pl.)"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "jours",
                   "lemma": "jour",
                   "pos": "noun",
-                  "meaning": "days (pl.)"
+                  "meaning": "days"
                 }
               ]
             },
@@ -7202,7 +7202,7 @@ export const faustAct3: Act = {
                   "word": "est",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "triste",
@@ -7264,13 +7264,13 @@ export const faustAct3: Act = {
                   "word": "J",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (elided)"
+                  "meaning": "I"
                 },
                 {
                   "word": "ai",
                   "lemma": "avoir",
                   "pos": "verb",
-                  "meaning": "have (1st sg. pres.)"
+                  "meaning": "have"
                 },
                 {
                   "word": "frémi",
@@ -7288,7 +7288,7 @@ export const faustAct3: Act = {
                   "word": "j",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (elided)"
+                  "meaning": "I"
                 },
                 {
                   "word": "en",
@@ -7350,7 +7350,7 @@ export const faustAct3: Act = {
                   "word": "Avant",
                   "lemma": "avant",
                   "pos": "preposition",
-                  "meaning": "before (time)"
+                  "meaning": "before"
                 },
                 {
                   "word": "que",
@@ -7362,7 +7362,7 @@ export const faustAct3: Act = {
                   "word": "l",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (elided)"
+                  "meaning": "the"
                 },
                 {
                   "word": "heure",
@@ -7436,7 +7436,7 @@ export const faustAct3: Act = {
                   "word": "J",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (elided)"
+                  "meaning": "I"
                 },
                 {
                   "word": "y",
@@ -7531,7 +7531,7 @@ export const faustAct3: Act = {
                   "word": "Mon",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (masc. sg.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "frère",
@@ -7543,7 +7543,7 @@ export const faustAct3: Act = {
                   "word": "est",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "soldat",
@@ -7555,13 +7555,13 @@ export const faustAct3: Act = {
                   "word": "j",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (elided)"
+                  "meaning": "I"
                 },
                 {
                   "word": "ai",
                   "lemma": "avoir",
                   "pos": "verb",
-                  "meaning": "have (1st sg. pres.)"
+                  "meaning": "have"
                 },
                 {
                   "word": "perdu",
@@ -7573,7 +7573,7 @@ export const faustAct3: Act = {
                   "word": "ma",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (fem. sg.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "mère",
@@ -7604,7 +7604,7 @@ export const faustAct3: Act = {
                   "word": "fut",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "was (3rd sg. past hist.)"
+                  "meaning": "was"
                 },
                 {
                   "word": "un",
@@ -7635,7 +7635,7 @@ export const faustAct3: Act = {
                   "word": "Je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "perdis",
@@ -7647,7 +7647,7 @@ export const faustAct3: Act = {
                   "word": "ma",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (fem. sg.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "petite",
@@ -7690,13 +7690,13 @@ export const faustAct3: Act = {
                   "word": "m",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "to me (elided)"
+                  "meaning": "to me"
                 },
                 {
                   "word": "était",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "was (3rd sg. imperf.)"
+                  "meaning": "was"
                 },
                 {
                   "word": "bien",
@@ -7727,13 +7727,13 @@ export const faustAct3: Act = {
                   "word": "était",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "was (3rd sg. imperf.)"
+                  "meaning": "was"
                 },
                 {
                   "word": "mon",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (masc. sg.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "unique",
@@ -7807,13 +7807,13 @@ export const faustAct3: Act = {
                   "word": "C",
                   "lemma": "ce",
                   "pos": "pronoun",
-                  "meaning": "it (elided)"
+                  "meaning": "it"
                 },
                 {
                   "word": "est",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "quand",
@@ -7825,13 +7825,13 @@ export const faustAct3: Act = {
                   "word": "nos",
                   "lemma": "notre",
                   "pos": "adjective",
-                  "meaning": "our (pl.)"
+                  "meaning": "our"
                 },
                 {
                   "word": "âmes",
                   "lemma": "âme",
                   "pos": "noun",
-                  "meaning": "souls (pl.)"
+                  "meaning": "souls"
                 },
                 {
                   "word": "en",
@@ -7843,7 +7843,7 @@ export const faustAct3: Act = {
                   "word": "sont",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "are (3rd pl. pres.)"
+                  "meaning": "are"
                 },
                 {
                   "word": "pleines",
@@ -7886,13 +7886,13 @@ export const faustAct3: Act = {
                   "word": "les",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (pl.)"
+                  "meaning": "the"
                 },
                 {
                   "word": "prend",
                   "lemma": "prendre",
                   "pos": "verb",
-                  "meaning": "takes (3rd sg. pres.)"
+                  "meaning": "takes"
                 },
                 {
                   "word": "ainsi",
@@ -7972,7 +7972,7 @@ export const faustAct3: Act = {
                   "word": "je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "fusse",
@@ -8003,13 +8003,13 @@ export const faustAct3: Act = {
                   "word": "n",
                   "lemma": "ne",
                   "pos": "adverb",
-                  "meaning": "not (elided)"
+                  "meaning": "not"
                 },
                 {
                   "word": "aimait",
                   "lemma": "aimer",
                   "pos": "verb",
-                  "meaning": "loved (3rd sg. imperf.)"
+                  "meaning": "loved"
                 },
                 {
                   "word": "que",
@@ -8077,7 +8077,7 @@ export const faustAct3: Act = {
                   "word": "Je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "reprendrais",
@@ -8101,7 +8101,7 @@ export const faustAct3: Act = {
                   "word": "cela",
                   "lemma": "cela",
                   "pos": "pronoun",
-                  "meaning": "that (demonstrative pronoun)"
+                  "meaning": "that"
                 }
               ]
             }
@@ -8128,7 +8128,7 @@ export const faustAct3: Act = {
                   "word": "le",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (masc. sg.)"
+                  "meaning": "the"
                 },
                 {
                   "word": "Ciel",
@@ -8165,13 +8165,13 @@ export const faustAct3: Act = {
                   "word": "L",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (elided)"
+                  "meaning": "the"
                 },
                 {
                   "word": "avait",
                   "lemma": "avoir",
                   "pos": "verb",
-                  "meaning": "had (3rd sg. imperf.)"
+                  "meaning": "had"
                 },
                 {
                   "word": "faite",
@@ -8208,13 +8208,13 @@ export const faustAct3: Act = {
                   "word": "C",
                   "lemma": "ce",
                   "pos": "pronoun",
-                  "meaning": "it (elided)"
+                  "meaning": "it"
                 },
                 {
                   "word": "était",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "was (3rd sg. imperf.)"
+                  "meaning": "was"
                 },
                 {
                   "word": "un",
@@ -8238,13 +8238,13 @@ export const faustAct3: Act = {
                   "word": "je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "le",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (masc. sg.)"
+                  "meaning": "the"
                 },
                 {
                   "word": "crois",
@@ -8300,13 +8300,13 @@ export const faustAct3: Act = {
                   "word": "je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "t",
                   "lemma": "te",
                   "pos": "pronoun",
-                  "meaning": "you (elided)"
+                  "meaning": "you"
                 },
                 {
                   "word": "admire",
@@ -8331,13 +8331,13 @@ export const faustAct3: Act = {
                   "word": "Je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "ne",
                   "lemma": "ne",
                   "pos": "adverb",
-                  "meaning": "not (first negative particle)"
+                  "meaning": "not"
                 },
                 {
                   "word": "vous",
@@ -8436,13 +8436,13 @@ export const faustAct3: Act = {
                   "word": "J",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (elided)"
+                  "meaning": "I"
                 },
                 {
                   "word": "ai",
                   "lemma": "avoir",
                   "pos": "verb",
-                  "meaning": "have (1st sg. pres.)"
+                  "meaning": "have"
                 },
                 {
                   "word": "tort",
@@ -8510,7 +8510,7 @@ export const faustAct3: Act = {
                   "word": "j",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (elided)"
+                  "meaning": "I"
                 },
                 {
                   "word": "écoute",
@@ -8541,7 +8541,7 @@ export const faustAct3: Act = {
                   "word": "ton",
                   "lemma": "ton",
                   "pos": "adjective",
-                  "meaning": "your (masc. sg.)"
+                  "meaning": "your"
                 },
                 {
                   "word": "bras",
@@ -8566,7 +8566,7 @@ export const faustAct3: Act = {
                   "word": "ne",
                   "lemma": "ne",
                   "pos": "adverb",
-                  "meaning": "not (first negative particle)"
+                  "meaning": "not"
                 },
                 {
                   "word": "m",
@@ -8672,7 +8672,7 @@ export const faustAct3: Act = {
                   "word": "Mon",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (masc. sg.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "cœur",
@@ -8715,13 +8715,13 @@ export const faustAct3: Act = {
                   "word": "n",
                   "lemma": "ne",
                   "pos": "adverb",
-                  "meaning": "not (elided)"
+                  "meaning": "not"
                 },
                 {
                   "word": "entendez",
                   "lemma": "entendre",
                   "pos": "verb",
-                  "meaning": "hear (2nd pl. pres.)"
+                  "meaning": "hear"
                 },
                 {
                   "word": "pas",
@@ -8808,7 +8808,7 @@ export const faustAct3: Act = {
                   "word": "Avant",
                   "lemma": "avant",
                   "pos": "preposition",
-                  "meaning": "before (time)"
+                  "meaning": "before"
                 },
                 {
                   "word": "d",
@@ -8901,13 +8901,13 @@ export const faustAct3: Act = {
                   "word": "Ne",
                   "lemma": "ne",
                   "pos": "adverb",
-                  "meaning": "not (first negative particle)"
+                  "meaning": "not"
                 },
                 {
                   "word": "m",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me (elided)"
+                  "meaning": "me"
                 },
                 {
                   "word": "accusez",
@@ -8938,7 +8938,7 @@ export const faustAct3: Act = {
                   "word": "je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "dois",
@@ -9013,7 +9013,7 @@ export const faustAct3: Act = {
                   "word": "Qu",
                   "lemma": "que",
                   "pos": "pronoun",
-                  "meaning": "that (elided)"
+                  "meaning": "that"
                 },
                 {
                   "word": "on",
@@ -9025,7 +9025,7 @@ export const faustAct3: Act = {
                   "word": "voudrait",
                   "lemma": "vouloir",
                   "pos": "verb",
-                  "meaning": "would like (3rd sg. cond.)"
+                  "meaning": "would like"
                 },
                 {
                   "word": "rester",
@@ -9168,7 +9168,7 @@ export const faustAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "interjection",
-                  "meaning": "ah! (cry of emotion)"
+                  "meaning": "ah!"
                 },
                 {
                   "word": "méchante",
@@ -9213,7 +9213,7 @@ export const faustAct3: Act = {
                   "word": "L",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (elided)"
+                  "meaning": "the"
                 },
                 {
                   "word": "entretien",
@@ -9320,7 +9320,7 @@ export const faustAct3: Act = {
                   "word": "est",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "parti",
@@ -9457,7 +9457,7 @@ export const faustAct3: Act = {
                   "word": "vieille",
                   "lemma": "vieux",
                   "pos": "adjective",
-                  "meaning": "old (fem.)"
+                  "meaning": "old"
                 },
                 {
                   "word": "impitoyable",
@@ -9506,7 +9506,7 @@ export const faustAct3: Act = {
                   "word": "je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "crois",
@@ -9525,7 +9525,7 @@ export const faustAct3: Act = {
                   "word": "Allait",
                   "lemma": "aller",
                   "pos": "verb",
-                  "meaning": "was going (3rd sg. imperf.)"
+                  "meaning": "was going"
                 },
                 {
                   "word": "épouser",
@@ -9537,7 +9537,7 @@ export const faustAct3: Act = {
                   "word": "le",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (masc. sg.)"
+                  "meaning": "the"
                 },
                 {
                   "word": "diable",
@@ -9650,7 +9650,7 @@ export const faustAct3: Act = {
                   "word": "Je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "veux",
@@ -9695,13 +9695,13 @@ export const faustAct3: Act = {
                   "word": "C",
                   "lemma": "ce",
                   "pos": "pronoun",
-                  "meaning": "it (elided)"
+                  "meaning": "it"
                 },
                 {
                   "word": "est",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "lui",
@@ -9797,13 +9797,13 @@ export const faustAct3: Act = {
                   "word": "C",
                   "lemma": "ce",
                   "pos": "pronoun",
-                  "meaning": "it (elided)"
+                  "meaning": "it"
                 },
                 {
                   "word": "est",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "Siebel",
@@ -9855,7 +9855,7 @@ export const faustAct3: Act = {
                   "word": "le",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (masc. sg.)"
+                  "meaning": "the"
                 },
                 {
                   "word": "jardin",
@@ -9935,7 +9935,7 @@ export const faustAct3: Act = {
                   "word": "bel",
                   "lemma": "beau",
                   "pos": "adjective",
-                  "meaning": "handsome (before vowel)"
+                  "meaning": "handsome"
                 },
                 {
                   "word": "amoureux",
@@ -9947,7 +9947,7 @@ export const faustAct3: Act = {
                   "word": "je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "vous",
@@ -9996,7 +9996,7 @@ export const faustAct3: Act = {
                   "word": "les",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (pl.)"
+                  "meaning": "the"
                 },
                 {
                   "word": "talons",
@@ -10054,7 +10054,7 @@ export const faustAct3: Act = {
                   "word": "les",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (pl.)"
+                  "meaning": "the"
                 },
                 {
                   "word": "voisins",
@@ -10091,7 +10091,7 @@ export const faustAct3: Act = {
                   "word": "le",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (masc. sg.)"
+                  "meaning": "the"
                 },
                 {
                   "word": "chemin",
@@ -10116,7 +10116,7 @@ export const faustAct3: Act = {
                   "word": "sera",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "will be (3rd sg. fut.)"
+                  "meaning": "will be"
                 },
                 {
                   "word": "parti",
@@ -10164,7 +10164,7 @@ export const faustAct3: Act = {
                   "word": "Je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "reviendrai",
@@ -10218,13 +10218,13 @@ export const faustAct3: Act = {
                   "word": "je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "t",
                   "lemma": "te",
                   "pos": "pronoun",
-                  "meaning": "you (elided)"
+                  "meaning": "you"
                 },
                 {
                   "word": "implore",
@@ -10267,7 +10267,7 @@ export const faustAct3: Act = {
                   "word": "ma",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (fem. sg.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "main",
@@ -10328,7 +10328,7 @@ export const faustAct3: Act = {
                   "word": "ton",
                   "lemma": "ton",
                   "pos": "adjective",
-                  "meaning": "your (masc. sg.)"
+                  "meaning": "your"
                 },
                 {
                   "word": "visage",
@@ -10384,7 +10384,7 @@ export const faustAct3: Act = {
                   "word": "l",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (elided)"
+                  "meaning": "the"
                 },
                 {
                   "word": "astre",
@@ -10451,7 +10451,7 @@ export const faustAct3: Act = {
                   "word": "ta",
                   "lemma": "ton",
                   "pos": "adjective",
-                  "meaning": "your (fem. sg.)"
+                  "meaning": "your"
                 },
                 {
                   "word": "beauté",
@@ -10540,7 +10540,7 @@ export const faustAct3: Act = {
                   "word": "J",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (elided)"
+                  "meaning": "I"
                 },
                 {
                   "word": "écoute",
@@ -10558,7 +10558,7 @@ export const faustAct3: Act = {
                   "word": "je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "comprends",
@@ -10613,7 +10613,7 @@ export const faustAct3: Act = {
                   "word": "mon",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (masc. sg.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "cœur",
@@ -10675,7 +10675,7 @@ export const faustAct3: Act = {
                   "word": "Qu",
                   "lemma": "que",
                   "pos": "pronoun",
-                  "meaning": "what (elided)"
+                  "meaning": "what"
                 },
                 {
                   "word": "est-ce",
@@ -10776,7 +10776,7 @@ export const faustAct3: Act = {
                   "word": "ta",
                   "lemma": "ton",
                   "pos": "adjective",
-                  "meaning": "your (fem. sg.)"
+                  "meaning": "your"
                 },
                 {
                   "word": "bouche",
@@ -10825,7 +10825,7 @@ export const faustAct3: Act = {
                   "word": "m",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me (elided)"
+                  "meaning": "me"
                 },
                 {
                   "word": "aime",
@@ -10843,13 +10843,13 @@ export const faustAct3: Act = {
                   "word": "ne",
                   "lemma": "ne",
                   "pos": "adverb",
-                  "meaning": "not (first negative particle)"
+                  "meaning": "not"
                 },
                 {
                   "word": "m",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me (elided)"
+                  "meaning": "me"
                 },
                 {
                   "word": "aime",
@@ -10880,7 +10880,7 @@ export const faustAct3: Act = {
                   "word": "m",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me (elided)"
+                  "meaning": "me"
                 },
                 {
                   "word": "aime",
@@ -10904,7 +10904,7 @@ export const faustAct3: Act = {
                   "word": "m",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me (elided)"
+                  "meaning": "me"
                 },
                 {
                   "word": "aime",
@@ -10935,7 +10935,7 @@ export const faustAct3: Act = {
                   "word": "m",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me (elided)"
+                  "meaning": "me"
                 },
                 {
                   "word": "aime",
@@ -11004,7 +11004,7 @@ export const faustAct3: Act = {
                   "word": "tes",
                   "lemma": "ton",
                   "pos": "adjective",
-                  "meaning": "your (pl.)"
+                  "meaning": "your"
                 },
                 {
                   "word": "pas",
@@ -11041,7 +11041,7 @@ export const faustAct3: Act = {
                   "word": "ton",
                   "lemma": "ton",
                   "pos": "adjective",
-                  "meaning": "your (masc. sg.)"
+                  "meaning": "your"
                 },
                 {
                   "word": "cœur",
@@ -11053,7 +11053,7 @@ export const faustAct3: Act = {
                   "word": "l",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (elided)"
+                  "meaning": "the"
                 },
                 {
                   "word": "oracle",
@@ -11096,7 +11096,7 @@ export const faustAct3: Act = {
                   "word": "t",
                   "lemma": "te",
                   "pos": "pronoun",
-                  "meaning": "you (elided)"
+                  "meaning": "you"
                 },
                 {
                   "word": "aime",
@@ -11305,7 +11305,7 @@ export const faustAct3: Act = {
                   "word": "d",
                   "lemma": "de",
                   "pos": "preposition",
-                  "meaning": "of (elided)"
+                  "meaning": "of"
                 },
                 {
                   "word": "amour",
@@ -11361,7 +11361,7 @@ export const faustAct3: Act = {
                   "word": "Le",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (masc. sg.)"
+                  "meaning": "the"
                 },
                 {
                   "word": "bonheur",
@@ -11392,7 +11392,7 @@ export const faustAct3: Act = {
                   "word": "les",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (pl.)"
+                  "meaning": "the"
                 },
                 {
                   "word": "cieux",
@@ -11417,7 +11417,7 @@ export const faustAct3: Act = {
                   "word": "nos",
                   "lemma": "notre",
                   "pos": "adjective",
-                  "meaning": "our (pl.)"
+                  "meaning": "our"
                 },
                 {
                   "word": "deux",
@@ -11429,7 +11429,7 @@ export const faustAct3: Act = {
                   "word": "âmes",
                   "lemma": "âme",
                   "pos": "noun",
-                  "meaning": "souls (pl.)"
+                  "meaning": "souls"
                 }
               ]
             }
@@ -11448,7 +11448,7 @@ export const faustAct3: Act = {
                   "word": "Je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "veux",
@@ -11460,7 +11460,7 @@ export const faustAct3: Act = {
                   "word": "t",
                   "lemma": "te",
                   "pos": "pronoun",
-                  "meaning": "you (elided)"
+                  "meaning": "you"
                 },
                 {
                   "word": "aimer",
@@ -11516,13 +11516,13 @@ export const faustAct3: Act = {
                   "word": "Je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "t",
                   "lemma": "te",
                   "pos": "pronoun",
-                  "meaning": "to you (elided)"
+                  "meaning": "to you"
                 },
                 {
                   "word": "appartiens",
@@ -11534,13 +11534,13 @@ export const faustAct3: Act = {
                   "word": "je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "t",
                   "lemma": "te",
                   "pos": "pronoun",
-                  "meaning": "to you (elided)"
+                  "meaning": "to you"
                 },
                 {
                   "word": "adore",
@@ -11571,7 +11571,7 @@ export const faustAct3: Act = {
                   "word": "je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "veux",
@@ -11621,13 +11621,13 @@ export const faustAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "interjection",
-                  "meaning": "ah! (cry of emotion)"
+                  "meaning": "ah!"
                 },
                 {
                   "word": "partez",
                   "lemma": "partir",
                   "pos": "verb",
-                  "meaning": "depart (2nd pl. pres.)"
+                  "meaning": "depart"
                 }
               ]
             }
@@ -11665,7 +11665,7 @@ export const faustAct3: Act = {
                   "word": "Je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "chancelle",
@@ -11748,13 +11748,13 @@ export const faustAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "interjection",
-                  "meaning": "ah! (cry of emotion)"
+                  "meaning": "ah!"
                 },
                 {
                   "word": "partez",
                   "lemma": "partir",
                   "pos": "verb",
-                  "meaning": "depart (2nd pl. pres.)"
+                  "meaning": "depart"
                 },
                 {
                   "word": "oui",
@@ -11766,7 +11766,7 @@ export const faustAct3: Act = {
                   "word": "partez",
                   "lemma": "partir",
                   "pos": "verb",
-                  "meaning": "depart (2nd pl. pres.)"
+                  "meaning": "depart"
                 },
                 {
                   "word": "vite",
@@ -11785,7 +11785,7 @@ export const faustAct3: Act = {
                   "word": "Je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "tremble",
@@ -11803,13 +11803,13 @@ export const faustAct3: Act = {
                   "word": "J",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (elided)"
+                  "meaning": "I"
                 },
                 {
                   "word": "ai",
                   "lemma": "avoir",
                   "pos": "verb",
-                  "meaning": "have (1st sg. pres.)"
+                  "meaning": "have"
                 },
                 {
                   "word": "peur",
@@ -11828,7 +11828,7 @@ export const faustAct3: Act = {
                   "word": "Ne",
                   "lemma": "ne",
                   "pos": "adverb",
-                  "meaning": "not (first negative particle)"
+                  "meaning": "not"
                 },
                 {
                   "word": "brisez",
@@ -11846,7 +11846,7 @@ export const faustAct3: Act = {
                   "word": "le",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (masc. sg.)"
+                  "meaning": "the"
                 },
                 {
                   "word": "cœur",
@@ -11890,7 +11890,7 @@ export const faustAct3: Act = {
                   "word": "Tu",
                   "lemma": "tu",
                   "pos": "pronoun",
-                  "meaning": "you (2nd person sg. informal)"
+                  "meaning": "you"
                 },
                 {
                   "word": "veux",
@@ -11908,7 +11908,7 @@ export const faustAct3: Act = {
                   "word": "je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "te",
@@ -11945,7 +11945,7 @@ export const faustAct3: Act = {
                   "word": "ma",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (fem. sg.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "douleur",
@@ -11964,7 +11964,7 @@ export const faustAct3: Act = {
                   "word": "Tu",
                   "lemma": "tu",
                   "pos": "pronoun",
-                  "meaning": "you (2nd person sg. informal)"
+                  "meaning": "you"
                 },
                 {
                   "word": "me",
@@ -11982,7 +11982,7 @@ export const faustAct3: Act = {
                   "word": "le",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (masc. sg.)"
+                  "meaning": "the"
                 },
                 {
                   "word": "cœur",
@@ -12034,7 +12034,7 @@ export const faustAct3: Act = {
                   "word": "je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "vous",
@@ -12046,7 +12046,7 @@ export const faustAct3: Act = {
                   "word": "suis",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "am (1st sg. pres.)"
+                  "meaning": "am"
                 },
                 {
                   "word": "chère",
@@ -12114,13 +12114,13 @@ export const faustAct3: Act = {
                   "word": "je",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (1st person subject)"
+                  "meaning": "I"
                 },
                 {
                   "word": "devais",
                   "lemma": "devoir",
                   "pos": "verb",
-                  "meaning": "had to (imperf.)"
+                  "meaning": "had to"
                 },
                 {
                   "word": "taire",
@@ -12151,7 +12151,7 @@ export const faustAct3: Act = {
                   "word": "ma",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (fem. sg.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "prière",
@@ -12182,7 +12182,7 @@ export const faustAct3: Act = {
                   "word": "mes",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (pl.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "vœux",
@@ -12201,13 +12201,13 @@ export const faustAct3: Act = {
                   "word": "Partez",
                   "lemma": "partir",
                   "pos": "verb",
-                  "meaning": "depart (2nd pl. pres.)"
+                  "meaning": "depart"
                 },
                 {
                   "word": "partez",
                   "lemma": "partir",
                   "pos": "verb",
-                  "meaning": "depart (2nd pl. pres.)"
+                  "meaning": "depart"
                 },
                 {
                   "word": "oui",
@@ -12219,7 +12219,7 @@ export const faustAct3: Act = {
                   "word": "partez",
                   "lemma": "partir",
                   "pos": "verb",
-                  "meaning": "depart (2nd pl. pres.)"
+                  "meaning": "depart"
                 },
                 {
                   "word": "vite",
@@ -12321,7 +12321,7 @@ export const faustAct3: Act = {
                   "word": "ma",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (fem. sg.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "volonté",
@@ -12340,7 +12340,7 @@ export const faustAct3: Act = {
                   "word": "J",
                   "lemma": "je",
                   "pos": "pronoun",
-                  "meaning": "I (elided)"
+                  "meaning": "I"
                 },
                 {
                   "word": "obéis",
@@ -12395,7 +12395,7 @@ export const faustAct3: Act = {
                   "word": "l",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (elided)"
+                  "meaning": "the"
                 },
                 {
                   "word": "aurore",
@@ -12495,19 +12495,19 @@ export const faustAct3: Act = {
                   "word": "Tu",
                   "lemma": "tu",
                   "pos": "pronoun",
-                  "meaning": "you (2nd person sg. informal)"
+                  "meaning": "you"
                 },
                 {
                   "word": "m",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me (elided)"
+                  "meaning": "me"
                 },
                 {
                   "word": "aimes",
                   "lemma": "aimer",
                   "pos": "verb",
-                  "meaning": "love (2nd sg. pres.)"
+                  "meaning": "love"
                 }
               ]
             }
@@ -12567,7 +12567,7 @@ export const faustAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "interjection",
-                  "meaning": "ah! (cry of emotion)"
+                  "meaning": "ah!"
                 },
                 {
                   "word": "fuyons",
@@ -12617,7 +12617,7 @@ export const faustAct3: Act = {
                   "word": "Tu",
                   "lemma": "tu",
                   "pos": "pronoun",
-                  "meaning": "you (2nd person sg. informal)"
+                  "meaning": "you"
                 },
                 {
                   "word": "nous",
@@ -12734,7 +12734,7 @@ export const faustAct3: Act = {
                   "word": "l",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (elided)"
+                  "meaning": "the"
                 },
                 {
                   "word": "école",
@@ -12828,7 +12828,7 @@ export const faustAct3: Act = {
                   "word": "qu",
                   "lemma": "que",
                   "pos": "pronoun",
-                  "meaning": "what (elided)"
+                  "meaning": "what"
                 },
                 {
                   "word": "elle",
@@ -12840,7 +12840,7 @@ export const faustAct3: Act = {
                   "word": "va",
                   "lemma": "aller",
                   "pos": "verb",
-                  "meaning": "goes (3rd sg. pres.)"
+                  "meaning": "goes"
                 },
                 {
                   "word": "conter",
@@ -12890,7 +12890,7 @@ export const faustAct3: Act = {
                   "word": "Tenez",
                   "lemma": "tenir",
                   "pos": "verb",
-                  "meaning": "hold (2nd pl. pres.)"
+                  "meaning": "hold"
                 },
                 {
                   "word": "Elle",
@@ -12941,7 +12941,7 @@ export const faustAct3: Act = {
                   "word": "m",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me (elided)"
+                  "meaning": "me"
                 },
                 {
                   "word": "aime",
@@ -12971,7 +12971,7 @@ export const faustAct3: Act = {
                   "word": "mon",
                   "lemma": "mon",
                   "pos": "adjective",
-                  "meaning": "my (masc. sg.)"
+                  "meaning": "my"
                 },
                 {
                   "word": "cœur",
@@ -12990,7 +12990,7 @@ export const faustAct3: Act = {
                   "word": "L",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (elided)"
+                  "meaning": "the"
                 },
                 {
                   "word": "oiseau",
@@ -13008,7 +13008,7 @@ export const faustAct3: Act = {
                   "word": "le",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (masc. sg.)"
+                  "meaning": "the"
                 },
                 {
                   "word": "vent",
@@ -13033,13 +13033,13 @@ export const faustAct3: Act = {
                   "word": "Toutes",
                   "lemma": "tout",
                   "pos": "pronoun",
-                  "meaning": "all (fem. pl.)"
+                  "meaning": "all"
                 },
                 {
                   "word": "les",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (pl.)"
+                  "meaning": "the"
                 },
                 {
                   "word": "voix",
@@ -13113,7 +13113,7 @@ export const faustAct3: Act = {
                   "word": "t",
                   "lemma": "te",
                   "pos": "pronoun",
-                  "meaning": "you (elided)"
+                  "meaning": "you"
                 },
                 {
                   "word": "aime",
@@ -13125,7 +13125,7 @@ export const faustAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "interjection",
-                  "meaning": "ah! (cry of emotion)"
+                  "meaning": "ah!"
                 },
                 {
                   "word": "qu",
@@ -13143,7 +13143,7 @@ export const faustAct3: Act = {
                   "word": "est",
                   "lemma": "être",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "doux",
@@ -13174,7 +13174,7 @@ export const faustAct3: Act = {
                   "word": "Le",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (masc. sg.)"
+                  "meaning": "the"
                 },
                 {
                   "word": "ciel",
@@ -13198,7 +13198,7 @@ export const faustAct3: Act = {
                   "word": "l",
                   "lemma": "le",
                   "pos": "particle",
-                  "meaning": "the (elided)"
+                  "meaning": "the"
                 },
                 {
                   "word": "air",
@@ -13210,7 +13210,7 @@ export const faustAct3: Act = {
                   "word": "m",
                   "lemma": "me",
                   "pos": "pronoun",
-                  "meaning": "me (elided)"
+                  "meaning": "me"
                 },
                 {
                   "word": "enivre",
@@ -13321,7 +13321,7 @@ export const faustAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "interjection",
-                  "meaning": "ah! (cry of emotion)"
+                  "meaning": "ah!"
                 },
                 {
                   "word": "presse",
@@ -13333,7 +13333,7 @@ export const faustAct3: Act = {
                   "word": "ton",
                   "lemma": "ton",
                   "pos": "adjective",
-                  "meaning": "your (masc. sg.)"
+                  "meaning": "your"
                 },
                 {
                   "word": "retour",
@@ -13406,7 +13406,7 @@ export const faustAct3: Act = {
                   "word": "Ah",
                   "lemma": "ah",
                   "pos": "interjection",
-                  "meaning": "ah! (cry of emotion)"
+                  "meaning": "ah!"
                 }
               ]
             }

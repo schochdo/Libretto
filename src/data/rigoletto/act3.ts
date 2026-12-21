@@ -673,7 +673,7 @@ export const rigolettoAct3: Act = {
                   "word": "Quali",
                   "lemma": "quali",
                   "pos": "noun",
-                  "meaning": "which (pl.)"
+                  "meaning": "which"
                 }
               ]
             }
@@ -1270,7 +1270,7 @@ export const rigolettoAct3: Act = {
                   "word": "è",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "mobil",
@@ -2259,7 +2259,7 @@ export const rigolettoAct3: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "signore",
@@ -4650,7 +4650,7 @@ export const rigolettoAct3: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "piace",
@@ -5001,7 +5001,7 @@ export const rigolettoAct3: Act = {
                   "word": "è",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "mobil",
@@ -7225,7 +7225,7 @@ export const rigolettoAct3: Act = {
                   "word": "rubello",
                   "lemma": "rubello",
                   "pos": "adjective",
-                  "meaning": "rebellious (masc.)"
+                  "meaning": "rebellious"
                 }
               ]
             },
@@ -9450,7 +9450,7 @@ export const rigolettoAct3: Act = {
                   "word": "è",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "mobil",
@@ -9550,7 +9550,7 @@ export const rigolettoAct3: Act = {
                   "word": "È",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "menzogner",
@@ -9581,7 +9581,7 @@ export const rigolettoAct3: Act = {
                   "word": "è",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "is (3rd sg. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "mobil",
@@ -10984,7 +10984,7 @@ export const rigolettoAct3: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "pregherò",

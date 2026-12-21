@@ -5601,7 +5601,7 @@ export const turandotAct3: Act = {
                   "word": "Liù",
                   "lemma": "Liù",
                   "pos": "noun",
-                  "meaning": "Liù (young slave girl)"
+                  "meaning": "Liù"
                 }
               ]
             }
@@ -5620,7 +5620,7 @@ export const turandotAct3: Act = {
                   "word": "Liù",
                   "lemma": "Liù",
                   "pos": "noun",
-                  "meaning": "Liù (young slave girl)"
+                  "meaning": "Liù"
                 },
                 {
                   "word": "Sorgi",
@@ -5718,7 +5718,7 @@ export const turandotAct3: Act = {
                   "word": "Liù",
                   "lemma": "Liù",
                   "pos": "noun",
-                  "meaning": "Liù (young slave girl)"
+                  "meaning": "Liù"
                 }
               ]
             },
@@ -5971,7 +5971,7 @@ export const turandotAct3: Act = {
                   "word": "Liù",
                   "lemma": "Liù",
                   "pos": "noun",
-                  "meaning": "Liù (young slave girl)"
+                  "meaning": "Liù"
                 },
                 {
                   "word": "bontà",
@@ -5983,7 +5983,7 @@ export const turandotAct3: Act = {
                   "word": "Liù",
                   "lemma": "Liù",
                   "pos": "noun",
-                  "meaning": "Liù (young slave girl)"
+                  "meaning": "Liù"
                 },
                 {
                   "word": "dolcezza",
@@ -6499,7 +6499,7 @@ export const turandotAct3: Act = {
                   "word": "Liù",
                   "lemma": "Liù",
                   "pos": "noun",
-                  "meaning": "Liù (young slave girl)"
+                  "meaning": "Liù"
                 },
                 {
                   "word": "bontà",
@@ -6530,7 +6530,7 @@ export const turandotAct3: Act = {
                   "word": "Liù",
                   "lemma": "Liù",
                   "pos": "noun",
-                  "meaning": "Liù (young slave girl)"
+                  "meaning": "Liù"
                 },
                 {
                   "word": "bontà",
@@ -6542,7 +6542,7 @@ export const turandotAct3: Act = {
                   "word": "Liù",
                   "lemma": "Liù",
                   "pos": "noun",
-                  "meaning": "Liù (young slave girl)"
+                  "meaning": "Liù"
                 },
                 {
                   "word": "dolcezza",
@@ -6573,7 +6573,7 @@ export const turandotAct3: Act = {
                   "word": "Liù",
                   "lemma": "Liù",
                   "pos": "noun",
-                  "meaning": "Liù (young slave girl)"
+                  "meaning": "Liù"
                 },
                 {
                   "word": "Poesia",

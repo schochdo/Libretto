@@ -974,7 +974,7 @@ export const donGiovanniAct2: Act = {
                   "word": "elle",
                   "lemma": "elle",
                   "pos": "pronoun",
-                  "meaning": "they (fem.)"
+                  "meaning": "they"
                 },
                 {
                   "word": "per",
@@ -1127,7 +1127,7 @@ export const donGiovanniAct2: Act = {
                   "word": "tutte",
                   "lemma": "tutte",
                   "pos": "noun",
-                  "meaning": "all (fem.)"
+                  "meaning": "all"
                 }
               ]
             }
@@ -1331,7 +1331,7 @@ export const donGiovanniAct2: Act = {
                   "word": "tutte",
                   "lemma": "tutte",
                   "pos": "noun",
-                  "meaning": "all (fem.)"
+                  "meaning": "all"
                 },
                 {
                   "word": "quante",
@@ -3245,7 +3245,7 @@ export const donGiovanniAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             },
@@ -4116,7 +4116,7 @@ export const donGiovanniAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             }
@@ -4465,7 +4465,7 @@ export const donGiovanniAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "mi",
@@ -4527,7 +4527,7 @@ export const donGiovanniAct2: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             }
@@ -4825,7 +4825,7 @@ export const donGiovanniAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "tutta",
@@ -6664,7 +6664,7 @@ export const donGiovanniAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "m",
@@ -6817,7 +6817,7 @@ export const donGiovanniAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "qua",
@@ -11930,7 +11930,7 @@ export const donGiovanniAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "a",
@@ -12085,7 +12085,7 @@ export const donGiovanniAct2: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "capite",
@@ -12258,7 +12258,7 @@ export const donGiovanniAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "signore",
@@ -12760,7 +12760,7 @@ export const donGiovanniAct2: Act = {
                   "word": "enormi",
                   "lemma": "enormi",
                   "pos": "noun",
-                  "meaning": "enormous (pl.)"
+                  "meaning": "enormous"
                 }
               ]
             },
@@ -15731,7 +15731,7 @@ export const donGiovanniAct2: Act = {
                   "word": "assassina",
                   "lemma": "assassino",
                   "pos": "noun",
-                  "meaning": "killer (fem.)"
+                  "meaning": "killer"
                 }
               ]
             },
@@ -16569,7 +16569,7 @@ export const donGiovanniAct2: Act = {
                   "word": "quali",
                   "lemma": "quali",
                   "pos": "noun",
-                  "meaning": "which (pl.)"
+                  "meaning": "which"
                 },
                 {
                   "word": "eccessi",
@@ -17954,7 +17954,7 @@ export const donGiovanniAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "Scusate",
@@ -19376,7 +19376,7 @@ export const donGiovanniAct2: Act = {
                   "word": "tanta",
                   "lemma": "tanta",
                   "pos": "noun",
-                  "meaning": "so much (fem.)"
+                  "meaning": "so much"
                 },
                 {
                   "word": "indifferenza",
@@ -21202,7 +21202,7 @@ export const donGiovanniAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "cenar",
@@ -21507,7 +21507,7 @@ export const donGiovanniAct2: Act = {
                   "word": "Verrete",
                   "lemma": "verrete",
                   "pos": "noun",
-                  "meaning": "you will come (pl.)"
+                  "meaning": "you will come"
                 },
                 {
                   "word": "a",
@@ -23194,7 +23194,7 @@ export const donGiovanniAct2: Act = {
                   "word": "preparata",
                   "lemma": "preparata",
                   "pos": "noun",
-                  "meaning": "prepared (fem.)"
+                  "meaning": "prepared"
                 }
               ]
             },
@@ -23207,7 +23207,7 @@ export const donGiovanniAct2: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "suonate",
@@ -24847,7 +24847,7 @@ export const donGiovanniAct2: Act = {
                   "word": "sorgete",
                   "lemma": "sorgete",
                   "pos": "noun",
-                  "meaning": "arise! (pl.)"
+                  "meaning": "arise!"
                 },
                 {
                   "word": "non",

@@ -1336,7 +1336,7 @@ export const aidaAct2: Act = {
                   "word": "amica",
                   "lemma": "amica",
                   "pos": "noun",
-                  "meaning": "friend (fem.)"
+                  "meaning": "friend"
                 },
                 {
                   "word": "tua",
@@ -7467,7 +7467,7 @@ export const aidaAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "potria",
@@ -7571,7 +7571,7 @@ export const aidaAct2: Act = {
                   "word": "volgi",
                   "lemma": "volgere",
                   "pos": "verb",
-                  "meaning": "turn (2nd sg. imper.)"
+                  "meaning": "turn"
                 },
                 {
                   "word": "clemente",
@@ -7798,7 +7798,7 @@ export const aidaAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "potria",
@@ -8173,7 +8173,7 @@ export const aidaAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "potria",
@@ -8277,7 +8277,7 @@ export const aidaAct2: Act = {
                   "word": "volgi",
                   "lemma": "volgere",
                   "pos": "verb",
-                  "meaning": "turn (2nd sg. imper.)"
+                  "meaning": "turn"
                 },
                 {
                   "word": "clemente",
@@ -8504,7 +8504,7 @@ export const aidaAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "potria",
@@ -8836,7 +8836,7 @@ export const aidaAct2: Act = {
                   "word": "Quali",
                   "lemma": "quali",
                   "pos": "noun",
-                  "meaning": "which (pl.)"
+                  "meaning": "which"
                 },
                 {
                   "word": "sguardi",
@@ -9273,7 +9273,7 @@ export const aidaAct2: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "doman",
@@ -9508,7 +9508,7 @@ export const aidaAct2: Act = {
                   "word": "Quali",
                   "lemma": "quali",
                   "pos": "noun",
-                  "meaning": "which (pl.)"
+                  "meaning": "which"
                 },
                 {
                   "word": "sguardi",
@@ -9698,7 +9698,7 @@ export const aidaAct2: Act = {
                   "word": "imploriamo",
                   "lemma": "implorare",
                   "pos": "verb",
-                  "meaning": "we implore (1st pl. pres.)"
+                  "meaning": "we implore"
                 }
               ]
             },
@@ -9994,7 +9994,7 @@ export const aidaAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "potria",
@@ -10468,7 +10468,7 @@ export const aidaAct2: Act = {
                   "word": "volgi",
                   "lemma": "volgere",
                   "pos": "verb",
-                  "meaning": "turn (2nd sg. imper.)"
+                  "meaning": "turn"
                 },
                 {
                   "word": "clemente",
@@ -10529,7 +10529,7 @@ export const aidaAct2: Act = {
                   "word": "favella",
                   "lemma": "favellare",
                   "pos": "verb",
-                  "meaning": "speaks (3rd sg. pres.)"
+                  "meaning": "speaks"
                 }
               ]
             },
@@ -10664,7 +10664,7 @@ export const aidaAct2: Act = {
                   "word": "volgi",
                   "lemma": "volgere",
                   "pos": "verb",
-                  "meaning": "turn (2nd sg. imper.)"
+                  "meaning": "turn"
                 },
                 {
                   "word": "clemente",
@@ -10701,7 +10701,7 @@ export const aidaAct2: Act = {
                   "word": "sale",
                   "lemma": "salire",
                   "pos": "verb",
-                  "meaning": "ascends (3rd sg. pres.)"
+                  "meaning": "ascends"
                 },
                 {
                   "word": "ai",
@@ -10750,7 +10750,7 @@ export const aidaAct2: Act = {
                   "word": "fa",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "makes (3rd sg. pres.)"
+                  "meaning": "makes"
                 },
                 {
                   "word": "scettro",
@@ -10817,7 +10817,7 @@ export const aidaAct2: Act = {
                   "word": "siamo",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "are (1st pl. pres.)"
+                  "meaning": "are"
                 }
               ]
             },
@@ -10854,7 +10854,7 @@ export const aidaAct2: Act = {
                   "word": "imploriamo",
                   "lemma": "implorare",
                   "pos": "verb",
-                  "meaning": "we implore (1st pl. pres.)"
+                  "meaning": "we implore"
                 }
               ]
             }
@@ -10916,7 +10916,7 @@ export const aidaAct2: Act = {
                   "word": "chiudi",
                   "lemma": "chiudere",
                   "pos": "verb",
-                  "meaning": "close (2nd sg. imper.)"
+                  "meaning": "close"
                 },
                 {
                   "word": "il",
@@ -11106,7 +11106,7 @@ export const aidaAct2: Act = {
                   "word": "ho",
                   "lemma": "avere",
                   "pos": "verb",
-                  "meaning": "I have (1st sg. pres.)"
+                  "meaning": "I have"
                 },
                 {
                   "word": "nel",
@@ -13674,7 +13674,7 @@ export const aidaAct2: Act = {
                   "word": "Tutte",
                   "lemma": "tutte",
                   "pos": "noun",
-                  "meaning": "all (fem.)"
+                  "meaning": "all"
                 },
                 {
                   "word": "in",
@@ -13871,7 +13871,7 @@ export const aidaAct2: Act = {
                   "word": "aspetta",
                   "lemma": "aspettare",
                   "pos": "verb",
-                  "meaning": "awaits (3rd sg. pres.)"
+                  "meaning": "awaits"
                 }
               ]
             }
@@ -13951,7 +13951,7 @@ export const aidaAct2: Act = {
                   "word": "protegge",
                   "lemma": "proteggere",
                   "pos": "verb",
-                  "meaning": "protects (3rd sg. pres.)"
+                  "meaning": "protects"
                 }
               ]
             }
@@ -13976,7 +13976,7 @@ export const aidaAct2: Act = {
                   "word": "leviamo",
                   "lemma": "levare",
                   "pos": "verb",
-                  "meaning": "let us raise (1st pl. imper.)"
+                  "meaning": "let us raise"
                 },
                 {
                   "word": "ad",
@@ -14025,7 +14025,7 @@ export const aidaAct2: Act = {
                   "word": "difende",
                   "lemma": "difendere",
                   "pos": "verb",
-                  "meaning": "defends (3rd sg. pres.)"
+                  "meaning": "defends"
                 }
               ]
             }

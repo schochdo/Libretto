@@ -5342,7 +5342,7 @@ export const butterflyAct1: Act = {
                   "word": "AMICHE",
                   "lemma": "amiche",
                   "pos": "noun",
-                  "meaning": "friends (fem.)"
+                  "meaning": "friends"
                 },
                 {
                   "word": "Come",
@@ -5622,7 +5622,7 @@ export const butterflyAct1: Act = {
                   "word": "Amiche",
                   "lemma": "amiche",
                   "pos": "noun",
-                  "meaning": "friends (fem.)"
+                  "meaning": "friends"
                 },
                 {
                   "word": "io",
@@ -5793,7 +5793,7 @@ export const butterflyAct1: Act = {
                   "word": "Amiche",
                   "lemma": "amiche",
                   "pos": "noun",
-                  "meaning": "friends (fem.)"
+                  "meaning": "friends"
                 },
                 {
                   "word": "io",
@@ -6052,7 +6052,7 @@ export const butterflyAct1: Act = {
                   "word": "amica",
                   "lemma": "amica",
                   "pos": "noun",
-                  "meaning": "friend (fem.)"
+                  "meaning": "friend"
                 }
               ]
             },
@@ -6284,7 +6284,7 @@ export const butterflyAct1: Act = {
                   "word": "amica",
                   "lemma": "amica",
                   "pos": "noun",
-                  "meaning": "friend (fem.)"
+                  "meaning": "friend"
                 }
               ]
             },
@@ -7272,7 +7272,7 @@ export const butterflyAct1: Act = {
                   "word": "amiche",
                   "lemma": "amiche",
                   "pos": "noun",
-                  "meaning": "friends (fem.)"
+                  "meaning": "friends"
                 },
                 {
                   "word": "Vero",
@@ -8188,7 +8188,7 @@ export const butterflyAct1: Act = {
                   "word": "AMICHE",
                   "lemma": "amiche",
                   "pos": "noun",
-                  "meaning": "friends (fem.)"
+                  "meaning": "friends"
                 }
               ]
             },
@@ -11006,7 +11006,7 @@ export const butterflyAct1: Act = {
                   "word": "AMICHE",
                   "lemma": "amiche",
                   "pos": "noun",
-                  "meaning": "friends (fem.)"
+                  "meaning": "friends"
                 }
               ]
             },
@@ -11098,7 +11098,7 @@ export const butterflyAct1: Act = {
                   "word": "AMICHE",
                   "lemma": "amiche",
                   "pos": "noun",
-                  "meaning": "friends (fem.)"
+                  "meaning": "friends"
                 }
               ]
             },
@@ -11282,7 +11282,7 @@ export const butterflyAct1: Act = {
                   "word": "AMICHE",
                   "lemma": "amiche",
                   "pos": "noun",
-                  "meaning": "friends (fem.)"
+                  "meaning": "friends"
                 }
               ]
             },
@@ -11374,7 +11374,7 @@ export const butterflyAct1: Act = {
                   "word": "AMICHE",
                   "lemma": "amiche",
                   "pos": "noun",
-                  "meaning": "friends (fem.)"
+                  "meaning": "friends"
                 }
               ]
             },
@@ -11552,7 +11552,7 @@ export const butterflyAct1: Act = {
                   "word": "AMICHE",
                   "lemma": "amiche",
                   "pos": "noun",
-                  "meaning": "friends (fem.)"
+                  "meaning": "friends"
                 }
               ]
             },
@@ -11632,7 +11632,7 @@ export const butterflyAct1: Act = {
                   "word": "AMICHE",
                   "lemma": "amiche",
                   "pos": "noun",
-                  "meaning": "friends (fem.)"
+                  "meaning": "friends"
                 }
               ]
             },
@@ -11792,7 +11792,7 @@ export const butterflyAct1: Act = {
                   "word": "AMICHE",
                   "lemma": "amiche",
                   "pos": "noun",
-                  "meaning": "friends (fem.)"
+                  "meaning": "friends"
                 }
               ]
             },
@@ -11860,7 +11860,7 @@ export const butterflyAct1: Act = {
                   "word": "AMICHE",
                   "lemma": "amiche",
                   "pos": "noun",
-                  "meaning": "friends (fem.)"
+                  "meaning": "friends"
                 }
               ]
             },
@@ -11983,7 +11983,7 @@ export const butterflyAct1: Act = {
                   "word": "AMICHE",
                   "lemma": "amiche",
                   "pos": "noun",
-                  "meaning": "friends (fem.)"
+                  "meaning": "friends"
                 }
               ]
             },
@@ -12051,7 +12051,7 @@ export const butterflyAct1: Act = {
                   "word": "AMICHE",
                   "lemma": "amiche",
                   "pos": "noun",
-                  "meaning": "friends (fem.)"
+                  "meaning": "friends"
                 }
               ]
             },
@@ -12187,7 +12187,7 @@ export const butterflyAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "sembran",
@@ -12434,7 +12434,7 @@ export const butterflyAct1: Act = {
                   "word": "AMICHE",
                   "lemma": "amiche",
                   "pos": "noun",
-                  "meaning": "friends (fem.)"
+                  "meaning": "friends"
                 }
               ]
             },
@@ -12606,7 +12606,7 @@ export const butterflyAct1: Act = {
                   "word": "AMICHE",
                   "lemma": "amiche",
                   "pos": "noun",
-                  "meaning": "friends (fem.)"
+                  "meaning": "friends"
                 }
               ]
             },
@@ -17413,7 +17413,7 @@ export const butterflyAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "chiudete",
@@ -19113,7 +19113,7 @@ export const butterflyAct1: Act = {
                   "word": "lunghi",
                   "lemma": "lunghi",
                   "pos": "noun",
-                  "meaning": "long (masc. pl.)"
+                  "meaning": "long"
                 },
                 {
                   "word": "occhi",
@@ -19152,7 +19152,7 @@ export const butterflyAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             },

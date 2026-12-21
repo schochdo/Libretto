@@ -7354,7 +7354,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "meine",
                   "lemma": "mein",
                   "pos": "pronoun",
-                  "meaning": "my (possessive)"
+                  "meaning": "my"
                 }
               ]
             }
@@ -8365,7 +8365,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "die",
                   "lemma": "die",
                   "pos": "pronoun",
-                  "meaning": "the (def. art.)"
+                  "meaning": "the"
                 },
                 {
                   "word": "Burg",
@@ -8936,7 +8936,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Pamina",
                   "lemma": "Pamina",
                   "pos": "noun",
-                  "meaning": "Pamina (proper name)"
+                  "meaning": "Pamina"
                 },
                 {
                   "word": "Ha",
@@ -9229,7 +9229,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Monostatos",
                   "lemma": "Monostatos",
                   "pos": "noun",
-                  "meaning": "Monostatos (proper name)"
+                  "meaning": "Monostatos"
                 },
                 {
                   "word": "bestraft werden wird",
@@ -10791,7 +10791,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Papageno",
                   "lemma": "Papageno",
                   "pos": "noun",
-                  "meaning": "Papageno (proper name)"
+                  "meaning": "Papageno"
                 }
               ]
             }
@@ -11868,7 +11868,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Sarastro",
                   "lemma": "Sarastro",
                   "pos": "noun",
-                  "meaning": "Sarastro (proper name)"
+                  "meaning": "Sarastro"
                 },
                 {
                   "word": "erblicken",
@@ -14921,7 +14921,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "ihr",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "oder",
@@ -15240,7 +15240,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "Pamina",
                   "lemma": "Pamina",
                   "pos": "noun",
-                  "meaning": "Pamina (proper name)"
+                  "meaning": "Pamina"
                 },
                 {
                   "word": "höre",
@@ -15810,7 +15810,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "ihr",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "Sklaven",
@@ -16757,7 +16757,7 @@ export const dieZauberfloeteAct1: Act = {
                   "word": "meine",
                   "lemma": "mein",
                   "pos": "pronoun",
-                  "meaning": "my (possessive)"
+                  "meaning": "my"
                 },
                 {
                   "word": "Mutter",

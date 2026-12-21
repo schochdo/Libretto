@@ -75,7 +75,7 @@ export const laTraviataAct1: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "tardaste",
@@ -329,7 +329,7 @@ export const laTraviataAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "potrete",
@@ -1070,7 +1070,7 @@ export const laTraviataAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "pensa",
@@ -1183,7 +1183,7 @@ export const laTraviataAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "chiese",
@@ -1441,7 +1441,7 @@ export const laTraviataAct1: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "Barone",
@@ -2556,7 +2556,7 @@ export const laTraviataAct1: Act = {
                   "word": "l'",
                   "lemma": "il",
                   "pos": "particle",
-                  "meaning": "the (elided)"
+                  "meaning": "the"
                 },
                 {
                   "word": "amore",
@@ -2581,7 +2581,7 @@ export const laTraviataAct1: Act = {
                   "word": "quell'",
                   "lemma": "quello",
                   "pos": "adjective",
-                  "meaning": "that (elided)"
+                  "meaning": "that"
                 },
                 {
                   "word": "occhio",
@@ -2787,7 +2787,7 @@ export const laTraviataAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "saprò",
@@ -3941,7 +3941,7 @@ export const laTraviataAct1: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "soffrite",
@@ -4158,7 +4158,7 @@ export const laTraviataAct1: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "qui",
@@ -4771,7 +4771,7 @@ export const laTraviataAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "v",
@@ -6362,7 +6362,7 @@ export const laTraviataAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "gentil",

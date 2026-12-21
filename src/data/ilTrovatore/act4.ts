@@ -1306,7 +1306,7 @@ export const trovatoreAct4: Act = {
                   "word": "Leonora",
                   "lemma": "Leonora",
                   "pos": "noun",
-                  "meaning": "Leonora (noble lady)"
+                  "meaning": "Leonora"
                 }
               ]
             }
@@ -1663,7 +1663,7 @@ export const trovatoreAct4: Act = {
                   "word": "fian",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "shall be (pl.)"
+                  "meaning": "shall be"
                 },
                 {
                   "word": "queste",
@@ -1850,7 +1850,7 @@ export const trovatoreAct4: Act = {
                   "word": "Leonora",
                   "lemma": "Leonora",
                   "pos": "noun",
-                  "meaning": "Leonora (noble lady)"
+                  "meaning": "Leonora"
                 },
                 {
                   "word": "addio",
@@ -6946,7 +6946,7 @@ export const trovatoreAct4: Act = {
                   "word": "Leonora",
                   "lemma": "Leonora",
                   "pos": "noun",
-                  "meaning": "Leonora (noble lady)"
+                  "meaning": "Leonora"
                 }
               ]
             },

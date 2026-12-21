@@ -1983,7 +1983,7 @@ export const donGiovanniAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             }
@@ -2045,7 +2045,7 @@ export const donGiovanniAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "o",
@@ -3196,7 +3196,7 @@ export const donGiovanniAct1: Act = {
                   "word": "amica",
                   "lemma": "amica",
                   "pos": "noun",
-                  "meaning": "friend (fem.)"
+                  "meaning": "friend"
                 },
                 {
                   "word": "Il",
@@ -7348,7 +7348,7 @@ export const donGiovanniAct1: Act = {
                   "word": "quali",
                   "lemma": "quali",
                   "pos": "noun",
-                  "meaning": "which (pl.)"
+                  "meaning": "which"
                 },
                 {
                   "word": "sono",
@@ -8065,7 +8065,7 @@ export const donGiovanniAct1: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             },
@@ -8339,7 +8339,7 @@ export const donGiovanniAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "non",
@@ -8753,7 +8753,7 @@ export const donGiovanniAct1: Act = {
                   "word": "leggete",
                   "lemma": "leggete",
                   "pos": "noun",
-                  "meaning": "read! (pl.)"
+                  "meaning": "read!"
                 },
                 {
                   "word": "con",
@@ -9673,7 +9673,7 @@ export const donGiovanniAct1: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "sapete",
@@ -10425,7 +10425,7 @@ export const donGiovanniAct1: Act = {
                   "word": "sarà",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "will be (3rd sg. fut.)"
+                  "meaning": "will be"
                 }
               ]
             }
@@ -10786,7 +10786,7 @@ export const donGiovanniAct1: Act = {
                   "word": "sarà",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "will be (3rd sg. fut.)"
+                  "meaning": "will be"
                 }
               ]
             }
@@ -13042,7 +13042,7 @@ export const donGiovanniAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "così",
@@ -13098,7 +13098,7 @@ export const donGiovanniAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "siete",
@@ -13926,7 +13926,7 @@ export const donGiovanniAct1: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "non",
@@ -14284,7 +14284,7 @@ export const donGiovanniAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "altri",
@@ -14537,7 +14537,7 @@ export const donGiovanniAct1: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             }
@@ -16890,7 +16890,7 @@ export const donGiovanniAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "bella",
@@ -19761,7 +19761,7 @@ export const donGiovanniAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             },
@@ -20559,7 +20559,7 @@ export const donGiovanniAct1: Act = {
                   "word": "assalitrice",
                   "lemma": "assalitore",
                   "pos": "noun",
-                  "meaning": "attacker (fem.)"
+                  "meaning": "attacker"
                 },
                 {
                   "word": "ed",
@@ -22087,7 +22087,7 @@ export const donGiovanniAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "m",
@@ -22277,7 +22277,7 @@ export const donGiovanniAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             },
@@ -22821,7 +22821,7 @@ export const donGiovanniAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             }
@@ -25984,7 +25984,7 @@ export const donGiovanniAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "passata",
@@ -27022,7 +27022,7 @@ export const donGiovanniAct1: Act = {
                   "word": "Vogliam",
                   "lemma": "volere",
                   "pos": "verb",
-                  "meaning": "we want (1st pl. pres.)"
+                  "meaning": "we want"
                 },
                 {
                   "word": "star",
@@ -27047,7 +27047,7 @@ export const donGiovanniAct1: Act = {
                   "word": "vogliam",
                   "lemma": "volere",
                   "pos": "verb",
-                  "meaning": "we want (1st pl. pres.)"
+                  "meaning": "we want"
                 },
                 {
                   "word": "ridere",
@@ -28176,7 +28176,7 @@ export const donGiovanniAct1: Act = {
                   "word": "amica",
                   "lemma": "amica",
                   "pos": "noun",
-                  "meaning": "friend (fem.)"
+                  "meaning": "friend"
                 },
                 {
                   "word": "dice",
@@ -28407,7 +28407,7 @@ export const donGiovanniAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "temo",

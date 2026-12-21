@@ -3443,7 +3443,7 @@ export const turandotAct2: Act = {
                   "word": "marescialla",
                   "lemma": "maresciallo",
                   "pos": "noun",
-                  "meaning": "marshal (fem.)"
+                  "meaning": "marshal"
                 },
                 {
                   "word": "del",
@@ -7402,7 +7402,7 @@ export const turandotAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "su",
@@ -7414,7 +7414,7 @@ export const turandotAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "quella",

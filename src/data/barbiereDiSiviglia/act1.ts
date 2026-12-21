@@ -1445,7 +1445,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "che",
@@ -1531,7 +1531,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "che",
@@ -1648,7 +1648,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "tanta",
                   "lemma": "tanta",
                   "pos": "noun",
-                  "meaning": "so much (fem.)"
+                  "meaning": "so much"
                 },
                 {
                   "word": "cortesia",
@@ -7380,7 +7380,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "temete",
                   "lemma": "temete",
                   "pos": "noun",
-                  "meaning": "fear! (pl.)"
+                  "meaning": "fear!"
                 }
               ]
             }
@@ -9497,7 +9497,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "stesso",
@@ -9794,7 +9794,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "bramate",
@@ -9987,7 +9987,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "sempre",
@@ -10210,7 +10210,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "seguite",
@@ -10445,7 +10445,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "sola",
@@ -11854,7 +11854,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "dovreste",
@@ -17441,7 +17441,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "dite",
@@ -18163,7 +18163,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "credete",
@@ -18349,7 +18349,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "non",
@@ -20705,7 +20705,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "poco",
@@ -22099,7 +22099,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "bella",
@@ -25457,7 +25457,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "gatta",
                   "lemma": "gatta",
                   "pos": "noun",
-                  "meaning": "cat (fem.)"
+                  "meaning": "cat"
                 },
                 {
                   "word": "morta",
@@ -26374,7 +26374,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "Aspetta",
@@ -26411,7 +26411,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "dottor",
@@ -26807,7 +26807,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "siete",
@@ -28376,7 +28376,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "prendete",
                   "lemma": "prendete",
                   "pos": "noun",
-                  "meaning": "take! (pl.)"
+                  "meaning": "take!"
                 }
               ]
             }
@@ -29313,7 +29313,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "sarete",
@@ -30175,7 +30175,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "quanta",
                   "lemma": "quanta",
                   "pos": "noun",
-                  "meaning": "how much (fem.)"
+                  "meaning": "how much"
                 },
                 {
                   "word": "gente",
@@ -33407,7 +33407,7 @@ export const barbiereDiSivigliaAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             }

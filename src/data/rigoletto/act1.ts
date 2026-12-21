@@ -465,7 +465,7 @@ export const rigolettoAct1: Act = {
                   "word": "tutte",
                   "lemma": "tutte",
                   "pos": "noun",
-                  "meaning": "all (fem.)"
+                  "meaning": "all"
                 },
                 {
                   "word": "di",
@@ -1578,7 +1578,7 @@ export const rigolettoAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "qui",
@@ -1621,7 +1621,7 @@ export const rigolettoAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "già",
@@ -2460,7 +2460,7 @@ export const rigolettoAct1: Act = {
                   "word": "strana",
                   "lemma": "strana",
                   "pos": "noun",
-                  "meaning": "strange (fem.)"
+                  "meaning": "strange"
                 },
                 {
                   "word": "è",
@@ -3933,7 +3933,7 @@ export const rigolettoAct1: Act = {
                   "word": "temo",
                   "lemma": "temere",
                   "pos": "verb",
-                  "meaning": "I fear (1st sg. pres.)"
+                  "meaning": "I fear"
                 }
               ]
             },
@@ -3982,7 +3982,7 @@ export const rigolettoAct1: Act = {
                   "word": "punirà",
                   "lemma": "punire",
                   "pos": "verb",
-                  "meaning": "will punish (3rd sg. fut.)"
+                  "meaning": "will punish"
                 }
               ]
             }
@@ -4074,7 +4074,7 @@ export const rigolettoAct1: Act = {
                   "word": "sfidi",
                   "lemma": "sfidare",
                   "pos": "verb",
-                  "meaning": "you defy (2nd sg. pres.)"
+                  "meaning": "you defy"
                 },
                 {
                   "word": "schernir",
@@ -4294,7 +4294,7 @@ export const rigolettoAct1: Act = {
                   "word": "sarà",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "will be (3rd sg. fut.)"
+                  "meaning": "will be"
                 }
               ]
             }
@@ -4720,7 +4720,7 @@ export const rigolettoAct1: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "congiuraste",
@@ -4830,7 +4830,7 @@ export const rigolettoAct1: Act = {
                   "word": "tutte",
                   "lemma": "tutte",
                   "pos": "noun",
-                  "meaning": "all (fem.)"
+                  "meaning": "all"
                 },
                 {
                   "word": "l",
@@ -5364,7 +5364,7 @@ export const rigolettoAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "maledetti",
@@ -5790,13 +5790,13 @@ export const rigolettoAct1: Act = {
                   "word": "Va",
                   "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "go (2nd sg. imper.)"
+                  "meaning": "go"
                 },
                 {
                   "word": "trema",
                   "lemma": "tremare",
                   "pos": "verb",
-                  "meaning": "tremble (2nd sg. imper.)"
+                  "meaning": "tremble"
                 },
                 {
                   "word": "o",
@@ -6029,7 +6029,7 @@ export const rigolettoAct1: Act = {
                   "word": "fu",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "was (3rd sg. past hist.)"
+                  "meaning": "was"
                 },
                 {
                   "word": "questa",
@@ -6068,7 +6068,7 @@ export const rigolettoAct1: Act = {
                   "word": "Sii",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "be (2nd sg. imper.)"
+                  "meaning": "be"
                 },
                 {
                   "word": "maledetto",
@@ -6136,7 +6136,7 @@ export const rigolettoAct1: Act = {
                   "word": "ridi",
                   "lemma": "ridere",
                   "pos": "verb",
-                  "meaning": "laugh (2nd sg. pres.)"
+                  "meaning": "laugh"
                 },
                 {
                   "word": "al",
@@ -6161,7 +6161,7 @@ export const rigolettoAct1: Act = {
                   "word": "sii",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "be (2nd sg. imper.)"
+                  "meaning": "be"
                 },
                 {
                   "word": "maledetto",
@@ -6307,7 +6307,7 @@ export const rigolettoAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "presente",
@@ -6468,7 +6468,7 @@ export const rigolettoAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "ne",
@@ -7287,7 +7287,7 @@ export const rigolettoAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             }
@@ -7736,7 +7736,7 @@ export const rigolettoAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             },
@@ -8088,7 +8088,7 @@ export const rigolettoAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "cortigiani",
@@ -8113,7 +8113,7 @@ export const rigolettoAct1: Act = {
                   "word": "Quanta",
                   "lemma": "quanta",
                   "pos": "noun",
-                  "meaning": "how much (fem.)"
+                  "meaning": "how much"
                 },
                 {
                   "word": "in",
@@ -8760,7 +8760,7 @@ export const rigolettoAct1: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "sospirate",
@@ -9086,7 +9086,7 @@ export const rigolettoAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "parlarmi",
@@ -9242,7 +9242,7 @@ export const rigolettoAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "almen",
@@ -10079,7 +10079,7 @@ export const rigolettoAct1: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "dunque",
@@ -11325,7 +11325,7 @@ export const rigolettoAct1: Act = {
                   "word": "quali",
                   "lemma": "quali",
                   "pos": "noun",
-                  "meaning": "which (pl.)"
+                  "meaning": "which"
                 },
                 {
                   "word": "cure",
@@ -11350,7 +11350,7 @@ export const rigolettoAct1: Act = {
                   "word": "temete",
                   "lemma": "temete",
                   "pos": "noun",
-                  "meaning": "fear! (pl.)"
+                  "meaning": "fear!"
                 },
                 {
                   "word": "padre",
@@ -11578,7 +11578,7 @@ export const rigolettoAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "diletto",
@@ -12152,7 +12152,7 @@ export const rigolettoAct1: Act = {
                   "word": "confidai",
                   "lemma": "confidare",
                   "pos": "verb",
-                  "meaning": "I entrusted (1st sg. past hist.)"
+                  "meaning": "I entrusted"
                 }
               ]
             },
@@ -12165,7 +12165,7 @@ export const rigolettoAct1: Act = {
                   "word": "veglia",
                   "lemma": "vegliare",
                   "pos": "verb",
-                  "meaning": "watch (2nd sg. imper.)"
+                  "meaning": "watch"
                 },
                 {
                   "word": "ognor",
@@ -12413,7 +12413,7 @@ export const rigolettoAct1: Act = {
                   "word": "difenderà",
                   "lemma": "difendere",
                   "pos": "verb",
-                  "meaning": "will defend (3rd sg. fut.)"
+                  "meaning": "will defend"
                 }
               ]
             },
@@ -12644,7 +12644,7 @@ export const rigolettoAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             }
@@ -14689,7 +14689,7 @@ export const rigolettoAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             }
@@ -15528,7 +15528,7 @@ export const rigolettoAct1: Act = {
                   "word": "volerà",
                   "lemma": "volare",
                   "pos": "verb",
-                  "meaning": "will fly (3rd sg. fut.)"
+                  "meaning": "will fly"
                 }
               ]
             },
@@ -15559,7 +15559,7 @@ export const rigolettoAct1: Act = {
                   "word": "sarà",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "it will be (3rd sg. fut.)"
+                  "meaning": "it will be"
                 }
               ]
             }
@@ -16684,7 +16684,7 @@ export const rigolettoAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "son",
@@ -17268,7 +17268,7 @@ export const rigolettoAct1: Act = {
                   "word": "riderà",
                   "lemma": "ridere",
                   "pos": "verb",
-                  "meaning": "will laugh (3rd sg. fut.)"
+                  "meaning": "will laugh"
                 }
               ]
             },
@@ -17336,7 +17336,7 @@ export const rigolettoAct1: Act = {
                   "word": "sarà",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "will be (3rd sg. fut.)"
+                  "meaning": "will be"
                 }
               ]
             },

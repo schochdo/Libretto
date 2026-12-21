@@ -849,7 +849,7 @@ export const falstaffAct3: Act = {
                   "word": "Alice",
                   "lemma": "Alice",
                   "pos": "noun",
-                  "meaning": "Alice (proper noun)"
+                  "meaning": "Alice"
                 }
               ],
               "grammarNote": "Libretto stage direction marking Falstaff and Quickly downstage while Alice and her confederates creep in upstage."
@@ -875,7 +875,7 @@ export const falstaffAct3: Act = {
                   "word": "Fenton",
                   "lemma": "Fenton",
                   "pos": "noun",
-                  "meaning": "Fenton (proper noun)"
+                  "meaning": "Fenton"
                 },
                 {
                   "word": "e",
@@ -923,7 +923,7 @@ export const falstaffAct3: Act = {
                   "word": "Alice",
                   "lemma": "Alice",
                   "pos": "noun",
-                  "meaning": "Alice (proper noun)"
+                  "meaning": "Alice"
                 }
               ],
               "grammarNote": "Quickly brings up Alice's name again, testing Falstaff's willingness to listen."
@@ -2878,7 +2878,7 @@ export const falstaffAct3: Act = {
                   "word": "Nannetta",
                   "lemma": "Nannetta",
                   "pos": "noun",
-                  "meaning": "Nannetta (proper noun)"
+                  "meaning": "Nannetta"
                 }
               ],
               "grammarNote": "Alice calls her daughter forward to assign her the leading part in the fairy pageant."
@@ -3088,7 +3088,7 @@ export const falstaffAct3: Act = {
                   "word": "Quickly",
                   "lemma": "Quickly",
                   "pos": "noun",
-                  "meaning": "Quickly (proper noun)"
+                  "meaning": "Quickly"
                 },
                 {
                   "word": "befana",
@@ -3326,7 +3326,7 @@ export const falstaffAct3: Act = {
                   "word": "lo",
                   "lemma": "lo",
                   "pos": "pronoun",
-                  "meaning": "him (direct object clitic)"
+                  "meaning": "him"
                 },
                 {
                   "word": "tempesteremo",
@@ -3536,7 +3536,7 @@ export const falstaffAct3: Act = {
                   "word": "Herne",
                   "lemma": "Herne",
                   "pos": "noun",
-                  "meaning": "Herne (proper noun)"
+                  "meaning": "Herne"
                 }
               ],
               "grammarNote": "The focal point of the final scene: the ancient, haunted Herne's Oak in Windsor Great Park."
@@ -4107,7 +4107,7 @@ export const falstaffAct3: Act = {
                   "word": "Nannetta",
                   "lemma": "Nannetta",
                   "pos": "noun",
-                  "meaning": "Nannetta (proper noun)"
+                  "meaning": "Nannetta"
                 },
                 {
                   "word": "Ohè",
@@ -4127,7 +4127,7 @@ export const falstaffAct3: Act = {
                   "word": "Nannetta",
                   "lemma": "Nannetta",
                   "pos": "noun",
-                  "meaning": "Nannetta (proper noun)"
+                  "meaning": "Nannetta"
                 },
                 {
                   "word": "Ohè",
@@ -4337,7 +4337,7 @@ export const falstaffAct3: Act = {
                   "word": "vola",
                   "lemma": "volare",
                   "pos": "verb",
-                  "meaning": "flies (3rd sing. pres.)"
+                  "meaning": "flies"
                 }
               ],
               "grammarNote": "Fenton opens his poetic sonnet ('Dal labbro il canto estasiato vola') alone in Windsor Forest at midnight, expressing romantic ecstasy through soaring lyricism."
@@ -4369,7 +4369,7 @@ export const falstaffAct3: Act = {
                   "word": "va",
                   "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "goes (3rd sing. pres.)"
+                  "meaning": "goes"
                 },
                 {
                   "word": "lontano",
@@ -4683,7 +4683,7 @@ export const falstaffAct3: Act = {
                   "word": "perde",
                   "lemma": "perdere",
                   "pos": "verb",
-                  "meaning": "loses (3rd sing. pres.)"
+                  "meaning": "loses"
                 },
                 {
                   "word": "ventura",
@@ -4729,7 +4729,7 @@ export const falstaffAct3: Act = {
                   "word": "fa",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "does (3rd sing. pres.)"
+                  "meaning": "does"
                 },
                 {
                   "word": "luna",
@@ -4775,7 +4775,7 @@ export const falstaffAct3: Act = {
                   "word": "tocca",
                   "lemma": "toccare",
                   "pos": "verb",
-                  "meaning": "touches (3rd sing. pres.)"
+                  "meaning": "touches"
                 }
               ],
               "grammarNote": "Fenton brings his sonnet to a breathtaking close: the song dissolves into the physical touch of Nannetta's kiss, as the lovers finally embrace."
@@ -4810,7 +4810,7 @@ export const falstaffAct3: Act = {
                   "word": "Tu",
                   "lemma": "tu",
                   "pos": "pronoun",
-                  "meaning": "you (2nd sing. subject)"
+                  "meaning": "you"
                 },
                 {
                   "word": "indossa",
@@ -4998,7 +4998,7 @@ export const falstaffAct3: Act = {
                   "word": "minaccia",
                   "lemma": "minacciare",
                   "pos": "verb",
-                  "meaning": "threatens (3rd sing. pres.)"
+                  "meaning": "threatens"
                 }
               ],
               "grammarNote": "Alice explains the stakes: Ford's covert plan to marry Nannetta to Dr. Caius under cover of the masquerade constitutes 'tradimento'."
@@ -5148,7 +5148,7 @@ export const falstaffAct3: Act = {
                   "word": "vestirai",
                   "lemma": "vestire",
                   "pos": "verb",
-                  "meaning": "you will dress (2nd sing. future)"
+                  "meaning": "you will dress"
                 },
                 {
                   "word": "da",
@@ -5520,7 +5520,7 @@ export const falstaffAct3: Act = {
                   "word": "Questa",
                   "lemma": "questo",
                   "pos": "pronoun",
-                  "meaning": "this (demonstrative pronoun)"
+                  "meaning": "this"
                 },
                 {
                   "word": "quercia",
@@ -5674,7 +5674,7 @@ export const falstaffAct3: Act = {
                   "word": "Odo",
                   "lemma": "udire",
                   "pos": "verb",
-                  "meaning": "I hear (1st sing. pres.)"
+                  "meaning": "I hear"
                 },
                 {
                   "word": "soave",
@@ -5731,7 +5731,7 @@ export const falstaffAct3: Act = {
                   "word": "chiama",
                   "lemma": "chiamare",
                   "pos": "verb",
-                  "meaning": "calls (3rd sing. pres.)"
+                  "meaning": "calls"
                 }
               ],
               "grammarNote": "Falstaff personifies Love calling out to Alice in the shadows of Windsor Forest."
@@ -5787,7 +5787,7 @@ export const falstaffAct3: Act = {
                   "word": "Sir",
                   "lemma": "sir",
                   "pos": "noun",
-                  "meaning": "Sir (title)"
+                  "meaning": "Sir"
                 },
                 {
                   "word": "John",
@@ -5813,7 +5813,7 @@ export const falstaffAct3: Act = {
                   "word": "Sei",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "you are (2nd sing. pres.)"
+                  "meaning": "you are"
                 },
                 {
                   "word": "mia",
@@ -5845,7 +5845,7 @@ export const falstaffAct3: Act = {
                   "word": "Sir",
                   "lemma": "sir",
                   "pos": "noun",
-                  "meaning": "Sir (title)"
+                  "meaning": "Sir"
                 },
                 {
                   "word": "John",
@@ -5873,7 +5873,7 @@ export const falstaffAct3: Act = {
                   "word": "Sei",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "you are (2nd sing. pres.)"
+                  "meaning": "you are"
                 },
                 {
                   "word": "damma",
@@ -5967,7 +5967,7 @@ export const falstaffAct3: Act = {
                   "word": "Sir",
                   "lemma": "sir",
                   "pos": "noun",
-                  "meaning": "Sir (title)"
+                  "meaning": "Sir"
                 },
                 {
                   "word": "John",
@@ -5993,7 +5993,7 @@ export const falstaffAct3: Act = {
                   "word": "Sono",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "I am (1st sing. pres.)"
+                  "meaning": "I am"
                 },
                 {
                   "word": "tuo",
@@ -6169,7 +6169,7 @@ export const falstaffAct3: Act = {
                   "word": "segue",
                   "lemma": "seguire",
                   "pos": "verb",
-                  "meaning": "follows (3rd sing. pres.)"
+                  "meaning": "follows"
                 },
                 {
                   "word": "Meg",
@@ -6331,7 +6331,7 @@ export const falstaffAct3: Act = {
                   "word": "amo",
                   "lemma": "amare",
                   "pos": "verb",
-                  "meaning": "I love (1st sing. pres.)"
+                  "meaning": "I love"
                 }
               ],
               "grammarNote": "Falstaff passionately showers Alice with declarations of love right before the catastrophic interruption."
@@ -7112,7 +7112,7 @@ export const falstaffAct3: Act = {
                   "word": "è",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "is (3rd sing. pres.)"
+                  "meaning": "is"
                 },
                 {
                   "word": "là",
@@ -7596,7 +7596,7 @@ export const falstaffAct3: Act = {
                   "word": "dorme",
                   "lemma": "dormire",
                   "pos": "verb",
-                  "meaning": "sleeps (3rd sing. pres.)"
+                  "meaning": "sleeps"
                 },
                 {
                   "word": "sperde",
@@ -8612,7 +8612,7 @@ export const falstaffAct3: Act = {
                   "word": "ti",
                   "lemma": "ti",
                   "pos": "pronoun",
-                  "meaning": "you (direct object clitic)"
+                  "meaning": "you"
                 },
                 {
                   "word": "cerca",
@@ -8909,7 +8909,7 @@ export const falstaffAct3: Act = {
                   "word": "Falstaff",
                   "lemma": "Falstaff",
                   "pos": "noun",
-                  "meaning": "Falstaff (proper name)"
+                  "meaning": "Falstaff"
                 }
               ],
               "grammarNote": "Proper name completing the object of the preposition 'su' in the stage direction."
@@ -8935,7 +8935,7 @@ export const falstaffAct3: Act = {
                   "word": "tu",
                   "lemma": "tu",
                   "pos": "pronoun",
-                  "meaning": "you (2nd sing. subject pronoun)"
+                  "meaning": "you"
                 },
                 {
                   "word": "puzzi",
@@ -9079,7 +9079,7 @@ export const falstaffAct3: Act = {
                   "word": "egli",
                   "lemma": "egli",
                   "pos": "pronoun",
-                  "meaning": "he (3rd sing. subject pronoun)"
+                  "meaning": "he"
                 },
                 {
                   "word": "abbai",
@@ -9481,7 +9481,7 @@ export const falstaffAct3: Act = {
                   "word": "egli",
                   "lemma": "egli",
                   "pos": "pronoun",
-                  "meaning": "he (3rd sing. subject pronoun)"
+                  "meaning": "he"
                 },
                 {
                   "word": "abbai",
@@ -9966,7 +9966,7 @@ export const falstaffAct3: Act = {
                   "word": "ti penti",
                   "lemma": "pentirsi",
                   "pos": "verb",
-                  "meaning": "you repent (2nd sing. present reflexive)"
+                  "meaning": "you repent"
                 }
               ],
               "grammarNote": "The chorus demands a formal confession with imperative 'Di'' and subordinate reflexive clause 'che ti penti'."
@@ -9999,7 +9999,7 @@ export const falstaffAct3: Act = {
                   "word": "mi pento",
                   "lemma": "pentirsi",
                   "pos": "verb",
-                  "meaning": "I repent (1st sing. present reflexive)"
+                  "meaning": "I repent"
                 }
               ],
               "grammarNote": "Falstaff eagerly repeats 'mi pento' between yelps of pain, desperate to stop the pinching."
@@ -10051,7 +10051,7 @@ export const falstaffAct3: Act = {
                   "word": "mi pento",
                   "lemma": "pentirsi",
                   "pos": "verb",
-                  "meaning": "I repent (1st sing. present reflexive)"
+                  "meaning": "I repent"
                 }
               ],
               "grammarNote": "Falstaff eagerly repeats 'mi pento' between yelps of pain, desperate to stop the pinching."
@@ -10103,7 +10103,7 @@ export const falstaffAct3: Act = {
                   "word": "mi pento",
                   "lemma": "pentirsi",
                   "pos": "verb",
-                  "meaning": "I repent (1st sing. present reflexive)"
+                  "meaning": "I repent"
                 }
               ],
               "grammarNote": "Falstaff eagerly repeats 'mi pento' between yelps of pain, desperate to stop the pinching."
@@ -10225,7 +10225,7 @@ export const falstaffAct3: Act = {
                   "word": "Tu",
                   "lemma": "tu",
                   "pos": "pronoun",
-                  "meaning": "you (2nd sing. subject pronoun)"
+                  "meaning": "you"
                 },
                 {
                   "word": "puti",
@@ -10713,7 +10713,7 @@ export const falstaffAct3: Act = {
                   "word": "tu",
                   "lemma": "tu",
                   "pos": "pronoun",
-                  "meaning": "you (2nd sing. subject pronoun)"
+                  "meaning": "you"
                 },
                 {
                   "word": "puti",
@@ -10783,7 +10783,7 @@ export const falstaffAct3: Act = {
                   "word": "tu",
                   "lemma": "tu",
                   "pos": "pronoun",
-                  "meaning": "you (2nd sing. subject pronoun)"
+                  "meaning": "you"
                 },
                 {
                   "word": "puti",
@@ -11032,7 +11032,7 @@ export const falstaffAct3: Act = {
                   "word": "Riconosco",
                   "lemma": "riconoscere",
                   "pos": "verb",
-                  "meaning": "I recognize (1st sing. present)"
+                  "meaning": "I recognize"
                 },
                 {
                   "word": "Bardolfo",
@@ -11268,7 +11268,7 @@ export const falstaffAct3: Act = {
                   "word": "mentisco",
                   "lemma": "mentire",
                   "pos": "verb",
-                  "meaning": "I lie (1st sing. present)"
+                  "meaning": "I lie"
                 }
               ],
               "grammarNote": "'Ho detto' is a solemn formula ('dixi' / 'I have spoken'). Falstaff sets up a comical oath in the conditional clause 'se mentisco' (if I am lying)."
@@ -11282,7 +11282,7 @@ export const falstaffAct3: Act = {
                   "word": "voglio",
                   "lemma": "volere",
                   "pos": "verb",
-                  "meaning": "I want (1st sing. present)"
+                  "meaning": "I want"
                 },
                 {
                   "word": "mi",
@@ -11352,7 +11352,7 @@ export const falstaffAct3: Act = {
                   "word": "Sono",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "I am (1st sing. present)"
+                  "meaning": "I am"
                 },
                 {
                   "word": "stanco",
@@ -11380,7 +11380,7 @@ export const falstaffAct3: Act = {
                   "word": "Vieni",
                   "lemma": "venire",
                   "pos": "verb",
-                  "meaning": "come (2nd sing. imperative)"
+                  "meaning": "come"
                 },
                 {
                   "word": "Ti",
@@ -11392,7 +11392,7 @@ export const falstaffAct3: Act = {
                   "word": "coprirò",
                   "lemma": "coprire",
                   "pos": "verb",
-                  "meaning": "I will cover (1st sing. future)"
+                  "meaning": "I will cover"
                 },
                 {
                   "word": "velo",
@@ -11489,7 +11489,7 @@ export const falstaffAct3: Act = {
                   "word": "è",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "is (3rd sing. present)"
+                  "meaning": "is"
                 }
               ],
               "grammarNote": "Ford throws Falstaff's earlier boasting in Act II back in his face, asking who turned out to be the real horned victim."
@@ -12205,7 +12205,7 @@ export const falstaffAct3: Act = {
                   "word": "crea",
                   "lemma": "creare",
                   "pos": "verb",
-                  "meaning": "creates (3rd sing. present)"
+                  "meaning": "creates"
                 },
                 {
                   "word": "degli",
@@ -13154,7 +13154,7 @@ export const falstaffAct3: Act = {
                   "word": "cade",
                   "lemma": "cadere",
                   "pos": "verb",
-                  "meaning": "falls (3rd sing. present)"
+                  "meaning": "falls"
                 },
                 {
                   "word": "spesso",
@@ -13198,7 +13198,7 @@ export const falstaffAct3: Act = {
                   "word": "sue",
                   "lemma": "suo",
                   "pos": "adjective",
-                  "meaning": "his own (possessive adjective)"
+                  "meaning": "his own"
                 }
               ],
               "grammarNote": "Prepositional agent phrase dependent on 'ordite'. 'Malizia' here denotes sly plots and scheming calculations."
@@ -13933,7 +13933,7 @@ export const falstaffAct3: Act = {
                   "word": "ride",
                   "lemma": "ridere",
                   "pos": "verb",
-                  "meaning": "laughs (3rd sing. present)"
+                  "meaning": "laughs"
                 },
                 {
                   "word": "ben",

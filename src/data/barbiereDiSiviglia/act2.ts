@@ -584,7 +584,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ],
               "grammarNote": "'Peace and joy be with you.' The Count's comically sanctimonious greeting disguised as Don Alonso, the music tutor."
@@ -2685,7 +2685,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             },
@@ -3293,7 +3293,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             }
@@ -4788,7 +4788,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "amica",
                   "lemma": "amica",
                   "pos": "noun",
-                  "meaning": "friend (fem.)"
+                  "meaning": "friend"
                 },
                 {
                   "word": "a",
@@ -9250,7 +9250,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             },
@@ -9306,7 +9306,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "son",
@@ -9324,7 +9324,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             },
@@ -10126,7 +10126,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "prendete",
                   "lemma": "prendete",
                   "pos": "noun",
-                  "meaning": "take! (pl.)"
+                  "meaning": "take!"
                 },
                 {
                   "word": "medicina",
@@ -10231,7 +10231,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "paura",
@@ -11807,7 +11807,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "tutti",
@@ -13745,7 +13745,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "Don",
@@ -13958,7 +13958,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "temete",
                   "lemma": "temete",
                   "pos": "noun",
-                  "meaning": "fear! (pl.)"
+                  "meaning": "fear!"
                 }
               ]
             },
@@ -16036,7 +16036,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "ma",
@@ -17945,7 +17945,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             }
@@ -17997,7 +17997,7 @@ export const barbiereDiSivigliaAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             },

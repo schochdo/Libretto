@@ -934,7 +934,7 @@ export const butterflyAct2: Act = {
                   "word": "gelosa",
                   "lemma": "gelosa",
                   "pos": "noun",
-                  "meaning": "jealous (fem.)"
+                  "meaning": "jealous"
                 },
                 {
                   "word": "custodia",
@@ -3427,7 +3427,7 @@ export const butterflyAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             }
@@ -5220,7 +5220,7 @@ export const butterflyAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "però",
@@ -7488,7 +7488,7 @@ export const butterflyAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "mi",
@@ -7897,13 +7897,13 @@ export const butterflyAct2: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "signor",
@@ -7940,7 +7940,7 @@ export const butterflyAct2: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             }
@@ -8876,7 +8876,7 @@ export const butterflyAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             },
@@ -9906,7 +9906,7 @@ export const butterflyAct2: Act = {
                   "word": "Quanta",
                   "lemma": "quanta",
                   "pos": "noun",
-                  "meaning": "how much (fem.)"
+                  "meaning": "how much"
                 },
                 {
                   "word": "pietà",
@@ -12460,7 +12460,7 @@ export const butterflyAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "signora",
@@ -13590,7 +13590,7 @@ export const butterflyAct2: Act = {
                   "word": "piene",
                   "lemma": "piene",
                   "pos": "noun",
-                  "meaning": "full (fem. pl.)"
+                  "meaning": "full"
                 }
               ]
             },

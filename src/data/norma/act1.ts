@@ -329,7 +329,7 @@ export const normaAct1: Act = {
                   "word": "Norma",
                   "lemma": "Norma",
                   "pos": "noun",
-                  "meaning": "Norma (high priestess of the Druids)"
+                  "meaning": "Norma"
                 },
                 {
                   "word": "verrà",
@@ -360,7 +360,7 @@ export const normaAct1: Act = {
                   "word": "Norma",
                   "lemma": "Norma",
                   "pos": "noun",
-                  "meaning": "Norma (high priestess of the Druids)"
+                  "meaning": "Norma"
                 },
                 {
                   "word": "sì",
@@ -944,7 +944,7 @@ export const normaAct1: Act = {
                   "word": "Norma",
                   "lemma": "Norma",
                   "pos": "noun",
-                  "meaning": "Norma (high priestess of the Druids)"
+                  "meaning": "Norma"
                 },
                 {
                   "word": "all",
@@ -1151,7 +1151,7 @@ export const normaAct1: Act = {
                   "word": "Norma",
                   "lemma": "Norma",
                   "pos": "noun",
-                  "meaning": "Norma (high priestess of the Druids)"
+                  "meaning": "Norma"
                 },
                 {
                   "word": "tel",
@@ -1749,7 +1749,7 @@ export const normaAct1: Act = {
                   "word": "Adalgisa",
                   "lemma": "Adalgisa",
                   "pos": "noun",
-                  "meaning": "Adalgisa (virgin of the temple of Irminsul)"
+                  "meaning": "Adalgisa"
                 }
               ]
             },
@@ -2157,7 +2157,7 @@ export const normaAct1: Act = {
                   "word": "Norma",
                   "lemma": "Norma",
                   "pos": "noun",
-                  "meaning": "Norma (high priestess of the Druids)"
+                  "meaning": "Norma"
                 }
               ]
             }
@@ -2371,7 +2371,7 @@ export const normaAct1: Act = {
                   "word": "Adalgisa",
                   "lemma": "Adalgisa",
                   "pos": "noun",
-                  "meaning": "Adalgisa (virgin of the temple of Irminsul)"
+                  "meaning": "Adalgisa"
                 },
                 {
                   "word": "in",
@@ -3082,7 +3082,7 @@ export const normaAct1: Act = {
                   "word": "Norma",
                   "lemma": "Norma",
                   "pos": "noun",
-                  "meaning": "Norma (high priestess of the Druids)"
+                  "meaning": "Norma"
                 },
                 {
                   "word": "così",
@@ -3180,7 +3180,7 @@ export const normaAct1: Act = {
                   "word": "Norma",
                   "lemma": "Norma",
                   "pos": "noun",
-                  "meaning": "Norma (high priestess of the Druids)"
+                  "meaning": "Norma"
                 }
               ]
             },
@@ -3193,7 +3193,7 @@ export const normaAct1: Act = {
                   "word": "Norma",
                   "lemma": "Norma",
                   "pos": "noun",
-                  "meaning": "Norma (high priestess of the Druids)"
+                  "meaning": "Norma"
                 },
                 {
                   "word": "dal",
@@ -4251,7 +4251,7 @@ export const normaAct1: Act = {
                   "word": "Norma",
                   "lemma": "Norma",
                   "pos": "noun",
-                  "meaning": "Norma (high priestess of the Druids)"
+                  "meaning": "Norma"
                 },
                 {
                   "word": "viene",
@@ -4758,7 +4758,7 @@ export const normaAct1: Act = {
                   "word": "Norma",
                   "lemma": "Norma",
                   "pos": "noun",
-                  "meaning": "Norma (high priestess of the Druids)"
+                  "meaning": "Norma"
                 }
               ]
             },
@@ -5234,7 +5234,7 @@ export const normaAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "snudarla",
@@ -5680,7 +5680,7 @@ export const normaAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             },
@@ -7841,7 +7841,7 @@ export const normaAct1: Act = {
                   "word": "rubella",
                   "lemma": "rubella",
                   "pos": "noun",
-                  "meaning": "rebel (fem.)"
+                  "meaning": "rebel"
                 }
               ]
             },
@@ -10367,13 +10367,13 @@ export const normaAct1: Act = {
                   "word": "Adalgisa",
                   "lemma": "Adalgisa",
                   "pos": "noun",
-                  "meaning": "Adalgisa (virgin of the temple of Irminsul)"
+                  "meaning": "Adalgisa"
                 },
                 {
                   "word": "Adalgisa",
                   "lemma": "Adalgisa",
                   "pos": "noun",
-                  "meaning": "Adalgisa (virgin of the temple of Irminsul)"
+                  "meaning": "Adalgisa"
                 }
               ]
             },
@@ -11322,7 +11322,7 @@ export const normaAct1: Act = {
                   "word": "Adalgisa",
                   "lemma": "Adalgisa",
                   "pos": "noun",
-                  "meaning": "Adalgisa (virgin of the temple of Irminsul)"
+                  "meaning": "Adalgisa"
                 }
               ]
             }
@@ -12928,7 +12928,7 @@ export const normaAct1: Act = {
                   "word": "Adalgisa",
                   "lemma": "Adalgisa",
                   "pos": "noun",
-                  "meaning": "Adalgisa (virgin of the temple of Irminsul)"
+                  "meaning": "Adalgisa"
                 }
               ]
             }
@@ -17181,7 +17181,7 @@ export const normaAct1: Act = {
                   "word": "Norma",
                   "lemma": "Norma",
                   "pos": "noun",
-                  "meaning": "Norma (high priestess of the Druids)"
+                  "meaning": "Norma"
                 },
                 {
                   "word": "De",
@@ -19992,13 +19992,13 @@ export const normaAct1: Act = {
                   "word": "Norma",
                   "lemma": "Norma",
                   "pos": "noun",
-                  "meaning": "Norma (high priestess of the Druids)"
+                  "meaning": "Norma"
                 },
                 {
                   "word": "Norma",
                   "lemma": "Norma",
                   "pos": "noun",
-                  "meaning": "Norma (high priestess of the Druids)"
+                  "meaning": "Norma"
                 },
                 {
                   "word": "all",
@@ -20085,7 +20085,7 @@ export const normaAct1: Act = {
                   "word": "Norma",
                   "lemma": "Norma",
                   "pos": "noun",
-                  "meaning": "Norma (high priestess of the Druids)"
+                  "meaning": "Norma"
                 },
                 {
                   "word": "al",
@@ -20448,7 +20448,7 @@ export const normaAct1: Act = {
                   "word": "Norma",
                   "lemma": "Norma",
                   "pos": "noun",
-                  "meaning": "Norma (high priestess of the Druids)"
+                  "meaning": "Norma"
                 },
                 {
                   "word": "respinge",

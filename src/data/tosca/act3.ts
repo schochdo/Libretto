@@ -268,7 +268,7 @@ export const toscaAct3: Act = {
                   "word": "grigia",
                   "lemma": "grigia",
                   "pos": "noun",
-                  "meaning": "grey (fem.)"
+                  "meaning": "grey"
                 },
                 {
                   "word": "che",
@@ -851,7 +851,7 @@ export const toscaAct3: Act = {
                   "word": "Cavaradossi",
                   "lemma": "Cavaradossi",
                   "pos": "noun",
-                  "meaning": "Mario Cavaradossi (painter)"
+                  "meaning": "Mario Cavaradossi"
                 },
                 {
                   "word": "il",
@@ -905,7 +905,7 @@ export const toscaAct3: Act = {
                   "word": "Cavaradossi",
                   "lemma": "Cavaradossi",
                   "pos": "noun",
-                  "meaning": "Mario Cavaradossi (painter)"
+                  "meaning": "Mario Cavaradossi"
                 },
                 {
                   "word": "nella",
@@ -1061,7 +1061,7 @@ export const toscaAct3: Act = {
                   "word": "Cavaradossi",
                   "lemma": "Cavaradossi",
                   "pos": "noun",
-                  "meaning": "Mario Cavaradossi (painter)"
+                  "meaning": "Mario Cavaradossi"
                 }
               ]
             },
@@ -1080,7 +1080,7 @@ export const toscaAct3: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             },
@@ -2105,7 +2105,7 @@ export const toscaAct3: Act = {
                   "word": "Spoletta",
                   "lemma": "Spoletta",
                   "pos": "noun",
-                  "meaning": "Spoletta (police agent)"
+                  "meaning": "Spoletta"
                 },
                 {
                   "word": "accompagnato",
@@ -2147,7 +2147,7 @@ export const toscaAct3: Act = {
                   "word": "Tosca",
                   "lemma": "Tosca",
                   "pos": "noun",
-                  "meaning": "Floria Tosca (celebrated singer)"
+                  "meaning": "Floria Tosca"
                 },
                 {
                   "word": "il",
@@ -2183,7 +2183,7 @@ export const toscaAct3: Act = {
                   "word": "Spoletta",
                   "lemma": "Spoletta",
                   "pos": "noun",
-                  "meaning": "Spoletta (police agent)"
+                  "meaning": "Spoletta"
                 },
                 {
                   "word": "accenna",
@@ -2201,7 +2201,7 @@ export const toscaAct3: Act = {
                   "word": "Tosca",
                   "lemma": "Tosca",
                   "pos": "noun",
-                  "meaning": "Floria Tosca (celebrated singer)"
+                  "meaning": "Floria Tosca"
                 },
                 {
                   "word": "ove",
@@ -2219,7 +2219,7 @@ export const toscaAct3: Act = {
                   "word": "Cavaradossi",
                   "lemma": "Cavaradossi",
                   "pos": "noun",
-                  "meaning": "Mario Cavaradossi (painter)"
+                  "meaning": "Mario Cavaradossi"
                 },
                 {
                   "word": "poi",
@@ -2447,7 +2447,7 @@ export const toscaAct3: Act = {
                   "word": "Tosca",
                   "lemma": "Tosca",
                   "pos": "noun",
-                  "meaning": "Floria Tosca (celebrated singer)"
+                  "meaning": "Floria Tosca"
                 }
               ]
             },
@@ -2581,7 +2581,7 @@ export const toscaAct3: Act = {
                   "word": "Scarpia",
                   "lemma": "Scarpia",
                   "pos": "noun",
-                  "meaning": "Baron Scarpia (chief of police)"
+                  "meaning": "Baron Scarpia"
                 }
               ]
             },
@@ -2594,7 +2594,7 @@ export const toscaAct3: Act = {
                   "word": "Scarpia",
                   "lemma": "Scarpia",
                   "pos": "noun",
-                  "meaning": "Baron Scarpia (chief of police)"
+                  "meaning": "Baron Scarpia"
                 },
                 {
                   "word": "che",
@@ -3448,7 +3448,7 @@ export const toscaAct3: Act = {
                   "word": "tutte",
                   "lemma": "tutte",
                   "pos": "noun",
-                  "meaning": "all (fem.)"
+                  "meaning": "all"
                 },
                 {
                   "word": "lorde",
@@ -3677,7 +3677,7 @@ export const toscaAct3: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "fatte",
@@ -3757,7 +3757,7 @@ export const toscaAct3: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "deste",
@@ -4349,13 +4349,13 @@ export const toscaAct3: Act = {
                   "word": "tutte",
                   "lemma": "tutte",
                   "pos": "noun",
-                  "meaning": "all (fem.)"
+                  "meaning": "all"
                 },
                 {
                   "word": "innamorate",
                   "lemma": "innamorate",
                   "pos": "noun",
-                  "meaning": "in love (fem. pl.)"
+                  "meaning": "in love"
                 },
                 {
                   "word": "il",
@@ -6149,7 +6149,7 @@ export const toscaAct3: Act = {
                   "word": "Tosca",
                   "lemma": "Tosca",
                   "pos": "noun",
-                  "meaning": "Floria Tosca (celebrated singer)"
+                  "meaning": "Floria Tosca"
                 },
                 {
                   "word": "in",
@@ -6595,7 +6595,7 @@ export const toscaAct3: Act = {
                   "word": "Spoletta",
                   "lemma": "Spoletta",
                   "pos": "noun",
-                  "meaning": "Spoletta (police agent)"
+                  "meaning": "Spoletta"
                 },
                 {
                   "word": "pure",
@@ -6697,7 +6697,7 @@ export const toscaAct3: Act = {
                   "word": "Cavaradossi",
                   "lemma": "Cavaradossi",
                   "pos": "noun",
-                  "meaning": "Mario Cavaradossi (painter)"
+                  "meaning": "Mario Cavaradossi"
                 },
                 {
                   "word": "con",
@@ -6829,7 +6829,7 @@ export const toscaAct3: Act = {
                   "word": "Spoletta",
                   "lemma": "Spoletta",
                   "pos": "noun",
-                  "meaning": "Spoletta (police agent)"
+                  "meaning": "Spoletta"
                 },
                 {
                   "word": "scendono",
@@ -6853,7 +6853,7 @@ export const toscaAct3: Act = {
                   "word": "Tosca",
                   "lemma": "Tosca",
                   "pos": "noun",
-                  "meaning": "Floria Tosca (celebrated singer)"
+                  "meaning": "Floria Tosca"
                 },
                 {
                   "word": "è",
@@ -6907,7 +6907,7 @@ export const toscaAct3: Act = {
                   "word": "Cavaradossi",
                   "lemma": "Cavaradossi",
                   "pos": "noun",
-                  "meaning": "Mario Cavaradossi (painter)"
+                  "meaning": "Mario Cavaradossi"
                 },
                 {
                   "word": "per",
@@ -7004,7 +7004,7 @@ export const toscaAct3: Act = {
                   "word": "Cavaradossi",
                   "lemma": "Cavaradossi",
                   "pos": "noun",
-                  "meaning": "Mario Cavaradossi (painter)"
+                  "meaning": "Mario Cavaradossi"
                 }
               ]
             },
@@ -7334,7 +7334,7 @@ export const toscaAct3: Act = {
                   "word": "Scarpia",
                   "lemma": "Scarpia",
                   "pos": "noun",
-                  "meaning": "Baron Scarpia (chief of police)"
+                  "meaning": "Baron Scarpia"
                 }
               ]
             }
@@ -7353,7 +7353,7 @@ export const toscaAct3: Act = {
                   "word": "Scarpia",
                   "lemma": "Scarpia",
                   "pos": "noun",
-                  "meaning": "Baron Scarpia (chief of police)"
+                  "meaning": "Baron Scarpia"
                 }
               ]
             }
@@ -7390,7 +7390,7 @@ export const toscaAct3: Act = {
                   "word": "Tosca",
                   "lemma": "Tosca",
                   "pos": "noun",
-                  "meaning": "Floria Tosca (celebrated singer)"
+                  "meaning": "Floria Tosca"
                 }
               ]
             }
@@ -7525,7 +7525,7 @@ export const toscaAct3: Act = {
                   "word": "Tosca",
                   "lemma": "Tosca",
                   "pos": "noun",
-                  "meaning": "Floria Tosca (celebrated singer)"
+                  "meaning": "Floria Tosca"
                 },
                 {
                   "word": "pagherai",
@@ -7614,7 +7614,7 @@ export const toscaAct3: Act = {
                   "word": "Scarpia",
                   "lemma": "Scarpia",
                   "pos": "noun",
-                  "meaning": "Baron Scarpia (chief of police)"
+                  "meaning": "Baron Scarpia"
                 },
                 {
                   "word": "avanti",

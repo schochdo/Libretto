@@ -2227,7 +2227,7 @@ export const tannhaeuserAct3: Act = {
                   "word": "Der",
                   "lemma": "der",
                   "pos": "pronoun",
-                  "meaning": "that one (demonstrative pronoun)"
+                  "meaning": "that one"
                 },
                 {
                   "word": "wohl",

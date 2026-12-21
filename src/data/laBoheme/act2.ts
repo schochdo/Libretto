@@ -171,7 +171,7 @@ export const laBohemeAct2: Act = {
                   "word": "Quanta",
                   "lemma": "quanta",
                   "pos": "noun",
-                  "meaning": "how much (fem.)"
+                  "meaning": "how much"
                 },
                 {
                   "word": "folla",
@@ -394,7 +394,7 @@ export const laBohemeAct2: Act = {
                   "word": "Quanta",
                   "lemma": "quanta",
                   "pos": "noun",
-                  "meaning": "how much (fem.)"
+                  "meaning": "how much"
                 },
                 {
                   "word": "folla",
@@ -2009,7 +2009,7 @@ export const laBohemeAct2: Act = {
                   "word": "Quanta",
                   "lemma": "quanta",
                   "pos": "noun",
-                  "meaning": "how much (fem.)"
+                  "meaning": "how much"
                 },
                 {
                   "word": "folla",

@@ -3153,7 +3153,7 @@ export const laBohemeAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "si",
@@ -4085,7 +4085,7 @@ export const laBohemeAct1: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "suonare",
@@ -4248,7 +4248,7 @@ export const laBohemeAct1: Act = {
                   "word": "lunghi",
                   "lemma": "lunghi",
                   "pos": "noun",
-                  "meaning": "long (masc. pl.)"
+                  "meaning": "long"
                 },
                 {
                   "word": "dì",
@@ -7424,7 +7424,7 @@ export const laBohemeAct1: Act = {
                   "word": "piene",
                   "lemma": "piene",
                   "pos": "noun",
-                  "meaning": "full (fem. pl.)"
+                  "meaning": "full"
                 },
                 {
                   "word": "di",
@@ -9913,7 +9913,7 @@ export const laBohemeAct1: Act = {
                   "word": "Tanta",
                   "lemma": "tanta",
                   "pos": "noun",
-                  "meaning": "so much (fem.)"
+                  "meaning": "so much"
                 },
                 {
                   "word": "fretta",
@@ -11549,7 +11549,7 @@ export const laBohemeAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "pur",
@@ -11815,7 +11815,7 @@ export const laBohemeAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "Chi",
@@ -14338,7 +14338,7 @@ export const laBohemeAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             }

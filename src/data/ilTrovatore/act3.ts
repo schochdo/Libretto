@@ -1179,7 +1179,7 @@ export const trovatoreAct3: Act = {
                   "word": "Leonora",
                   "lemma": "Leonora",
                   "pos": "noun",
-                  "meaning": "Leonora (noble lady)"
+                  "meaning": "Leonora"
                 }
               ]
             }
@@ -6355,7 +6355,7 @@ export const trovatoreAct3: Act = {
                   "word": "Ruiz",
                   "lemma": "Ruiz",
                   "pos": "noun",
-                  "meaning": "Ruiz (soldier of Manrico)"
+                  "meaning": "Ruiz"
                 },
                 {
                   "word": "va",
@@ -6430,7 +6430,7 @@ export const trovatoreAct3: Act = {
                   "word": "Tutte",
                   "lemma": "tutte",
                   "pos": "noun",
-                  "meaning": "all (fem.)"
+                  "meaning": "all"
                 },
                 {
                   "word": "le",
@@ -6936,7 +6936,7 @@ export const trovatoreAct3: Act = {
                   "word": "Ruiz",
                   "lemma": "Ruiz",
                   "pos": "noun",
-                  "meaning": "Ruiz (soldier of Manrico)"
+                  "meaning": "Ruiz"
                 },
                 {
                   "word": "e",

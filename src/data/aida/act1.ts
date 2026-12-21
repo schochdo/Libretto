@@ -1225,7 +1225,7 @@ export const aidaAct1: Act = {
                   "word": "sei",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "are (2nd sg. pres.)"
+                  "meaning": "are"
                 },
                 {
                   "word": "regina",
@@ -1268,7 +1268,7 @@ export const aidaAct1: Act = {
                   "word": "sei",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "are (2nd sg. pres.)"
+                  "meaning": "are"
                 },
                 {
                   "word": "lo",
@@ -1442,7 +1442,7 @@ export const aidaAct1: Act = {
                   "word": "Degna",
                   "lemma": "degna",
                   "pos": "noun",
-                  "meaning": "worthy (fem.)"
+                  "meaning": "worthy"
                 },
                 {
                   "word": "d",
@@ -1528,7 +1528,7 @@ export const aidaAct1: Act = {
                   "word": "Tanta",
                   "lemma": "tanta",
                   "pos": "noun",
-                  "meaning": "so much (fem.)"
+                  "meaning": "so much"
                 },
                 {
                   "word": "luce",
@@ -2808,7 +2808,7 @@ export const aidaAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "pavento",
@@ -6425,7 +6425,7 @@ export const aidaAct1: Act = {
                   "word": "appar",
                   "lemma": "apparire",
                   "pos": "verb",
-                  "meaning": "appears (3rd sg. pres.)"
+                  "meaning": "appears"
                 }
               ]
             }
@@ -7929,7 +7929,7 @@ export const aidaAct1: Act = {
                   "word": "crudeli",
                   "lemma": "crudeli",
                   "pos": "noun",
-                  "meaning": "cruel (pl.)"
+                  "meaning": "cruel"
                 },
                 {
                   "word": "angosce",
@@ -9997,7 +9997,7 @@ export const aidaAct1: Act = {
                   "word": "sii",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "be (2nd sg. imper.)"
+                  "meaning": "be"
                 },
                 {
                   "word": "scudo",
@@ -10132,7 +10132,7 @@ export const aidaAct1: Act = {
                   "word": "sii",
                   "lemma": "essere",
                   "pos": "verb",
-                  "meaning": "be (2nd sg. imper.)"
+                  "meaning": "be"
                 },
                 {
                   "word": "scudo",

@@ -3893,7 +3893,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Eschenbach",
                   "lemma": "Eschenbach",
                   "pos": "noun",
-                  "meaning": "Eschenbach (proper name)"
+                  "meaning": "Eschenbach"
                 }
               ],
               "grammarNote": "Herald call."
@@ -5951,7 +5951,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Gottgesandte",
                   "lemma": "Gottgesandte",
                   "pos": "noun",
-                  "meaning": "messenger of God (fem.)"
+                  "meaning": "messenger of God"
                 }
               ],
               "grammarNote": "Nominalized feminine participle 'Gottgesandte' referring to holy love (and implicitly Elisabeth)."
@@ -6285,7 +6285,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "ihr",
                   "lemma": "ihr",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "genossen",
@@ -6517,7 +6517,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Ihr",
                   "lemma": "ihr",
                   "pos": "pronoun",
-                  "meaning": "you (plural)"
+                  "meaning": "you"
                 },
                 {
                   "word": "gehört",
@@ -7610,7 +7610,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "ihr",
                   "lemma": "ihr",
                   "pos": "pronoun",
-                  "meaning": "you (plural)"
+                  "meaning": "you"
                 },
                 {
                   "word": "stark",
@@ -8630,7 +8630,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Mittlerin",
                   "lemma": "Mittlerin",
                   "pos": "noun",
-                  "meaning": "mediator (fem.)"
+                  "meaning": "mediator"
                 },
                 {
                   "word": "verkannt",

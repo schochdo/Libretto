@@ -5987,7 +5987,7 @@ export const trovatoreAct1: Act = {
                   "word": "Leonora",
                   "lemma": "Leonora",
                   "pos": "noun",
-                  "meaning": "Leonora (noble lady)"
+                  "meaning": "Leonora"
                 }
               ]
             },
@@ -9210,7 +9210,7 @@ export const trovatoreAct1: Act = {
                   "word": "Leonora",
                   "lemma": "Leonora",
                   "pos": "noun",
-                  "meaning": "Leonora (noble lady)"
+                  "meaning": "Leonora"
                 },
                 {
                   "word": "cade",

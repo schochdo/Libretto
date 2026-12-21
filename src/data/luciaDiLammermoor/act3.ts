@@ -3889,7 +3889,7 @@ export const luciaDiLammermoorAct3: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "–",

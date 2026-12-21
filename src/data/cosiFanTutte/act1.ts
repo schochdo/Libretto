@@ -2305,7 +2305,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "che",
@@ -5360,7 +5360,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "piangete",
@@ -5780,7 +5780,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "di",
@@ -6603,7 +6603,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "lo",
@@ -6984,7 +6984,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "resta",
@@ -7045,7 +7045,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "entrambe",
                   "lemma": "entrambe",
                   "pos": "noun",
-                  "meaning": "both (fem.)"
+                  "meaning": "both"
                 },
                 {
                   "word": "in",
@@ -10616,7 +10616,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "salvi",
@@ -11843,7 +11843,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "dèssi",
@@ -13375,7 +13375,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             }
@@ -13661,7 +13661,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Brave",
                   "lemma": "bravo",
                   "pos": "interjection",
-                  "meaning": "bravo (fem. pl.)"
+                  "meaning": "bravo"
                 },
                 {
                   "word": "vi",
@@ -17967,7 +17967,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "sereni",
                   "lemma": "sereni",
                   "pos": "noun",
-                  "meaning": "serene (pl.)"
+                  "meaning": "serene"
                 }
               ]
             },
@@ -19966,7 +19966,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "qui",
@@ -20180,7 +20180,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             }
@@ -20571,7 +20571,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "qui",
@@ -21115,7 +21115,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "per",
@@ -22484,7 +22484,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "davanti",
@@ -22734,7 +22734,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             },
@@ -23143,7 +23143,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "ridete",
@@ -25379,7 +25379,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "esse",
                   "lemma": "esse",
                   "pos": "noun",
-                  "meaning": "they (fem.)"
+                  "meaning": "they"
                 },
                 {
                   "word": "io",
@@ -25540,7 +25540,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "Brava",
                   "lemma": "brava",
                   "pos": "interjection",
-                  "meaning": "bravo (fem.)"
+                  "meaning": "bravo"
                 },
                 {
                   "word": "questa",
@@ -27751,7 +27751,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "tanta",
                   "lemma": "tanta",
                   "pos": "noun",
-                  "meaning": "so much (fem.)"
+                  "meaning": "so much"
                 },
                 {
                   "word": "crudeltà",
@@ -28905,7 +28905,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "vergogna",
@@ -29091,7 +29091,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "con",
@@ -29911,7 +29911,7 @@ export const cosiFanTutteAct1: Act = {
                   "word": "entrambe",
                   "lemma": "entrambe",
                   "pos": "noun",
-                  "meaning": "both (fem.)"
+                  "meaning": "both"
                 },
                 {
                   "word": "diventate",

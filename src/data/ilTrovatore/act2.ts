@@ -4256,7 +4256,7 @@ export const trovatoreAct2: Act = {
                   "word": "tutte",
                   "lemma": "tutte",
                   "pos": "noun",
-                  "meaning": "all (fem.)"
+                  "meaning": "all"
                 },
                 {
                   "word": "qui",
@@ -4625,7 +4625,7 @@ export const trovatoreAct2: Act = {
                   "word": "Strana",
                   "lemma": "strana",
                   "pos": "noun",
-                  "meaning": "strange (fem.)"
+                  "meaning": "strange"
                 },
                 {
                   "word": "pietà",
@@ -5501,7 +5501,7 @@ export const trovatoreAct2: Act = {
                   "word": "Ruiz",
                   "lemma": "Ruiz",
                   "pos": "noun",
-                  "meaning": "Ruiz (soldier of Manrico)"
+                  "meaning": "Ruiz"
                 },
                 {
                   "word": "invia",
@@ -7592,7 +7592,7 @@ export const trovatoreAct2: Act = {
                   "word": "Leonora",
                   "lemma": "Leonora",
                   "pos": "noun",
-                  "meaning": "Leonora (noble lady)"
+                  "meaning": "Leonora"
                 }
               ]
             },
@@ -7605,7 +7605,7 @@ export const trovatoreAct2: Act = {
                   "word": "Leonora",
                   "lemma": "Leonora",
                   "pos": "noun",
-                  "meaning": "Leonora (noble lady)"
+                  "meaning": "Leonora"
                 },
                 {
                   "word": "è",
@@ -9239,7 +9239,7 @@ export const trovatoreAct2: Act = {
                   "word": "amiche",
                   "lemma": "amiche",
                   "pos": "noun",
-                  "meaning": "friends (fem.)"
+                  "meaning": "friends"
                 }
               ]
             },
@@ -11355,7 +11355,7 @@ export const trovatoreAct2: Act = {
                   "word": "Leonora",
                   "lemma": "Leonora",
                   "pos": "noun",
-                  "meaning": "Leonora (noble lady)"
+                  "meaning": "Leonora"
                 },
                 {
                   "word": "il",

@@ -1764,7 +1764,7 @@ export const luciaDiLammermoorAct2: Act = {
                   "word": "Guglielmo",
                   "lemma": "Guglielmo",
                   "pos": "noun",
-                  "meaning": "Guglielmo (officer)"
+                  "meaning": "Guglielmo"
                 },
                 {
                   "word": "a",
@@ -5575,7 +5575,7 @@ export const luciaDiLammermoorAct2: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "di",

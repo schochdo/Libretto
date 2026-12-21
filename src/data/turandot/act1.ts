@@ -2183,7 +2183,7 @@ export const turandotAct1: Act = {
                   "word": "Liù",
                   "lemma": "Liù",
                   "pos": "noun",
-                  "meaning": "Liù (young slave girl)"
+                  "meaning": "Liù"
                 }
               ]
             }
@@ -2319,7 +2319,7 @@ export const turandotAct1: Act = {
                   "word": "Liù",
                   "lemma": "Liù",
                   "pos": "noun",
-                  "meaning": "Liù (young slave girl)"
+                  "meaning": "Liù"
                 },
                 {
                   "word": "chi",
@@ -6026,7 +6026,7 @@ export const turandotAct1: Act = {
                   "word": "Liù",
                   "lemma": "Liù",
                   "pos": "noun",
-                  "meaning": "Liù (young slave girl)"
+                  "meaning": "Liù"
                 },
                 {
                   "word": "parlagli",
@@ -10278,7 +10278,7 @@ export const turandotAct1: Act = {
                   "word": "Liù",
                   "lemma": "Liù",
                   "pos": "noun",
-                  "meaning": "Liù (young slave girl)"
+                  "meaning": "Liù"
                 },
                 {
                   "word": "non",
@@ -10590,7 +10590,7 @@ export const turandotAct1: Act = {
                   "word": "Liù",
                   "lemma": "Liù",
                   "pos": "noun",
-                  "meaning": "Liù (young slave girl)"
+                  "meaning": "Liù"
                 },
                 {
                   "word": "non",
@@ -10645,7 +10645,7 @@ export const turandotAct1: Act = {
                   "word": "Liù",
                   "lemma": "Liù",
                   "pos": "noun",
-                  "meaning": "Liù (young slave girl)"
+                  "meaning": "Liù"
                 }
               ],
               "grammarNote": "'Do not weep, Liù! If in that faraway day I smiled upon you, take care of my aged father.' Calaf's tender response before sounding the gong."
@@ -11038,7 +11038,7 @@ export const turandotAct1: Act = {
                   "word": "Liù",
                   "lemma": "Liù",
                   "pos": "noun",
-                  "meaning": "Liù (young slave girl)"
+                  "meaning": "Liù"
                 }
               ]
             },
@@ -11321,7 +11321,7 @@ export const turandotAct1: Act = {
                   "word": "Liù",
                   "lemma": "Liù",
                   "pos": "noun",
-                  "meaning": "Liù (young slave girl)"
+                  "meaning": "Liù"
                 },
                 {
                   "word": "pietà",

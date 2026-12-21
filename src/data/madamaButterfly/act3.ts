@@ -3404,7 +3404,7 @@ export const butterflyAct3: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "qualche",
@@ -5807,7 +5807,7 @@ export const butterflyAct3: Act = {
                   "word": "tanta",
                   "lemma": "tanta",
                   "pos": "noun",
-                  "meaning": "so much (fem.)"
+                  "meaning": "so much"
                 },
                 {
                   "word": "paura",
@@ -5819,7 +5819,7 @@ export const butterflyAct3: Act = {
                   "word": "tanta",
                   "lemma": "tanta",
                   "pos": "noun",
-                  "meaning": "so much (fem.)"
+                  "meaning": "so much"
                 },
                 {
                   "word": "paura",
@@ -6377,7 +6377,7 @@ export const butterflyAct3: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "più",
@@ -7091,7 +7091,7 @@ export const butterflyAct3: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             }

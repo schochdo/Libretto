@@ -1134,7 +1134,7 @@ export const fidelioAct2: Act = {
                   "word": "sollt",
                   "lemma": "sollen",
                   "pos": "verb",
-                  "meaning": "shall (pl.)"
+                  "meaning": "shall"
                 },
                 {
                   "word": "ja",
@@ -1171,7 +1171,7 @@ export const fidelioAct2: Act = {
                   "word": "sollt",
                   "lemma": "sollen",
                   "pos": "verb",
-                  "meaning": "shall (pl.)"
+                  "meaning": "shall"
                 },
                 {
                   "word": "gewiß",
@@ -1912,7 +1912,7 @@ export const fidelioAct2: Act = {
                   "word": "sollt",
                   "lemma": "sollen",
                   "pos": "verb",
-                  "meaning": "shall (pl.)"
+                  "meaning": "shall"
                 },
                 {
                   "word": "ja",
@@ -2299,7 +2299,7 @@ export const fidelioAct2: Act = {
                   "word": "habt",
                   "lemma": "haben",
                   "pos": "verb",
-                  "meaning": "have (pl.)"
+                  "meaning": "have"
                 },
                 {
                   "word": "wieder",
@@ -2359,7 +2359,7 @@ export const fidelioAct2: Act = {
                   "word": "Diese",
                   "lemma": "dieser",
                   "pos": "noun",
-                  "meaning": "this (fem.)"
+                  "meaning": "this"
                 },
                 {
                   "word": "Stimme",
@@ -3574,7 +3574,7 @@ export const fidelioAct2: Act = {
                   "word": "habt",
                   "lemma": "haben",
                   "pos": "verb",
-                  "meaning": "have (pl.)"
+                  "meaning": "have"
                 },
                 {
                   "word": "mich",
@@ -4434,7 +4434,7 @@ export const fidelioAct2: Act = {
                   "word": "habt",
                   "lemma": "haben",
                   "pos": "verb",
-                  "meaning": "have (pl.)"
+                  "meaning": "have"
                 },
                 {
                   "word": "mich",
@@ -5628,7 +5628,7 @@ export const fidelioAct2: Act = {
                   "word": "dieser",
                   "lemma": "dieser",
                   "pos": "verb",
-                  "meaning": "this (masc.)"
+                  "meaning": "this"
                 },
                 {
                   "word": "Dolch",
@@ -5747,7 +5747,7 @@ export const fidelioAct2: Act = {
                   "word": "diese",
                   "lemma": "dieser",
                   "pos": "verb",
-                  "meaning": "this (fem.)"
+                  "meaning": "this"
                 },
                 {
                   "word": "Brust",
@@ -6701,7 +6701,7 @@ export const fidelioAct2: Act = {
                   "word": "diese",
                   "lemma": "dieser",
                   "pos": "verb",
-                  "meaning": "this (fem.)"
+                  "meaning": "this"
                 }
               ]
             }
@@ -6998,7 +6998,7 @@ export const fidelioAct2: Act = {
                   "word": "diese",
                   "lemma": "dieser",
                   "pos": "verb",
-                  "meaning": "these (pl.)"
+                  "meaning": "these"
                 },
                 {
                   "word": "Leute",
@@ -8258,7 +8258,7 @@ export const fidelioAct2: Act = {
                   "word": "ihr",
                   "lemma": "ihr",
                   "pos": "pronoun",
-                  "meaning": "you (plural)"
+                  "meaning": "you"
                 }
               ]
             },
@@ -8886,7 +8886,7 @@ export const fidelioAct2: Act = {
                   "word": "ihr",
                   "lemma": "ihr",
                   "pos": "pronoun",
-                  "meaning": "you (plural)"
+                  "meaning": "you"
                 },
                 {
                   "word": "ihn",
@@ -10790,7 +10790,7 @@ export const fidelioAct2: Act = {
                   "word": "Retterin",
                   "lemma": "Retterin",
                   "pos": "noun",
-                  "meaning": "savior (fem.)"
+                  "meaning": "savior"
                 },
                 {
                   "word": "des",

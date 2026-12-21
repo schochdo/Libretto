@@ -130,7 +130,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "cugina",
                   "lemma": "cugino",
                   "pos": "noun",
-                  "meaning": "cousin (fem.)"
+                  "meaning": "cousin"
                 }
               ]
             },
@@ -4025,7 +4025,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "da",
@@ -6475,7 +6475,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "quanta",
                   "lemma": "quanta",
                   "pos": "noun",
-                  "meaning": "how much (fem.)"
+                  "meaning": "how much"
                 },
                 {
                   "word": "pena",
@@ -7215,7 +7215,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "amiche",
                   "lemma": "amiche",
                   "pos": "noun",
-                  "meaning": "friends (fem.)"
+                  "meaning": "friends"
                 },
                 {
                   "word": "d",
@@ -7709,7 +7709,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "tremate",
@@ -10680,7 +10680,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "nol",
@@ -12644,7 +12644,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "stessa",
@@ -14702,7 +14702,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "siete",

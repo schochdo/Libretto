@@ -26,7 +26,7 @@ export const laTraviataAct3: Act = {
                   "word": "Annina",
                   "lemma": "Annina",
                   "pos": "noun",
-                  "meaning": "Annina (Violetta's maid)"
+                  "meaning": "Annina"
                 }
               ]
             }
@@ -1453,7 +1453,7 @@ export const laTraviataAct3: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             }
@@ -1730,7 +1730,7 @@ export const laTraviataAct3: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "tornerà",
@@ -3742,7 +3742,7 @@ export const laTraviataAct3: Act = {
                   "word": "Violetta",
                   "lemma": "Violetta",
                   "pos": "noun",
-                  "meaning": "Violetta Valéry (courtesan)"
+                  "meaning": "Violetta Valéry"
                 }
               ]
             },
@@ -4189,7 +4189,7 @@ export const laTraviataAct3: Act = {
                   "word": "rea",
                   "lemma": "rea",
                   "pos": "noun",
-                  "meaning": "guilty one (fem.)"
+                  "meaning": "guilty one"
                 },
                 {
                   "word": "son",
@@ -4816,7 +4816,7 @@ export const laTraviataAct3: Act = {
                   "word": "Violetta",
                   "lemma": "Violetta",
                   "pos": "noun",
-                  "meaning": "Violetta Valéry (courtesan)"
+                  "meaning": "Violetta Valéry"
                 }
               ]
             }
@@ -4977,7 +4977,7 @@ export const laTraviataAct3: Act = {
                   "word": "Annina",
                   "lemma": "Annina",
                   "pos": "noun",
-                  "meaning": "Annina (Violetta's maid)"
+                  "meaning": "Annina"
                 },
                 {
                   "word": "dammi",
@@ -5260,7 +5260,7 @@ export const laTraviataAct3: Act = {
                   "word": "Annina",
                   "lemma": "Annina",
                   "pos": "noun",
-                  "meaning": "Annina (Violetta's maid)"
+                  "meaning": "Annina"
                 },
                 {
                   "word": "parte",
@@ -6023,7 +6023,7 @@ export const laTraviataAct3: Act = {
                   "word": "Violetta",
                   "lemma": "Violetta",
                   "pos": "noun",
-                  "meaning": "Violetta Valéry (courtesan)"
+                  "meaning": "Violetta Valéry"
                 },
                 {
                   "word": "mia",
@@ -6105,7 +6105,7 @@ export const laTraviataAct3: Act = {
                   "word": "Violetta",
                   "lemma": "Violetta",
                   "pos": "noun",
-                  "meaning": "Violetta Valéry (courtesan)"
+                  "meaning": "Violetta Valéry"
                 }
               ]
             }
@@ -6124,7 +6124,7 @@ export const laTraviataAct3: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "Signor",
@@ -8066,7 +8066,7 @@ export const laTraviataAct3: Act = {
                   "word": "Violetta",
                   "lemma": "Violetta",
                   "pos": "noun",
-                  "meaning": "Violetta Valéry (courtesan)"
+                  "meaning": "Violetta Valéry"
                 }
               ]
             }

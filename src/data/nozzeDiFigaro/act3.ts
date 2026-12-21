@@ -1439,7 +1439,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Prendete",
                   "lemma": "prendete",
                   "pos": "noun",
-                  "meaning": "take! (pl.)"
+                  "meaning": "take!"
                 }
               ]
             }
@@ -1526,7 +1526,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             }
@@ -1749,7 +1749,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "mi",
@@ -1897,7 +1897,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "stessa",
@@ -2193,7 +2193,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "verrò",
@@ -2391,7 +2391,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "che",
@@ -4592,7 +4592,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Don",
                   "lemma": "don",
                   "pos": "noun",
-                  "meaning": "Don (title)"
+                  "meaning": "Don"
                 },
                 {
                   "word": "Curzio",
@@ -5573,7 +5573,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "chi'l",
@@ -7971,7 +7971,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "siete",
@@ -8572,7 +8572,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "tutte",
                   "lemma": "tutte",
                   "pos": "noun",
-                  "meaning": "all (fem.)"
+                  "meaning": "all"
                 },
                 {
                   "word": "ritroverai",
@@ -8640,7 +8640,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "tutte",
                   "lemma": "tutte",
                   "pos": "noun",
-                  "meaning": "all (fem.)"
+                  "meaning": "all"
                 },
                 {
                   "word": "sarai",
@@ -8947,7 +8947,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "tutte",
                   "lemma": "tutte",
                   "pos": "noun",
-                  "meaning": "all (fem.)"
+                  "meaning": "all"
                 },
                 {
                   "word": "insiem",
@@ -10587,7 +10587,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             }
@@ -11946,7 +11946,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "tutte",
                   "lemma": "tutte",
                   "pos": "noun",
-                  "meaning": "all (fem.)"
+                  "meaning": "all"
                 },
                 {
                   "word": "poverine",
@@ -12409,7 +12409,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "cugina",
                   "lemma": "cugino",
                   "pos": "noun",
-                  "meaning": "cousin (fem.)"
+                  "meaning": "cousin"
                 },
                 {
                   "word": "e",
@@ -12501,7 +12501,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "forestiera",
                   "lemma": "forestiero",
                   "pos": "noun",
-                  "meaning": "stranger (fem.)"
+                  "meaning": "stranger"
                 }
               ]
             },
@@ -12870,7 +12870,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             }
@@ -13165,7 +13165,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "mi",
@@ -13356,7 +13356,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             },
@@ -13498,7 +13498,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             }
@@ -13731,7 +13731,7 @@ export const nozzeDiFigaroAct3: Act = {
                   "word": "tutte",
                   "lemma": "tutte",
                   "pos": "noun",
-                  "meaning": "all (fem.)"
+                  "meaning": "all"
                 },
                 {
                   "word": "queste",

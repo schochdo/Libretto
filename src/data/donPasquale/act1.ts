@@ -3724,7 +3724,7 @@ export const donPasqualeAct1: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             }
@@ -3848,7 +3848,7 @@ export const donPasqualeAct1: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "prender",
@@ -4109,7 +4109,7 @@ export const donPasqualeAct1: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "scherzate",
@@ -4332,7 +4332,7 @@ export const donPasqualeAct1: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "frattanto",
@@ -7722,7 +7722,7 @@ export const donPasqualeAct1: Act = {
                   "word": "Leggete",
                   "lemma": "leggete",
                   "pos": "noun",
-                  "meaning": "read! (pl.)"
+                  "meaning": "read!"
                 }
               ]
             }
@@ -8065,7 +8065,7 @@ export const donPasqualeAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             },
@@ -9281,7 +9281,7 @@ export const donPasqualeAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             },
@@ -9621,7 +9621,7 @@ export const donPasqualeAct1: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "sapete",

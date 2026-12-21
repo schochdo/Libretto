@@ -1090,7 +1090,7 @@ export const donPasqualeAct3: Act = {
                   "word": "tanta",
                   "lemma": "tanta",
                   "pos": "noun",
-                  "meaning": "so much (fem.)"
+                  "meaning": "so much"
                 },
                 {
                   "word": "fretta",
@@ -6037,7 +6037,7 @@ export const donPasqualeAct3: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "mentite",
@@ -6246,7 +6246,7 @@ export const donPasqualeAct3: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "di",
@@ -6468,7 +6468,7 @@ export const donPasqualeAct3: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "fate",
@@ -6624,7 +6624,7 @@ export const donPasqualeAct3: Act = {
                   "word": "Leggete",
                   "lemma": "leggete",
                   "pos": "noun",
-                  "meaning": "read! (pl.)"
+                  "meaning": "read!"
                 }
               ]
             }
@@ -6772,7 +6772,7 @@ export const donPasqualeAct3: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 }
               ]
             },
@@ -8730,7 +8730,7 @@ export const donPasqualeAct3: Act = {
                   "word": "tutte",
                   "lemma": "tutte",
                   "pos": "noun",
-                  "meaning": "all (fem.)"
+                  "meaning": "all"
                 },
                 {
                   "word": "in",
@@ -10711,7 +10711,7 @@ export const donPasqualeAct3: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "amoreggiando",
@@ -11070,7 +11070,7 @@ export const donPasqualeAct3: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "sognate",
@@ -11343,7 +11343,7 @@ export const donPasqualeAct3: Act = {
                   "word": "prendete",
                   "lemma": "prendete",
                   "pos": "noun",
-                  "meaning": "take! (pl.)"
+                  "meaning": "take!"
                 }
               ]
             }
@@ -12777,7 +12777,7 @@ export const donPasqualeAct3: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (pl.)"
+                  "meaning": "you"
                 },
                 {
                   "word": "accorda",
@@ -14379,7 +14379,7 @@ export const donPasqualeAct3: Act = {
                   "word": "sa",
                   "lemma": "sapere",
                   "pos": "verb",
-                  "meaning": "knows (3rd sg. pres.)"
+                  "meaning": "knows"
                 }
               ]
             }

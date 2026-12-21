@@ -3238,7 +3238,7 @@ export const aidaAct3: Act = {
                   "word": "sorgete",
                   "lemma": "sorgete",
                   "pos": "noun",
-                  "meaning": "arise! (pl.)"
+                  "meaning": "arise!"
                 }
               ]
             },
@@ -4396,7 +4396,7 @@ export const aidaAct3: Act = {
                   "word": "degna",
                   "lemma": "degna",
                   "pos": "noun",
-                  "meaning": "worthy (fem.)"
+                  "meaning": "worthy"
                 },
                 {
                   "word": "sarò",
