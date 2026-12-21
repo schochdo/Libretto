@@ -129,7 +129,7 @@ Use the helper tool `scripts/opera_review_tool.py` (already in the repo):
 | [x] | 15 | `barbiereDiSiviglia` | 2 | 25 | 1,554 | 6,419 | 0 | 0 |
 | [x] | 16 | `cosiFanTutte` | 2 | 34 | 1,953 | 8,370 | 0 | 0 |
 | [x] | 17 | `donGiovanni` | 2 | 42 | 1,716 | 7,642 | 0 | 0 |
-| [ ] | 18 | `nozzeDiFigaro` | 4 | 46 | 2,151 | 9,303 | 2,220 | 1,381 |
+| [x] | 18 | `nozzeDiFigaro` | 4 | 46 | 2,151 | 9,303 | 0 | 0 |
 | [ ] | 19 | `falstaff` | 3 | 6 | 1,846 | 5,305 | 2,918 | 1,621 |
 
 ### Phase 3 — French Repertoire
@@ -448,6 +448,25 @@ Update this section whenever a new systematic failure mode is discovered in Phas
     - `fa` (`temer mi fa`, `poco fa`) `"ago"` → `"makes"` / `"ago"`; `zi`/`Zì` `"uncles"` → `"psst"`; `faci` `"do it"` → `"torches"`; `folle` `"bellows"` → `"foolish"`; `scempio` `"single / single"` → `"slaughter"`; `vendette` `"he sold"` → `"vengeance"`; `casino` `"brothel / mess"` → `"cottage"`; `asconderò` `"I will listen"` → `"I will hide"`; `degg'io` `"I say"` → `"must I (devo io)"`.
     - `ahbastanza` `"ahenough"` → `"enough (abbastanza)"`; `pie` (`in pie'`) `"pie'"` → `"feet"`; `trassì` `"trass"` → `"I led (trassi)"`; `ritiro` `"withdrawal / collection"` → `"convent (retreat)"`.
     - **Stripped redundant bios / Wiktionary stubs:** `Don`, `Giovanni`, `Giovannino`, `Leporello`, `Commendatore`, `Ottavio`, `Elvira`, `Masetto`, `Zerlina`, `Poverina`, `bricconcella`, `Pluton`, `Venere`, `Signor`, `Signore`, `Signora`.
+  - **New traps found in `nozzeDiFigaro` (formatted `bad` → `fixed`):**
+    - **Cross-opera contamination (7th opera):** `Madama` / `madama` `"madam / lady (Madama Butterfly)"` → `"madam"` / `"my lady"`.
+    - `pene` (`se in pianti e in pene`, `e le pene compensi il piacer`) `"penis"` → `"sorrows"` / `"pains"`.
+    - `bisogno` `"need / excrement, faeces"` → `"need"`; `feci` `"faeces/feces"` → `"I did"`; `amplesso` `"intercourse / embrace"` → `"embrace"`.
+    - `Parmi` `"Parmesan"` → `"it seems to me"`; `Restaci` `"awn, ear (ci: us)"` → `"stay here"`; `perdiam` `"damn"` → `"let us waste"`; `serbo` / `serba` `"Serbian"` → `"I keep"` / `"keeps"`.
+    - `don` (`don, don` bell sounds) `"Father / A title of respect..."` → `"dong (bell sound)"`; `din` `"dyn"` → `"ding (bell sound)"`.
+    - `Contino` `"Continue"` → `"young Count"`; `tappetto` `"small plug / shorty, tich, midget"` → `"cloth (tappeto)"`; `picchio` `"woodpecker"` → `"I knock"`.
+    - `tai` `"initialism of tempo atomico internazionale"` → `"such (tali)"`; `ex` (`ex abrupto`) `"Ellipsis of ex-fidanzato..."` → `"from (Latin)"`.
+    - `veggio` `"hot water bottle"` → `"I see (vedo)"`; `lice` `"high school"` → `"is it permitted"`; `moro` / `Mora` `"mulberry tree"` / `"mulberry"` → `"I am dying (muoio)"` / `"let him die (muoia)"`.
+    - `saltato` `"browned, sautéed"` → `"jumped"`; `creta` `"Crete"` → `"clay"`; `fioretti` `"foils"` → `"little flowers"`; `fassi` `"phase, stage, period..."` → `"appears (si fa)"`.
+    - `partito` `"party per pale; divided into two equal parts vertically"` → `"side"` / `"decision"` / `"left"`; `parto` `"childbirth, labour/labor, parturition"` → `"I leave"`.
+    - `manca` `"left hand / left"` → `"is missing"` / `"fails"` / `"remains"` / `"left"`; `merto` `"I'm sorry"` → `"merit"` / `"I deserve"`; `involommi` `"I'm sorry"` → `"stole from me"`.
+    - `balia` `"wet nurse / birds from the family Muscicapidae"` → `"wet nurse"`; `valloni` `"Walloons"` → `"valleys"`; `cangia` `"a kind of sailing boat..."` → `"changes"`.
+    - `deste` / `desti` `"wake up"` → `"gave"`; `die` `"day"` → `"gave (diede)"`; `degg'io` `"I say"` → `"must I"`; `avvi` `"hail (vi: you)"` → `"is there"`; `prestanza` `"presence, good looks"` → `"loan"`.
+    - `patente` `"obvious"` → `"commission"`; `gabinetto` `"cabinet / ministry, government"` (and typo `gabinettto` `"toilet"`) → `"dressing room"`.
+    - `vendette` `"he sold"` → `"vengeance"`; `colti` `"cultured"` → `"picked"`; `ridotta` `"fort, redoubt"` → `"reduced"`; `Forbitevi` `"Sober yourselves"` → `"wipe"`.
+    - `Fissiamgli` `"Let's stare at him"` → `"let us set for him"`; `ficcan` `"nosy"` → `"stick (ficcano)"`; `impari` `"uneven, unequal / odd"` → `"let him learn"`.
+    - `mio/tuo`, `lor/miei`, `ci/li`, `ho/ha`, `mia/sua`, `Lascialo/Lasciami`, `conoscermi/conoscerla/conoscervi` (slash-joined editorial variant tokens).
+    - **Stripped redundant bios / Wiktionary stubs:** `Figaro`, `Susanna`, `Conte`, `Contessa`, `Bartolo`, `Marcellina`, `Basilio`, `Cherubino`, `Barbarina`, `Curzio`, `Antonio`, `Rosina`, `Don`, `Signor`, `Signore`, `Signora`, `cugina`, `cugino`, `figliuola`, `poverina`, `forestiera`, `consigliera`, `Smorfiosa`.
   - **Dialect lines** (e.g. Roman dialect in `tosca` Act 3 shepherd song: `rimanno`, `smoveno`, `foje`) and **stage directions** embedded inline as sung lines need the same token-gloss cleanup (plus Latin prayers in `tosca` Act 1/2).
 - **Poetic contractions & apocopes (keep brief parenthetical anchors for learners!):**
   - `pel` → `"for the / through the (per il)"` (often dumped as `"hair / skin"`)

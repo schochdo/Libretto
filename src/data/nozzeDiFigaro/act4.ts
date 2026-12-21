@@ -86,8 +86,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "sarà",
                   "lemma": "sarà",
-                  "pos": "noun",
-                  "meaning": "will be"
+                  "pos": "verb",
+                  "meaning": "it may be"
                 }
               ]
             },
@@ -130,7 +130,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "cugina",
                   "lemma": "cugino",
                   "pos": "noun",
-                  "meaning": "female equivalent of cugino , female cousin"
+                  "meaning": "cousin (fem.)"
                 }
               ]
             },
@@ -198,13 +198,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Barbarina",
                   "lemma": "Barbarina",
                   "pos": "noun",
-                  "meaning": "Barbarina (Antonio's daughter)"
+                  "meaning": "Barbarina"
                 },
                 {
                   "word": "cos'hai",
                   "lemma": "cos'hai",
-                  "pos": "noun",
-                  "meaning": "what do you have / what ails you"
+                  "pos": "verb",
+                  "meaning": "what is wrong"
                 }
               ]
             }
@@ -241,7 +241,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "cugino",
                   "lemma": "cugino",
                   "pos": "noun",
-                  "meaning": "a male cousin"
+                  "meaning": "cousin"
                 }
               ]
             }
@@ -304,7 +304,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "spilla",
                   "lemma": "spilla",
                   "pos": "noun",
-                  "meaning": "brooch, broach, breastpin / scarfpin"
+                  "meaning": "pin"
                 }
               ]
             },
@@ -323,7 +323,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "me",
@@ -360,13 +360,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "recar",
                   "lemma": "recare",
                   "pos": "verb",
-                  "meaning": "to carry / to bear"
+                  "meaning": "to take"
                 },
                 {
                   "word": "a",
@@ -377,8 +377,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Susanna",
                   "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
+                  "pos": "noun",
+                  "meaning": "Susanna"
                 }
               ]
             }
@@ -402,8 +402,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Susanna",
                   "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
+                  "pos": "noun",
+                  "meaning": "Susanna"
                 },
                 {
                   "word": "la",
@@ -415,7 +415,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "spilla",
                   "lemma": "spilla",
                   "pos": "noun",
-                  "meaning": "brooch, broach, breastpin / scarfpin"
+                  "meaning": "pin"
                 }
               ]
             },
@@ -519,8 +519,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "pronoun",
+                  "meaning": "that"
                 },
                 {
                   "word": "tu",
@@ -531,8 +531,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "fai",
                   "lemma": "fai",
-                  "pos": "noun",
-                  "meaning": "doest / makest"
+                  "pos": "verb",
+                  "meaning": "you do"
                 }
               ]
             }
@@ -556,8 +556,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "vai",
                   "lemma": "vai",
-                  "pos": "noun",
-                  "meaning": "goest"
+                  "pos": "verb",
+                  "meaning": "are you getting"
                 },
                 {
                   "word": "meco",
@@ -569,13 +569,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "collera",
                   "lemma": "collera",
                   "pos": "noun",
-                  "meaning": "anger / wrath"
+                  "meaning": "anger"
                 }
               ]
             }
@@ -605,14 +605,14 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "vedi",
                   "lemma": "vedi",
-                  "pos": "noun",
-                  "meaning": "seest"
+                  "pos": "verb",
+                  "meaning": "do you see"
                 },
                 {
                   "word": "ch",
                   "lemma": "ch",
-                  "pos": "noun",
-                  "meaning": "that / which"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "io",
@@ -623,8 +623,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "scherzo",
                   "lemma": "scherzo",
-                  "pos": "noun",
-                  "meaning": "joke, jest, trick, hoax, frolic / joke, trifle, cinch"
+                  "pos": "verb",
+                  "meaning": "I am joking"
                 },
                 {
                   "word": "Osserva",
@@ -642,8 +642,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "cerca",
                   "lemma": "cerca",
-                  "pos": "noun",
-                  "meaning": "search"
+                  "pos": "verb",
+                  "meaning": "searches"
                 },
                 {
                   "word": "un",
@@ -667,7 +667,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "terra",
                   "lemma": "terra",
                   "pos": "noun",
-                  "meaning": "earth / ground"
+                  "meaning": "ground"
                 },
                 {
                   "word": "dopo",
@@ -691,7 +691,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "cavata",
                   "lemma": "cavato",
                   "pos": "verb",
-                  "meaning": "got away"
+                  "meaning": "taken out"
                 },
                 {
                   "word": "una",
@@ -703,7 +703,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "spilla",
                   "lemma": "spilla",
                   "pos": "noun",
-                  "meaning": "brooch, broach, breastpin / scarfpin"
+                  "meaning": "pin"
                 }
               ]
             },
@@ -722,7 +722,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "abito",
                   "lemma": "abito",
                   "pos": "noun",
-                  "meaning": "garment / garment"
+                  "meaning": "dress"
                 },
                 {
                   "word": "o",
@@ -740,19 +740,19 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "cuffia",
                   "lemma": "cuffia",
                   "pos": "noun",
-                  "meaning": "cap / coif"
+                  "meaning": "cap"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / from"
+                  "meaning": "of"
                 },
                 {
                   "word": "Marcellina",
                   "lemma": "Marcellina",
                   "pos": "noun",
-                  "meaning": "Marcellina (housekeeper)"
+                  "meaning": "Marcellina"
                 },
                 {
                   "word": "e",
@@ -782,7 +782,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Barbarina",
                   "lemma": "Barbarina",
                   "pos": "noun",
-                  "meaning": "Barbarina (Antonio's daughter)"
+                  "meaning": "Barbarina"
                 }
               ]
             },
@@ -820,7 +820,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "spilla",
                   "lemma": "spilla",
                   "pos": "noun",
-                  "meaning": "brooch, broach, breastpin / scarfpin"
+                  "meaning": "pin"
                 },
                 {
                   "word": "che",
@@ -838,7 +838,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Conte",
                   "lemma": "conte",
                   "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
+                  "meaning": "Count"
                 }
               ]
             },
@@ -851,13 +851,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "recare",
                   "lemma": "recare",
                   "pos": "verb",
-                  "meaning": "to carry / to bear"
+                  "meaning": "to take"
                 },
                 {
                   "word": "ti",
@@ -880,8 +880,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Susanna",
                   "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
+                  "pos": "noun",
+                  "meaning": "Susanna"
                 }
               ]
             },
@@ -906,7 +906,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "as"
                 },
                 {
                   "word": "sigillo",
@@ -918,7 +918,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "for"
                 },
                 {
                   "word": "un",
@@ -930,7 +930,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "bigliettino",
                   "lemma": "bigliettino",
                   "pos": "noun",
-                  "meaning": "card"
+                  "meaning": "little note"
                 }
               ]
             },
@@ -942,8 +942,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "vedi",
                   "lemma": "vedi",
-                  "pos": "noun",
-                  "meaning": "seest"
+                  "pos": "verb",
+                  "meaning": "see"
                 },
                 {
                   "word": "s",
@@ -991,8 +991,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "perché",
                   "lemma": "perché",
-                  "pos": "noun",
-                  "meaning": "why / because"
+                  "pos": "adverb",
+                  "meaning": "why"
                 },
                 {
                   "word": "il",
@@ -1003,14 +1003,14 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "chiedi",
                   "lemma": "chiedi",
-                  "pos": "noun",
-                  "meaning": "you ask / demand"
+                  "pos": "verb",
+                  "meaning": "do you ask"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "of"
                 },
                 {
                   "word": "me",
@@ -1053,13 +1053,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Avea",
                   "lemma": "avea",
                   "pos": "verb",
-                  "meaning": "He had"
+                  "meaning": "I wanted (had)"
                 },
                 {
                   "word": "gusto",
                   "lemma": "gusto",
-                  "pos": "verb",
-                  "meaning": "taste"
+                  "pos": "noun",
+                  "meaning": "pleasure"
                 },
                 {
                   "word": "d",
@@ -1107,8 +1107,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "die",
                   "lemma": "die",
-                  "pos": "particle",
-                  "meaning": "day"
+                  "pos": "verb",
+                  "meaning": "gave (diede)"
                 },
                 {
                   "word": "la",
@@ -1120,7 +1120,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "commissione",
                   "lemma": "commissione",
                   "pos": "noun",
-                  "meaning": "commission, committee, board / commission, fee, charge"
+                  "meaning": "errand"
                 }
               ]
             }
@@ -1163,14 +1163,14 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "fanciulla",
                   "lemma": "fanciulla",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "girl"
                 },
                 {
                   "word": "reca",
                   "lemma": "recare",
                   "pos": "verb",
-                  "meaning": "brings / carries / bears"
+                  "meaning": "take"
                 },
                 {
                   "word": "questa",
@@ -1182,7 +1182,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "spilla",
                   "lemma": "spilla",
                   "pos": "noun",
-                  "meaning": "pin / brooch"
+                  "meaning": "pin"
                 }
               ]
             },
@@ -1206,8 +1206,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Susanna",
                   "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
+                  "pos": "noun",
+                  "meaning": "Susanna"
                 },
                 {
                   "word": "e",
@@ -1256,13 +1256,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "de",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / of the (dei)"
+                  "meaning": "of the (dei)"
                 },
                 {
                   "word": "pini",
                   "lemma": "pino",
                   "pos": "noun",
-                  "meaning": "pines / pine trees"
+                  "meaning": "pines"
                 }
               ]
             }
@@ -1329,8 +1329,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "ch",
                   "lemma": "ch",
-                  "pos": "noun",
-                  "meaning": "that / which"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "ei",
@@ -1361,19 +1361,19 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Guarda",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "look! / he looks"
+                  "meaning": "make sure (look)"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "alcun",
                   "lemma": "alcun",
-                  "pos": "noun",
-                  "meaning": "any / some"
+                  "pos": "pronoun",
+                  "meaning": "anyone"
                 },
                 {
                   "word": "non",
@@ -1384,8 +1384,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "veda",
                   "lemma": "veda",
-                  "pos": "noun",
-                  "meaning": "may see / let him see"
+                  "pos": "verb",
+                  "meaning": "sees"
                 }
               ]
             },
@@ -1435,7 +1435,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Sicuramente",
                   "lemma": "sicuramente",
                   "pos": "adverb",
-                  "meaning": "surely, certainly, definitely, of course / safely"
+                  "meaning": "surely"
                 }
               ]
             }
@@ -1477,8 +1477,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "preme",
                   "lemma": "preme",
-                  "pos": "noun",
-                  "meaning": "presses / matters"
+                  "pos": "verb",
+                  "meaning": "matters"
                 }
               ]
             }
@@ -1528,7 +1528,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Addio",
                   "lemma": "addio",
                   "pos": "interjection",
-                  "meaning": "farewell / goodbye"
+                  "meaning": "goodbye"
                 },
                 {
                   "word": "mio",
@@ -1539,14 +1539,14 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "bel",
                   "lemma": "bel",
-                  "pos": "noun",
-                  "meaning": "beautiful / fair"
+                  "pos": "adjective",
+                  "meaning": "handsome"
                 },
                 {
                   "word": "cugino",
                   "lemma": "cugino",
                   "pos": "noun",
-                  "meaning": "a male cousin"
+                  "meaning": "cousin"
                 }
               ]
             },
@@ -1565,13 +1565,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "Susanna",
                   "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
+                  "pos": "noun",
+                  "meaning": "Susanna"
                 },
                 {
                   "word": "e",
@@ -1582,20 +1582,20 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "poi",
                   "lemma": "poi",
-                  "pos": "noun",
-                  "meaning": "then / later"
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "Cherubino",
                   "lemma": "Cherubino",
                   "pos": "noun",
-                  "meaning": "Cherubino (the Count's page)"
+                  "meaning": "Cherubino"
                 }
               ]
             }
@@ -1750,13 +1750,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Flemma",
                   "lemma": "flemma",
                   "pos": "noun",
-                  "meaning": "phlegm / coolness"
+                  "meaning": "coolness"
                 },
                 {
                   "word": "flemma",
                   "lemma": "flemma",
                   "pos": "noun",
-                  "meaning": "phlegm / coolness"
+                  "meaning": "coolness"
                 },
                 {
                   "word": "e",
@@ -1767,8 +1767,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "poi",
                   "lemma": "poi",
-                  "pos": "noun",
-                  "meaning": "then / later"
+                  "pos": "adverb",
+                  "meaning": "more (then)"
                 },
                 {
                   "word": "flemma!Il",
@@ -1779,8 +1779,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "fatto",
                   "lemma": "fare",
-                  "pos": "verb",
-                  "meaning": "done / made"
+                  "pos": "noun",
+                  "meaning": "matter"
                 },
                 {
                   "word": "è",
@@ -1791,7 +1791,7 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "serio",
                   "lemma": "serio",
-                  "pos": "verb",
+                  "pos": "adjective",
                   "meaning": "serious"
                 }
               ]
@@ -1816,8 +1816,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "convien",
                   "lemma": "convien",
-                  "pos": "noun",
-                  "meaning": "it is fitting / must"
+                  "pos": "verb",
+                  "meaning": "we must (conviene)"
                 },
                 {
                   "word": "ma",
@@ -1828,8 +1828,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "pensa",
                   "lemma": "pensa",
-                  "pos": "noun",
-                  "meaning": "thinks"
+                  "pos": "verb",
+                  "meaning": "consider (think)"
                 },
                 {
                   "word": "un",
@@ -1840,8 +1840,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "poco",
                   "lemma": "poco",
-                  "pos": "noun",
-                  "meaning": "little / few"
+                  "pos": "adverb",
+                  "meaning": "a moment"
                 }
               ]
             },
@@ -1853,8 +1853,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "ancor",
@@ -1896,7 +1896,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "gioco",
                   "lemma": "gioco",
                   "pos": "noun",
-                  "meaning": "game / play"
+                  "meaning": "fool (game)"
                 }
               ]
             }
@@ -1927,7 +1927,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "spilla",
                   "lemma": "spilla",
                   "pos": "noun",
-                  "meaning": "brooch, broach, breastpin / scarfpin"
+                  "meaning": "pin"
                 },
                 {
                   "word": "oh",
@@ -1956,8 +1956,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "stessa",
                   "lemma": "stessa",
-                  "pos": "noun",
-                  "meaning": "same / self"
+                  "pos": "adjective",
+                  "meaning": "same"
                 }
               ]
             },
@@ -2068,7 +2068,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "dritto",
                   "lemma": "dritto",
                   "pos": "noun",
-                  "meaning": "straight / upright"
+                  "meaning": "right"
                 }
               ]
             },
@@ -2081,13 +2081,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "stare",
                   "lemma": "stare",
-                  "pos": "noun",
-                  "meaning": "to stand / stay"
+                  "pos": "verb",
+                  "meaning": "to stay"
                 },
                 {
                   "word": "in",
@@ -2099,7 +2099,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "guardia",
                   "lemma": "guardia",
                   "pos": "noun",
-                  "meaning": "guard / watch, guard duty, sentry duty"
+                  "meaning": "guard"
                 },
                 {
                   "word": "e",
@@ -2166,7 +2166,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "effetto",
                   "lemma": "effetto",
                   "pos": "noun",
-                  "meaning": "effect / appearance, show"
+                  "meaning": "fact"
                 }
               ]
             }
@@ -2190,14 +2190,14 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "erta",
                   "lemma": "erto",
-                  "pos": "verb",
-                  "meaning": "steep"
+                  "pos": "noun",
+                  "meaning": "guard (all'erta)"
                 },
                 {
                   "word": "dunque",
                   "lemma": "dunque",
-                  "pos": "noun",
-                  "meaning": "therefore / then"
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "il",
@@ -2208,8 +2208,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "loco",
                   "lemma": "loco",
-                  "pos": "verb",
-                  "meaning": "site"
+                  "pos": "noun",
+                  "meaning": "place (luogo)"
                 },
                 {
                   "word": "del",
@@ -2270,8 +2270,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "vai",
                   "lemma": "vai",
-                  "pos": "noun",
-                  "meaning": "goest"
+                  "pos": "verb",
+                  "meaning": "are you going"
                 },
                 {
                   "word": "figlio",
@@ -2332,7 +2332,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "addio",
                   "lemma": "addio",
                   "pos": "interjection",
-                  "meaning": "farewell / goodbye"
+                  "meaning": "goodbye"
                 }
               ]
             }
@@ -2367,8 +2367,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quickly"
                 },
                 {
                   "word": "avvertiam",
@@ -2379,8 +2379,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Susanna",
                   "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
+                  "pos": "noun",
+                  "meaning": "Susanna"
                 }
               ]
             },
@@ -2398,8 +2398,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
+                  "pos": "pronoun",
+                  "meaning": "her"
                 },
                 {
                   "word": "credo",
@@ -2442,13 +2442,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "aria",
                   "lemma": "aria",
                   "pos": "noun",
-                  "meaning": "air / tune"
+                  "meaning": "air"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "modestia",
@@ -2466,13 +2466,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "caso",
                   "lemma": "caso",
                   "pos": "noun",
-                  "meaning": "case / chance"
+                  "meaning": "possible (case)"
                 },
                 {
                   "word": "ancora",
                   "lemma": "ancora",
-                  "pos": "noun",
-                  "meaning": "still / again / yet"
+                  "pos": "adverb",
+                  "meaning": "even"
                 }
               ]
             },
@@ -2484,8 +2484,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "ch",
                   "lemma": "ch",
-                  "pos": "noun",
-                  "meaning": "that / which"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "ella",
@@ -2538,8 +2538,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "ciurma",
                   "lemma": "ciurma",
-                  "pos": "noun",
-                  "meaning": "crew / rabble"
+                  "pos": "verb",
+                  "meaning": "blinds (deceives)"
                 },
                 {
                   "word": "personale",
@@ -2551,7 +2551,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "interesse",
                   "lemma": "interesse",
                   "pos": "noun",
-                  "meaning": "interest, concern / interest"
+                  "meaning": "interest"
                 }
               ]
             },
@@ -2581,8 +2581,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "portata",
                   "lemma": "portare",
-                  "pos": "verb",
-                  "meaning": "scope"
+                  "pos": "adjective",
+                  "meaning": "inclined"
                 },
                 {
                   "word": "alla",
@@ -2625,7 +2625,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "sesso",
                   "lemma": "sesso",
                   "pos": "noun",
-                  "meaning": "sex / sex"
+                  "meaning": "sex"
                 }
               ]
             },
@@ -2662,13 +2662,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "wrongly (a torto)"
                 },
                 {
                   "word": "torto",
                   "lemma": "torto",
                   "pos": "noun",
-                  "meaning": "wrong / twisted"
+                  "meaning": "wrong"
                 },
                 {
                   "word": "oppresso",
@@ -2803,8 +2803,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "mai",
                   "lemma": "mai",
-                  "pos": "noun",
-                  "meaning": "never / ever"
+                  "pos": "adverb",
+                  "meaning": "never"
                 },
                 {
                   "word": "non",
@@ -2816,7 +2816,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "fa",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "does / makes"
+                  "meaning": "makes"
                 }
               ]
             },
@@ -2884,7 +2884,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "campagne",
                   "lemma": "campagna",
                   "pos": "noun",
-                  "meaning": "campaigns"
+                  "meaning": "fields"
                 }
               ]
             },
@@ -2908,8 +2908,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "lor",
                   "lemma": "lor",
-                  "pos": "noun",
-                  "meaning": "their / them"
+                  "pos": "pronoun",
+                  "meaning": "their"
                 },
                 {
                   "word": "compagne",
@@ -2958,8 +2958,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Sol",
                   "lemma": "sol",
-                  "pos": "noun",
-                  "meaning": "only / sun"
+                  "pos": "adverb",
+                  "meaning": "only"
                 },
                 {
                   "word": "noi",
@@ -2977,7 +2977,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "femmine",
                   "lemma": "femmine",
                   "pos": "noun",
-                  "meaning": "women / females"
+                  "meaning": "women"
                 }
               ]
             },
@@ -3038,8 +3038,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "dai",
                   "lemma": "dai",
-                  "pos": "noun",
-                  "meaning": "givest"
+                  "pos": "preposition",
+                  "meaning": "by the"
                 },
                 {
                   "word": "perfidi",
@@ -3058,7 +3058,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "ognor",
                   "lemma": "ognora",
                   "pos": "adverb",
-                  "meaning": "always / ever"
+                  "meaning": "always"
                 },
                 {
                   "word": "con",
@@ -3106,19 +3106,19 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "padiglione",
                   "lemma": "padiglione",
                   "pos": "noun",
-                  "meaning": "pavilion / a large tent"
+                  "meaning": "pavilion"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "on"
                 },
                 {
                   "word": "manca",
                   "lemma": "manca",
                   "pos": "noun",
-                  "meaning": "left hand / left"
+                  "meaning": "left"
                 },
                 {
                   "word": "ei",
@@ -3178,8 +3178,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "poi",
                   "lemma": "poi",
-                  "pos": "noun",
-                  "meaning": "then / later"
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "se",
@@ -3215,8 +3215,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "ve",
                   "lemma": "ve",
-                  "pos": "noun",
-                  "meaning": "you / there / of it"
+                  "pos": "interjection",
+                  "meaning": "look (vedi)"
                 },
                 {
                   "word": "che",
@@ -3227,26 +3227,26 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "brava",
                   "lemma": "brava",
-                  "pos": "noun",
-                  "meaning": "clever / brave / good"
+                  "pos": "adjective",
+                  "meaning": "fine"
                 },
                 {
                   "word": "gente",
                   "lemma": "gente",
                   "pos": "noun",
-                  "meaning": "people / folk"
+                  "meaning": "people"
                 },
                 {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "barely (a stento)"
                 },
                 {
                   "word": "stento",
                   "lemma": "stento",
                   "pos": "noun",
-                  "meaning": "hardship / struggle"
+                  "meaning": "struggle"
                 },
                 {
                   "word": "darmi",
@@ -3265,25 +3265,25 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "an"
                 },
                 {
                   "word": "arancio",
                   "lemma": "arancio",
-                  "pos": "adjective",
+                  "pos": "noun",
                   "meaning": "orange"
                 },
                 {
                   "word": "una",
                   "lemma": "una",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "pera",
                   "lemma": "pera",
                   "pos": "noun",
-                  "meaning": "pear / fix"
+                  "meaning": "pear"
                 },
                 {
                   "word": "e",
@@ -3295,13 +3295,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "una",
                   "lemma": "una",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "ciambella",
                   "lemma": "ciambella",
                   "pos": "noun",
-                  "meaning": "ring-shaped cake or bread / doughnut"
+                  "meaning": "little cake"
                 }
               ]
             },
@@ -3319,14 +3319,14 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "chi",
                   "lemma": "chi",
-                  "pos": "noun",
-                  "meaning": "who / whoever"
+                  "pos": "pronoun",
+                  "meaning": "whom"
                 },
                 {
                   "word": "madamigella",
                   "lemma": "madamigella",
                   "pos": "noun",
-                  "meaning": "Mademoiselle / Miss"
+                  "meaning": "young lady"
                 }
               ]
             },
@@ -3356,8 +3356,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "signori",
                   "lemma": "signori",
-                  "pos": "verb",
-                  "meaning": "gentlemen"
+                  "pos": "noun",
+                  "meaning": "sirs"
                 }
               ]
             },
@@ -3375,8 +3375,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "sappiam",
@@ -3436,8 +3436,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "particle",
-                  "meaning": "to-him / the"
+                  "pos": "pronoun",
+                  "meaning": "to him"
                 },
                 {
                   "word": "voglio",
@@ -3448,8 +3448,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "bene",
                   "lemma": "bene",
-                  "pos": "noun",
-                  "meaning": "well / good"
+                  "pos": "adverb",
+                  "meaning": "well"
                 }
               ]
             },
@@ -3577,7 +3577,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Barbarina",
                   "lemma": "Barbarina",
                   "pos": "noun",
-                  "meaning": "Barbarina (Antonio's daughter)"
+                  "meaning": "Barbarina"
                 },
                 {
                   "word": "chi",
@@ -3613,8 +3613,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Son",
                   "lemma": "son",
-                  "pos": "noun",
-                  "meaning": "am / are"
+                  "pos": "verb",
+                  "meaning": "are (they are)"
                 },
                 {
                   "word": "quelli",
@@ -3682,7 +3682,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "ceffo",
                   "lemma": "ceffo",
                   "pos": "noun",
-                  "meaning": "mug / snout"
+                  "meaning": "mug (face)"
                 }
               ]
             },
@@ -3770,8 +3770,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Lo",
                   "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "vedrete",
@@ -3783,13 +3783,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "tra",
                   "lemma": "tra",
                   "pos": "preposition",
-                  "meaning": "between / among"
+                  "meaning": "in (shortly)"
                 },
                 {
                   "word": "poco",
                   "lemma": "poco",
-                  "pos": "noun",
-                  "meaning": "little / few"
+                  "pos": "adverb",
+                  "meaning": "a little"
                 }
               ]
             },
@@ -3839,7 +3839,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "festa",
                   "lemma": "festa",
                   "pos": "noun",
-                  "meaning": "feast / celebration"
+                  "meaning": "feast"
                 }
               ]
             },
@@ -3864,7 +3864,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "sposa",
                   "lemma": "sposa",
                   "pos": "noun",
-                  "meaning": "bride / wife"
+                  "meaning": "bride"
                 },
                 {
                   "word": "onesta",
@@ -3982,13 +3982,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "themselves"
                 },
                 {
                   "word": "son",
                   "lemma": "son",
-                  "pos": "noun",
-                  "meaning": "am / are"
+                  "pos": "verb",
+                  "meaning": "have (are)"
                 },
                 {
                   "word": "senza",
@@ -4000,7 +4000,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "me",
@@ -4031,7 +4031,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "from"
                 },
                 {
                   "word": "questi",
@@ -4043,7 +4043,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "contorni",
                   "lemma": "contorno",
                   "pos": "noun",
-                  "meaning": "contours"
+                  "meaning": "parts (surroundings)"
                 }
               ]
             },
@@ -4062,7 +4062,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "vi",
                   "lemma": "vi",
                   "pos": "pronoun",
-                  "meaning": "you / to-you / there"
+                  "meaning": "yourselves"
                 },
                 {
                   "word": "scostate",
@@ -4074,7 +4074,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "intanto",
                   "lemma": "intanto",
                   "pos": "adverb",
-                  "meaning": "meanwhile / in the meantime"
+                  "meaning": "meanwhile"
                 }
               ]
             },
@@ -4135,8 +4135,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "torno",
                   "lemma": "torno",
-                  "pos": "noun",
-                  "meaning": "I return / around"
+                  "pos": "verb",
+                  "meaning": "I return"
                 },
                 {
                   "word": "in",
@@ -4339,7 +4339,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Conte",
                   "lemma": "conte",
                   "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
+                  "meaning": "Count"
                 },
                 {
                   "word": "ella",
@@ -4357,7 +4357,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "accordo",
                   "lemma": "accordo",
                   "pos": "noun",
-                  "meaning": "accord / agreement"
+                  "meaning": "agreement"
                 }
               ]
             },
@@ -4369,14 +4369,14 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "gli",
                   "lemma": "gli",
-                  "pos": "particle",
-                  "meaning": "to-him / the"
+                  "pos": "pronoun",
+                  "meaning": "him"
                 },
                 {
                   "word": "die",
                   "lemma": "die",
-                  "pos": "particle",
-                  "meaning": "day"
+                  "pos": "verb",
+                  "meaning": "gave (diede)"
                 },
                 {
                   "word": "un",
@@ -4388,7 +4388,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "appuntamento",
                   "lemma": "appuntamento",
                   "pos": "noun",
-                  "meaning": "appointment / rendezvous"
+                  "meaning": "rendezvous"
                 }
               ]
             },
@@ -4407,13 +4407,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "Figaro",
                   "lemma": "Figaro",
                   "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
+                  "meaning": "Figaro"
                 },
                 {
                   "word": "non",
@@ -4455,8 +4455,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "dunque",
                   "lemma": "dunque",
-                  "pos": "noun",
-                  "meaning": "therefore / then"
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "dovria",
@@ -4559,8 +4559,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "poi",
                   "lemma": "poi",
-                  "pos": "noun",
-                  "meaning": "then / later"
+                  "pos": "adverb",
+                  "meaning": "besides"
                 },
                 {
                   "word": "sentite",
@@ -4585,13 +4585,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "guadagno",
                   "lemma": "guadagno",
                   "pos": "noun",
-                  "meaning": "earnings / advantage, gain"
+                  "meaning": "gain"
                 },
                 {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 },
                 {
                   "word": "far",
@@ -4634,7 +4634,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "accozzarla",
                   "lemma": "accozzare",
                   "pos": "verb",
-                  "meaning": "to jumble , pile (la: her / it)"
+                  "meaning": "to clash"
                 },
                 {
                   "word": "co",
@@ -4646,7 +4646,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "grandi",
                   "lemma": "grandi",
                   "pos": "noun",
-                  "meaning": "great / big (pl.)"
+                  "meaning": "great ones"
                 }
               ]
             },
@@ -4665,7 +4665,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "pericolo",
                   "lemma": "pericolo",
                   "pos": "noun",
-                  "meaning": "danger / peril"
+                  "meaning": "danger"
                 },
                 {
                   "word": "ognora",
@@ -4696,7 +4696,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "per"
                 },
                 {
                   "word": "cento",
@@ -4719,14 +4719,14 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "vinto",
                   "lemma": "vinto",
-                  "pos": "noun",
-                  "meaning": "vanquished / defeated"
+                  "pos": "verb",
+                  "meaning": "won"
                 },
                 {
                   "word": "ancora",
                   "lemma": "ancora",
-                  "pos": "noun",
-                  "meaning": "still / again / yet"
+                  "pos": "adverb",
+                  "meaning": "still"
                 }
               ]
             }
@@ -4762,20 +4762,20 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "cui",
                   "lemma": "cui",
-                  "pos": "noun",
-                  "meaning": "whom / whose"
+                  "pos": "pronoun",
+                  "meaning": "which"
                 },
                 {
                   "word": "val",
                   "lemma": "val",
-                  "pos": "noun",
-                  "meaning": "is worth / valley"
+                  "pos": "verb",
+                  "meaning": "is worth"
                 },
                 {
                   "word": "poco",
                   "lemma": "poco",
-                  "pos": "noun",
-                  "meaning": "little / few"
+                  "pos": "adverb",
+                  "meaning": "little"
                 }
               ]
             },
@@ -4788,25 +4788,25 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "mal",
                   "lemma": "mal",
-                  "pos": "noun",
-                  "meaning": "badly / ill"
+                  "pos": "adverb",
+                  "meaning": "poorly"
                 },
                 {
                   "word": "pratica",
                   "lemma": "pratico",
-                  "pos": "noun",
-                  "meaning": "practice / paper, dossier, case, file"
+                  "pos": "adjective",
+                  "meaning": "experienced"
                 },
                 {
                   "word": "ragion",
                   "lemma": "ragion",
                   "pos": "noun",
-                  "meaning": "reason / right"
+                  "meaning": "reason"
                 }
               ]
             },
@@ -4824,8 +4824,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "anch'io",
                   "lemma": "anch'io",
-                  "pos": "noun",
-                  "meaning": "I too / even I"
+                  "pos": "pronoun",
+                  "meaning": "I too"
                 },
                 {
                   "word": "lo",
@@ -4836,8 +4836,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "stesso",
                   "lemma": "stesso",
-                  "pos": "noun",
-                  "meaning": "same / self"
+                  "pos": "adjective",
+                  "meaning": "same"
                 },
                 {
                   "word": "foco",
@@ -4868,7 +4868,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "pazzo",
                   "lemma": "pazzo",
                   "pos": "noun",
-                  "meaning": "madman / crazy"
+                  "meaning": "fool"
                 },
                 {
                   "word": "ch",
@@ -4904,8 +4904,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "for"
                 },
                 {
                   "word": "col",
@@ -4954,7 +4954,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "flemma",
                   "lemma": "flemma",
                   "pos": "noun",
-                  "meaning": "phlegm / coolness"
+                  "meaning": "prudence (coolness)"
                 },
                 {
                   "word": "capitò",
@@ -5003,7 +5003,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "puntigli",
                   "lemma": "puntiglio",
                   "pos": "noun",
-                  "meaning": "punctilize"
+                  "meaning": "stubbornness"
                 }
               ]
             },
@@ -5028,13 +5028,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "from me"
                 },
                 {
                   "word": "cavò",
                   "lemma": "cavare",
                   "pos": "verb",
-                  "meaning": "he got out"
+                  "meaning": "she drove out"
                 }
               ]
             },
@@ -5046,8 +5046,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Presso",
                   "lemma": "presso",
-                  "pos": "noun",
-                  "meaning": "near / beside"
+                  "pos": "preposition",
+                  "meaning": "near"
                 },
                 {
                   "word": "un",
@@ -5059,13 +5059,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "piccolo",
                   "lemma": "piccolo",
                   "pos": "adjective",
-                  "meaning": "little / small"
+                  "meaning": "little"
                 },
                 {
                   "word": "abituro",
                   "lemma": "abituro",
                   "pos": "noun",
-                  "meaning": "abode, dwelling / hovel"
+                  "meaning": "cottage"
                 }
               ]
             },
@@ -5078,7 +5078,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "seco",
                   "lemma": "seco",
                   "pos": "pronoun",
-                  "meaning": "with him / with herself"
+                  "meaning": "with her"
                 },
                 {
                   "word": "lei",
@@ -5102,7 +5102,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "one"
                 },
                 {
                   "word": "giorno",
@@ -5132,8 +5132,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "giù",
                   "lemma": "giù",
-                  "pos": "noun",
-                  "meaning": "down / below"
+                  "pos": "adverb",
+                  "meaning": "down"
                 },
                 {
                   "word": "dal",
@@ -5170,7 +5170,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "soggiorno",
                   "lemma": "soggiorno",
                   "pos": "noun",
-                  "meaning": "stay, residence, sojourn, abode / living room, lounge"
+                  "meaning": "dwelling"
                 }
               ]
             },
@@ -5188,20 +5188,20 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "pella",
                   "lemma": "pella",
-                  "pos": "particle",
-                  "meaning": "skin"
+                  "pos": "noun",
+                  "meaning": "skin (pelle)"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "somaro",
                   "lemma": "somaro",
                   "pos": "noun",
-                  "meaning": "donkey / ass"
+                  "meaning": "donkey"
                 }
               ]
             },
@@ -5213,8 +5213,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "prendi",
                   "lemma": "prendi",
-                  "pos": "noun",
-                  "meaning": "takest"
+                  "pos": "verb",
+                  "meaning": "take"
                 },
                 {
                   "word": "disse",
@@ -5250,8 +5250,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "poi",
                   "lemma": "poi",
-                  "pos": "noun",
-                  "meaning": "then / later"
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "disparve",
@@ -5300,7 +5300,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "tacito",
                   "lemma": "tacito",
                   "pos": "adjective",
-                  "meaning": "silent / tacit, unspoken"
+                  "meaning": "silent"
                 }
               ]
             },
@@ -5313,7 +5313,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "guardo",
                   "lemma": "guardare",
                   "pos": "verb",
-                  "meaning": "I look / watch"
+                  "meaning": "I look at"
                 },
                 {
                   "word": "quel",
@@ -5324,7 +5324,7 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "dono",
                   "lemma": "dono",
-                  "pos": "verb",
+                  "pos": "noun",
                   "meaning": "gift"
                 }
               ]
@@ -5381,7 +5381,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "tuono",
                   "lemma": "tuono",
                   "pos": "noun",
-                  "meaning": "thunder / a loud roaring noise; thunder, rumble"
+                  "meaning": "thunder"
                 }
               ]
             },
@@ -5443,8 +5443,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "interjection",
+                  "meaning": "behold"
                 },
                 {
                   "word": "le",
@@ -5475,13 +5475,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "me"
                 },
                 {
                   "word": "giova",
                   "lemma": "giova",
                   "pos": "verb",
-                  "meaning": "good"
+                  "meaning": "it helps"
                 }
               ]
             },
@@ -5500,7 +5500,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "manto",
                   "lemma": "manto",
                   "pos": "noun",
-                  "meaning": "mantle / cloak"
+                  "meaning": "cloak"
                 },
                 {
                   "word": "d",
@@ -5512,7 +5512,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "asino",
                   "lemma": "asino",
                   "pos": "noun",
-                  "meaning": "donkey / ass"
+                  "meaning": "donkey"
                 }
               ]
             },
@@ -5562,7 +5562,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "turbine",
                   "lemma": "turbine",
                   "pos": "noun",
-                  "meaning": "whirlwind / gust"
+                  "meaning": "storm"
                 }
               ]
             },
@@ -5575,7 +5575,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "nè",
                   "lemma": "nè",
                   "pos": "conjunction",
-                  "meaning": "misspelling of né"
+                  "meaning": "nor (né)"
                 },
                 {
                   "word": "fo",
@@ -5593,7 +5593,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "passi",
                   "lemma": "passi",
                   "pos": "noun",
-                  "meaning": "steps / paces / you pass"
+                  "meaning": "steps"
                 }
               ]
             },
@@ -5605,20 +5605,20 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "before"
                 },
                 {
                   "word": "fiera",
                   "lemma": "fiera",
-                  "pos": "verb",
-                  "meaning": "fair"
+                  "pos": "noun",
+                  "meaning": "beast"
                 },
                 {
                   "word": "orribile",
                   "lemma": "orribile",
                   "pos": "adjective",
-                  "meaning": "horrible, loathsome / awful, dreadful"
+                  "meaning": "horrible"
                 }
               ]
             },
@@ -5630,14 +5630,14 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "dianzi",
                   "lemma": "dianzi",
-                  "pos": "noun",
-                  "meaning": "just now / a moment ago"
+                  "pos": "adverb",
+                  "meaning": "before"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "me",
@@ -5649,7 +5649,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "fassi",
                   "lemma": "fase",
                   "pos": "verb",
-                  "meaning": "phase, stage, period, level, degree, step"
+                  "meaning": "appears (si fa)"
                 }
               ]
             },
@@ -5674,13 +5674,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "me"
                 },
                 {
                   "word": "tocc",
                   "lemma": "tocc",
-                  "pos": "noun",
-                  "meaning": "touch"
+                  "pos": "verb",
+                  "meaning": "touches (tocca)"
                 }
               ]
             },
@@ -5705,7 +5705,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "bocca",
                   "lemma": "bocca",
                   "pos": "noun",
-                  "meaning": "mouth / lips"
+                  "meaning": "mouth"
                 }
               ]
             },
@@ -5780,7 +5780,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "finto",
                   "lemma": "finto",
                   "pos": "noun",
-                  "meaning": "feigned / pretend"
+                  "meaning": "disguise (feigned)"
                 },
                 {
                   "word": "ignobile",
@@ -5810,8 +5810,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "vestito",
                   "lemma": "vestito",
-                  "pos": "adjective",
-                  "meaning": "dressed, clothed"
+                  "pos": "noun",
+                  "meaning": "garment"
                 }
               ]
             },
@@ -5893,13 +5893,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "itself"
                 },
                 {
                   "word": "rinselvò",
                   "lemma": "rinselvarsi",
                   "pos": "verb",
-                  "meaning": "he regained his senses"
+                  "meaning": "went back into the woods"
                 }
               ]
             },
@@ -5931,25 +5931,25 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "me"
                 },
                 {
                   "word": "fè",
                   "lemma": "fè",
-                  "pos": "noun",
-                  "meaning": "fè"
+                  "pos": "verb",
+                  "meaning": "made (fece)"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "sorte",
                   "lemma": "sorte",
                   "pos": "noun",
-                  "meaning": "fate / lot"
+                  "meaning": "fortune"
                 }
               ]
             },
@@ -5968,7 +5968,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "onte",
                   "lemma": "onta",
                   "pos": "noun",
-                  "meaning": "ont"
+                  "meaning": "shame (insults)"
                 },
                 {
                   "word": "pericoli",
@@ -5987,7 +5987,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "vergogna",
                   "lemma": "vergogna",
                   "pos": "noun",
-                  "meaning": "shame, disgrace, discredit, scandal / embarrassment, shyness"
+                  "meaning": "disgrace"
                 },
                 {
                   "word": "e",
@@ -6030,7 +6030,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "asino",
                   "lemma": "asino",
                   "pos": "noun",
-                  "meaning": "donkey / ass"
+                  "meaning": "donkey"
                 }
               ]
             },
@@ -6043,20 +6043,20 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "fuggir",
                   "lemma": "fuggire",
                   "pos": "verb",
-                  "meaning": "they fled / to flee",
+                  "meaning": "to escape",
                   "notes": "Poetic shortened form of past tense 'fuggirono'."
                 },
                 {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one"
                 },
                 {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 }
               ]
             }
@@ -6134,8 +6134,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "vicina",
                   "lemma": "vicina",
-                  "pos": "noun",
-                  "meaning": "neighbor"
+                  "pos": "adjective",
+                  "meaning": "near"
                 },
                 {
                   "word": "io",
@@ -6147,13 +6147,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "sento",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "I feel / hear"
+                  "meaning": "I hear"
                 },
                 {
                   "word": "gente",
                   "lemma": "gente",
                   "pos": "noun",
-                  "meaning": "people / folk"
+                  "meaning": "people"
                 }
               ]
             },
@@ -6189,8 +6189,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "alcun",
                   "lemma": "alcun",
-                  "pos": "noun",
-                  "meaning": "any / some"
+                  "pos": "pronoun",
+                  "meaning": "anyone"
                 },
                 {
                   "word": "buia",
@@ -6208,7 +6208,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "notte",
@@ -6263,8 +6263,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "fare",
                   "lemma": "fare",
-                  "pos": "noun",
-                  "meaning": "to do / make"
+                  "pos": "verb",
+                  "meaning": "to practice"
                 },
                 {
                   "word": "il",
@@ -6351,7 +6351,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "cerimonia",
                   "lemma": "cerimonia",
                   "pos": "noun",
-                  "meaning": "ceremony, ritual / service"
+                  "meaning": "ceremony"
                 }
               ]
             },
@@ -6393,8 +6393,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "vederlo",
                   "lemma": "vederlo",
-                  "pos": "noun",
-                  "meaning": "to see him / see it"
+                  "pos": "verb",
+                  "meaning": "to see him"
                 }
               ]
             },
@@ -6419,7 +6419,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "at"
                 },
                 {
                   "word": "me",
@@ -6455,14 +6455,14 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Susanna",
                   "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
+                  "pos": "noun",
+                  "meaning": "Susanna"
                 },
                 {
                   "word": "Susanna",
                   "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
+                  "pos": "noun",
+                  "meaning": "Susanna"
                 }
               ]
             },
@@ -6481,7 +6481,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "pena",
                   "lemma": "pena",
                   "pos": "noun",
-                  "meaning": "pain / distress"
+                  "meaning": "pain"
                 },
                 {
                   "word": "mi",
@@ -6604,8 +6604,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "il",
@@ -6617,13 +6617,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "fidarsi",
                   "lemma": "fidare",
                   "pos": "verb",
-                  "meaning": "reflexive of fidare / to trust"
+                  "meaning": "to trust"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "in"
                 },
                 {
                   "word": "donna",
@@ -6641,7 +6641,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "ognor",
                   "lemma": "ognora",
                   "pos": "adverb",
-                  "meaning": "always / ever"
+                  "meaning": "always"
                 },
                 {
                   "word": "follia",
@@ -6734,7 +6734,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "femmine",
                   "lemma": "femmine",
                   "pos": "noun",
-                  "meaning": "women / females"
+                  "meaning": "women"
                 }
               ]
             },
@@ -6827,8 +6827,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "cui",
                   "lemma": "cui",
-                  "pos": "noun",
-                  "meaning": "whom / whose"
+                  "pos": "pronoun",
+                  "meaning": "whom"
                 },
                 {
                   "word": "tributa",
@@ -6853,7 +6853,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "debole",
@@ -6865,7 +6865,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "ragion",
                   "lemma": "ragion",
                   "pos": "noun",
-                  "meaning": "reason / right"
+                  "meaning": "reason"
                 }
               ]
             },
@@ -6909,7 +6909,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "farci",
@@ -6934,7 +6934,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "sirene",
                   "lemma": "sirene",
                   "pos": "noun",
-                  "meaning": "sirens / mermaids"
+                  "meaning": "sirens"
                 },
                 {
                   "word": "che",
@@ -6959,7 +6959,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "farci",
@@ -6971,7 +6971,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "affogar",
                   "lemma": "affogare",
                   "pos": "verb",
-                  "meaning": "to drown / to extinguish, to put out"
+                  "meaning": "to drown"
                 }
               ]
             },
@@ -7009,7 +7009,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "trarci",
@@ -7065,7 +7065,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "toglierci",
@@ -7083,7 +7083,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "lume",
                   "lemma": "lume",
                   "pos": "noun",
-                  "meaning": "light / candle flame"
+                  "meaning": "sight (light)"
                 }
               ]
             },
@@ -7202,7 +7202,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "inganni",
                   "lemma": "inganni",
                   "pos": "noun",
-                  "meaning": "deceptions / tricks"
+                  "meaning": "deceit"
                 }
               ]
             },
@@ -7277,7 +7277,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "senton",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "they feel / hear"
+                  "meaning": "they feel"
                 }
               ]
             },
@@ -7296,7 +7296,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "senton",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "they feel / hear"
+                  "meaning": "they feel"
                 },
                 {
                   "word": "pietà",
@@ -7352,13 +7352,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "resto",
                   "lemma": "resto",
                   "pos": "noun",
-                  "meaning": "rest / remainder"
+                  "meaning": "rest"
                 },
                 {
                   "word": "nol",
                   "lemma": "non lo",
                   "pos": "particle",
-                  "meaning": "not it / not him (non + lo)"
+                  "meaning": "not it (non lo)"
                 },
                 {
                   "word": "dico",
@@ -7426,7 +7426,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Signora",
                   "lemma": "signora",
                   "pos": "noun",
-                  "meaning": "Lady / Mrs."
+                  "meaning": "my lady"
                 },
                 {
                   "word": "ella",
@@ -7463,13 +7463,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Figaro",
                   "lemma": "Figaro",
                   "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
+                  "meaning": "Figaro"
                 },
                 {
                   "word": "verravvi",
                   "lemma": "verravvi",
-                  "pos": "noun",
-                  "meaning": "you will come"
+                  "pos": "verb",
+                  "meaning": "will come here"
                 }
               ]
             }
@@ -7487,8 +7487,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Anzi",
                   "lemma": "anzi",
-                  "pos": "noun",
-                  "meaning": "rather / on the contrary"
+                  "pos": "adverb",
+                  "meaning": "in fact"
                 },
                 {
                   "word": "è",
@@ -7531,7 +7531,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "voce",
@@ -7555,14 +7555,14 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Dunque",
                   "lemma": "dunque",
-                  "pos": "noun",
-                  "meaning": "therefore / then"
+                  "pos": "adverb",
+                  "meaning": "so"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
-                  "pos": "particle",
-                  "meaning": "a / an"
+                  "pos": "pronoun",
+                  "meaning": "one"
                 },
                 {
                   "word": "ci",
@@ -7574,7 +7574,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "ascolta",
                   "lemma": "ascoltare",
                   "pos": "verb",
-                  "meaning": "listen! / hears"
+                  "meaning": "listens"
                 },
                 {
                   "word": "e",
@@ -7703,7 +7703,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Madama",
                   "lemma": "madama",
                   "pos": "noun",
-                  "meaning": "madam / lady (Madama Butterfly)"
+                  "meaning": "my lady"
                 },
                 {
                   "word": "voi",
@@ -7747,7 +7747,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Parmi",
                   "lemma": "par",
                   "pos": "verb",
-                  "meaning": "Parmesan"
+                  "meaning": "it seems to me"
                 },
                 {
                   "word": "umida",
@@ -7782,8 +7782,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "ritiro",
                   "lemma": "ritiro",
-                  "pos": "noun",
-                  "meaning": "withdrawal / collection"
+                  "pos": "verb",
+                  "meaning": "I withdraw"
                 }
               ]
             }
@@ -7814,7 +7814,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "crisi",
                   "lemma": "crisi",
                   "pos": "noun",
-                  "meaning": "crisis / fit"
+                  "meaning": "crisis"
                 },
                 {
                   "word": "al",
@@ -7825,8 +7825,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "grande",
                   "lemma": "grande",
-                  "pos": "noun",
-                  "meaning": "great / big"
+                  "pos": "adjective",
+                  "meaning": "great"
                 },
                 {
                   "word": "istante",
@@ -7888,7 +7888,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "madama",
                   "lemma": "madama",
                   "pos": "noun",
-                  "meaning": "madam / lady (Madama Butterfly)"
+                  "meaning": "my lady"
                 },
                 {
                   "word": "il",
@@ -7912,8 +7912,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "resto",
                   "lemma": "resto",
-                  "pos": "noun",
-                  "meaning": "rest / remainder"
+                  "pos": "verb",
+                  "meaning": "I stay"
                 },
                 {
                   "word": "prendere",
@@ -7930,8 +7930,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "fresco",
                   "lemma": "fresco",
-                  "pos": "adjective",
-                  "meaning": "fresh / cool"
+                  "pos": "noun",
+                  "meaning": "fresh air"
                 },
                 {
                   "word": "una",
@@ -7967,8 +7967,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "fresco",
                   "lemma": "fresco",
-                  "pos": "adjective",
-                  "meaning": "fresh / cool"
+                  "pos": "noun",
+                  "meaning": "fresh air"
                 },
                 {
                   "word": "il",
@@ -7979,8 +7979,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "fresco",
                   "lemma": "fresco",
-                  "pos": "adjective",
-                  "meaning": "fresh / cool"
+                  "pos": "noun",
+                  "meaning": "fresh air"
                 }
               ]
             }
@@ -7999,13 +7999,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Restaci",
                   "lemma": "resta",
                   "pos": "verb",
-                  "meaning": "awn, ear (ci: us)"
+                  "meaning": "stay here"
                 },
                 {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "buon'ora",
@@ -8050,7 +8050,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "on"
                 },
                 {
                   "word": "sentinella",
@@ -8074,8 +8074,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "anche",
                   "lemma": "anche",
-                  "pos": "noun",
-                  "meaning": "also / even"
+                  "pos": "adverb",
+                  "meaning": "too"
                 },
                 {
                   "word": "noi",
@@ -8106,7 +8106,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "mercé",
                   "lemma": "mercé",
                   "pos": "noun",
-                  "meaning": "mercy / thanks / reward"
+                  "meaning": "reward"
                 },
                 {
                   "word": "de",
@@ -8123,8 +8123,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "suoi",
                   "lemma": "suoi",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "pronoun",
+                  "meaning": "his"
                 }
               ]
             }
@@ -8148,8 +8148,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "alfin",
                   "lemma": "alfin",
-                  "pos": "noun",
-                  "meaning": "at last / finally"
+                  "pos": "adverb",
+                  "meaning": "at last"
                 },
                 {
                   "word": "il",
@@ -8173,8 +8173,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "when"
                 },
                 {
                   "word": "godrò",
@@ -8235,7 +8235,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "cure",
                   "lemma": "cura",
                   "pos": "noun",
-                  "meaning": "treatments"
+                  "meaning": "anxieties"
                 }
               ]
             },
@@ -8266,7 +8266,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "petto",
                   "lemma": "petto",
                   "pos": "noun",
-                  "meaning": "breast / chest"
+                  "meaning": "breast"
                 }
               ]
             },
@@ -8315,7 +8315,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "diletto",
                   "lemma": "diletto",
                   "pos": "noun",
-                  "meaning": "delight / beloved"
+                  "meaning": "delight"
                 }
               ]
             },
@@ -8339,14 +8339,14 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "par",
                   "lemma": "par",
-                  "pos": "preposition",
-                  "meaning": "seems / appears / equal"
+                  "pos": "verb",
+                  "meaning": "seems (pare)"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "all",
@@ -8383,7 +8383,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "amenità",
                   "lemma": "amenità",
                   "pos": "noun",
-                  "meaning": "pleasantness, amenity / pleasantry, jest"
+                  "meaning": "pleasantness"
                 },
                 {
                   "word": "del",
@@ -8414,7 +8414,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "terra",
                   "lemma": "terra",
                   "pos": "noun",
-                  "meaning": "earth / ground"
+                  "meaning": "earth"
                 },
                 {
                   "word": "e",
@@ -8500,7 +8500,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Deh",
                   "lemma": "deh",
                   "pos": "interjection",
-                  "meaning": "pray! / ah! / alas!"
+                  "meaning": "please"
                 },
                 {
                   "word": "vieni",
@@ -8517,8 +8517,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "tardar",
                   "lemma": "tardar",
-                  "pos": "noun",
-                  "meaning": "to delay / tarry"
+                  "pos": "verb",
+                  "meaning": "to delay"
                 },
                 {
                   "word": "oh",
@@ -8567,13 +8567,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "goder",
                   "lemma": "godere",
                   "pos": "verb",
-                  "meaning": "to enjoy [with di ‘something’; or with a  ‘doing something’]"
+                  "meaning": "to enjoy"
                 },
                 {
                   "word": "t",
@@ -8597,8 +8597,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "finché",
                   "lemma": "finché",
-                  "pos": "noun",
-                  "meaning": "as long as / until"
+                  "pos": "conjunction",
+                  "meaning": "while"
                 },
                 {
                   "word": "non",
@@ -8634,7 +8634,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "face",
                   "lemma": "face",
                   "pos": "noun",
-                  "meaning": "torch / light"
+                  "meaning": "light (torch)"
                 }
               ]
             },
@@ -8646,8 +8646,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "finché",
                   "lemma": "finché",
-                  "pos": "noun",
-                  "meaning": "as long as / until"
+                  "pos": "conjunction",
+                  "meaning": "while"
                 },
                 {
                   "word": "l",
@@ -8659,7 +8659,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "aria",
                   "lemma": "aria",
                   "pos": "noun",
-                  "meaning": "air / tune"
+                  "meaning": "air"
                 },
                 {
                   "word": "è",
@@ -8676,8 +8676,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "bruna",
                   "lemma": "bruna",
-                  "pos": "noun",
-                  "meaning": "dark / brunette"
+                  "pos": "adjective",
+                  "meaning": "dark"
                 },
                 {
                   "word": "e",
@@ -8719,8 +8719,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "mormora",
                   "lemma": "mormora",
-                  "pos": "noun",
-                  "meaning": "murmurs / mutters"
+                  "pos": "verb",
+                  "meaning": "murmurs"
                 },
                 {
                   "word": "il",
@@ -8743,8 +8743,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "scherza",
                   "lemma": "scherza",
-                  "pos": "noun",
-                  "meaning": "jokes / jests"
+                  "pos": "verb",
+                  "meaning": "plays"
                 },
                 {
                   "word": "l",
@@ -8781,7 +8781,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "dolce",
                   "lemma": "dolce",
                   "pos": "adjective",
-                  "meaning": "sweet / tender"
+                  "meaning": "sweet"
                 },
                 {
                   "word": "sussurro",
@@ -8836,7 +8836,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "fioretti",
                   "lemma": "fioretto",
                   "pos": "noun",
-                  "meaning": "foils"
+                  "meaning": "little flowers"
                 },
                 {
                   "word": "e",
@@ -8854,7 +8854,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "erba",
                   "lemma": "erba",
                   "pos": "noun",
-                  "meaning": "grass / herb"
+                  "meaning": "grass"
                 },
                 {
                   "word": "è",
@@ -8934,7 +8934,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "ben",
                   "lemma": "ben",
                   "pos": "noun",
-                  "meaning": "well / good"
+                  "meaning": "love (good)"
                 },
                 {
                   "word": "mio",
@@ -8977,7 +8977,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "ti",
                   "lemma": "ti",
                   "pos": "pronoun",
-                  "meaning": "you / to-you"
+                  "meaning": "your"
                 },
                 {
                   "word": "vo",
@@ -8989,13 +8989,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "fronte",
                   "lemma": "fronte",
                   "pos": "noun",
-                  "meaning": "forehead / brow"
+                  "meaning": "brow"
                 },
                 {
                   "word": "incoronar",
@@ -9007,7 +9007,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "with"
                 },
                 {
                   "word": "rose",
@@ -9119,8 +9119,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "veglio",
                   "lemma": "veglio",
-                  "pos": "adjective",
-                  "meaning": "old"
+                  "pos": "verb",
+                  "meaning": "I am awake"
                 },
                 {
                   "word": "o",
@@ -9151,20 +9151,20 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "La",
                   "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
+                  "pos": "interjection",
+                  "meaning": "la"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
+                  "pos": "interjection",
+                  "meaning": "la"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
+                  "pos": "interjection",
+                  "meaning": "la"
                 }
               ]
             }
@@ -9188,8 +9188,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "picciol",
                   "lemma": "picciol",
-                  "pos": "noun",
-                  "meaning": "small / little"
+                  "pos": "adjective",
+                  "meaning": "little"
                 },
                 {
                   "word": "paggio",
@@ -9220,13 +9220,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "sento",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "I feel / hear"
+                  "meaning": "I hear"
                 },
                 {
                   "word": "gente",
                   "lemma": "gente",
                   "pos": "noun",
-                  "meaning": "people / folk"
+                  "meaning": "people"
                 },
                 {
                   "word": "entriamo",
@@ -9257,7 +9257,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Barbarina",
                   "lemma": "Barbarina",
                   "pos": "noun",
-                  "meaning": "Barbarina (Antonio's daughter)"
+                  "meaning": "Barbarina"
                 }
               ]
             },
@@ -9312,8 +9312,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Ahi",
                   "lemma": "ahi",
-                  "pos": "noun",
-                  "meaning": "alas / ah"
+                  "pos": "interjection",
+                  "meaning": "ah"
                 },
                 {
                   "word": "me",
@@ -9349,14 +9349,14 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "inganno",
                   "lemma": "inganno",
-                  "pos": "noun",
-                  "meaning": "deceit / trick"
+                  "pos": "verb",
+                  "meaning": "I am mistaken"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "by"
                 },
                 {
                   "word": "quel",
@@ -9393,7 +9393,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "ombra",
                   "lemma": "ombra",
                   "pos": "noun",
-                  "meaning": "shadow / shade"
+                  "meaning": "shadow"
                 },
                 {
                   "word": "vegg'io",
@@ -9410,8 +9410,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Susanna",
                   "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
+                  "pos": "noun",
+                  "meaning": "Susanna"
                 }
               ]
             }
@@ -9448,7 +9448,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Conte",
                   "lemma": "conte",
                   "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
+                  "meaning": "Count"
                 },
                 {
                   "word": "ora",
@@ -9466,7 +9466,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "sorte",
                   "lemma": "sorte",
                   "pos": "noun",
-                  "meaning": "fate / lot"
+                  "meaning": "fate"
                 },
                 {
                   "word": "tiranna",
@@ -9490,14 +9490,14 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Pian",
                   "lemma": "pian",
-                  "pos": "noun",
-                  "meaning": "Plan"
+                  "pos": "adverb",
+                  "meaning": "quietly (piano)"
                 },
                 {
                   "word": "pianin",
                   "lemma": "pianin",
-                  "pos": "noun",
-                  "meaning": "softly / gently"
+                  "pos": "adverb",
+                  "meaning": "quietly"
                 },
                 {
                   "word": "le",
@@ -9520,8 +9520,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "presso",
                   "lemma": "presso",
-                  "pos": "noun",
-                  "meaning": "near / beside"
+                  "pos": "adverb",
+                  "meaning": "closer"
                 }
               ]
             },
@@ -9589,7 +9589,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Conte",
                   "lemma": "conte",
                   "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
+                  "meaning": "Count"
                 },
                 {
                   "word": "arriva",
@@ -9656,8 +9656,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "risponde",
                   "lemma": "risponde",
-                  "pos": "noun",
-                  "meaning": "answers / replies"
+                  "pos": "verb",
+                  "meaning": "answers"
                 }
               ]
             },
@@ -9688,7 +9688,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "volto",
                   "lemma": "volto",
                   "pos": "noun",
-                  "meaning": "face / visage"
+                  "meaning": "face"
                 },
                 {
                   "word": "asconde",
@@ -9725,7 +9725,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "verità",
@@ -9776,14 +9776,14 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quickly"
                 },
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
-                  "meaning": "away / path"
+                  "pos": "adverb",
+                  "meaning": "away"
                 },
                 {
                   "word": "di",
@@ -9852,8 +9852,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "perché",
                   "lemma": "perché",
-                  "pos": "noun",
-                  "meaning": "why / because"
+                  "pos": "adverb",
+                  "meaning": "why"
                 },
                 {
                   "word": "sei",
@@ -9892,8 +9892,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "interjection",
+                  "meaning": "here is"
                 },
                 {
                   "word": "qui",
@@ -9916,8 +9916,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Susanna",
                   "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
+                  "pos": "noun",
+                  "meaning": "Susanna"
                 }
               ]
             }
@@ -9935,8 +9935,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "interjection",
+                  "meaning": "here is"
                 },
                 {
                   "word": "qui",
@@ -9978,8 +9978,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "far",
                   "lemma": "far",
-                  "pos": "noun",
-                  "meaning": "to do / make"
+                  "pos": "verb",
+                  "meaning": "play"
                 },
                 {
                   "word": "meco",
@@ -10028,13 +10028,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "sen",
                   "lemma": "sen",
                   "pos": "noun",
-                  "meaning": "breast / bosom (or se ne)"
+                  "meaning": "chest (breast)"
                 },
                 {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "batte",
@@ -10065,7 +10065,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "another"
                 },
                 {
                   "word": "altr'uom",
@@ -10088,8 +10088,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "sta",
                   "lemma": "sta",
-                  "pos": "noun",
-                  "meaning": "stands / stays"
+                  "pos": "verb",
+                  "meaning": "is"
                 }
               ]
             },
@@ -10156,8 +10156,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "partite",
                   "lemma": "partito",
-                  "pos": "adjective",
-                  "meaning": "matches"
+                  "pos": "verb",
+                  "meaning": "leave"
                 },
                 {
                   "word": "o",
@@ -10175,7 +10175,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "gente",
                   "lemma": "gente",
                   "pos": "noun",
-                  "meaning": "people / folk"
+                  "meaning": "people"
                 }
               ]
             }
@@ -10223,8 +10223,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "fai",
                   "lemma": "fai",
-                  "pos": "noun",
-                  "meaning": "doest / makest"
+                  "pos": "verb",
+                  "meaning": "you do"
                 },
                 {
                   "word": "niente",
@@ -10250,8 +10250,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Anche",
                   "lemma": "anche",
-                  "pos": "noun",
-                  "meaning": "also / even"
+                  "pos": "adverb",
+                  "meaning": "even"
                 },
                 {
                   "word": "un",
@@ -10299,8 +10299,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "perché",
                   "lemma": "perché",
-                  "pos": "noun",
-                  "meaning": "why / because"
+                  "pos": "adverb",
+                  "meaning": "why"
                 },
                 {
                   "word": "far",
@@ -10355,19 +10355,19 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Conte",
                   "lemma": "conte",
                   "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
+                  "meaning": "Count"
                 },
                 {
                   "word": "ognor",
                   "lemma": "ognora",
                   "pos": "adverb",
-                  "meaning": "always / ever"
+                  "meaning": "always"
                 },
                 {
                   "word": "farà",
                   "lemma": "farà",
-                  "pos": "noun",
-                  "meaning": "will do / make"
+                  "pos": "verb",
+                  "meaning": "does (will do)"
                 }
               ]
             }
@@ -10410,14 +10410,14 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "ve",
                   "lemma": "ve",
-                  "pos": "noun",
-                  "meaning": "you / there / of it"
+                  "pos": "interjection",
+                  "meaning": "look (vedi)"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "adjective",
+                  "meaning": "what"
                 },
                 {
                   "word": "smorfie",
@@ -10441,8 +10441,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "ch",
                   "lemma": "ch",
-                  "pos": "noun",
-                  "meaning": "that / which"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "io",
@@ -10503,25 +10503,25 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "ribaldo",
                   "lemma": "ribaldo",
                   "pos": "noun",
-                  "meaning": "rogue / ruffian"
+                  "meaning": "rascal"
                 },
                 {
                   "word": "ancor",
                   "lemma": "ancor",
-                  "pos": "noun",
-                  "meaning": "still / again"
+                  "pos": "adverb",
+                  "meaning": "still"
                 },
                 {
                   "word": "sta",
                   "lemma": "sta",
-                  "pos": "noun",
-                  "meaning": "stands / stays"
+                  "pos": "verb",
+                  "meaning": "stands"
                 },
                 {
                   "word": "saldo",
                   "lemma": "saldo",
-                  "pos": "noun",
-                  "meaning": "firm / steadfast"
+                  "pos": "adjective",
+                  "meaning": "firm"
                 }
               ]
             },
@@ -10540,7 +10540,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "faccenda",
                   "lemma": "faccenda",
                   "pos": "noun",
-                  "meaning": "task, labour/labor / issue, matter, affair, business, thing"
+                  "meaning": "affair"
                 },
                 {
                   "word": "guasterà",
@@ -10564,14 +10564,14 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Prendi",
                   "lemma": "prendi",
-                  "pos": "noun",
-                  "meaning": "takest"
+                  "pos": "verb",
+                  "meaning": "take"
                 },
                 {
                   "word": "intanto",
                   "lemma": "intanto",
                   "pos": "adverb",
-                  "meaning": "meanwhile / in the meantime"
+                  "meaning": "meanwhile"
                 }
               ]
             }
@@ -10598,7 +10598,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "cielo",
                   "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "heaven / sky"
+                  "meaning": "heaven"
                 },
                 {
                   "word": "il",
@@ -10610,7 +10610,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Conte",
                   "lemma": "conte",
                   "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
+                  "meaning": "Count"
                 }
               ]
             }
@@ -10646,8 +10646,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "fan",
                   "lemma": "fan",
-                  "pos": "noun",
-                  "meaning": "fans"
+                  "pos": "verb",
+                  "meaning": "they are doing (fanno)"
                 },
                 {
                   "word": "là",
@@ -10673,8 +10673,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Perché",
                   "lemma": "perché",
-                  "pos": "noun",
-                  "meaning": "why / because"
+                  "pos": "conjunction",
+                  "meaning": "so that"
                 },
                 {
                   "word": "voi",
@@ -10686,7 +10686,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "nol",
                   "lemma": "non lo",
                   "pos": "particle",
-                  "meaning": "not it / not him (non + lo)"
+                  "meaning": "not it (non lo)"
                 },
                 {
                   "word": "ripetete",
@@ -10744,19 +10744,19 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "ci",
                   "lemma": "ci",
                   "pos": "pronoun",
-                  "meaning": "us / to-us / there"
+                  "meaning": "from it"
                 },
                 {
                   "word": "ho/ha",
                   "lemma": "ho/ha",
-                  "pos": "noun",
-                  "meaning": "I have/has"
+                  "pos": "verb",
+                  "meaning": "I have or he has"
                 },
                 {
                   "word": "fatto",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "done / made"
+                  "meaning": "made"
                 },
                 {
                   "word": "un",
@@ -10767,14 +10767,14 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "bel",
                   "lemma": "bel",
-                  "pos": "noun",
-                  "meaning": "beautiful / fair"
+                  "pos": "adjective",
+                  "meaning": "fine"
                 },
                 {
                   "word": "guadagno",
                   "lemma": "guadagno",
                   "pos": "noun",
-                  "meaning": "earnings / advantage, gain"
+                  "meaning": "profit"
                 }
               ]
             },
@@ -10792,8 +10792,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "mia/sua",
                   "lemma": "mia/sua",
-                  "pos": "noun",
-                  "meaning": "mine/his"
+                  "pos": "pronoun",
+                  "meaning": "my or his"
                 },
                 {
                   "word": "curiosità",
@@ -10824,7 +10824,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "ci",
                   "lemma": "ci",
                   "pos": "pronoun",
-                  "meaning": "us / to-us / there"
+                  "meaning": "from it"
                 },
                 {
                   "word": "ha",
@@ -10836,7 +10836,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "fatto",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "done / made"
+                  "meaning": "made"
                 },
                 {
                   "word": "un",
@@ -10847,14 +10847,14 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "bel",
                   "lemma": "bel",
-                  "pos": "noun",
-                  "meaning": "beautiful / fair"
+                  "pos": "adjective",
+                  "meaning": "fine"
                 },
                 {
                   "word": "guadagno",
                   "lemma": "guadagno",
                   "pos": "noun",
-                  "meaning": "earnings / advantage, gain"
+                  "meaning": "profit"
                 }
               ]
             },
@@ -10872,8 +10872,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "sua",
                   "lemma": "sua",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "pronoun",
+                  "meaning": "his"
                 },
                 {
                   "word": "temerità",
@@ -10892,13 +10892,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Figaro",
                   "lemma": "Figaro",
                   "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
+                  "meaning": "Figaro"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "himself"
                 },
                 {
                   "word": "ritira",
@@ -10923,7 +10923,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Contessa",
                   "lemma": "contessa",
                   "pos": "noun",
-                  "meaning": "Countess (Countess Almaviva / Rosina)"
+                  "meaning": "Countess"
                 }
               ]
             },
@@ -10935,8 +10935,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Partito",
                   "lemma": "partito",
-                  "pos": "adjective",
-                  "meaning": "party per pale; divided into two equal parts vertically"
+                  "pos": "verb",
+                  "meaning": "left"
                 },
                 {
                   "word": "è",
@@ -10947,8 +10947,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "alfin",
                   "lemma": "alfin",
-                  "pos": "noun",
-                  "meaning": "at last / finally"
+                  "pos": "adverb",
+                  "meaning": "at last"
                 },
                 {
                   "word": "l",
@@ -10960,7 +10960,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "audace",
                   "lemma": "audace",
                   "pos": "noun",
-                  "meaning": "audacious / bold"
+                  "meaning": "bold fellow"
                 }
               ]
             },
@@ -10979,7 +10979,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "ben",
                   "lemma": "ben",
                   "pos": "noun",
-                  "meaning": "well / good"
+                  "meaning": "love (good)"
                 },
                 {
                   "word": "mio",
@@ -11072,7 +11072,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "compiacente",
                   "lemma": "compiacente",
                   "pos": "adjective",
-                  "meaning": "obliging / accommodating"
+                  "meaning": "compliant"
                 },
                 {
                   "word": "femmina",
@@ -11097,13 +11097,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "sposa",
                   "lemma": "sposa",
                   "pos": "noun",
-                  "meaning": "bride / wife"
+                  "meaning": "bride"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "buon",
@@ -11140,13 +11140,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "manina",
                   "lemma": "manina",
                   "pos": "noun",
-                  "meaning": "little hand / dainty hand"
+                  "meaning": "little hand"
                 }
               ]
             }
@@ -11170,8 +11170,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "ve",
                   "lemma": "ve",
-                  "pos": "noun",
-                  "meaning": "you / there / of it"
+                  "pos": "pronoun",
+                  "meaning": "to you"
                 },
                 {
                   "word": "la",
@@ -11271,7 +11271,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "delicata",
                   "lemma": "delicato",
                   "pos": "adjective",
-                  "meaning": "delicate / frail"
+                  "meaning": "delicate"
                 },
                 {
                   "word": "pelle",
@@ -11295,8 +11295,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "pizzica",
                   "lemma": "pizzica",
-                  "pos": "noun",
-                  "meaning": "pinch"
+                  "pos": "verb",
+                  "meaning": "pinches"
                 },
                 {
                   "word": "mi",
@@ -11307,8 +11307,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "stuzzica",
                   "lemma": "stuzzica",
-                  "pos": "noun",
-                  "meaning": "teases / prods"
+                  "pos": "verb",
+                  "meaning": "teases"
                 }
               ]
             },
@@ -11326,8 +11326,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "empie",
                   "lemma": "empio",
-                  "pos": "adjective",
-                  "meaning": "wicked"
+                  "pos": "verb",
+                  "meaning": "fills"
                 },
                 {
                   "word": "d",
@@ -11351,7 +11351,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "ardor",
                   "lemma": "ardor",
                   "pos": "noun",
-                  "meaning": "ardor / passion"
+                  "meaning": "ardor"
                 }
               ]
             }
@@ -11370,7 +11370,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "cieca",
@@ -11382,7 +11382,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "prevenzione",
                   "lemma": "prevenzione",
                   "pos": "noun",
-                  "meaning": "prevention / prejudice"
+                  "meaning": "prejudice"
                 }
               ]
             },
@@ -11401,13 +11401,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "ragione",
                   "lemma": "ragione",
                   "pos": "noun",
-                  "meaning": "reason / right"
+                  "meaning": "reason"
                 }
               ]
             },
@@ -11438,7 +11438,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "ognor",
                   "lemma": "ognora",
                   "pos": "adverb",
-                  "meaning": "always / ever"
+                  "meaning": "always"
                 }
               ]
             }
@@ -11456,8 +11456,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Oltre",
                   "lemma": "oltre",
-                  "pos": "adverb",
-                  "meaning": "farther, further, past, by, on / longer, more"
+                  "pos": "preposition",
+                  "meaning": "besides"
                 },
                 {
                   "word": "la",
@@ -11469,7 +11469,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "dote",
                   "lemma": "dote",
                   "pos": "noun",
-                  "meaning": "dowry, dower / gift, talent"
+                  "meaning": "dowry"
                 },
                 {
                   "word": "oh",
@@ -11512,7 +11512,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "brillante",
                   "lemma": "brillante",
                   "pos": "noun",
-                  "meaning": "brilliant / sparkling"
+                  "meaning": "diamond"
                 }
               ]
             },
@@ -11531,7 +11531,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "te",
@@ -11568,13 +11568,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "as"
                 },
                 {
                   "word": "pegno",
                   "lemma": "pegno",
                   "pos": "noun",
-                  "meaning": "pledge, security / token"
+                  "meaning": "pledge"
                 },
                 {
                   "word": "del",
@@ -11618,14 +11618,14 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Susanna",
                   "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
+                  "pos": "noun",
+                  "meaning": "Susanna"
                 },
                 {
                   "word": "piglia",
                   "lemma": "piglia",
-                  "pos": "noun",
-                  "meaning": "takes / seizes / ails"
+                  "pos": "verb",
+                  "meaning": "takes"
                 }
               ]
             },
@@ -11681,7 +11681,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "wonderfully (a maraviglia)"
                 },
                 {
                   "word": "maraviglia",
@@ -11717,8 +11717,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "manca",
                   "lemma": "manca",
-                  "pos": "noun",
-                  "meaning": "left hand / left"
+                  "pos": "verb",
+                  "meaning": "remains (is missing)"
                 },
                 {
                   "word": "ancor",
@@ -11779,8 +11779,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "veggio",
                   "lemma": "veggio",
-                  "pos": "noun",
-                  "meaning": "hot water bottle"
+                  "pos": "verb",
+                  "meaning": "I see (vedo)"
                 },
                 {
                   "word": "il",
@@ -11791,8 +11791,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "balenar",
                   "lemma": "balenare",
-                  "pos": "verb",
-                  "meaning": "to flash with lightning / to flash with lightning"
+                  "pos": "noun",
+                  "meaning": "gleam"
                 }
               ]
             }
@@ -11831,7 +11831,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Venere",
                   "lemma": "venere",
                   "pos": "noun",
-                  "meaning": "Venus / Venus"
+                  "meaning": "Venus"
                 }
               ]
             },
@@ -11850,13 +11850,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "celar",
                   "lemma": "celare",
-                  "pos": "noun",
-                  "meaning": "to hide / conceal"
+                  "pos": "verb",
+                  "meaning": "to hide"
                 }
               ]
             }
@@ -11899,8 +11899,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "ad",
                   "lemma": "ad",
-                  "pos": "noun",
-                  "meaning": "to / at"
+                  "pos": "preposition",
+                  "meaning": "to"
                 },
                 {
                   "word": "imparar",
@@ -11931,7 +11931,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "buio",
                   "lemma": "buio",
                   "pos": "noun",
-                  "meaning": "dark / darkness"
+                  "meaning": "dark"
                 },
                 {
                   "word": "signor",
@@ -11973,8 +11973,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "pronoun",
+                  "meaning": "that"
                 },
                 {
                   "word": "vogl'io",
@@ -12004,8 +12004,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "là",
@@ -12017,7 +12017,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "leggere",
@@ -12103,7 +12103,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "trappola",
                   "lemma": "trappola",
                   "pos": "noun",
-                  "meaning": "trap / snare"
+                  "meaning": "trap"
                 }
               ]
             },
@@ -12134,7 +12134,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "affar",
                   "lemma": "affare",
                   "pos": "noun",
-                  "meaning": "affair / business"
+                  "meaning": "affair"
                 }
               ]
             }
@@ -12164,8 +12164,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "pos": "pronoun",
+                  "meaning": "him"
                 },
                 {
                   "word": "seguita",
@@ -12189,8 +12189,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "vano",
                   "lemma": "vano",
-                  "pos": "noun",
-                  "meaning": "vain / futile / opening"
+                  "pos": "adjective",
+                  "meaning": "useless"
                 },
                 {
                   "word": "il",
@@ -12254,7 +12254,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "gente",
                   "lemma": "gente",
                   "pos": "noun",
-                  "meaning": "people / folk"
+                  "meaning": "people"
                 }
               ]
             }
@@ -12279,7 +12279,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Figaro",
                   "lemma": "Figaro",
                   "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
+                  "meaning": "Figaro"
                 },
                 {
                   "word": "men",
@@ -12323,8 +12323,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "poi",
                   "lemma": "poi",
-                  "pos": "noun",
-                  "meaning": "then / later"
+                  "pos": "adverb",
+                  "meaning": "shortly"
                 },
                 {
                   "word": "verrò",
@@ -12372,7 +12372,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "tranquillo",
                   "lemma": "tranquillo",
                   "pos": "adjective",
-                  "meaning": "quiet / calm / peaceful"
+                  "meaning": "quiet"
                 },
                 {
                   "word": "e",
@@ -12415,7 +12415,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Venere",
                   "lemma": "venere",
                   "pos": "noun",
-                  "meaning": "Venus / Venus"
+                  "meaning": "Venus"
                 }
               ]
             },
@@ -12433,20 +12433,20 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "vago",
                   "lemma": "vago",
-                  "pos": "noun",
-                  "meaning": "lovely / vague / wandering"
+                  "pos": "adjective",
+                  "meaning": "handsome"
                 },
                 {
                   "word": "Marte",
                   "lemma": "marte",
                   "pos": "noun",
-                  "meaning": "Mars / Mars"
+                  "meaning": "Mars"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "prendere",
@@ -12471,7 +12471,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Vulcan",
                   "lemma": "vulcano",
                   "pos": "noun",
-                  "meaning": "volcano"
+                  "meaning": "Vulcan"
                 },
                 {
                   "word": "del",
@@ -12483,7 +12483,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "secolo",
                   "lemma": "secolo",
                   "pos": "noun",
-                  "meaning": "century / age, time, era"
+                  "meaning": "century"
                 }
               ]
             },
@@ -12496,7 +12496,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "rete",
@@ -12507,8 +12507,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
+                  "pos": "pronoun",
+                  "meaning": "her"
                 },
                 {
                   "word": "potrò",
@@ -12539,7 +12539,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Figaro",
                   "lemma": "Figaro",
                   "pos": "noun",
-                  "meaning": "Figaro (valet to Count Almaviva)"
+                  "meaning": "Figaro"
                 },
                 {
                   "word": "tacete",
@@ -12588,7 +12588,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Contessa",
                   "lemma": "contessa",
                   "pos": "noun",
-                  "meaning": "Countess (Countess Almaviva / Rosina)"
+                  "meaning": "Countess"
                 }
               ]
             },
@@ -12601,7 +12601,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "in"
                 },
                 {
                   "word": "tempo",
@@ -12649,8 +12649,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "stessa",
                   "lemma": "stessa",
-                  "pos": "noun",
-                  "meaning": "same / self"
+                  "pos": "pronoun",
+                  "meaning": "yourself"
                 }
               ]
             },
@@ -12669,7 +12669,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Conte",
                   "lemma": "conte",
                   "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
+                  "meaning": "Count"
                 },
                 {
                   "word": "e",
@@ -12693,7 +12693,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "sposa",
                   "lemma": "sposa",
                   "pos": "noun",
-                  "meaning": "bride / wife"
+                  "meaning": "bride"
                 }
               ]
             },
@@ -12706,13 +12706,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "with"
                 },
                 {
                   "word": "propria",
                   "lemma": "propria",
-                  "pos": "noun",
-                  "meaning": "own / proper"
+                  "pos": "adjective",
+                  "meaning": "own"
                 },
                 {
                   "word": "man",
@@ -12755,13 +12755,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "vi",
                   "lemma": "vi",
                   "pos": "pronoun",
-                  "meaning": "you / to-you / there"
+                  "meaning": "you"
                 },
                 {
                   "word": "farò",
                   "lemma": "farò",
-                  "pos": "noun",
-                  "meaning": "I will do / make"
+                  "pos": "verb",
+                  "meaning": "I will make"
                 }
               ]
             }
@@ -12803,8 +12803,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "basso",
                   "lemma": "basso",
-                  "pos": "noun",
-                  "meaning": "short / low"
+                  "pos": "adverb",
+                  "meaning": "lower"
                 }
               ]
             },
@@ -12817,7 +12817,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / from"
+                  "meaning": "from"
                 },
                 {
                   "word": "qua",
@@ -12847,7 +12847,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "passo",
                   "lemma": "passo",
                   "pos": "noun",
-                  "meaning": "step / pace"
+                  "meaning": "step"
                 }
               ]
             },
@@ -12872,7 +12872,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "myself"
                 },
                 {
                   "word": "vò",
@@ -12896,14 +12896,14 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Susanna",
                   "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
+                  "pos": "noun",
+                  "meaning": "Susanna"
                 },
                 {
                   "word": "Vendicarsi",
                   "lemma": "vendicare",
                   "pos": "verb",
-                  "meaning": "reflexive of vendicare / to take revenge"
+                  "meaning": "to take revenge"
                 }
               ]
             }
@@ -12947,13 +12947,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "potria",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "could / might"
+                  "meaning": "could"
                 },
                 {
                   "word": "farsi",
                   "lemma": "farsi",
-                  "pos": "noun",
-                  "meaning": "to become / make oneself"
+                  "pos": "verb",
+                  "meaning": "be done"
                 }
               ]
             }
@@ -12977,8 +12977,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "iniquo",
                   "lemma": "iniquo",
-                  "pos": "adjective",
-                  "meaning": "iniquitous, unjust / evil, wicked"
+                  "pos": "noun",
+                  "meaning": "wretch"
                 },
                 {
                   "word": "io",
@@ -13008,8 +13008,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "poi",
                   "lemma": "poi",
-                  "pos": "noun",
-                  "meaning": "then / later"
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "so",
@@ -13032,8 +13032,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "farò",
                   "lemma": "farò",
-                  "pos": "noun",
-                  "meaning": "I will do / make"
+                  "pos": "verb",
+                  "meaning": "I will do"
                 }
               ]
             }
@@ -13058,7 +13058,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "volpe",
                   "lemma": "volpe",
                   "pos": "noun",
-                  "meaning": "fox, vixen / a crafty person"
+                  "meaning": "fox"
                 },
                 {
                   "word": "vuol",
@@ -13120,7 +13120,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "madama",
                   "lemma": "madama",
                   "pos": "noun",
-                  "meaning": "madam / lady (Madama Butterfly)"
+                  "meaning": "my lady"
                 },
                 {
                   "word": "il",
@@ -13132,7 +13132,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "vuole",
                   "lemma": "volere",
                   "pos": "verb",
-                  "meaning": "wants / needs"
+                  "meaning": "wishes"
                 }
               ]
             }
@@ -13324,7 +13324,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "man",
@@ -13336,13 +13336,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "pizzica",
                   "lemma": "pizzica",
-                  "pos": "noun",
-                  "meaning": "pinch"
+                  "pos": "verb",
+                  "meaning": "itches"
                 }
               ]
             },
@@ -13360,8 +13360,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "smania",
                   "lemma": "smaniare",
-                  "pos": "verb",
-                  "meaning": "frets / is agitated / craves"
+                  "pos": "noun",
+                  "meaning": "rage"
                 },
                 {
                   "word": "che",
@@ -13373,7 +13373,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "furor",
                   "lemma": "furor",
                   "pos": "noun",
-                  "meaning": "fury / rage"
+                  "meaning": "fury"
                 }
               ]
             }
@@ -13410,7 +13410,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "s",
@@ -13421,8 +13421,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "altera",
                   "lemma": "altera",
-                  "pos": "noun",
-                  "meaning": "proud / haughty"
+                  "pos": "verb",
+                  "meaning": "swells"
                 }
               ]
             },
@@ -13440,8 +13440,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "smania",
                   "lemma": "smaniare",
-                  "pos": "verb",
-                  "meaning": "frets / is agitated / craves"
+                  "pos": "noun",
+                  "meaning": "excitement"
                 },
                 {
                   "word": "che",
@@ -13453,7 +13453,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "calor",
                   "lemma": "calore",
                   "pos": "noun",
-                  "meaning": "warmth / heat"
+                  "meaning": "heat"
                 }
               ]
             }
@@ -13503,7 +13503,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Suppliscavi",
                   "lemma": "supplire",
                   "pos": "verb",
-                  "meaning": "You begged"
+                  "meaning": "let it make up for it"
                 },
                 {
                   "word": "il",
@@ -13534,7 +13534,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "perdiam",
                   "lemma": "perdere",
                   "pos": "verb",
-                  "meaning": "damn"
+                  "meaning": "let us waste"
                 },
                 {
                   "word": "tempo",
@@ -13577,7 +13577,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "mano",
@@ -13635,7 +13635,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "schiaffo",
                   "lemma": "schiaffo",
                   "pos": "noun",
-                  "meaning": "slap / rebuff"
+                  "meaning": "slap"
                 }
               ]
             }
@@ -13660,7 +13660,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "schiaffo",
                   "lemma": "schiaffo",
                   "pos": "noun",
-                  "meaning": "slap / rebuff"
+                  "meaning": "slap"
                 }
               ]
             },
@@ -13709,8 +13709,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "ancora",
                   "lemma": "ancora",
-                  "pos": "noun",
-                  "meaning": "still / again / yet"
+                  "pos": "adverb",
+                  "meaning": "again"
                 },
                 {
                   "word": "questo",
@@ -13739,8 +13739,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "poi",
                   "lemma": "poi",
-                  "pos": "noun",
-                  "meaning": "then / later"
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "quest",
@@ -13790,8 +13790,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "fast"
                 }
               ]
             }
@@ -13828,7 +13828,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "scaltro",
                   "lemma": "scaltro",
                   "pos": "adjective",
-                  "meaning": "shrewd, astute / cunning, sly, slick"
+                  "meaning": "clever"
                 }
               ]
             },
@@ -13858,8 +13858,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "poi",
                   "lemma": "poi",
-                  "pos": "noun",
-                  "meaning": "then / later"
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "quest",
@@ -13876,8 +13876,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "ancor",
                   "lemma": "ancor",
-                  "pos": "noun",
-                  "meaning": "still / again"
+                  "pos": "adverb",
+                  "meaning": "too"
                 }
               ]
             }
@@ -13994,8 +13994,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "fare",
                   "lemma": "fare",
-                  "pos": "noun",
-                  "meaning": "to do / make"
+                  "pos": "verb",
+                  "meaning": "to play"
                 },
                 {
                   "word": "il",
@@ -14053,7 +14053,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "dolce",
                   "lemma": "dolce",
                   "pos": "adjective",
-                  "meaning": "sweet / tender"
+                  "meaning": "sweet"
                 },
                 {
                   "word": "tesoro",
@@ -14095,8 +14095,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "pronoun",
+                  "meaning": "that"
                 },
                 {
                   "word": "adoro",
@@ -14133,13 +14133,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "ognor",
                   "lemma": "ognora",
                   "pos": "adverb",
-                  "meaning": "always / ever"
+                  "meaning": "always"
                 },
                 {
                   "word": "serbo",
                   "lemma": "serbo",
-                  "pos": "adjective",
-                  "meaning": "Serbian, Serb"
+                  "pos": "verb",
+                  "meaning": "I keep"
                 },
                 {
                   "word": "nel",
@@ -14212,8 +14212,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "pronoun",
+                  "meaning": "that"
                 },
                 {
                   "word": "adoro",
@@ -14256,7 +14256,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "dolce",
                   "lemma": "dolce",
                   "pos": "adjective",
-                  "meaning": "sweet / tender"
+                  "meaning": "sweet"
                 },
                 {
                   "word": "tesoro",
@@ -14292,8 +14292,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "tenero",
                   "lemma": "tenero",
-                  "pos": "noun",
-                  "meaning": "tender / soft"
+                  "pos": "adjective",
+                  "meaning": "tender"
                 },
                 {
                   "word": "amor",
@@ -14323,8 +14323,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "la",
                   "lemma": "la",
-                  "pos": "particle",
-                  "meaning": "the / her / it"
+                  "pos": "pronoun",
+                  "meaning": "her"
                 },
                 {
                   "word": "trovo",
@@ -14397,7 +14397,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Conte",
                   "lemma": "conte",
                   "pos": "noun",
-                  "meaning": "Count (Count Almaviva)"
+                  "meaning": "Count"
                 },
                 {
                   "word": "alla",
@@ -14445,8 +14445,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Susanna",
                   "lemma": "susanna",
-                  "pos": "verb",
-                  "meaning": "susanna"
+                  "pos": "noun",
+                  "meaning": "Susanna"
                 },
                 {
                   "word": "sei",
@@ -14559,7 +14559,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Madama",
                   "lemma": "madama",
                   "pos": "noun",
-                  "meaning": "madam / lady (Madama Butterfly)"
+                  "meaning": "my lady"
                 }
               ]
             }
@@ -14578,7 +14578,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Madama",
                   "lemma": "madama",
                   "pos": "noun",
-                  "meaning": "madam / lady (Madama Butterfly)"
+                  "meaning": "my lady"
                 }
               ]
             }
@@ -14597,7 +14597,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Madama",
                   "lemma": "madama",
                   "pos": "noun",
-                  "meaning": "madam / lady (Madama Butterfly)"
+                  "meaning": "my lady"
                 }
               ]
             }
@@ -14664,14 +14664,14 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "bizzarro",
                   "lemma": "bizzarro",
-                  "pos": "noun",
-                  "meaning": "bizarre / whimsical"
+                  "pos": "adjective",
+                  "meaning": "strange"
                 },
                 {
                   "word": "amator",
                   "lemma": "amator",
                   "pos": "noun",
-                  "meaning": "lover / wooer"
+                  "meaning": "lover"
                 }
               ]
             }
@@ -14696,7 +14696,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "madama",
                   "lemma": "madama",
                   "pos": "noun",
-                  "meaning": "madam / lady (Madama Butterfly)"
+                  "meaning": "my lady"
                 },
                 {
                   "word": "voi",
@@ -14720,7 +14720,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "ben",
                   "lemma": "ben",
                   "pos": "noun",
-                  "meaning": "well / good"
+                  "meaning": "beloved (good)"
                 },
                 {
                   "word": "mio",
@@ -14759,7 +14759,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "sposa",
                   "lemma": "sposa",
                   "pos": "noun",
-                  "meaning": "bride / wife"
+                  "meaning": "wife"
                 },
                 {
                   "word": "Ah",
@@ -14802,13 +14802,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "some"
                 },
                 {
                   "word": "ristoro",
                   "lemma": "ristoro",
                   "pos": "noun",
-                  "meaning": "comfort, relief / refreshment"
+                  "meaning": "relief"
                 },
                 {
                   "word": "al",
@@ -14869,7 +14869,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "faccio",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "I do / make"
+                  "meaning": "I do"
                 },
                 {
                   "word": "quel",
@@ -14880,8 +14880,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "pronoun",
+                  "meaning": "that"
                 },
                 {
                   "word": "volete",
@@ -14912,7 +14912,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "ribaldi",
                   "lemma": "ribaldo",
                   "pos": "noun",
-                  "meaning": "ribald"
+                  "meaning": "scoundrels"
                 }
               ]
             }
@@ -14951,7 +14951,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "bene",
                   "lemma": "bene",
                   "pos": "noun",
-                  "meaning": "well / good"
+                  "meaning": "love (good)"
                 }
               ]
             },
@@ -14976,13 +14976,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "pene",
                   "lemma": "pene",
                   "pos": "noun",
-                  "meaning": "penis"
+                  "meaning": "pains"
                 },
                 {
                   "word": "compensi",
                   "lemma": "compensare",
                   "pos": "verb",
-                  "meaning": "fees"
+                  "meaning": "compensates"
                 },
                 {
                   "word": "il",
@@ -15013,13 +15013,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Gente",
                   "lemma": "gente",
                   "pos": "noun",
-                  "meaning": "people / folk"
+                  "meaning": "people"
                 },
                 {
                   "word": "gente",
                   "lemma": "gente",
                   "pos": "noun",
-                  "meaning": "people / folk"
+                  "meaning": "people"
                 },
                 {
                   "word": "all",
@@ -15031,7 +15031,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "armi",
                   "lemma": "armi",
                   "pos": "noun",
-                  "meaning": "arms / weapons"
+                  "meaning": "arms"
                 },
                 {
                   "word": "all",
@@ -15043,7 +15043,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "armi",
                   "lemma": "armi",
                   "pos": "noun",
-                  "meaning": "arms / weapons"
+                  "meaning": "arms"
                 }
               ]
             }
@@ -15089,13 +15089,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Gente",
                   "lemma": "gente",
                   "pos": "noun",
-                  "meaning": "people / folk"
+                  "meaning": "people"
                 },
                 {
                   "word": "gente",
                   "lemma": "gente",
                   "pos": "noun",
-                  "meaning": "people / folk"
+                  "meaning": "people"
                 },
                 {
                   "word": "aiuto",
@@ -15156,8 +15156,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "avvenne",
                   "lemma": "avvenne",
-                  "pos": "noun",
-                  "meaning": "happened / occurred"
+                  "pos": "verb",
+                  "meaning": "happened"
                 }
               ]
             }
@@ -15182,7 +15182,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "scellerato",
                   "lemma": "scellerato",
                   "pos": "noun",
-                  "meaning": "villain / wretch"
+                  "meaning": "wretch"
                 }
               ]
             },
@@ -15249,20 +15249,20 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "chi",
                   "lemma": "chi",
-                  "pos": "noun",
-                  "meaning": "who / whoever"
+                  "pos": "pronoun",
+                  "meaning": "whom"
                 },
                 {
                   "word": "state",
                   "lemma": "state",
-                  "pos": "noun",
-                  "meaning": "been"
+                  "pos": "verb",
+                  "meaning": "come (stay)"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "veder",
@@ -15329,20 +15329,20 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "par",
                   "lemma": "par",
-                  "pos": "preposition",
-                  "meaning": "seems / appears / equal"
+                  "pos": "verb",
+                  "meaning": "seems (pare)"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "ciò",
                   "lemma": "ciò",
-                  "pos": "noun",
-                  "meaning": "that which / what"
+                  "pos": "pronoun",
+                  "meaning": "that"
                 },
                 {
                   "word": "sia",
@@ -15416,7 +15416,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "scena",
                   "lemma": "scena",
                   "pos": "noun",
-                  "meaning": "scene / stage"
+                  "meaning": "scene"
                 },
                 {
                   "word": "che",
@@ -15472,7 +15472,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "madama",
                   "lemma": "madama",
                   "pos": "noun",
-                  "meaning": "madam / lady (Madama Butterfly)"
+                  "meaning": "my lady"
                 }
               ]
             },
@@ -15491,7 +15491,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "premio",
                   "lemma": "premio",
                   "pos": "noun",
-                  "meaning": "prize, award / reward"
+                  "meaning": "reward"
                 },
                 {
                   "word": "or",
@@ -15516,7 +15516,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "for"
                 },
                 {
                   "word": "vostra",
@@ -15618,7 +15618,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Madama",
                   "lemma": "madama",
                   "pos": "noun",
-                  "meaning": "madam / lady (Madama Butterfly)"
+                  "meaning": "my lady"
                 }
               ]
             }
@@ -15636,8 +15636,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "Scoperta",
                   "lemma": "scoperta",
-                  "pos": "noun",
-                  "meaning": "discovery / discovered"
+                  "pos": "verb",
+                  "meaning": "uncovered"
                 },
                 {
                   "word": "è",
@@ -15705,13 +15705,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Perdono",
                   "lemma": "perdono",
                   "pos": "noun",
-                  "meaning": "lose"
+                  "meaning": "pardon"
                 },
                 {
                   "word": "Perdono",
                   "lemma": "perdono",
                   "pos": "noun",
-                  "meaning": "lose"
+                  "meaning": "pardon"
                 }
               ]
             }
@@ -15769,13 +15769,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Perdono",
                   "lemma": "perdono",
                   "pos": "noun",
-                  "meaning": "lose"
+                  "meaning": "pardon"
                 },
                 {
                   "word": "Perdono",
                   "lemma": "perdono",
                   "pos": "noun",
-                  "meaning": "lose"
+                  "meaning": "pardon"
                 }
               ]
             }
@@ -15841,13 +15841,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Perdono",
                   "lemma": "perdono",
                   "pos": "noun",
-                  "meaning": "lose"
+                  "meaning": "pardon"
                 },
                 {
                   "word": "Perdono",
                   "lemma": "perdono",
                   "pos": "noun",
-                  "meaning": "lose"
+                  "meaning": "pardon"
                 }
               ]
             }
@@ -15909,13 +15909,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "for"
                 },
                 {
                   "word": "loro",
                   "lemma": "loro",
                   "pos": "pronoun",
-                  "meaning": "them / their"
+                  "meaning": "them"
                 }
               ]
             },
@@ -15928,7 +15928,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "perdono",
                   "lemma": "perdono",
                   "pos": "noun",
-                  "meaning": "lose"
+                  "meaning": "pardon"
                 },
                 {
                   "word": "otterrò",
@@ -15961,7 +15961,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "cielo",
                   "lemma": "cielo",
                   "pos": "noun",
-                  "meaning": "heaven / sky"
+                  "meaning": "heaven"
                 },
                 {
                   "word": "che",
@@ -15972,8 +15972,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "veggio",
                   "lemma": "veggio",
-                  "pos": "noun",
-                  "meaning": "hot water bottle"
+                  "pos": "verb",
+                  "meaning": "I see (vedo)"
                 }
               ]
             },
@@ -16042,13 +16042,13 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Contessa",
                   "lemma": "contessa",
                   "pos": "noun",
-                  "meaning": "Countess (Countess Almaviva / Rosina)"
+                  "meaning": "Countess"
                 },
                 {
                   "word": "perdono",
                   "lemma": "perdono",
                   "pos": "noun",
-                  "meaning": "lose"
+                  "meaning": "pardon"
                 }
               ],
               "grammarNote": "The moral and emotional summit of the opera: Count Almaviva falls to his knees pleading for his wife's pardon."
@@ -16112,12 +16112,12 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "sì",
                   "lemma": "sì",
-                  "pos": "noun",
+                  "pos": "particle",
                   "meaning": "yes"
                 }
               ]
@@ -16167,8 +16167,8 @@ export const nozzeDiFigaroAct4: Act = {
                 {
                   "word": "così",
                   "lemma": "così",
-                  "pos": "noun",
-                  "meaning": "so / thus"
+                  "pos": "adverb",
+                  "meaning": "like this"
                 }
               ]
             },
@@ -16273,7 +16273,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "allegria",
                   "lemma": "allegria",
                   "pos": "noun",
-                  "meaning": "merriment / gaiety"
+                  "meaning": "joy"
                 }
               ]
             },
@@ -16286,7 +16286,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "solo",
                   "lemma": "solo",
                   "pos": "adverb",
-                  "meaning": "only / alone"
+                  "meaning": "only"
                 },
                 {
                   "word": "amor",
@@ -16298,7 +16298,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 },
                 {
                   "word": "terminar",
@@ -16317,7 +16317,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "Sposi",
                   "lemma": "sposi",
                   "pos": "noun",
-                  "meaning": "spouses / newlyweds"
+                  "meaning": "brides and grooms"
                 },
                 {
                   "word": "amici",
@@ -16347,7 +16347,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "gioco",
                   "lemma": "gioco",
                   "pos": "noun",
-                  "meaning": "game / play"
+                  "meaning": "games"
                 }
               ]
             },
@@ -16372,7 +16372,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "date",
                   "lemma": "dare",
                   "pos": "verb",
-                  "meaning": "dates"
+                  "meaning": "give (set)"
                 },
                 {
                   "word": "foco",
@@ -16421,7 +16421,7 @@ export const nozzeDiFigaroAct4: Act = {
                   "word": "marcia",
                   "lemma": "marcia",
                   "pos": "noun",
-                  "meaning": "rotten / march"
+                  "meaning": "march"
                 }
               ]
             },
