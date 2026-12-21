@@ -35,7 +35,7 @@ export const fidelioAct1: Act = {
                   "word": "Schätzchen",
                   "lemma": "Schatz",
                   "pos": "noun",
-                  "meaning": "little treasure / darling",
+                  "meaning": "sweetheart",
                   "notes": "Diminutive form with '-chen'."
                 },
                 {
@@ -68,13 +68,13 @@ export const fidelioAct1: Act = {
                   "word": "können",
                   "lemma": "können",
                   "pos": "verb",
-                  "meaning": "can / are able to"
+                  "meaning": "can"
                 },
                 {
                   "word": "vertraulich",
                   "lemma": "vertraulich",
                   "pos": "adverb",
-                  "meaning": "intimately / confidentially"
+                  "meaning": "confidentially"
                 },
                 {
                   "word": "nun",
@@ -86,7 +86,7 @@ export const fidelioAct1: Act = {
                   "word": "plaudern",
                   "lemma": "plaudern",
                   "pos": "verb",
-                  "meaning": "to chat / converse"
+                  "meaning": "to chat"
                 }
               ],
               "grammarNote": "German modal verbs frame the sentence: the helping verb 'können' (can) comes early, while the main action 'plaudern' (to chat) waits at the very end."
@@ -109,13 +109,13 @@ export const fidelioAct1: Act = {
                   "word": "wird",
                   "lemma": "werden",
                   "pos": "verb",
-                  "meaning": "will / shall"
+                  "meaning": "will"
                 },
                 {
                   "word": "wohl",
                   "lemma": "wohl",
                   "pos": "adverb",
-                  "meaning": "probably / likely"
+                  "meaning": "probably"
                 },
                 {
                   "word": "nichts Wichtiges",
@@ -136,19 +136,19 @@ export const fidelioAct1: Act = {
             {
               "id": "a1_s1_c2_l2",
               "original": "ich darf bei der Arbeit nicht zaudern.",
-              "literal": "I can't fall behind on my work.",
+              "literal": "I must not dawdle at my work.",
               "tokens": [
                 {
                   "word": "darf",
                   "lemma": "dürfen",
                   "pos": "verb",
-                  "meaning": "may / am permitted to"
+                  "meaning": "must"
                 },
                 {
                   "word": "bei der Arbeit",
                   "lemma": "Arbeit",
                   "pos": "noun",
-                  "meaning": "at / during the work",
+                  "meaning": "at work",
                   "notes": "Dative singular feminine after preposition 'bei'."
                 },
                 {
@@ -161,7 +161,7 @@ export const fidelioAct1: Act = {
                   "word": "zaudern",
                   "lemma": "zaudern",
                   "pos": "verb",
-                  "meaning": "to tarry / hesitate / dally"
+                  "meaning": "to dawdle"
                 }
               ],
               "grammarNote": "Modal verb construction: 'darf ... zaudern'."
@@ -189,7 +189,7 @@ export const fidelioAct1: Act = {
                   "word": "du Trotzige",
                   "lemma": "trotzig",
                   "pos": "adjective",
-                  "meaning": "you defiant/stubborn one",
+                  "meaning": "you stubborn girl",
                   "notes": "Substantivized feminine adjective."
                 }
               ]
@@ -222,7 +222,7 @@ export const fidelioAct1: Act = {
                   "word": "höre... zu",
                   "lemma": "zuhören",
                   "pos": "verb",
-                  "meaning": "listen / pay attention"
+                  "meaning": "listen"
                 },
                 {
                   "word": "ja",
@@ -261,14 +261,14 @@ export const fidelioAct1: Act = {
                   "word": "freundlicher",
                   "lemma": "freundlich",
                   "pos": "adverb",
-                  "meaning": "more kindly / more friendly",
+                  "meaning": "more kindly",
                   "notes": "Comparative adverb."
                 },
                 {
                   "word": "blickest",
                   "lemma": "blicken",
                   "pos": "verb",
-                  "meaning": "look / glance",
+                  "meaning": "look",
                   "notes": "Second-person singular inflection '-est'."
                 }
               ],
@@ -283,7 +283,7 @@ export const fidelioAct1: Act = {
                   "word": "bring'... hervor",
                   "lemma": "hervorbringen",
                   "pos": "verb",
-                  "meaning": "bring forth / utter"
+                  "meaning": "get out"
                 },
                 {
                   "word": "kein Wörtchen",
@@ -310,7 +310,7 @@ export const fidelioAct1: Act = {
                   "word": "dich... schickest",
                   "lemma": "sich schicken",
                   "pos": "verb",
-                  "meaning": "adapt oneself / accommodate"
+                  "meaning": "accommodate yourself"
                 },
                 {
                   "word": "in mich",
@@ -330,7 +330,7 @@ export const fidelioAct1: Act = {
                   "word": "verstopf'",
                   "lemma": "verstopfen",
                   "pos": "verb",
-                  "meaning": "stop up / plug"
+                  "meaning": "stop up"
                 },
                 {
                   "word": "mir",
@@ -342,7 +342,7 @@ export const fidelioAct1: Act = {
                   "word": "vollends",
                   "lemma": "vollends",
                   "pos": "adverb",
-                  "meaning": "completely / entirely"
+                  "meaning": "completely"
                 },
                 {
                   "word": "das Ohr",
@@ -362,19 +362,19 @@ export const fidelioAct1: Act = {
                   "word": "denn",
                   "lemma": "denn",
                   "pos": "particle",
-                  "meaning": "then / after all"
+                  "meaning": "then (resigned)"
                 },
                 {
                   "word": "nimmermehr",
                   "lemma": "nimmermehr",
                   "pos": "adverb",
-                  "meaning": "nevermore / never again"
+                  "meaning": "never again"
                 },
                 {
                   "word": "Ruh'",
                   "lemma": "Ruhe",
                   "pos": "noun",
-                  "meaning": "peace / quiet"
+                  "meaning": "peace"
                 }
               ]
             },
@@ -387,14 +387,14 @@ export const fidelioAct1: Act = {
                   "word": "rede... zu",
                   "lemma": "zureden",
                   "pos": "verb",
-                  "meaning": "speak on / keep talking",
+                  "meaning": "speak on",
                   "notes": "Imperative singular."
                 },
                 {
                   "word": "nur",
                   "lemma": "nur",
                   "pos": "particle",
-                  "meaning": "just / go on (encouraging)"
+                  "meaning": "just (encouraging)"
                 }
               ]
             }
@@ -426,7 +426,7 @@ export const fidelioAct1: Act = {
                   "word": "nur",
                   "lemma": "nur",
                   "pos": "particle",
-                  "meaning": "just / only"
+                  "meaning": "just"
                 }
               ]
             },
@@ -445,7 +445,7 @@ export const fidelioAct1: Act = {
                   "word": "laß",
                   "lemma": "lassen",
                   "pos": "verb",
-                  "meaning": "leave / let"
+                  "meaning": "leave"
                 },
                 {
                   "word": "in Ruh'",
@@ -490,13 +490,13 @@ export const fidelioAct1: Act = {
                   "word": "zum",
                   "lemma": "zu + dem",
                   "pos": "preposition",
-                  "meaning": "as / to (be)"
+                  "meaning": "as"
                 },
                 {
                   "word": "Weib",
                   "lemma": "Weib",
                   "pos": "noun",
-                  "meaning": "wife (dated/solemn)"
+                  "meaning": "wife (dated)"
                 },
                 {
                   "word": "dich",
@@ -553,13 +553,13 @@ export const fidelioAct1: Act = {
                   "word": "ja",
                   "lemma": "ja",
                   "pos": "particle",
-                  "meaning": "indeed / after all (modal particle)"
+                  "meaning": "indeed (modal)"
                 },
                 {
                   "word": "doch",
                   "lemma": "doch",
                   "pos": "particle",
-                  "meaning": "surely / though (modal particle)"
+                  "meaning": "surely (modal)"
                 },
                 {
                   "word": "klar",
@@ -609,7 +609,7 @@ export const fidelioAct1: Act = {
                   "word": "Jawort",
                   "lemma": "Jawort",
                   "pos": "noun",
-                  "meaning": "consent / yes",
+                  "meaning": "consent",
                   "notes": "Compound noun: ja + Wort."
                 },
                 {
@@ -636,7 +636,7 @@ export const fidelioAct1: Act = {
                   "word": "meinst",
                   "lemma": "meinen",
                   "pos": "verb",
-                  "meaning": "think / mean"
+                  "meaning": "think"
                 }
               ]
             }
@@ -656,7 +656,7 @@ export const fidelioAct1: Act = {
                   "word": "Paar",
                   "lemma": "Paar",
                   "pos": "noun",
-                  "meaning": "pair / couple"
+                  "meaning": "couple"
                 }
               ]
             }
@@ -702,7 +702,7 @@ export const fidelioAct1: Act = {
                   "word": "bestimmst",
                   "lemma": "bestimmen",
                   "pos": "verb",
-                  "meaning": "determine / set"
+                  "meaning": "set"
                 },
                 {
                   "word": "Zeit",
@@ -734,20 +734,20 @@ export const fidelioAct1: Act = {
                   "word": "Zum Henker",
                   "lemma": "Henker",
                   "pos": "noun",
-                  "meaning": "to the devil / hangman",
+                  "meaning": "damn (lit. to the hangman)",
                   "notes": "Mild historical oath; Henker = hangman/executioner."
                 },
                 {
                   "word": "ewige",
                   "lemma": "ewig",
                   "pos": "adjective",
-                  "meaning": "eternal / perpetual"
+                  "meaning": "endless"
                 },
                 {
                   "word": "Pochen",
                   "lemma": "Pochen",
                   "pos": "noun",
-                  "meaning": "knocking / pounding"
+                  "meaning": "knocking"
                 }
               ],
               "grammarNote": "Exclamatory oath: 'Zum Henker!' stands for 'Dammit!' or 'Deuce take it!'."
@@ -761,13 +761,13 @@ export const fidelioAct1: Act = {
                   "word": "herrlich",
                   "lemma": "herrlich",
                   "pos": "adverb",
-                  "meaning": "splendidly / wonderfully"
+                  "meaning": "wonderfully"
                 },
                 {
                   "word": "im Gang",
                   "lemma": "Gang",
                   "pos": "noun",
-                  "meaning": "underway / in full swing"
+                  "meaning": "in full swing"
                 }
               ],
               "grammarNote": "'im Gang sein' is an idiom meaning 'to be in full swing' or 'in the groove' (literally: 'to be in motion / underway')."
@@ -781,13 +781,13 @@ export const fidelioAct1: Act = {
                   "word": "entwischt",
                   "lemma": "entwischen",
                   "pos": "verb",
-                  "meaning": "slips away / escapes"
+                  "meaning": "slips away"
                 },
                 {
                   "word": "Fang",
                   "lemma": "Fang",
                   "pos": "noun",
-                  "meaning": "catch / quarry"
+                  "meaning": "catch"
                 }
               ],
               "grammarNote": "The word 'mir' (on me) shows who suffers the distress: 'He escaped on me!'"
@@ -808,19 +808,19 @@ export const fidelioAct1: Act = {
                   "word": "endlich",
                   "lemma": "endlich",
                   "pos": "adverb",
-                  "meaning": "finally / at last"
+                  "meaning": "finally"
                 },
                 {
                   "word": "befreit",
                   "lemma": "befreien",
                   "pos": "verb",
-                  "meaning": "freed / liberated"
+                  "meaning": "freed"
                 },
                 {
                   "word": "doch",
                   "lemma": "doch",
                   "pos": "particle",
-                  "meaning": "after all / finally (relief)"
+                  "meaning": "after all (relief)"
                 }
               ]
             },
@@ -839,7 +839,7 @@ export const fidelioAct1: Act = {
                   "word": "bang",
                   "lemma": "bange",
                   "pos": "adjective",
-                  "meaning": "fearful / anxious"
+                  "meaning": "anxious"
                 }
               ],
               "grammarNote": "'jemandem bange machen' is an idiom meaning 'to make someone uneasy / anxious' (literally: 'to make anxious to me')."
@@ -853,7 +853,7 @@ export const fidelioAct1: Act = {
                   "word": "werden",
                   "lemma": "werden",
                   "pos": "verb",
-                  "meaning": "become / grow"
+                  "meaning": "grow"
                 },
                 {
                   "word": "Stunden",
@@ -894,7 +894,7 @@ export const fidelioAct1: Act = {
                   "word": "quälet",
                   "lemma": "quälen",
                   "pos": "verb",
-                  "meaning": "torments / agonizes"
+                  "meaning": "torments"
                 }
               ],
               "grammarNote": "Subordinate clause word order: reflexive verb 'sich quälet' at clause end after 'daß'."
@@ -908,13 +908,13 @@ export const fidelioAct1: Act = {
                   "word": "tut... leid",
                   "lemma": "leidtun",
                   "pos": "verb",
-                  "meaning": "causes sorrow / feel sorry for"
+                  "meaning": "feel sorry for"
                 },
                 {
                   "word": "um ihn",
                   "lemma": "er",
                   "pos": "pronoun",
-                  "meaning": "about/for him"
+                  "meaning": "for him"
                 }
               ],
               "grammarNote": "'es tut mir leid um jemanden' is the standard idiom meaning 'I feel sorry for someone' (literally: 'it does to me sorrow about him')."
@@ -960,7 +960,7 @@ export const fidelioAct1: Act = {
                   "word": "Gewinn",
                   "lemma": "Gewinn",
                   "pos": "noun",
-                  "meaning": "gain / profit / prize"
+                  "meaning": "reward"
                 }
               ]
             }
@@ -1003,7 +1003,7 @@ export const fidelioAct1: Act = {
                   "word": "fängt... an",
                   "lemma": "anfangen",
                   "pos": "verb",
-                  "meaning": "begins / starts"
+                  "meaning": "starts"
                 }
               ],
               "grammarNote": "Separable verb 'anfangen'."
@@ -1050,7 +1050,7 @@ export const fidelioAct1: Act = {
                   "word": "heute noch",
                   "lemma": "heute",
                   "pos": "adverb",
-                  "meaning": "this very day / still today"
+                  "meaning": "this very day"
                 },
                 {
                   "word": "ja",
@@ -1078,13 +1078,13 @@ export const fidelioAct1: Act = {
                   "word": "O weh",
                   "lemma": "o weh",
                   "pos": "interjection",
-                  "meaning": "alas / o woe"
+                  "meaning": "oh no"
                 },
                 {
                   "word": "verbittert",
                   "lemma": "verbittern",
                   "pos": "verb",
-                  "meaning": "embitters / sours"
+                  "meaning": "embitters"
                 }
               ]
             }
@@ -1132,7 +1132,7 @@ export const fidelioAct1: Act = {
                   "word": "wahrhaftig",
                   "lemma": "wahrhaftig",
                   "pos": "adverb",
-                  "meaning": "truly / genuinely"
+                  "meaning": "truly"
                 },
                 {
                   "word": "von Stein",
@@ -1144,7 +1144,7 @@ export const fidelioAct1: Act = {
                   "word": "doch",
                   "lemma": "doch",
                   "pos": "particle",
-                  "meaning": "really / surely (emphasis)"
+                  "meaning": "really (emphasis)"
                 }
               ]
             },
@@ -1157,19 +1157,19 @@ export const fidelioAct1: Act = {
                   "word": "Wünschen",
                   "lemma": "Wünschen",
                   "pos": "noun",
-                  "meaning": "wishing / desire"
+                  "meaning": "wishing"
                 },
                 {
                   "word": "Bitten",
                   "lemma": "Bitten",
                   "pos": "noun",
-                  "meaning": "pleading / supplication"
+                  "meaning": "pleading"
                 },
                 {
                   "word": "geht... ein",
                   "lemma": "eingehen",
                   "pos": "verb",
-                  "meaning": "penetrates / finds acceptance"
+                  "meaning": "gets through"
                 }
               ],
               "grammarNote": "'eingehen' is used idiomatically here meaning 'to register / be accepted / get through to someone'."
@@ -1192,7 +1192,7 @@ export const fidelioAct1: Act = {
                   "word": "hart",
                   "lemma": "hart",
                   "pos": "adjective",
-                  "meaning": "hard / severe / strict"
+                  "meaning": "harsh"
                 },
                 {
                   "word": "ja",
@@ -1212,13 +1212,13 @@ export const fidelioAct1: Act = {
                   "word": "mindesten",
                   "lemma": "mindeste",
                   "pos": "adjective",
-                  "meaning": "slightest / least"
+                  "meaning": "slightest"
                 },
                 {
                   "word": "Schein",
                   "lemma": "Schein",
                   "pos": "noun",
-                  "meaning": "semblance / glimmer / appearance"
+                  "meaning": "glimmer"
                 }
               ]
             }
@@ -1244,7 +1244,7 @@ export const fidelioAct1: Act = {
                   "word": "bekehren",
                   "lemma": "bekehren",
                   "pos": "verb",
-                  "meaning": "reform / relent / change one's mind"
+                  "meaning": "change your mind"
                 }
               ],
               "grammarNote": "Reflexive verb 'sich bekehren'."
@@ -1258,7 +1258,7 @@ export const fidelioAct1: Act = {
                   "word": "meinst",
                   "lemma": "meinen",
                   "pos": "verb",
-                  "meaning": "think / reckon"
+                  "meaning": "say"
                 }
               ]
             }
@@ -1284,7 +1284,7 @@ export const fidelioAct1: Act = {
                   "word": "geh'n",
                   "lemma": "gehen",
                   "pos": "verb",
-                  "meaning": "go / leave"
+                  "meaning": "go"
                 }
               ]
             }
@@ -1323,7 +1323,7 @@ export const fidelioAct1: Act = {
                   "word": "wehren",
                   "lemma": "wehren",
                   "pos": "verb",
-                  "meaning": "prevent / forbid"
+                  "meaning": "forbid"
                 }
               ],
               "grammarNote": "Dative construction: 'jemandem etwas wehren' (to forbid someone something)."
@@ -1358,7 +1358,7 @@ export const fidelioAct1: Act = {
                   "word": "bleibe... steh'n",
                   "lemma": "stehenbleiben",
                   "pos": "verb",
-                  "meaning": "stay standing / remain"
+                  "meaning": "stay standing"
                 }
               ]
             }
@@ -1384,7 +1384,7 @@ export const fidelioAct1: Act = {
                   "word": "doch",
                   "lemma": "doch",
                   "pos": "particle",
-                  "meaning": "yet / surely (reproach)"
+                  "meaning": "yet (reproach)"
                 }
               ]
             }
@@ -1438,20 +1438,20 @@ export const fidelioAct1: Act = {
                   "word": "Zum Henker",
                   "lemma": "Henker",
                   "pos": "noun",
-                  "meaning": "to the devil / hangman",
+                  "meaning": "damn (lit. to the hangman)",
                   "notes": "Mild historical oath; Henker = hangman/executioner."
                 },
                 {
                   "word": "ewige",
                   "lemma": "ewig",
                   "pos": "adjective",
-                  "meaning": "eternal / perpetual"
+                  "meaning": "endless"
                 },
                 {
                   "word": "Pochen",
                   "lemma": "Pochen",
                   "pos": "noun",
-                  "meaning": "knocking / pounding"
+                  "meaning": "knocking"
                 }
               ],
               "grammarNote": "Exclamatory oath: 'Zum Henker!' stands for 'Dammit!' or 'Deuce take it!'."
@@ -1472,19 +1472,19 @@ export const fidelioAct1: Act = {
                   "word": "endlich",
                   "lemma": "endlich",
                   "pos": "adverb",
-                  "meaning": "finally / at last"
+                  "meaning": "finally"
                 },
                 {
                   "word": "befreit",
                   "lemma": "befreien",
                   "pos": "verb",
-                  "meaning": "freed / liberated"
+                  "meaning": "freed"
                 },
                 {
                   "word": "doch",
                   "lemma": "doch",
                   "pos": "particle",
-                  "meaning": "after all / finally (relief)"
+                  "meaning": "after all (relief)"
                 }
               ]
             },
@@ -1503,7 +1503,7 @@ export const fidelioAct1: Act = {
                   "word": "Klang",
                   "lemma": "Klang",
                   "pos": "noun",
-                  "meaning": "sound / chime"
+                  "meaning": "sound"
                 }
               ]
             },
@@ -1516,13 +1516,13 @@ export const fidelioAct1: Act = {
                   "word": "zu Tode",
                   "lemma": "Tod",
                   "pos": "noun",
-                  "meaning": "unto death / dreadfully"
+                  "meaning": "to death"
                 },
                 {
                   "word": "bang",
                   "lemma": "bange",
                   "pos": "adjective",
-                  "meaning": "frightened / anxious"
+                  "meaning": "anxious"
                 }
               ],
               "grammarNote": "'jemandem wird zu Tode bang' is an idiom meaning 'to be scared half to death' (literally: 'to me it became fearful unto death')."
@@ -1543,14 +1543,14 @@ export const fidelioAct1: Act = {
                   "word": "ward",
                   "lemma": "werden",
                   "pos": "verb",
-                  "meaning": "became / grew",
+                  "meaning": "became",
                   "notes": "Archaic past tense form of werden."
                 },
                 {
                   "word": "im Ernste",
                   "lemma": "Ernst",
                   "pos": "noun",
-                  "meaning": "in earnest / genuinely"
+                  "meaning": "in earnest"
                 },
                 {
                   "word": "schon",
@@ -1599,13 +1599,13 @@ export const fidelioAct1: Act = {
                   "word": "arme",
                   "lemma": "arm",
                   "pos": "adjective",
-                  "meaning": "poor / arms"
+                  "meaning": "poor"
                 },
                 {
                   "word": "dauert",
                   "lemma": "dauert",
                   "pos": "verb",
-                  "meaning": "grieves / moves to pity"
+                  "meaning": "moves to pity"
                 },
                 {
                   "word": "mich",
@@ -1758,7 +1758,7 @@ export const fidelioAct1: Act = {
                   "word": "dürfte",
                   "lemma": "dürfen",
                   "pos": "verb",
-                  "meaning": "should"
+                  "meaning": "might be allowed to"
                 },
                 {
                   "word": "Mann",
@@ -1776,7 +1776,7 @@ export const fidelioAct1: Act = {
                   "word": "nennen",
                   "lemma": "nennen",
                   "pos": "verb",
-                  "meaning": "to call / name"
+                  "meaning": "to call"
                 }
               ],
               "grammarNote": "Double accusative construction with 'nennen': 'Mann' (predicate accusative) and 'dich' (direct object)."
@@ -1790,26 +1790,26 @@ export const fidelioAct1: Act = {
                   "word": "Mädchen",
                   "lemma": "Mädchen",
                   "pos": "noun",
-                  "meaning": "Girls"
+                  "meaning": "girl"
                 },
                 {
                   "word": "darf",
                   "lemma": "dürfen",
                   "pos": "verb",
-                  "meaning": "is permitted / may"
+                  "meaning": "is allowed"
                 },
                 {
                   "word": "was es meint",
                   "lemma": "meinen",
                   "pos": "verb",
-                  "meaning": "what she thinks/means",
+                  "meaning": "what she means",
                   "notes": "Grammatical agreement: 'es' refers to neuter 'das Mädchen'."
                 },
                 {
                   "word": "ja",
                   "lemma": "ja",
                   "pos": "particle",
-                  "meaning": "as you know / after all (modal)"
+                  "meaning": "after all (modal)"
                 }
               ]
             },
@@ -1822,13 +1822,13 @@ export const fidelioAct1: Act = {
                   "word": "zur Hälfte",
                   "lemma": "Hälfte",
                   "pos": "noun",
-                  "meaning": "by half / halfway"
+                  "meaning": "halfway"
                 },
                 {
                   "word": "bekennen",
                   "lemma": "bekennen",
                   "pos": "verb",
-                  "meaning": "to confess / acknowledge"
+                  "meaning": "to confess"
                 },
                 {
                   "word": "nur",
@@ -1853,7 +1853,7 @@ export const fidelioAct1: Act = {
                   "word": "wenn",
                   "lemma": "wenn",
                   "pos": "conjunction",
-                  "meaning": "once / when"
+                  "meaning": "once"
                 },
                 {
                   "word": "ich",
@@ -1883,8 +1883,8 @@ export const fidelioAct1: Act = {
                 {
                   "word": "ob",
                   "lemma": "ob",
-                  "pos": "conjunction",
-                  "meaning": "whether / if"
+                  "pos": "preposition",
+                  "meaning": "over (archaic)"
                 },
                 {
                   "word": "einem",
@@ -2010,7 +2010,7 @@ export const fidelioAct1: Act = {
                   "word": "Lust",
                   "lemma": "Lust",
                   "pos": "noun",
-                  "meaning": "delight / joy / desire"
+                  "meaning": "joy"
                 }
               ]
             },
@@ -2035,7 +2035,7 @@ export const fidelioAct1: Act = {
                   "word": "will",
                   "lemma": "wollen",
                   "pos": "verb",
-                  "meaning": "am going to / want to"
+                  "meaning": "am going to"
                 },
                 {
                   "word": "ich",
@@ -2047,7 +2047,7 @@ export const fidelioAct1: Act = {
                   "word": "werden",
                   "lemma": "werden",
                   "pos": "verb",
-                  "meaning": "will"
+                  "meaning": "to become"
                 }
               ]
             },
@@ -2060,7 +2060,7 @@ export const fidelioAct1: Act = {
                   "word": "Ruhe",
                   "lemma": "Ruhe",
                   "pos": "noun",
-                  "meaning": "tranquility / peace"
+                  "meaning": "peace"
                 },
                 {
                   "word": "stiller Häuslichkeit",
@@ -2190,7 +2190,7 @@ export const fidelioAct1: Act = {
                   "word": "Arbeit",
                   "lemma": "Arbeit",
                   "pos": "noun",
-                  "meaning": "work / labor"
+                  "meaning": "work"
                 },
                 {
                   "word": "abgetan",
@@ -2338,7 +2338,7 @@ export const fidelioAct1: Act = {
                   "word": "Lust",
                   "lemma": "Lust",
                   "pos": "noun",
-                  "meaning": "delight / joy / desire"
+                  "meaning": "joy"
                 }
               ]
             },
@@ -2363,7 +2363,7 @@ export const fidelioAct1: Act = {
                   "word": "will",
                   "lemma": "wollen",
                   "pos": "verb",
-                  "meaning": "am going to / want to"
+                  "meaning": "am going to"
                 },
                 {
                   "word": "ich",
@@ -2375,7 +2375,7 @@ export const fidelioAct1: Act = {
                   "word": "werden",
                   "lemma": "werden",
                   "pos": "verb",
-                  "meaning": "will"
+                  "meaning": "to become"
                 }
               ]
             }
@@ -2435,7 +2435,7 @@ export const fidelioAct1: Act = {
                   "word": "Da",
                   "lemma": "da",
                   "pos": "adverb",
-                  "meaning": "there / since"
+                  "meaning": "there"
                 },
                 {
                   "word": "ist",
@@ -2447,7 +2447,7 @@ export const fidelioAct1: Act = {
                   "word": "ja",
                   "lemma": "ja",
                   "pos": "particle",
-                  "meaning": "indeed / look! (discovery)"
+                  "meaning": "look! (discovery)"
                 }
               ]
             }
@@ -2475,7 +2475,7 @@ export const fidelioAct1: Act = {
                   "word": "aufgeladen",
                   "lemma": "aufladen",
                   "pos": "verb",
-                  "meaning": "charged"
+                  "meaning": "loaded up"
                 },
                 {
                   "word": "dir",
@@ -2637,13 +2637,13 @@ export const fidelioAct1: Act = {
                   "word": "Gewiß",
                   "lemma": "gewiß",
                   "pos": "adjective",
-                  "meaning": "certain / sure"
+                  "meaning": "certainly"
                 },
                 {
                   "word": "recht",
                   "lemma": "recht",
-                  "pos": "verb",
-                  "meaning": "right / quite"
+                  "pos": "adverb",
+                  "meaning": "quite"
                 },
                 {
                   "word": "gut",
@@ -2739,7 +2739,7 @@ export const fidelioAct1: Act = {
                   "word": "wegen",
                   "lemma": "wegen",
                   "pos": "preposition",
-                  "meaning": "on-account-of / because-of"
+                  "meaning": "on account of"
                 }
               ]
             }
@@ -2879,7 +2879,7 @@ export const fidelioAct1: Act = {
                   "word": "glaubt",
                   "lemma": "glauben",
                   "pos": "verb",
-                  "meaning": "believes"
+                  "meaning": "believe"
                 },
                 {
                   "word": "nicht",
@@ -2967,7 +2967,7 @@ export const fidelioAct1: Act = {
                   "word": "wunderbar",
                   "lemma": "wunderbar",
                   "pos": "adjective",
-                  "meaning": "wondrous / strange / marvelous"
+                  "meaning": "wondrous"
                 }
               ],
               "grammarNote": "Impersonal dative construction: 'Mir ist [adjective]' (I feel...)."
@@ -2981,7 +2981,7 @@ export const fidelioAct1: Act = {
                   "word": "engt... ein",
                   "lemma": "einengen",
                   "pos": "verb",
-                  "meaning": "constricts / tightens around"
+                  "meaning": "constricts"
                 },
                 {
                   "word": "das Herz",
@@ -3026,7 +3026,7 @@ export const fidelioAct1: Act = {
                   "word": "werde",
                   "lemma": "werden",
                   "pos": "verb",
-                  "meaning": "shall / will"
+                  "meaning": "will"
                 },
                 {
                   "word": "glücklich",
@@ -3061,7 +3061,7 @@ export const fidelioAct1: Act = {
                   "word": "groß",
                   "lemma": "groß",
                   "pos": "adjective",
-                  "meaning": "great / large"
+                  "meaning": "great"
                 },
                 {
                   "word": "ist",
@@ -3079,7 +3079,7 @@ export const fidelioAct1: Act = {
                   "word": "Gefahr",
                   "lemma": "Gefahr",
                   "pos": "noun",
-                  "meaning": "danger / peril"
+                  "meaning": "danger"
                 }
               ]
             },
@@ -3136,7 +3136,7 @@ export const fidelioAct1: Act = {
                   "word": "namenlose",
                   "lemma": "namenlos",
                   "pos": "adjective",
-                  "meaning": "nameless / unutterable"
+                  "meaning": "unspeakable"
                 },
                 {
                   "word": "Pein",
@@ -3201,7 +3201,7 @@ export const fidelioAct1: Act = {
                   "word": "wird",
                   "lemma": "werden",
                   "pos": "verb",
-                  "meaning": "becomes / will be"
+                  "meaning": "will be"
                 },
                 {
                   "word": "dein",
@@ -3257,7 +3257,7 @@ export const fidelioAct1: Act = {
                   "word": "werden",
                   "lemma": "werden",
                   "pos": "verb",
-                  "meaning": "to become"
+                  "meaning": "will"
                 },
                 {
                   "word": "glücklich",
@@ -3424,7 +3424,7 @@ export const fidelioAct1: Act = {
                   "word": "weißt",
                   "lemma": "wissen",
                   "pos": "verb",
-                  "meaning": "knowest"
+                  "meaning": "know"
                 },
                 {
                   "word": "du",
@@ -3527,7 +3527,7 @@ export const fidelioAct1: Act = {
                   "word": "einer",
                   "lemma": "ein",
                   "pos": "verb",
-                  "meaning": "of-a / to-a"
+                  "meaning": "a (dat.)"
                 },
                 {
                   "word": "auch",
@@ -3582,7 +3582,7 @@ export const fidelioAct1: Act = {
                   "word": "beineben",
                   "lemma": "beineben",
                   "pos": "adverb",
-                  "meaning": "at hand / beside it / on the side",
+                  "meaning": "on the side",
                   "notes": "Archaic adverb: 'daneben / zur Hand'."
                 }
               ],
@@ -3597,7 +3597,7 @@ export const fidelioAct1: Act = {
                   "word": "ganz",
                   "lemma": "ganz",
                   "pos": "adverb",
-                  "meaning": "entirely / fully"
+                  "meaning": "completely"
                 }
               ]
             },
@@ -3610,13 +3610,13 @@ export const fidelioAct1: Act = {
                   "word": "schleppt... fort",
                   "lemma": "fortschleppen",
                   "pos": "verb",
-                  "meaning": "drags onward / trudges on"
+                  "meaning": "drags along"
                 },
                 {
                   "word": "traurig",
                   "lemma": "traurig",
                   "pos": "adverb",
-                  "meaning": "sadly / drearily"
+                  "meaning": "sadly"
                 }
               ],
               "grammarNote": "Reflexive separable verb 'sich fortschleppen'."
@@ -3630,7 +3630,7 @@ export const fidelioAct1: Act = {
                   "word": "Kummer",
                   "lemma": "kummer",
                   "pos": "noun",
-                  "meaning": "sorrow / grief"
+                  "meaning": "trouble"
                 },
                 {
                   "word": "stellt",
@@ -3667,13 +3667,13 @@ export const fidelioAct1: Act = {
                   "word": "Taschen",
                   "lemma": "Tasche",
                   "pos": "noun",
-                  "meaning": "Bags"
+                  "meaning": "pockets"
                 },
                 {
                   "word": "klingelt",
                   "lemma": "klingeln",
                   "pos": "verb",
-                  "meaning": "clinks / jingles"
+                  "meaning": "jingles"
                 },
                 {
                   "word": "rollt",
@@ -3685,7 +3685,7 @@ export const fidelioAct1: Act = {
                   "word": "Doch",
                   "lemma": "doch",
                   "pos": "conjunction",
-                  "meaning": "but / yet"
+                  "meaning": "but"
                 }
               ],
               "grammarNote": "Onomatopoeic coins jingling in pockets."
@@ -3723,8 +3723,8 @@ export const fidelioAct1: Act = {
                 {
                   "word": "Macht",
                   "lemma": "machen",
-                  "pos": "verb",
-                  "meaning": "makes / does"
+                  "pos": "noun",
+                  "meaning": "power"
                 },
                 {
                   "word": "und",
@@ -3755,7 +3755,7 @@ export const fidelioAct1: Act = {
                   "word": "stillet",
                   "lemma": "stillen",
                   "pos": "verb",
-                  "meaning": "satisfies / stills"
+                  "meaning": "satisfies"
                 },
                 {
                   "word": "kühnste Verlangen",
@@ -3774,13 +3774,13 @@ export const fidelioAct1: Act = {
                   "word": "Knecht",
                   "lemma": "Knecht",
                   "pos": "noun",
-                  "meaning": "hired hand / servant"
+                  "meaning": "hired hand"
                 },
                 {
                   "word": "für Sold",
                   "lemma": "Sold",
                   "pos": "noun",
-                  "meaning": "for soldier's pay / wages"
+                  "meaning": "for pay"
                 }
               ]
             },
@@ -3972,7 +3972,7 @@ export const fidelioAct1: Act = {
                   "word": "nach",
                   "lemma": "nach",
                   "pos": "preposition",
-                  "meaning": "after / to"
+                  "meaning": "after"
                 },
                 {
                   "word": "sein",
@@ -4009,7 +4009,7 @@ export const fidelioAct1: Act = {
                   "word": "Zufall",
                   "lemma": "zufall",
                   "pos": "noun",
-                  "meaning": "chance / fortune"
+                  "meaning": "fortune"
                 },
                 {
                   "word": "euch",
@@ -4065,7 +4065,7 @@ export const fidelioAct1: Act = {
                   "word": "Liebchen",
                   "lemma": "liebchen",
                   "pos": "noun",
-                  "meaning": "sweetheart / darling"
+                  "meaning": "sweetheart"
                 },
                 {
                   "word": "im",
@@ -4108,7 +4108,7 @@ export const fidelioAct1: Act = {
                   "word": "viel",
                   "lemma": "viel",
                   "pos": "adverb",
-                  "meaning": "much / a lot"
+                  "meaning": "many"
                 },
                 {
                   "word": "Jahre",
@@ -4127,13 +4127,13 @@ export const fidelioAct1: Act = {
                   "word": "Knecht",
                   "lemma": "Knecht",
                   "pos": "noun",
-                  "meaning": "hired hand / servant"
+                  "meaning": "hired hand"
                 },
                 {
                   "word": "für Sold",
                   "lemma": "Sold",
                   "pos": "noun",
-                  "meaning": "for soldier's pay / wages"
+                  "meaning": "for pay"
                 }
               ]
             },
@@ -4184,7 +4184,7 @@ export const fidelioAct1: Act = {
                   "word": "leicht",
                   "lemma": "leicht",
                   "pos": "adjective",
-                  "meaning": "light / easy"
+                  "meaning": "easily"
                 },
                 {
                   "word": "sagen",
@@ -4257,8 +4257,8 @@ export const fidelioAct1: Act = {
                 {
                   "word": "Freilich",
                   "lemma": "freilich",
-                  "pos": "noun",
-                  "meaning": "admittedly / to be sure"
+                  "pos": "adverb",
+                  "meaning": "admittedly"
                 },
                 {
                   "word": "gibt",
@@ -4288,7 +4288,7 @@ export const fidelioAct1: Act = {
                   "word": "wäre",
                   "lemma": "wäre",
                   "pos": "verb",
-                  "meaning": "were / would be"
+                  "meaning": "would be"
                 },
                 {
                   "word": "aber",
@@ -4318,13 +4318,13 @@ export const fidelioAct1: Act = {
                   "word": "trotz",
                   "lemma": "trotz",
                   "pos": "preposition",
-                  "meaning": "despite / in-spite-of"
+                  "meaning": "despite"
                 },
                 {
                   "word": "werde",
                   "lemma": "werden",
                   "pos": "verb",
-                  "meaning": "become / will"
+                  "meaning": "will"
                 }
               ]
             }
@@ -4356,13 +4356,13 @@ export const fidelioAct1: Act = {
                   "word": "wäre",
                   "lemma": "wäre",
                   "pos": "verb",
-                  "meaning": "were / would be"
+                  "meaning": "would be"
                 },
                 {
                   "word": "denn",
                   "lemma": "denn",
-                  "pos": "conjunction",
-                  "meaning": "for / because / then"
+                  "pos": "particle",
+                  "meaning": "then (curiosity)"
                 },
                 {
                   "word": "das",
@@ -4400,7 +4400,7 @@ export const fidelioAct1: Act = {
                   "word": "diesen",
                   "lemma": "dieser",
                   "pos": "verb",
-                  "meaning": "this (acc. / plur. dat.)"
+                  "meaning": "this (acc.)"
                 }
               ]
             },
@@ -4456,13 +4456,13 @@ export const fidelioAct1: Act = {
                   "word": "ganz",
                   "lemma": "ganz",
                   "pos": "adverb",
-                  "meaning": "quite / entirely / whole"
+                  "meaning": "completely"
                 },
                 {
                   "word": "außer",
                   "lemma": "außer",
                   "pos": "preposition",
-                  "meaning": "except / outside"
+                  "meaning": "out of"
                 },
                 {
                   "word": "Warum",
@@ -4561,7 +4561,7 @@ export const fidelioAct1: Act = {
                   "word": "weißt",
                   "lemma": "wissen",
                   "pos": "verb",
-                  "meaning": "knowest"
+                  "meaning": "know"
                 },
                 {
                   "word": "doch",
@@ -4622,7 +4622,7 @@ export const fidelioAct1: Act = {
                   "word": "lassen",
                   "lemma": "lassen",
                   "pos": "verb",
-                  "meaning": "to let / leave"
+                  "meaning": "to let"
                 },
                 {
                   "word": "gibt",
@@ -4689,7 +4689,7 @@ export const fidelioAct1: Act = {
                   "word": "ganz",
                   "lemma": "ganz",
                   "pos": "adverb",
-                  "meaning": "quite / entirely / whole"
+                  "meaning": "completely"
                 }
               ]
             }
@@ -4829,7 +4829,7 @@ export const fidelioAct1: Act = {
                   "word": "über",
                   "lemma": "über",
                   "pos": "preposition",
-                  "meaning": "over / about"
+                  "meaning": "over"
                 },
                 {
                   "word": "zwei",
@@ -4867,7 +4867,7 @@ export const fidelioAct1: Act = {
                   "word": "sagt",
                   "lemma": "sagen",
                   "pos": "verb",
-                  "meaning": "says"
+                  "meaning": "say"
                 },
                 {
                   "word": "Ihr",
@@ -4943,7 +4943,7 @@ export const fidelioAct1: Act = {
                   "word": "dauern",
                   "lemma": "dauern",
                   "pos": "verb",
-                  "meaning": "to last / endure"
+                  "meaning": "to last"
                 }
               ]
             }
@@ -4988,14 +4988,14 @@ export const fidelioAct1: Act = {
                 {
                   "word": "Lieber",
                   "lemma": "lieb",
-                  "pos": "adverb",
-                  "meaning": "rather / dearer"
+                  "pos": "adjective",
+                  "meaning": "dear"
                 },
                 {
                   "word": "Himmel",
                   "lemma": "Himmel",
                   "pos": "noun",
-                  "meaning": "heaven / sky"
+                  "meaning": "heaven"
                 },
                 {
                   "word": "Wie",
@@ -5019,7 +5019,7 @@ export const fidelioAct1: Act = {
                   "word": "denn",
                   "lemma": "denn",
                   "pos": "particle",
-                  "meaning": "then / ever (in questions)"
+                  "meaning": "ever (in questions)"
                 }
               ],
               "grammarNote": "Modal 'denn' softens or sharpens a question with surprise or curiosity."
@@ -5095,7 +5095,7 @@ export const fidelioAct1: Act = {
                   "word": "machen",
                   "lemma": "machen",
                   "pos": "verb",
-                  "meaning": "to make / do"
+                  "meaning": "to make"
                 },
                 {
                   "word": "Jetzt",
@@ -5119,7 +5119,7 @@ export const fidelioAct1: Act = {
                   "word": "als",
                   "lemma": "als",
                   "pos": "conjunction",
-                  "meaning": "as / than / when"
+                  "meaning": "than"
                 },
                 {
                   "word": "Brot",
@@ -5137,7 +5137,7 @@ export const fidelioAct1: Act = {
                   "word": "eine",
                   "lemma": "ein",
                   "pos": "verb",
-                  "meaning": "a / an (fem.)"
+                  "meaning": "a (fem.)"
                 },
                 {
                   "word": "Licht",
@@ -5174,8 +5174,8 @@ export const fidelioAct1: Act = {
                 {
                   "word": "lieber",
                   "lemma": "lieb",
-                  "pos": "adverb",
-                  "meaning": "rather / dearer"
+                  "pos": "adjective",
+                  "meaning": "dear"
                 },
                 {
                   "word": "Vater",
@@ -5245,7 +5245,7 @@ export const fidelioAct1: Act = {
                   "word": "Kraft",
                   "lemma": "Kraft",
                   "pos": "noun",
-                  "meaning": "strength / power"
+                  "meaning": "strength"
                 },
                 {
                   "word": "denn",
@@ -5337,7 +5337,7 @@ export const fidelioAct1: Act = {
                   "word": "hart",
                   "lemma": "hart",
                   "pos": "adjective",
-                  "meaning": "hard / severe"
+                  "meaning": "hard"
                 }
               ]
             },
@@ -5451,7 +5451,7 @@ export const fidelioAct1: Act = {
                   "word": "wagen",
                   "lemma": "wagen",
                   "pos": "verb",
-                  "meaning": "to dare / venture / wagon"
+                  "meaning": "to venture"
                 }
               ]
             },
@@ -5476,7 +5476,7 @@ export const fidelioAct1: Act = {
                   "word": "Lohn",
                   "lemma": "Lohn",
                   "pos": "noun",
-                  "meaning": "reward / wages"
+                  "meaning": "reward"
                 }
               ]
             },
@@ -5526,13 +5526,13 @@ export const fidelioAct1: Act = {
                   "word": "Leiden",
                   "lemma": "Leiden",
                   "pos": "noun",
-                  "meaning": "sufferings / afflictions"
+                  "meaning": "suffering"
                 },
                 {
                   "word": "tragen",
                   "lemma": "tragen",
                   "pos": "verb",
-                  "meaning": "to carry / bear"
+                  "meaning": "to bear"
                 }
               ]
             }
@@ -5583,7 +5583,7 @@ export const fidelioAct1: Act = {
                   "word": "Schmerz",
                   "lemma": "Schmerz",
                   "pos": "noun",
-                  "meaning": "pain / sorrow"
+                  "meaning": "pain"
                 }
               ]
             },
@@ -5602,7 +5602,7 @@ export const fidelioAct1: Act = {
                   "word": "diesen",
                   "lemma": "dieser",
                   "pos": "verb",
-                  "meaning": "this (acc. / plur. dat.)"
+                  "meaning": "these (dat. pl.)"
                 },
                 {
                   "word": "Grüften",
@@ -5703,7 +5703,7 @@ export const fidelioAct1: Act = {
                   "word": "wirst",
                   "lemma": "werden",
                   "pos": "verb",
-                  "meaning": "become / will"
+                  "meaning": "will"
                 },
                 {
                   "word": "dein",
@@ -5721,7 +5721,7 @@ export const fidelioAct1: Act = {
                   "word": "ganz",
                   "lemma": "ganz",
                   "pos": "adverb",
-                  "meaning": "quite / entirely / whole"
+                  "meaning": "completely"
                 }
               ]
             }
@@ -5827,8 +5827,8 @@ export const fidelioAct1: Act = {
                 {
                   "word": "Macht",
                   "lemma": "machen",
-                  "pos": "verb",
-                  "meaning": "makes / does"
+                  "pos": "noun",
+                  "meaning": "power"
                 },
                 {
                   "word": "ist",
@@ -5871,7 +5871,7 @@ export const fidelioAct1: Act = {
                   "word": "werden",
                   "lemma": "werden",
                   "pos": "verb",
-                  "meaning": "to become"
+                  "meaning": "will"
                 },
                 {
                   "word": "glücklich",
@@ -6003,7 +6003,7 @@ export const fidelioAct1: Act = {
                   "word": "soll",
                   "lemma": "sollen",
                   "pos": "verb",
-                  "meaning": "shall / is to"
+                  "meaning": "must"
                 }
               ]
             },
@@ -6079,7 +6079,7 @@ export const fidelioAct1: Act = {
                   "word": "nur",
                   "lemma": "nur",
                   "pos": "particle",
-                  "meaning": "even / just"
+                  "meaning": "even"
                 }
               ]
             }
@@ -6099,7 +6099,7 @@ export const fidelioAct1: Act = {
                   "word": "bitt'",
                   "lemma": "bitten",
                   "pos": "verb",
-                  "meaning": "please'"
+                  "meaning": "ask"
                 },
                 {
                   "word": "ihn",
@@ -6123,8 +6123,8 @@ export const fidelioAct1: Act = {
                 {
                   "word": "in kurzem",
                   "lemma": "kurz",
-                  "pos": "verb",
-                  "meaning": "shortly / soon"
+                  "pos": "adverb",
+                  "meaning": "soon"
                 }
               ]
             }
@@ -6272,13 +6272,13 @@ export const fidelioAct1: Act = {
                   "word": "Ach",
                   "lemma": "ach",
                   "pos": "interjection",
-                  "meaning": "ah / alas"
+                  "meaning": "oh"
                 },
                 {
                   "word": "lieber",
                   "lemma": "lieb",
-                  "pos": "adverb",
-                  "meaning": "rather / dearer"
+                  "pos": "adjective",
+                  "meaning": "dear"
                 },
                 {
                   "word": "Vater",
@@ -6359,7 +6359,7 @@ export const fidelioAct1: Act = {
                   "word": "Hut",
                   "lemma": "hut",
                   "pos": "noun",
-                  "meaning": "guard / care"
+                  "meaning": "guard"
                 },
                 {
                   "word": "dann",
@@ -6416,7 +6416,7 @@ export const fidelioAct1: Act = {
                   "word": "welche",
                   "lemma": "welch",
                   "pos": "verb",
-                  "meaning": "which / what"
+                  "meaning": "what"
                 }
               ]
             },
@@ -6561,7 +6561,7 @@ export const fidelioAct1: Act = {
                   "word": "süßen",
                   "lemma": "süß",
                   "pos": "adjective",
-                  "meaning": "sweet (acc./dat.)"
+                  "meaning": "sweet (dat. pl.)"
                 }
               ]
             }
@@ -6702,7 +6702,7 @@ export const fidelioAct1: Act = {
                   "word": "Depeschen",
                   "lemma": "Depesche",
                   "pos": "noun",
-                  "meaning": "dispatches / urgent letters"
+                  "meaning": "dispatches"
                 }
               ]
             }
@@ -6772,7 +6772,7 @@ export const fidelioAct1: Act = {
                 {
                   "word": "Laß",
                   "lemma": "laß",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "let"
                 },
                 {
@@ -6804,7 +6804,7 @@ export const fidelioAct1: Act = {
                   "word": "Ihnen",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "to-them (dat.)"
+                  "meaning": "to you (formal)"
                 },
                 {
                   "word": "daß",
@@ -6866,7 +6866,7 @@ export const fidelioAct1: Act = {
                   "word": "einer",
                   "lemma": "ein",
                   "pos": "verb",
-                  "meaning": "of-a / to-a"
+                  "meaning": "an (dat. fem.)"
                 },
                 {
                   "word": "Untersuchung",
@@ -6890,7 +6890,7 @@ export const fidelioAct1: Act = {
                   "word": "Hut",
                   "lemma": "hut",
                   "pos": "noun",
-                  "meaning": "guard / care"
+                  "meaning": "guard"
                 },
                 {
                   "word": "und",
@@ -6975,13 +6975,13 @@ export const fidelioAct1: Act = {
                   "word": "Rache",
                   "lemma": "Rache",
                   "pos": "noun",
-                  "meaning": "vengeance / revenge"
+                  "meaning": "vengeance"
                 },
                 {
                   "word": "reizte",
                   "lemma": "reizte",
                   "pos": "verb",
-                  "meaning": "provoked / instigated"
+                  "meaning": "provoked"
                 },
                 {
                   "word": "Doch",
@@ -6993,7 +6993,7 @@ export const fidelioAct1: Act = {
                   "word": "Tat",
                   "lemma": "Tat",
                   "pos": "noun",
-                  "meaning": "deed / act"
+                  "meaning": "deed"
                 },
                 {
                   "word": "kann",
@@ -7011,7 +7011,7 @@ export const fidelioAct1: Act = {
                   "word": "Besorgnisse",
                   "lemma": "besorgnisse",
                   "pos": "noun",
-                  "meaning": "apprehensions / fears"
+                  "meaning": "worries"
                 }
               ]
             }
@@ -7046,7 +7046,7 @@ export const fidelioAct1: Act = {
                   "word": "Augenblick",
                   "lemma": "Augenblick",
                   "pos": "noun",
-                  "meaning": "moment / instant"
+                  "meaning": "moment"
                 }
               ]
             },
@@ -7065,7 +7065,7 @@ export const fidelioAct1: Act = {
                   "word": "kühlen",
                   "lemma": "kühlen",
                   "pos": "verb",
-                  "meaning": "cool / slake / satisfy"
+                  "meaning": "to slake"
                 }
               ],
               "grammarNote": "'seine Rache kühlen' is a classical idiom meaning 'to slake / quench one's thirst for revenge' (literally: 'to cool one's vengeance')."
@@ -7091,10 +7091,9 @@ export const fidelioAct1: Act = {
                   "word": "dein Geschick",
                   "lemma": "Geschick",
                   "pos": "noun",
-                  "meaning": "your skill"
+                  "meaning": "your fate"
                 }
-              ],
-              "grammarNote": "Putting 'dich' (you) first creates dramatic confrontation: 'You shall not be his sacrifice!'"
+              ]
             },
             {
               "id": "a1_s7_c1_l4",
@@ -7105,7 +7104,7 @@ export const fidelioAct1: Act = {
                   "word": "wühlen",
                   "lemma": "wühlen",
                   "pos": "verb",
-                  "meaning": "to burrow / dig / root"
+                  "meaning": "to plunge"
                 }
               ]
             },
@@ -7118,7 +7117,7 @@ export const fidelioAct1: Act = {
                   "word": "Wonne",
                   "lemma": "Wonne",
                   "pos": "noun",
-                  "meaning": "bliss / rapture"
+                  "meaning": "rapture"
                 },
                 {
                   "word": "großes",
@@ -7242,7 +7241,7 @@ export const fidelioAct1: Act = {
                   "word": "geworden",
                   "lemma": "werden",
                   "pos": "verb",
-                  "meaning": "become"
+                  "meaning": "granted"
                 }
               ]
             },
@@ -7279,7 +7278,7 @@ export const fidelioAct1: Act = {
                   "word": "morden",
                   "lemma": "morden",
                   "pos": "verb",
-                  "meaning": "to murder / murder"
+                  "meaning": "to murder"
                 }
               ]
             },
@@ -7323,7 +7322,7 @@ export const fidelioAct1: Act = {
                   "word": "Stahl",
                   "lemma": "Stahl",
                   "pos": "noun",
-                  "meaning": "steel / sword"
+                  "meaning": "steel"
                 },
                 {
                   "word": "in",
@@ -7449,7 +7448,7 @@ export const fidelioAct1: Act = {
                   "word": "von",
                   "lemma": "von",
                   "pos": "preposition",
-                  "meaning": "from"
+                  "meaning": "about"
                 },
                 {
                   "word": "Tod",
@@ -7568,7 +7567,7 @@ export const fidelioAct1: Act = {
                   "word": "kühlen",
                   "lemma": "kühlen",
                   "pos": "verb",
-                  "meaning": "cool / slake / satisfy"
+                  "meaning": "to slake"
                 }
               ],
               "grammarNote": "Idiom 'seine Rache kühlen' (to satisfy/slake one's vengeance)."
@@ -7637,7 +7636,7 @@ export const fidelioAct1: Act = {
                   "word": "morden",
                   "lemma": "morden",
                   "pos": "verb",
-                  "meaning": "to murder / murder"
+                  "meaning": "to murder"
                 }
               ]
             }
@@ -7669,7 +7668,7 @@ export const fidelioAct1: Act = {
                   "word": "von",
                   "lemma": "von",
                   "pos": "preposition",
-                  "meaning": "from"
+                  "meaning": "about"
                 },
                 {
                   "word": "Tod",
@@ -7776,7 +7775,7 @@ export const fidelioAct1: Act = {
                   "word": "kühlen",
                   "lemma": "kühlen",
                   "pos": "verb",
-                  "meaning": "cool / slake / satisfy"
+                  "meaning": "to slake"
                 }
               ],
               "grammarNote": "Idiom 'seine Rache kühlen' (to satisfy/slake one's vengeance)."
@@ -7802,10 +7801,9 @@ export const fidelioAct1: Act = {
                   "word": "dein Geschick",
                   "lemma": "Geschick",
                   "pos": "noun",
-                  "meaning": "your skill"
+                  "meaning": "your fate"
                 }
-              ],
-              "grammarNote": "Putting 'dich' (you) first creates dramatic confrontation: 'You shall not be his sacrifice!'"
+              ]
             },
             {
               "id": "a1_s7_c5_l4",
@@ -7853,7 +7851,7 @@ export const fidelioAct1: Act = {
                   "word": "sogleich",
                   "lemma": "sogleich",
                   "pos": "adverb",
-                  "meaning": "at once / immediately"
+                  "meaning": "at once"
                 },
                 {
                   "word": "den",
@@ -7902,19 +7900,19 @@ export const fidelioAct1: Act = {
                   "word": "einen",
                   "lemma": "ein",
                   "pos": "verb",
-                  "meaning": "a / an (masc. acc.)"
+                  "meaning": "a (masc. acc.)"
                 },
                 {
                   "word": "Wagen",
                   "lemma": "wagen",
-                  "pos": "verb",
-                  "meaning": "to dare / venture / wagon"
+                  "pos": "noun",
+                  "meaning": "carriage"
                 },
                 {
                   "word": "augenblicklich",
                   "lemma": "augenblicklich",
                   "pos": "adverb",
-                  "meaning": "instantly / immediately"
+                  "meaning": "immediately"
                 },
                 {
                   "word": "durch",
@@ -7951,7 +7949,7 @@ export const fidelioAct1: Act = {
                   "word": "Augenblicklich",
                   "lemma": "augenblicklich",
                   "pos": "adverb",
-                  "meaning": "instantly / immediately"
+                  "meaning": "immediately"
                 },
                 {
                   "word": "Ich",
@@ -8002,7 +8000,7 @@ export const fidelioAct1: Act = {
                   "word": "Herr",
                   "lemma": "Herr",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "sir"
                 }
               ]
             }
@@ -8037,7 +8035,7 @@ export const fidelioAct1: Act = {
                   "word": "Eile haben",
                   "lemma": "Eile",
                   "pos": "noun",
-                  "meaning": "to be urgent / pressing"
+                  "meaning": "to be urgent"
                 }
               ],
               "grammarNote": "'es hat Eile' is an idiom meaning 'there is no time to lose' or 'it is of the essence' (literally: 'it has haste')."
@@ -8051,13 +8049,13 @@ export const fidelioAct1: Act = {
                   "word": "Glück",
                   "lemma": "Glück",
                   "pos": "noun",
-                  "meaning": "fortune / luck"
+                  "meaning": "fortune"
                 },
                 {
                   "word": "zu Teile werden",
                   "lemma": "zuteilwerden",
                   "pos": "verb",
-                  "meaning": "to fall to someone's lot / be granted"
+                  "meaning": "to come one's way"
                 }
               ],
               "grammarNote": "'jemandem zuteilwerden' is an idiom meaning 'to fall to one's lot / be bestowed upon someone'."
@@ -8131,7 +8129,7 @@ export const fidelioAct1: Act = {
                   "word": "sagt",
                   "lemma": "sagen",
                   "pos": "verb",
-                  "meaning": "says"
+                  "meaning": "tell"
                 },
                 {
                   "word": "doch",
@@ -8264,7 +8262,7 @@ export const fidelioAct1: Act = {
                   "word": "soll",
                   "lemma": "sollen",
                   "pos": "verb",
-                  "meaning": "shall / is to"
+                  "meaning": "am supposed to"
                 },
                 {
                   "word": "ich",
@@ -8290,7 +8288,7 @@ export const fidelioAct1: Act = {
                   "word": "Morden",
                   "lemma": "morden",
                   "pos": "verb",
-                  "meaning": "to murder / murder!"
+                  "meaning": "murder!"
                 }
               ]
             }
@@ -8367,7 +8365,7 @@ export const fidelioAct1: Act = {
                   "word": "bebst",
                   "lemma": "beben",
                   "pos": "verb",
-                  "meaning": "quakest"
+                  "meaning": "tremble"
                 },
                 {
                   "word": "Bist",
@@ -8404,13 +8402,13 @@ export const fidelioAct1: Act = {
                   "word": "dürfen",
                   "lemma": "dürfen",
                   "pos": "verb",
-                  "meaning": "may / to be permitted"
+                  "meaning": "must"
                 },
                 {
                   "word": "gar",
                   "lemma": "gar",
                   "pos": "adverb",
-                  "meaning": "at all / even"
+                  "meaning": "at all"
                 },
                 {
                   "word": "nicht",
@@ -8461,7 +8459,7 @@ export const fidelioAct1: Act = {
                   "word": "schnell",
                   "lemma": "schnell",
                   "pos": "adverb",
-                  "meaning": "quickly / swift"
+                  "meaning": "quickly"
                 },
                 {
                   "word": "aus",
@@ -8499,7 +8497,7 @@ export const fidelioAct1: Act = {
                   "word": "Herr",
                   "lemma": "Herr",
                   "pos": "noun",
-                  "meaning": "sir / lord"
+                  "meaning": "sir"
                 }
               ]
             }
@@ -8525,7 +8523,7 @@ export const fidelioAct1: Act = {
                   "word": "stehst",
                   "lemma": "stehen",
                   "pos": "verb",
-                  "meaning": "standest"
+                  "meaning": "hesitate (with 'an')"
                 },
                 {
                   "word": "noch",
@@ -8565,7 +8563,7 @@ export const fidelioAct1: Act = {
                   "word": "darf",
                   "lemma": "dürfen",
                   "pos": "verb",
-                  "meaning": "may / am permitted"
+                  "meaning": "must"
                 },
                 {
                   "word": "nicht",
@@ -8582,8 +8580,8 @@ export const fidelioAct1: Act = {
                 {
                   "word": "leben",
                   "lemma": "leben",
-                  "pos": "noun",
-                  "meaning": "life / to live"
+                  "pos": "verb",
+                  "meaning": "to live"
                 }
               ]
             },
@@ -8595,8 +8593,8 @@ export const fidelioAct1: Act = {
                 {
                   "word": "sonst",
                   "lemma": "sonst",
-                  "pos": "verb",
-                  "meaning": "formerly / otherwise"
+                  "pos": "adverb",
+                  "meaning": "otherwise"
                 },
                 {
                   "word": "um",
@@ -8627,7 +8625,7 @@ export const fidelioAct1: Act = {
                   "word": "beben",
                   "lemma": "beben",
                   "pos": "verb",
-                  "meaning": "to quake / tremble"
+                  "meaning": "to tremble"
                 }
               ]
             },
@@ -8652,7 +8650,7 @@ export const fidelioAct1: Act = {
                   "word": "werde",
                   "lemma": "werden",
                   "pos": "verb",
-                  "meaning": "become / will"
+                  "meaning": "will"
                 },
                 {
                   "word": "steh'n",
@@ -8690,7 +8688,7 @@ export const fidelioAct1: Act = {
                   "word": "beben",
                   "lemma": "beben",
                   "pos": "verb",
-                  "meaning": "to quake / tremble"
+                  "meaning": "to tremble"
                 }
               ]
             },
@@ -8703,13 +8701,13 @@ export const fidelioAct1: Act = {
                   "word": "könnt'",
                   "lemma": "können",
                   "pos": "verb",
-                  "meaning": "can'"
+                  "meaning": "could"
                 },
                 {
                   "word": "besteh'n",
                   "lemma": "bestehen",
                   "pos": "verb",
-                  "meaning": "survive / endure / undergo"
+                  "meaning": "go through with"
                 }
               ]
             },
@@ -8742,7 +8740,7 @@ export const fidelioAct1: Act = {
                   "word": "gescheh'n",
                   "lemma": "geschehen",
                   "pos": "verb",
-                  "meaning": "happen / transpire"
+                  "meaning": "happen"
                 }
               ],
               "grammarNote": "Concessive formula: 'geschehe, was da wolle' (come what may)."
@@ -8762,7 +8760,7 @@ export const fidelioAct1: Act = {
                   "word": "Herr",
                   "lemma": "Herr",
                   "pos": "noun",
-                  "meaning": "Lord / master / sir"
+                  "meaning": "sir"
                 },
                 {
                   "word": "das",
@@ -8817,7 +8815,7 @@ export const fidelioAct1: Act = {
                   "word": "Pflicht",
                   "lemma": "Pflicht",
                   "pos": "noun",
-                  "meaning": "duty / obligation"
+                  "meaning": "duty"
                 }
               ]
             }
@@ -8843,7 +8841,7 @@ export const fidelioAct1: Act = {
                   "word": "will",
                   "lemma": "wollen",
                   "pos": "verb",
-                  "meaning": "will / intend to"
+                  "meaning": "will"
                 },
                 {
                   "word": "mich",
@@ -8861,7 +8859,7 @@ export const fidelioAct1: Act = {
                   "word": "bequemen",
                   "lemma": "bequemen",
                   "pos": "verb",
-                  "meaning": "to deign / condescend"
+                  "meaning": "to stoop"
                 }
               ]
             },
@@ -8874,7 +8872,7 @@ export const fidelioAct1: Act = {
                   "word": "wenn",
                   "lemma": "wenn",
                   "pos": "conjunction",
-                  "meaning": "since / if"
+                  "meaning": "since"
                 },
                 {
                   "word": "an",
@@ -8911,7 +8909,7 @@ export const fidelioAct1: Act = {
                   "word": "eile",
                   "lemma": "eile",
                   "pos": "verb",
-                  "meaning": "haste / hurry"
+                  "meaning": "hurry"
                 },
                 {
                   "word": "und",
@@ -8942,7 +8940,7 @@ export const fidelioAct1: Act = {
                   "word": "Mann",
                   "lemma": "Mann",
                   "pos": "noun",
-                  "meaning": "man / husband"
+                  "meaning": "man"
                 }
               ]
             },
@@ -8961,7 +8959,7 @@ export const fidelioAct1: Act = {
                   "word": "weißt",
                   "lemma": "wissen",
                   "pos": "verb",
-                  "meaning": "knowest"
+                  "meaning": "know"
                 }
               ]
             }
@@ -9006,7 +9004,7 @@ export const fidelioAct1: Act = {
                   "word": "wie",
                   "lemma": "wie",
                   "pos": "adverb",
-                  "meaning": "like / as"
+                  "meaning": "like"
                 },
                 {
                   "word": "ein",
@@ -9018,7 +9016,7 @@ export const fidelioAct1: Act = {
                   "word": "Schatten",
                   "lemma": "Schatten",
                   "pos": "noun",
-                  "meaning": "shadow / shade"
+                  "meaning": "shadow"
                 }
               ]
             }
@@ -9106,7 +9104,7 @@ export const fidelioAct1: Act = {
                   "word": "gräbst",
                   "lemma": "graben",
                   "pos": "verb",
-                  "meaning": "diggest"
+                  "meaning": "dig"
                 },
                 {
                   "word": "in",
@@ -9143,7 +9141,7 @@ export const fidelioAct1: Act = {
                   "word": "schnell",
                   "lemma": "schnell",
                   "pos": "adverb",
-                  "meaning": "quickly / swift"
+                  "meaning": "quickly"
                 },
                 {
                   "word": "ein",
@@ -9155,7 +9153,7 @@ export const fidelioAct1: Act = {
                   "word": "Grab",
                   "lemma": "Grab",
                   "pos": "noun",
-                  "meaning": "grave / tomb"
+                  "meaning": "grave"
                 }
               ]
             }
@@ -9225,7 +9223,7 @@ export const fidelioAct1: Act = {
                   "word": "schnell",
                   "lemma": "schnell",
                   "pos": "adverb",
-                  "meaning": "quickly / swift"
+                  "meaning": "quickly"
                 }
               ]
             },
@@ -9256,7 +9254,7 @@ export const fidelioAct1: Act = {
                   "word": "Kerker",
                   "lemma": "Kerker",
                   "pos": "noun",
-                  "meaning": "dungeon / prison"
+                  "meaning": "dungeon"
                 }
               ]
             },
@@ -9275,7 +9273,7 @@ export const fidelioAct1: Act = {
                   "word": "Stoß",
                   "lemma": "Stoß",
                   "pos": "noun",
-                  "meaning": "thrust / stab"
+                  "meaning": "thrust"
                 }
               ]
             }
@@ -9366,7 +9364,7 @@ export const fidelioAct1: Act = {
                   "word": "Pein",
                   "lemma": "Pein",
                   "pos": "noun",
-                  "meaning": "torment / agony"
+                  "meaning": "torment"
                 }
               ]
             },
@@ -9397,7 +9395,7 @@ export const fidelioAct1: Act = {
                   "word": "retten",
                   "lemma": "retten",
                   "pos": "verb",
-                  "meaning": "to save / rescue"
+                  "meaning": "to save"
                 }
               ]
             },
@@ -9485,7 +9483,7 @@ export const fidelioAct1: Act = {
                   "word": "kurz",
                   "lemma": "kurz",
                   "pos": "adjective",
-                  "meaning": "short / brief"
+                  "meaning": "brief"
                 },
                 {
                   "word": "war",
@@ -9503,7 +9501,7 @@ export const fidelioAct1: Act = {
                   "word": "Pein",
                   "lemma": "Pein",
                   "pos": "noun",
-                  "meaning": "torment / agony"
+                  "meaning": "torment"
                 }
               ]
             },
@@ -9515,8 +9513,8 @@ export const fidelioAct1: Act = {
                 {
                   "word": "Sein",
                   "lemma": "sein",
-                  "pos": "verb",
-                  "meaning": "to be"
+                  "pos": "pronoun",
+                  "meaning": "his"
                 },
                 {
                   "word": "Tod",
@@ -9565,7 +9563,7 @@ export const fidelioAct1: Act = {
                   "word": "ruhig",
                   "lemma": "ruhig",
                   "pos": "adjective",
-                  "meaning": "quiet / calm"
+                  "meaning": "calm"
                 },
                 {
                   "word": "sein",
@@ -9590,7 +9588,7 @@ export const fidelioAct1: Act = {
                   "word": "Eile haben",
                   "lemma": "Eile",
                   "pos": "noun",
-                  "meaning": "to be urgent / pressing"
+                  "meaning": "to be urgent"
                 }
               ],
               "grammarNote": "Idiom 'es hat Eile' (there is urgency / no time to lose)."
@@ -9635,7 +9633,7 @@ export const fidelioAct1: Act = {
                   "word": "gibst",
                   "lemma": "geben",
                   "pos": "verb",
-                  "meaning": "givest"
+                  "meaning": "give"
                 },
                 {
                   "word": "ein",
@@ -9697,7 +9695,7 @@ export const fidelioAct1: Act = {
                   "word": "Kerker",
                   "lemma": "Kerker",
                   "pos": "noun",
-                  "meaning": "dungeon / prison"
+                  "meaning": "dungeon"
                 }
               ]
             },
@@ -9716,7 +9714,7 @@ export const fidelioAct1: Act = {
                   "word": "Stoß",
                   "lemma": "Stoß",
                   "pos": "noun",
-                  "meaning": "thrust / stab"
+                  "meaning": "thrust"
                 },
                 {
                   "word": "und",
@@ -9785,7 +9783,7 @@ export const fidelioAct1: Act = {
                   "word": "Pein",
                   "lemma": "Pein",
                   "pos": "noun",
-                  "meaning": "torment / agony"
+                  "meaning": "torment"
                 }
               ]
             },
@@ -9816,7 +9814,7 @@ export const fidelioAct1: Act = {
                   "word": "retten",
                   "lemma": "retten",
                   "pos": "verb",
-                  "meaning": "to save / rescue"
+                  "meaning": "to save"
                 }
               ]
             },
@@ -9904,7 +9902,7 @@ export const fidelioAct1: Act = {
                   "word": "kurz",
                   "lemma": "kurz",
                   "pos": "adjective",
-                  "meaning": "short / brief"
+                  "meaning": "brief"
                 },
                 {
                   "word": "war",
@@ -9922,7 +9920,7 @@ export const fidelioAct1: Act = {
                   "word": "Pein",
                   "lemma": "Pein",
                   "pos": "noun",
-                  "meaning": "torment / agony"
+                  "meaning": "torment"
                 }
               ]
             },
@@ -9934,8 +9932,8 @@ export const fidelioAct1: Act = {
                 {
                   "word": "Sein",
                   "lemma": "sein",
-                  "pos": "verb",
-                  "meaning": "to be"
+                  "pos": "pronoun",
+                  "meaning": "his"
                 },
                 {
                   "word": "Tod",
@@ -9984,7 +9982,7 @@ export const fidelioAct1: Act = {
                   "word": "ruhig",
                   "lemma": "ruhig",
                   "pos": "adjective",
-                  "meaning": "quiet / calm"
+                  "meaning": "calm"
                 },
                 {
                   "word": "sein",
@@ -10029,14 +10027,14 @@ export const fidelioAct1: Act = {
                   "word": "Abscheulicher",
                   "lemma": "abscheulich",
                   "pos": "adjective",
-                  "meaning": "monstrous one / abomination",
+                  "meaning": "monster",
                   "notes": "Substantivized adjective in vocative masculine."
                 },
                 {
                   "word": "hin",
                   "lemma": "hin",
                   "pos": "adverb",
-                  "meaning": "toward / away (with wo: where to)"
+                  "meaning": "off to (with 'wo')"
                 }
               ]
             },
@@ -10049,13 +10047,13 @@ export const fidelioAct1: Act = {
                   "word": "vor",
                   "lemma": "vorhaben",
                   "pos": "verb",
-                  "meaning": "intend / plan (with hast: what do you intend)"
+                  "meaning": "planning (with 'hast')"
                 },
                 {
                   "word": "Grimme",
                   "lemma": "Grimm",
                   "pos": "noun",
-                  "meaning": "wrath / rage"
+                  "meaning": "fury"
                 }
               ],
               "grammarNote": "Separable verb 'vorhaben' (to have in mind / intend)."
@@ -10112,7 +10110,7 @@ export const fidelioAct1: Act = {
                   "word": "Tigersinn",
                   "lemma": "tigersinn",
                   "pos": "noun",
-                  "meaning": "tiger-mind / savage disposition"
+                  "meaning": "tiger's heart"
                 }
               ]
             },
@@ -10125,13 +10123,13 @@ export const fidelioAct1: Act = {
                   "word": "toben",
                   "lemma": "toben",
                   "pos": "verb",
-                  "meaning": "rage / bluster"
+                  "meaning": "rage"
                 },
                 {
                   "word": "Meereswogen",
                   "lemma": "Woge",
                   "pos": "noun",
-                  "meaning": "ocean waves / billows"
+                  "meaning": "ocean waves"
                 },
                 {
                   "word": "Doch",
@@ -10169,13 +10167,13 @@ export const fidelioAct1: Act = {
                   "word": "leuchtet",
                   "lemma": "leuchten",
                   "pos": "verb",
-                  "meaning": "shines / beams"
+                  "meaning": "shines"
                 },
                 {
                   "word": "Farbenbogen",
                   "lemma": "Farbenbogen",
                   "pos": "noun",
-                  "meaning": "rainbow (archaic/poetic for Regenbogen)"
+                  "meaning": "rainbow (poetic)"
                 }
               ]
             },
@@ -10194,7 +10192,7 @@ export const fidelioAct1: Act = {
                   "word": "hell",
                   "lemma": "hell",
                   "pos": "adjective",
-                  "meaning": "bright / light"
+                  "meaning": "bright"
                 },
                 {
                   "word": "auf",
@@ -10231,7 +10229,7 @@ export const fidelioAct1: Act = {
                   "word": "still",
                   "lemma": "still",
                   "pos": "adjective",
-                  "meaning": "silent / quiet"
+                  "meaning": "quiet"
                 },
                 {
                   "word": "so",
@@ -10269,14 +10267,14 @@ export const fidelioAct1: Act = {
                   "word": "besänftigt",
                   "lemma": "besänftigen",
                   "pos": "verb",
-                  "meaning": "calmed / mollified",
+                  "meaning": "calmed",
                   "notes": "Past participle (Partizip II) in verbal predicate."
                 },
                 {
                   "word": "wallt",
                   "lemma": "wallen",
                   "pos": "verb",
-                  "meaning": "wells / surges"
+                  "meaning": "flows"
                 },
                 {
                   "word": "Blut",
@@ -10320,7 +10318,7 @@ export const fidelioAct1: Act = {
                   "word": "erbleichen",
                   "lemma": "erbleichen",
                   "pos": "verb",
-                  "meaning": "to fade / grow pale"
+                  "meaning": "to fade"
                 }
               ]
             },
@@ -10365,7 +10363,7 @@ export const fidelioAct1: Act = {
                   "word": "erreichen",
                   "lemma": "erreichen",
                   "pos": "verb",
-                  "meaning": "reach / attain"
+                  "meaning": "reach"
                 }
               ]
             },
@@ -10397,7 +10395,7 @@ export const fidelioAct1: Act = {
                   "word": "wanke",
                   "lemma": "wanken",
                   "pos": "verb",
-                  "meaning": "waver / falter"
+                  "meaning": "falter"
                 }
               ]
             },
@@ -10422,7 +10420,7 @@ export const fidelioAct1: Act = {
                   "word": "Pflicht",
                   "lemma": "Pflicht",
                   "pos": "noun",
-                  "meaning": "duty / obligation"
+                  "meaning": "duty"
                 }
               ]
             },
@@ -10454,7 +10452,7 @@ export const fidelioAct1: Act = {
                   "word": "trug",
                   "lemma": "tragen",
                   "pos": "verb",
-                  "meaning": "bore / endured"
+                  "meaning": "endured"
                 }
               ]
             },
@@ -10473,7 +10471,7 @@ export const fidelioAct1: Act = {
                   "word": "dringen",
                   "lemma": "dringen",
                   "pos": "verb",
-                  "meaning": "penetrate / force one's way"
+                  "meaning": "force my way"
                 }
               ]
             },
@@ -10504,7 +10502,7 @@ export const fidelioAct1: Act = {
                   "word": "Fesseln",
                   "lemma": "Fessel",
                   "pos": "noun",
-                  "meaning": "fetters / shackles"
+                  "meaning": "fetters"
                 }
               ]
             },
@@ -10517,7 +10515,7 @@ export const fidelioAct1: Act = {
                   "word": "süßen Trost",
                   "lemma": "Trost",
                   "pos": "noun",
-                  "meaning": "sweet comfort / solace"
+                  "meaning": "sweet comfort"
                 }
               ]
             },
@@ -10645,7 +10643,7 @@ export const fidelioAct1: Act = {
                   "word": "über",
                   "lemma": "über",
                   "pos": "preposition",
-                  "meaning": "over / about"
+                  "meaning": "above"
                 },
                 {
                   "word": "der",
@@ -10676,7 +10674,7 @@ export const fidelioAct1: Act = {
                   "word": "lassen",
                   "lemma": "lassen",
                   "pos": "verb",
-                  "meaning": "to let / leave"
+                  "meaning": "to let"
                 },
                 {
                   "word": "Heute",
@@ -10694,7 +10692,7 @@ export const fidelioAct1: Act = {
                   "word": "schön",
                   "lemma": "schön",
                   "pos": "adjective",
-                  "meaning": "beautiful / fine"
+                  "meaning": "beautiful"
                 },
                 {
                   "word": "Der",
@@ -10838,13 +10836,13 @@ export const fidelioAct1: Act = {
                   "word": "einen",
                   "lemma": "ein",
                   "pos": "verb",
-                  "meaning": "a / an (masc. acc.)"
+                  "meaning": "a (masc. acc.)"
                 },
                 {
                   "word": "Gefallen",
                   "lemma": "fallen",
-                  "pos": "verb",
-                  "meaning": "fallen / pleases"
+                  "pos": "noun",
+                  "meaning": "favor"
                 },
                 {
                   "word": "tun",
@@ -10888,13 +10886,13 @@ export const fidelioAct1: Act = {
                   "word": "Einen",
                   "lemma": "ein",
                   "pos": "particle",
-                  "meaning": "a / an (masc. acc.)"
+                  "meaning": "a (masc. acc.)"
                 },
                 {
                   "word": "Gefallen",
                   "lemma": "fallen",
-                  "pos": "verb",
-                  "meaning": "fallen / pleases"
+                  "pos": "noun",
+                  "meaning": "favor"
                 },
                 {
                   "word": "Du",
@@ -10911,8 +10909,8 @@ export const fidelioAct1: Act = {
                 {
                   "word": "recht",
                   "lemma": "recht",
-                  "pos": "verb",
-                  "meaning": "right / quite"
+                  "pos": "adjective",
+                  "meaning": "right"
                 }
               ]
             },
@@ -10925,7 +10923,7 @@ export const fidelioAct1: Act = {
                   "word": "Gefahr",
                   "lemma": "Gefahr",
                   "pos": "noun",
-                  "meaning": "danger / peril"
+                  "meaning": "risk"
                 },
                 {
                   "word": "hin",
@@ -11053,7 +11051,7 @@ export const fidelioAct1: Act = {
                   "word": "welche Lust",
                   "lemma": "Lust",
                   "pos": "noun",
-                  "meaning": "what delight / joy"
+                  "meaning": "what joy"
                 },
                 {
                   "word": "In freier Luft",
@@ -11078,7 +11076,7 @@ export const fidelioAct1: Act = {
                   "word": "heben",
                   "lemma": "heben",
                   "pos": "verb",
-                  "meaning": "raise / draw (breath)"
+                  "meaning": "to draw (breath)"
                 }
               ],
               "grammarNote": "'den Atem heben' is an idiom meaning 'to draw breath freely / breathe deeply'."
@@ -11111,13 +11109,13 @@ export const fidelioAct1: Act = {
                   "word": "Kerker",
                   "lemma": "Kerker",
                   "pos": "noun",
-                  "meaning": "dungeon / prison"
+                  "meaning": "dungeon"
                 },
                 {
                   "word": "Gruft",
                   "lemma": "Gruft",
                   "pos": "noun",
-                  "meaning": "vault / tomb / grave"
+                  "meaning": "tomb"
                 }
               ],
               "grammarNote": "Elliptical copula: '[ist] eine Gruft'."
@@ -11138,7 +11136,7 @@ export const fidelioAct1: Act = {
                   "word": "Vertrauen",
                   "lemma": "Vertrauen",
                   "pos": "noun",
-                  "meaning": "trust / reliance"
+                  "meaning": "trust"
                 }
               ]
             },
@@ -11163,7 +11161,7 @@ export const fidelioAct1: Act = {
                   "word": "Hülfe",
                   "lemma": "Hilfe",
                   "pos": "noun",
-                  "meaning": "help / aid (archaic)"
+                  "meaning": "help (archaic)"
                 }
               ]
             },
@@ -11182,7 +11180,7 @@ export const fidelioAct1: Act = {
                   "word": "sanft",
                   "lemma": "sanft",
                   "pos": "adverb",
-                  "meaning": "gently / softly"
+                  "meaning": "softly"
                 }
               ],
               "grammarNote": "Separable verb 'zuflüstern'."
@@ -11202,7 +11200,7 @@ export const fidelioAct1: Act = {
                   "word": "werden",
                   "lemma": "werden",
                   "pos": "verb",
-                  "meaning": "to become"
+                  "meaning": "will be"
                 },
                 {
                   "word": "frei",
@@ -11242,7 +11240,7 @@ export const fidelioAct1: Act = {
                   "word": "Rettung",
                   "lemma": "Rettung",
                   "pos": "noun",
-                  "meaning": "rescue / deliverance"
+                  "meaning": "rescue"
                 }
               ]
             },
@@ -11255,13 +11253,13 @@ export const fidelioAct1: Act = {
                   "word": "Freiheit",
                   "lemma": "Freiheit",
                   "pos": "noun",
-                  "meaning": "freedom / liberty"
+                  "meaning": "freedom"
                 },
                 {
                   "word": "Freiheit",
                   "lemma": "Freiheit",
                   "pos": "noun",
-                  "meaning": "freedom / liberty"
+                  "meaning": "freedom"
                 },
                 {
                   "word": "du",
@@ -11293,7 +11291,7 @@ export const fidelioAct1: Act = {
                   "word": "leise",
                   "lemma": "leise",
                   "pos": "adverb",
-                  "meaning": "softly / quietly"
+                  "meaning": "softly"
                 },
                 {
                   "word": "haltet",
@@ -11324,7 +11322,7 @@ export const fidelioAct1: Act = {
                   "word": "belauscht",
                   "lemma": "belauschen",
                   "pos": "verb",
-                  "meaning": "spied upon / eavesdropped"
+                  "meaning": "overheard"
                 },
                 {
                   "word": "Ohr und Blick",
@@ -11356,7 +11354,7 @@ export const fidelioAct1: Act = {
                   "word": "leise",
                   "lemma": "leise",
                   "pos": "adverb",
-                  "meaning": "softly / quietly"
+                  "meaning": "softly"
                 },
                 {
                   "word": "haltet",
@@ -11387,7 +11385,7 @@ export const fidelioAct1: Act = {
                   "word": "belauscht",
                   "lemma": "belauschen",
                   "pos": "verb",
-                  "meaning": "spied upon / eavesdropped"
+                  "meaning": "overheard"
                 },
                 {
                   "word": "Ohr und Blick",
@@ -11412,7 +11410,7 @@ export const fidelioAct1: Act = {
                   "word": "leise",
                   "lemma": "leise",
                   "pos": "adverb",
-                  "meaning": "softly / quietly"
+                  "meaning": "softly"
                 },
                 {
                   "word": "ja",
@@ -11424,7 +11422,7 @@ export const fidelioAct1: Act = {
                   "word": "leise",
                   "lemma": "leise",
                   "pos": "adverb",
-                  "meaning": "softly / quietly"
+                  "meaning": "softly"
                 }
               ]
             },
@@ -11437,7 +11435,7 @@ export const fidelioAct1: Act = {
                   "word": "welche Lust",
                   "lemma": "Lust",
                   "pos": "noun",
-                  "meaning": "what delight / joy"
+                  "meaning": "what joy"
                 },
                 {
                   "word": "In freier Luft",
@@ -11462,7 +11460,7 @@ export const fidelioAct1: Act = {
                   "word": "heben",
                   "lemma": "heben",
                   "pos": "verb",
-                  "meaning": "raise / draw (breath)"
+                  "meaning": "to draw (breath)"
                 }
               ],
               "grammarNote": "Idiom 'den Atem heben' (to breathe deeply / draw breath)."
@@ -11476,13 +11474,13 @@ export const fidelioAct1: Act = {
                   "word": "welche",
                   "lemma": "welch",
                   "pos": "verb",
-                  "meaning": "which / what"
+                  "meaning": "what"
                 },
                 {
                   "word": "Lust",
                   "lemma": "Lust",
                   "pos": "noun",
-                  "meaning": "delight / joy / desire"
+                  "meaning": "joy"
                 }
               ]
             },
@@ -11538,7 +11536,7 @@ export const fidelioAct1: Act = {
                   "word": "leise",
                   "lemma": "leise",
                   "pos": "adverb",
-                  "meaning": "softly / quietly"
+                  "meaning": "softly"
                 },
                 {
                   "word": "haltet",
@@ -11569,7 +11567,7 @@ export const fidelioAct1: Act = {
                   "word": "belauscht",
                   "lemma": "belauschen",
                   "pos": "verb",
-                  "meaning": "spied upon / eavesdropped"
+                  "meaning": "overheard"
                 },
                 {
                   "word": "Ohr und Blick",
@@ -11622,8 +11620,8 @@ export const fidelioAct1: Act = {
                 {
                   "word": "Recht",
                   "lemma": "recht",
-                  "pos": "noun",
-                  "meaning": "right / quite"
+                  "pos": "adverb",
+                  "meaning": "quite"
                 },
                 {
                   "word": "gut",
@@ -11634,8 +11632,8 @@ export const fidelioAct1: Act = {
                 {
                   "word": "recht",
                   "lemma": "recht",
-                  "pos": "verb",
-                  "meaning": "right / quite"
+                  "pos": "adverb",
+                  "meaning": "quite"
                 },
                 {
                   "word": "gut",
@@ -11691,7 +11689,7 @@ export const fidelioAct1: Act = {
                   "word": "trug",
                   "lemma": "tragen",
                   "pos": "verb",
-                  "meaning": "carried / bore"
+                  "meaning": "presented (with 'vor')"
                 },
                 {
                   "word": "ihm",
@@ -11972,7 +11970,7 @@ export const fidelioAct1: Act = {
                   "word": "gehen",
                   "lemma": "gehen",
                   "pos": "verb",
-                  "meaning": "to go / walk"
+                  "meaning": "go"
                 },
                 {
                   "word": "wir",
@@ -12042,7 +12040,7 @@ export const fidelioAct1: Act = {
                   "word": "Mann",
                   "lemma": "Mann",
                   "pos": "noun",
-                  "meaning": "man / husband"
+                  "meaning": "man"
                 },
                 {
                   "word": "hinab",
@@ -12112,7 +12110,7 @@ export const fidelioAct1: Act = {
                   "word": "Wird",
                   "lemma": "werden",
                   "pos": "verb",
-                  "meaning": "becomes"
+                  "meaning": "is (passive aux.)"
                 },
                 {
                   "word": "er",
@@ -12197,7 +12195,7 @@ export const fidelioAct1: Act = {
                   "word": "müssen",
                   "lemma": "müssen",
                   "pos": "verb",
-                  "meaning": "must / to have to"
+                  "meaning": "must"
                 },
                 {
                   "word": "ihn",
@@ -12208,8 +12206,8 @@ export const fidelioAct1: Act = {
                 {
                   "word": "doch",
                   "lemma": "doch",
-                  "pos": "particle",
-                  "meaning": "indeed (modal)"
+                  "pos": "conjunction",
+                  "meaning": "but"
                 }
               ]
             },
@@ -12240,7 +12238,7 @@ export const fidelioAct1: Act = {
                   "word": "einer",
                   "lemma": "ein",
                   "pos": "verb",
-                  "meaning": "of-a / to-a"
+                  "meaning": "an (dat. fem.)"
                 },
                 {
                   "word": "Stunde",
@@ -12430,8 +12428,8 @@ export const fidelioAct1: Act = {
                 {
                   "word": "Morden",
                   "lemma": "morden",
-                  "pos": "verb",
-                  "meaning": "to murder / murder"
+                  "pos": "noun",
+                  "meaning": "murder"
                 },
                 {
                   "word": "sich",
@@ -12545,7 +12543,7 @@ export const fidelioAct1: Act = {
                   "word": "Grab",
                   "lemma": "Grab",
                   "pos": "noun",
-                  "meaning": "grave / tomb"
+                  "meaning": "grave"
                 },
                 {
                   "word": "des",
@@ -12557,7 +12555,7 @@ export const fidelioAct1: Act = {
                   "word": "Gatten",
                   "lemma": "Gatte",
                   "pos": "noun",
-                  "meaning": "of-the-husband / husband"
+                  "meaning": "husband (gen.)"
                 }
               ]
             },
@@ -12608,7 +12606,7 @@ export const fidelioAct1: Act = {
                   "word": "darf",
                   "lemma": "dürfen",
                   "pos": "verb",
-                  "meaning": "may / am permitted"
+                  "meaning": "am allowed"
                 },
                 {
                   "word": "ihn",
@@ -12676,13 +12674,13 @@ export const fidelioAct1: Act = {
                   "word": "müssen",
                   "lemma": "müssen",
                   "pos": "verb",
-                  "meaning": "must / to have to"
+                  "meaning": "must"
                 },
                 {
                   "word": "gleich",
                   "lemma": "gleich",
                   "pos": "adverb",
-                  "meaning": "immediately / like"
+                  "meaning": "immediately"
                 },
                 {
                   "word": "zum",
@@ -12738,7 +12736,7 @@ export const fidelioAct1: Act = {
                   "word": "hart",
                   "lemma": "hart",
                   "pos": "adjective",
-                  "meaning": "hard / severe"
+                  "meaning": "hard"
                 },
                 {
                   "word": "ist",
@@ -12851,13 +12849,13 @@ export const fidelioAct1: Act = {
                   "word": "Grube",
                   "lemma": "Grube",
                   "pos": "noun",
-                  "meaning": "pit / grave"
+                  "meaning": "pit"
                 },
                 {
                   "word": "leicht",
                   "lemma": "leicht",
                   "pos": "adjective",
-                  "meaning": "light / easy"
+                  "meaning": "easily"
                 }
               ]
             },
@@ -13057,7 +13055,7 @@ export const fidelioAct1: Act = {
                   "word": "gar",
                   "lemma": "gar",
                   "pos": "adverb",
-                  "meaning": "at all / even"
+                  "meaning": "very"
                 },
                 {
                   "word": "so",
@@ -13103,7 +13101,7 @@ export const fidelioAct1: Act = {
                   "word": "Schmerz",
                   "lemma": "Schmerz",
                   "pos": "noun",
-                  "meaning": "pain / sorrow"
+                  "meaning": "agony"
                 }
               ]
             }
@@ -13131,7 +13129,7 @@ export const fidelioAct1: Act = {
                   "word": "scheint",
                   "lemma": "scheinen",
                   "pos": "verb",
-                  "meaning": "seems / shines"
+                  "meaning": "seems"
                 },
                 {
                   "word": "er",
@@ -13347,7 +13345,7 @@ export const fidelioAct1: Act = {
                   "word": "Pflicht",
                   "lemma": "Pflicht",
                   "pos": "noun",
-                  "meaning": "duty / obligation"
+                  "meaning": "duty"
                 }
               ]
             }
@@ -13375,7 +13373,7 @@ export const fidelioAct1: Act = {
                   "word": "Ach",
                   "lemma": "ach",
                   "pos": "interjection",
-                  "meaning": "ah / alas"
+                  "meaning": "ah"
                 },
                 {
                   "word": "Vater",
@@ -13387,7 +13385,7 @@ export const fidelioAct1: Act = {
                   "word": "eilt",
                   "lemma": "eilen",
                   "pos": "verb",
-                  "meaning": "hurries"
+                  "meaning": "hurry"
                 }
               ]
             }
@@ -13413,7 +13411,7 @@ export const fidelioAct1: Act = {
                   "word": "denn",
                   "lemma": "denn",
                   "pos": "particle",
-                  "meaning": "then / on earth (in questions)"
+                  "meaning": "on earth (in questions)"
                 }
               ]
             }
@@ -13433,7 +13431,7 @@ export const fidelioAct1: Act = {
                   "word": "weilt",
                   "lemma": "weilen",
                   "pos": "verb",
-                  "meaning": "tarry / delay"
+                  "meaning": "linger"
                 }
               ]
             }
@@ -13479,7 +13477,7 @@ export const fidelioAct1: Act = {
                   "word": "Zorn",
                   "lemma": "Zorn",
                   "pos": "noun",
-                  "meaning": "wrath / anger"
+                  "meaning": "fury"
                 },
                 {
                   "word": "folgt",
@@ -13530,7 +13528,7 @@ export const fidelioAct1: Act = {
                   "word": "Gemach",
                   "lemma": "gemach",
                   "pos": "adverb",
-                  "meaning": "gently / easy / patience"
+                  "meaning": "easy"
                 }
               ],
               "grammarNote": "Historical interjection urging calm and restraint."
@@ -13602,7 +13600,7 @@ export const fidelioAct1: Act = {
                   "word": "weiß",
                   "lemma": "wissen",
                   "pos": "verb",
-                  "meaning": "know / white"
+                  "meaning": "know"
                 },
                 {
                   "word": "er",
@@ -13646,7 +13644,7 @@ export const fidelioAct1: Act = {
                   "word": "weiß",
                   "lemma": "wissen",
                   "pos": "verb",
-                  "meaning": "know / white"
+                  "meaning": "knows"
                 },
                 {
                   "word": "es",
@@ -13684,7 +13682,7 @@ export const fidelioAct1: Act = {
                   "word": "sagt",
                   "lemma": "sagen",
                   "pos": "verb",
-                  "meaning": "says"
+                  "meaning": "told"
                 },
                 {
                   "word": "ihm",
@@ -13740,7 +13738,7 @@ export const fidelioAct1: Act = {
                 {
                   "word": "Laßt",
                   "lemma": "laßt",
-                  "pos": "noun",
+                  "pos": "verb",
                   "meaning": "let"
                 },
                 {
@@ -13753,7 +13751,7 @@ export const fidelioAct1: Act = {
                   "word": "schnell",
                   "lemma": "schnell",
                   "pos": "adverb",
-                  "meaning": "quickly / swift"
+                  "meaning": "quickly"
                 }
               ]
             }
@@ -13816,7 +13814,7 @@ export const fidelioAct1: Act = {
                   "word": "Wut",
                   "lemma": "Wut",
                   "pos": "noun",
-                  "meaning": "rage / fury"
+                  "meaning": "temper"
                 }
               ]
             }
@@ -13946,7 +13944,7 @@ export const fidelioAct1: Act = {
                   "word": "Wut",
                   "lemma": "Wut",
                   "pos": "noun",
-                  "meaning": "rage / fury"
+                  "meaning": "rage"
                 }
               ]
             }
@@ -13973,14 +13971,14 @@ export const fidelioAct1: Act = {
                 {
                   "word": "Alter",
                   "lemma": "alt",
-                  "pos": "adjective",
-                  "meaning": "old"
+                  "pos": "noun",
+                  "meaning": "old man"
                 },
                 {
                   "word": "welche",
                   "lemma": "welch",
                   "pos": "verb",
-                  "meaning": "which / what"
+                  "meaning": "what"
                 }
               ]
             },
@@ -14081,7 +14079,7 @@ export const fidelioAct1: Act = {
                   "word": "Herr",
                   "lemma": "Herr",
                   "pos": "noun",
-                  "meaning": "sir / lord"
+                  "meaning": "sir"
                 }
               ]
             }
@@ -14101,7 +14099,7 @@ export const fidelioAct1: Act = {
                   "word": "Wohlan",
                   "lemma": "wohlan",
                   "pos": "interjection",
-                  "meaning": "come on / well then"
+                  "meaning": "well then"
                 }
               ]
             }
@@ -14128,8 +14126,8 @@ export const fidelioAct1: Act = {
                 {
                   "word": "Kommen",
                   "lemma": "kommen",
-                  "pos": "verb",
-                  "meaning": "to come"
+                  "pos": "noun",
+                  "meaning": "coming"
                 }
               ]
             },
@@ -14195,7 +14193,7 @@ export const fidelioAct1: Act = {
                   "word": "wohl",
                   "lemma": "wohl",
                   "pos": "adverb",
-                  "meaning": "probably / indeed / well"
+                  "meaning": "indeed"
                 },
                 {
                   "word": "in",
@@ -14219,8 +14217,8 @@ export const fidelioAct1: Act = {
                 {
                   "word": "sonst",
                   "lemma": "sonst",
-                  "pos": "verb",
-                  "meaning": "formerly / otherwise"
+                  "pos": "adverb",
+                  "meaning": "else"
                 },
                 {
                   "word": "zu",
@@ -14390,7 +14388,7 @@ export const fidelioAct1: Act = {
                   "word": "Zorn",
                   "lemma": "Zorn",
                   "pos": "noun",
-                  "meaning": "wrath / anger"
+                  "meaning": "anger"
                 }
               ]
             }
@@ -14416,7 +14414,7 @@ export const fidelioAct1: Act = {
                   "word": "eile",
                   "lemma": "eile",
                   "pos": "verb",
-                  "meaning": "haste / hurry"
+                  "meaning": "hurry"
                 },
                 {
                   "word": "ihm",
@@ -14427,14 +14425,14 @@ export const fidelioAct1: Act = {
                 {
                   "word": "sein",
                   "lemma": "sein",
-                  "pos": "verb",
-                  "meaning": "to be"
+                  "pos": "pronoun",
+                  "meaning": "his"
                 },
                 {
                   "word": "Grab",
                   "lemma": "Grab",
                   "pos": "noun",
-                  "meaning": "grave / tomb"
+                  "meaning": "grave"
                 }
               ]
             },
@@ -14471,7 +14469,7 @@ export const fidelioAct1: Act = {
                   "word": "Ruhe",
                   "lemma": "Ruhe",
                   "pos": "noun",
-                  "meaning": "peace / rest"
+                  "meaning": "peace"
                 }
               ]
             },
@@ -14501,8 +14499,8 @@ export const fidelioAct1: Act = {
                 {
                   "word": "ein",
                   "lemma": "ein",
-                  "pos": "verb",
-                  "meaning": "a"
+                  "pos": "particle",
+                  "meaning": "in (sep. prefix of 'einschließen')"
                 }
               ]
             },
@@ -14547,7 +14545,7 @@ export const fidelioAct1: Act = {
                   "word": "wohl",
                   "lemma": "wohl",
                   "pos": "adverb",
-                  "meaning": "probably / indeed / well"
+                  "meaning": "well"
                 },
                 {
                   "word": "du",
@@ -14572,7 +14570,7 @@ export const fidelioAct1: Act = {
                   "word": "schnell",
                   "lemma": "schnell",
                   "pos": "adverb",
-                  "meaning": "quickly / swift"
+                  "meaning": "quickly"
                 },
                 {
                   "word": "du",
@@ -14646,7 +14644,7 @@ export const fidelioAct1: Act = {
                   "word": "traurig",
                   "lemma": "traurig",
                   "pos": "adjective",
-                  "meaning": "sad / sorrowful"
+                  "meaning": "sadly"
                 },
                 {
                   "word": "wieder",
@@ -14678,7 +14676,7 @@ export const fidelioAct1: Act = {
                   "word": "hört",
                   "lemma": "hören",
                   "pos": "verb",
-                  "meaning": "hears"
+                  "meaning": "hear"
                 },
                 {
                   "word": "das",
@@ -14721,7 +14719,7 @@ export const fidelioAct1: Act = {
                   "word": "Kerker",
                   "lemma": "Kerker",
                   "pos": "noun",
-                  "meaning": "dungeon / prison"
+                  "meaning": "prison"
                 },
                 {
                   "word": "wieder",
@@ -14784,7 +14782,7 @@ export const fidelioAct1: Act = {
                   "word": "Kerker",
                   "lemma": "Kerker",
                   "pos": "noun",
-                  "meaning": "dungeon / prison"
+                  "meaning": "dungeon"
                 },
                 {
                   "word": "nieder",
@@ -14816,7 +14814,7 @@ export const fidelioAct1: Act = {
                   "word": "Herr",
                   "lemma": "Herr",
                   "pos": "noun",
-                  "meaning": "Lord / master / sir"
+                  "meaning": "sir"
                 },
                 {
                   "word": "ich",
@@ -14866,7 +14864,7 @@ export const fidelioAct1: Act = {
                   "word": "beben",
                   "lemma": "beben",
                   "pos": "verb",
-                  "meaning": "to quake / tremble"
+                  "meaning": "tremble"
                 },
                 {
                   "word": "meine",
@@ -14885,7 +14883,7 @@ export const fidelioAct1: Act = {
                   "word": "Pflicht",
                   "lemma": "Pflicht",
                   "pos": "noun",
-                  "meaning": "duty / obligation"
+                  "meaning": "duty"
                 }
               ]
             }
@@ -14942,7 +14940,7 @@ export const fidelioAct1: Act = {
                   "word": "Gericht",
                   "lemma": "gericht",
                   "pos": "noun",
-                  "meaning": "judgment / court"
+                  "meaning": "sentence"
                 }
               ]
             }
@@ -14962,7 +14960,7 @@ export const fidelioAct1: Act = {
                   "word": "Angst",
                   "lemma": "Angst",
                   "pos": "noun",
-                  "meaning": "fear / anxiety"
+                  "meaning": "terror"
                 },
                 {
                   "word": "durch",
@@ -14999,7 +14997,7 @@ export const fidelioAct1: Act = {
                   "word": "Gericht",
                   "lemma": "gericht",
                   "pos": "noun",
-                  "meaning": "judgment / court"
+                  "meaning": "judgment"
                 }
               ]
             }
@@ -15050,7 +15048,7 @@ export const fidelioAct1: Act = {
                   "word": "Lust",
                   "lemma": "Lust",
                   "pos": "noun",
-                  "meaning": "delight / joy / desire"
+                  "meaning": "joy"
                 },
                 {
                   "word": "die",
@@ -15107,7 +15105,7 @@ export const fidelioAct1: Act = {
                   "word": "Könnt",
                   "lemma": "können",
                   "pos": "verb",
-                  "meaning": "can (pl.)"
+                  "meaning": "could"
                 },
                 {
                   "word": "ich",
