@@ -51,6 +51,12 @@ export const tannhaeuserAct3: Act = {
                   "lemma": "finden",
                   "pos": "verb",
                   "meaning": "to find"
+                },
+                {
+                  "word": "Wohl",
+                  "lemma": "wohl",
+                  "pos": "particle",
+                  "meaning": "indeed / surely (modal)"
                 }
               ],
               "grammarNote": "Wolfram's opening line observing Elisabeth kneeling before the Virgin's shrine. 'sie' refers to Elisabeth."
@@ -446,6 +452,12 @@ export const tannhaeuserAct3: Act = {
                   "lemma": "werden",
                   "pos": "verb",
                   "meaning": "would'"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "only"
                 }
               ],
               "grammarNote": "Subjunctive clause expressing a wish expressing an ardent wish for solace for Elisabeth."
@@ -1513,6 +1525,12 @@ export const tannhaeuserAct3: Act = {
                   "lemma": "büßen",
                   "pos": "verb",
                   "meaning": "to atone / do penance for"
+                },
+                {
+                  "word": "Doch",
+                  "lemma": "doch",
+                  "pos": "conjunction",
+                  "meaning": "yet"
                 }
               ],
               "grammarNote": "Inverted conditional clause: 'konnt ich' = 'if I was unable'."
@@ -1636,6 +1654,12 @@ export const tannhaeuserAct3: Act = {
                   "lemma": "Schuld",
                   "pos": "noun",
                   "meaning": "guilt / debt of sin"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "only"
                 }
               ],
               "grammarNote": "Final line of Elisabeth's prayer: she offers her life solely to intercede for Heinrich's guilt."
@@ -1991,6 +2015,12 @@ export const tannhaeuserAct3: Act = {
                   "lemma": "gern",
                   "pos": "adverb",
                   "meaning": "gladly"
+                },
+                {
+                  "word": "wohl",
+                  "lemma": "wohl",
+                  "pos": "particle",
+                  "meaning": "indeed (modal)"
                 }
               ],
               "grammarNote": "Idiom 'gern grüßen' (to greet gladly/warmly)."
@@ -2536,6 +2566,18 @@ export const tannhaeuserAct3: Act = {
                   "lemma": "zeigen",
                   "pos": "verb",
                   "meaning": "show"
+                },
+                {
+                  "word": "Doch",
+                  "lemma": "doch",
+                  "pos": "conjunction",
+                  "meaning": "yet"
+                },
+                {
+                  "word": "wohl",
+                  "lemma": "wohl",
+                  "pos": "particle",
+                  "meaning": "might / perhaps (modal)"
                 }
               ],
               "grammarNote": "Subjunctive 'zeige' expressing hypothetical relative clause."
@@ -2768,6 +2810,12 @@ export const tannhaeuserAct3: Act = {
                   "lemma": "Rom",
                   "pos": "noun",
                   "meaning": "Rome"
+                },
+                {
+                  "word": "denn",
+                  "lemma": "denn",
+                  "pos": "particle",
+                  "meaning": "then (in questions)"
                 }
               ]
             }
@@ -3011,6 +3059,12 @@ export const tannhaeuserAct3: Act = {
                   "lemma": "Feind",
                   "pos": "noun",
                   "meaning": "enemy / foe"
+                },
+                {
+                  "word": "denn",
+                  "lemma": "denn",
+                  "pos": "particle",
+                  "meaning": "then (in questions)"
                 }
               ]
             }
@@ -3062,6 +3116,12 @@ export const tannhaeuserAct3: Act = {
                   "lemma": "Rom",
                   "pos": "noun",
                   "meaning": "Rome"
+                },
+                {
+                  "word": "Doch",
+                  "lemma": "doch",
+                  "pos": "conjunction",
+                  "meaning": "but"
                 }
               ]
             }
@@ -3797,6 +3857,12 @@ export const tannhaeuserAct3: Act = {
                   "lemma": "büßen",
                   "pos": "verb",
                   "meaning": "to atone / do penance"
+                },
+                {
+                  "word": "denn",
+                  "lemma": "denn",
+                  "pos": "conjunction",
+                  "meaning": "for / because"
                 }
               ],
               "grammarNote": "Theological concept of 'Zerknirschung' (contritio cordis, genuine repentance)."
@@ -3990,6 +4056,12 @@ export const tannhaeuserAct3: Act = {
                   "lemma": "Menge",
                   "pos": "noun",
                   "meaning": "quantity"
+                },
+                {
+                  "word": "denn",
+                  "lemma": "denn",
+                  "pos": "conjunction",
+                  "meaning": "for / because"
                 }
               ],
               "grammarNote": "'sie' refers to 'himmlische Gesänge' (the chants)."
@@ -4884,6 +4956,12 @@ export const tannhaeuserAct3: Act = {
                   "lemma": "unselig",
                   "pos": "noun",
                   "meaning": "unfortunate / unblessed one"
+                },
+                {
+                  "word": "Halt",
+                  "lemma": "einhalten",
+                  "pos": "verb",
+                  "meaning": "stop! (imperative with 'ein')"
                 }
               ],
               "grammarNote": "Wolfram attempts to stop Tannhäuser from conjuring Venus."
@@ -4935,6 +5013,12 @@ export const tannhaeuserAct3: Act = {
                   "lemma": "einst",
                   "pos": "adverb",
                   "meaning": "once / formerly"
+                },
+                {
+                  "word": "doch",
+                  "lemma": "doch",
+                  "pos": "particle",
+                  "meaning": "indeed / after all (wistful modal)"
                 }
               ],
               "grammarNote": "Tannhäuser calls out to the goddess Venus."
@@ -4961,6 +5045,12 @@ export const tannhaeuserAct3: Act = {
                   "lemma": "unselig",
                   "pos": "noun",
                   "meaning": "unfortunate / wretched one"
+                },
+                {
+                  "word": "Halt",
+                  "lemma": "einhalten",
+                  "pos": "verb",
+                  "meaning": "stop! (imperative with 'ein')"
                 }
               ]
             }

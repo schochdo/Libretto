@@ -308,6 +308,14 @@ export const DualColumnReader: React.FC<DualColumnReaderProps> = ({
                         >
                           ↳ {line.literal}
                         </p>
+                        {line.poeticContext?.startsWith('Score note:') && (
+                          <p
+                            className="font-sans italic text-xs leading-relaxed mt-1 pl-3 border-l opacity-75"
+                            style={{ borderColor: 'var(--border-color)', color: 'var(--text-muted)' }}
+                          >
+                            {line.poeticContext}
+                          </p>
+                        )}
                       </div>
                     </div>
                   );
@@ -368,6 +376,14 @@ export const DualColumnReader: React.FC<DualColumnReaderProps> = ({
                       >
                         {line.literal}
                       </p>
+                      {line.poeticContext?.startsWith('Score note:') && (
+                        <p
+                          className="font-sans italic text-xs leading-relaxed mt-1 pl-3 border-l opacity-75"
+                          style={{ borderColor: 'var(--border-color)', color: 'var(--text-muted)' }}
+                        >
+                          {line.poeticContext}
+                        </p>
+                      )}
                     </div>
 
                   </div>

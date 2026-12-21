@@ -40,7 +40,7 @@ export const toscaAct2: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "buon",
@@ -84,7 +84,7 @@ export const toscaAct2: Act = {
                   "word": "ora",
                   "lemma": "ora",
                   "pos": "noun",
-                  "meaning": "hour / now"
+                  "meaning": "hour"
                 }
               ]
             },
@@ -270,7 +270,7 @@ export const toscaAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "at"
                 },
                 {
                   "word": "palazzo",
@@ -295,7 +295,7 @@ export const toscaAct2: Act = {
                   "word": "Un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "ciambellan",
@@ -332,13 +332,13 @@ export const toscaAct2: Act = {
                   "word": "ora",
                   "lemma": "ora",
                   "pos": "noun",
-                  "meaning": "hour / now"
+                  "meaning": "now"
                 },
                 {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "traccia",
@@ -414,7 +414,7 @@ export const toscaAct2: Act = {
                   "word": "ancor",
                   "lemma": "ancor",
                   "pos": "noun",
-                  "meaning": "still / again"
+                  "meaning": "still"
                 },
                 {
                   "word": "manca",
@@ -426,7 +426,7 @@ export const toscaAct2: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "Diva",
@@ -482,7 +482,7 @@ export const toscaAct2: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "Tosca",
@@ -531,7 +531,7 @@ export const toscaAct2: Act = {
                   "word": "ch",
                   "lemma": "ch",
                   "pos": "noun",
-                  "meaning": "that / which"
+                  "meaning": "that"
                 },
                 {
                   "word": "io",
@@ -568,7 +568,7 @@ export const toscaAct2: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "cantata",
@@ -723,7 +723,7 @@ export const toscaAct2: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "for"
                 },
                 {
                   "word": "amor",
@@ -741,7 +741,7 @@ export const toscaAct2: Act = {
                   "word": "suo",
                   "lemma": "suo",
                   "pos": "noun",
-                  "meaning": "his / her / its"
+                  "meaning": "her"
                 },
                 {
                   "word": "Mario",
@@ -760,7 +760,7 @@ export const toscaAct2: Act = {
                   "word": "Per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "for"
                 },
                 {
                   "word": "amor",
@@ -778,7 +778,7 @@ export const toscaAct2: Act = {
                   "word": "suo",
                   "lemma": "suo",
                   "pos": "noun",
-                  "meaning": "his / her / its"
+                  "meaning": "her"
                 },
                 {
                   "word": "Mario",
@@ -1073,7 +1073,7 @@ export const toscaAct2: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of / from"
                 },
                 {
                   "word": "chitarra",
@@ -1097,7 +1097,7 @@ export const toscaAct2: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of / from"
                 },
                 {
                   "word": "fior",
@@ -1122,7 +1122,7 @@ export const toscaAct2: Act = {
                   "word": "far",
                   "lemma": "far",
                   "pos": "noun",
-                  "meaning": "to do / make"
+                  "meaning": "to make"
                 },
                 {
                   "word": "l",
@@ -1171,7 +1171,7 @@ export const toscaAct2: Act = {
                   "word": "come",
                   "lemma": "come",
                   "pos": "noun",
-                  "meaning": "as / how / like"
+                  "meaning": "like"
                 },
                 {
                   "word": "tortora",
@@ -1196,13 +1196,13 @@ export const toscaAct2: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "cosa",
                   "lemma": "cosa",
                   "pos": "noun",
-                  "meaning": "thing / what"
+                  "meaning": "thing"
                 },
                 {
                   "word": "bramata",
@@ -1257,7 +1257,7 @@ export const toscaAct2: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "it"
                 },
                 {
                   "word": "getto",
@@ -1282,7 +1282,7 @@ export const toscaAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "nuova",
@@ -1464,7 +1464,7 @@ export const toscaAct2: Act = {
                   "word": "In",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "buon",
@@ -1518,7 +1518,7 @@ export const toscaAct2: Act = {
                   "word": "come",
                   "lemma": "come",
                   "pos": "noun",
-                  "meaning": "as / how / like"
+                  "meaning": "how"
                 },
                 {
                   "word": "andò",
@@ -1530,7 +1530,7 @@ export const toscaAct2: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "caccia",
@@ -1600,7 +1600,7 @@ export const toscaAct2: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "traccia",
@@ -1631,7 +1631,7 @@ export const toscaAct2: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "erma",
@@ -1656,7 +1656,7 @@ export const toscaAct2: Act = {
                   "word": "tra",
                   "lemma": "tra",
                   "pos": "preposition",
-                  "meaning": "between / among"
+                  "meaning": "among"
                 },
                 {
                   "word": "le",
@@ -1828,7 +1828,7 @@ export const toscaAct2: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "into"
                 },
                 {
                   "word": "casa",
@@ -2194,13 +2194,13 @@ export const toscaAct2: Act = {
                   "word": "Ogni",
                   "lemma": "ogni",
                   "pos": "noun",
-                  "meaning": "every / each"
+                  "meaning": "every"
                 },
                 {
                   "word": "suo",
                   "lemma": "suo",
                   "pos": "noun",
-                  "meaning": "his / her / its"
+                  "meaning": "his"
                 },
                 {
                   "word": "gesto",
@@ -2219,7 +2219,7 @@ export const toscaAct2: Act = {
                   "word": "ogni",
                   "lemma": "ogni",
                   "pos": "noun",
-                  "meaning": "every / each"
+                  "meaning": "every"
                 },
                 {
                   "word": "accento",
@@ -2269,7 +2269,7 @@ export const toscaAct2: Act = {
                   "word": "ch",
                   "lemma": "ch",
                   "pos": "noun",
-                  "meaning": "that / which"
+                  "meaning": "that"
                 },
                 {
                   "word": "io",
@@ -2281,7 +2281,7 @@ export const toscaAct2: Act = {
                   "word": "lo",
                   "lemma": "lo",
                   "pos": "particle",
-                  "meaning": "the / him / it"
+                  "meaning": "him"
                 },
                 {
                   "word": "trassi",
@@ -2446,7 +2446,7 @@ export const toscaAct2: Act = {
                   "word": "Per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "through"
                 },
                 {
                   "word": "ignoti",
@@ -2502,7 +2502,7 @@ export const toscaAct2: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "te",
@@ -2569,7 +2569,7 @@ export const toscaAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "te",
@@ -2588,7 +2588,7 @@ export const toscaAct2: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "te",
@@ -2662,7 +2662,7 @@ export const toscaAct2: Act = {
                   "word": "che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "who"
                 },
                 {
                   "word": "fosti",
@@ -2742,7 +2742,7 @@ export const toscaAct2: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "gloria",
@@ -2761,7 +2761,7 @@ export const toscaAct2: Act = {
                   "word": "Or",
                   "lemma": "oro",
                   "pos": "noun",
-                  "meaning": "gold / now"
+                  "meaning": "now (poetic 'ora')"
                 },
                 {
                   "word": "voli",
@@ -2773,7 +2773,7 @@ export const toscaAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "te",
@@ -2860,7 +2860,7 @@ export const toscaAct2: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "te",
@@ -2961,7 +2961,7 @@ export const toscaAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "Sciarrone",
@@ -3211,7 +3211,7 @@ export const toscaAct2: Act = {
                   "word": "V",
                   "lemma": "v",
                   "pos": "noun",
-                  "meaning": "you / there"
+                  "meaning": "there"
                 },
                 {
                   "word": "è",
@@ -3229,13 +3229,13 @@ export const toscaAct2: Act = {
                   "word": "che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "that"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "prigione",
@@ -3262,7 +3262,7 @@ export const toscaAct2: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "her"
                 },
                 {
                   "word": "sua",
@@ -3295,7 +3295,7 @@ export const toscaAct2: Act = {
                   "word": "v",
                   "lemma": "v",
                   "pos": "noun",
-                  "meaning": "you / there"
+                  "meaning": "there"
                 },
                 {
                   "word": "è",
@@ -3313,13 +3313,13 @@ export const toscaAct2: Act = {
                   "word": "che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "that"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "prigione",
@@ -3356,7 +3356,7 @@ export const toscaAct2: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "from"
                 },
                 {
                   "word": "Castel",
@@ -3424,7 +3424,7 @@ export const toscaAct2: Act = {
                   "word": "che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "that"
                 },
                 {
                   "word": "voi",
@@ -3461,7 +3461,7 @@ export const toscaAct2: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "Sant'Andrea",
@@ -3584,7 +3584,7 @@ export const toscaAct2: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "vostro",
@@ -3654,7 +3654,7 @@ export const toscaAct2: Act = {
                   "word": "Un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "suddito",
@@ -3699,13 +3699,13 @@ export const toscaAct2: Act = {
                   "word": "Chi",
                   "lemma": "chi",
                   "pos": "noun",
-                  "meaning": "who / whoever"
+                  "meaning": "who"
                 },
                 {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "me"
                 },
                 {
                   "word": "accusa",
@@ -3754,7 +3754,7 @@ export const toscaAct2: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "villa",
@@ -3785,7 +3785,7 @@ export const toscaAct2: Act = {
                   "word": "che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "that"
                 },
                 {
                   "word": "è",
@@ -3797,7 +3797,7 @@ export const toscaAct2: Act = {
                   "word": "ben",
                   "lemma": "ben",
                   "pos": "noun",
-                  "meaning": "well / good"
+                  "meaning": "well"
                 },
                 {
                   "word": "celato",
@@ -3910,7 +3910,7 @@ export const toscaAct2: Act = {
                   "word": "ancor",
                   "lemma": "ancor",
                   "pos": "noun",
-                  "meaning": "still / again"
+                  "meaning": "still"
                 }
               ]
             }
@@ -3949,7 +3949,7 @@ export const toscaAct2: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "lacrime",
@@ -3981,7 +3981,7 @@ export const toscaAct2: Act = {
                   "word": "Or",
                   "lemma": "oro",
                   "pos": "noun",
-                  "meaning": "gold / now"
+                  "meaning": "now (poetic 'ora')"
                 },
                 {
                   "word": "basta",
@@ -4199,7 +4199,7 @@ export const toscaAct2: Act = {
                   "word": "che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "that"
                 },
                 {
                   "word": "là",
@@ -4376,7 +4376,7 @@ export const toscaAct2: Act = {
                   "word": "vi",
                   "lemma": "vi",
                   "pos": "pronoun",
-                  "meaning": "you / to-you / there"
+                  "meaning": "you"
                 },
                 {
                   "word": "consiglio",
@@ -4556,7 +4556,7 @@ export const toscaAct2: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "corda",
@@ -4752,7 +4752,7 @@ export const toscaAct2: Act = {
                   "word": "vi",
                   "lemma": "vi",
                   "pos": "pronoun",
-                  "meaning": "you / to-you / there"
+                  "meaning": "you"
                 },
                 {
                   "word": "aspetta",
@@ -4840,13 +4840,13 @@ export const toscaAct2: Act = {
                   "word": "or",
                   "lemma": "oro",
                   "pos": "noun",
-                  "meaning": "gold / now"
+                  "meaning": "now (poetic 'ora')"
                 },
                 {
                   "word": "fra",
                   "lemma": "fra",
                   "pos": "preposition",
-                  "meaning": "between / among"
+                  "meaning": "between"
                 },
                 {
                   "word": "noi",
@@ -4961,7 +4961,7 @@ export const toscaAct2: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "storia",
@@ -5319,7 +5319,7 @@ export const toscaAct2: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "tradirvi",
@@ -5344,7 +5344,7 @@ export const toscaAct2: Act = {
                   "word": "che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "what"
                 },
                 {
                   "word": "dice",
@@ -5590,13 +5590,13 @@ export const toscaAct2: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "ora",
                   "lemma": "ora",
                   "pos": "noun",
-                  "meaning": "hour / now"
+                  "meaning": "hour"
                 },
                 {
                   "word": "assai",
@@ -5629,13 +5629,13 @@ export const toscaAct2: Act = {
                   "word": "Un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "ora",
                   "lemma": "ora",
                   "pos": "noun",
-                  "meaning": "hour / now"
+                  "meaning": "hour"
                 },
                 {
                   "word": "penosa",
@@ -5647,7 +5647,7 @@ export const toscaAct2: Act = {
                   "word": "Che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "what"
                 },
                 {
                   "word": "vuol",
@@ -5684,7 +5684,7 @@ export const toscaAct2: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "quella",
@@ -5789,7 +5789,7 @@ export const toscaAct2: Act = {
                   "word": "Che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "what"
                 },
                 {
                   "word": "avvien",
@@ -5871,7 +5871,7 @@ export const toscaAct2: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "cerchio",
@@ -5915,7 +5915,7 @@ export const toscaAct2: Act = {
                   "word": "che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "which"
                 },
                 {
                   "word": "ad",
@@ -5927,7 +5927,7 @@ export const toscaAct2: Act = {
                   "word": "ogni",
                   "lemma": "ogni",
                   "pos": "noun",
-                  "meaning": "every / each"
+                  "meaning": "every"
                 },
                 {
                   "word": "niego",
@@ -6086,7 +6086,7 @@ export const toscaAct2: Act = {
                   "word": "Un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "gemito",
@@ -6098,13 +6098,13 @@ export const toscaAct2: Act = {
                   "word": "Pietà",
                   "lemma": "pietà",
                   "pos": "noun",
-                  "meaning": "pity / mercy / piety"
+                  "meaning": "mercy"
                 },
                 {
                   "word": "pietà",
                   "lemma": "pietà",
                   "pos": "noun",
-                  "meaning": "pity / mercy / piety"
+                  "meaning": "mercy"
                 }
               ]
             }
@@ -6129,7 +6129,7 @@ export const toscaAct2: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "voi",
@@ -6326,7 +6326,7 @@ export const toscaAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "Tosca",
@@ -6351,13 +6351,13 @@ export const toscaAct2: Act = {
                   "word": "or",
                   "lemma": "oro",
                   "pos": "noun",
-                  "meaning": "gold / now"
+                  "meaning": "now (poetic 'ora')"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "vertà",
@@ -6394,7 +6394,7 @@ export const toscaAct2: Act = {
                   "word": "lo",
                   "lemma": "lo",
                   "pos": "particle",
-                  "meaning": "the / him / it"
+                  "meaning": "him"
                 },
                 {
                   "word": "veda",
@@ -6480,7 +6480,7 @@ export const toscaAct2: Act = {
                   "word": "Ti",
                   "lemma": "ti",
                   "pos": "pronoun",
-                  "meaning": "you / to-you"
+                  "meaning": "you"
                 },
                 {
                   "word": "fanno",
@@ -6505,7 +6505,7 @@ export const toscaAct2: Act = {
                   "word": "ancor",
                   "lemma": "ancor",
                   "pos": "noun",
-                  "meaning": "still / again"
+                  "meaning": "still"
                 }
               ]
             }
@@ -6768,7 +6768,7 @@ export const toscaAct2: Act = {
                   "word": "Lo",
                   "lemma": "lo",
                   "pos": "particle",
-                  "meaning": "the / him / it"
+                  "meaning": "him"
                 },
                 {
                   "word": "strazi",
@@ -6805,7 +6805,7 @@ export const toscaAct2: Act = {
                   "word": "Lo",
                   "lemma": "lo",
                   "pos": "particle",
-                  "meaning": "the / him / it"
+                  "meaning": "him"
                 },
                 {
                   "word": "strazia",
@@ -6919,7 +6919,7 @@ export const toscaAct2: Act = {
                   "word": "Mai",
                   "lemma": "mai",
                   "pos": "noun",
-                  "meaning": "never / ever"
+                  "meaning": "never"
                 },
                 {
                   "word": "Tosca",
@@ -7051,7 +7051,7 @@ export const toscaAct2: Act = {
                   "word": "Vi",
                   "lemma": "vi",
                   "pos": "pronoun",
-                  "meaning": "you / to-you / there"
+                  "meaning": "you"
                 },
                 {
                   "word": "sfido",
@@ -7115,7 +7115,7 @@ export const toscaAct2: Act = {
                   "word": "Vi",
                   "lemma": "vi",
                   "pos": "pronoun",
-                  "meaning": "you / to-you / there"
+                  "meaning": "you"
                 },
                 {
                   "word": "sfido",
@@ -7161,7 +7161,7 @@ export const toscaAct2: Act = {
                   "word": "Che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "what"
                 },
                 {
                   "word": "dire",
@@ -7186,13 +7186,13 @@ export const toscaAct2: Act = {
                   "word": "Su",
                   "lemma": "su",
                   "pos": "preposition",
-                  "meaning": "on / upon"
+                  "meaning": "on"
                 },
                 {
                   "word": "via",
                   "lemma": "via",
                   "pos": "noun",
-                  "meaning": "away / path"
+                  "meaning": "away"
                 }
               ]
             }
@@ -7302,13 +7302,13 @@ export const toscaAct2: Act = {
                   "word": "su",
                   "lemma": "su",
                   "pos": "preposition",
-                  "meaning": "on / upon"
+                  "meaning": "on"
                 },
                 {
                   "word": "via",
                   "lemma": "via",
                   "pos": "noun",
-                  "meaning": "away / path"
+                  "meaning": "away"
                 },
                 {
                   "word": "dove",
@@ -7375,7 +7375,7 @@ export const toscaAct2: Act = {
                   "word": "Che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "what"
                 },
                 {
                   "word": "orror",
@@ -7592,7 +7592,7 @@ export const toscaAct2: Act = {
                   "word": "che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "what"
                 },
                 {
                   "word": "sai",
@@ -7604,7 +7604,7 @@ export const toscaAct2: Act = {
                   "word": "che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "what"
                 },
                 {
                   "word": "puoi",
@@ -7670,13 +7670,13 @@ export const toscaAct2: Act = {
                   "word": "Che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "what"
                 },
                 {
                   "word": "v",
                   "lemma": "v",
                   "pos": "noun",
-                  "meaning": "you / there"
+                  "meaning": "you"
                 },
                 {
                   "word": "ho",
@@ -7694,13 +7694,13 @@ export const toscaAct2: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "vita",
                   "lemma": "vita",
                   "pos": "noun",
-                  "meaning": "life / waist"
+                  "meaning": "life"
                 },
                 {
                   "word": "mia",
@@ -7731,7 +7731,7 @@ export const toscaAct2: Act = {
                   "word": "che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "whom"
                 },
                 {
                   "word": "così",
@@ -8260,7 +8260,7 @@ export const toscaAct2: Act = {
                   "word": "lo",
                   "lemma": "lo",
                   "pos": "particle",
-                  "meaning": "the / him / it"
+                  "meaning": "him"
                 },
                 {
                   "word": "punirà",
@@ -8393,7 +8393,7 @@ export const toscaAct2: Act = {
                   "word": "Va",
                   "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "goes / go!"
+                  "meaning": "go!"
                 },
                 {
                   "word": "Spoletta",
@@ -8573,7 +8573,7 @@ export const toscaAct2: Act = {
                   "word": "Un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "messaggio",
@@ -8585,7 +8585,7 @@ export const toscaAct2: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "sconfitta",
@@ -8610,7 +8610,7 @@ export const toscaAct2: Act = {
                   "word": "Che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "what"
                 },
                 {
                   "word": "sconfitta",
@@ -8622,7 +8622,7 @@ export const toscaAct2: Act = {
                   "word": "Come",
                   "lemma": "come",
                   "pos": "noun",
-                  "meaning": "as / how / like"
+                  "meaning": "how"
                 },
                 {
                   "word": "Dove",
@@ -8647,7 +8647,7 @@ export const toscaAct2: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "at"
                 },
                 {
                   "word": "Marengo",
@@ -8763,7 +8763,7 @@ export const toscaAct2: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "fuga",
@@ -8840,19 +8840,19 @@ export const toscaAct2: Act = {
                   "word": "che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "that"
                 },
                 {
                   "word": "fa",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "does / makes"
+                  "meaning": "makes"
                 },
                 {
                   "word": "gli",
                   "lemma": "gli",
                   "pos": "particle",
-                  "meaning": "to-him / the"
+                  "meaning": "the"
                 },
                 {
                   "word": "empi",
@@ -9031,7 +9031,7 @@ export const toscaAct2: Act = {
                   "word": "pietà",
                   "lemma": "pietà",
                   "pos": "noun",
-                  "meaning": "pity / mercy / piety"
+                  "meaning": "pity"
                 },
                 {
                   "word": "di",
@@ -9095,7 +9095,7 @@ export const toscaAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "palesarmi",
@@ -9151,7 +9151,7 @@ export const toscaAct2: Act = {
                   "word": "Va",
                   "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "goes / go!"
+                  "meaning": "go!"
                 },
                 {
                   "word": "Moribondo",
@@ -9207,7 +9207,7 @@ export const toscaAct2: Act = {
                   "word": "via",
                   "lemma": "via",
                   "pos": "noun",
-                  "meaning": "away / path"
+                  "meaning": "away"
                 }
               ]
             }
@@ -9335,7 +9335,7 @@ export const toscaAct2: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "povera",
@@ -9378,7 +9378,7 @@ export const toscaAct2: Act = {
                   "word": "Così",
                   "lemma": "così",
                   "pos": "noun",
-                  "meaning": "so / thus"
+                  "meaning": "so"
                 },
                 {
                   "word": "accasciata",
@@ -9551,7 +9551,7 @@ export const toscaAct2: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "sorso",
@@ -9594,7 +9594,7 @@ export const toscaAct2: Act = {
                   "word": "Un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "sorso",
@@ -9713,7 +9713,7 @@ export const toscaAct2: Act = {
                   "word": "Mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "me"
                 },
                 {
                   "word": "dicon",
@@ -9737,7 +9737,7 @@ export const toscaAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "donna",
@@ -9768,7 +9768,7 @@ export const toscaAct2: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "myself"
                 },
                 {
                   "word": "vendo",
@@ -9891,7 +9891,7 @@ export const toscaAct2: Act = {
                   "word": "ora",
                   "lemma": "ora",
                   "pos": "noun",
-                  "meaning": "hour / now"
+                  "meaning": "hour"
                 },
                 {
                   "word": "io",
@@ -9990,7 +9990,7 @@ export const toscaAct2: Act = {
                   "word": "ti",
                   "lemma": "ti",
                   "pos": "pronoun",
-                  "meaning": "you / to-you"
+                  "meaning": "you"
                 },
                 {
                   "word": "mirai",
@@ -10021,7 +10021,7 @@ export const toscaAct2: Act = {
                   "word": "ti",
                   "lemma": "ti",
                   "pos": "pronoun",
-                  "meaning": "you / to-you"
+                  "meaning": "you"
                 },
                 {
                   "word": "vidi",
@@ -10033,7 +10033,7 @@ export const toscaAct2: Act = {
                   "word": "mai",
                   "lemma": "mai",
                   "pos": "noun",
-                  "meaning": "never / ever"
+                  "meaning": "never"
                 }
               ]
             },
@@ -10132,7 +10132,7 @@ export const toscaAct2: Act = {
                   "word": "che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "that"
                 },
                 {
                   "word": "odio",
@@ -10219,7 +10219,7 @@ export const toscaAct2: Act = {
                   "word": "ti",
                   "lemma": "ti",
                   "pos": "pronoun",
-                  "meaning": "you / to-you"
+                  "meaning": "to you"
                 },
                 {
                   "word": "avvinghiasti",
@@ -10256,7 +10256,7 @@ export const toscaAct2: Act = {
                   "word": "In",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "quell",
@@ -10397,7 +10397,7 @@ export const toscaAct2: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "myself"
                 },
                 {
                   "word": "avvento",
@@ -10461,7 +10461,7 @@ export const toscaAct2: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "me"
                 },
                 {
                   "word": "resta",
@@ -10552,7 +10552,7 @@ export const toscaAct2: Act = {
                   "word": "ti",
                   "lemma": "ti",
                   "pos": "pronoun",
-                  "meaning": "you / to-you"
+                  "meaning": "you"
                 },
                 {
                   "word": "farò",
@@ -10583,7 +10583,7 @@ export const toscaAct2: Act = {
                   "word": "Va",
                   "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "goes / go!"
+                  "meaning": "go!"
                 },
                 {
                   "word": "pure",
@@ -10663,7 +10663,7 @@ export const toscaAct2: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "cadavere",
@@ -10682,7 +10682,7 @@ export const toscaAct2: Act = {
                   "word": "Come",
                   "lemma": "come",
                   "pos": "noun",
-                  "meaning": "as / how / like"
+                  "meaning": "how"
                 },
                 {
                   "word": "tu",
@@ -10754,7 +10754,7 @@ export const toscaAct2: Act = {
                   "word": "ti",
                   "lemma": "ti",
                   "pos": "pronoun",
-                  "meaning": "you / to-you"
+                  "meaning": "you"
                 },
                 {
                   "word": "voglio",
@@ -10857,7 +10857,7 @@ export const toscaAct2: Act = {
                   "word": "Che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "what"
                 },
                 {
                   "word": "importa",
@@ -11215,7 +11215,7 @@ export const toscaAct2: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "patibolo",
@@ -11301,19 +11301,19 @@ export const toscaAct2: Act = {
                   "word": "ora",
                   "lemma": "ora",
                   "pos": "noun",
-                  "meaning": "hour / now"
+                  "meaning": "hour"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "vita",
                   "lemma": "vita",
                   "pos": "noun",
-                  "meaning": "life / waist"
+                  "meaning": "life"
                 }
               ]
             },
@@ -11350,7 +11350,7 @@ export const toscaAct2: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "angolo",
@@ -11380,7 +11380,7 @@ export const toscaAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "guardare",
@@ -11478,7 +11478,7 @@ export const toscaAct2: Act = {
                   "word": "va",
                   "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "goes / go!"
+                  "meaning": "goes"
                 },
                 {
                   "word": "ad",
@@ -11502,7 +11502,7 @@ export const toscaAct2: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "angolo",
@@ -11526,7 +11526,7 @@ export const toscaAct2: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "himself"
                 },
                 {
                   "word": "versa",
@@ -11580,7 +11580,7 @@ export const toscaAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "guardare",
@@ -11669,7 +11669,7 @@ export const toscaAct2: Act = {
                   "word": "mai",
                   "lemma": "mai",
                   "pos": "noun",
-                  "meaning": "never / ever"
+                  "meaning": "never"
                 },
                 {
                   "word": "male",
@@ -11793,7 +11793,7 @@ export const toscaAct2: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "mia",
@@ -11917,7 +11917,7 @@ export const toscaAct2: Act = {
                   "word": "ora",
                   "lemma": "ora",
                   "pos": "noun",
-                  "meaning": "hour / now"
+                  "meaning": "hour"
                 },
                 {
                   "word": "del",
@@ -12103,13 +12103,13 @@ export const toscaAct2: Act = {
                   "word": "ciel",
                   "lemma": "ciel",
                   "pos": "noun",
-                  "meaning": "sky / heaven"
+                  "meaning": "sky"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "which"
                 },
                 {
                   "word": "ne",
@@ -12152,7 +12152,7 @@ export const toscaAct2: Act = {
                   "word": "ora",
                   "lemma": "ora",
                   "pos": "noun",
-                  "meaning": "hour / now"
+                  "meaning": "hour"
                 },
                 {
                   "word": "del",
@@ -12268,7 +12268,7 @@ export const toscaAct2: Act = {
                   "word": "Mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "me"
                 },
                 {
                   "word": "vuoi",
@@ -12354,7 +12354,7 @@ export const toscaAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "te",
@@ -12410,7 +12410,7 @@ export const toscaAct2: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "tuo",
@@ -12522,7 +12522,7 @@ export const toscaAct2: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "at"
                 },
                 {
                   "word": "misero",
@@ -12565,13 +12565,13 @@ export const toscaAct2: Act = {
                   "word": "una",
                   "lemma": "una",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "vita",
                   "lemma": "vita",
                   "pos": "noun",
-                  "meaning": "life / waist"
+                  "meaning": "life"
                 },
                 {
                   "word": "io",
@@ -12601,7 +12601,7 @@ export const toscaAct2: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "istante",
@@ -12628,19 +12628,19 @@ export const toscaAct2: Act = {
                   "word": "Va",
                   "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "goes / go!"
+                  "meaning": "go!"
                 },
                 {
                   "word": "Va",
                   "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "goes / go!"
+                  "meaning": "go!"
                 },
                 {
                   "word": "Mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "me"
                 },
                 {
                   "word": "fai",
@@ -12671,7 +12671,7 @@ export const toscaAct2: Act = {
                   "word": "Chi",
                   "lemma": "chi",
                   "pos": "noun",
-                  "meaning": "who / whoever"
+                  "meaning": "who"
                 },
                 {
                   "word": "è",
@@ -12778,7 +12778,7 @@ export const toscaAct2: Act = {
                   "word": "lo",
                   "lemma": "lo",
                   "pos": "particle",
-                  "meaning": "the / him / it"
+                  "meaning": "him"
                 },
                 {
                   "word": "si",
@@ -12889,7 +12889,7 @@ export const toscaAct2: Act = {
                   "word": "tutto",
                   "lemma": "tutto",
                   "pos": "noun",
-                  "meaning": "all / whole"
+                  "meaning": "everything"
                 },
                 {
                   "word": "pronto",
@@ -13094,7 +13094,7 @@ export const toscaAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "Spoletta",
@@ -13158,7 +13158,7 @@ export const toscaAct2: Act = {
                   "word": "lo",
                   "lemma": "lo",
                   "pos": "particle",
-                  "meaning": "the / him / it"
+                  "meaning": "him"
                 },
                 {
                   "word": "voglio",
@@ -13246,7 +13246,7 @@ export const toscaAct2: Act = {
                   "word": "tutti",
                   "lemma": "tutti",
                   "pos": "noun",
-                  "meaning": "all / everyone"
+                  "meaning": "everyone"
                 }
               ]
             },
@@ -13333,13 +13333,13 @@ export const toscaAct2: Act = {
                   "word": "Chi",
                   "lemma": "chi",
                   "pos": "noun",
-                  "meaning": "who / whoever"
+                  "meaning": "who"
                 },
                 {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "assicura",
@@ -13521,7 +13521,7 @@ export const toscaAct2: Act = {
                   "word": "Come",
                   "lemma": "come",
                   "pos": "noun",
-                  "meaning": "as / how / like"
+                  "meaning": "as"
                 },
                 {
                   "word": "facemmo",
@@ -13564,7 +13564,7 @@ export const toscaAct2: Act = {
                   "word": "Un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "an"
                 },
                 {
                   "word": "uccisione",
@@ -13595,7 +13595,7 @@ export const toscaAct2: Act = {
                   "word": "Come",
                   "lemma": "come",
                   "pos": "noun",
-                  "meaning": "as / how / like"
+                  "meaning": "as"
                 }
               ]
             },
@@ -13695,7 +13695,7 @@ export const toscaAct2: Act = {
                   "word": "Va",
                   "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "goes / go!"
+                  "meaning": "go!"
                 }
               ]
             }
@@ -13844,7 +13844,7 @@ export const toscaAct2: Act = {
                   "word": "Come",
                   "lemma": "come",
                   "pos": "noun",
-                  "meaning": "as / how / like"
+                  "meaning": "like"
                 },
                 {
                   "word": "Palmieri",
@@ -13935,7 +13935,7 @@ export const toscaAct2: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "salvacondotto",
@@ -14115,7 +14115,7 @@ export const toscaAct2: Act = {
                   "word": "qual",
                   "lemma": "qual",
                   "pos": "noun",
-                  "meaning": "what / which"
+                  "meaning": "which"
                 },
                 {
                   "word": "via",
@@ -14146,7 +14146,7 @@ export const toscaAct2: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "più",
@@ -14284,7 +14284,7 @@ export const toscaAct2: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "grido",
@@ -14483,7 +14483,7 @@ export const toscaAct2: Act = {
                   "word": "Ti",
                   "lemma": "ti",
                   "pos": "pronoun",
-                  "meaning": "you / to-you"
+                  "meaning": "you"
                 },
                 {
                   "word": "soffoca",
@@ -14526,13 +14526,13 @@ export const toscaAct2: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "by"
                 },
                 {
                   "word": "una",
                   "lemma": "una",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "donna",
@@ -14619,7 +14619,7 @@ export const toscaAct2: Act = {
                   "word": "Son",
                   "lemma": "son",
                   "pos": "noun",
-                  "meaning": "am / are"
+                  "meaning": "am"
                 },
                 {
                   "word": "Tosca",
@@ -14741,7 +14741,7 @@ export const toscaAct2: Act = {
                   "word": "Or",
                   "lemma": "oro",
                   "pos": "noun",
-                  "meaning": "gold / now"
+                  "meaning": "now (poetic 'ora')"
                 },
                 {
                   "word": "gli",
@@ -14796,7 +14796,7 @@ export const toscaAct2: Act = {
                   "word": "tutta",
                   "lemma": "tutta",
                   "pos": "noun",
-                  "meaning": "all / whole"
+                  "meaning": "all"
                 },
                 {
                   "word": "Roma",
@@ -14858,13 +14858,13 @@ export const toscaAct2: Act = {
                   "word": "va",
                   "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "goes / go!"
+                  "meaning": "goes"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "prendere",
@@ -14918,7 +14918,7 @@ export const toscaAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "sinistra",
@@ -14996,7 +14996,7 @@ export const toscaAct2: Act = {
                   "word": "una",
                   "lemma": "una",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "candela",
@@ -15014,7 +15014,7 @@ export const toscaAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "destra",
@@ -15038,7 +15038,7 @@ export const toscaAct2: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "Scarpia",
@@ -15074,7 +15074,7 @@ export const toscaAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "sinistra",
@@ -15092,7 +15092,7 @@ export const toscaAct2: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "nuovo",
@@ -15122,7 +15122,7 @@ export const toscaAct2: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "crocefisso",
@@ -15134,13 +15134,13 @@ export const toscaAct2: Act = {
                   "word": "va",
                   "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "goes / go!"
+                  "meaning": "goes"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "staccarlo",
@@ -15218,7 +15218,7 @@ export const toscaAct2: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "Scarpia",
@@ -15284,7 +15284,7 @@ export const toscaAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "sé",

@@ -136,7 +136,7 @@ export const laTraviataAct3: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "sorso",
@@ -243,7 +243,7 @@ export const laTraviataAct3: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "po",
@@ -356,7 +356,7 @@ export const laTraviataAct3: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "me"
                 },
                 {
                   "word": "vo",
@@ -459,19 +459,19 @@ export const laTraviataAct3: Act = {
                   "word": "Or",
                   "lemma": "oro",
                   "pos": "noun",
-                  "meaning": "gold / now"
+                  "meaning": "now (poetic 'ora')"
                 },
                 {
                   "word": "come",
                   "lemma": "come",
                   "pos": "noun",
-                  "meaning": "as / how / like"
+                  "meaning": "how"
                 },
                 {
                   "word": "vi",
                   "lemma": "vi",
                   "pos": "pronoun",
-                  "meaning": "you / to-you / there"
+                  "meaning": "you"
                 },
                 {
                   "word": "sentite",
@@ -559,7 +559,7 @@ export const laTraviataAct3: Act = {
                   "word": "Mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "me"
                 },
                 {
                   "word": "confortò",
@@ -577,7 +577,7 @@ export const laTraviataAct3: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "pio",
@@ -620,7 +620,7 @@ export const laTraviataAct3: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "sofferenti",
@@ -781,7 +781,7 @@ export const laTraviataAct3: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "bugia",
@@ -806,7 +806,7 @@ export const laTraviataAct3: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "medici",
@@ -888,7 +888,7 @@ export const laTraviataAct3: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "me"
                 },
                 {
                   "word": "scordate",
@@ -913,13 +913,13 @@ export const laTraviataAct3: Act = {
                   "word": "Come",
                   "lemma": "come",
                   "pos": "noun",
-                  "meaning": "as / how / like"
+                  "meaning": "how"
                 },
                 {
                   "word": "va",
                   "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "goes / go!"
+                  "meaning": "go!"
                 },
                 {
                   "word": "signore",
@@ -946,7 +946,7 @@ export const laTraviataAct3: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "her"
                 },
                 {
                   "word": "tisi",
@@ -1018,7 +1018,7 @@ export const laTraviataAct3: Act = {
                   "word": "Or",
                   "lemma": "oro",
                   "pos": "noun",
-                  "meaning": "gold / now"
+                  "meaning": "now (poetic 'ora')"
                 },
                 {
                   "word": "fate",
@@ -1092,7 +1092,7 @@ export const laTraviataAct3: Act = {
                   "word": "Tutta",
                   "lemma": "tutta",
                   "pos": "noun",
-                  "meaning": "all / whole"
+                  "meaning": "all"
                 },
                 {
                   "word": "Parigi",
@@ -1221,7 +1221,7 @@ export const laTraviataAct3: Act = {
                   "word": "V",
                   "lemma": "v",
                   "pos": "noun",
-                  "meaning": "you / there"
+                  "meaning": "there"
                 },
                 {
                   "word": "ha",
@@ -1233,7 +1233,7 @@ export const laTraviataAct3: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "quello",
@@ -1299,7 +1299,7 @@ export const laTraviataAct3: Act = {
                   "word": "ne",
                   "lemma": "ne",
                   "pos": "noun",
-                  "meaning": "of-it / of-them"
+                  "meaning": "of them"
                 },
                 {
                   "word": "reca",
@@ -1385,7 +1385,7 @@ export const laTraviataAct3: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "me"
                 },
                 {
                   "word": "sarà",
@@ -1532,7 +1532,7 @@ export const laTraviataAct3: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "promessa",
@@ -1544,7 +1544,7 @@ export const laTraviataAct3: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "disfida",
@@ -1638,7 +1638,7 @@ export const laTraviataAct3: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "stranio",
@@ -1693,7 +1693,7 @@ export const laTraviataAct3: Act = {
                   "word": "gli",
                   "lemma": "gli",
                   "pos": "particle",
-                  "meaning": "to-him / the"
+                  "meaning": "to him"
                 },
                 {
                   "word": "ho",
@@ -1724,7 +1724,7 @@ export const laTraviataAct3: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "voi",
@@ -1804,7 +1804,7 @@ export const laTraviataAct3: Act = {
                   "word": "Un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "avvenir",
@@ -1903,7 +1903,7 @@ export const laTraviataAct3: Act = {
                   "word": "mai",
                   "lemma": "mai",
                   "pos": "noun",
-                  "meaning": "never / ever"
+                  "meaning": "never"
                 }
               ]
             },
@@ -1922,13 +1922,13 @@ export const laTraviataAct3: Act = {
                   "word": "come",
                   "lemma": "come",
                   "pos": "noun",
-                  "meaning": "as / how / like"
+                  "meaning": "how"
                 },
                 {
                   "word": "son",
                   "lemma": "son",
                   "pos": "noun",
-                  "meaning": "am / are"
+                  "meaning": "am"
                 },
                 {
                   "word": "mutata",
@@ -1965,7 +1965,7 @@ export const laTraviataAct3: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "sperar",
@@ -2026,7 +2026,7 @@ export const laTraviataAct3: Act = {
                   "word": "ogni",
                   "lemma": "ogni",
                   "pos": "noun",
-                  "meaning": "every / each"
+                  "meaning": "every"
                 },
                 {
                   "word": "speranza",
@@ -2131,7 +2131,7 @@ export const laTraviataAct3: Act = {
                   "word": "son",
                   "lemma": "son",
                   "pos": "noun",
-                  "meaning": "am / are"
+                  "meaning": "are"
                 },
                 {
                   "word": "pallenti",
@@ -2174,7 +2174,7 @@ export const laTraviataAct3: Act = {
                   "word": "pur",
                   "lemma": "pur",
                   "pos": "noun",
-                  "meaning": "even / yet / alas"
+                  "meaning": "even"
                 },
                 {
                   "word": "esso",
@@ -2186,7 +2186,7 @@ export const laTraviataAct3: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "manca",
@@ -2340,13 +2340,13 @@ export const laTraviataAct3: Act = {
                   "word": "Or",
                   "lemma": "oro",
                   "pos": "noun",
-                  "meaning": "gold / now"
+                  "meaning": "now (poetic 'ora')"
                 },
                 {
                   "word": "tutto",
                   "lemma": "tutto",
                   "pos": "noun",
-                  "meaning": "all / whole"
+                  "meaning": "everything"
                 },
                 {
                   "word": "finì",
@@ -2420,7 +2420,7 @@ export const laTraviataAct3: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "tomba",
@@ -2444,13 +2444,13 @@ export const laTraviataAct3: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "tutto",
                   "lemma": "tutto",
                   "pos": "noun",
-                  "meaning": "all / whole"
+                  "meaning": "everything"
                 },
                 {
                   "word": "è",
@@ -2505,7 +2505,7 @@ export const laTraviataAct3: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "mia",
@@ -2683,13 +2683,13 @@ export const laTraviataAct3: Act = {
                   "word": "Or",
                   "lemma": "oro",
                   "pos": "noun",
-                  "meaning": "gold / now"
+                  "meaning": "now (poetic 'ora')"
                 },
                 {
                   "word": "tutto",
                   "lemma": "tutto",
                   "pos": "noun",
-                  "meaning": "all / whole"
+                  "meaning": "everything"
                 },
                 {
                   "word": "finì",
@@ -2859,7 +2859,7 @@ export const laTraviataAct3: Act = {
                   "word": "ogni",
                   "lemma": "ogni",
                   "pos": "noun",
-                  "meaning": "every / each"
+                  "meaning": "every"
                 },
                 {
                   "word": "cornuto",
@@ -3095,7 +3095,7 @@ export const laTraviataAct3: Act = {
                   "word": "ogni",
                   "lemma": "ogni",
                   "pos": "noun",
-                  "meaning": "every / each"
+                  "meaning": "every"
                 },
                 {
                   "word": "macello",
@@ -3152,7 +3152,7 @@ export const laTraviataAct3: Act = {
                   "word": "Tutti",
                   "lemma": "tutti",
                   "pos": "noun",
-                  "meaning": "all / everyone"
+                  "meaning": "all"
                 },
                 {
                   "word": "plauditelo",
@@ -3302,7 +3302,7 @@ export const laTraviataAct3: Act = {
                   "word": "Che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "what"
                 },
                 {
                   "word": "t",
@@ -3364,7 +3364,7 @@ export const laTraviataAct3: Act = {
                   "word": "Vi",
                   "lemma": "vi",
                   "pos": "pronoun",
-                  "meaning": "you / to-you / there"
+                  "meaning": "you"
                 },
                 {
                   "word": "sentite",
@@ -3463,7 +3463,7 @@ export const laTraviataAct3: Act = {
                   "word": "che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "what"
                 },
                 {
                   "word": "vuoi",
@@ -3500,7 +3500,7 @@ export const laTraviataAct3: Act = {
                   "word": "vi",
                   "lemma": "vi",
                   "pos": "pronoun",
-                  "meaning": "you / to-you / there"
+                  "meaning": "you"
                 },
                 {
                   "word": "volli",
@@ -3519,7 +3519,7 @@ export const laTraviataAct3: Act = {
                   "word": "Una",
                   "lemma": "una",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "gioia",
@@ -3550,7 +3550,7 @@ export const laTraviataAct3: Act = {
                   "word": "Una",
                   "lemma": "una",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "gioia",
@@ -3761,7 +3761,7 @@ export const laTraviataAct3: Act = {
                   "word": "sono",
                   "lemma": "sono",
                   "pos": "noun",
-                  "meaning": "am / are"
+                  "meaning": "am"
                 },
                 {
                   "word": "so",
@@ -3773,7 +3773,7 @@ export const laTraviataAct3: Act = {
                   "word": "tutto",
                   "lemma": "tutto",
                   "pos": "noun",
-                  "meaning": "all / whole"
+                  "meaning": "everything"
                 },
                 {
                   "word": "o",
@@ -3816,7 +3816,7 @@ export const laTraviataAct3: Act = {
                   "word": "che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "that"
                 },
                 {
                   "word": "alfine",
@@ -3834,7 +3834,7 @@ export const laTraviataAct3: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "sei",
@@ -3859,7 +3859,7 @@ export const laTraviataAct3: Act = {
                   "word": "Da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "from"
                 },
                 {
                   "word": "questo",
@@ -4024,7 +4024,7 @@ export const laTraviataAct3: Act = {
                   "word": "che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "that"
                 },
                 {
                   "word": "uccidere",
@@ -4159,7 +4159,7 @@ export const laTraviataAct3: Act = {
                   "word": "Ch",
                   "lemma": "ch",
                   "pos": "noun",
-                  "meaning": "that / which"
+                  "meaning": "that"
                 },
                 {
                   "word": "io",
@@ -4171,7 +4171,7 @@ export const laTraviataAct3: Act = {
                   "word": "ti",
                   "lemma": "ti",
                   "pos": "pronoun",
-                  "meaning": "you / to-you"
+                  "meaning": "you"
                 },
                 {
                   "word": "perdoni",
@@ -4183,7 +4183,7 @@ export const laTraviataAct3: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "rea",
@@ -4238,7 +4238,7 @@ export const laTraviataAct3: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "me"
                 },
                 {
                   "word": "rendé",
@@ -4300,7 +4300,7 @@ export const laTraviataAct3: Act = {
                   "word": "Mai",
                   "lemma": "mai",
                   "pos": "noun",
-                  "meaning": "never / ever"
+                  "meaning": "ever"
                 },
                 {
                   "word": "più",
@@ -4324,7 +4324,7 @@ export const laTraviataAct3: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "from"
                 },
                 {
                   "word": "me",
@@ -4386,7 +4386,7 @@ export const laTraviataAct3: Act = {
                   "word": "vita",
                   "lemma": "vita",
                   "pos": "noun",
-                  "meaning": "life / waist"
+                  "meaning": "life"
                 },
                 {
                   "word": "uniti",
@@ -4448,7 +4448,7 @@ export const laTraviataAct3: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "mia/tua",
@@ -4503,7 +4503,7 @@ export const laTraviataAct3: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "sarai",
@@ -4522,7 +4522,7 @@ export const laTraviataAct3: Act = {
                   "word": "Tutto",
                   "lemma": "tutto",
                   "pos": "noun",
-                  "meaning": "all / whole"
+                  "meaning": "all"
                 },
                 {
                   "word": "il",
@@ -4583,13 +4583,13 @@ export const laTraviataAct3: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "tempio",
@@ -4746,7 +4746,7 @@ export const laTraviataAct3: Act = {
                   "word": "mai",
                   "lemma": "mai",
                   "pos": "noun",
-                  "meaning": "never / ever"
+                  "meaning": "never"
                 }
               ]
             },
@@ -4880,13 +4880,13 @@ export const laTraviataAct3: Act = {
                   "word": "ora",
                   "lemma": "ora",
                   "pos": "noun",
-                  "meaning": "hour / now"
+                  "meaning": "now"
                 },
                 {
                   "word": "son",
                   "lemma": "son",
                   "pos": "noun",
-                  "meaning": "am / are"
+                  "meaning": "am"
                 },
                 {
                   "word": "forte",
@@ -4989,7 +4989,7 @@ export const laTraviataAct3: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "vestire",
@@ -5109,7 +5109,7 @@ export const laTraviataAct3: Act = {
                   "word": "che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "what"
                 },
                 {
                   "word": "vedo",
@@ -5128,7 +5128,7 @@ export const laTraviataAct3: Act = {
                   "word": "Va",
                   "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "goes / go!"
+                  "meaning": "go!"
                 },
                 {
                   "word": "pel",
@@ -5167,7 +5167,7 @@ export const laTraviataAct3: Act = {
                   "word": "che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "that"
                 },
                 {
                   "word": "Alfredo",
@@ -5229,7 +5229,7 @@ export const laTraviataAct3: Act = {
                   "word": "che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "that"
                 },
                 {
                   "word": "vivere",
@@ -5241,7 +5241,7 @@ export const laTraviataAct3: Act = {
                   "word": "ancor",
                   "lemma": "ancor",
                   "pos": "noun",
-                  "meaning": "still / again"
+                  "meaning": "still"
                 },
                 {
                   "word": "vogl'io",
@@ -5347,7 +5347,7 @@ export const laTraviataAct3: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "niuno",
@@ -5440,7 +5440,7 @@ export const laTraviataAct3: Act = {
                   "word": "che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "who"
                 },
                 {
                   "word": "penato",
@@ -5489,7 +5489,7 @@ export const laTraviataAct3: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "tergere",
@@ -5887,7 +5887,7 @@ export const laTraviataAct3: Act = {
                   "word": "mai",
                   "lemma": "mai",
                   "pos": "noun",
-                  "meaning": "never / ever"
+                  "meaning": "ever"
                 },
                 {
                   "word": "deh",
@@ -5936,7 +5936,7 @@ export const laTraviataAct3: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "costanza",
@@ -6130,7 +6130,7 @@ export const laTraviataAct3: Act = {
                   "word": "Signor",
                   "lemma": "signor",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "sir"
                 }
               ]
             }
@@ -6180,7 +6180,7 @@ export const laTraviataAct3: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "me"
                 },
                 {
                   "word": "scordaste",
@@ -6230,7 +6230,7 @@ export const laTraviataAct3: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "stringervi",
@@ -6347,7 +6347,7 @@ export const laTraviataAct3: Act = {
                   "word": "sono",
                   "lemma": "sono",
                   "pos": "noun",
-                  "meaning": "am / are"
+                  "meaning": "am"
                 }
               ]
             },
@@ -6409,7 +6409,7 @@ export const laTraviataAct3: Act = {
                   "word": "Di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "quanti",
@@ -6458,7 +6458,7 @@ export const laTraviataAct3: Act = {
                   "word": "Che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "what"
                 },
                 {
                   "word": "mai",
@@ -6522,7 +6522,7 @@ export const laTraviataAct3: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "her"
                 },
                 {
                   "word": "vedi",
@@ -6657,7 +6657,7 @@ export const laTraviataAct3: Act = {
                   "word": "ogni",
                   "lemma": "ogni",
                   "pos": "noun",
-                  "meaning": "every / each"
+                  "meaning": "every"
                 },
                 {
                   "word": "suo",
@@ -6713,7 +6713,7 @@ export const laTraviataAct3: Act = {
                   "word": "tutto",
                   "lemma": "tutto",
                   "pos": "noun",
-                  "meaning": "all / whole"
+                  "meaning": "all"
                 },
                 {
                   "word": "il",
@@ -6749,7 +6749,7 @@ export const laTraviataAct3: Act = {
                   "word": "ora",
                   "lemma": "ora",
                   "pos": "noun",
-                  "meaning": "hour / now"
+                  "meaning": "now"
                 },
                 {
                   "word": "sol",
@@ -6786,7 +6786,7 @@ export const laTraviataAct3: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "me",
@@ -6903,7 +6903,7 @@ export const laTraviataAct3: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "rammentar",
@@ -6915,7 +6915,7 @@ export const laTraviataAct3: Act = {
                   "word": "ti",
                   "lemma": "ti",
                   "pos": "pronoun",
-                  "meaning": "you / to-you"
+                  "meaning": "you"
                 },
                 {
                   "word": "torni",
@@ -6940,7 +6940,7 @@ export const laTraviataAct3: Act = {
                   "word": "che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "who"
                 },
                 {
                   "word": "sì",
@@ -6977,7 +6977,7 @@ export const laTraviataAct3: Act = {
                   "word": "una",
                   "lemma": "una",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "pudica",
@@ -7039,7 +7039,7 @@ export const laTraviataAct3: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "te",
@@ -7094,7 +7094,7 @@ export const laTraviataAct3: Act = {
                   "word": "lo",
                   "lemma": "lo",
                   "pos": "particle",
-                  "meaning": "the / him / it"
+                  "meaning": "it"
                 },
                 {
                   "word": "vo",
@@ -7150,7 +7150,7 @@ export const laTraviataAct3: Act = {
                   "word": "che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "that"
                 },
                 {
                   "word": "dono",
@@ -7175,13 +7175,13 @@ export const laTraviataAct3: Act = {
                   "word": "Di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of / from"
                 },
                 {
                   "word": "chi",
                   "lemma": "chi",
                   "pos": "noun",
-                  "meaning": "who / whoever"
+                  "meaning": "who"
                 },
                 {
                   "word": "nel",
@@ -7193,19 +7193,19 @@ export const laTraviataAct3: Act = {
                   "word": "ciel",
                   "lemma": "ciel",
                   "pos": "noun",
-                  "meaning": "sky / heaven"
+                  "meaning": "heaven"
                 },
                 {
                   "word": "tra",
                   "lemma": "tra",
                   "pos": "preposition",
-                  "meaning": "between / among"
+                  "meaning": "among"
                 },
                 {
                   "word": "gli",
                   "lemma": "gli",
                   "pos": "particle",
-                  "meaning": "to-him / the"
+                  "meaning": "the"
                 },
                 {
                   "word": "angeli",
@@ -7230,7 +7230,7 @@ export const laTraviataAct3: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "for"
                 },
                 {
                   "word": "lei",
@@ -7242,7 +7242,7 @@ export const laTraviataAct3: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "for"
                 },
                 {
                   "word": "te",
@@ -7337,7 +7337,7 @@ export const laTraviataAct3: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "strazio",
@@ -7380,7 +7380,7 @@ export const laTraviataAct3: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "me"
                 },
                 {
                   "word": "trasse",
@@ -7460,7 +7460,7 @@ export const laTraviataAct3: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "from"
                 },
                 {
                   "word": "me",
@@ -7497,7 +7497,7 @@ export const laTraviataAct3: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "solo",
@@ -7590,7 +7590,7 @@ export const laTraviataAct3: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "disperato",
@@ -7621,7 +7621,7 @@ export const laTraviataAct3: Act = {
                   "word": "lo",
                   "lemma": "lo",
                   "pos": "particle",
-                  "meaning": "the / him / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "strazio",
@@ -7732,7 +7732,7 @@ export const laTraviataAct3: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "for"
                 },
                 {
                   "word": "te",
@@ -7788,7 +7788,7 @@ export const laTraviataAct3: Act = {
                   "word": "ti",
                   "lemma": "ti",
                   "pos": "pronoun",
-                  "meaning": "you / to-you"
+                  "meaning": "you"
                 },
                 {
                   "word": "chiama",
@@ -7800,7 +7800,7 @@ export const laTraviataAct3: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "sé",
@@ -7852,7 +7852,7 @@ export const laTraviataAct3: Act = {
                   "word": "Che",
                   "lemma": "che",
                   "pos": "noun",
-                  "meaning": "that / which / what"
+                  "meaning": "what"
                 }
               ]
             }
@@ -7915,7 +7915,7 @@ export const laTraviataAct3: Act = {
                   "word": "In",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "me",
@@ -7989,7 +7989,7 @@ export const laTraviataAct3: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "vivere",

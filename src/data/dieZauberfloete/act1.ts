@@ -342,6 +342,12 @@ export const dieZauberfloeteAct1: Act = {
                   "pos": "idiom",
                   "meaning": "picture-perfect handsome",
                   "notes": "Literally 'handsome enough to paint'."
+                },
+                {
+                  "word": "Ja",
+                  "lemma": "ja",
+                  "pos": "interjection",
+                  "meaning": "yes"
                 }
               ]
             }
@@ -551,6 +557,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "hin",
                   "pos": "particle",
                   "meaning": "just thither / along"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "just / go ahead (encouraging)"
                 }
               ]
             },
@@ -1008,6 +1020,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "kein",
                   "pos": "pronoun",
                   "meaning": "none"
+                },
+                {
+                  "word": "Doch",
+                  "lemma": "doch",
+                  "pos": "particle",
+                  "meaning": "though / after all (modal)"
                 }
               ]
             },
@@ -1053,6 +1071,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "leben",
                   "pos": "idiom",
                   "meaning": "farewell (literally: live well)"
+                },
+                {
+                  "word": "wohl",
+                  "lemma": "wohl",
+                  "pos": "adverb",
+                  "meaning": "well (in 'lebe wohl': farewell)"
                 }
               ]
             },
@@ -1448,6 +1472,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "mein",
                   "pos": "pronoun",
                   "meaning": "mine (predicative possessive)"
+                },
+                {
+                  "word": "ja",
+                  "lemma": "ja",
+                  "pos": "particle",
+                  "meaning": "after all / as you know (modal)"
                 }
               ]
             },
@@ -2397,6 +2427,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "sie",
                   "pos": "pronoun",
                   "meaning": "it [this region]"
+                },
+                {
+                  "word": "Schon",
+                  "lemma": "schon",
+                  "pos": "adverb",
+                  "meaning": "fair enough (in 'schon recht')"
                 }
               ],
               "grammarNote": "'Schon recht!' is an idiom meaning 'Fair enough!' or 'Right you are!' (literally: 'Already right!')."
@@ -2430,6 +2466,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "Welt",
                   "pos": "idiom",
                   "meaning": "come into the world / born"
+                },
+                {
+                  "word": "eben",
+                  "lemma": "eben",
+                  "pos": "adverb",
+                  "meaning": "just (as)"
                 }
               ],
               "grammarNote": "'auf die Welt kommen' is the German idiom for 'to be born' (literally: 'to come onto the world')."
@@ -2715,6 +2757,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "schützen",
                   "pos": "verb",
                   "meaning": "protects / shelters"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "only / just"
                 }
               ],
               "grammarNote": "The 1791 text has 'sieht' (archaic/typesetting error for 'steht'). Relative clause 'die mich... schützt' with dative preposition 'vor'."
@@ -2917,6 +2965,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "gar",
                   "pos": "adverb",
                   "meaning": "perhaps even"
+                },
+                {
+                  "word": "etwa",
+                  "lemma": "etwa",
+                  "pos": "particle",
+                  "meaning": "perhaps / by any chance (modal)"
                 }
               ],
               "grammarNote": "Exclamatory conditional with subjunctive II 'wäre'."
@@ -2957,6 +3011,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "sehen",
                   "pos": "verb",
                   "meaning": "to see"
+                },
+                {
+                  "word": "schon",
+                  "lemma": "schon",
+                  "pos": "adverb",
+                  "meaning": "already"
                 }
               ],
               "grammarNote": "Infinitive clause 'zu sehen' dependent on predicate adjective 'glücklich'."
@@ -3044,6 +3104,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "denken",
                   "pos": "verb",
                   "meaning": "thought"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "only / just"
                 }
               ],
               "grammarNote": "Archaic spelling 'Sey' for modern 'Sei'."
@@ -3521,6 +3587,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "halten",
                   "pos": "verb",
                   "meaning": "I take [you for]"
+                },
+                {
+                  "word": "halt",
+                  "lemma": "halten",
+                  "pos": "verb",
+                  "meaning": "take / hold (to be)"
                 }
               ],
               "grammarNote": "Aposiopesis: sentence interrupted before completing the idiom 'halten für' (take someone for)."
@@ -3580,6 +3652,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "packen",
                   "pos": "verb",
                   "meaning": "grab / seize"
+                },
+                {
+                  "word": "denn",
+                  "lemma": "denn",
+                  "pos": "particle",
+                  "meaning": "then / really (in questions)"
                 }
               ],
               "grammarNote": "Modal particle 'doch' completing Tamino's unfinished sentence. Dative object with 'trauen' ('traue mir nicht')."
@@ -3653,6 +3731,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "bekämpfen",
                   "pos": "verb",
                   "meaning": "fought / defeated"
+                },
+                {
+                  "word": "wohl",
+                  "lemma": "wohl",
+                  "pos": "particle",
+                  "meaning": "indeed / perhaps (modal)"
                 }
               ],
               "grammarNote": "Modal particles 'wohl gar' (perhaps even / indeed). Relative clause with past tense 'bekämpfte'."
@@ -4157,6 +4241,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "Feige",
                   "pos": "noun",
                   "meaning": "figs"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "only / just"
                 }
               ],
               "grammarNote": "Separable prefix verb 'abnehmen' in subordinate clause with final placement. Antecedent 'sie' = 'they [the Ladies]'."
@@ -4229,6 +4319,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "bedecken",
                   "pos": "verb",
                   "meaning": "cover"
+                },
+                {
+                  "word": "denn",
+                  "lemma": "denn",
+                  "pos": "conjunction",
+                  "meaning": "for / because"
                 }
               ],
               "grammarNote": "Unreal conditional (irrealis) with subjunctive II 'wären' and compound subjunctive 'würden bedecken'. Antecedent 'sie' = 'they [the Ladies]'."
@@ -4278,6 +4374,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "drohen",
                   "pos": "verb",
                   "meaning": "threaten"
+                },
+                {
+                  "word": "schon",
+                  "lemma": "schon",
+                  "pos": "adverb",
+                  "meaning": "already"
                 }
               ],
               "grammarNote": "Archaic spelling 'Sey' for 'Sei'. 'drohen' takes dative 'mir'. Antecedent 'sie' = 'they [the Ladies]'."
@@ -4355,6 +4457,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "wider",
                   "pos": "preposition",
                   "meaning": "against"
+                },
+                {
+                  "word": "denn",
+                  "lemma": "denn",
+                  "pos": "particle",
+                  "meaning": "then / really (in questions)"
                 }
               ],
               "grammarNote": "Preposition 'wider' takes accusative 'mich'. Antecedent 'sie' = 'they [the Ladies]'."
@@ -4476,6 +4584,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "mögen",
                   "pos": "verb",
                   "meaning": "may"
+                },
+                {
+                  "word": "wohl",
+                  "lemma": "wohl",
+                  "pos": "adverb",
+                  "meaning": "well (wohl bekommen: agree with you)"
                 }
               ],
               "grammarNote": "'wohl bekommen' is an idiom wishing someone good health or digestion from food (literally: 'may it agree with you well'). Here the Lady uses it sarcastically as she hands Papageno a stone instead of food."
@@ -5130,6 +5244,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "sein",
                   "pos": "verb",
                   "meaning": "is it alone / only it"
+                },
+                {
+                  "word": "Ja",
+                  "lemma": "ja",
+                  "pos": "interjection",
+                  "meaning": "yes"
                 }
               ]
             },
@@ -5143,6 +5263,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "können",
                   "pos": "verb",
                   "meaning": "could find"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "only / just"
                 }
               ],
               "grammarNote": "Unfulfilled wish clause with 'wenn' and subjunctive II 'könnte' at clause end."
@@ -5157,6 +5283,18 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "stehen",
                   "pos": "verb",
                   "meaning": "would stand"
+                },
+                {
+                  "word": "doch",
+                  "lemma": "doch",
+                  "pos": "particle",
+                  "meaning": "surely / indeed (modal)"
+                },
+                {
+                  "word": "schon",
+                  "lemma": "schon",
+                  "pos": "adverb",
+                  "meaning": "already"
                 }
               ],
               "grammarNote": "Subjunctive II form 'stünde' expresses an ardent hypothetical wish."
@@ -5499,6 +5637,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "Herz",
                   "pos": "noun",
                   "meaning": "heart"
+                },
+                {
+                  "word": "Ja",
+                  "lemma": "ja",
+                  "pos": "interjection",
+                  "meaning": "yes"
                 }
               ],
               "grammarNote": "Archaic dative form 'Gesichte'. Antecedent 'ihr' = 'her [the Queen's]'."
@@ -6483,6 +6627,12 @@ export const dieZauberfloeteAct1: Act = {
                   "pos": "verb",
                   "meaning": "is missing / lacking to me",
                   "notes": "German construction: 'jemandem fehlen' = to be missed by someone."
+                },
+                {
+                  "word": "denn",
+                  "lemma": "denn",
+                  "pos": "conjunction",
+                  "meaning": "for / because"
                 }
               ],
               "grammarNote": "German uses 'jemand fehlt mir' (literally 'someone is lacking to me') where English says 'I miss someone'."
@@ -6659,6 +6809,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "schwach",
                   "pos": "adjective",
                   "meaning": "too weak"
+                },
+                {
+                  "word": "denn",
+                  "lemma": "denn",
+                  "pos": "conjunction",
+                  "meaning": "for / because"
                 }
               ]
             },
@@ -6796,6 +6952,12 @@ export const dieZauberfloeteAct1: Act = {
                   "pos": "noun",
                   "meaning": "senses",
                   "notes": "Archaic weak plural 'Sinnen' for modern 'Sinne'."
+                },
+                {
+                  "word": "denn",
+                  "lemma": "denn",
+                  "pos": "particle",
+                  "meaning": "then / really (in questions)"
                 }
               ],
               "grammarNote": "Archaic spelling 'Ists' without apostrophe. Archaic plural 'Sinnen' for modern 'Sinne'."
@@ -6943,6 +7105,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "dahin",
                   "pos": "adverb",
                   "meaning": "gone / vanished"
+                },
+                {
+                  "word": "denn",
+                  "lemma": "denn",
+                  "pos": "conjunction",
+                  "meaning": "for / because"
                 }
               ]
             }
@@ -7109,6 +7277,18 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "nur",
                   "pos": "particle",
                   "meaning": "just not"
+                },
+                {
+                  "word": "Ja",
+                  "lemma": "ja",
+                  "pos": "interjection",
+                  "meaning": "yes"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "just (don't...)"
                 }
               ]
             }
@@ -7201,6 +7381,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "Lügner",
                   "pos": "noun",
                   "meaning": "Liar"
+                },
+                {
+                  "word": "doch",
+                  "lemma": "doch",
+                  "pos": "particle",
+                  "meaning": "if only (wish modal)"
                 }
               ],
               "grammarNote": "Starting with the verb and adding 'doch' expresses a heartfelt wish: 'If only all liars received such a padlock on their mouths!'."
@@ -7512,6 +7698,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "Menschenglück",
                   "pos": "noun",
                   "meaning": "human happiness"
+                },
+                {
+                  "word": "denn",
+                  "lemma": "denn",
+                  "pos": "conjunction",
+                  "meaning": "for / because"
                 }
               ]
             },
@@ -7600,6 +7792,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "bestimmen",
                   "pos": "verb",
                   "meaning": "appoints / designates / directs"
+                },
+                {
+                  "word": "doch",
+                  "lemma": "doch",
+                  "pos": "conjunction",
+                  "meaning": "yet / but"
                 }
               ]
             },
@@ -7805,6 +8003,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "Teufel",
                   "pos": "idiom",
                   "meaning": "with the devil (curse/exclamation)"
+                },
+                {
+                  "word": "doch",
+                  "lemma": "doch",
+                  "pos": "particle",
+                  "meaning": "if only / I wish (modal)"
                 }
               ],
               "grammarNote": "Papageno expresses an exasperated wish: 'If only the prince were with the devil!'"
@@ -8032,6 +8236,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "leben",
                   "pos": "idiom",
                   "meaning": "Farewell"
+                },
+                {
+                  "word": "wohl",
+                  "lemma": "wohl",
+                  "pos": "particle",
+                  "meaning": "indeed / perhaps (modal)"
                 }
               ]
             },
@@ -8091,6 +8301,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "ansagen",
                   "pos": "verb",
                   "meaning": "says on"
+                },
+                {
+                  "word": "Doch",
+                  "lemma": "doch",
+                  "pos": "conjunction",
+                  "meaning": "but"
                 }
               ]
             }
@@ -8111,6 +8327,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "man",
                   "pos": "pronoun",
                   "meaning": "where one (impersonal pronoun)"
+                },
+                {
+                  "word": "wohl",
+                  "lemma": "wohl",
+                  "pos": "particle",
+                  "meaning": "indeed / perhaps (modal)"
                 }
               ],
               "grammarNote": "Indirect question word order: verb 'kann' at the end."
@@ -8969,6 +9191,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "scheinen",
                   "pos": "verb",
                   "meaning": "shine / dawn"
+                },
+                {
+                  "word": "doch",
+                  "lemma": "doch",
+                  "pos": "particle",
+                  "meaning": "though / after all (modal)"
                 }
               ],
               "grammarNote": "The Ladies ask: 'Can human wisdom tell us that?' Dropping the final 'e' in 'Sagte' keeps the musical meter."
@@ -9218,6 +9446,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "klug",
                   "pos": "adjective",
                   "meaning": "cleverer (comparative)"
+                },
+                {
+                  "word": "ja",
+                  "lemma": "ja",
+                  "pos": "particle",
+                  "meaning": "after all / as you know (modal)"
                 }
               ],
               "grammarNote": "'Wanst' (belly/paunch) is a derogatory epithet applied by the slaves to Monostatos, highlighting his physical indulgence and lechery ('üppig')."
@@ -9486,6 +9720,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "fangen",
                   "pos": "verb",
                   "meaning": "captured / caught"
+                },
+                {
+                  "word": "Doch",
+                  "lemma": "doch",
+                  "pos": "particle",
+                  "meaning": "surely (incredulous modal)"
                 }
               ],
               "grammarNote": "'Doch nicht' expresses anxious dread: 'Surely not for Pamina?'"
@@ -9571,6 +9811,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "aushalten",
                   "pos": "verb",
                   "meaning": "I can bear / endure (with aus)"
+                },
+                {
+                  "word": "halt",
+                  "lemma": "aushalten",
+                  "pos": "verb",
+                  "meaning": "bear / endure (with aus)"
                 }
               ],
               "grammarNote": "Fronted demonstrative pronoun 'Das' with separable verb 'aushalten' ('Ich halte das nicht aus')."
@@ -9654,6 +9900,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "herein",
                   "pos": "adverb",
                   "meaning": "just come in (directional adverb as command)"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "just / right (encouraging)"
                 }
               ],
               "grammarNote": "Directional adverb 'herein' used elliptically as an imperative motion verb."
@@ -9738,6 +9990,12 @@ export const dieZauberfloeteAct1: Act = {
                   "pos": "verb",
                   "meaning": "causes me grief / makes me feel sorrow",
                   "notes": "Archaic/idiomatic: 'jemanden dauern' = to move someone to pity/sorrow."
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "only / just"
                 }
               ],
               "grammarNote": "Idiomatic construction: 'jemanden dauern' = to make someone feel sorrow."
@@ -9927,6 +10185,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "mögen",
                   "pos": "verb",
                   "meaning": "might I be"
+                },
+                {
+                  "word": "wohl",
+                  "lemma": "wohl",
+                  "pos": "particle",
+                  "meaning": "indeed / perhaps (modal)"
                 }
               ]
             },
@@ -10372,6 +10636,18 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "Mensch",
                   "pos": "noun",
                   "meaning": "humans / people"
+                },
+                {
+                  "word": "ja",
+                  "lemma": "ja",
+                  "pos": "particle",
+                  "meaning": "after all / as you know (modal)"
+                },
+                {
+                  "word": "denn",
+                  "lemma": "denn",
+                  "pos": "particle",
+                  "meaning": "then / really (in questions)"
                 }
               ],
               "grammarNote": "Papageno's bird-catcher logic rationalizing Monostatos's dark skin by analogy to black-feathered birds. Archaic spelling 'giebt'."
@@ -10573,6 +10849,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "ebensowenig",
                   "pos": "adverb",
                   "meaning": "just as little / neither"
+                },
+                {
+                  "word": "eben",
+                  "lemma": "eben",
+                  "pos": "adverb",
+                  "meaning": "just (as)"
                 }
               ],
               "grammarNote": "Elliptical reply: '[sah] ich dich eben so wenig'."
@@ -10776,6 +11058,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "anzeigen",
                   "pos": "verb",
                   "meaning": "displayed"
+                },
+                {
+                  "word": "denn",
+                  "lemma": "denn",
+                  "pos": "conjunction",
+                  "meaning": "for / because"
                 }
               ],
               "grammarNote": "Comic literalism: because the miniature is a bust portrait without limbs, Papageno remarks that she should have neither hands nor feet. Archaic spellings 'Gemählde', 'schlüßen'."
@@ -10814,6 +11102,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "Hand",
                   "pos": "noun",
                   "meaning": "hands"
+                },
+                {
+                  "word": "Ja",
+                  "lemma": "ja",
+                  "pos": "interjection",
+                  "meaning": "yes"
                 }
               ],
               "grammarNote": "Antecedent resolved: 'es' refers to 'das Portrait / Gemählde'."
@@ -11038,6 +11332,18 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "Vogel",
                   "pos": "noun",
                   "meaning": "birds"
+                },
+                {
+                  "word": "Ja",
+                  "lemma": "ja",
+                  "pos": "interjection",
+                  "meaning": "yes"
+                },
+                {
+                  "word": "schon",
+                  "lemma": "schon",
+                  "pos": "adverb",
+                  "meaning": "already"
                 }
               ],
               "grammarNote": "Present tense with 'schon seit' indicating duration from the past into the present. Antecedent resolved: 'Jungfrauen' = Three Ladies."
@@ -11064,6 +11370,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "nennen",
                   "pos": "verb",
                   "meaning": "styles himself / has himself called"
+                },
+                {
+                  "word": "Eben",
+                  "lemma": "eben",
+                  "pos": "adverb",
+                  "meaning": "just (as)"
                 }
               ],
               "grammarNote": "'im Begriff sein' is an idiom meaning 'to be on the point of / about to do something'."
@@ -11187,6 +11499,18 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "bleiben",
                   "pos": "idiom",
                   "meaning": "where was I? / where did I leave off?"
+                },
+                {
+                  "word": "ja",
+                  "lemma": "ja",
+                  "pos": "particle",
+                  "meaning": "after all / as you know (modal)"
+                },
+                {
+                  "word": "denn",
+                  "lemma": "denn",
+                  "pos": "particle",
+                  "meaning": "then / really (in questions)"
                 }
               ],
               "grammarNote": "'Wo blieb ich denn?' is a casual idiom meaning 'Where was I?' or 'Where did I leave off?' (literally: 'Where did I remain then?')."
@@ -11291,6 +11615,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "eilen",
                   "pos": "verb",
                   "meaning": "to hasten / hurry"
+                },
+                {
+                  "word": "eben",
+                  "lemma": "eben",
+                  "pos": "adverb",
+                  "meaning": "just (as)"
                 }
               ],
               "grammarNote": "Series of coordinated purpose infinitives ('zu sagen', 'zu nehmen', 'zu eilen'). Archaic spelling 'Pallast'."
@@ -11469,6 +11799,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "keiner",
                   "pos": "pronoun",
                   "meaning": "not one / none [of the Three Boys]"
+                },
+                {
+                  "word": "denn",
+                  "lemma": "denn",
+                  "pos": "conjunction",
+                  "meaning": "for / because"
                 }
               ],
               "grammarNote": "Papageno explains: 'Nothing did they teach us except to drink and eat'. The word 'denn' (for / because) connects clauses without changing normal word order."
@@ -11673,6 +12009,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "Sonne",
                   "pos": "noun",
                   "meaning": "sun"
+                },
+                {
+                  "word": "wohl",
+                  "lemma": "wohl",
+                  "pos": "particle",
+                  "meaning": "indeed / perhaps (modal)"
                 }
               ],
               "grammarNote": "Modal phrase 'mag wohl' expressing conjecture about the time of day."
@@ -11836,6 +12178,18 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "wagen",
                   "pos": "verb",
                   "meaning": "let it be ventured (solemn wish / may)"
+                },
+                {
+                  "word": "Wohl",
+                  "lemma": "wohl",
+                  "pos": "adverb",
+                  "meaning": "well (in 'wohl denn': well then)"
+                },
+                {
+                  "word": "denn",
+                  "lemma": "denn",
+                  "pos": "particle",
+                  "meaning": "then (in 'wohl denn')"
                 }
               ],
               "grammarNote": "Papageno takes courage: 'Let it be risked!' (Here goes nothing!)."
@@ -11928,6 +12282,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "täuschen",
                   "pos": "verb",
                   "meaning": "deceived"
+                },
+                {
+                  "word": "Doch",
+                  "lemma": "doch",
+                  "pos": "conjunction",
+                  "meaning": "yet / still"
                 }
               ],
               "grammarNote": "Stative passive with 'sein': 'nicht getäuscht bin'."
@@ -12012,6 +12372,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "schwinden",
                   "pos": "verb",
                   "meaning": "to vanish / melt away"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "only / just"
                 }
               ],
               "grammarNote": "Imperative apodosis 'so denke nur fleißig an die Liebe' followed by future coordinate clause 'wird schwinden'."
@@ -12175,6 +12541,12 @@ export const dieZauberfloeteAct1: Act = {
                   "pos": "verb",
                   "meaning": "sorrowful / depressing / sad",
                   "notes": "Past participle describing the completed action."
+                },
+                {
+                  "word": "Ja",
+                  "lemma": "ja",
+                  "pos": "interjection",
+                  "meaning": "yes"
                 }
               ],
               "grammarNote": "Archaic spelling 'einmahl' for modern 'einmal'."
@@ -12219,6 +12591,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "mögen",
                   "pos": "verb",
                   "meaning": "would like'"
+                },
+                {
+                  "word": "doch",
+                  "lemma": "doch",
+                  "pos": "particle",
+                  "meaning": "though / after all (modal)"
                 }
               ],
               "grammarNote": "'Unser einer' is a friendly idiom meaning 'a fellow like me' or 'folks like us'. 'Möcht'' is a spoken contraction of 'möchte' (would like)."
@@ -12315,6 +12693,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "schicken",
                   "pos": "verb",
                   "meaning": "sent"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "only / just"
                 }
               ],
               "grammarNote": "Papageno makes a heartfelt wish: 'If only Heaven would soon send me a sweetheart!'"
@@ -12716,6 +13100,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "siegen",
                   "pos": "verb",
                   "meaning": "to conquer / triumph"
+                },
+                {
+                  "word": "doch",
+                  "lemma": "doch",
+                  "pos": "conjunction",
+                  "meaning": "but / yet"
                 }
               ]
             },
@@ -13541,6 +13931,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "Rache",
                   "pos": "noun",
                   "meaning": "only vengeance"
+                },
+                {
+                  "word": "Nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "only / just"
                 }
               ]
             }
@@ -13613,6 +14009,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "herrschen",
                   "pos": "verb",
                   "meaning": "rules (archaic -et suffix)"
+                },
+                {
+                  "word": "Ja",
+                  "lemma": "ja",
+                  "pos": "interjection",
+                  "meaning": "yes"
                 }
               ]
             }
@@ -13633,6 +14035,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "Tempel",
                   "pos": "noun",
                   "meaning": "the temple of wisdom"
+                },
+                {
+                  "word": "Doch",
+                  "lemma": "doch",
+                  "pos": "particle",
+                  "meaning": "surely (incredulous modal)"
                 }
               ]
             }
@@ -13699,6 +14107,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "schon",
                   "pos": "adverb",
                   "meaning": "already again"
+                },
+                {
+                  "word": "schon",
+                  "lemma": "schon",
+                  "pos": "adverb",
+                  "meaning": "already"
                 }
               ]
             }
@@ -13719,6 +14133,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "frei",
                   "pos": "adjective",
                   "meaning": "glad and free"
+                },
+                {
+                  "word": "Ja",
+                  "lemma": "ja",
+                  "pos": "interjection",
+                  "meaning": "yes"
                 }
               ]
             },
@@ -13811,6 +14231,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "genug",
                   "pos": "adverb",
                   "meaning": "enough / sufficient"
+                },
+                {
+                  "word": "schon",
+                  "lemma": "schon",
+                  "pos": "adverb",
+                  "meaning": "already"
                 }
               ]
             }
@@ -13871,6 +14297,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "ewig",
                   "pos": "adverb",
                   "meaning": "eternally / forever"
+                },
+                {
+                  "word": "ja",
+                  "lemma": "ja",
+                  "pos": "particle",
+                  "meaning": "after all / as you know (modal)"
                 }
               ]
             }
@@ -14056,6 +14488,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "vorlegen",
                   "pos": "verb",
                   "meaning": "would lay out / explain (with vor)"
+                },
+                {
+                  "word": "doch",
+                  "lemma": "doch",
+                  "pos": "particle",
+                  "meaning": "if only (wish modal)"
                 }
               ],
               "grammarNote": "Tamino wishes: 'If only Sarastro would explain his motives to you!'"
@@ -14096,6 +14534,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "klar",
                   "pos": "adverb",
                   "meaning": "all too clear"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "only / just"
                 }
               ]
             },
@@ -14154,6 +14598,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "wahr",
                   "pos": "adjective",
                   "meaning": "true"
+                },
+                {
+                  "word": "Ja",
+                  "lemma": "ja",
+                  "pos": "interjection",
+                  "meaning": "yes"
                 }
               ]
             }
@@ -14188,6 +14638,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "opfern",
                   "pos": "verb",
                   "meaning": "sacrificed"
+                },
+                {
+                  "word": "schon",
+                  "lemma": "schon",
+                  "pos": "adverb",
+                  "meaning": "already"
                 }
               ]
             }
@@ -14504,6 +14960,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "leben",
                   "pos": "verb",
                   "meaning": "lives / is alive (with noch: still alive)"
+                },
+                {
+                  "word": "denn",
+                  "lemma": "denn",
+                  "pos": "particle",
+                  "meaning": "then / really (in questions)"
                 }
               ],
               "grammarNote": "Verb-first question syntax."
@@ -14593,6 +15055,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "imstande",
                   "pos": "idiom",
                   "meaning": "would be able"
+                },
+                {
+                  "word": "doch",
+                  "lemma": "doch",
+                  "pos": "particle",
+                  "meaning": "if only (wish modal)"
                 }
               ],
               "grammarNote": "Idiom: 'imstande sein' = to be able/capable."
@@ -14748,6 +15216,18 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "bleiben",
                   "pos": "verb",
                   "meaning": "remains unaffected / absent from it"
+                },
+                {
+                  "word": "Doch",
+                  "lemma": "doch",
+                  "pos": "conjunction",
+                  "meaning": "yet"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "only / just"
                 }
               ]
             },
@@ -14858,6 +15338,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "sehen",
                   "pos": "verb",
                   "meaning": "saw he (inversion after vielleicht)"
+                },
+                {
+                  "word": "schon",
+                  "lemma": "schon",
+                  "pos": "adverb",
+                  "meaning": "already"
                 }
               ]
             },
@@ -14956,6 +15442,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "finden",
                   "pos": "verb",
                   "meaning": "would we find / if we found (hypothetical wish)"
+                },
+                {
+                  "word": "doch",
+                  "lemma": "doch",
+                  "pos": "particle",
+                  "meaning": "if only (wish modal)"
                 }
               ],
               "grammarNote": "Pamina and Papageno pray: 'If only we could find Tamino!'"
@@ -15050,6 +15542,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "groß",
                   "pos": "adjective",
                   "meaning": "greater (comparative)"
+                },
+                {
+                  "word": "wohl",
+                  "lemma": "wohl",
+                  "pos": "particle",
+                  "meaning": "indeed / perhaps (modal)"
                 }
               ]
             },
@@ -15063,6 +15561,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "Freund",
                   "pos": "noun",
                   "meaning": "friend"
+                },
+                {
+                  "word": "schon",
+                  "lemma": "schon",
+                  "pos": "adverb",
+                  "meaning": "already"
                 }
               ]
             },
@@ -15108,6 +15612,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "geschwind",
                   "pos": "adverb",
                   "meaning": "swiftly / quickly"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "just / now (urging)"
                 }
               ]
             }
@@ -15182,6 +15692,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "Stahl",
                   "pos": "noun",
                   "meaning": "steel and iron (shackles)"
+                },
+                {
+                  "word": "Nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "just / right (urging)"
                 }
               ]
             },
@@ -15619,6 +16135,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "Freundschaft",
                   "pos": "noun",
                   "meaning": "of friendship"
+                },
+                {
+                  "word": "Nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "only / just"
                 }
               ]
             },
@@ -16095,6 +16617,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "dringen",
                   "pos": "verb",
                   "meaning": "to press / urge"
+                },
+                {
+                  "word": "denn",
+                  "lemma": "denn",
+                  "pos": "conjunction",
+                  "meaning": "for / because"
                 }
               ],
               "grammarNote": "Prepositional infinitive clause: 'ohne ... zu + Infinitiv'."
@@ -16167,6 +16695,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "Freiheit",
                   "pos": "noun",
                   "meaning": "Freedom"
+                },
+                {
+                  "word": "doch",
+                  "lemma": "doch",
+                  "pos": "conjunction",
+                  "meaning": "yet"
                 }
               ]
             }
@@ -16199,6 +16733,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "Kindespflicht",
                   "pos": "noun",
                   "meaning": "filial duty / duty of a child (Kind + Pflicht)"
+                },
+                {
+                  "word": "ja",
+                  "lemma": "ja",
+                  "pos": "particle",
+                  "meaning": "after all / as you know (modal)"
                 }
               ],
               "grammarNote": "Monostatos cries out: 'Deliver me, your loyal servant, from punishment!'"
@@ -16377,6 +16917,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "pflegen",
                   "pos": "verb",
                   "meaning": "is accustomed / tends to (pflegen + zu + Inf.)"
+                },
+                {
+                  "word": "denn",
+                  "lemma": "denn",
+                  "pos": "conjunction",
+                  "meaning": "for / because"
                 }
               ],
               "grammarNote": "Construction: 'pflegen zu + Infinitiv' = to tend to / be in the habit of doing."
@@ -16417,6 +16963,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "Jüngling",
                   "pos": "noun",
                   "meaning": "proud youth"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "just / right (encouraging)"
                 }
               ]
             },
@@ -16882,6 +17434,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "Gnade",
                   "pos": "noun",
                   "meaning": "your mercy / favor"
+                },
+                {
+                  "word": "Schon",
+                  "lemma": "schon",
+                  "pos": "adverb",
+                  "meaning": "already"
                 }
               ]
             }
@@ -16908,6 +17466,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "Sohlenstreich",
                   "pos": "noun",
                   "meaning": "strokes on the soles of the feet (bastinado punishment)"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "only / just"
                 }
               ],
               "grammarNote": "Historical corporal punishment: bastinado (blows with a rod across the bare soles of the feet)."
@@ -16956,6 +17520,12 @@ export const dieZauberfloeteAct1: Act = {
                   "lemma": "Dank",
                   "pos": "noun",
                   "meaning": "no thanks [are needed]"
+                },
+                {
+                  "word": "ja",
+                  "lemma": "ja",
+                  "pos": "particle",
+                  "meaning": "after all / as you know (modal)"
                 }
               ]
             }

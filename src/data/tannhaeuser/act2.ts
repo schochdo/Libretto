@@ -722,6 +722,12 @@ export const tannhaeuserAct2: Act = {
                   "lemma": "Halle",
                   "pos": "noun",
                   "meaning": "hall"
+                },
+                {
+                  "word": "denn",
+                  "lemma": "denn",
+                  "pos": "conjunction",
+                  "meaning": "for / because"
                 }
               ],
               "grammarNote": "Inverted word order with courtly pronoun 'Ihr'."
@@ -927,6 +933,12 @@ export const tannhaeuserAct2: Act = {
                   "lemma": "entsinnen",
                   "pos": "verb",
                   "meaning": "remember / recall (reflexive)"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "only"
                 }
               ],
               "grammarNote": "Reflexive verb 'sich entsinnen' governing genitive 'des Einen'."
@@ -1272,6 +1284,12 @@ export const tannhaeuserAct2: Act = {
                   "lemma": "viel",
                   "pos": "adverb",
                   "meaning": "much / often"
+                },
+                {
+                  "word": "wohl",
+                  "lemma": "wohl",
+                  "pos": "particle",
+                  "meaning": "indeed / likely (modal)"
                 }
               ],
               "grammarNote": "'Lauschen' governs dative 'Der Sänger klugen Weisen'."
@@ -1343,6 +1361,12 @@ export const tannhaeuserAct2: Act = {
                   "lemma": "Leben",
                   "pos": "noun",
                   "meaning": "life"
+                },
+                {
+                  "word": "Doch",
+                  "lemma": "doch",
+                  "pos": "conjunction",
+                  "meaning": "yet"
                 }
               ],
               "grammarNote": "Exclamatory phrase introducing direct object of 'rief'."
@@ -2308,6 +2332,12 @@ export const tannhaeuserAct2: Act = {
                   "lemma": "bereiten",
                   "pos": "verb",
                   "meaning": "prepare"
+                },
+                {
+                  "word": "denn",
+                  "lemma": "denn",
+                  "pos": "particle",
+                  "meaning": "then / at last (modal)"
                 }
               ]
             }
@@ -2449,6 +2479,12 @@ export const tannhaeuserAct2: Act = {
                   "lemma": "unausgesprochen",
                   "pos": "adjective",
                   "meaning": "unspoken / unexpressed"
+                },
+                {
+                  "word": "denn",
+                  "lemma": "denn",
+                  "pos": "particle",
+                  "meaning": "then / therefore (modal)"
                 }
               ],
               "grammarNote": "Subjunctive wish 'bleibe'."
@@ -2646,6 +2682,12 @@ export const tannhaeuserAct2: Act = {
                   "lemma": "Land",
                   "pos": "noun",
                   "meaning": "lands / territories"
+                },
+                {
+                  "word": "Schon",
+                  "lemma": "schon",
+                  "pos": "adverb",
+                  "meaning": "already"
                 }
               ],
               "grammarNote": "Reflexive verb 'sich nahen'."
@@ -2804,6 +2846,12 @@ export const tannhaeuserAct2: Act = {
                   "lemma": "verweilen",
                   "pos": "verb",
                   "meaning": "dwell / abide / linger"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "ever / always (modal with immer)"
                 }
               ],
               "grammarNote": "Poetic shortening in subjunctive verb 'verweil' ('verweile') expressing wish/prayer."
@@ -2919,6 +2967,12 @@ export const tannhaeuserAct2: Act = {
                   "lemma": "verweilen",
                   "pos": "verb",
                   "meaning": "dwell / abide / linger"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "ever / always (modal with immer)"
                 }
               ],
               "grammarNote": "Poetic shortening in subjunctive verb 'verweil' ('verweile') expressing wish/prayer."
@@ -3042,6 +3096,12 @@ export const tannhaeuserAct2: Act = {
                   "lemma": "singen",
                   "pos": "verb",
                   "meaning": "sung"
+                },
+                {
+                  "word": "schon",
+                  "lemma": "schon",
+                  "pos": "adverb",
+                  "meaning": "already"
                 }
               ],
               "grammarNote": "Vocative apostrophe 'ihr lieben Sänger'."
@@ -3363,6 +3423,12 @@ export const tannhaeuserAct2: Act = {
                   "lemma": "Fest",
                   "pos": "noun",
                   "meaning": "festival / feast"
+                },
+                {
+                  "word": "denn",
+                  "lemma": "denn",
+                  "pos": "particle",
+                  "meaning": "then (encouraging modal)"
                 }
               ]
             },
@@ -4075,6 +4141,12 @@ export const tannhaeuserAct2: Act = {
                   "lemma": "Schauen",
                   "pos": "noun",
                   "meaning": "beholding / looking"
+                },
+                {
+                  "word": "wohl",
+                  "lemma": "wohl",
+                  "pos": "particle",
+                  "meaning": "indeed (modal)"
                 }
               ],
               "grammarNote": "Impersonal dummy 'es' with dative of reference 'mir'."
@@ -4121,6 +4193,12 @@ export const tannhaeuserAct2: Act = {
                   "lemma": "Stern",
                   "pos": "noun",
                   "meaning": "Stars"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "only / just"
                 }
               ],
               "grammarNote": "Wolfram shifts his gaze to Elisabeth, idealized as an unattainable star."
@@ -4608,6 +4686,12 @@ export const tannhaeuserAct2: Act = {
                   "lemma": "Welt",
                   "pos": "noun",
                   "meaning": "world"
+                },
+                {
+                  "word": "wohl",
+                  "lemma": "wohl",
+                  "pos": "particle",
+                  "meaning": "surely / indeed (modal)"
                 }
               ],
               "grammarNote": "Subjunctive II 'versiegte' expressing hypothetical consequence."
@@ -4738,6 +4822,12 @@ export const tannhaeuserAct2: Act = {
                   "lemma": "beugen",
                   "pos": "verb",
                   "meaning": "yields / bends (reflexive)"
+                },
+                {
+                  "word": "Doch",
+                  "lemma": "doch",
+                  "pos": "conjunction",
+                  "meaning": "yet"
                 }
               ],
               "grammarNote": "'Sich beugen' governing dative 'der Berührung'."
@@ -4888,6 +4978,12 @@ export const tannhaeuserAct2: Act = {
                   "lemma": "Bronnen",
                   "pos": "noun",
                   "meaning": "fountain / wellspring"
+                },
+                {
+                  "word": "denn",
+                  "lemma": "denn",
+                  "pos": "conjunction",
+                  "meaning": "for / because"
                 }
               ],
               "grammarNote": "Fronted predicate adjective."
@@ -5260,6 +5356,12 @@ export const tannhaeuserAct2: Act = {
                   "lemma": "Jugend",
                   "pos": "noun",
                   "meaning": "youth"
+                },
+                {
+                  "word": "doch",
+                  "lemma": "doch",
+                  "pos": "conjunction",
+                  "meaning": "but / yet"
                 }
               ],
               "grammarNote": "Archaic strong present tense 'beut' for 'bietet'."
@@ -5426,6 +5528,12 @@ export const tannhaeuserAct2: Act = {
                   "lemma": "geniessen",
                   "pos": "verb",
                   "meaning": "enjoyed / tasted"
+                },
+                {
+                  "word": "wohl",
+                  "lemma": "wohl",
+                  "pos": "particle",
+                  "meaning": "ever / I wonder (modal)"
                 }
               ],
               "grammarNote": "Rhetorical taunt with 'wohl' ('ever / indeed')."
@@ -5491,6 +5599,12 @@ export const tannhaeuserAct2: Act = {
                   "lemma": "Streich",
                   "pos": "noun",
                   "meaning": "stroke / blow"
+                },
+                {
+                  "word": "wohl",
+                  "lemma": "wohl",
+                  "pos": "particle",
+                  "meaning": "indeed / probably (modal)"
                 }
               ],
               "grammarNote": "'Gelten' governing accusative of value 'keinen Streich'."
@@ -6140,6 +6254,12 @@ export const tannhaeuserAct2: Act = {
                   "lemma": "allein",
                   "pos": "adverb",
                   "meaning": "alone / only"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "only"
                 }
               ],
               "grammarNote": "Correlative structure: fronted indirect question clause 'was Liebe ist' followed by demonstrative pronoun 'der' acting as grammatical subject."
@@ -6397,7 +6517,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "Ihr",
                   "lemma": "ihr",
                   "pos": "pronoun",
-                  "meaning": "ye / you (pl.)"
+                  "meaning": "you (plural)"
                 },
                 {
                   "word": "gehört",
@@ -7064,6 +7184,12 @@ export const tannhaeuserAct2: Act = {
                   "lemma": "Heil",
                   "pos": "noun",
                   "meaning": "salvation / spiritual welfare"
+                },
+                {
+                  "word": "Doch",
+                  "lemma": "doch",
+                  "pos": "conjunction",
+                  "meaning": "but"
                 }
               ],
               "grammarNote": "Idiomatic impersonal expression 'was liegt an mir' ('what does it matter about me') followed by anacoluthon."
@@ -7484,7 +7610,7 @@ export const tannhaeuserAct2: Act = {
                   "word": "ihr",
                   "lemma": "ihr",
                   "pos": "pronoun",
-                  "meaning": "ye / you (pl.)"
+                  "meaning": "you (plural)"
                 },
                 {
                   "word": "stark",
@@ -8854,6 +8980,12 @@ export const tannhaeuserAct2: Act = {
                   "lemma": "bergen",
                   "pos": "verb",
                   "meaning": "shelters / conceals / harbors"
+                },
+                {
+                  "word": "schon",
+                  "lemma": "schon",
+                  "pos": "adverb",
+                  "meaning": "already (with zu lang: far too long)"
                 }
               ],
               "grammarNote": "Metonymy: 'Dach' (roof) for castle/court, with relative clause."
@@ -9022,6 +9154,12 @@ export const tannhaeuserAct2: Act = {
                   "lemma": "wenden",
                   "pos": "verb",
                   "meaning": "turned / set out (past reflexive)"
+                },
+                {
+                  "word": "schon",
+                  "lemma": "schon",
+                  "pos": "adverb",
+                  "meaning": "already"
                 }
               ],
               "grammarNote": "Reflexive verb 'sich wenden' with syncopated comparative 'ältren'."

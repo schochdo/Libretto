@@ -1310,7 +1310,7 @@ export const falstaffAct1: Act = {
                   "word": "lui",
                   "lemma": "lui",
                   "pos": "pronoun",
-                  "meaning": "he / him"
+                  "meaning": "he"
                 },
                 {
                   "word": "Guardate",
@@ -2239,7 +2239,7 @@ export const falstaffAct1: Act = {
                   "word": "fra",
                   "lemma": "fra",
                   "pos": "preposition",
-                  "meaning": "among / between"
+                  "meaning": "among"
                 },
                 {
                   "word": "onesta",
@@ -6815,7 +6815,7 @@ export const falstaffAct1: Act = {
                   "word": "fra",
                   "lemma": "fra",
                   "pos": "preposition",
-                  "meaning": "between / among"
+                  "meaning": "between"
                 },
                 {
                   "word": "due",
@@ -6867,7 +6867,7 @@ export const falstaffAct1: Act = {
                   "word": "Lui",
                   "lemma": "lui",
                   "pos": "pronoun",
-                  "meaning": "he / him"
+                  "meaning": "him"
                 },
                 {
                   "word": "lei",
@@ -6905,7 +6905,7 @@ export const falstaffAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "tre",
@@ -7034,7 +7034,7 @@ export const falstaffAct1: Act = {
                   "word": "su",
                   "lemma": "su",
                   "pos": "preposition",
-                  "meaning": "upon / on"
+                  "meaning": "upon"
                 },
                 {
                   "word": "me",
@@ -7264,7 +7264,7 @@ export const falstaffAct1: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "into"
                 },
                 {
                   "word": "burletta",
@@ -9702,7 +9702,7 @@ export const falstaffAct1: Act = {
                   "word": "voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (formal/plural pronoun)"
+                  "meaning": "you (plural)"
                 },
                 {
                   "word": "rumina",
@@ -10652,7 +10652,7 @@ export const falstaffAct1: Act = {
                   "word": "lui",
                   "lemma": "lui",
                   "pos": "pronoun",
-                  "meaning": "he / him (subject pronoun)"
+                  "meaning": "he"
                 },
                 {
                   "word": "va",
@@ -11286,7 +11286,7 @@ export const falstaffAct1: Act = {
                   "word": "su",
                   "lemma": "su",
                   "pos": "preposition",
-                  "meaning": "upon / on"
+                  "meaning": "upon"
                 },
                 {
                   "word": "voi",
@@ -11608,7 +11608,7 @@ export const falstaffAct1: Act = {
                   "word": "lui",
                   "lemma": "lui",
                   "pos": "pronoun",
-                  "meaning": "he / him (3rd person masculine disjunctive pronoun)"
+                  "meaning": "he"
                 }
               ],
               "grammarNote": "Alice Ford spots her husband Ford approaching in the garden. In Italian, disjunctive 'lui' after the copula 'è' serves as the predicate pronoun ('it is he')."
@@ -11664,7 +11664,7 @@ export const falstaffAct1: Act = {
                   "word": "lui",
                   "lemma": "lui",
                   "pos": "pronoun",
-                  "meaning": "he / him (3rd person masculine disjunctive pronoun)"
+                  "meaning": "he"
                 }
               ],
               "grammarNote": "Alice Ford spots her husband Ford approaching in the garden. In Italian, disjunctive 'lui' after the copula 'è' serves as the predicate pronoun ('it is he')."
@@ -15149,7 +15149,7 @@ export const falstaffAct1: Act = {
                   "word": "tutti",
                   "lemma": "tutto",
                   "pos": "pronoun",
-                  "meaning": "all / everyone"
+                  "meaning": "all"
                 }
               ],
               "grammarNote": "Ford confirms universal agreement among the men. The collective pronoun 'tutti' unites Ford, Dr. Caius, Bardolfo, and Pistola in a single conspiracy."
@@ -15567,7 +15567,7 @@ export const falstaffAct1: Act = {
                   "word": "se",
                   "lemma": "se",
                   "pos": "conjunction",
-                  "meaning": "if / whether"
+                  "meaning": "whether"
                 },
                 {
                   "word": "riesca",
@@ -15651,7 +15651,7 @@ export const falstaffAct1: Act = {
                   "word": "Così",
                   "lemma": "così",
                   "pos": "adverb",
-                  "meaning": "so / thus"
+                  "meaning": "so"
                 },
                 {
                   "word": "vin",
@@ -15761,7 +15761,7 @@ export const falstaffAct1: Act = {
                   "word": "se",
                   "lemma": "se",
                   "pos": "conjunction",
-                  "meaning": "if / whether"
+                  "meaning": "whether"
                 }
               ],
               "grammarNote": "Ford boasts of his cunning scheme to test Falstaff. Sdrucciolo rhymes: àdopera / òpera. 'Adoperare' functions intransitively meaning 'to take effect / operate effectively'."
@@ -15883,7 +15883,7 @@ export const falstaffAct1: Act = {
                   "word": "su",
                   "lemma": "su",
                   "pos": "preposition",
-                  "meaning": "upon / on"
+                  "meaning": "upon"
                 },
                 {
                   "word": "lui",
@@ -17313,7 +17313,7 @@ export const falstaffAct1: Act = {
                   "word": "su",
                   "lemma": "su",
                   "pos": "preposition",
-                  "meaning": "upon / on"
+                  "meaning": "upon"
                 },
                 {
                   "word": "lui",

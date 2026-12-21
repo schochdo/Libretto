@@ -3312,7 +3312,7 @@ export const falstaffAct3: Act = {
                   "word": "tutti",
                   "lemma": "tutto",
                   "pos": "pronoun",
-                  "meaning": "all / everyone"
+                  "meaning": "all"
                 }
               ],
               "grammarNote": "Reflexive future 'ci scaglieremo'; Alice describes the sudden collective woodland ambush."
@@ -7744,7 +7744,7 @@ export const falstaffAct3: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "by"
                 },
                 {
                   "word": "fiore",
@@ -7764,7 +7764,7 @@ export const falstaffAct3: Act = {
                   "word": "ogni",
                   "lemma": "ogni",
                   "pos": "adjective",
-                  "meaning": "every / each"
+                  "meaning": "every"
                 },
                 {
                   "word": "corolla",
@@ -8895,7 +8895,7 @@ export const falstaffAct3: Act = {
                   "word": "su",
                   "lemma": "su",
                   "pos": "preposition",
-                  "meaning": "on / upon"
+                  "meaning": "upon"
                 }
               ],
               "grammarNote": "Continuation of the stage direction with the reflexive motion verb 'scagliarsi' governing the preposition 'su'."
@@ -10842,7 +10842,7 @@ export const falstaffAct3: Act = {
                   "word": "Così",
                   "lemma": "così",
                   "pos": "adverb",
-                  "meaning": "so / thus"
+                  "meaning": "so"
                 },
                 {
                   "word": "sia",
@@ -10894,7 +10894,7 @@ export const falstaffAct3: Act = {
                   "word": "Così",
                   "lemma": "così",
                   "pos": "adverb",
-                  "meaning": "so / thus"
+                  "meaning": "so"
                 },
                 {
                   "word": "sia",
@@ -13286,7 +13286,7 @@ export const falstaffAct3: Act = {
                   "word": "Lui",
                   "lemma": "lui",
                   "pos": "pronoun",
-                  "meaning": "he / him (3rd sing. masculine tonic pronoun)"
+                  "meaning": "him"
                 }
               ],
               "grammarNote": "Ford desperately deflects the blame and ridicule onto Dr. Caius."
@@ -13726,7 +13726,7 @@ export const falstaffAct3: Act = {
                   "word": "tutti",
                   "lemma": "tutti",
                   "pos": "pronoun",
-                  "meaning": "all / everyone"
+                  "meaning": "all"
                 },
                 {
                   "word": "andiamo",
@@ -13881,7 +13881,7 @@ export const falstaffAct3: Act = {
                   "word": "Tutti",
                   "lemma": "tutti",
                   "pos": "pronoun",
-                  "meaning": "all / everyone"
+                  "meaning": "all"
                 },
                 {
                   "word": "gabbati",
@@ -13913,7 +13913,7 @@ export const falstaffAct3: Act = {
                   "word": "ogni",
                   "lemma": "ogni",
                   "pos": "adjective",
-                  "meaning": "every / each"
+                  "meaning": "every"
                 },
                 {
                   "word": "mortal",

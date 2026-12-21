@@ -3078,7 +3078,7 @@ export const falstaffAct2: Act = {
                   "word": "ogni",
                   "lemma": "ogni",
                   "pos": "adjective",
-                  "meaning": "every / each"
+                  "meaning": "every"
                 },
                 {
                   "word": "porta",
@@ -3710,7 +3710,7 @@ export const falstaffAct2: Act = {
                   "word": "mai",
                   "lemma": "mai",
                   "pos": "adverb",
-                  "meaning": "never / ever"
+                  "meaning": "never"
                 },
                 {
                   "word": "tregue",
@@ -5498,7 +5498,7 @@ export const falstaffAct2: Act = {
                   "word": "tutto",
                   "lemma": "tutto",
                   "pos": "adjective",
-                  "meaning": "all / whole"
+                  "meaning": "all"
                 },
                 {
                   "word": "desco",
@@ -6856,7 +6856,7 @@ export const falstaffAct2: Act = {
                   "word": "ogni",
                   "lemma": "ogni",
                   "pos": "adjective",
-                  "meaning": "every / each"
+                  "meaning": "every"
                 },
                 {
                   "word": "massiccia",
@@ -8996,7 +8996,7 @@ export const falstaffAct2: Act = {
                   "word": "Fra",
                   "lemma": "fra",
                   "pos": "preposition",
-                  "meaning": "among / between"
+                  "meaning": "among"
                 },
                 {
                   "word": "femmine",
@@ -9074,7 +9074,7 @@ export const falstaffAct2: Act = {
                   "word": "lui",
                   "lemma": "lui",
                   "pos": "pronoun",
-                  "meaning": "he / him"
+                  "meaning": "he"
                 }
               ],
               "grammarNote": "Quickly's frantic interruption breaks Alice's speech as Falstaff reaches the threshold."
@@ -9955,7 +9955,7 @@ export const falstaffAct2: Act = {
                   "word": "fra",
                   "lemma": "fra",
                   "pos": "preposition",
-                  "meaning": "between / among"
+                  "meaning": "between"
                 },
                 {
                   "word": "gemma",
@@ -10466,7 +10466,7 @@ export const falstaffAct2: Act = {
                   "word": "Voi",
                   "lemma": "voi",
                   "pos": "pronoun",
-                  "meaning": "you (formal/plural pronoun)"
+                  "meaning": "you (plural)"
                 },
                 {
                   "word": "siete",
@@ -13585,7 +13585,7 @@ export const falstaffAct2: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "cantina",
@@ -20844,7 +20844,7 @@ export const falstaffAct2: Act = {
                   "word": "lui",
                   "lemma": "lui",
                   "pos": "pronoun",
-                  "meaning": "he / him (subject pronoun)"
+                  "meaning": "he"
                 }
               ],
               "grammarNote": "Dr. Caius cries out in shock upon discovering young Fenton instead of Falstaff behind the fallen screen."
@@ -21182,7 +21182,7 @@ export const falstaffAct2: Act = {
                   "word": "se",
                   "lemma": "se",
                   "pos": "conjunction",
-                  "meaning": "if / whether"
+                  "meaning": "if"
                 },
                 {
                   "word": "m'ami",
@@ -21874,7 +21874,7 @@ export const falstaffAct2: Act = {
                   "word": "ogni",
                   "lemma": "ogni",
                   "pos": "adjective",
-                  "meaning": "every / each"
+                  "meaning": "every"
                 },
                 {
                   "word": "gelosa",

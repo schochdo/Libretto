@@ -475,6 +475,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "nicht mehr",
                   "pos": "adverb",
                   "meaning": "no more / no longer"
+                },
+                {
+                  "word": "doch",
+                  "lemma": "doch",
+                  "pos": "particle",
+                  "meaning": "really / after all (wistful modal)"
                 }
               ],
               "grammarNote": "Modal particle 'doch' conveys emotional disbelief and longing."
@@ -828,7 +834,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "sie",
                   "lemma": "sie",
                   "pos": "pronoun",
-                  "meaning": "them / her (referring to the voices of spring and nature)"
+                  "meaning": "them (voices of spring and nature)"
                 },
                 {
                   "word": "niemals mehr",
@@ -1420,6 +1426,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "erweisen",
                   "pos": "verb",
                   "meaning": "proven"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "only"
                 }
               ],
               "grammarNote": "Elliptical relative clause with omitted auxiliary: 'erwiesen [hast]'."
@@ -1815,6 +1827,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "gebieten",
                   "pos": "verb",
                   "meaning": "bid"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "only"
                 }
               ],
               "grammarNote": "Relative clause modifying 'Begeistrung'."
@@ -3438,6 +3456,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "ertönen",
                   "pos": "verb",
                   "meaning": "resound / ring out"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "only"
                 }
               ],
               "grammarNote": "Solemn vow opening the third strophe of Tannhäuser's hymn."
@@ -3476,6 +3500,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "von",
                   "pos": "preposition",
                   "meaning": "by me (agent of passive)"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "only"
                 }
               ],
               "grammarNote": "Passive subjunctive blessing: 'gesungen ... sei'."
@@ -3980,6 +4010,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "halten",
                   "pos": "verb",
                   "meaning": "I do not hold"
+                },
+                {
+                  "word": "halt",
+                  "lemma": "halten",
+                  "pos": "verb",
+                  "meaning": "hold back"
                 }
               ]
             },
@@ -4456,6 +4492,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "sehen",
                   "pos": "verb",
                   "meaning": "I already see"
+                },
+                {
+                  "word": "schon",
+                  "lemma": "schon",
+                  "pos": "adverb",
+                  "meaning": "already"
                 }
               ],
               "grammarNote": "Prophetic vision of papal excommunication."
@@ -4786,6 +4828,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "Reich",
                   "pos": "noun",
                   "meaning": "my kingdom"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "only"
                 }
               ],
               "grammarNote": "Reflexive verb 'sich öffnen' governing dative 'Helden'."
@@ -6070,7 +6118,7 @@ export const tannhaeuserAct1: Act = {
                   "word": "selbst",
                   "lemma": "selbst",
                   "pos": "particle",
-                  "meaning": "itself / even"
+                  "meaning": "itself"
                 },
                 {
                   "word": "flieht",
@@ -8516,6 +8564,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "neu",
                   "pos": "adverb",
                   "meaning": "anew / newly"
+                },
+                {
+                  "word": "doch",
+                  "lemma": "doch",
+                  "pos": "particle",
+                  "meaning": "certainly not (in 'nicht doch')"
                 }
               ],
               "grammarNote": "Fronted possessive pronoun 'Der unsre' acting as predicate complement with copula 'werden'."
@@ -8714,6 +8768,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "eilen",
                   "pos": "verb",
                   "meaning": "rush"
+                },
+                {
+                  "word": "nur",
+                  "lemma": "nur",
+                  "pos": "particle",
+                  "meaning": "only"
                 }
               ],
               "grammarNote": "Directive verb 'heißen' taking an accusative object and bare infinitive."
@@ -9458,6 +9518,12 @@ export const tannhaeuserAct1: Act = {
                   "lemma": "erringen",
                   "pos": "verb",
                   "meaning": "achieved"
+                },
+                {
+                  "word": "doch",
+                  "lemma": "doch",
+                  "pos": "particle",
+                  "meaning": "though / nonetheless"
                 }
               ],
               "grammarNote": "Main clause with inverted syntax and relative clause specifying the unique prize (Elisabeth's love)."
