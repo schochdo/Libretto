@@ -125,7 +125,7 @@ Use the helper tool `scripts/opera_review_tool.py` (already in the repo):
 | [x] | 11 | `laBoheme` | 4 | 18 | 1,393 | 5,310 | 0 | 0 |
 | [x] | 12 | `rigoletto` | 3 | 13 | 991 | 4,568 | 0 | 0 |
 | [x] | 13 | `madamaButterfly` | 3 | 18 | 1,171 | 5,429 | 0 | 0 |
-| [ ] | 14 | `donPasquale` | 3 | 18 | 1,134 | 4,660 | 1,346 | 800 |
+| [x] | 14 | `donPasquale` | 3 | 18 | 1,134 | 4,660 | 0 | 0 |
 | [ ] | 15 | `barbiereDiSiviglia` | 2 | 25 | 1,554 | 6,419 | 1,613 | 997 |
 | [ ] | 16 | `cosiFanTutte` | 2 | 34 | 1,953 | 8,370 | 1,825 | 1,194 |
 | [ ] | 17 | `donGiovanni` | 2 | 42 | 1,716 | 7,642 | 1,928 | 1,132 |
@@ -372,6 +372,37 @@ Update this section whenever a new systematic failure mode is discovered in Phas
     - `Si` (`"oneself..."`) in `un Si, un No` → `"yes (sì)"` (tagged `particle` to satisfy closed-class validator)
     - `grazietta` (`"thank you"`), `lacca` (`"hole, pit"`), `rovescia` (`"garment..."`), `diggià` (`"say it"`), `chermisì` (`"chermiyes"`), `scede` (`"goes down"`), `infitta` (`"thick"`), `tema` (`"theme"`), `marina` (`"coast"`), `arnese` (`"armour/armor"`), `cittadina` (`"small town / female equivalent..."`), `seccato` (`"dried"`), `Preferite` (`"Favorites"`), `studiato` (`"affected"`), `uò` (typo for `può`, `"wow"`), `diedi` (`"I said"`), `riveda` (`"review"`), `riguardare` (`"to concern..."`), `mo`+`to` split (`moto`).
     - Strip redundant character bios (`Butterfly`, `Pinkerton`, `Suzuki`, `Goro`, `Sharpless`, `Bonzo`, `Yamadori`, `Madama`) and `americana` (`"female equivalent of americano"`).
+  - **New traps found in `donPasquale`:**
+    - **Vulgar / bizarre Wiktionary homographs & stubs:**
+      - `feci` (`Ben feci a lei` = `"I did"`) → `"faeces/feces"`!
+      - `ita` (trailing legal syllable `...ita` in `riverita`/`obbedita`) → `"Used to mark online content or communities in Italian language"` (ISO language-code stub!)
+      - `pongo` (`mi pongo` = `"I start/set"`) → `"any member of the Pongo taxonomic genus"` (orangutan!)
+      - `pillolina` (`"little pill"`) → `"contraceptive pill"`
+      - `bisogno` (`"need / excrement, faeces"`) → `"need"`
+      - `cimento` (`"test / limit"`) → `"mixture or concoction used by goldsmiths to purify or assay precious metals"`
+      - `Consultatelo` → `"conference, consultation / council (telo: telo)"` instead of `"consult him"`
+      - `Pasqual` (`Don Pasquale`) → `"Easter; paschal"`
+      - `Parto` (`Parto adunque`, `Parto piuttosto`) → `"childbirth, labour/labor, parturition"` instead of `"I leave"`
+      - `grami` (`giorni grami`) → `"grams"` instead of `"wretched"`
+      - `sole` (`si stava sempre sole`, fem. pl. of *solo*) → `"sun"` instead of `"alone"`
+      - `scoperto` (`a sembiante scoperto`) → `"overdraft"` instead of `"uncovered"`
+      - `agghiaccio` (`"I freeze"`) → `"helm"`
+      - `Partite` (`"Leave!"`) → `"Matches"`
+      - `Veglio` (`"Am I awake?"`) → `"old"`
+      - `cuffiara` (`"milliner"`) → `"headset"`
+      - `stufa` (`"fed up"`) → `"stove"`
+      - `Civettella` (`"little flirt"`) → `"Owl"`
+      - `bonino` (`"good / well-behaved"`) → `"a surname"`
+      - `Tin tin` (`"ding-dong"`) → `"vat"`
+      - `quatti` (`quatti quatti` = `"quietly / crouched low"`) → `"four"` (confused with *quattro*)
+      - `giovino` (`"help"`, *giovare*) → `"young"`
+      - `perdono` (`"pardon / forgiveness"`) → `"lose"`
+      - `presta` (`la sposa è presta`) → `"lend"` instead of `"ready"`
+      - `sorte` (`Non si sorte`) → `"fate / lot"` instead of `"go out (sortire)"`
+      - `martoro`/`martor` (`"marten"` → `"torment"`), `volgeria` (`"vulgarity"` → `"would turn"`), `torvi` (`"grim"` → `"to strip you of"`), `casco` (`"helmet"` → `"I drop"`), `drudo` (`"vassal / defender"` → `"lover"`), `perdon` (`si perdon` → `"disappear"`), `conduciani` (`"drivers"` → `"let us take them"`), `dimentico` (`"forgetful"` → `"I forget"`), `di posta` (`"mail, post"` → `"top to bottom"`), `marea` (`"blizzard"` → `"crowd"`), `Novecento` (`"twentieth century"` → `"nine hundred"`), `sfregio` (`"scar"` → `"insult"`), `tuon` (`"thunder"` → `"tone"`), `pie` (`su due pie'` → `"feet"`), `mia/mio` & `sicuro/sicura` slash-joined dual-gender libretto tokens.
+    - **Source typos fixed in glosses:** `aprii` (for `april`), `chiece` (for `cieche`, `"dark"`), `Cose` (for `Cos'è`), `replicha` (for `replica`), `attenti` (for `accenti`), `vuoi` (for `vuol`), `a notte` (for `la notte`), `dite di si` (tagged `particle`).
+    - **Trailing legal syllables in the Notary quartet** (`...eto`, `...enti`, `...na`, `...uta`, `...ori`, `...ita`) need `particle` glosses so Wiktionary doesn't substitute `"golds"`, `"entities"`, or ISO language stubs.
+    - **Stripped redundant bios / Wiktionary name stubs:** `Don`, `Pasquale`, `Malatesta`, `Norina`, `Ernesto`, `Carlotto`, `Riccardo`, `Corneto`, `sposina`, `ingenua`, `bricconcella`.
   - **Dialect lines** (e.g. Roman dialect in `tosca` Act 3 shepherd song: `rimanno`, `smoveno`, `foje`) and **stage directions** embedded inline as sung lines need the same token-gloss cleanup (plus Latin prayers in `tosca` Act 1/2).
 - **Poetic contractions & apocopes (keep brief parenthetical anchors for learners!):**
   - `pel` → `"for the / through the (per il)"` (often dumped as `"hair / skin"`)

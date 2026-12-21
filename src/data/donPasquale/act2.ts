@@ -34,7 +34,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Ernesto",
                   "lemma": "Ernesto",
                   "pos": "noun",
-                  "meaning": "Ernesto (Don Pasquale's nephew)"
+                  "meaning": "Ernesto"
                 }
               ],
               "grammarNote": "'Poor Ernesto! Cast out by everyone, abandoned by all.' Ernesto's melancholic introduction opening Act II."
@@ -98,7 +98,7 @@ export const donPasqualeAct2: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "restava",
@@ -110,7 +110,7 @@ export const donPasqualeAct2: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "one"
                 },
                 {
                   "word": "amico",
@@ -141,7 +141,7 @@ export const donPasqualeAct2: Act = {
                   "word": "coperto",
                   "lemma": "coperto",
                   "pos": "adjective",
-                  "meaning": "covered; sheltered; indoor / overcast"
+                  "meaning": "hidden (secret)"
                 },
                 {
                   "word": "nemico",
@@ -159,8 +159,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "discopro",
                   "lemma": "discopro",
-                  "pos": "noun",
-                  "meaning": "I discover / reveal"
+                  "pos": "verb",
+                  "meaning": "I discover"
                 },
                 {
                   "word": "in",
@@ -184,8 +184,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "pronoun",
+                  "meaning": "who"
                 },
                 {
                   "word": "a",
@@ -228,7 +228,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Norina",
                   "lemma": "Norina",
                   "pos": "noun",
-                  "meaning": "Norina (young widow)"
+                  "meaning": "Norina"
                 },
                 {
                   "word": "oh",
@@ -252,20 +252,20 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Ben",
                   "lemma": "ben",
-                  "pos": "noun",
-                  "meaning": "well / good"
+                  "pos": "adverb",
+                  "meaning": "well (right)"
                 },
                 {
                   "word": "feci",
                   "lemma": "feci",
-                  "pos": "noun",
-                  "meaning": "faeces/feces"
+                  "pos": "verb",
+                  "meaning": "I did"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "lei",
@@ -290,7 +290,7 @@ export const donPasqualeAct2: Act = {
                   "word": "esprimere",
                   "lemma": "esprimere",
                   "pos": "verb",
-                  "meaning": "to express / to squeeze, to press out"
+                  "meaning": "express"
                 },
                 {
                   "word": "in",
@@ -308,7 +308,7 @@ export const donPasqualeAct2: Act = {
                   "word": "foglio",
                   "lemma": "foglio",
                   "pos": "noun",
-                  "meaning": "sheet / paper"
+                  "meaning": "letter (sheet)"
                 },
                 {
                   "word": "i",
@@ -345,7 +345,7 @@ export const donPasqualeAct2: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "to"
                 },
                 {
                   "word": "altra",
@@ -357,7 +357,7 @@ export const donPasqualeAct2: Act = {
                   "word": "contrada",
                   "lemma": "contrada",
                   "pos": "noun",
-                  "meaning": "street of houses"
+                  "meaning": "land (region)"
                 }
               ]
             },
@@ -382,7 +382,7 @@ export const donPasqualeAct2: Act = {
                   "word": "grami",
                   "lemma": "gramo",
                   "pos": "adjective",
-                  "meaning": "grams"
+                  "meaning": "wretched"
                 },
                 {
                   "word": "a",
@@ -394,19 +394,19 @@ export const donPasqualeAct2: Act = {
                   "word": "trascinar",
                   "lemma": "trascinare",
                   "pos": "verb",
-                  "meaning": "to drag, pull, trail, tug / to carry away, sweep away"
+                  "meaning": "drag out"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one (impersonal)"
                 },
                 {
                   "word": "vada",
                   "lemma": "vada",
-                  "pos": "noun",
-                  "meaning": "may go / let him go"
+                  "pos": "verb",
+                  "meaning": "must go (let me go)"
                 }
               ]
             },
@@ -431,7 +431,7 @@ export const donPasqualeAct2: Act = {
                   "word": "terra",
                   "lemma": "terra",
                   "pos": "noun",
-                  "meaning": "earth / ground"
+                  "meaning": "land"
                 }
               ],
               "grammarNote": "'I will seek a distant land where nobody knows my sighs.' Ernesto's expressive cantabile aria."
@@ -451,7 +451,7 @@ export const donPasqualeAct2: Act = {
                   "word": "gemer",
                   "lemma": "gemere",
                   "pos": "verb",
-                  "meaning": "to groan, moan / to whine"
+                  "meaning": "grieve (moan)"
                 },
                 {
                   "word": "sconosciuto",
@@ -494,7 +494,7 @@ export const donPasqualeAct2: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "at"
                 },
                 {
                   "word": "guerra",
@@ -525,7 +525,7 @@ export const donPasqualeAct2: Act = {
                   "word": "ben",
                   "lemma": "ben",
                   "pos": "noun",
-                  "meaning": "well / good"
+                  "meaning": "happiness (good)"
                 },
                 {
                   "word": "perduto",
@@ -550,19 +550,19 @@ export const donPasqualeAct2: Act = {
                   "word": "nè",
                   "lemma": "nè",
                   "pos": "conjunction",
-                  "meaning": "misspelling of né"
+                  "meaning": "neither (né)"
                 },
                 {
                   "word": "sorte",
                   "lemma": "sorte",
                   "pos": "noun",
-                  "meaning": "fate / lot"
+                  "meaning": "fate"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "me",
@@ -586,8 +586,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "ne",
                   "lemma": "ne",
-                  "pos": "noun",
-                  "meaning": "of-it / of-them"
+                  "pos": "conjunction",
+                  "meaning": "nor (né)"
                 },
                 {
                   "word": "frapposti",
@@ -624,7 +624,7 @@ export const donPasqualeAct2: Act = {
                   "word": "ti",
                   "lemma": "ti",
                   "pos": "pronoun",
-                  "meaning": "you / to-you"
+                  "meaning": "you"
                 },
                 {
                   "word": "potranno",
@@ -636,7 +636,7 @@ export const donPasqualeAct2: Act = {
                   "word": "dolce",
                   "lemma": "dolce",
                   "pos": "adjective",
-                  "meaning": "sweet / tender"
+                  "meaning": "sweet"
                 },
                 {
                   "word": "amica",
@@ -673,7 +673,7 @@ export const donPasqualeAct2: Act = {
                   "word": "cancellar",
                   "lemma": "cancellare",
                   "pos": "verb",
-                  "meaning": "to delete, to rub out / to cross out"
+                  "meaning": "erase"
                 }
               ]
             },
@@ -703,14 +703,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "ad",
                   "lemma": "ad",
-                  "pos": "noun",
-                  "meaning": "to / at"
+                  "pos": "preposition",
+                  "meaning": "toward"
                 },
                 {
                   "word": "altro",
@@ -747,7 +747,7 @@ export const donPasqualeAct2: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "one"
                 },
                 {
                   "word": "giorno",
@@ -795,8 +795,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "un",
@@ -813,8 +813,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "affetto",
                   "lemma": "affetto",
-                  "pos": "adjective",
-                  "meaning": "affected"
+                  "pos": "noun",
+                  "meaning": "affection"
                 }
               ]
             },
@@ -833,7 +833,7 @@ export const donPasqualeAct2: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "te",
@@ -857,7 +857,7 @@ export const donPasqualeAct2: Act = {
                   "word": "ardore",
                   "lemma": "ardore",
                   "pos": "noun",
-                  "meaning": "ardor / passion"
+                  "meaning": "passion (ardor)"
                 }
               ]
             },
@@ -888,7 +888,7 @@ export const donPasqualeAct2: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "an"
                 },
                 {
                   "word": "infelice",
@@ -913,7 +913,7 @@ export const donPasqualeAct2: Act = {
                   "word": "spergiura",
                   "lemma": "spergiuro",
                   "pos": "adjective",
-                  "meaning": "perjures himself"
+                  "meaning": "oath-breaking (unfaithful)"
                 },
                 {
                   "word": "accusi",
@@ -962,7 +962,7 @@ export const donPasqualeAct2: Act = {
                   "word": "ben",
                   "lemma": "ben",
                   "pos": "noun",
-                  "meaning": "well / good"
+                  "meaning": "love (ben mio)"
                 },
                 {
                   "word": "mio",
@@ -1010,8 +1010,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "fedel",
                   "lemma": "fedele",
-                  "pos": "adjective",
-                  "meaning": "loyal, faithful, true, devoted / accurate, exact"
+                  "pos": "noun",
+                  "meaning": "faithful one"
                 }
               ]
             }
@@ -1078,7 +1078,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Malatesta",
                   "lemma": "Malatesta",
                   "pos": "noun",
-                  "meaning": "Doctor Malatesta"
+                  "meaning": "Malatesta"
                 },
                 {
                   "word": "e",
@@ -1126,14 +1126,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "bene",
                   "lemma": "bene",
-                  "pos": "noun",
-                  "meaning": "well / good"
+                  "pos": "adverb",
+                  "meaning": "well"
                 },
                 {
                   "word": "nessuno",
                   "lemma": "nessuno",
-                  "pos": "noun",
-                  "meaning": "nobody / no one"
+                  "pos": "pronoun",
+                  "meaning": "nobody"
                 },
                 {
                   "word": "ha",
@@ -1151,7 +1151,7 @@ export const donPasqualeAct2: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "entrar",
@@ -1169,8 +1169,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "guai",
                   "lemma": "guai",
-                  "pos": "noun",
-                  "meaning": "woes / trouble"
+                  "pos": "interjection",
+                  "meaning": "woe (heaven help you)"
                 },
                 {
                   "word": "se",
@@ -1182,25 +1182,25 @@ export const donPasqualeAct2: Act = {
                   "word": "lasciate",
                   "lemma": "lasciare",
                   "pos": "verb",
-                  "meaning": "leave! / let!"
+                  "meaning": "let"
                 },
                 {
                   "word": "rompere",
                   "lemma": "rompere",
                   "pos": "verb",
-                  "meaning": "to break / to screw with, to be a pain in the ass"
+                  "meaning": "break"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "consegna",
                   "lemma": "consegna",
                   "pos": "noun",
-                  "meaning": "delivers / consigns"
+                  "meaning": "orders"
                 }
               ]
             },
@@ -1262,13 +1262,13 @@ export const donPasqualeAct2: Act = {
                   "word": "zitto",
                   "lemma": "zitto",
                   "pos": "interjection",
-                  "meaning": "quiet! / hush!"
+                  "meaning": "quiet"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "so that"
                 },
                 {
                   "word": "non",
@@ -1292,13 +1292,13 @@ export const donPasqualeAct2: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "sposina",
                   "lemma": "sposino",
                   "pos": "noun",
-                  "meaning": "female equivalent of sposino: young wife, or one recently married"
+                  "meaning": "little bride"
                 }
               ]
             },
@@ -1310,8 +1310,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "convien",
                   "lemma": "convien",
-                  "pos": "noun",
-                  "meaning": "it is fitting / must"
+                  "pos": "verb",
+                  "meaning": "it is fair (conviene)"
                 },
                 {
                   "word": "dir",
@@ -1322,8 +1322,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "son",
@@ -1334,8 +1334,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "lesto",
                   "lemma": "lesto",
-                  "pos": "noun",
-                  "meaning": "quick / nimble"
+                  "pos": "adjective",
+                  "meaning": "spry (nimble)"
                 },
                 {
                   "word": "e",
@@ -1352,8 +1352,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "portante",
                   "lemma": "portare",
-                  "pos": "verb",
-                  "meaning": "hale / in good health (ben portante)"
+                  "pos": "adjective",
+                  "meaning": "hale (ben portante: in good health)"
                 }
               ]
             },
@@ -1378,25 +1378,25 @@ export const donPasqualeAct2: Act = {
                   "word": "boccon",
                   "lemma": "boccone",
                   "pos": "noun",
-                  "meaning": "mouthful / morsel, nibble"
+                  "meaning": "bit (nice little)"
                 },
                 {
                   "word": "poi",
                   "lemma": "poi",
-                  "pos": "noun",
-                  "meaning": "then / later"
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "toilette",
                   "lemma": "toilette",
                   "pos": "noun",
-                  "meaning": "toilet / makeup"
+                  "meaning": "outfit (attire)"
                 }
               ]
             },
@@ -1408,8 +1408,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Alcun",
                   "lemma": "alcun",
-                  "pos": "noun",
-                  "meaning": "any / some"
+                  "pos": "pronoun",
+                  "meaning": "someone"
                 },
                 {
                   "word": "viene",
@@ -1434,7 +1434,7 @@ export const donPasqualeAct2: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "te",
@@ -1446,7 +1446,7 @@ export const donPasqualeAct2: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "myself"
                 },
                 {
                   "word": "raccomando",
@@ -1458,7 +1458,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Imene",
                   "lemma": "imene",
                   "pos": "noun",
-                  "meaning": "hymen / marriage, wedding, nuptials"
+                  "meaning": "Hymen (god of marriage)"
                 }
               ]
             }
@@ -1494,13 +1494,13 @@ export const donPasqualeAct2: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "like a (da brava: be brave)"
                 },
                 {
                   "word": "brava",
                   "lemma": "brava",
-                  "pos": "noun",
-                  "meaning": "clever / brave / good"
+                  "pos": "adjective",
+                  "meaning": "brave (good)"
                 }
               ]
             }
@@ -1524,8 +1524,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "appena",
                   "lemma": "appena",
-                  "pos": "noun",
-                  "meaning": "as soon as / hardly"
+                  "pos": "adverb",
+                  "meaning": "barely"
                 }
               ]
             },
@@ -1562,8 +1562,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "V",
                   "lemma": "v",
-                  "pos": "noun",
-                  "meaning": "you / there"
+                  "pos": "pronoun",
+                  "meaning": "yourself"
                 },
                 {
                   "word": "inoltrate",
@@ -1581,26 +1581,26 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Nell",
                   "lemma": "nell",
-                  "pos": "particle",
-                  "meaning": "misspelling of nell'"
+                  "pos": "preposition",
+                  "meaning": "in the (nell')"
                 },
                 {
                   "word": "atto",
                   "lemma": "atto",
                   "pos": "noun",
-                  "meaning": "act / deed"
+                  "meaning": "act (while)"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "fa",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "does / makes"
+                  "meaning": "has"
                 },
                 {
                   "word": "inoltrare",
@@ -1612,7 +1612,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Norina",
                   "lemma": "Norina",
                   "pos": "noun",
-                  "meaning": "Norina (young widow)"
+                  "meaning": "Norina"
                 },
                 {
                   "word": "accenna",
@@ -1630,19 +1630,19 @@ export const donPasqualeAct2: Act = {
                   "word": "Don",
                   "lemma": "don",
                   "pos": "noun",
-                  "meaning": "Father / A title of respect to a man : sir"
+                  "meaning": "Don"
                 },
                 {
                   "word": "Pasquale",
                   "lemma": "Don Pasquale",
                   "pos": "noun",
-                  "meaning": "Don Pasquale"
+                  "meaning": "Pasquale"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "to"
                 }
               ]
             },
@@ -1660,20 +1660,20 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "indisparte",
                   "lemma": "indisparte",
-                  "pos": "noun",
-                  "meaning": "indistinct"
+                  "pos": "adverb",
+                  "meaning": "aside (in disparte)"
                 },
                 {
                   "word": "Don",
                   "lemma": "don",
                   "pos": "noun",
-                  "meaning": "Father / A title of respect to a man : sir"
+                  "meaning": "Don"
                 },
                 {
                   "word": "Pasquale",
                   "lemma": "Don Pasquale",
                   "pos": "noun",
-                  "meaning": "Don Pasquale"
+                  "meaning": "Pasquale"
                 },
                 {
                   "word": "si",
@@ -1728,7 +1728,7 @@ export const donPasqualeAct2: Act = {
                   "word": "lasciate",
                   "lemma": "lasciare",
                   "pos": "verb",
-                  "meaning": "leave! / let!"
+                  "meaning": "leave"
                 }
               ]
             }
@@ -1753,7 +1753,7 @@ export const donPasqualeAct2: Act = {
                   "word": "temete",
                   "lemma": "temere",
                   "pos": "verb",
-                  "meaning": "fear / be afraid (2nd pl.)"
+                  "meaning": "be afraid"
                 },
                 {
                   "word": "Via",
@@ -1765,13 +1765,13 @@ export const donPasqualeAct2: Act = {
                   "word": "coraggio",
                   "lemma": "coraggio",
                   "pos": "noun",
-                  "meaning": "courage / take heart"
+                  "meaning": "courage"
                 },
                 {
                   "word": "v",
                   "lemma": "v",
-                  "pos": "noun",
-                  "meaning": "you / there"
+                  "pos": "pronoun",
+                  "meaning": "yourself"
                 },
                 {
                   "word": "inoltrate",
@@ -1796,7 +1796,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "for (have mercy)"
                 },
                 {
                   "word": "pietà",
@@ -1852,7 +1852,7 @@ export const donPasqualeAct2: Act = {
                   "word": "naturale",
                   "lemma": "naturale",
                   "pos": "adjective",
-                  "meaning": "natural / still"
+                  "meaning": "natural"
                 },
                 {
                   "word": "è",
@@ -1870,7 +1870,7 @@ export const donPasqualeAct2: Act = {
                   "word": "turbamento",
                   "lemma": "turbamento",
                   "pos": "noun",
-                  "meaning": "disturbance, breach / anxiety, upsetting"
+                  "meaning": "nervousness (disturbance)"
                 }
               ]
             },
@@ -1889,13 +1889,13 @@ export const donPasqualeAct2: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "by"
                 },
                 {
                   "word": "natura",
                   "lemma": "natura",
                   "pos": "noun",
-                  "meaning": "nature / essence, character"
+                  "meaning": "nature"
                 },
                 {
                   "word": "un",
@@ -1926,7 +1926,7 @@ export const donPasqualeAct2: Act = {
                   "word": "mansuefarla",
                   "lemma": "mansuefare",
                   "pos": "verb",
-                  "meaning": "to domesticate / to break (la: her / it)"
+                  "meaning": "tame her"
                 },
                 {
                   "word": "a",
@@ -1944,13 +1944,13 @@ export const donPasqualeAct2: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "it (impersonal)"
                 },
                 {
                   "word": "sta",
                   "lemma": "sta",
-                  "pos": "noun",
-                  "meaning": "stands / stays"
+                  "pos": "verb",
+                  "meaning": "is up (to you)"
                 }
               ]
             }
@@ -1968,14 +1968,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Sta",
                   "lemma": "sta",
-                  "pos": "noun",
-                  "meaning": "stands / stays"
+                  "pos": "verb",
+                  "meaning": "just wait (sta a vedere)"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "vedere",
@@ -1992,14 +1992,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "vecchio",
                   "lemma": "vecchio",
-                  "pos": "noun",
-                  "meaning": "old man / old"
+                  "pos": "adjective",
+                  "meaning": "old"
                 },
                 {
                   "word": "matto",
                   "lemma": "matto",
-                  "pos": "noun",
-                  "meaning": "madman / mad"
+                  "pos": "adjective",
+                  "meaning": "crazy"
                 }
               ]
             },
@@ -2011,8 +2011,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "ch",
                   "lemma": "ch",
-                  "pos": "noun",
-                  "meaning": "that / which"
+                  "pos": "conjunction",
+                  "meaning": "for (che)"
                 },
                 {
                   "word": "or",
@@ -2035,8 +2035,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "come",
                   "lemma": "come",
-                  "pos": "noun",
-                  "meaning": "as / how / like"
+                  "pos": "adverb",
+                  "meaning": "as (come va: properly)"
                 },
                 {
                   "word": "va",
@@ -2061,7 +2061,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Mosse",
                   "lemma": "mosse",
                   "pos": "noun",
-                  "meaning": "moved / gestures"
+                  "meaning": "grace (movements)"
                 },
                 {
                   "word": "voce",
@@ -2098,7 +2098,7 @@ export const donPasqualeAct2: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "lei",
@@ -2140,14 +2140,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "gran",
                   "lemma": "gran",
-                  "pos": "noun",
-                  "meaning": "great / big"
+                  "pos": "adjective",
+                  "meaning": "great"
                 },
                 {
                   "word": "portento",
                   "lemma": "portento",
                   "pos": "noun",
-                  "meaning": "wonder, marvel / miracle"
+                  "meaning": "marvel"
                 }
               ]
             },
@@ -2165,14 +2165,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "risponde",
                   "lemma": "risponde",
-                  "pos": "noun",
-                  "meaning": "answers / replies"
+                  "pos": "verb",
+                  "meaning": "matches"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "her (the)"
                 },
                 {
                   "word": "beltà",
@@ -2197,7 +2197,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Mosse",
                   "lemma": "mosse",
                   "pos": "noun",
-                  "meaning": "moved / gestures"
+                  "meaning": "grace (movements)"
                 },
                 {
                   "word": "voce",
@@ -2234,7 +2234,7 @@ export const donPasqualeAct2: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "lei",
@@ -2271,7 +2271,7 @@ export const donPasqualeAct2: Act = {
                   "word": "fratello",
                   "lemma": "fratello",
                   "pos": "noun",
-                  "meaning": "brother, sibling / brother"
+                  "meaning": "brother"
                 }
               ]
             }
@@ -2315,13 +2315,13 @@ export const donPasqualeAct2: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to (being)"
                 },
                 {
                   "word": "star",
                   "lemma": "star",
-                  "pos": "noun",
-                  "meaning": "to stand / stay"
+                  "pos": "verb",
+                  "meaning": "stay"
                 },
                 {
                   "word": "sola",
@@ -2344,8 +2344,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "male",
                   "lemma": "male",
-                  "pos": "noun",
-                  "meaning": "badly / evil"
+                  "pos": "adverb",
+                  "meaning": "faint (ill)"
                 }
               ]
             }
@@ -2431,13 +2431,13 @@ export const donPasqualeAct2: Act = {
                   "word": "Don",
                   "lemma": "don",
                   "pos": "noun",
-                  "meaning": "Father / A title of respect to a man : sir"
+                  "meaning": "Don"
                 },
                 {
                   "word": "Pasquale",
                   "lemma": "Don Pasquale",
                   "pos": "noun",
-                  "meaning": "Don Pasquale"
+                  "meaning": "Pasquale"
                 }
               ]
             }
@@ -2455,8 +2455,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Come",
                   "lemma": "come",
-                  "pos": "noun",
-                  "meaning": "as / how / like"
+                  "pos": "adverb",
+                  "meaning": "what"
                 },
                 {
                   "word": "Un",
@@ -2486,7 +2486,7 @@ export const donPasqualeAct2: Act = {
                   "word": "meschina",
                   "lemma": "meschino",
                   "pos": "adjective",
-                  "meaning": "mean"
+                  "meaning": "poor (wretched)"
                 }
               ]
             },
@@ -2498,8 +2498,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quick"
                 },
                 {
                   "word": "andiamo",
@@ -2535,14 +2535,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Sta",
                   "lemma": "sta",
-                  "pos": "noun",
-                  "meaning": "stands / stays"
+                  "pos": "verb",
+                  "meaning": "just wait (sta a vedere)"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "vedere",
@@ -2553,14 +2553,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "vecchio",
                   "lemma": "vecchio",
-                  "pos": "noun",
-                  "meaning": "old man / old"
+                  "pos": "adjective",
+                  "meaning": "old"
                 },
                 {
                   "word": "matto",
                   "lemma": "matto",
-                  "pos": "noun",
-                  "meaning": "madman / mad"
+                  "pos": "adjective",
+                  "meaning": "crazy"
                 }
               ]
             },
@@ -2572,8 +2572,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "ch'io",
                   "lemma": "che + io",
-                  "pos": "conjunction",
-                  "meaning": "that I / for I"
+                  "pos": "idiom",
+                  "meaning": "for I"
                 },
                 {
                   "word": "ti",
@@ -2590,8 +2590,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "come",
                   "lemma": "come",
-                  "pos": "noun",
-                  "meaning": "as / how / like"
+                  "pos": "adverb",
+                  "meaning": "as (come va: properly)"
                 },
                 {
                   "word": "va",
@@ -2652,8 +2652,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "sua",
                   "lemma": "sua",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "her"
                 },
                 {
                   "word": "semplicità",
@@ -2683,8 +2683,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "scaltra",
                   "lemma": "scaltra",
-                  "pos": "noun",
-                  "meaning": "cunning / crafty (fem.)"
+                  "pos": "adjective",
+                  "meaning": "clever (crafty)"
                 },
                 {
                   "word": "malandrina",
@@ -2703,7 +2703,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Impazzire",
                   "lemma": "impazzire",
                   "pos": "verb",
-                  "meaning": "to go mad, to go crazy / to curdle"
+                  "meaning": "go mad"
                 },
                 {
                   "word": "lo",
@@ -2714,8 +2714,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "farà",
                   "lemma": "farà",
-                  "pos": "noun",
-                  "meaning": "will do / make"
+                  "pos": "verb",
+                  "meaning": "will drive (make)"
                 }
               ]
             }
@@ -2760,13 +2760,13 @@ export const donPasqualeAct2: Act = {
                   "word": "Don",
                   "lemma": "don",
                   "pos": "noun",
-                  "meaning": "Father / A title of respect to a man : sir"
+                  "meaning": "Don"
                 },
                 {
                   "word": "Pasquale",
                   "lemma": "Don Pasquale",
                   "pos": "noun",
-                  "meaning": "Don Pasquale"
+                  "meaning": "Pasquale"
                 }
               ]
             },
@@ -2854,7 +2854,7 @@ export const donPasqualeAct2: Act = {
                   "word": "saluto",
                   "lemma": "saluto",
                   "pos": "noun",
-                  "meaning": "greeting / salute"
+                  "meaning": "greeting"
                 }
               ]
             }
@@ -2874,14 +2874,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Grazie",
                   "lemma": "grazie",
-                  "pos": "noun",
-                  "meaning": "thanks / thank you"
+                  "pos": "interjection",
+                  "meaning": "thank you"
                 },
                 {
                   "word": "serva",
                   "lemma": "serva",
                   "pos": "noun",
-                  "meaning": "slave / servant, maid"
+                  "meaning": "servant"
                 }
               ]
             }
@@ -2912,7 +2912,7 @@ export const donPasqualeAct2: Act = {
                   "word": "che",
                   "lemma": "che",
                   "pos": "adjective",
-                  "meaning": "what / what a"
+                  "meaning": "what"
                 },
                 {
                   "word": "piè",
@@ -2923,7 +2923,7 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
+                  "pos": "adjective",
                   "meaning": "what"
                 },
                 {
@@ -2966,14 +2966,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "cotto",
                   "lemma": "cotto",
-                  "pos": "noun",
-                  "meaning": "cooked / infatuated"
+                  "pos": "adjective",
+                  "meaning": "smitten (cooked)"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "by"
                 },
                 {
                   "word": "quest",
@@ -2985,7 +2985,7 @@ export const donPasqualeAct2: Act = {
                   "word": "ora",
                   "lemma": "ora",
                   "pos": "noun",
-                  "meaning": "hour / now"
+                  "meaning": "time (a quest'ora: already)"
                 }
               ]
             }
@@ -3042,8 +3042,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "ne",
                   "lemma": "ne",
-                  "pos": "noun",
-                  "meaning": "of-it / of-them"
+                  "pos": "pronoun",
+                  "meaning": "of her"
                 },
                 {
                   "word": "dite",
@@ -3074,7 +3074,7 @@ export const donPasqualeAct2: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "an"
                 },
                 {
                   "word": "incanto",
@@ -3098,7 +3098,7 @@ export const donPasqualeAct2: Act = {
                   "word": "velo",
                   "lemma": "velo",
                   "pos": "noun",
-                  "meaning": "veil / it to you"
+                  "meaning": "veil"
                 }
               ]
             }
@@ -3134,8 +3134,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "certo",
                   "lemma": "certo",
-                  "pos": "noun",
-                  "meaning": "certain / sure"
+                  "pos": "adjective",
+                  "meaning": "sure"
                 }
               ]
             },
@@ -3148,19 +3148,19 @@ export const donPasqualeAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "with"
                 },
                 {
                   "word": "sembiante",
                   "lemma": "sembiante",
-                  "pos": "adjective",
-                  "meaning": "similar, alike"
+                  "pos": "noun",
+                  "meaning": "face"
                 },
                 {
                   "word": "scoperto",
                   "lemma": "scoperto",
-                  "pos": "noun",
-                  "meaning": "overdraft"
+                  "pos": "adjective",
+                  "meaning": "uncovered"
                 }
               ]
             },
@@ -3203,8 +3203,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Prima",
                   "lemma": "prima",
-                  "pos": "noun",
-                  "meaning": "before / first"
+                  "pos": "adverb",
+                  "meaning": "first"
                 },
                 {
                   "word": "l",
@@ -3252,8 +3252,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "v",
                   "lemma": "v",
-                  "pos": "noun",
-                  "meaning": "you / there"
+                  "pos": "pronoun",
+                  "meaning": "each other"
                 },
                 {
                   "word": "incontrate",
@@ -3271,8 +3271,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "poscia",
                   "lemma": "poscia",
-                  "pos": "noun",
-                  "meaning": "afterwards / then"
+                  "pos": "adverb",
+                  "meaning": "afterward"
                 },
                 {
                   "word": "vedrem",
@@ -3317,14 +3317,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Posto",
                   "lemma": "posto",
-                  "pos": "noun",
-                  "meaning": "place / put"
+                  "pos": "conjunction",
+                  "meaning": "since (posto che)"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that (posto che: since)"
                 },
                 {
                   "word": "ho",
@@ -3354,8 +3354,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Anzi",
                   "lemma": "anzi",
-                  "pos": "noun",
-                  "meaning": "rather / on the contrary"
+                  "pos": "adverb",
+                  "meaning": "or rather"
                 },
                 {
                   "word": "il",
@@ -3367,13 +3367,13 @@ export const donPasqualeAct2: Act = {
                   "word": "signor",
                   "lemma": "signor",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "Mr."
                 },
                 {
                   "word": "fratello",
                   "lemma": "fratello",
                   "pos": "noun",
-                  "meaning": "brother, sibling / brother"
+                  "meaning": "brother"
                 }
               ]
             },
@@ -3437,7 +3437,7 @@ export const donPasqualeAct2: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "his (the)"
                 },
                 {
                   "word": "testa",
@@ -3476,14 +3476,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Son",
                   "lemma": "son",
-                  "pos": "noun",
-                  "meaning": "am / are"
+                  "pos": "verb",
+                  "meaning": "I am"
                 },
                 {
                   "word": "serva",
                   "lemma": "serva",
                   "pos": "noun",
-                  "meaning": "slave / servant, maid"
+                  "meaning": "servant"
                 },
                 {
                   "word": "mille",
@@ -3495,7 +3495,7 @@ export const donPasqualeAct2: Act = {
                   "word": "grazie",
                   "lemma": "grazie",
                   "pos": "noun",
-                  "meaning": "thanks / thank you"
+                  "meaning": "thanks"
                 }
               ]
             }
@@ -3553,13 +3553,13 @@ export const donPasqualeAct2: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "signora",
                   "lemma": "signora",
                   "pos": "noun",
-                  "meaning": "Lady / Mrs."
+                  "meaning": "lady"
                 },
                 {
                   "word": "amerà",
@@ -3571,7 +3571,7 @@ export const donPasqualeAct2: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "compagnia",
@@ -3644,8 +3644,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "sole",
                   "lemma": "sole",
-                  "pos": "noun",
-                  "meaning": "sun"
+                  "pos": "adjective",
+                  "meaning": "alone (fem. pl. of solo)"
                 }
               ]
             }
@@ -3682,7 +3682,7 @@ export const donPasqualeAct2: Act = {
                   "word": "teatro",
                   "lemma": "teatro",
                   "pos": "noun",
-                  "meaning": "theater / drama"
+                  "meaning": "theater"
                 }
               ]
             }
@@ -3712,8 +3712,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "adjective",
+                  "meaning": "what"
                 },
                 {
                   "word": "cosa",
@@ -3731,7 +3731,7 @@ export const donPasqualeAct2: Act = {
                   "word": "nè",
                   "lemma": "nè",
                   "pos": "conjunction",
-                  "meaning": "misspelling of né"
+                  "meaning": "nor (né)"
                 },
                 {
                   "word": "saper",
@@ -3767,8 +3767,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "ch",
                   "lemma": "ch",
-                  "pos": "noun",
-                  "meaning": "that / which"
+                  "pos": "pronoun",
+                  "meaning": "that"
                 },
                 {
                   "word": "io",
@@ -3779,8 +3779,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "lodo",
                   "lemma": "lodo",
-                  "pos": "noun",
-                  "meaning": "praise / arbitrator’s award"
+                  "pos": "verb",
+                  "meaning": "I applaud (praise)"
                 }
               ]
             },
@@ -3829,7 +3829,7 @@ export const donPasqualeAct2: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "qualche",
@@ -3841,7 +3841,7 @@ export const donPasqualeAct2: Act = {
                   "word": "modo",
                   "lemma": "modo",
                   "pos": "noun",
-                  "meaning": "way / manner"
+                  "meaning": "way"
                 }
               ]
             }
@@ -3871,14 +3871,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "far",
                   "lemma": "far",
-                  "pos": "noun",
-                  "meaning": "to do / make"
+                  "pos": "verb",
+                  "meaning": "knitting (making)"
                 },
                 {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "calzetta",
@@ -3897,7 +3897,7 @@ export const donPasqualeAct2: Act = {
                   "word": "badare",
                   "lemma": "badare",
                   "pos": "verb",
-                  "meaning": "to look after or mind / to take care"
+                  "meaning": "look after"
                 },
                 {
                   "word": "alla",
@@ -3939,8 +3939,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quickly"
                 }
               ]
             }
@@ -3986,7 +3986,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Fa",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "does / makes"
+                  "meaning": "fits (fa al caso mio)"
                 },
                 {
                   "word": "proprio",
@@ -4004,7 +4004,7 @@ export const donPasqualeAct2: Act = {
                   "word": "caso",
                   "lemma": "caso",
                   "pos": "noun",
-                  "meaning": "case / chance"
+                  "meaning": "case (made for me)"
                 },
                 {
                   "word": "mio",
@@ -4029,7 +4029,7 @@ export const donPasqualeAct2: Act = {
                   "word": "vel",
                   "lemma": "vel",
                   "pos": "noun",
-                  "meaning": "it to you / veil"
+                  "meaning": "veil"
                 },
                 {
                   "word": "per",
@@ -4093,7 +4093,7 @@ export const donPasqualeAct2: Act = {
                   "word": "velo",
                   "lemma": "velo",
                   "pos": "noun",
-                  "meaning": "veil / it to you"
+                  "meaning": "veil"
                 }
               ]
             }
@@ -4132,7 +4132,7 @@ export const donPasqualeAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "of"
                 },
                 {
                   "word": "un",
@@ -4162,14 +4162,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Ve",
                   "lemma": "ve",
-                  "pos": "noun",
-                  "meaning": "you / there / of it"
+                  "pos": "pronoun",
+                  "meaning": "you"
                 },
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "comando",
@@ -4287,13 +4287,13 @@ export const donPasqualeAct2: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "mezzo",
                   "lemma": "mezzo",
                   "pos": "noun",
-                  "meaning": "half, middle / means, method"
+                  "meaning": "middle"
                 },
                 {
                   "word": "al",
@@ -4354,7 +4354,7 @@ export const donPasqualeAct2: Act = {
                   "word": "vuole",
                   "lemma": "volere",
                   "pos": "verb",
-                  "meaning": "wants / needs"
+                  "meaning": "wants"
                 }
               ]
             },
@@ -4403,8 +4403,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "agghiaccio",
                   "lemma": "agghiaccio",
-                  "pos": "noun",
-                  "meaning": "helm"
+                  "pos": "verb",
+                  "meaning": "I freeze"
                 },
                 {
                   "word": "son",
@@ -4436,8 +4436,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Via",
                   "lemma": "via",
-                  "pos": "noun",
-                  "meaning": "away / path"
+                  "pos": "interjection",
+                  "meaning": "come now"
                 },
                 {
                   "word": "coraggio",
@@ -4449,7 +4449,7 @@ export const donPasqualeAct2: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "sembra",
@@ -4527,8 +4527,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "breve",
                   "lemma": "breve",
-                  "pos": "noun",
-                  "meaning": "brief / short"
+                  "pos": "adjective",
+                  "meaning": "short"
                 }
               ]
             },
@@ -4547,7 +4547,7 @@ export const donPasqualeAct2: Act = {
                   "word": "signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "gentleman"
                 }
               ]
             },
@@ -4605,7 +4605,7 @@ export const donPasqualeAct2: Act = {
                   "word": "soggezione",
                   "lemma": "soggezione",
                   "pos": "noun",
-                  "meaning": "uneasiness / subjection, awe"
+                  "meaning": "shyness"
                 }
               ]
             }
@@ -4663,8 +4663,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "pure",
                   "lemma": "pure",
-                  "pos": "noun",
-                  "meaning": "also / yet / pure"
+                  "pos": "adverb",
+                  "meaning": "really"
                 },
                 {
                   "word": "il",
@@ -4675,8 +4675,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "gran",
                   "lemma": "gran",
-                  "pos": "noun",
-                  "meaning": "great / big"
+                  "pos": "adjective",
+                  "meaning": "biggest (great)"
                 },
                 {
                   "word": "babbione",
@@ -4742,13 +4742,13 @@ export const donPasqualeAct2: Act = {
                   "word": "giubilo",
                   "lemma": "giubilo",
                   "pos": "noun",
-                  "meaning": "rejoicing / shout of joy"
+                  "meaning": "joy"
                 },
                 {
                   "word": "Beato",
                   "lemma": "beato",
-                  "pos": "noun",
-                  "meaning": "blessed / blissful"
+                  "pos": "adjective",
+                  "meaning": "blessed (lucky)"
                 },
                 {
                   "word": "me",
@@ -4791,13 +4791,13 @@ export const donPasqualeAct2: Act = {
                   "word": "fra",
                   "lemma": "fra",
                   "pos": "preposition",
-                  "meaning": "between / among"
+                  "meaning": "in (fra poco: soon)"
                 },
                 {
                   "word": "poco",
                   "lemma": "poco",
-                  "pos": "noun",
-                  "meaning": "little / few"
+                  "pos": "adverb",
+                  "meaning": "soon (fra poco)"
                 }
               ]
             }
@@ -4823,20 +4823,20 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "quick"
                 },
                 {
                   "word": "pel",
                   "lemma": "pel",
-                  "pos": "noun",
-                  "meaning": "hair / skin"
+                  "pos": "preposition",
+                  "meaning": "for the (per il)"
                 },
                 {
                   "word": "notaro",
                   "lemma": "notaro",
                   "pos": "noun",
-                  "meaning": "notary (Carlino)"
+                  "meaning": "notary"
                 }
               ]
             }
@@ -4857,13 +4857,13 @@ export const donPasqualeAct2: Act = {
                   "word": "Per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "for"
                 },
                 {
                   "word": "tutti",
                   "lemma": "tutti",
-                  "pos": "noun",
-                  "meaning": "all / everyone"
+                  "pos": "adjective",
+                  "meaning": "all"
                 },
                 {
                   "word": "i",
@@ -4880,8 +4880,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "dabili",
                   "lemma": "dabili",
-                  "pos": "noun",
-                  "meaning": "reliable"
+                  "pos": "adjective",
+                  "meaning": "possible"
                 }
               ]
             },
@@ -4899,8 +4899,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "colto",
                   "lemma": "colto",
-                  "pos": "noun",
-                  "meaning": "caught / cultured"
+                  "pos": "verb",
+                  "meaning": "brought (taken)"
                 },
                 {
                   "word": "meco",
@@ -4930,8 +4930,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "ch",
                   "lemma": "ch",
-                  "pos": "noun",
-                  "meaning": "that / which"
+                  "pos": "pronoun",
+                  "meaning": "who"
                 },
                 {
                   "word": "è",
@@ -4949,7 +4949,7 @@ export const donPasqualeAct2: Act = {
                   "word": "anticamera",
                   "lemma": "anticamera",
                   "pos": "noun",
-                  "meaning": "hall, lobby, waiting room / antechamber"
+                  "meaning": "waiting room (antechamber)"
                 }
               ]
             },
@@ -5030,7 +5030,7 @@ export const donPasqualeAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "of"
                 },
                 {
                   "word": "tutto",
@@ -5056,8 +5056,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "interjection",
+                  "meaning": "here is"
                 },
                 {
                   "word": "il",
@@ -5069,7 +5069,7 @@ export const donPasqualeAct2: Act = {
                   "word": "notaro",
                   "lemma": "notaro",
                   "pos": "noun",
-                  "meaning": "notary (Carlino)"
+                  "meaning": "notary"
                 }
               ]
             }
@@ -5103,25 +5103,25 @@ export const donPasqualeAct2: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "on"
                 },
                 {
                   "word": "una",
                   "lemma": "una",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "one"
                 },
                 {
                   "word": "parte",
                   "lemma": "parte",
                   "pos": "noun",
-                  "meaning": "part / departs"
+                  "meaning": "hand (part)"
                 },
                 {
                   "word": "etcetera",
                   "lemma": "eccetera",
                   "pos": "adverb",
-                  "meaning": "et cetera / and so forth"
+                  "meaning": "et cetera"
                 }
               ]
             },
@@ -5140,7 +5140,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Malatesta",
                   "lemma": "Malatesta",
                   "pos": "noun",
-                  "meaning": "Doctor Malatesta"
+                  "meaning": "Malatesta"
                 }
               ]
             },
@@ -5159,7 +5159,7 @@ export const donPasqualeAct2: Act = {
                   "word": "etcetera",
                   "lemma": "eccetera",
                   "pos": "adverb",
-                  "meaning": "et cetera / and so forth"
+                  "meaning": "et cetera"
                 }
               ]
             },
@@ -5189,14 +5189,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "pronoun",
+                  "meaning": "that"
                 },
                 {
                   "word": "resta",
                   "lemma": "resta",
-                  "pos": "noun",
-                  "meaning": "remains / stays"
+                  "pos": "verb",
+                  "meaning": "remains"
                 }
               ]
             },
@@ -5227,13 +5227,13 @@ export const donPasqualeAct2: Act = {
                   "word": "parte",
                   "lemma": "parte",
                   "pos": "noun",
-                  "meaning": "part / departs"
+                  "meaning": "hand (part)"
                 },
                 {
                   "word": "etcetera",
                   "lemma": "eccetera",
                   "pos": "adverb",
-                  "meaning": "et cetera / and so forth"
+                  "meaning": "et cetera"
                 }
               ]
             },
@@ -5246,25 +5246,25 @@ export const donPasqualeAct2: Act = {
                   "word": "Pasquale",
                   "lemma": "Don Pasquale",
                   "pos": "noun",
-                  "meaning": "Don Pasquale"
+                  "meaning": "Pasquale"
                 },
                 {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "of (from)"
                 },
                 {
                   "word": "Corneto",
                   "lemma": "corneto",
                   "pos": "noun",
-                  "meaning": "a village in Ascoli Piceno, Marche, Italy, near Acquasanta Terme"
+                  "meaning": "Corneto"
                 },
                 {
                   "word": "etcetera",
                   "lemma": "eccetera",
                   "pos": "adverb",
-                  "meaning": "et cetera / and so forth"
+                  "meaning": "et cetera"
                 }
               ]
             }
@@ -5283,7 +5283,7 @@ export const donPasqualeAct2: Act = {
                   "word": "etcetera",
                   "lemma": "eccetera",
                   "pos": "adverb",
-                  "meaning": "et cetera / and so forth"
+                  "meaning": "et cetera"
                 }
               ]
             }
@@ -5313,8 +5313,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "secondo",
                   "lemma": "secondo",
-                  "pos": "noun",
-                  "meaning": "second / according to"
+                  "pos": "preposition",
+                  "meaning": "as (according to)"
                 },
                 {
                   "word": "il",
@@ -5326,7 +5326,7 @@ export const donPasqualeAct2: Act = {
                   "word": "consueto",
                   "lemma": "consueto",
                   "pos": "adjective",
-                  "meaning": "usual, habitual, ordinary, customary"
+                  "meaning": "customary"
                 }
               ]
             }
@@ -5419,8 +5419,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "enti",
                   "lemma": "ente",
-                  "pos": "noun",
-                  "meaning": "entities"
+                  "pos": "particle",
+                  "meaning": "...senting (trailing legal syllable)"
                 }
               ]
             }
@@ -5451,13 +5451,13 @@ export const donPasqualeAct2: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "regola",
                   "lemma": "regola",
                   "pos": "noun",
-                  "meaning": "rule, norm, code, principle, order / moderation, restraint"
+                  "meaning": "order (in regola: legal)"
                 }
               ]
             },
@@ -5470,19 +5470,19 @@ export const donPasqualeAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "stringere",
                   "lemma": "stringere",
                   "pos": "verb",
-                  "meaning": "to clasp, to grasp, to grab tightly, to hold tightly"
+                  "meaning": "contract (enter into)"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "is (impersonal)"
                 },
                 {
                   "word": "va",
@@ -5560,8 +5560,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Sta",
                   "lemma": "sta",
-                  "pos": "noun",
-                  "meaning": "stands / stays"
+                  "pos": "verb",
+                  "meaning": "very (sta ben: very good)"
                 },
                 {
                   "word": "ben",
@@ -5604,8 +5604,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "qual",
                   "lemma": "qual",
-                  "pos": "noun",
-                  "meaning": "what / which"
+                  "pos": "adjective",
+                  "meaning": "aforementioned (il qual)"
                 },
                 {
                   "word": "prefato",
@@ -5617,7 +5617,7 @@ export const donPasqualeAct2: Act = {
                   "word": "etcetera",
                   "lemma": "eccetera",
                   "pos": "adverb",
-                  "meaning": "et cetera / and so forth"
+                  "meaning": "et cetera"
                 }
               ]
             },
@@ -5698,7 +5698,7 @@ export const donPasqualeAct2: Act = {
                   "word": "tra",
                   "lemma": "tra",
                   "pos": "preposition",
-                  "meaning": "between / among"
+                  "meaning": "between"
                 },
                 {
                   "word": "i",
@@ -5709,8 +5709,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "vivi",
                   "lemma": "vivere",
-                  "pos": "verb",
-                  "meaning": "you live"
+                  "pos": "noun",
+                  "meaning": "living"
                 },
                 {
                   "word": "e",
@@ -5747,7 +5747,7 @@ export const donPasqualeAct2: Act = {
                   "word": "etcetera",
                   "lemma": "eccetera",
                   "pos": "adverb",
-                  "meaning": "et cetera / and so forth"
+                  "meaning": "et cetera"
                 }
               ]
             },
@@ -5759,8 +5759,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "sua",
                   "lemma": "sua",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "his"
                 },
                 {
                   "word": "moglie",
@@ -5785,7 +5785,7 @@ export const donPasqualeAct2: Act = {
                   "word": "fin",
                   "lemma": "fino",
                   "pos": "preposition",
-                  "meaning": "from / starting (with d'ora)"
+                  "meaning": "starting (fin d'ora)"
                 },
                 {
                   "word": "d",
@@ -5796,8 +5796,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "ora",
                   "lemma": "ora",
-                  "pos": "noun",
-                  "meaning": "hour / now"
+                  "pos": "adverb",
+                  "meaning": "now (fin d'ora)"
                 },
                 {
                   "word": "la",
@@ -5827,8 +5827,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Sta",
                   "lemma": "sta",
-                  "pos": "noun",
-                  "meaning": "stands / stays"
+                  "pos": "verb",
+                  "meaning": "it is"
                 },
                 {
                   "word": "scritto",
@@ -5959,7 +5959,7 @@ export const donPasqualeAct2: Act = {
                   "word": "In",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "questa",
@@ -6001,8 +6001,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "ori",
                   "lemma": "oro",
-                  "pos": "noun",
-                  "meaning": "golds"
+                  "pos": "particle",
+                  "meaning": "...and out (trailing legal syllable)"
                 }
               ]
             }
@@ -6021,13 +6021,13 @@ export const donPasqualeAct2: Act = {
                   "word": "Padrona",
                   "lemma": "padrona",
                   "pos": "noun",
-                  "meaning": "mistress, lady / owner"
+                  "meaning": "mistress"
                 },
                 {
                   "word": "ampia",
                   "lemma": "ampia",
-                  "pos": "noun",
-                  "meaning": "ample / spacious"
+                  "pos": "adjective",
+                  "meaning": "sole (full)"
                 },
                 {
                   "word": "assoluta",
@@ -6063,8 +6063,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "tutti",
                   "lemma": "tutti",
-                  "pos": "noun",
-                  "meaning": "all / everyone"
+                  "pos": "pronoun",
+                  "meaning": "each (all)"
                 },
                 {
                   "word": "e",
@@ -6112,8 +6112,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "ita",
                   "lemma": "ita",
-                  "pos": "adjective",
-                  "meaning": "Used to mark online content or communities in Italian language"
+                  "pos": "particle",
+                  "meaning": "...pected (trailing legal syllable)"
                 }
               ]
             }
@@ -6162,8 +6162,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "ita",
                   "lemma": "ita",
-                  "pos": "adjective",
-                  "meaning": "Used to mark online content or communities in Italian language"
+                  "pos": "particle",
+                  "meaning": "...beyed (trailing legal syllable)"
                 }
               ]
             }
@@ -6258,7 +6258,7 @@ export const donPasqualeAct2: Act = {
                   "word": "atto",
                   "lemma": "atto",
                   "pos": "noun",
-                  "meaning": "act / deed"
+                  "meaning": "act"
                 },
                 {
                   "word": "di",
@@ -6270,7 +6270,7 @@ export const donPasqualeAct2: Act = {
                   "word": "bontà",
                   "lemma": "bontà",
                   "pos": "noun",
-                  "meaning": "goodness / kindness"
+                  "meaning": "goodness"
                 }
               ]
             }
@@ -6288,8 +6288,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Steso",
                   "lemma": "steso",
-                  "pos": "noun",
-                  "meaning": "stretched out / laid low"
+                  "pos": "verb",
+                  "meaning": "drawn up"
                 },
                 {
                   "word": "è",
@@ -6306,7 +6306,7 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "contratto",
                   "lemma": "contrarre",
-                  "pos": "adjective",
+                  "pos": "noun",
                   "meaning": "contract"
                 }
               ]
@@ -6346,8 +6346,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "interjection",
+                  "meaning": "here is"
                 },
                 {
                   "word": "la",
@@ -6386,7 +6386,7 @@ export const donPasqualeAct2: Act = {
                   "word": "sorella",
                   "lemma": "sorella",
                   "pos": "noun",
-                  "meaning": "sister / sister"
+                  "meaning": "sister"
                 },
                 {
                   "word": "or",
@@ -6411,25 +6411,25 @@ export const donPasqualeAct2: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "it (si tratta di: it is a matter of)"
                 },
                 {
                   "word": "tratta",
                   "lemma": "tratta",
-                  "pos": "noun",
-                  "meaning": "treats / drafts"
+                  "pos": "verb",
+                  "meaning": "is a matter (si tratta di)"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "segnar",
                   "lemma": "segnar",
                   "pos": "verb",
-                  "meaning": "mark"
+                  "meaning": "sign"
                 }
               ]
             }
@@ -6479,13 +6479,13 @@ export const donPasqualeAct2: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "one"
                 },
                 {
                   "word": "solo",
                   "lemma": "solo",
-                  "pos": "adverb",
-                  "meaning": "only / alone"
+                  "pos": "adjective",
+                  "meaning": "alone"
                 },
                 {
                   "word": "non",
@@ -6497,13 +6497,13 @@ export const donPasqualeAct2: Act = {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 },
                 {
                   "word": "star",
                   "lemma": "star",
-                  "pos": "noun",
-                  "meaning": "to stand / stay"
+                  "pos": "verb",
+                  "meaning": "suffice (stand)"
                 }
               ]
             },
@@ -6516,49 +6516,49 @@ export const donPasqualeAct2: Act = {
                   "word": "Mentre",
                   "lemma": "mentre",
                   "pos": "conjunction",
-                  "meaning": "while; as / while; whilst; whereas"
+                  "meaning": "while"
                 },
                 {
                   "word": "Norina",
                   "lemma": "Norina",
                   "pos": "noun",
-                  "meaning": "Norina (young widow)"
+                  "meaning": "Norina"
                 },
                 {
                   "word": "sta",
                   "lemma": "sta",
-                  "pos": "noun",
-                  "meaning": "stands / stays"
+                  "pos": "verb",
+                  "meaning": "is"
                 },
                 {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "atto",
                   "lemma": "atto",
                   "pos": "noun",
-                  "meaning": "act / deed"
+                  "meaning": "the act"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "sottoscrivere",
                   "lemma": "sottoscrivere",
                   "pos": "verb",
-                  "meaning": "to write down, to set down / to sign, to covenant"
+                  "meaning": "signing"
                 },
                 {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "is (impersonal)"
                 },
                 {
                   "word": "sente",
@@ -6588,19 +6588,19 @@ export const donPasqualeAct2: Act = {
                   "word": "Ernesto",
                   "lemma": "Ernesto",
                   "pos": "noun",
-                  "meaning": "Ernesto (Don Pasquale's nephew)"
+                  "meaning": "Ernesto"
                 },
                 {
                   "word": "dalla",
                   "lemma": "da + la",
                   "pos": "preposition",
-                  "meaning": "from the / at the"
+                  "meaning": "at the"
                 },
                 {
                   "word": "porta",
                   "lemma": "porta",
                   "pos": "noun",
-                  "meaning": "door / gate"
+                  "meaning": "door"
                 },
                 {
                   "word": "d",
@@ -6612,7 +6612,7 @@ export const donPasqualeAct2: Act = {
                   "word": "ingresso",
                   "lemma": "ingresso",
                   "pos": "noun",
-                  "meaning": "entrance, hall / entry, entrance"
+                  "meaning": "entrance"
                 }
               ]
             },
@@ -6625,13 +6625,13 @@ export const donPasqualeAct2: Act = {
                   "word": "Norina",
                   "lemma": "Norina",
                   "pos": "noun",
-                  "meaning": "Norina (young widow)"
+                  "meaning": "Norina"
                 },
                 {
                   "word": "lascia",
                   "lemma": "lasciare",
                   "pos": "verb",
-                  "meaning": "leaves / lets"
+                  "meaning": "lets (drops)"
                 },
                 {
                   "word": "cadere",
@@ -6649,7 +6649,7 @@ export const donPasqualeAct2: Act = {
                   "word": "penna",
                   "lemma": "penna",
                   "pos": "noun",
-                  "meaning": "feather / pen"
+                  "meaning": "pen"
                 }
               ]
             }
@@ -6726,7 +6726,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Ernesto",
                   "lemma": "Ernesto",
                   "pos": "noun",
-                  "meaning": "Ernesto (Don Pasquale's nephew)"
+                  "meaning": "Ernesto"
                 },
                 {
                   "word": "Or",
@@ -6751,7 +6751,7 @@ export const donPasqualeAct2: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "viene",
@@ -6763,7 +6763,7 @@ export const donPasqualeAct2: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "tremar",
@@ -6788,7 +6788,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Ernesto",
                   "lemma": "Ernesto",
                   "pos": "noun",
-                  "meaning": "Ernesto (Don Pasquale's nephew)"
+                  "meaning": "Ernesto"
                 },
                 {
                   "word": "E",
@@ -6825,7 +6825,7 @@ export const donPasqualeAct2: Act = {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "could"
                 },
                 {
                   "word": "tutto",
@@ -6837,7 +6837,7 @@ export const donPasqualeAct2: Act = {
                   "word": "rovinar",
                   "lemma": "rovinare",
                   "pos": "verb",
-                  "meaning": "to ruin, to wreck, to spoil, to botch"
+                  "meaning": "ruin"
                 }
               ]
             }
@@ -6866,14 +6866,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Pria",
                   "lemma": "pria",
-                  "pos": "noun",
-                  "meaning": "before / first"
+                  "pos": "adverb",
+                  "meaning": "before"
                 },
                 {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "partir",
@@ -6885,7 +6885,7 @@ export const donPasqualeAct2: Act = {
                   "word": "signore",
                   "lemma": "signore",
                   "pos": "noun",
-                  "meaning": "Lord / Master / Sir"
+                  "meaning": "sir"
                 }
               ]
             },
@@ -6898,13 +6898,13 @@ export const donPasqualeAct2: Act = {
                   "word": "vengo",
                   "lemma": "venire",
                   "pos": "verb",
-                  "meaning": "I come / coming!"
+                  "meaning": "I come"
                 },
                 {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "to"
                 },
                 {
                   "word": "dirvi",
@@ -6916,7 +6916,7 @@ export const donPasqualeAct2: Act = {
                   "word": "addio",
                   "lemma": "addio",
                   "pos": "interjection",
-                  "meaning": "farewell / goodbye"
+                  "meaning": "goodbye"
                 }
               ]
             },
@@ -6941,7 +6941,7 @@ export const donPasqualeAct2: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "malfattore",
@@ -6960,7 +6960,7 @@ export const donPasqualeAct2: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "vien",
@@ -7011,7 +7011,7 @@ export const donPasqualeAct2: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "faccende",
@@ -7022,8 +7022,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "giunto",
                   "lemma": "giunto",
-                  "pos": "noun",
-                  "meaning": "joint, link, connection"
+                  "pos": "verb",
+                  "meaning": "arrived"
                 }
               ]
             },
@@ -7054,13 +7054,13 @@ export const donPasqualeAct2: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "on"
                 },
                 {
                   "word": "punto",
                   "lemma": "punto",
                   "pos": "noun",
-                  "meaning": "point / not at all"
+                  "meaning": "cue (in punto: on time)"
                 }
               ]
             },
@@ -7078,8 +7078,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "fare",
                   "lemma": "fare",
-                  "pos": "noun",
-                  "meaning": "to do / make"
+                  "pos": "verb",
+                  "meaning": "make"
                 },
                 {
                   "word": "il",
@@ -7110,13 +7110,13 @@ export const donPasqualeAct2: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "one"
                 },
                 {
                   "word": "testimonio",
                   "lemma": "testimonio",
                   "pos": "noun",
-                  "meaning": "testimony / evidence, proof"
+                  "meaning": "witness"
                 }
               ]
             },
@@ -7134,8 +7134,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "venga",
                   "lemma": "venga",
-                  "pos": "noun",
-                  "meaning": "may come / let him come"
+                  "pos": "verb",
+                  "meaning": "let come"
                 },
                 {
                   "word": "la",
@@ -7147,7 +7147,7 @@ export const donPasqualeAct2: Act = {
                   "word": "sposina",
                   "lemma": "sposino",
                   "pos": "noun",
-                  "meaning": "female equivalent of sposino: young wife, or one recently married"
+                  "meaning": "bride"
                 }
               ]
             }
@@ -7186,13 +7186,13 @@ export const donPasqualeAct2: Act = {
                   "word": "ciel",
                   "lemma": "ciel",
                   "pos": "noun",
-                  "meaning": "sky / heaven"
+                  "meaning": "heaven"
                 },
                 {
                   "word": "Norina",
                   "lemma": "Norina",
                   "pos": "noun",
-                  "meaning": "Norina (young widow)"
+                  "meaning": "Norina"
                 }
               ]
             },
@@ -7205,7 +7205,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "sembra",
@@ -7217,7 +7217,7 @@ export const donPasqualeAct2: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "sognar",
@@ -7255,14 +7255,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Sta",
                   "lemma": "sta",
-                  "pos": "noun",
-                  "meaning": "stands / stays"
+                  "pos": "verb",
+                  "meaning": "keep (sta' zitto)"
                 },
                 {
                   "word": "zitto",
                   "lemma": "zitto",
-                  "pos": "interjection",
-                  "meaning": "quiet! / hush!"
+                  "pos": "adjective",
+                  "meaning": "quiet"
                 }
               ]
             },
@@ -7280,14 +7280,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "vuoi",
                   "lemma": "vuoi",
-                  "pos": "noun",
-                  "meaning": "wantest"
+                  "pos": "verb",
+                  "meaning": "you want"
                 },
                 {
                   "word": "precipitar",
                   "lemma": "precipitare",
                   "pos": "verb",
-                  "meaning": "to hurl down, to cast down / to precipitate, to hasten"
+                  "meaning": "ruin (precipitate)"
                 }
               ]
             }
@@ -7312,7 +7312,7 @@ export const donPasqualeAct2: Act = {
                   "word": "sposa",
                   "lemma": "sposa",
                   "pos": "noun",
-                  "meaning": "bride / wife"
+                  "meaning": "bride"
                 },
                 {
                   "word": "è",
@@ -7361,13 +7361,13 @@ export const donPasqualeAct2: Act = {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 },
                 {
                   "word": "star",
                   "lemma": "star",
-                  "pos": "noun",
-                  "meaning": "to stand / stay"
+                  "pos": "verb",
+                  "meaning": "be (stand)"
                 }
               ]
             }
@@ -7400,7 +7400,7 @@ export const donPasqualeAct2: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "far",
@@ -7449,7 +7449,7 @@ export const donPasqualeAct2: Act = {
                   "word": "bene",
                   "lemma": "bene",
                   "pos": "noun",
-                  "meaning": "well / good"
+                  "meaning": "good"
                 }
               ]
             },
@@ -7467,14 +7467,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "vuoi",
                   "lemma": "vuoi",
-                  "pos": "noun",
-                  "meaning": "wantest"
+                  "pos": "verb",
+                  "meaning": "you want"
                 },
                 {
                   "word": "Norina",
                   "lemma": "Norina",
                   "pos": "noun",
-                  "meaning": "Norina (young widow)"
+                  "meaning": "Norina"
                 },
                 {
                   "word": "perdere",
@@ -7498,14 +7498,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "hai",
                   "lemma": "hai",
-                  "pos": "noun",
-                  "meaning": "hast"
+                  "pos": "verb",
+                  "meaning": "you have"
                 },
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "only (non hai che a: all you have to do)"
                 },
                 {
                   "word": "a",
@@ -7529,8 +7529,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Seconda",
                   "lemma": "secondo",
-                  "pos": "adjective",
-                  "meaning": "Second"
+                  "pos": "verb",
+                  "meaning": "play along with"
                 },
                 {
                   "word": "la",
@@ -7554,13 +7554,13 @@ export const donPasqualeAct2: Act = {
                   "word": "lascia",
                   "lemma": "lasciare",
                   "pos": "verb",
-                  "meaning": "leaves / lets"
+                  "meaning": "leave (let)"
                 },
                 {
                   "word": "far",
                   "lemma": "far",
-                  "pos": "noun",
-                  "meaning": "to do / make"
+                  "pos": "verb",
+                  "meaning": "be done (lascia far)"
                 }
               ]
             }
@@ -7584,14 +7584,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "sua",
                   "lemma": "sua",
-                  "pos": "noun",
-                  "meaning": "his / her / its"
+                  "pos": "adjective",
+                  "meaning": "his"
                 },
                 {
                   "word": "sorella",
                   "lemma": "sorella",
                   "pos": "noun",
-                  "meaning": "sister / sister"
+                  "meaning": "sister"
                 }
               ]
             },
@@ -7609,14 +7609,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "ad",
                   "lemma": "ad",
-                  "pos": "noun",
-                  "meaning": "to / at"
+                  "pos": "preposition",
+                  "meaning": "to"
                 },
                 {
                   "word": "impazzare",
                   "lemma": "impazzare",
                   "pos": "verb",
-                  "meaning": "to be manifested in a tumultuous or rowdy way; to go wild; to revel"
+                  "meaning": "go crazy"
                 }
               ]
             }
@@ -7654,7 +7654,7 @@ export const donPasqualeAct2: Act = {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "viene",
@@ -7666,13 +7666,13 @@ export const donPasqualeAct2: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "tremare",
                   "lemma": "tremare",
                   "pos": "verb",
-                  "meaning": "to tremble, shake, shiver, shudder"
+                  "meaning": "shake (tremble)"
                 }
               ]
             }
@@ -7698,7 +7698,7 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "contratto",
                   "lemma": "contrarre",
-                  "pos": "adjective",
+                  "pos": "noun",
                   "meaning": "contract"
                 },
                 {
@@ -7718,25 +7718,25 @@ export const donPasqualeAct2: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "let us (impersonal)"
                 },
                 {
                   "word": "vada",
                   "lemma": "vada",
-                  "pos": "noun",
-                  "meaning": "may go / let him go"
+                  "pos": "verb",
+                  "meaning": "go (let us go)"
                 },
                 {
                   "word": "ad",
                   "lemma": "ad",
-                  "pos": "noun",
-                  "meaning": "to / at"
+                  "pos": "preposition",
+                  "meaning": "to"
                 },
                 {
                   "word": "ultimar",
                   "lemma": "ultimare",
                   "pos": "verb",
-                  "meaning": "to finish, to complete, to finalize / to conclude"
+                  "meaning": "finish (finalize)"
                 }
               ]
             },
@@ -7773,13 +7773,13 @@ export const donPasqualeAct2: Act = {
                   "word": "sottoscrivere",
                   "lemma": "sottoscrivere",
                   "pos": "verb",
-                  "meaning": "to write down, to set down / to sign, to covenant"
+                  "meaning": "sign"
                 },
                 {
                   "word": "prima",
                   "lemma": "prima",
-                  "pos": "noun",
-                  "meaning": "before / first"
+                  "pos": "adverb",
+                  "meaning": "first"
                 }
               ]
             },
@@ -7792,19 +7792,19 @@ export const donPasqualeAct2: Act = {
                   "word": "Norina",
                   "lemma": "Norina",
                   "pos": "noun",
-                  "meaning": "Norina (young widow)"
+                  "meaning": "Norina"
                 },
                 {
                   "word": "poi",
                   "lemma": "poi",
-                  "pos": "noun",
-                  "meaning": "then / later"
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "Ernesto",
                   "lemma": "Ernesto",
                   "pos": "noun",
-                  "meaning": "Ernesto (Don Pasquale's nephew)"
+                  "meaning": "Ernesto"
                 }
               ]
             }
@@ -7862,25 +7862,25 @@ export const donPasqualeAct2: Act = {
                   "word": "Mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "myself"
                 },
                 {
                   "word": "sento",
                   "lemma": "sentire",
                   "pos": "verb",
-                  "meaning": "I feel / hear"
+                  "meaning": "I feel"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "like"
                 },
                 {
                   "word": "liquefar",
                   "lemma": "liquefare",
                   "pos": "verb",
-                  "meaning": "to liquefy, to melt / to consume"
+                  "meaning": "melt"
                 }
               ]
             }
@@ -7901,7 +7901,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Va",
                   "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "goes / go!"
+                  "meaning": "goes (is about)"
                 },
                 {
                   "word": "il",
@@ -7912,8 +7912,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "bello",
                   "lemma": "bello",
-                  "pos": "adjective",
-                  "meaning": "beautiful / handsome"
+                  "pos": "noun",
+                  "meaning": "the fun (il bello)"
                 },
                 {
                   "word": "a",
@@ -7966,8 +7966,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Adagio",
                   "lemma": "adagio",
-                  "pos": "noun",
-                  "meaning": "gently / slowly"
+                  "pos": "adverb",
+                  "meaning": "slowly"
                 },
                 {
                   "word": "un",
@@ -7978,8 +7978,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "poco",
                   "lemma": "poco",
-                  "pos": "noun",
-                  "meaning": "little / few"
+                  "pos": "adverb",
+                  "meaning": "a little"
                 }
               ]
             },
@@ -8003,8 +8003,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "gran",
                   "lemma": "gran",
-                  "pos": "noun",
-                  "meaning": "great / big"
+                  "pos": "adjective",
+                  "meaning": "great"
                 },
                 {
                   "word": "foco",
@@ -8023,25 +8023,25 @@ export const donPasqualeAct2: Act = {
                   "word": "Si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "one (impersonal)"
                 },
                 {
                   "word": "chiede",
                   "lemma": "chiede",
-                  "pos": "noun",
-                  "meaning": "asks / requests"
+                  "pos": "verb",
+                  "meaning": "asks"
                 },
                 {
                   "word": "pria",
                   "lemma": "pria",
-                  "pos": "noun",
-                  "meaning": "before / first"
+                  "pos": "adverb",
+                  "meaning": "first"
                 },
                 {
                   "word": "licenza",
                   "lemma": "licenza",
                   "pos": "noun",
-                  "meaning": "permission, leave, furlough / licence/license, permit"
+                  "meaning": "permission"
                 }
               ]
             }
@@ -8159,7 +8159,7 @@ export const donPasqualeAct2: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "ridere",
@@ -8171,7 +8171,7 @@ export const donPasqualeAct2: Act = {
                   "word": "impertinente",
                   "lemma": "impertinente",
                   "pos": "adjective",
-                  "meaning": "bold, pert, impertinent, saucy, cheeky"
+                  "meaning": "insolent"
                 }
               ]
             },
@@ -8183,14 +8183,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Partite",
                   "lemma": "partito",
-                  "pos": "adjective",
-                  "meaning": "Matches"
+                  "pos": "verb",
+                  "meaning": "leave"
                 },
                 {
                   "word": "subito",
                   "lemma": "subito",
-                  "pos": "noun",
-                  "meaning": "immediately / at once"
+                  "pos": "adverb",
+                  "meaning": "immediately"
                 },
                 {
                   "word": "immantinente",
@@ -8208,8 +8208,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "via",
                   "lemma": "via",
-                  "pos": "noun",
-                  "meaning": "away / path"
+                  "pos": "interjection",
+                  "meaning": "get out (away)"
                 },
                 {
                   "word": "fuor",
@@ -8247,8 +8247,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Oibò",
                   "lemma": "oibò",
-                  "pos": "noun",
-                  "meaning": "faugh! / shame! / good grief"
+                  "pos": "interjection",
+                  "meaning": "ugh (shame)"
                 },
                 {
                   "word": "Modi",
@@ -8291,7 +8291,7 @@ export const donPasqualeAct2: Act = {
                   "word": "tollerar",
                   "lemma": "tollerare",
                   "pos": "verb",
-                  "meaning": "to tolerate, to bear, to allow, to put up with"
+                  "meaning": "tolerate"
                 },
                 {
                   "word": "non",
@@ -8352,8 +8352,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "farò",
                   "lemma": "farò",
-                  "pos": "noun",
-                  "meaning": "I will do / make"
+                  "pos": "verb",
+                  "meaning": "I will make"
                 }
               ]
             }
@@ -8395,13 +8395,13 @@ export const donPasqualeAct2: Act = {
                   "word": "Don",
                   "lemma": "don",
                   "pos": "noun",
-                  "meaning": "Father / A title of respect to a man : sir"
+                  "meaning": "Don"
                 },
                 {
                   "word": "Pasquale",
                   "lemma": "Don Pasquale",
                   "pos": "noun",
-                  "meaning": "Don Pasquale"
+                  "meaning": "Pasquale"
                 }
               ]
             }
@@ -8457,13 +8457,13 @@ export const donPasqualeAct2: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "of"
                 },
                 {
                   "word": "sale",
                   "lemma": "sale",
                   "pos": "noun",
-                  "meaning": "salt / rises"
+                  "meaning": "salt (turned to salt)"
                 }
               ]
             }
@@ -8518,8 +8518,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "sentire",
                   "lemma": "sentire",
-                  "pos": "noun",
-                  "meaning": "to feel / hear"
+                  "pos": "verb",
+                  "meaning": "listen (be heard)"
                 },
                 {
                   "word": "mi",
@@ -8530,8 +8530,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "farò",
                   "lemma": "farò",
-                  "pos": "noun",
-                  "meaning": "I will do / make"
+                  "pos": "verb",
+                  "meaning": "I will make"
                 }
               ]
             }
@@ -8550,7 +8550,7 @@ export const donPasqualeAct2: Act = {
                   "word": "In",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "by (in fede mia: honestly)"
                 },
                 {
                   "word": "fede",
@@ -8637,8 +8637,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "qual",
                   "lemma": "qual",
-                  "pos": "noun",
-                  "meaning": "what / which"
+                  "pos": "preposition",
+                  "meaning": "like"
                 },
                 {
                   "word": "voi",
@@ -8662,8 +8662,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "qual",
                   "lemma": "qual",
-                  "pos": "noun",
-                  "meaning": "what / which"
+                  "pos": "preposition",
+                  "meaning": "like"
                 },
                 {
                   "word": "voi",
@@ -8712,7 +8712,7 @@ export const donPasqualeAct2: Act = {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 },
                 {
                   "word": "una",
@@ -8723,8 +8723,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "giovane",
                   "lemma": "giovane",
-                  "pos": "adjective",
-                  "meaning": "young / youthful"
+                  "pos": "noun",
+                  "meaning": "young woman"
                 }
               ]
             },
@@ -8743,13 +8743,13 @@ export const donPasqualeAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "for"
                 },
                 {
                   "word": "spasso",
                   "lemma": "spasso",
                   "pos": "noun",
-                  "meaning": "amusement / pastime"
+                  "meaning": "a walk (a spasso)"
                 }
               ]
             },
@@ -8762,7 +8762,7 @@ export const donPasqualeAct2: Act = {
                   "word": "bisogno",
                   "lemma": "bisogno",
                   "pos": "noun",
-                  "meaning": "need / excrement, faeces"
+                  "meaning": "need"
                 },
                 {
                   "word": "ho",
@@ -8786,7 +8786,7 @@ export const donPasqualeAct2: Act = {
                   "word": "bracciere",
                   "lemma": "bracciere",
                   "pos": "noun",
-                  "meaning": "a gentleman who holds his arm out for a lady to hold on to whilst walking"
+                  "meaning": "escort (gentleman offering his arm)"
                 }
               ]
             },
@@ -8841,8 +8841,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "poi",
                   "lemma": "poi",
-                  "pos": "noun",
-                  "meaning": "then / later"
+                  "pos": "adverb",
+                  "meaning": "now"
                 },
                 {
                   "word": "scusatemi",
@@ -8879,13 +8879,13 @@ export const donPasqualeAct2: Act = {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 },
                 {
                   "word": "star",
                   "lemma": "star",
-                  "pos": "noun",
-                  "meaning": "to stand / stay"
+                  "pos": "verb",
+                  "meaning": "do (stand)"
                 }
               ]
             }
@@ -8912,13 +8912,13 @@ export const donPasqualeAct2: Act = {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 },
                 {
                   "word": "star",
                   "lemma": "star",
-                  "pos": "noun",
-                  "meaning": "to stand / stay"
+                  "pos": "verb",
+                  "meaning": "do (stand)"
                 },
                 {
                   "word": "Perchè",
@@ -9105,7 +9105,7 @@ export const donPasqualeAct2: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "for"
                 },
                 {
                   "word": "vostra",
@@ -9117,7 +9117,7 @@ export const donPasqualeAct2: Act = {
                   "word": "regola",
                   "lemma": "regola",
                   "pos": "noun",
-                  "meaning": "rule, norm, code, principle, order / moderation, restraint"
+                  "meaning": "rule"
                 }
               ]
             },
@@ -9135,8 +9135,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "dico",
@@ -9216,13 +9216,13 @@ export const donPasqualeAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "comandar",
                   "lemma": "comandare",
                   "pos": "verb",
-                  "meaning": "to rule / to command, give orders, be in charge"
+                  "meaning": "give orders"
                 }
               ]
             }
@@ -9259,8 +9259,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Ecco",
                   "lemma": "ecco",
-                  "pos": "noun",
-                  "meaning": "behold / here is"
+                  "pos": "interjection",
+                  "meaning": "here is"
                 },
                 {
                   "word": "il",
@@ -9358,13 +9358,13 @@ export const donPasqualeAct2: Act = {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 },
                 {
                   "word": "star",
                   "lemma": "star",
-                  "pos": "noun",
-                  "meaning": "to stand / stay"
+                  "pos": "verb",
+                  "meaning": "do (stand)"
                 }
               ]
             }
@@ -9395,7 +9395,7 @@ export const donPasqualeAct2: Act = {
                   "word": "replicha",
                   "lemma": "replicha",
                   "pos": "noun",
-                  "meaning": "he replies"
+                  "meaning": "argument (replica)"
                 }
               ]
             }
@@ -9415,8 +9415,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Costui",
                   "lemma": "costui",
-                  "pos": "noun",
-                  "meaning": "this fellow / this man"
+                  "pos": "pronoun",
+                  "meaning": "this fellow"
                 },
                 {
                   "word": "non",
@@ -9428,7 +9428,7 @@ export const donPasqualeAct2: Act = {
                   "word": "può",
                   "lemma": "potere",
                   "pos": "verb",
-                  "meaning": "can / may one?"
+                  "meaning": "can"
                 }
               ]
             }
@@ -9460,14 +9460,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Taci",
                   "lemma": "taci",
-                  "pos": "noun",
-                  "meaning": "be silent! / hush!"
+                  "pos": "verb",
+                  "meaning": "shut up"
                 },
                 {
                   "word": "buffone",
                   "lemma": "buffone",
                   "pos": "noun",
-                  "meaning": "buffoon / jester"
+                  "meaning": "clown (buffoon)"
                 }
               ]
             }
@@ -9562,7 +9562,7 @@ export const donPasqualeAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "prenderti",
@@ -9655,7 +9655,7 @@ export const donPasqualeAct2: Act = {
                   "word": "adoperar",
                   "lemma": "adoperare",
                   "pos": "verb",
-                  "meaning": "to use / to act"
+                  "meaning": "use"
                 }
               ]
             }
@@ -9679,14 +9679,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Veglio",
                   "lemma": "veglio",
-                  "pos": "adjective",
-                  "meaning": "old"
+                  "pos": "verb",
+                  "meaning": "am I awake"
                 },
                 {
                   "word": "Cose",
                   "lemma": "cose",
-                  "pos": "verb",
-                  "meaning": "Things"
+                  "pos": "idiom",
+                  "meaning": "what is (cos'è)"
                 },
                 {
                   "word": "stato",
@@ -9716,14 +9716,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Brava",
                   "lemma": "brava",
-                  "pos": "noun",
-                  "meaning": "clever / brave / good"
+                  "pos": "interjection",
+                  "meaning": "wonderful"
                 },
                 {
                   "word": "Bene",
                   "lemma": "bene",
-                  "pos": "noun",
-                  "meaning": "well / good"
+                  "pos": "interjection",
+                  "meaning": "lovely (good)"
                 }
               ]
             },
@@ -9742,7 +9742,7 @@ export const donPasqualeAct2: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "for"
                 },
                 {
                   "word": "me",
@@ -9753,8 +9753,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "conjunction",
+                  "meaning": "that"
                 },
                 {
                   "word": "m",
@@ -9771,8 +9771,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "avvisato",
                   "lemma": "avvisato",
-                  "pos": "noun",
-                  "meaning": "warned / notified"
+                  "pos": "verb",
+                  "meaning": "warned"
                 }
               ]
             },
@@ -9815,26 +9815,26 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Bada",
                   "lemma": "bada",
-                  "pos": "noun",
-                  "meaning": "beware / watch out"
+                  "pos": "verb",
+                  "meaning": "watch out"
                 },
                 {
                   "word": "bene",
                   "lemma": "bene",
-                  "pos": "noun",
-                  "meaning": "well / good"
+                  "pos": "adverb",
+                  "meaning": "well"
                 },
                 {
                   "word": "Don",
                   "lemma": "don",
                   "pos": "noun",
-                  "meaning": "Father / A title of respect to a man : sir"
+                  "meaning": "Don"
                 },
                 {
                   "word": "Pasquale",
                   "lemma": "Don Pasquale",
                   "pos": "noun",
-                  "meaning": "Don Pasquale"
+                  "meaning": "Pasquale"
                 }
               ]
             },
@@ -9944,14 +9944,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "cui",
                   "lemma": "cui",
-                  "pos": "noun",
-                  "meaning": "whom / whose"
+                  "pos": "pronoun",
+                  "meaning": "to whom"
                 },
                 {
                   "word": "manca",
                   "lemma": "manca",
-                  "pos": "noun",
-                  "meaning": "left hand / left"
+                  "pos": "verb",
+                  "meaning": "is lacking"
                 },
                 {
                   "word": "il",
@@ -9963,7 +9963,7 @@ export const donPasqualeAct2: Act = {
                   "word": "fiato",
                   "lemma": "fiato",
                   "pos": "noun",
-                  "meaning": "breath / wind instrument"
+                  "meaning": "breath"
                 }
               ]
             }
@@ -10011,8 +10011,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "bene",
                   "lemma": "bene",
-                  "pos": "noun",
-                  "meaning": "well / good"
+                  "pos": "adverb",
+                  "meaning": "sure (well)"
                 }
               ]
             },
@@ -10068,13 +10068,13 @@ export const donPasqualeAct2: Act = {
                   "word": "Don",
                   "lemma": "don",
                   "pos": "noun",
-                  "meaning": "Father / A title of respect to a man : sir"
+                  "meaning": "Don"
                 },
                 {
                   "word": "Pasquale",
                   "lemma": "Don Pasquale",
                   "pos": "noun",
-                  "meaning": "Don Pasquale"
+                  "meaning": "Pasquale"
                 },
                 {
                   "word": "via",
@@ -10105,7 +10105,7 @@ export const donPasqualeAct2: Act = {
                   "word": "vi",
                   "lemma": "vi",
                   "pos": "pronoun",
-                  "meaning": "you / to-you / there"
+                  "meaning": "yourself"
                 },
                 {
                   "word": "state",
@@ -10117,7 +10117,7 @@ export const donPasqualeAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "sgomentar",
@@ -10159,14 +10159,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "manco",
                   "lemma": "manco",
-                  "pos": "adjective",
-                  "meaning": "missing"
+                  "pos": "adverb",
+                  "meaning": "thank goodness (manco male)"
                 },
                 {
                   "word": "male",
                   "lemma": "male",
-                  "pos": "noun",
-                  "meaning": "badly / evil"
+                  "pos": "adverb",
+                  "meaning": "thank goodness (manco male)"
                 }
               ]
             },
@@ -10179,7 +10179,7 @@ export const donPasqualeAct2: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "himself"
                 },
                 {
                   "word": "potrà",
@@ -10191,7 +10191,7 @@ export const donPasqualeAct2: Act = {
                   "word": "capacitar",
                   "lemma": "capacitare",
                   "pos": "verb",
-                  "meaning": "to persuade / to satisfy, to please"
+                  "meaning": "understand (be convinced)"
                 }
               ]
             }
@@ -10227,14 +10227,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "manco",
                   "lemma": "manco",
-                  "pos": "adjective",
-                  "meaning": "missing"
+                  "pos": "adverb",
+                  "meaning": "thank goodness (manco male)"
                 },
                 {
                   "word": "male",
                   "lemma": "male",
-                  "pos": "noun",
-                  "meaning": "badly / evil"
+                  "pos": "adverb",
+                  "meaning": "thank goodness (manco male)"
                 }
               ]
             },
@@ -10259,7 +10259,7 @@ export const donPasqualeAct2: Act = {
                   "word": "decifrar",
                   "lemma": "decifrare",
                   "pos": "verb",
-                  "meaning": "to decode, to decipher, to work out / to sightread"
+                  "meaning": "figure out (decipher)"
                 }
               ]
             }
@@ -10299,7 +10299,7 @@ export const donPasqualeAct2: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "servitù",
@@ -10341,8 +10341,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "vuoi",
                   "lemma": "vuoi",
-                  "pos": "noun",
-                  "meaning": "wantest"
+                  "pos": "verb",
+                  "meaning": "do you want"
                 },
                 {
                   "word": "dalla",
@@ -10360,7 +10360,7 @@ export const donPasqualeAct2: Act = {
                   "word": "gente",
                   "lemma": "gente",
                   "pos": "noun",
-                  "meaning": "people / folk"
+                  "meaning": "staff (people)"
                 }
               ]
             }
@@ -10386,14 +10386,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "nasce",
                   "lemma": "nasce",
-                  "pos": "noun",
-                  "meaning": "is born / arises"
+                  "pos": "verb",
+                  "meaning": "arises"
                 },
                 {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "an"
                 },
                 {
                   "word": "altro",
@@ -10475,7 +10475,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Va",
                   "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "goes / go!"
+                  "meaning": "goes"
                 },
                 {
                   "word": "benissimo",
@@ -10505,20 +10505,20 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "poco",
                   "lemma": "poco",
-                  "pos": "noun",
-                  "meaning": "little / few"
+                  "pos": "adverb",
+                  "meaning": "little"
                 },
                 {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "contar",
                   "lemma": "contare",
                   "pos": "verb",
-                  "meaning": "to count / to include"
+                  "meaning": "count"
                 }
               ]
             },
@@ -10531,7 +10531,7 @@ export const donPasqualeAct2: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "voi",
@@ -10605,14 +10605,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Subito",
                   "lemma": "subito",
-                  "pos": "noun",
-                  "meaning": "immediately / at once"
+                  "pos": "adverb",
+                  "meaning": "right now"
                 },
                 {
                   "word": "v",
                   "lemma": "v",
-                  "pos": "noun",
-                  "meaning": "you / there"
+                  "pos": "pronoun",
+                  "meaning": "your (to you)"
                 },
                 {
                   "word": "incomincio",
@@ -10631,25 +10631,25 @@ export const donPasqualeAct2: Act = {
                   "word": "la",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "your (the)"
                 },
                 {
                   "word": "paga",
                   "lemma": "pagare",
-                  "pos": "verb",
-                  "meaning": "pays / pay!"
+                  "pos": "noun",
+                  "meaning": "pay"
                 },
                 {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "raddoppiar",
                   "lemma": "raddoppiare",
                   "pos": "verb",
-                  "meaning": "to double, redouble / to duplicate"
+                  "meaning": "double"
                 }
               ]
             },
@@ -10667,8 +10667,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "attenti",
                   "lemma": "attenti",
-                  "pos": "noun",
-                  "meaning": "attentive / watch out"
+                  "pos": "adjective",
+                  "meaning": "attentive"
                 },
                 {
                   "word": "agli",
@@ -10692,14 +10692,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "pronoun",
+                  "meaning": "that"
                 },
                 {
                   "word": "mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "myself"
                 },
                 {
                   "word": "dispongo",
@@ -10730,7 +10730,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / by"
+                  "meaning": "with"
                 },
                 {
                   "word": "servitù",
@@ -10761,7 +10761,7 @@ export const donPasqualeAct2: Act = {
                   "word": "a",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "provvedermi",
@@ -10786,7 +10786,7 @@ export const donPasqualeAct2: Act = {
                   "word": "gente",
                   "lemma": "gente",
                   "pos": "noun",
-                  "meaning": "people / folk"
+                  "meaning": "people"
                 },
                 {
                   "word": "fresca",
@@ -10823,7 +10823,7 @@ export const donPasqualeAct2: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "farci",
@@ -10855,8 +10855,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Poi",
                   "lemma": "poi",
-                  "pos": "noun",
-                  "meaning": "then / later"
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "quando",
@@ -10873,8 +10873,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "finito",
                   "lemma": "finito",
-                  "pos": "adjective",
-                  "meaning": "finished / finite"
+                  "pos": "verb",
+                  "meaning": "finished"
                 }
               ]
             }
@@ -10906,14 +10906,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "finito",
                   "lemma": "finito",
-                  "pos": "adjective",
-                  "meaning": "finished / finite"
+                  "pos": "verb",
+                  "meaning": "finished"
                 },
                 {
                   "word": "ancora",
                   "lemma": "ancora",
-                  "pos": "noun",
-                  "meaning": "still / again / yet"
+                  "pos": "adverb",
+                  "meaning": "yet"
                 }
               ]
             },
@@ -10932,7 +10932,7 @@ export const donPasqualeAct2: Act = {
                   "word": "legni",
                   "lemma": "legno",
                   "pos": "noun",
-                  "meaning": "woods"
+                  "meaning": "carriages"
                 },
                 {
                   "word": "un",
@@ -11005,8 +11005,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "poi",
                   "lemma": "poi",
-                  "pos": "noun",
-                  "meaning": "then / later"
+                  "pos": "adverb",
+                  "meaning": "as for"
                 }
               ]
             },
@@ -11031,7 +11031,7 @@ export const donPasqualeAct2: Act = {
                   "word": "scelta",
                   "lemma": "scelta",
                   "pos": "noun",
-                  "meaning": "choice / selection, pleasure"
+                  "meaning": "choice"
                 },
                 {
                   "word": "a",
@@ -11061,8 +11061,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Poi",
                   "lemma": "poi",
-                  "pos": "noun",
-                  "meaning": "then / later"
+                  "pos": "adverb",
+                  "meaning": "then"
                 },
                 {
                   "word": "quando",
@@ -11079,8 +11079,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "finito",
                   "lemma": "finito",
-                  "pos": "adjective",
-                  "meaning": "finished / finite"
+                  "pos": "verb",
+                  "meaning": "finished"
                 }
               ]
             }
@@ -11110,14 +11110,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "finito",
                   "lemma": "finito",
-                  "pos": "adjective",
-                  "meaning": "finished / finite"
+                  "pos": "verb",
+                  "meaning": "finished"
                 },
                 {
                   "word": "ancora",
                   "lemma": "ancora",
-                  "pos": "noun",
-                  "meaning": "still / again / yet"
+                  "pos": "adverb",
+                  "meaning": "yet"
                 }
               ]
             }
@@ -11135,8 +11135,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Bene",
                   "lemma": "bene",
-                  "pos": "noun",
-                  "meaning": "well / good"
+                  "pos": "interjection",
+                  "meaning": "great"
                 }
               ]
             }
@@ -11174,7 +11174,7 @@ export const donPasqualeAct2: Act = {
                   "word": "La",
                   "lemma": "la",
                   "pos": "particle",
-                  "meaning": "the / her / it"
+                  "meaning": "the"
                 },
                 {
                   "word": "casa",
@@ -11191,8 +11191,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "mal",
                   "lemma": "mal",
-                  "pos": "noun",
-                  "meaning": "badly / ill"
+                  "pos": "adverb",
+                  "meaning": "badly"
                 },
                 {
                   "word": "disposta",
@@ -11248,7 +11248,7 @@ export const donPasqualeAct2: Act = {
                   "word": "vo",
                   "lemma": "andare",
                   "pos": "verb",
-                  "meaning": "I go"
+                  "meaning": "I want (voglio)"
                 },
                 {
                   "word": "rifar",
@@ -11260,13 +11260,13 @@ export const donPasqualeAct2: Act = {
                   "word": "di",
                   "lemma": "di",
                   "pos": "preposition",
-                  "meaning": "of / from"
+                  "meaning": "from"
                 },
                 {
                   "word": "posta",
                   "lemma": "posta",
                   "pos": "noun",
-                  "meaning": "mail, post / post office"
+                  "meaning": "top to bottom (di posta: at once)"
                 }
               ]
             },
@@ -11278,8 +11278,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "son",
                   "lemma": "son",
-                  "pos": "noun",
-                  "meaning": "am / are"
+                  "pos": "verb",
+                  "meaning": "is"
                 },
                 {
                   "word": "anticaglie",
@@ -11310,13 +11310,13 @@ export const donPasqualeAct2: Act = {
                   "word": "si",
                   "lemma": "si",
                   "pos": "pronoun",
-                  "meaning": "oneself / himself / herself / themselves"
+                  "meaning": "needs to (impersonal)"
                 },
                 {
                   "word": "debbon",
                   "lemma": "dovere",
                   "pos": "verb",
-                  "meaning": "must / need to (poetic for devono)"
+                  "meaning": "must (devono)"
                 },
                 {
                   "word": "rinnovar",
@@ -11391,7 +11391,7 @@ export const donPasqualeAct2: Act = {
                   "word": "parrucchiere",
                   "lemma": "parrucchiere",
                   "pos": "noun",
-                  "meaning": "barber / hairdresser"
+                  "meaning": "hairdresser"
                 },
                 {
                   "word": "scegliere",
@@ -11460,8 +11460,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "finito",
                   "lemma": "finito",
-                  "pos": "adjective",
-                  "meaning": "finished / finite"
+                  "pos": "verb",
+                  "meaning": "finished"
                 }
               ]
             }
@@ -11481,8 +11481,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Vedi",
                   "lemma": "vedi",
-                  "pos": "noun",
-                  "meaning": "seest"
+                  "pos": "verb",
+                  "meaning": "you see"
                 },
                 {
                   "word": "senti?...Meglio",
@@ -11512,14 +11512,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "ne",
                   "lemma": "ne",
-                  "pos": "noun",
-                  "meaning": "of-it / of-them"
+                  "pos": "pronoun",
+                  "meaning": "of her"
                 },
                 {
                   "word": "par",
                   "lemma": "par",
-                  "pos": "preposition",
-                  "meaning": "seems / appears / equal"
+                  "pos": "verb",
+                  "meaning": "seems (pare)"
                 }
               ]
             }
@@ -11537,8 +11537,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Ancora",
                   "lemma": "ancora",
-                  "pos": "noun",
-                  "meaning": "still / again / yet"
+                  "pos": "adverb",
+                  "meaning": "more"
                 },
                 {
                   "word": "ebben",
@@ -11599,8 +11599,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "finito",
                   "lemma": "finito",
-                  "pos": "adjective",
-                  "meaning": "finished / finite"
+                  "pos": "verb",
+                  "meaning": "finished"
                 }
               ]
             }
@@ -11619,7 +11619,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Fate",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "you do / make"
+                  "meaning": "do"
                 },
                 {
                   "word": "le",
@@ -11637,13 +11637,13 @@ export const donPasqualeAct2: Act = {
                   "word": "in",
                   "lemma": "in",
                   "pos": "preposition",
-                  "meaning": "in / into"
+                  "meaning": "in"
                 },
                 {
                   "word": "regola",
                   "lemma": "regola",
                   "pos": "noun",
-                  "meaning": "rule, norm, code, principle, order / moderation, restraint"
+                  "meaning": "order (properly)"
                 }
               ]
             },
@@ -11662,7 +11662,7 @@ export const donPasqualeAct2: Act = {
                   "word": "ci",
                   "lemma": "ci",
                   "pos": "pronoun",
-                  "meaning": "us / to-us / there"
+                  "meaning": "ourselves"
                 },
                 {
                   "word": "facciam",
@@ -11705,7 +11705,7 @@ export const donPasqualeAct2: Act = {
                   "word": "lampeggiar",
                   "lemma": "lampeggiare",
                   "pos": "verb",
-                  "meaning": "to flash / to blink"
+                  "meaning": "flash"
                 }
               ]
             }
@@ -11744,8 +11744,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Sto",
                   "lemma": "sto",
-                  "pos": "noun",
-                  "meaning": "stand / am"
+                  "pos": "verb",
+                  "meaning": "I am"
                 },
                 {
                   "word": "quasi",
@@ -11757,13 +11757,13 @@ export const donPasqualeAct2: Act = {
                   "word": "per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "about to"
                 },
                 {
                   "word": "schiattar",
                   "lemma": "schiattare",
                   "pos": "verb",
-                  "meaning": "to burst, to croak / to die"
+                  "meaning": "burst"
                 }
               ]
             },
@@ -11782,7 +11782,7 @@ export const donPasqualeAct2: Act = {
                   "word": "paga",
                   "lemma": "pagare",
                   "pos": "verb",
-                  "meaning": "pays / pay!"
+                  "meaning": "is paying"
                 }
               ]
             }
@@ -11832,7 +11832,7 @@ export const donPasqualeAct2: Act = {
                   "word": "A",
                   "lemma": "a",
                   "pos": "preposition",
-                  "meaning": "to / at"
+                  "meaning": "to"
                 },
                 {
                   "word": "dirla",
@@ -11874,14 +11874,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "pago",
                   "lemma": "pago",
-                  "pos": "adjective",
-                  "meaning": "contented"
+                  "pos": "verb",
+                  "meaning": "I pay"
                 },
                 {
                   "word": "mica",
                   "lemma": "mica",
-                  "pos": "noun",
-                  "meaning": "breadcrumb / bit, morsel"
+                  "pos": "adverb",
+                  "meaning": "at all (not a dime)"
                 }
               ]
             }
@@ -11972,19 +11972,19 @@ export const donPasqualeAct2: Act = {
                   "word": "Mi",
                   "lemma": "mi",
                   "pos": "pronoun",
-                  "meaning": "me / to-me"
+                  "meaning": "to me"
                 },
                 {
                   "word": "fate",
                   "lemma": "fare",
                   "pos": "verb",
-                  "meaning": "you do / make"
+                  "meaning": "you arouse (make)"
                 },
                 {
                   "word": "compassione",
                   "lemma": "compassione",
                   "pos": "noun",
-                  "meaning": "compassion / pity"
+                  "meaning": "pity"
                 }
               ]
             },
@@ -12030,7 +12030,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Sorella",
                   "lemma": "sorella",
                   "pos": "noun",
-                  "meaning": "sister / sister"
+                  "meaning": "sister"
                 }
               ]
             }
@@ -12081,8 +12081,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Bene",
                   "lemma": "bene",
-                  "pos": "noun",
-                  "meaning": "well / good"
+                  "pos": "interjection",
+                  "meaning": "good"
                 }
               ]
             }
@@ -12107,7 +12107,7 @@ export const donPasqualeAct2: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "villano",
@@ -12119,13 +12119,13 @@ export const donPasqualeAct2: Act = {
                   "word": "un",
                   "lemma": "un",
                   "pos": "particle",
-                  "meaning": "a / an"
+                  "meaning": "a"
                 },
                 {
                   "word": "tanghero",
                   "lemma": "tanghero",
                   "pos": "noun",
-                  "meaning": "churl / boor"
+                  "meaning": "boor"
                 }
               ]
             }
@@ -12214,7 +12214,7 @@ export const donPasqualeAct2: Act = {
                   "word": "pazzo",
                   "lemma": "pazzo",
                   "pos": "noun",
-                  "meaning": "madman / crazy"
+                  "meaning": "lunatic (madman)"
                 },
                 {
                   "word": "temerario",
@@ -12319,7 +12319,7 @@ export const donPasqualeAct2: Act = {
                   "word": "Per",
                   "lemma": "per",
                   "pos": "preposition",
-                  "meaning": "for / through"
+                  "meaning": "for"
                 },
                 {
                   "word": "carità",
@@ -12376,14 +12376,14 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "che",
                   "lemma": "che",
-                  "pos": "noun",
-                  "meaning": "that / which / what"
+                  "pos": "pronoun",
+                  "meaning": "whom"
                 },
                 {
                   "word": "presto",
                   "lemma": "presto",
-                  "pos": "noun",
-                  "meaning": "quickly / soon"
+                  "pos": "adverb",
+                  "meaning": "soon"
                 },
                 {
                   "word": "alla",
@@ -12395,7 +12395,7 @@ export const donPasqualeAct2: Act = {
                   "word": "ragione",
                   "lemma": "ragione",
                   "pos": "noun",
-                  "meaning": "reason / right"
+                  "meaning": "reason (senses)"
                 }
               ]
             },
@@ -12432,8 +12432,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Son",
                   "lemma": "son",
-                  "pos": "noun",
-                  "meaning": "am / are"
+                  "pos": "verb",
+                  "meaning": "I am"
                 },
                 {
                   "word": "tradito",
@@ -12488,7 +12488,7 @@ export const donPasqualeAct2: Act = {
                   "word": "petto",
                   "lemma": "petto",
                   "pos": "noun",
-                  "meaning": "breast / chest"
+                  "meaning": "chest"
                 }
               ]
             },
@@ -12513,7 +12513,7 @@ export const donPasqualeAct2: Act = {
                   "word": "anticipato",
                   "lemma": "anticipato",
                   "pos": "adjective",
-                  "meaning": "early / in advance"
+                  "meaning": "early (in advance)"
                 }
               ]
             },
@@ -12531,8 +12531,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "lo",
                   "lemma": "lo",
-                  "pos": "particle",
-                  "meaning": "the / him / it"
+                  "pos": "pronoun",
+                  "meaning": "it"
                 },
                 {
                   "word": "voglio",
@@ -12614,7 +12614,7 @@ export const donPasqualeAct2: Act = {
                   "word": "ingiusto",
                   "lemma": "ingiusto",
                   "pos": "adjective",
-                  "meaning": "unjust, unfair, wrong / unjustified, underserved"
+                  "meaning": "unfair"
                 },
                 {
                   "word": "il",
@@ -12645,7 +12645,7 @@ export const donPasqualeAct2: Act = {
                   "word": "solo",
                   "lemma": "solo",
                   "pos": "adverb",
-                  "meaning": "only / alone"
+                  "meaning": "alone"
                 },
                 {
                   "word": "amor",
@@ -12688,7 +12688,7 @@ export const donPasqualeAct2: Act = {
                   "word": "parte",
                   "lemma": "parte",
                   "pos": "noun",
-                  "meaning": "part / departs"
+                  "meaning": "role (part)"
                 },
                 {
                   "word": "a",
@@ -12700,7 +12700,7 @@ export const donPasqualeAct2: Act = {
                   "word": "recitar",
                   "lemma": "recitare",
                   "pos": "verb",
-                  "meaning": "to act / to perform"
+                  "meaning": "play (act)"
                 }
               ]
             },
@@ -12713,13 +12713,13 @@ export const donPasqualeAct2: Act = {
                   "word": "Don",
                   "lemma": "don",
                   "pos": "noun",
-                  "meaning": "Father / A title of respect to a man : sir"
+                  "meaning": "Don"
                 },
                 {
                   "word": "Pasquale",
                   "lemma": "Don Pasquale",
                   "pos": "noun",
-                  "meaning": "Don Pasquale"
+                  "meaning": "Pasquale"
                 },
                 {
                   "word": "poveretto",
@@ -12743,20 +12743,20 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "vicino",
                   "lemma": "vicino",
-                  "pos": "noun",
-                  "meaning": "neighbor / near"
+                  "pos": "adjective",
+                  "meaning": "about (near)"
                 },
                 {
                   "word": "ad",
                   "lemma": "ad",
-                  "pos": "noun",
-                  "meaning": "to / at"
+                  "pos": "preposition",
+                  "meaning": "to"
                 },
                 {
                   "word": "affogar",
                   "lemma": "affogare",
                   "pos": "verb",
-                  "meaning": "to drown / to extinguish, to put out"
+                  "meaning": "drown"
                 }
               ]
             }
@@ -12839,7 +12839,7 @@ export const donPasqualeAct2: Act = {
                   "word": "solo",
                   "lemma": "solo",
                   "pos": "adverb",
-                  "meaning": "only / alone"
+                  "meaning": "alone"
                 },
                 {
                   "word": "amor",
@@ -12882,7 +12882,7 @@ export const donPasqualeAct2: Act = {
                   "word": "parte",
                   "lemma": "parte",
                   "pos": "noun",
-                  "meaning": "part / departs"
+                  "meaning": "role (part)"
                 },
                 {
                   "word": "a",
@@ -12894,7 +12894,7 @@ export const donPasqualeAct2: Act = {
                   "word": "recitar",
                   "lemma": "recitare",
                   "pos": "verb",
-                  "meaning": "to act / to perform"
+                  "meaning": "play (act)"
                 }
               ]
             },
@@ -12907,13 +12907,13 @@ export const donPasqualeAct2: Act = {
                   "word": "Don",
                   "lemma": "don",
                   "pos": "noun",
-                  "meaning": "Father / A title of respect to a man : sir"
+                  "meaning": "Don"
                 },
                 {
                   "word": "Pasquale",
                   "lemma": "Don Pasquale",
                   "pos": "noun",
-                  "meaning": "Don Pasquale"
+                  "meaning": "Pasquale"
                 },
                 {
                   "word": "poveretto",
@@ -12937,20 +12937,20 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "vicino",
                   "lemma": "vicino",
-                  "pos": "noun",
-                  "meaning": "neighbor / near"
+                  "pos": "adjective",
+                  "meaning": "about (near)"
                 },
                 {
                   "word": "ad",
                   "lemma": "ad",
-                  "pos": "noun",
-                  "meaning": "to / at"
+                  "pos": "preposition",
+                  "meaning": "to"
                 },
                 {
                   "word": "affogar",
                   "lemma": "affogare",
                   "pos": "verb",
-                  "meaning": "to drown / to extinguish, to put out"
+                  "meaning": "drown"
                 }
               ]
             }
@@ -12982,8 +12982,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "poco",
                   "lemma": "poco",
-                  "pos": "noun",
-                  "meaning": "little / few"
+                  "pos": "adverb",
+                  "meaning": "bit"
                 },
                 {
                   "word": "riscaldato",
@@ -13100,13 +13100,13 @@ export const donPasqualeAct2: Act = {
                   "word": "da",
                   "lemma": "da",
                   "pos": "preposition",
-                  "meaning": "from / by"
+                  "meaning": "to"
                 },
                 {
                   "word": "far",
                   "lemma": "far",
-                  "pos": "noun",
-                  "meaning": "to do / make"
+                  "pos": "verb",
+                  "meaning": "deal with"
                 }
               ]
             },
@@ -13125,13 +13125,13 @@ export const donPasqualeAct2: Act = {
                   "word": "Don",
                   "lemma": "don",
                   "pos": "noun",
-                  "meaning": "Father / A title of respect to a man : sir"
+                  "meaning": "Don"
                 },
                 {
                   "word": "Pasquale",
                   "lemma": "Don Pasquale",
                   "pos": "noun",
-                  "meaning": "Don Pasquale"
+                  "meaning": "Pasquale"
                 },
                 {
                   "word": "poveretto",
@@ -13206,8 +13206,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "mal",
                   "lemma": "mal",
-                  "pos": "noun",
-                  "meaning": "badly / ill"
+                  "pos": "adverb",
+                  "meaning": "badly"
                 },
                 {
                   "word": "disposta",
@@ -13225,8 +13225,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "son",
                   "lemma": "son",
-                  "pos": "noun",
-                  "meaning": "am / are"
+                  "pos": "verb",
+                  "meaning": "is"
                 },
                 {
                   "word": "anticaglie",
@@ -13262,8 +13262,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "pranzo",
                   "lemma": "pranzo",
-                  "pos": "verb",
-                  "meaning": "lunch"
+                  "pos": "noun",
+                  "meaning": "dinner"
                 },
                 {
                   "word": "per",
@@ -13336,8 +13336,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "pranzo",
                   "lemma": "pranzo",
-                  "pos": "verb",
-                  "meaning": "lunch"
+                  "pos": "noun",
+                  "meaning": "dinner"
                 }
               ]
             }
@@ -13376,8 +13376,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "Son",
                   "lemma": "son",
-                  "pos": "noun",
-                  "meaning": "am / are"
+                  "pos": "verb",
+                  "meaning": "I am"
                 },
                 {
                   "word": "tradito",
@@ -13432,7 +13432,7 @@ export const donPasqualeAct2: Act = {
                   "word": "petto",
                   "lemma": "petto",
                   "pos": "noun",
-                  "meaning": "breast / chest"
+                  "meaning": "chest"
                 }
               ]
             },
@@ -13451,7 +13451,7 @@ export const donPasqualeAct2: Act = {
                   "word": "rabbia",
                   "lemma": "rabbia",
                   "pos": "noun",
-                  "meaning": "anger, chafe / rabies"
+                  "meaning": "rage"
                 },
                 {
                   "word": "dal",
@@ -13481,8 +13481,8 @@ export const donPasqualeAct2: Act = {
                 {
                   "word": "vicino",
                   "lemma": "vicino",
-                  "pos": "noun",
-                  "meaning": "neighbor / near"
+                  "pos": "adjective",
+                  "meaning": "about (near)"
                 },
                 {
                   "word": "a",
